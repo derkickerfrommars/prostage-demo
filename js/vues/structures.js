@@ -1,6 +1,7 @@
 import { html, sansAccent, pl, quand, court, km } from '../lib.js';
 import { E, I, ui, periode, reservee, derniere, relanceDue, places, kmLycee, courtU, nomU, actifs } from '../etat.js';
 import { TYPES, STATUTS, RESULTATS } from '../regles.js';
+import { avatar } from '../icones.js';
 import { telLien, saisirLien } from '../fiches.js';
 
 export const choisies = new Set();
@@ -25,6 +26,6 @@ export function structures() {
   ${vus.map(({ s, d }) => { const x = derniere(s), q = reservee(s), n = p ? places(s, p.id) : null; return html`<tr><td><input type="checkbox" data-c="cocher" value="${s.id}" ${choisies.has(s.id) ? html`checked` : ''} aria-label="Cocher ${s.nom}"></td>
     <td><button class="lien" data-a="fiche" data-type="structure" data-id="${s.id}">${s.nom}</button><small>${TYPES[s.type].nom}${s.ville && `, ${s.ville}`}${d != null && ` (${km(d)})`}${s.statut !== 'prospect' ? html` <b class="rep ${s.statut === 'partenaire' ? 'oui' : 'non'}">${STATUTS[s.statut]}</b>` : ''}</small></td>
     <td>${telLien(s.tel) || saisirLien({ ...s, s })}</td><td>${x ? html`<b class="rep ${x.resultat}">${RESULTATS[x.resultat]}</b><small>${courtU(x.user_id)}, ${quand(x.le)}${x.relance_le && html`<br>${relanceDue(s) ? html`<b class="manquant">à relancer depuis le ${court(x.relance_le)}</b>` : `relance le ${court(x.relance_le)}`}`}</small>` : html`<span class="doux">jamais</span>`}</td>
-    <td>${q ? (q === E.moi.id ? html`<b>Moi</b>` : courtU(q)) : html`<button data-a="prendre" data-id="${s.id}">Je m'en occupe</button>`}</td><td>${n?.total ? `${n.total - n.prises} libre(s) sur ${n.total}` : '-'}</td><td><button data-a="demarche" data-id="${s.id}">Noter un contact</button></td></tr>`; })}</tbody></table></div>
+    <td>${q ? html`<span class="qui">${avatar(I.users.get(q), true)}${q === E.moi.id ? html`<b>Moi</b>` : courtU(q)}</span>` : html`<button data-a="prendre" data-id="${s.id}">Je m'en occupe</button>`}</td><td>${n?.total ? `${n.total - n.prises} libre(s) sur ${n.total}` : '-'}</td><td><button data-a="demarche" data-id="${s.id}">Noter un contact</button></td></tr>`; })}</tbody></table></div>
   ${l.length > vus.length && html`<button data-a="plus">Afficher la suite (${l.length - vus.length})</button>`}${!l.length && html`<p class="vide">Aucune structure avec ces filtres.</p>`}`}`;
 }

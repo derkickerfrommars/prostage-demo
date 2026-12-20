@@ -32,6 +32,8 @@ export function quand(horodatage) {
   const h = H.format(new Date(horodatage));
   return n === 0 ? `aujourd'hui ${h}` : n === 1 ? `hier ${h}` : n < 7 ? `il y a ${n} jours` : `le ${court(jourDe(horodatage))}`;
 }
+// « de Lucas », « d’Amina »
+export const de = (nom) => `${/^[aeiouyàâäéèêëîïôöûüœ]/i.test(nom || '') ? 'd’' : 'de '}${nom}`;
 export const pl = (n, mot, plusieurs = `${mot}s`) => `${n} ${n > 1 ? plusieurs : mot}`;
 export const duree = (m) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`);
 export const km = (n) => (n == null ? '' : n < 10 ? `${n.toFixed(1).replace('.', ',')} km` : `${Math.round(n)} km`);

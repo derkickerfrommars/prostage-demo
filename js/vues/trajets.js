@@ -3,6 +3,7 @@ import { html, poster, essayer, avis, km, duree, pl, csv, telecharger } from '..
 import { E, I, nomE, numero } from '../etat.js';
 import { TYPES, FILIERES, TRAJET_MAX, distance, estimer, porteeMax } from '../regles.js';
 import { poser, tracer } from '../carte.js';
+import { icone } from '../icones.js';
 import { blocTel, origineTel, blocTrajet } from '../fiches.js';
 
 const MODES = {
@@ -10,7 +11,7 @@ const MODES = {
   voiture: { nom: 'Voiture', court: 'en voiture', durees: [10, 15, 20, 30, 45, 60], max: 30 },
   velo: { nom: 'Vélo', court: 'à vélo', durees: [10, 15, 20, 30, 45, 60], max: 30 },
 };
-const PAS = 20, SUR_CARTE = 600, COULEURS = ['#2f8f4e', '#e8a500', '#e0452b'];
+const PAS = 20, SUR_CARTE = 600, COULEURS = ['#1fa35c', '#f5a300', '#f2492a'];
 const t = { de: null, mode: 'tc', max: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, m.max])), quoi: 'ASSP', q: '', lieux: null, total: 0, jour: null, horsZone: false, avis: [], exacts: new Map(), limite: PAS, attente: false, calcul: false, trajet: null, n: 0 };
 
 const typesDe = () => (t.quoi === 'carnet' ? Object.keys(TYPES) : Object.hasOwn(FILIERES, t.quoi) ? Object.keys(TYPES).filter((k) => !['autre', 'ecole', 'mairie'].includes(k) && TYPES[k].filieres.includes(t.quoi)) : [t.quoi]);
@@ -71,19 +72,18 @@ export function trajets() {
   const l = affiches(), m = MODES[t.mode], max = t.max[t.mode], eleves = E.eleves.filter((e) => e.lat && !e.archive).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
   const option = (v, n) => html`<option value="${v}" ${t.quoi === v ? html`selected` : ''}>${n}</option>`;
   const enCours = t.mode !== 'tc' && t.lieux?.slice(0, t.limite).some((x) => !t.exacts.has(x.cle));
-  return html`<h1>Temps de trajet</h1>
-  <form class="recherche-trajet" data-f="tj-adresse">
+  return html`<form class="recherche-trajet" data-f="tj-adresse"><h1>Combien de temps pour y aller ?</h1>
     <div class="large"><label for="tj-adresse">Adresse de départ</label><div class="ligne"><input id="tj-adresse" name="q" data-garde required autocomplete="street-address" placeholder="12 rue de la Paix 94000 Créteil"><button class="fort">Calculer</button></div>
       <p class="raccourcis"><span>Ou partir</span> ${E.lycee.lat != null && html`<button type="button" class="petit" data-a="tj-lycee">du lycée</button>`}${eleves.length > 0 && html`<label class="cache" for="tj-eleve">D'un élève</label><select id="tj-eleve" class="mini" data-c="tj-eleve"><option value="">de la commune d'un élève</option>${eleves.map((e) => html`<option value="${e.id}" ${t.de?.eleve === e.id ? html`selected` : ''}>${nomE(e)}, ${e.ville}</option>`)}</select>`}</p></div>
-    <fieldset><legend>Mode de transport</legend><div class="segments">${Object.entries(MODES).map(([k, x]) => html`<button type="button" data-a="tj-mode" data-v="${k}" aria-pressed="${t.mode === k}">${x.nom}</button>`)}</div></fieldset>
+    <fieldset><legend>Mode de transport</legend><div class="segments">${Object.entries(MODES).map(([k, x]) => html`<button type="button" data-a="tj-mode" data-v="${k}" aria-pressed="${t.mode === k}">${icone(k)}${x.nom}</button>`)}</div></fieldset>
     <div><label for="tj-max">Temps maximum</label><select id="tj-max" data-c="tj-max">${m.durees.map((x) => html`<option value="${x}" ${x === max ? html`selected` : ''}>${duree(x)}</option>`)}</select></div>
     <div><label for="tj-quoi">Vers quels lieux ?</label><select id="tj-quoi" data-c="tj-quoi">${Object.entries(FILIERES).map(([k, n]) => option(k, `Lieux de stage ${n}`))}${option('carnet', 'Nos structures (carnet)')}<optgroup label="Un seul type">${Object.entries(TYPES).filter(([k]) => k !== 'autre').map(([k, v]) => option(k, v.nom))}</optgroup></select></div>
     <div><label for="tj-q">Nom ou commune du lieu</label><input id="tj-q" type="search" data-i="tj-q" value="${t.q}"></div>
   </form>
   ${t.de ? html`<p class="bandeau">Départ : <b>${t.de.nom}</b>${t.de.eleve ? ' (centre de la commune)' : ''}</p>` : html`<p class="vide">Saisissez une adresse pour voir les lieux de stage les plus rapides à rejoindre. Elle sert au calcul et n'est pas enregistrée.</p>`}
   ${t.trajet && html`<div class="bandeau"><b>De ${t.trajet.de.nom} à ${t.trajet.s.nom}</b>${blocTrajet(t.trajet.r, t.trajet.de, t.trajet.s)}</div>`}
-  ${t.de ? html`<div id="place-carte"></div>
-    <p class="cle-carte">${COULEURS.map((c, i) => html`<i style="background:${c}"></i>${i < 2 ? `${duree(Math.round((max * (i + 1)) / 3))} au plus` : `jusqu'à ${duree(max)}`} `)}${t.lieux?.length > SUR_CARTE && html`<span class="doux">La carte montre les ${SUR_CARTE} lieux les plus rapides.</span>`}</p>
+  ${t.de ? html`<div class="cote-a-cote"><div class="zone-carte" style="grid-area:1/2"><div id="place-carte"></div>
+    <p class="cle-carte">${COULEURS.map((c, i) => html`<i style="background:${c}"></i>${i < 2 ? `${duree(Math.round((max * (i + 1)) / 3))} au plus` : `jusqu'à ${duree(max)}`} `)}${t.lieux?.length > SUR_CARTE && html`<span class="doux">La carte montre les ${SUR_CARTE} lieux les plus rapides.</span>`}</p></div><div class="resultats">
     <div class="tete"><h2 aria-live="polite">${t.attente ? 'Calcul…' : html`${t.mode !== 'tc' && t.total > t.limite ? 'Environ ' : ''}${pl(t.mode !== 'tc' && t.total <= t.limite ? l.length : t.total, 'lieu', 'lieux')} à ${duree(max)} au plus ${m.court}`}</h2>${t.mode === 'tc' && l.length > 0 && html`<div class="boutons"><button data-a="tj-export">Exporter (tableur)</button></div>`}</div>
     ${t.avis.map((a) => html`<p class="bandeau">${a}</p>`)}
     <p class="doux">${{ tc: t.jour && `Durée médiane pour un départ entre 7 h et 8 h 30, attente et marche comprises. Horaires du ${t.jour.split('-').reverse().join('/')}, Île-de-France Mobilités, sans retards ni travaux.`, voiture: "Itinéraire IGN sans les embouteillages : comptez nettement plus aux heures de pointe.", velo: "Estimation à 15 km/h sur l'itinéraire piéton de l'IGN, qui ne connaît pas les pistes cyclables." }[t.mode] || ''}${enCours ? ' Calcul précis en cours…' : ''}</p>
@@ -93,7 +93,7 @@ export function trajets() {
       <div><b>${x.s ? html`<button class="lien" data-a="fiche" data-type="structure" data-id="${x.s.id}">${x.s.nom}</button>` : x.nom}</b><span>${TYPES[x.type].nom}</span><span>${[x.adresse, `${x.cp || ''} ${x.ville || ''}`.trim()].filter(Boolean).join(', ')}</span>${t.mode === 'tc' && x.lignes && html`<small class="doux">${x.lignes}</small>`}</div>
       <div class="cote">${blocTel(x)}<button class="lien" data-a="tj-comparer" data-cle="${x.cle}">Comparer les modes</button></div></li>`)}</ul>
     ${t.lieux?.length > t.limite ? html`<button data-a="tj-plus">Afficher la suite</button>` : ''}
-    ${!t.attente && t.lieux && !l.length && !t.horsZone && !enCours ? html`<p class="vide">Aucun lieu avec ces critères. Augmentez le temps maximum ou changez de type de lieu.</p>` : ''}` : ''}`;
+    ${!t.attente && t.lieux && !l.length && !t.horsZone && !enCours ? html`<p class="vide">Aucun lieu avec ces critères. Augmentez le temps maximum ou changez de type de lieu.</p>` : ''}</div></div>` : ''}`;
 }
 
 export function apresTrajets(rendre) {

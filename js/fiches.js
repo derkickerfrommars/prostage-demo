@@ -1,7 +1,8 @@
 // Panneaux latéraux (structure, élève, stage) et fenêtres de saisie associées.
-import { html, poster, api, ErreurApi, avis, essayer, formulaire, confirmer, copier, remplacer, court, num, quand, pl, km, duree } from './lib.js';
+import { html, de, poster, api, ErreurApi, avis, essayer, formulaire, confirmer, copier, remplacer, court, num, quand, pl, km, duree } from './lib.js';
 import { E, I, ui, charger, nomU, courtU, nomE, nomClasse, actifs, periode, elevesDe, stage, adresse, jalon, etatStage, ETATS, jAbsence, presence, bilanEleve, reservee, derniere, places, kmLycee, numero, variables, texteModele } from './etat.js';
 import { ORIGINES, TYPES, PUBLICS, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, FILIERES, CRITERES, NOTES, aujourdhui, plusJours, distance, phase } from './regles.js';
+import { avatar } from './icones.js';
 
 const opt = (o) => Object.entries(o);
 const optTypes = opt(TYPES).map(([k, t]) => [k, t.nom]);
@@ -65,7 +66,7 @@ function discussion(type, l) {
     <form class="ligne" data-f="commenter" data-entite="${entite}" data-id="${l.id}"><input id="message" name="texte" data-garde placeholder="Écrire à l'équipe" aria-label="Message" required maxlength="4000"><button>Envoyer</button></form></section>
     <details id="histo"><summary>Historique : qui a fait quoi, quand</summary>${ouverte.historique ? html`<ul class="fil">${ouverte.historique.map(ligneJournal)}</ul>` : 'Chargement…'}</details>`;
 }
-export const ligneJournal = (j) => html`<li><b>${j.auteur || ''}</b> ${j.texte} <small>${quand(j.le)}</small>${j.detail && html`<small class="detail">${detail(JSON.parse(j.detail))}</small>`}</li>`;
+export const ligneJournal = (j) => html`<li>${avatar(I.users.get(j.user_id))}<span><b>${j.auteur || ''}</b> ${j.texte} <small>${quand(j.le)}</small>${j.detail && html`<small class="detail">${detail(JSON.parse(j.detail))}</small>`}</span></li>`;
 const LIB = { referent_id: 'référent', structure_id: 'structure', pp_id: 'professeur principal', tuteur_nom: 'tuteur', tuteur_tel: 'tél. tuteur', tuteur_email: 'e-mail tuteur', contact_nom: 'contact', tel: 'téléphone', classe_id: 'classe', pour_id: 'pour' };
 const valeur = (c, v) => (v == null || v === '' || v?.length === 0 ? 'vide' : ['referent_id', 'pp_id', 'pour_id'].includes(c) ? nomU(v) : c === 'structure_id' ? I.structures.get(v)?.nom : c === 'classe_id' ? I.classes.get(v)?.nom : Array.isArray(v) ? v.join(', ') : c === 'statut' ? STATUTS[v] : v);
 const detail = (d) => Object.entries(d).map(([c, [a, b]]) => `${LIB[c] || c} : ${valeur(c, a)} → ${valeur(c, b)}`).join(' ; ');
@@ -85,7 +86,7 @@ function ficheStructure(s) {
       <dt>Contact</dt><dd>${[s.contact_nom, s.contact_fonction].filter(Boolean).join(', ') || '-'}</dd><dt>Publics</dt><dd>${s.publics.map((p) => PUBLICS[p]).join(', ') || '-'}</dd>${s.notes && html`<dt>Notes</dt><dd class="multi">${s.notes}</dd>`}</dl>
     <section><h3>Places de stage</h3>${bers.length ? html`<ul class="lignes">${bers.map(({ b, p }) => { const n = I.affBerceau.get(b.id)?.length || 0; return html`<li><span><b>${p.nom}</b> : ${pl(b.places, 'place')}, ${n === 0 ? 'aucune occupée' : `${n} occupée${n > 1 ? 's' : ''}`}${b.service && ` (${b.service})`} ${b.filieres.map(puce)}</span><span><button data-a="editer-places" data-id="${b.id}">Modifier</button></span></li>`; })}</ul>` : html`<p class="doux">Aucune place enregistrée.</p>`}
       <button data-a="ajouter-places" data-id="${s.id}">Ajouter des places</button></section>
-    <section><h3>Contacts (${dem.length})</h3>${dem.length ? html`<ul class="fil">${dem.map((x) => html`<li><b>${courtU(x.user_id)}</b> ${CANAUX[x.canal].toLowerCase()} : <b class="rep ${x.resultat}">${RESULTATS[x.resultat]}</b> <small>${quand(x.le)}</small>${x.note && html`<br>${x.note}`}${x.relance_le && html`<br><small>Relance prévue le ${court(x.relance_le)}</small>`}</li>`)}</ul>` : html`<p class="doux">Personne n'a encore contacté cette structure.</p>`}</section>
+    <section><h3>Contacts (${dem.length})</h3>${dem.length ? html`<ul class="fil simple">${dem.map((x) => html`<li><b>${courtU(x.user_id)}</b> ${CANAUX[x.canal].toLowerCase()} : <b class="rep ${x.resultat}">${RESULTATS[x.resultat]}</b> <small>${quand(x.le)}</small>${x.note && html`<br>${x.note}`}${x.relance_le && html`<br><small>Relance prévue le ${court(x.relance_le)}</small>`}</li>`)}</ul>` : html`<p class="doux">Personne n'a encore contacté cette structure.</p>`}</section>
     ${stages.length > 0 && html`<section><h3>Élèves accueillis</h3><ul class="lignes">${stages.map(({ a, e, p }) => html`<li><button class="lien" data-a="fiche" data-type="affectation" data-id="${a.id}">${nomE(e)}</button><span class="doux">${nomClasse(e)}, ${p.nom}</span>${etiquette(etatStage(a))}</li>`)}</ul></section>`}`;
 }
 
@@ -223,7 +224,7 @@ function ficheEleve(e) {
     <dl class="infos"><dt>Téléphone</dt><dd>${telLien(e.tel) || '-'}</dd><dt>E-mail</dt><dd>${e.email || '-'}</dd><dt>Né(e) le</dt><dd>${num(e.naissance) || '-'}</dd><dt>Vœux</dt><dd>${e.voeux.map((v) => PUBLICS[v]).join(', ') || '-'}</dd>${e.notes && html`<dt>Notes</dt><dd class="multi">${e.notes}</dd>`}</dl>
     <section><h3>Parcours de stages</h3>${barres(b)}<small class="doux">Stages prévus compris.</small>
       <ul class="lignes">${ps.map((p) => { const a = stage(e.id, p.id); return html`<li><span><b>${p.nom}</b><br>${a ? html`<button class="lien" data-a="fiche" data-type="affectation" data-id="${a.id}">${I.structures.get(a.structure_id)?.nom}</button>` : phase(p) === 'apres' ? 'Aucun stage enregistré' : html`<button data-a="affecter-eleve" data-id="${e.id}" data-periode="${p.id}">Affecter</button>`}</span>${etiquette(etatStage(a))}</li>`; })}</ul></section>
-    ${dem.length > 0 && html`<section><h3>Ses propres démarches</h3><ul class="fil">${dem.map((d) => html`<li><b>${d.structure_libre}</b> : ${RESULTATS[d.resultat]} <small>${quand(d.le)}</small>${d.note && html`<br>${d.note}`}</li>`)}</ul></section>`}`;
+    ${dem.length > 0 && html`<section><h3>Ses propres démarches</h3><ul class="fil simple">${dem.map((d) => html`<li><b>${d.structure_libre}</b> : ${RESULTATS[d.resultat]} <small>${quand(d.le)}</small>${d.note && html`<br>${d.note}`}</li>`)}</ul></section>`}`;
 }
 export function editerEleve(e, classeId) {
   const v = e || { classe_id: classeId, voeux: [] };
@@ -286,7 +287,7 @@ function ficheStage(a) {
 export function editerStage(a) {
   const e = I.eleves.get(a.eleve_id), s = I.structures.get(a.structure_id);
   const d = formulaire({
-    titre: `Stage de ${nomE(e)}`, large: true,
+    titre: `Stage ${de(nomE(e))}`, large: true,
     champs: [
       { n: 'referent_id', l: 'Enseignant référent', t: 'liste', nombre: true, vide: 'À désigner', o: optProfs(), v: a.referent_id }, { n: 'public', l: 'Public suivi', t: 'liste', vide: 'À préciser', o: opt(PUBLICS), v: a.public, a: 'Compte dans les semaines obligatoires' },
       { n: 'service', l: 'Service', v: a.service }, { n: 'horaires', l: 'Horaires', v: a.horaires, p: 'Lun-ven 8 h-12 h, 13 h-16 h' }, { n: 'tuteur_nom', l: 'Tuteur ou tutrice', v: a.tuteur_nom }, { n: 'tuteur_fonction', l: 'Fonction', v: a.tuteur_fonction },
@@ -294,12 +295,12 @@ export function editerStage(a) {
     ],
     async valider(o, force) { await poster(`affectations/${a.id}`, { ...o, rev: a.rev, force }); await charger(); },
   });
-  boutonSupprimer(d, 'affectations', a.id, `Stage de ${nomE(e)} à ${s.nom}`);
+  boutonSupprimer(d, 'affectations', a.id, `Stage ${de(nomE(e))} à ${s.nom}`);
 }
 export function editerSuivi(a, x) {
   const J = aujourdhui();
   const d = formulaire({
-    titre: x ? 'Compléter le suivi' : `Suivi de ${nomE(I.eleves.get(a.eleve_id))}`,
+    titre: x ? 'Compléter le suivi' : `Suivi ${de(nomE(I.eleves.get(a.eleve_id)))}`,
     champs: [{ n: 'type', l: 'Type', t: 'boutons', o: opt(TYPES_SUIVI), v: x?.type || 'appel', requis: true }, { n: 'fait_le', l: 'Fait le', t: 'date', v: x ? x.fait_le || J : J, a: 'Videz pour seulement le prévoir' }, { n: 'prevu_le', l: 'Prévu le', t: 'date', v: x?.prevu_le }, { n: 'user_id', l: 'Par', t: 'liste', nombre: true, o: optProfs(), v: x?.user_id || E.moi.id }, { n: 'note', l: 'Compte rendu', t: 'zone', v: x?.note }],
     async valider(o, force) {
       if (!o.fait_le && !o.prevu_le) { avis('Indiquez une date', { erreur: true }); return false; }
@@ -311,7 +312,7 @@ export function editerSuivi(a, x) {
 export function editerAbsence(a, x) {
   const p = I.periodes.get(a.periode_id), J = aujourdhui();
   const d = formulaire({
-    titre: `Absence de ${nomE(I.eleves.get(a.eleve_id))}`, intro: html`<p class="doux">Ne notez pas le motif médical.</p>`,
+    titre: `Absence ${de(nomE(I.eleves.get(a.eleve_id)))}`, intro: html`<p class="doux">Ne notez pas le motif médical.</p>`,
     champs: [{ n: 'debut', l: 'Premier jour', t: 'date', requis: true, min: p.debut, max: p.fin, v: x?.debut || (J >= p.debut && J <= p.fin ? J : p.debut) }, { n: 'jours', l: 'Nombre de jours', t: 'number', min: 0.5, v: x?.jours || 1, requis: true }, { n: 'justifiee', l: 'Justifiée', t: 'case', v: x?.justifiee }],
     async valider(o, force) { await poster(x ? `absences/${x.id}` : 'absences', { ...o, affectation_id: a.id, rev: x?.rev, force }); await charger(); },
     apres: (f) => { f.jours.step = 0.5; },

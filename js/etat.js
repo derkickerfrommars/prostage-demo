@@ -1,5 +1,5 @@
 // Données du lycée et tout ce qu'on en déduit (avancement, alertes, textes).
-import { api } from './lib.js';
+import { api, de } from './lib.js';
 import { ETAPES_AVANT, ETAPES, FILIERES, aujourdhui, plusJours, ecartJours, semaines, phase, parcours, joursOuvres, distance, remplir } from './regles.js';
 
 export let E = null;
@@ -41,6 +41,8 @@ export const actifs = () => E.users.filter((u) => u.actif);
 export const periode = () => I.periodes.get(ui.periode);
 export const elevesDe = (p) => (p ? E.eleves.filter((e) => !e.archive && p.classes.includes(e.classe_id)).sort(triNom) : []);
 export const triNom = (a, b) => a.nom.localeCompare(b.nom, 'fr') || a.prenom.localeCompare(b.prenom, 'fr');
+// De la seconde à la terminale.
+export const triClasse = (a, b) => '21T'.indexOf(a.niveau) - '21T'.indexOf(b.niveau) || b.filiere.localeCompare(a.filiere) || a.nom.localeCompare(b.nom, 'fr', { numeric: true });
 export const stage = (eleveId, periodeId) => I.affEleve.get(eleveId)?.find((a) => a.periode_id === periodeId);
 export const adresse = (s) => [s.adresse, [s.cp, s.ville].filter(Boolean).join(' ')].filter(Boolean).join(', ');
 
@@ -102,9 +104,9 @@ export function alertes(filtreUser) {
         if (!a.arrive_le && !contacts(a).length && ecartJours(p.debut, J) >= 2) ajouter(3, 'suivi', `Appel de début de stage à faire pour ${nom}`, `${s.nom}${s.tel ? `, ${s.tel}` : ''}`, lien, qui);
         if (!contacts(a, 'visite').length && !prevus(a).some((x) => x.type === 'visite') && ecartJours(p.debut, J) >= 5) ajouter(6, 'suivi', `Visite à programmer pour ${nom}`, `${s.nom}, ${s.ville || ''}`, lien, qui);
       } else if (f === 'avant' && avant <= 21) {
-        if (!signee(a)) ajouter(avant <= 7 ? 2 : 5, avant <= 7 ? 'urgent' : 'convention', `Convention de ${nom} à terminer`, `Départ ${avant === 0 ? "aujourd'hui" : `dans ${avant} j`}. Manque : ${ETAPES_AVANT.filter((x) => !jalon(a, x)).map((x) => ETAPES[x].toLowerCase()).join(', ')}`, lien, qui);
+        if (!signee(a)) ajouter(avant <= 7 ? 2 : 5, avant <= 7 ? 'urgent' : 'convention', `Convention ${de(nom)} à terminer`, `Départ ${avant === 0 ? "aujourd'hui" : `dans ${avant} j`}. Manque : ${ETAPES_AVANT.filter((x) => !jalon(a, x)).map((x) => ETAPES[x].toLowerCase()).join(', ')}`, lien, qui);
         if (!a.referent_id) ajouter(5, 'suivi', `${nom} n'a pas d'enseignant référent`, `${p.nom}, ${s.nom}`, lien, null);
-      } else if (f === 'apres' && !jalon(a, 'attestation') && jalon(a, 'accord')) ajouter(4, 'convention', `Attestation de ${nom} à récupérer`, s.nom, lien, qui);
+      } else if (f === 'apres' && !jalon(a, 'attestation') && jalon(a, 'accord')) ajouter(4, 'convention', `Attestation ${de(nom)} à récupérer`, s.nom, lien, qui);
       for (const v of prevus(a)) if (v.prevu_le <= J) ajouter(2, 'suivi', `${v.type === 'visite' ? 'Visite' : 'Contact'} prévu ${v.prevu_le === J ? "aujourd'hui" : 'et non noté'} : ${nom}`, s.nom, lien, v.user_id || qui);
     }
   }

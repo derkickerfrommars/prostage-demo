@@ -1,5 +1,5 @@
-import { html, api, poster, essayer, avis, formulaire, confirmer, copier, remplacer, lireCsv, sansAccent, pl } from './lib.js';
-import { E, I, ui, charger, ecrireLocal, periode, nomE, nomU, actifs, variables, lienPortail, lienSite } from './etat.js';
+import { html, de, api, poster, essayer, avis, formulaire, confirmer, copier, remplacer, lireCsv, sansAccent, pl } from './lib.js';
+import { E, I, ui, charger, ecrireLocal, periode, elevesDe, stage, relanceDue, nomE, nomU, actifs, variables, lienPortail, lienSite } from './etat.js';
 import * as F from './fiches.js';
 import { FILIERES, NIVEAUX, PUBLICS, TYPES, VARIABLES, MODELES_DEFAUT } from './regles.js';
 import { accueil } from './vues/accueil.js';
@@ -11,9 +11,11 @@ import { suivre, stagesFiltres } from './vues/suivre.js';
 import { eleves } from './vues/eleves.js';
 import { equipe } from './vues/equipe.js';
 import { reglages } from './vues/reglages.js';
+import { icone, avatar } from './icones.js';
 import { imprimer, exporterStages, exporterVisites } from './documents.js';
 
 const VUES = { accueil: ['Accueil', accueil], trouver: ['Trouver', trouver], trajets: ['Trajets', trajets], structures: ['Structures', structures], affecter: ['Affecter', affecterVue], suivre: ['Suivre', suivre], eleves: ['Élèves', eleves], equipe: ['Équipe', equipe], reglages: ['Réglages', reglages] };
+const PRINCIPALES = ['accueil', 'trouver', 'affecter', 'suivre'], SUITES = ['affecter', 'equipe'];
 const AVEC_PERIODE = ['accueil', 'trouver', 'structures', 'affecter', 'suivre', 'eleves', 'equipe'];
 const app = document.querySelector('#app');
 const vue = () => (Object.hasOwn(VUES, location.hash.slice(1)) ? location.hash.slice(1) : 'accueil');
@@ -23,9 +25,13 @@ function rendre() {
   if (!E) return;
   const v = vue();
   if (!document.querySelector('#page')) {
-    app.innerHTML = String(html`<a class="saut" href="#page">Aller au contenu</a><header class="haut"><a class="marque" href="#accueil"><img src="icone.svg" alt="" width="30" height="30"> Prostage</a><nav aria-label="Rubriques"></nav><div id="choix-periode"></div></header><p id="coupure" hidden>Connexion perdue. Les changements des collègues n'arrivent plus, nouvelle tentative en cours…</p><main id="page" tabindex="-1"></main>`);
+    app.innerHTML = String(html`<a class="saut" href="#page">Aller au contenu</a><header class="haut"><a class="marque" href="#accueil"><img src="icone.svg" alt="" width="34" height="34"> Prostage</a><div id="choix-periode"></div><nav aria-label="Rubriques"></nav><a class="moi" href="#reglages" title="Mon compte">${avatar(E.moi)}<span>${E.moi.prenom} ${E.moi.nom}<small>${E.lycee.nom}</small></span></a><div id="menu" popover></div></header><p id="coupure" hidden>Connexion perdue. Les changements des collègues n'arrivent plus, nouvelle tentative en cours…</p><main id="page" tabindex="-1"></main>`);
   }
-  document.querySelector('.haut nav').innerHTML = String(html`${Object.entries(VUES).map(([k, [n]]) => html`<a href="#${k}" ${k === v ? html`aria-current="page"` : ''}>${n}</a>`)}`);
+  const p = periode(), compte = { affecter: elevesDe(p).filter((e) => !stage(e.id, p.id)).length, structures: E.structures.filter(relanceDue).length };
+  const TITRES = { affecter: 'élèves sans stage', structures: 'structures à relancer' };
+  const lien = ([k, [n]]) => html`<a href="#${k}" class="${PRINCIPALES.includes(k) ? '' : 'second'} ${SUITES.includes(k) ? 'suite' : ''}" ${k === v ? html`aria-current="page"` : ''}>${icone(k)}${n}${compte[k] > 0 && html`<span class="compte-nav" title="${compte[k]} ${TITRES[k]}">${compte[k]}</span>`}</a>`;
+  document.querySelector('.haut nav').innerHTML = String(html`${Object.entries(VUES).map(lien)}<button popovertarget="menu">${icone('menu')}Menu</button>`);
+  document.querySelector('#menu').innerHTML = String(html`${Object.entries(VUES).map(lien)}`);
   remplacer(document.querySelector('#choix-periode'), AVEC_PERIODE.includes(v) && E.periodes.length ? html`<label for="periode">Période</label><select id="periode" data-c="periode">${E.periodes.map((p) => html`<option value="${p.id}" ${p.id === ui.periode ? html`selected` : ''}>${p.nom}</option>`)}</select>` : '');
   const page = document.querySelector('#page');
   page.className = `vue-${v}`;
@@ -34,7 +40,7 @@ function rendre() {
   if (v === 'trouver') apresTrouver(() => { if (vue() === 'trouver') rendre(); });
   if (v === 'trajets') apresTrajets(() => { if (vue() === 'trajets') rendre(); });
   if (v === 'affecter') apresAffecter(() => { if (vue() === 'affecter') rendre(); });
-  if (v !== precedente) { if (precedente) { scrollTo(0, 0); page.focus({ preventScroll: true }); } precedente = v; document.querySelector('.haut [aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); }
+  if (v !== precedente) { if (precedente) { scrollTo(0, 0); page.focus({ preventScroll: true }); } precedente = v; document.querySelector('#menu').hidePopover(); }
   F.rafraichir();
 }
 const recharger = async () => { await charger(); rendre(); };
@@ -79,7 +85,7 @@ const ACTIONS = {
   'affecter-eleve': (b) => F.affecter(el(b), I.periodes.get(Number(b.dataset.periode))),
   'choisir-eleve': (b) => { const id = Number(b.dataset.id); sel.eleve = sel.eleve === id ? null : id; rendre(); if (sel.eleve && innerWidth < 800) document.querySelector('.tableau').scrollIntoView(); },
   placer: async (b) => { if (!sel.eleve) { avis("Choisissez d'abord un élève dans la liste « Sans stage »"); return; } if (b.ariaDisabled === 'true') return; await placer(sel.eleve, Number(b.dataset.id)); rendre(); },
-  retirer: async (b) => { const a = af(b); await F.supprimer('affectations', a.id, `Stage de ${nomE(I.eleves.get(a.eleve_id))}`); rendre(); },
+  retirer: async (b) => { const a = af(b); await F.supprimer('affectations', a.id, `Stage ${de(nomE(I.eleves.get(a.eleve_id)))}`); rendre(); },
   proposer, referents,
   jalon: (b) => faire(() => poster('jalons', { affectation_id: Number(b.dataset.id), etape: b.dataset.etape, fait: b.ariaPressed !== 'true' })),
   suivi: (b) => F.editerSuivi(af(b)), 'editer-suivi': (b) => { const x = E.suivis.find((y) => y.id === Number(b.dataset.id)); F.editerSuivi(I.affectations.get(x.affectation_id), x); },
@@ -226,7 +232,8 @@ const PORTES = {
 const IDENTITE = [{ n: 'prenom', l: 'Prénom', requis: true, auto: 'given-name' }, { n: 'nom', l: 'Nom', requis: true, auto: 'family-name' }, { n: 'email', l: 'E-mail', t: 'email', requis: true, auto: 'username', large: true }, { n: 'mdp', l: 'Mot de passe (10 caractères minimum)', t: 'password', requis: true, auto: 'new-password', large: true }];
 function porte(nom, code, lycee) {
   const p = PORTES[nom], champs = ['installer', 'rejoindre'].includes(nom) ? [...p.champs, ...IDENTITE] : p.champs;
-  app.innerHTML = String(html`<main class="porte"><div><p class="marque"><img src="icone.svg" alt="" width="44" height="44"> Prostage</p><p class="accroche">Trouver les stages, placer les élèves, suivre ensemble.</p>${lycee && html`<p>${lycee}</p>`}</div><div id="formulaire-porte"></div></main>`);
+  app.innerHTML = String(html`<main class="porte"><div><p class="marque"><img src="icone.svg" alt="" width="44" height="44"> Prostage</p><div><p class="accroche">Un stage pour chaque élève.</p>${lycee && html`<p class="gros">${lycee}</p>`}</div>
+    <svg class="ligne-metro" viewBox="0 0 640 190" aria-hidden="true"><path d="M-20 150H120L210 60H400L470 130H680" fill="none" stroke="#1c1326" stroke-width="15" stroke-linejoin="round"/><g fill="#fff" stroke="#1c1326" stroke-width="7"><circle cx="90" cy="150" r="15"/><circle cx="305" cy="60" r="15"/><circle cx="530" cy="130" r="15"/></g><g fill="#1c1326" font-size="25" font-weight="700" text-anchor="middle"><text x="90" y="112">Trouver</text><text x="305" y="23">Placer</text><text x="530" y="177">Suivre</text></g></svg></div><div id="formulaire-porte"></div></main>`);
   const d = formulaire({
     titre: p.titre, ok: p.ok, champs: nom === 'installer' && !code ? [{ n: 'code', l: "Code d'installation", requis: true, large: true, a: 'Affiché dans la fenêtre où le site a été démarré' }, ...champs] : champs,
     async valider(o) { await poster(p.chemin, { ...(nom === 'mdp' ? { jeton: code } : code ? { code } : {}), ...o }); history.replaceState(null, '', location.pathname); await demarrer(); },

@@ -24,7 +24,7 @@ export function poser(emplacement, { marques, depart, iso, cle }) {
   points.clearLayers();
   zone.clearLayers();
   trace.clearLayers();
-  if (iso) L.geoJSON(iso, { style: { color: '#0c5a5e', weight: 2, fillOpacity: 0.1 }, interactive: false }).addTo(zone);
+  if (iso) L.geoJSON(iso, { style: { color: '#7a3fe0', weight: 2, fillOpacity: 0.1 }, interactive: false }).addTo(zone);
   for (const m of marques) {
     L.circleMarker([m.lat, m.lon], { radius: m.rayon || 7, color: '#fff', weight: 1.5, fillColor: m.couleur, fillOpacity: 0.95 })
       .bindPopup(String(html`<b>${m.titre}</b><br>${m.sous}<br><button data-a="${m.action}" data-id="${m.id}">${m.bouton || 'Ouvrir'}</button>`))
@@ -41,7 +41,7 @@ export function poser(emplacement, { marques, depart, iso, cle }) {
 export function tracer(coords) {
   trace?.clearLayers();
   if (!coords?.length) return;
-  const ligne = L.polyline(coords.map(([x, y]) => [y, x]), { color: '#e0452b', weight: 5, opacity: 0.85, interactive: false }).addTo(trace);
+  const ligne = L.polyline(coords.map(([x, y]) => [y, x]), { color: '#1c1326', weight: 5, opacity: 0.85, interactive: false }).addTo(trace);
   carte.fitBounds(ligne.getBounds(), { padding: [30, 30] });
 }
 
