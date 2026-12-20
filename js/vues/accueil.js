@@ -1,7 +1,7 @@
 import { html, pl, quand, court } from '../lib.js';
 import { E, I, ui, periode, elevesDe, stage, etatStage, ETATS, nomE, alertes, reservee, derniere, courtU } from '../etat.js';
 import { aujourdhui, ecartJours, phase, semaines } from '../regles.js';
-import { ligneJournal, puce, telLien } from '../fiches.js';
+import { ligneJournal, puce, telLien, saisirLien } from '../fiches.js';
 
 export function accueil() {
   if (!E.classes.length || !E.periodes.length || !E.eleves.length) return demarrage();
@@ -16,7 +16,7 @@ export function accueil() {
   <div class="colonnes"><section><div class="tete"><h2>À faire</h2><div class="segments"><button data-a="accueil-tous" data-v="" aria-pressed="${!ui.filtres.accueilTous}">Pour moi</button><button data-a="accueil-tous" data-v="1" aria-pressed="${Boolean(ui.filtres.accueilTous)}">Toute l'équipe</button></div></div>
       ${l.length ? html`<ul class="taches">${l.slice(0, 40).map((x) => html`<li class="${x.type}"><button data-a="ouvrir-lien" data-lien="${x.lien}"><b>${x.texte}</b><span>${x.detail}</span></button><small>${x.qui ? courtU(x.qui) : 'À prendre'}</small></li>`)}</ul>${l.length > 40 && html`<p class="doux">Et ${l.length - 40} autres.</p>`}` : html`<p class="vide">Rien d'urgent. Les relances, conventions et visites à faire s'afficheront ici.</p>`}
       <button data-a="tache">Ajouter une tâche</button></section>
-    <section>${appels.length > 0 && html`<h2>Mes structures à contacter (${appels.length})</h2><ul class="lignes">${appels.slice(0, 12).map((s) => html`<li><span><button class="lien" data-a="fiche" data-type="structure" data-id="${s.id}">${s.nom}</button><br>${telLien(s.tel)}${derniere(s)?.relance_le && html` <small>relance le ${court(derniere(s).relance_le)}</small>`}</span><button data-a="demarche" data-id="${s.id}">Noter</button></li>`)}</ul>`}
+    <section>${appels.length > 0 && html`<h2>Mes structures à contacter (${appels.length})</h2><ul class="lignes">${appels.slice(0, 12).map((s) => html`<li><span><button class="lien" data-a="fiche" data-type="structure" data-id="${s.id}">${s.nom}</button><br>${telLien(s.tel) || saisirLien({ ...s, s })}${derniere(s)?.relance_le && html` <small>relance le ${court(derniere(s).relance_le)}</small>`}</span><button data-a="demarche" data-id="${s.id}">Noter</button></li>`)}</ul>`}
       <h2>L'équipe en direct</h2><ul class="fil">${E.journal.slice(0, 14).map(ligneJournal)}</ul><a href="#equipe">Tout l'historique</a></section></div>`;
 }
 

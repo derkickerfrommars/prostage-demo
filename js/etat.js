@@ -16,6 +16,7 @@ export async function charger() {
     affEleve: par(e.affectations, 'eleve_id'), affPeriode: par(e.affectations, 'periode_id'), affStructure: par(e.affectations, 'structure_id'), affBerceau: par(e.affectations, 'berceau_id'),
     jalons: par(e.jalons, 'affectation_id'), suivis: par(e.suivis, 'affectation_id'), absences: par(e.absences, 'affectation_id'), bilans: new Map(e.bilans.map((b) => [b.affectation_id, b])),
     demStructure: par(e.demarches.filter((d) => d.structure_id), 'structure_id'), berStructure: par(e.berceaux, 'structure_id'), berPeriode: par(e.berceaux, 'periode_id'),
+    numeros: new Map(e.numeros.map((n) => [n.ref, n])),
     commentaires: Map.groupBy(e.commentaires, (c) => `${c.entite}|${c.entite_id}`),
   };
   E = e;
@@ -72,6 +73,12 @@ export function bilanEleve(e) {
 export const reservee = (s) => (s.pris_par && Date.now() - Date.parse(s.pris_le) < E.duree_prise * 864e5 ? s.pris_par : null);
 export const derniere = (s) => I.demStructure.get(s.id)?.at(-1);
 export const relanceDue = (s) => { const d = derniere(s); return Boolean(d?.relance_le && d.relance_le <= aujourdhui() && ['prospect', 'partenaire'].includes(s.statut)); };
+// Numéro à appeler pour un lieu de l'annuaire ou du carnet (`s`) : celui saisi par l'équipe passe avant celui de l'annuaire.
+export function numero(x) {
+  const n = I.numeros.get(x.ref);
+  if (x.s?.tel) return { tel: x.s.tel, saisi: n?.tel === x.s.tel ? n : null };
+  return n ? { tel: n.tel, saisi: n } : { tel: x.tel, origine: x.origine };
+}
 export const kmLycee = (s) => distance(E.lycee, s);
 export function places(s, periodeId) {
   const l = (I.berStructure.get(s.id) || []).filter((b) => b.periode_id === periodeId);

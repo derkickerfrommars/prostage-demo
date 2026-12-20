@@ -48,6 +48,7 @@ const ACTIONS = {
   fiche: (b) => F.ouvrir(b.dataset.type, b.dataset.id),
   'fiche-structure': (b) => F.ouvrir('structure', b.dataset.id),
   'fermer-fiche': F.fermer,
+  numero: (b) => F.saisirNumero(b.dataset, recharger),
   'ouvrir-lien': (b) => {
     const [type, id] = b.dataset.lien.split(':');
     if (type === 'tache') F.editerTache(I_tache(id)); else if (type === 'demarche') F.traiterDemarche(E.demarches.find((d) => d.id === Number(id))); else F.ouvrir(type, id);

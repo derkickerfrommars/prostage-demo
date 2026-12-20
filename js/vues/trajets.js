@@ -1,9 +1,9 @@
 // Onglet « Trajets » : depuis une adresse saisie, tous les lieux de stage atteignables, par mode de transport.
 import { html, poster, essayer, avis, km, duree, pl, csv, telecharger } from '../lib.js';
-import { E, I, nomE } from '../etat.js';
-import { TYPES, FILIERES, ORIGINES, TRAJET_MAX, distance, estimer, porteeMax } from '../regles.js';
+import { E, I, nomE, numero } from '../etat.js';
+import { TYPES, FILIERES, TRAJET_MAX, distance, estimer, porteeMax } from '../regles.js';
 import { poser, tracer } from '../carte.js';
-import { telLien, chercherTel, blocTrajet } from '../fiches.js';
+import { blocTel, origineTel, blocTrajet } from '../fiches.js';
 
 const MODES = {
   tc: { nom: 'Transports en commun', court: 'en transports', durees: [15, 30, 45, 60, TRAJET_MAX, 90], max: TRAJET_MAX },
@@ -14,6 +14,8 @@ const PAS = 20, SUR_CARTE = 600, COULEURS = ['#2f8f4e', '#e8a500', '#e0452b'];
 const t = { de: null, mode: 'tc', max: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, m.max])), quoi: 'ASSP', q: '', lieux: null, total: 0, jour: null, horsZone: false, avis: [], exacts: new Map(), limite: PAS, attente: false, calcul: false, trajet: null, n: 0 };
 
 const typesDe = () => (t.quoi === 'carnet' ? Object.keys(TYPES) : Object.hasOwn(FILIERES, t.quoi) ? Object.keys(TYPES).filter((k) => !['autre', 'ecole', 'mairie'].includes(k) && TYPES[k].filieres.includes(t.quoi)) : [t.quoi]);
+// Le carnet a pu changer depuis le calcul.
+const frais = (l) => l.map((x) => ({ ...x, s: x.ref ? I.refs.get(x.ref) : I.structures.get(x.s?.id) })).filter((x) => x.s || x.cle === x.ref);
 const point = (x) => ({ lat: x.lat, lon: x.lon });
 const cherche = (x) => { const m = t.q.toLocaleLowerCase('fr').split(/\s+/).filter(Boolean), n = `${x.nom} ${x.gestionnaire || ''} ${x.ville || ''}`.toLocaleLowerCase('fr'); return m.every((y) => n.includes(y)); };
 
@@ -61,7 +63,7 @@ async function preciser(rendre) {
 }
 function affiches() {
   const max = t.max[t.mode];
-  return (t.lieux || []).slice(0, t.limite).map((x) => { const e = t.exacts.get(x.cle); return { ...x, exact: t.mode === 'tc' || Boolean(e), duree: e?.minutes ?? x.minutes ?? x.estime, route: e?.km }; })
+  return frais((t.lieux || []).slice(0, t.limite)).map((x) => { const e = t.exacts.get(x.cle); return { ...x, exact: t.mode === 'tc' || Boolean(e), duree: e?.minutes ?? x.minutes ?? x.estime, route: e?.km }; })
     .filter((x) => x.duree <= max).sort((a, b) => a.duree - b.duree);
 }
 
@@ -89,7 +91,7 @@ export function trajets() {
     <ul class="lieux temps">${l.map((x) => html`<li class="${x.s ? 'connu' : ''}">
       <div class="minutes"><b>${x.exact ? '' : html`<small>environ</small> `}${duree(x.duree)}</b>${x.route ? html`<small>${km(x.route)}</small>` : ''}</div>
       <div><b>${x.s ? html`<button class="lien" data-a="fiche" data-type="structure" data-id="${x.s.id}">${x.s.nom}</button>` : x.nom}</b><span>${TYPES[x.type].nom}</span><span>${[x.adresse, `${x.cp || ''} ${x.ville || ''}`.trim()].filter(Boolean).join(', ')}</span>${t.mode === 'tc' && x.lignes && html`<small class="doux">${x.lignes}</small>`}</div>
-      <div class="cote">${telLien(x.s?.tel || x.tel) || chercherTel(x)}${!x.s?.tel && x.origine && html`<small class="doux">${ORIGINES[x.origine]}</small>`}<button class="lien" data-a="tj-comparer" data-cle="${x.cle}">Comparer les modes</button></div></li>`)}</ul>
+      <div class="cote">${blocTel(x)}<button class="lien" data-a="tj-comparer" data-cle="${x.cle}">Comparer les modes</button></div></li>`)}</ul>
     ${t.lieux?.length > t.limite ? html`<button data-a="tj-plus">Afficher la suite</button>` : ''}
     ${!t.attente && t.lieux && !l.length && !t.horsZone && !enCours ? html`<p class="vide">Aucun lieu avec ces critères. Augmentez le temps maximum ou changez de type de lieu.</p>` : ''}` : ''}`;
 }
@@ -98,9 +100,9 @@ export function apresTrajets(rendre) {
   const place = document.querySelector('#place-carte');
   if (place) {
     const max = t.max[t.mode], vus = new Map(affiches().map((x) => [x.cle, x]));
-    const marques = (t.lieux || []).slice(0, SUR_CARTE).map((x) => ({ ...x, duree: vus.get(x.cle)?.duree ?? x.minutes ?? x.estime })).filter((x) => x.duree <= max).map((x) => ({
+    const marques = frais((t.lieux || []).slice(0, SUR_CARTE)).map((x) => ({ ...x, duree: vus.get(x.cle)?.duree ?? x.minutes ?? x.estime })).filter((x) => x.duree <= max).map((x) => ({
       lat: x.lat, lon: x.lon, titre: x.nom, id: x.s ? x.s.id : x.ref, action: x.s ? 'fiche-structure' : 'tr-ajouter-un', bouton: x.s ? 'Ouvrir la fiche' : 'Ajouter au carnet',
-      sous: [`${vus.get(x.cle)?.exact || t.mode === 'tc' ? '' : 'environ '}${duree(x.duree)}`, TYPES[x.type].nom, x.ville, x.s?.tel || x.tel].filter(Boolean).join(' - '), couleur: COULEURS[Math.min(2, Math.floor((x.duree * 3 - 1) / max))], rayon: x.s ? 9 : 6,
+      sous: [`${vus.get(x.cle)?.exact || t.mode === 'tc' ? '' : 'environ '}${duree(x.duree)}`, TYPES[x.type].nom, x.ville, numero(x).tel].filter(Boolean).join(' - '), couleur: COULEURS[Math.min(2, Math.floor((x.duree * 3 - 1) / max))], rayon: x.s ? 9 : 6,
     }));
     poser(place, { marques, depart: t.de, cle: ['trajets', t.n, t.attente].join('|') });
     if (t.trajet) tracer(t.trajet.r[t.mode === 'velo' ? 'velo' : 'voiture'].trace);
@@ -121,7 +123,7 @@ export const actionsTrajets = (rendre) => ({
   },
   'tj-export': () => {
     telecharger('temps-de-trajet.csv', csv([[`Minutes ${MODES[t.mode].court}`, 'Lignes', 'Type', 'Nom', 'Gestionnaire', 'Adresse', 'Code postal', 'Commune', 'Téléphone', 'Origine du numéro', 'E-mail'],
-      ...t.lieux.map((x) => [x.minutes, x.lignes, TYPES[x.type].nom, x.nom, x.gestionnaire, x.adresse, x.cp, x.ville, x.s?.tel || x.tel, x.s?.tel ? '' : ORIGINES[x.origine], x.s?.email || x.email])]));
+      ...frais(t.lieux).map((x) => [x.minutes, x.lignes, TYPES[x.type].nom, x.nom, x.gestionnaire, x.adresse, x.cp, x.ville, numero(x).tel, origineTel(x), x.s?.email || x.email])]));
     avis(`${pl(t.lieux.length, 'lieu exporté', 'lieux exportés')}`);
   },
 });

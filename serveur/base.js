@@ -57,6 +57,8 @@ CREATE TABLE journal (
 CREATE INDEX journal_entite ON journal(entite, entite_id);
 CREATE INDEX commentaires_entite ON commentaires(entite, entite_id);
 `,
+  // Numéros saisis par l'équipe pour un lieu de l'annuaire, qu'il soit ou non dans le carnet.
+  'CREATE TABLE numeros (ref TEXT PRIMARY KEY, tel TEXT NOT NULL, user_id INTEGER, le TEXT NOT NULL)',
 ];
 
 

@@ -1,8 +1,8 @@
 import { html, poster, essayer, avis, km, pl, sansAccent, duree, csv, telecharger } from '../lib.js';
-import { E, I, ui, periode, charger, nomE, reservee, courtU, derniere, places, elevesDe, stage, etatStage } from '../etat.js';
-import { TYPES, FILIERES, STATUTS, RESULTATS, ORIGINES, TRAJET_MAX, distance } from '../regles.js';
+import { E, I, ui, periode, charger, nomE, reservee, courtU, derniere, places, elevesDe, stage, etatStage, numero } from '../etat.js';
+import { TYPES, FILIERES, STATUTS, RESULTATS, TRAJET_MAX, distance } from '../regles.js';
 import { poser, tracer, dansZone } from '../carte.js';
-import { telLien, chercherTel, blocTrajet } from '../fiches.js';
+import { blocTel, origineTel, blocTrajet } from '../fiches.js';
 
 const t = { source: 'annuaire', depart: 'lycee', adresse: null, rayon: 20, types: null, q: '', temps: String(TRAJET_MAX), profil: 'tc', proches: new Map(), demande: '', tc: null, couvert: null, res: null, iso: null, choix: new Set(), attente: false, trajet: null, n: 0, limite: 60 };
 const DEPART = () => (t.depart === 'adresse' ? t.adresse : t.depart === 'lycee' ? (E.lycee.lat ? { ...E.lycee } : null) : (() => { const e = I.eleves.get(Number(t.depart)); return e?.lat ? { lat: e.lat, lon: e.lon, nom: `${nomE(e)}, ${e.ville}` } : null; })());
@@ -95,7 +95,7 @@ export function trouver() {
     <ul class="lieux">${l.slice(0, t.limite).map((x) => html`<li class="${x.s ? 'connu' : ''}">
       ${t.source === 'annuaire' && (x.s ? html`<span class="coche-vide"></span>` : html`<input type="checkbox" data-c="tr-choix" value="${x.cle}" ${t.choix.has(x.cle) ? html`checked` : ''} aria-label="Choisir ${x.nom}">`)}
       <div><b>${x.s ? html`<button class="lien" data-a="fiche" data-type="structure" data-id="${x.s.id}">${x.s.nom}</button>` : x.nom}</b><span>${TYPES[x.type].nom}, ${x.ville}${x.gestionnaire && x.gestionnaire !== x.nom ? ` (${x.gestionnaire})` : ''}</span>${x.adresse && html`<span class="doux">${x.adresse}</span>`}${x.s && html`<span class="doux">${situation(x.s, p)}</span>`}${lesPlusProches(x)}</div>
-      <div class="cote">${telLien(x.s?.tel || x.tel) || chercherTel(x)}${!x.s?.tel && x.origine && html`<small class="doux">${ORIGINES[x.origine]}</small>`}${x.tc && html`<span><b>${duree(x.tc)}</b> ${x.lignes === 'À pied' ? 'à pied' : 'en transports'}</span>${x.lignes && x.lignes !== 'À pied' && html`<small class="doux">${x.lignes}</small>`}`}<button class="lien" data-a="tr-trajet" data-cle="${x.cle}">${km(x.km) || 'Trajet'}, voir le trajet</button></div></li>`)}</ul>
+      <div class="cote">${blocTel(x)}${x.tc && html`<span><b>${duree(x.tc)}</b> ${x.lignes === 'À pied' ? 'à pied' : 'en transports'}</span>${x.lignes && x.lignes !== 'À pied' && html`<small class="doux">${x.lignes}</small>`}`}<button class="lien" data-a="tr-trajet" data-cle="${x.cle}">${km(x.km) || 'Trajet'}, voir le trajet</button></div></li>`)}</ul>
     ${l.length > t.limite && html`<button data-a="tr-plus">Afficher la suite</button>`}
     ${!t.attente && d && !l.length ? html`<p class="vide">${types().size || t.source === 'stages' ? 'Aucune structure avec ces critères. Élargissez le rayon ou retirez le temps de trajet.' : 'Cochez au moins un type de structure.'}</p>` : ''}
   </div></div>`;
@@ -111,7 +111,7 @@ export function apresTrouver(rendre) {
   const d = DEPART(), p = periode();
   const l = liste().slice(0, 600).map((x) => ({
     lat: x.lat, lon: x.lon, titre: x.nom, id: x.s ? x.s.id : x.ref, action: x.s ? 'fiche-structure' : 'tr-ajouter-un', bouton: x.s ? 'Ouvrir la fiche' : 'Ajouter au carnet',
-    sous: [TYPES[x.type].nom, x.ville, x.tel, t.source === 'stages' ? (I.affPeriode.get(p?.id) || []).filter((a) => a.structure_id === x.s.id).map((a) => nomE(I.eleves.get(a.eleve_id))).join(', ') : ''].filter(Boolean).join(' - '),
+    sous: [TYPES[x.type].nom, x.ville, numero(x).tel, t.source === 'stages' ? (I.affPeriode.get(p?.id) || []).filter((a) => a.structure_id === x.s.id).map((a) => nomE(I.eleves.get(a.eleve_id))).join(', ') : ''].filter(Boolean).join(' - '),
     couleur: x.s ? (x.s.statut === 'partenaire' ? COULEURS.partenaire : ['refus', 'pause'].includes(x.s.statut) ? COULEURS.refus : COULEURS.connu) : COULEURS.neuf, rayon: x.s ? 9 : 6,
   }));
   const place = document.querySelector('#place-carte');
@@ -134,7 +134,7 @@ export const actionsTrouver = (rendre) => ({
     if (!r) return;
     const l = t.iso ? r.lieux.filter((x) => dansZone(x, t.iso)) : r.lieux;
     telecharger('lieux-de-stage.csv', csv([['Type', 'Filières', 'Nom', 'Gestionnaire', 'Adresse', 'Code postal', 'Commune', 'Téléphone', 'Origine du numéro', 'E-mail', 'Minutes en transports', 'Lignes', 'Km'],
-      ...l.map((x) => [TYPES[x.type].nom, TYPES[x.type].filieres.join(', '), x.nom, x.gestionnaire, x.adresse, x.cp, x.ville, x.tel, ORIGINES[x.origine], x.email, x.tc ?? '', x.lignes, x.km.toFixed(1).replace('.', ',')])]));
+      ...l.map((x) => ({ ...x, s: I.refs.get(x.ref) })).map((x) => [TYPES[x.type].nom, TYPES[x.type].filieres.join(', '), x.nom, x.gestionnaire, x.adresse, x.cp, x.ville, numero(x).tel, origineTel(x), x.email, x.tc ?? '', x.lignes, x.km.toFixed(1).replace('.', ',')])]));
   },
   'tr-filiere': (b) => { t.types = new Set(Object.entries(TYPES).filter(([k, v]) => k !== 'autre' && v.filieres.includes(b.dataset.v)).map(([k]) => k)); chercher(rendre); },
   'tr-plus': () => { t.limite += 100; rendre(); },

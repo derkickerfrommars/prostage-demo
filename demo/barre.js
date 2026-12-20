@@ -9,7 +9,7 @@ const GAIN = { beaucoup: 'Oui, beaucoup', peu: 'Un peu', non: 'Non' };
 
 const VISITE = [
   ['accueil', 'Qui a un stage, qui n’en a pas', 'Chaque case est un élève. En dessous, ce qu’il reste à faire : relances, conventions, visites. Plus bas, ce que les collègues viennent de faire.'],
-  ['trouver', 'Qui appeler ?', 'L’annuaire réunit 125 000 structures réelles, presque toutes avec leur téléphone. Ici, celles à 1 h 15 au plus en transports, avec les élèves qui habitent le plus près. Choisissez un élève pour partir de sa commune.'],
+  ['trouver', 'Qui appeler ?', 'L’annuaire réunit 125 000 structures réelles, presque toutes avec leur téléphone. Un numéro manque ? Saisissez-le une fois, toute l’équipe le voit. Ici, celles à 1 h 15 au plus en transports, avec les élèves qui habitent le plus près. Choisissez un élève pour partir de sa commune.'],
   ['trajets', 'Combien de temps pour y aller ?', 'Saisissez une adresse, choisissez transports en commun, voiture ou vélo : les lieux de stage s’affichent du plus rapide au plus long.'],
   ['structures', 'Ne plus appeler deux fois au même endroit', '« Je m’en occupe » prévient les collègues. « Noter un contact » enregistre la réponse et programme la relance. Ici, les structures sont inventées.'],
   ['affecter', 'Placer les élèves', 'Cliquez sur un élève puis sur une place, ou glissez-le. « Proposer une répartition » tient compte de la distance, des publics obligatoires et des vœux.'],

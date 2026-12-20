@@ -187,9 +187,16 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     if (table === 'structures' && ['adresse', 'cp', 'ville'].some((c) => o[c] !== undefined) && o.lat === undefined) Object.assign(o, { lat: null, lon: null });
     db.modifier(table, i, { ...o, rev: avant.rev + 1 });
     const l = lireUn(table, i);
+    if (table === 'structures' && l.ref && o.tel !== undefined) retenirNumero(l.ref, l.tel, u);
     const detail = Object.fromEntries(Object.keys(o).filter((c) => !['lat', 'lon', 'notes', 'note'].includes(c)).map((c) => [c, [avant[c], l[c]]]));
     journal(u, 'modification', table, i, `a modifié ${libelle(table, l)}`, detail);
     return l;
+  }
+
+  // Un numéro saisi vaut pour toute l'équipe et passe avant celui de l'annuaire, même si le lieu quitte le carnet.
+  function retenirNumero(ref, tel, u) {
+    if (tel) db.exec('INSERT INTO numeros VALUES (?, ?, ?, ?) ON CONFLICT(ref) DO UPDATE SET tel = excluded.tel, user_id = excluded.user_id, le = excluded.le', ref, tel, u?.id, maintenant());
+    else db.exec('DELETE FROM numeros WHERE ref = ?', ref);
   }
 
   function supprimer(table, i, u) {
@@ -271,6 +278,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
       suivis: tous('suivis'), absences: tous('absences'), jalons: db.tous('SELECT * FROM jalons'),
       bilans: db.tous('SELECT * FROM bilans').map((b) => ({ ...b, notes: JSON.parse(b.notes) })),
       demarches: db.tous('SELECT * FROM demarches ORDER BY le'), commentaires: db.tous('SELECT * FROM commentaires ORDER BY le'),
+      numeros: db.tous('SELECT * FROM numeros'),
       journal: db.tous('SELECT * FROM journal ORDER BY id DESC LIMIT 250'),
     };
   }
@@ -307,6 +315,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     if (V.texte()(c.tel)) maj.tel = V.tel(c.tel);
     if (V.texte()(c.email)) maj.email = V.mail(c.email);
     db.modifier('structures', s.id, maj);
+    if (s.ref && maj.tel && maj.tel !== s.tel) retenirNumero(s.ref, maj.tel, u);
     journal(u, 'demarche', 'structures', s.id, `a contacté ${s.nom} : ${RESULTATS[resultat].toLowerCase()}${places ? `, ${places} place${places > 1 ? 's' : ''}` : ''}`);
   }
 
@@ -479,6 +488,24 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
       journal(u, 'demarche', 'eleves', d.eleve_id, `a traité la démarche d'élève « ${d.structure_libre} »`);
     },
 
+    // Numéro trouvé par un collègue : pour un lieu de l'annuaire (ref) ou une structure du carnet. Vide : retour à celui de l'annuaire.
+    'POST /api/numeros': ({ u, c }) => db.transaction(() => {
+      const s = c.structure_id ? exiger('structures', id(c.structure_id)) : c.ref ? ouvrirJson(db.un('SELECT * FROM structures WHERE ref = ? AND supprime_le IS NULL', String(c.ref))) : null;
+      const ref = s ? s.ref : V.texte(80)(c.ref), lieu = ref && annuaire.parRef(ref);
+      if (!s && !lieu) non(404, "Ce lieu n'est plus dans l'annuaire");
+      const saisi = V.texte(40)(c.tel), tel = saisi && (telephone(saisi) || non(400, 'Ce numéro est incomplet. Il faut 10 chiffres, par exemple 01 23 45 67 89.'));
+      if (s) {
+        modifier('structures', s.id, { tel: tel || lieu?.tel || null }, u);
+        if (!tel && ref) retenirNumero(ref, null, u);
+        return;
+      }
+      const avant = db.un('SELECT tel FROM numeros WHERE ref = ?', ref)?.tel || lieu.tel || null;
+      if (tel === avant) return;
+      retenirNumero(ref, tel, u);
+      const nom = [lieu.nom, lieu.ville].filter(Boolean).join(', ');
+      journal(u, 'numero', null, null, tel ? `a enregistré le numéro de ${nom} : ${tel}${avant ? ` (avant : ${avant})` : ''}` : `a retiré le numéro saisi pour ${nom} (${avant})`);
+    }),
+
     // « Je m'en occupe », pour soi ou pour un collègue, sur une ou plusieurs structures.
     'POST /api/prises': ({ u, c }) => db.transaction(() => {
       const liste = JSON.parse(V.ids(c.structures, 'structures'));
@@ -565,8 +592,9 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     // Depuis l'annuaire (refs) ou depuis un tableau (lignes).
     'POST /api/import/structures': ({ u, c }) => db.transaction(() => {
       const bilan = { ajoutes: 0, erreurs: [], ids: [] };
+      const saisis = new Map(db.tous('SELECT ref, tel FROM numeros').map((x) => [x.ref, x.tel]));
       const lignes = Array.isArray(c.refs)
-        ? c.refs.slice(0, 600).map((r) => annuaire.parRef(String(r))).filter(Boolean).map(({ gestionnaire, origine, ...l }) => ({ ...l, notes: [gestionnaire && gestionnaire !== l.nom && `Gestionnaire : ${gestionnaire}`, ORIGINES[origine] && `Numéro : ${ORIGINES[origine]}`].filter(Boolean).join('\n') || null }))
+        ? c.refs.slice(0, 600).map((r) => annuaire.parRef(String(r))).filter(Boolean).map((l) => (saisis.has(l.ref) ? { ...l, tel: saisis.get(l.ref), origine: null } : l)).map(({ gestionnaire, origine, ...l }) => ({ ...l, notes: [gestionnaire && gestionnaire !== l.nom && `Gestionnaire : ${gestionnaire}`, ORIGINES[origine] && `Numéro : ${ORIGINES[origine]}`].filter(Boolean).join('\n') || null }))
         : (Array.isArray(c.lignes) ? c.lignes.slice(0, 1000) : []);
       lignes.forEach((l, n) => {
         try {

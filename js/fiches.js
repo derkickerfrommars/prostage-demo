@@ -1,7 +1,7 @@
 // Panneaux latéraux (structure, élève, stage) et fenêtres de saisie associées.
-import { html, poster, api, avis, essayer, formulaire, confirmer, copier, remplacer, court, num, quand, pl, km, duree } from './lib.js';
-import { E, I, ui, charger, nomU, courtU, nomE, nomClasse, actifs, periode, elevesDe, stage, adresse, jalon, etatStage, ETATS, jAbsence, presence, bilanEleve, reservee, derniere, places, kmLycee, variables, texteModele } from './etat.js';
-import { TYPES, PUBLICS, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, FILIERES, CRITERES, NOTES, aujourdhui, plusJours, distance, phase } from './regles.js';
+import { html, poster, api, ErreurApi, avis, essayer, formulaire, confirmer, copier, remplacer, court, num, quand, pl, km, duree } from './lib.js';
+import { E, I, ui, charger, nomU, courtU, nomE, nomClasse, actifs, periode, elevesDe, stage, adresse, jalon, etatStage, ETATS, jAbsence, presence, bilanEleve, reservee, derniere, places, kmLycee, numero, variables, texteModele } from './etat.js';
+import { ORIGINES, TYPES, PUBLICS, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, FILIERES, CRITERES, NOTES, aujourdhui, plusJours, distance, phase } from './regles.js';
 
 const opt = (o) => Object.entries(o);
 const optTypes = opt(TYPES).map(([k, t]) => [k, t.nom]);
@@ -11,6 +11,23 @@ export const puce = (filiere) => html`<span class="puce ${filiere}">${filiere ==
 export const etiquette = (etat) => html`<span class="etat ${etat}">${ETATS[etat]}</span>`;
 export const telLien = (t) => t && html`<a class="tel" href="tel:${t.replace(/\s/g, '')}">${t}</a>`;
 export const chercherTel = (x) => html`<a class="doux" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=${encodeURIComponent(`${x.nom} ${x.ville} téléphone`)}">Chercher le numéro</a>`;
+export const saisirLien = (x, tel) => html`<button class="lien discret" data-a="numero" data-ref="${x.ref || ''}" data-id="${x.s?.id || ''}" data-nom="${x.nom}" data-tel="${tel || ''}" aria-label="${tel ? 'Corriger' : 'Saisir'} le numéro de ${x.nom}">${tel ? 'Corriger' : 'Saisir le numéro'}</button>`;
+export const origineTel = (x) => { const n = numero(x); return n.saisi ? `saisi par ${courtU(n.saisi.user_id)}` : ORIGINES[n.origine] || ''; };
+// Le numéro, d'où il vient, et de quoi le compléter.
+export function blocTel(x) {
+  const n = numero(x);
+  return html`${telLien(n.tel) || chercherTel(x)}<small class="doux">${origineTel(x)} ${saisirLien(x, n.tel)}</small>`;
+}
+export const saisirNumero = ({ ref, id, nom, tel }, apres) => formulaire({
+  titre: tel ? 'Corriger le numéro' : 'Saisir le numéro', intro: html`<p><b>${nom}</b></p><p>Toute l'équipe verra ce numéro, dans les listes et les exports.</p>`,
+  champs: [{ n: 'tel', l: 'Téléphone', t: 'tel', v: tel, p: '01 23 45 67 89', large: true, a: tel ? "Videz la case pour revenir au numéro de l'annuaire." : '' }],
+  async valider(o) {
+    if (!tel && !o.tel) throw new ErreurApi('Saisissez un numéro.');
+    await poster('numeros', { ref: ref || null, structure_id: Number(id) || null, tel: o.tel });
+    await apres();
+    avis(o.tel ? 'Numéro enregistré' : 'Numéro retiré');
+  },
+});
 
 /* ---------- Panneau ---------- */
 let ouverte = null;
@@ -64,7 +81,7 @@ function ficheStructure(s) {
       ${qui === E.moi.id ? html`<button data-a="liberer" data-id="${s.id}">Je ne m'en occupe plus</button>` : html`<button data-a="prendre" data-id="${s.id}">Je m'en occupe</button>`}
       <button data-a="mail-structure" data-id="${s.id}">Écrire</button><button data-a="trajet" data-id="${s.id}">Temps de trajet</button><button data-a="editer-structure" data-id="${s.id}">Modifier</button></div>
     ${qui && html`<p class="bandeau">${qui === E.moi.id ? 'Vous vous en occupez' : `${nomU(qui)} s'en occupe`} depuis ${quand(s.pris_le)}.</p>`}
-    <dl class="infos"><dt>Téléphone</dt><dd>${telLien(s.tel) || (s.ref ? html`<span class="doux">absent de l'annuaire public</span>` : '-')}</dd><dt>E-mail</dt><dd>${s.email || '-'}</dd>
+    <dl class="infos"><dt>Téléphone</dt><dd>${blocTel({ ...s, s })}</dd><dt>E-mail</dt><dd>${s.email || '-'}</dd>
       <dt>Contact</dt><dd>${[s.contact_nom, s.contact_fonction].filter(Boolean).join(', ') || '-'}</dd><dt>Publics</dt><dd>${s.publics.map((p) => PUBLICS[p]).join(', ') || '-'}</dd>${s.notes && html`<dt>Notes</dt><dd class="multi">${s.notes}</dd>`}</dl>
     <section><h3>Places de stage</h3>${bers.length ? html`<ul class="lignes">${bers.map(({ b, p }) => { const n = I.affBerceau.get(b.id)?.length || 0; return html`<li><span><b>${p.nom}</b> : ${pl(b.places, 'place')}, ${n === 0 ? 'aucune occupée' : `${n} occupée${n > 1 ? 's' : ''}`}${b.service && ` (${b.service})`} ${b.filieres.map(puce)}</span><span><button data-a="editer-places" data-id="${b.id}">Modifier</button></span></li>`; })}</ul>` : html`<p class="doux">Aucune place enregistrée.</p>`}
       <button data-a="ajouter-places" data-id="${s.id}">Ajouter des places</button></section>
