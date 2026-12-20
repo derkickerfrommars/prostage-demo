@@ -1,10 +1,10 @@
 {
   "date": "2026-12-20",
-  "total": 129978,
+  "total": 129840,
   "types": {
     "hopital": {
       "total": 5505,
-      "tel": 4844,
+      "tel": 4848,
       "email": 38
     },
     "handicap_enfants": {
@@ -14,12 +14,12 @@
     },
     "ehpad": {
       "total": 7407,
-      "tel": 7336,
+      "tel": 7338,
       "email": 73
     },
     "domicile": {
       "total": 12898,
-      "tel": 10706,
+      "tel": 10707,
       "email": 166
     },
     "residence": {
@@ -29,7 +29,7 @@
     },
     "handicap_adultes": {
       "total": 6678,
-      "tel": 6211,
+      "tel": 6212,
       "email": 327
     },
     "jour": {
@@ -49,26 +49,26 @@
     },
     "ecole": {
       "total": 48114,
-      "tel": 47661,
+      "tel": 47664,
       "email": 48015
     },
     "creche": {
-      "total": 3826,
-      "tel": 1171,
+      "total": 3578,
+      "tel": 1915,
       "email": 19
     },
     "acm": {
       "total": 408,
-      "tel": 25,
+      "tel": 33,
       "email": 15
     },
     "social": {
-      "total": 333,
-      "tel": 68,
+      "total": 443,
+      "tel": 197,
       "email": 31
     }
   },
-  "version": 2,
+  "version": 13,
   "complets": {
     "departements": [
       "75",

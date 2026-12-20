@@ -30,7 +30,8 @@ export function telephone(v) {
 
 /* ---------- Annuaire ---------- */
 
-export const COLONNES = ['ref', 'type', 'nom', 'gestionnaire', 'adresse', 'cp', 'ville', 'lat', 'lon', 'tel', 'email', 'siret'];
+// `origine` : vide si le numéro est celui du lieu, « groupe » pour le standard de l'organisme gestionnaire, « mairie » pour celui de la commune.
+export const COLONNES = ['ref', 'type', 'nom', 'gestionnaire', 'adresse', 'cp', 'ville', 'lat', 'lon', 'tel', 'email', 'siret', 'origine'];
 
 // `magasin` : infos, zone(cle), garder(cle, lieux, incomplet), dans(types, bornes) et transports(depart).
 // `tc` : durée maximale en transports en commun ; elle remplace alors le rayon. `tout` : sans limite, pour un export.
@@ -66,7 +67,7 @@ export async function rechercher(magasin, { lat, lon, rayon, types, q, tc, tout 
     l = l.map((x) => { const r = transports.vers(x); return r ? { ...x, tc: r.minutes, lignes: r.lignes } : x; });
     if (tc) l = l.filter((x) => x.tc <= tc).sort((x, y) => x.tc - y.tc || x.km - y.km);
   }
-  return { total: l.length, lieux: tout ? l : l.slice(0, 600), avis, transports: transports && { depuis: transports.depuis, exact: transports.exact, jour: transports.jour } };
+  return { total: l.length, lieux: tout ? l : l.slice(0, 600), avis, transports: transports && { jour: transports.jour } };
 }
 
 // Dans certaines régions, l'annuaire embarqué contient déjà les crèches et les centres de loisirs (scripts/region.js).
@@ -92,9 +93,12 @@ async function enDirect(type, centre, rayon) {
   return { lieux, incomplet: pages > 6 };
 }
 
+const A_DOMICILE = /nounou|nanny|nannies|baby ?-?sitt|babychou|family sphere|kinougarde|kangourou kids|a domicile/i;
 export function lireEtablissements(resultats, naf, type, centre, rayon) {
   const liste = [];
   for (const r of resultats) {
+    // Garde d'enfants par un particulier ou à domicile : ce n'est pas une crèche, et l'adresse est souvent personnelle.
+    if (type === 'creche' && (r.nature_juridique === '1000' || A_DOMICILE.test(r.nom_complet))) continue;
     for (const e of r.matching_etablissements || []) {
       if (e.etat_administratif !== 'A' || !naf.includes(e.activite_principale)) continue;
       if (e.statut_diffusion_etablissement && e.statut_diffusion_etablissement !== 'O') continue;
@@ -142,15 +146,28 @@ export async function geocoder(q) {
 
 const point = (p) => `${p.lon.toFixed(5)},${p.lat.toFixed(5)}`;
 
-export async function trajet(de, a) {
-  const un = async (profil) => {
-    const d = await lire(`${GEOPF}/navigation/itineraire?resource=bdtopo-osrm&start=${point(de)}&end=${point(a)}&profile=${profil}&optimization=fastest&getSteps=false&timeUnit=minute&distanceUnit=kilometer&geometryFormat=geojson`);
-    return { minutes: Math.max(1, Math.round(d.duration)), km: Math.round(d.distance * 10) / 10, trace: d.geometry.coordinates };
-  };
-  const [voiture, pied] = await Promise.all([un('car'), un('pedestrian')]);
-  // Le service ne calcule pas le vélo : estimation sur le parcours piéton, à 15 km/h.
-  return { voiture, pied, velo: { minutes: Math.max(1, Math.round(pied.km * 4)), km: pied.km } };
+// L'IGN accepte 5 itinéraires par seconde : on les espace.
+let prochain = 0;
+async function itineraire(de, a, profil) {
+  const attente = Math.max(0, prochain - Date.now());
+  prochain = Date.now() + attente + 210;
+  if (attente) await new Promise((r) => setTimeout(r, attente));
+  const d = await lire(`${GEOPF}/navigation/itineraire?resource=bdtopo-osrm&start=${point(de)}&end=${point(a)}&profile=${profil}&optimization=fastest&getSteps=false&timeUnit=minute&distanceUnit=kilometer&geometryFormat=geojson`);
+  return { minutes: Math.max(1, Math.round(d.duration)), km: Math.round(d.distance * 10) / 10, trace: d.geometry.coordinates };
 }
+// Le service ne calcule pas le vélo : estimation sur le parcours piéton, à 15 km/h.
+const aVelo = (pied) => ({ minutes: Math.max(1, Math.round(pied.km * 4)), km: pied.km, trace: pied.trace });
+
+export async function trajet(de, a) {
+  const [voiture, pied] = await Promise.all([itineraire(de, a, 'car'), itineraire(de, a, 'pedestrian')]);
+  return { voiture, pied, velo: aVelo(pied) };
+}
+// Durées depuis une adresse vers plusieurs lieux ; null pour ceux que le service n'a pas su calculer.
+export const trajets = (de, vers, mode) => Promise.all(vers.map(async (a) => {
+  const r = await itineraire(de, a, mode === 'velo' ? 'pedestrian' : 'car').catch(() => null);
+  const { minutes, km } = (r && mode === 'velo' ? aVelo(r) : r) || {};
+  return r && { minutes, km };
+}));
 
 export async function isochrone(de, minutes, profil) {
   const d = await lire(`${GEOPF}/navigation/isochrone?resource=bdtopo-valhalla&point=${point(de)}&costType=time&costValue=${minutes * 60}&profile=${profil}&direction=departure&geometryFormat=geojson`);

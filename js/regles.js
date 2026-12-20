@@ -27,6 +27,9 @@ export const TYPES = {
   autre: { nom: 'Autre', publics: [], naf: [], filieres: ['ASSP', 'AEPA'] },
 };
 
+// Quand l'annuaire n'a pas la ligne directe d'un lieu.
+export const ORIGINES = { groupe: 'standard du gestionnaire', mairie: 'standard de la mairie' };
+
 export const STATUTS = {
   prospect: 'À contacter',
   partenaire: 'Partenaire',
@@ -263,3 +266,13 @@ Fait à …………………………, le …………………
 Signature du tuteur ou de la tutrice                              Cachet de la structure`,
   },
 };
+
+/* ---------- Voiture et vélo ---------- */
+// Durée estimée d'après la distance à vol d'oiseau (relevé sur 80 itinéraires IGN en Île-de-France), affichée avant le calcul réel.
+const PALIERS = { voiture: [[0, 2], [2, 11], [4.3, 18], [8, 26], [13, 34], [20, 40], [29, 52], [60, 95]], velo: [[0, 1], [60, 300]] };
+export function estimer(mode, km) {
+  const p = PALIERS[mode], i = Math.max(1, p.findIndex(([d]) => d >= km)), [a, x] = p[i], [b, y] = p[i - 1];
+  return Math.round(y + ((x - y) * (km - b)) / (a - b));
+}
+// Distance à vol d'oiseau au-delà de laquelle un lieu est sûrement trop loin.
+export const porteeMax = (mode, minutes) => { let km = 1; while (km < 60 && estimer(mode, km) < minutes * 1.35) km++; return km; };

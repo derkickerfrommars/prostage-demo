@@ -1,128 +1,128 @@
-finess:2A0001228	ehpad	EHPAD Noel Sarrola	SAS Villa Verde	Ld Riba	20167	Sarrola Carcopino	42.02539	8.84131	04 95 27 98 00		44815225600039
-finess:2A0003612	ehpad	EHPAD Valle Longa - Cargese	Union des Mutuelles de Corse Sante	Rte de Pero	20130	Cargese	42.14445	8.59840	04 95 71 88 97		82750059600065
-finess:2A0003653	handicap_adultes	FAM de Guagno	Association Hd2a	Guagno les Bains	20125	Poggiolo	42.17425	8.89170	04 95 23 68 54		79017725700058
-finess:2A0004313	domicile	Per Elli Siempre a Fianca a Voi	Association Per Elli	L'Ustaria - Mezzavia	20167	Peri	42.00487	8.92064	04 20 04 35 88		82494794900023
-finess:2A0004479	domicile	Per Elli Sempre a Fianca a Voi Buriccia	Association Per Elli	Buriccia	20167	Peri	42.00668	8.86347	06 29 97 06 00		82494794900049
-finess:2A0005278	domicile	Association d'ADMR du Canton de Cruzzini-Cinarca	Federation ADMR Corse du Sud	Vla les Oliviers	20121	Azzana	42.11762	8.92483			35179362500010
-finess:2A0005294	domicile	Association Locale I Dui Sorri-Carghjese	Federation ADMR Corse du Sud	Crs Jean Etienne Colonna	20160	Vico	42.16624	8.79726			51008042700014
-finess:2A0005328	domicile	Association Locale ADMR les Deux Sevi	Federation ADMR Corse du Sud		20147	Osani	42.32415	8.63243			51008041900011
-finess:2A0022851	ehpad	EHPAD Maison Jeanne d'Arc	Association Hd2a	A Vignarella	20160	Vico	42.16668	8.79818	04 95 26 60 91		79017725700025
-finess:2B0003057	ehpad	Etabliss Heberg Personnes Agees Dependantes l'Age d'Or	Association l Age d Or	Av Dr Jacques Orsoni	20220	L Ile Rousse	42.63038	8.94194	04 95 60 10 80		38301112900012
-finess:2B0003420	hopital	Smur de Calvi	Centre Hospitalier de Bastia	Rte Santa Maria	20260	Calvi	42.56610	8.75477	04 95 65 11 25		26200009400231
-finess:2B0005359	hopital	CH Calvi	Centre Hospitalier de Calvi	Lieu Dit Guazzole	20260	Calvi	42.56752	8.75689	04 95 65 11 22		20003097100010
-finess:2B0005680	domicile	SAAD du CIAS de l'Ile Rousse Balagne	CIAS de la Cc Ile-Rousse - Balagne	Ld E Padule	20220	L Ile Rousse	42.62595	8.93644	04 95 46 31 34		20004431100088
-finess:2B0006175	domicile	Association Mosellane d'Aide aux Personnes Agees	Association Amapa	Av Paul Doumer	20220	L Ile Rousse	42.63220	8.94324	04 95 60 27 88		79107985800324
-finess:2B0006290	domicile	Federation ADMR Calenzana	Federation ADMR Hte Corse	Bp 26	20214	Calenzana	42.50743	8.85544	04 95 48 12 08		35252524000011
-finess:2B0006308	domicile	Federation ADMR Calvi	Federation ADMR Hte Corse	R des Ecoles	20260	Calvi	42.56792	8.75720	04 95 65 02 12		
-finess:2B0006357	domicile	Federation ADMR Ile Rousse	Federation ADMR Hte Corse	Place Delaunay	20220	L Ile Rousse	42.63650	8.93771	04 95 60 47 72		
-finess:2B0006373	residence	Residence Autonomie U Trifoliu Di a Vita de Ccirb	CIAS de la Cc Ile-Rousse - Balagne	E Traule	20220	Santa Reparata Di Balagna	42.60276	8.92864			20004431100096
-finess:2B0006654	handicap_enfants	CAMSP Santa Reparata Di Balagna	Association Departementale des Pep		20220	Santa Reparata Di Balagna	42.60276	8.92864	04 95 45 40 73		
-finess:2B0007033	jour	Ptaa Prev’Anima Ile Rousse	Prev'Anima		20220	L Ile Rousse	42.63650	8.93771	04 95 30 30 10		93448699400015
-mairie:021ef5f3-ad7c-4b87-bef7-728e1b141e12	mairie	Mairie de Santa-Reparata-di-Balagna			20220	Santa-Reparata-di-Balagna	42.60420	8.92985	04 95 60 08 68	mairie.santareparata@wanadoo.fr	21200316400010
-mairie:063a55db-81c0-4587-bebc-6575c100bf1c	mairie	Mairie de Piana		1 Piazza di a Casa Cumuna	20115	Piana	42.23803	8.63638	04 95 27 80 28	mairie.piana@orange.fr	21200212500012
-mairie:07a37f83-8c24-424b-a031-1df92ee021e4	mairie	Mairie de Lopigna		Le Village	20139	Lopigna	42.09631	8.85282	04 95 28 94 33	mairie.lopigna@orange.fr	21200144000016
-mairie:0c058bd4-679e-40d8-841d-a904cae5d56d	mairie	Mairie de Zilia		266 Strada di Zilia	20214	Zilia	42.53062	8.90057	04 95 62 71 59	mairie.zilia380@orange.fr	21200361000012
-mairie:0c709c05-82bc-451a-a655-0abd40beda60	mairie	Mairie de Rezza		Village	20121	Rezza	42.12547	8.94316	04 95 28 90 01	mairie.rezza@wanadoo.fr	21200259600014
-mairie:13162761-392b-466a-8bc0-b314e7ae7ae3	mairie	Mairie de Montegrosso			20214	Montegrosso	42.53544	8.87398	04 95 62 72 78	mairie.de.montegrosso@wanadoo.fr	21200167100016
-mairie:14e8181c-a075-476f-958f-0843e222f712	mairie	Mairie de Sari-d'Orcino		Acquà in sù	20151	Sari-d'Orcino	42.06237	8.82438	04 95 27 20 02	mairie@saridorcino.fr	21200270300016
-mairie:16238647-b5e4-4364-8088-d411a4c97859	mairie	Mairie de Ota		9 Pargolello	20150	Ota	42.25242	8.68183	04 95 26 10 05	mairie@mairieota.fr	21200198600018
-mairie:1de78d13-67c9-406a-8705-655b4d78e6bb	mairie	Mairie de Guagno		Village	20160	Guagno	42.16802	8.95275	04 95 28 31 24	commune-de-guagno@orange.fr	21200131700016
-mairie:20075652-a43b-4cee-a5ea-8f2d5576a3c5	mairie	Mairie de Sant'Antonino		36 Village	20220	Sant'Antonino	42.58936	8.90503	04 95 61 78 38	mairiesantantonino@wanadoo.fr	21200296800015
-mairie:200ecb16-b772-4859-bc47-1f8cf040d053	mairie	Mairie de Murzo		14 stretta di u pratu	20160	Murzo	42.16838	8.82720	04 95 26 68 60	mairie.murzo@orange.fr	21200174700014
-mairie:205b1732-143e-461f-b8f6-192f299152ad	mairie	Mairie de Albertacce		62 stradadi u paglia orba	20224	Albertacce	42.32748	8.98401	04 95 48 01 05	mairie.albertacce@orange.fr	21200007900013
-mairie:249c60c8-9cbb-434b-a888-4456661e5bb9	mairie	Mairie de Algajola		Place du Monument-aux-Morts	20220	Algajola	42.60816	8.86105	04 95 60 70 47	mairie.algajola@gmail.com	21200010300011
-mairie:2849969d-ef44-4cc2-afe4-048498e2f381	mairie	Mairie de L'Île-Rousse		1 avenue David-Dary	20220	L'Île-Rousse	42.63732	8.93608	04 95 63 01 80	contact@lilerousse.fr	21200134100016
-mairie:2936b2a5-fc92-49c5-aadb-d4c057dca492	mairie	Mairie de Galéria		Place de la Mairie	20245	Galéria	42.40893	8.64823	04 95 62 00 09	galeria.mairie@wanadoo.fr	21200121800016
-mairie:2978034b-65b0-4e84-b863-e8bf0d2b567b	mairie	Mairie de Lumio		14 route territoriale 30	20260	Lumio	42.57946	8.83139	04 95 60 89 00	casacumuna@mairie-lumio.fr	21200150700012
-mairie:33ee7706-b9cf-455a-b9df-e6214147630a	mairie	Mairie de Cargèse		Rue Marbeuf	20130	Cargèse	42.13477	8.59527	04 95 26 41 01	mairie@cargese.corsica	21200065700016
-mairie:38a1dc52-f4c4-40bc-997d-3116ac870078	mairie	Mairie de Aregno		105 place de l'Église	20220	Aregno	42.58010	8.89512	04 95 61 70 34	mairie.aregno@orange.fr	21200020200011
-mairie:3a2a7420-0ec3-4bcd-ba19-fab2c0b80903	mairie	Mairie de Moncale		Place de l'Église	20214	Moncale	42.50984	8.83692	04 95 62 71 12	moncale.mairie@wanadoo.fr	21200165500019
-mairie:404d2703-b3f8-4f69-a973-0c107ce9b505	mairie	Mairie de Pioggiola		22 Stradone di u pase paesolu di e Burnulacce	20259	Pioggiola	42.53773	8.99824	04 95 61 90 07	mairiepioggiola@orange.fr	21200235600013
-mairie:42de70e7-33d6-4f8a-afb7-29aa208480e3	mairie	Mairie de Avapessa			20225	Avapessa	42.56098	8.89385	04 95 61 74 10	mairie.avapessa@wanadoo.fr	21200025100018
-mairie:4bedd782-53a4-4de0-bb3d-df07d9d1e237	mairie	Mairie de Appietto		164 Strada Lieutenant-Toussaint-Gozzi	20167	Appietto	42.01505	8.76713	04 95 22 80 53	mairie@appietto.corsica	21200017800013
-mairie:4f8182e7-c2a5-4ed5-9faa-55a2859ea289	mairie	Mairie de Serriera		Place de la Mairie	20147	Serriera	42.30140	8.70865	04 95 26 14 44	mairiedeserriera@gmail.com	21200279400015
-mairie:512a4441-a9ae-43a9-8696-6ef34ccf37db	mairie	Mairie de Calvi		Avenue Gérard Marche	20260	Calvi	42.56804	8.75723	04 95 65 82 00	secretariat@ville-calvi.corsica	21200050900019
-mairie:5880226e-22b8-45e4-bcff-5737cf3d0480	mairie	Mairie de Carbuccia			20133	Carbuccia	42.04053	8.95567	04 95 52 81 25	mairiecarbuccia@gmail.com	21200062400016
-mairie:597dde2c-54a5-44ab-9d4e-a6f2b7d392b1	mairie	Mairie de Calcatoggio		Place du Docteur-Versini	20111	Calcatoggio	42.02844	8.76638	04 95 52 22 83	mairiedecalcatoggio@wanadoo.fr	21200048300017
-mairie:6a4cacaa-b715-47f9-9d7f-0c4ba6e5394d	mairie	Mairie de Cateri		146 entrée du Village	20225	Cateri	42.57174	8.89245	04 95 61 81 70	mairiedecateri@wanadoo.fr	21200084800011
-mairie:6e74008f-90d2-4195-8205-eaf82c52b76d	mairie	Mairie de Partinello		Le Village	20147	Partinello	42.31205	8.68127	04 95 27 30 23	mairie.partinello@wanadoo.fr	21200203400016
-mairie:6f65c753-d848-48a7-afc1-acd8dd9d92e8	mairie	Mairie de Muro			20225	Muro	42.54557	8.91339	04 95 61 72 16	muromairie@gmail.com	21200173900011
-mairie:72cb0bb4-e22b-425e-b4b3-f34853ab7a39	mairie	Mairie de Pigna		5 piazza à a ghjesgia	20220	Pigna	42.59940	8.90272	04 95 61 77 30	mairiepigna@orange.fr	21200231500019
-mairie:753b5483-1da8-4871-ad77-97aabef9b8bb	mairie	Mairie de Rosazia		Quartier Pianutoli	20121	Rosazia	42.10535	8.91863	04 95 28 90 99	commune.rosaz@orange.fr	21200262000012
-mairie:792ceb5d-14ed-489e-90e4-cd18bf0575e0	mairie	Mairie de Sant'Andréa-d'Orcino		Route Départementale	20151	Sant'Andréa-d'Orcino	42.04730	8.80070	09 64 35 26 22	mairie.santandreadorcino@orange.fr	21200295000013
-mairie:7d323d75-d777-4198-9d0c-b2c9e1af7e6c	mairie	Mairie de Casaglione		1 Piazza di a Casa Cumuna	20111	Casaglione	42.06901	8.78751	04 95 52 22 80	casaglione@orange.fr	21200070700019
-mairie:844fedf0-933d-4c9a-9ec0-294821619d80	mairie	Mairie de Nessa		134 Preta Piana	20225	Nessa	42.55012	8.94854	04 95 61 73 93	mairiedenessa@orange.fr	21200175400010
-mairie:8aa80af7-0af2-4099-b232-993e9129e003	mairie	Mairie de Balogna			20160	Balogna	42.17906	8.78036	04 95 26 68 27	mairie.balogna@orange.fr	21200028500016
-mairie:8de097ff-382a-4c00-9fa9-acbac33e1bec	mairie	Mairie de Soccia			20125	Soccia	42.19001	8.91063	04 95 28 30 08	mairie@soccia.corsica	21200282800011
-mairie:991e580b-4964-45df-9881-e7f32ca06c94	mairie	Mairie de Feliceto		344 strado di belgude	20225	Feliceto	42.54337	8.93597	04 95 61 71 20	mairie.feliceto@orange.fr	21200112700019
-mairie:a3048ee6-a6be-4304-b0b5-a8cafcbaf269	mairie	Mairie de Marignana		Le Village	20141	Marignana	42.23245	8.80055	04 95 26 21 03	mairie.marignana894@orange.fr	21200154900014
-mairie:a363b0c1-9d2e-4905-a61e-40a76e8703c2	mairie	Mairie de Azzana			20121	Azzana	42.11747	8.92486	04 95 28 91 42	mairie.azzana@orange.fr	21200027700013
-mairie:a737557e-f59c-4672-a463-38cdba8d7b1c	mairie	Mairie de Pruno		95 Sorbulu	20213	Pruno	42.62249	8.91430	04 95 39 26 04	mairiedepruno@wanadoo.fr	21200252100012
-mairie:aa8c3993-19f4-4ccc-8f53-e7c5aeb43a43	mairie	Mairie de Salice			20121	Salice	42.11985	8.90059	04 95 28 91 84	mairie.salice@orange.fr	21200266100016
-mairie:ab2700c4-08a8-426f-abcb-f2f39073d6d3	mairie	Mairie de Vico		Place Casanelli	20160	Vico	42.16657	8.79780	04 95 26 60 58	contact@vico.corsica	21200348700015
-mairie:ac717161-89a0-480c-9e8f-a8beb186fbea	mairie	Mairie de Osani		Le Village	20147	Osani	42.07830	8.72435	04 95 27 30 74	mairie.osani@gmail.com	21200197800015
-mairie:ae9e8c03-f42a-4717-8fa4-e46d7940a5ab	mairie	Mairie de Letia			20160	Letia	42.18996	8.85028	04 95 26 63 24	commune-de-letia@wanadoo.fr	21200141600016
-mairie:b77e0a70-0665-4e12-8238-36806872d287	mairie	Mairie de Arro		Le Village	20151	Arro	42.09323	8.81469	04 95 28 94 20	mairie.arro@wanadoo.fr	21200022800016
-mairie:c051f2de-3e90-4517-b0a5-6091e75c9982	mairie	Mairie de Lavatoggio		26 A Teppa	20225	Lavatoggio	42.57418	8.87760	04 95 61 70 70	mairie.lavatoghju@orange.fr	21200138200010
-mairie:c1aa63ed-b8e9-4ef3-8bee-40e996f97346	mairie	Mairie de Corbara			20256	Corbara	42.61516	8.90740	04 95 63 06 50	accueil@corbara.fr	21200093900018
-mairie:c52c1056-e306-43c0-afa0-6ca60344a184	mairie	Mairie de Cannelle		Village	20151	Cannelle	42.04863	8.82151	04 95 27 21 13	mairiecannelle@orange.fr	21200060800019
-mairie:cc0ce165-26dc-4b61-abb8-1f57f2addd4a	mairie	Mairie de Vero			20172	Vero	42.06228	8.93194	04 95 52 81 22	mairie.vero@orange.fr	21200345300017
-mairie:cc48892f-291b-40d4-b22d-58d1941f62f2	mairie	Mairie de Renno		Hameau-de-Poggio	20160	Renno	42.21026	8.82712	04 95 26 65 35	contact@rennu.corsica	21200258800011
-mairie:cc93a887-6294-4373-a004-8512b807d571	mairie	Mairie de Sarrola-Carcopino			20167	Sarrola-Carcopino	42.01432	8.83579	04 95 25 63 68	accueil@mairie-sarrolacarcopino.fr	21200271100019
-mairie:cf9aec6a-bd5f-4a69-bd23-30d124cccbea	mairie	Mairie de Speloncato		Place du Village	20226	Speloncato	42.56133	8.98096	04 95 61 59 00	commune.speloncato@orange.fr	21200290100016
-mairie:d39e226a-c4e6-4bd1-823c-e0e3426527fd	mairie	Mairie de Poggiolo		Le Village	20125	Poggiolo	42.17253	8.91083	04 95 28 39 90	commune-de-poggiolo@orange.fr	21200240600016
-mairie:d75a6441-f9c3-4664-ba6f-2923a68d31a0	mairie	Mairie de Évisa			20126	Évisa	42.25347	8.80190	04 95 26 20 09	mairie-evisa@orange.fr	21200108500019
-mairie:d9d8fd52-7cb0-4f35-8d02-1ed06490157b	mairie	Mairie de Ucciani			20133	Ucciani	42.04124	8.97660	04 95 52 80 02	mairie.ucciani@wanadoo.fr	21200330500019
-mairie:dceff702-154c-4871-8bca-33e88c03f60d	mairie	Mairie de Coggia			20160	Coggia	42.11214	8.75364	04 95 52 22 45	secretariat@mairie-coggia.corsica	21200090500019
-mairie:e23f22ff-2949-4dfb-8f3c-33da0cd8f6c5	mairie	Mairie de Asco			20276	Asco	42.40207	8.92043	04 95 47 82 07	mairie.asco@orange.fr	21200023600019
-mairie:e69efd6f-277c-4371-83e5-3b1d268d83f9	mairie	Mairie de Peri		Piazza di A-Nunziata	20167	Peri	42.00403	8.92096	04 95 25 63 53	contact@peri.corsica	21200209100016
-mairie:e6a86b86-8f18-4018-81cb-6299dec05cef	mairie	Mairie de Arbori		Le Village	20160	Arbori	42.14280	8.79750	04 95 26 63 50	mairie.arbori@orange.fr	21200019400010
-mairie:e826958d-feaa-4d9e-9a6c-0afbcb56d103	mairie	Mairie de Cristinacce			20126	Cristinacce	42.24352	8.83099	04 95 26 20 42	mairie.cristinacce@orange.fr	21200100200014
-mairie:ea48b1ff-0db0-422a-94f3-484718b69124	mairie	Mairie de Ville-di-Paraso		Centre du Village	20279	Ville-di-Paraso	42.56563	8.98576	04 95 61 50 81	mairie.ville.di.paraso@wanadoo.fr	21200352900014
-mairie:ed11cdd7-9ca6-49c0-9556-e2e275beebd2	mairie	Mairie de Calenzana		1 Place du Monument	20214	Calenzana	42.50879	8.85548	04 95 62 70 08	accueil@calenzana.fr	21200049100010
-mairie:ee93145c-4cf2-41c8-9e67-8b2b1fa9b6af	mairie	Mairie de Ambiegna		Le Village	20151	Ambiegna	42.09390	8.71216	04 95 52 29 50	mairie.ambiegna@orange.fr	21200014500012
-mairie:f25ce168-e729-4555-a387-11acb6c56fa8	mairie	Mairie de Pastricciola		Village	20121	Pastricciola	42.14036	8.98410	04 95 28 91 85	mairiedepastricciola@orange.fr	21200204200019
-mairie:f3741cdf-8579-4e1a-98ee-d0067f5ad3aa	mairie	Mairie de Manso		Hameau de Bargiana	20245	Manso	42.37765	8.77783	04 95 62 02 61	mairie@manso.fr	21200153100012
-mairie:f4f31f41-d3a8-4261-96b3-4b5bde61e55b	mairie	Mairie de Tavaco			20167	Tavaco	42.03486	8.89925	04 95 52 84 88	commune-de-tavaco@orange.fr	21200323000019
-mairie:f7ebb93f-fc3a-4da5-8981-f1092b269ebc	mairie	Mairie de Monticello		160 route de Monticello	20220	Monticello	42.61650	8.95398	04 95 60 05 71	mairie@monticello.fr	21200168900018
-mairie:fd06a2ed-a370-4a32-a44c-4eb49c6ab25e	mairie	Mairie de Valle-di-Mezzana			20167	Valle-di-Mezzana	42.02181	8.82690	04 95 25 61 94	valle-di-mezzana@orange.fr	21200336200010
-mairie:fd1b6be4-f3ce-40ba-981c-80964aa8282d	mairie	Mairie de Orto		Le Village	20125	Orto	42.18751	8.93172	04 95 28 32 86	mairie.orto@orange.fr	21200196000013
-uai:6200174V	ecole	Ecole primaire Carbuccia		CARBUCCIA	20133	Carbuccia	42.04083	8.95341	04 95 52 89 67	ce.6200174V@ac-corse.fr	
-uai:6200192P	ecole	Ecole élémentaire Bilingue Mezzana		ZI Sarrola Carcopino	20167	Sarrola-Carcopino	42.02550	8.84144	04 95 25 65 70	ce.6200192P@ac-corse.fr	
-uai:6200193R	ecole	Ecole maternelle Bilingue  Sarrola Mezzana		ZI Sarrola Carcopino	20167	Sarrola-Carcopino	42.02550	8.84144	04 95 25 85 05	ce.6200193R@ac-corse.fr	
-uai:6200402T	ecole	Ecole primaire Sagone		SAGONE	20118	Vico	42.13062	8.70368	04 95 28 00 18	ce.6200402T@ac-corse.fr	
-uai:6200455A	ecole	Ecole primaire Appietto		APPIETTO	20167	Appietto	42.01513	8.76691	04 95 22 81 18	ce.6200455A@ac-corse.fr	
-uai:6200472U	ecole	Ecole primaire bilingue Sari d'Orcino		SARI D'ORCINO	20151	Sari-d'Orcino	42.06181	8.82582	04 95 27 20 47	ce.6200472U@ac-corse.fr	
-uai:6200476Y	ecole	Ecole primaire Peri		PERIPHERIQUE	20167	Peri	42.00487	8.92060	04 95 25 55 40	ce.6200476Y@ac-corse.fr	
-uai:6200478A	ecole	Ecole primaire Sarrola Carcopino		la tour	20167	Sarrola-Carcopino	42.01350	8.83157	04 95 25 86 84	ce.6200478A@ac-corse.fr	
-uai:6200480C	ecole	Ecole primaire Valle di Mezzana		VALLE DI MEZZANA	20167	Valle-di-Mezzana	42.02364	8.82416	04 95 25 62 21	ce.6200480C@ac-corse.fr	
-uai:6200493S	ecole	Ecole primaire Vero		VERO	20172	Vero	42.06366	8.93191	04 95 52 85 84	ce.6200493S@ac-corse.fr	
-uai:6200506F	ecole	Ecole élémentaire Julien Colonna Tiuccia		Hameau de Tiuccia	20111	Casaglione	42.06491	8.74042	04 95 52 29 81	ce.6200506F@ac-corse.fr	
-uai:6200521X	ecole	Ecole primaire Bilingue Evisa		EVISA	20126	Evisa	42.25358	8.80359	04 95 26 22 86	ce.6200521X@ac-corse.fr	
-uai:6200527D	ecole	Ecole primaire Piana		PIANA	20115	Piana	42.23827	8.63717	04 95 27 80 59	ce.6200527D@ac-corse.fr	
-uai:6200529F	ecole	Ecole primaire Ota		OTA	20150	Ota	42.25822	8.74586	04 95 26 11 74	ce.6200529F@ac-corse.fr	
-uai:6200530G	ecole	Ecole primaire Cargèse		Rue Colonnel Fieschi	20130	Cargèse	42.13576	8.59741	04 95 26 41 79	ce.6200530G@ac-corse.fr	
-uai:6200540T	ecole	Ecole primaire Bilingue Camille Borossi Vico		BARALDELLU	20160	Vico	42.16658	8.79780	04 95 26 64 17	ce.6200540T@ac-corse.fr	
-uai:6200696M	ecole	Ecole maternelle Ucciani		UCCIANI	20133	Ucciani	42.04304	8.97663	04 95 52 92 35	ce.6200696M@ac-corse.fr	
-uai:7200061D	ecole	Ecole maternelle privée Notre-Dame Ile Rousse		1 place Paoli	20220	L'Ile-Rousse	42.63401	8.93948	04 95 60 28 80	ce.7200061d@ac-corse.fr	
-uai:7200124X	ecole	Ecole élémentaire Bariani Calvi Bilingue		8 rue Albert 1er	20260	Calvi	42.56747	8.75736	04 95 65 03 02	ce.7200124X@ac-corse.fr	
-uai:7200125Y	ecole	Ecole élémentaire M.Dominique Loviconi Calvi Bilingue		6 rue Albert 1er	20260	Calvi	42.56746	8.75735	04 95 65 05 42	ce.7200125Y@ac-corse.fr	
-uai:7200200E	ecole	Ecole élémentaire J.Balestrini Calenzana		Quartier Villanova	20214	Calenzana	42.50660	8.85876	04 95 62 81 49	ce.7200200E@ac-corse.fr	
-uai:7200201F	ecole	Ecole maternelle  Calenzana Balestrini bilingue LCC		Quartier VILLANOVA	20214	Calenzana	42.50667	8.85915	04 95 62 80 85	ce.7200201F@ac-corse.fr	
-uai:7200204J	ecole	Ecole primaire Galéria		VILLAGE	20245	Galéria	42.40925	8.64836	04 95 62 78 84	ce.7200204J@ac-corse.fr	
-uai:7200207M	ecole	Ecole primaire Montemaggiore		Quartier Costa	20214	Montegrosso	42.53684	8.88683	04 95 62 85 30	ce.7200207M@ac-corse.fr	
-uai:7200208N	ecole	Ecole élémentaire Zilia		VILLAGE	20214	Zilia	42.52972	8.90391	04 95 62 86 43	ce.7200208N@ac-corse.fr	
-uai:7200210R	ecole	Ecole primaire Lumio		VILLAGE	20260	Lumio	42.57760	8.83288	04 95 60 89 03	ce.7200210R@ac-corse.fr	
-uai:7200211S	ecole	Ecole maternelle Calvi Bilingue		24 route de Santore	20260	Calvi	42.56050	8.75381	04 95 65 27 36	ce.7200211S@ac-corse.fr	
-uai:7200215W	ecole	Ecole élémentaire Corbara		VILLAGE	20220	Corbara	42.61753	8.90657	04 95 61 39 03	ce.7200215W@ac-corse.fr	
-uai:7200216X	ecole	Ecole maternelle Le Petit Prince Ile Rousse LCC Bilingue		Lotissement du Moulin à Vent	20220	L'Ile-Rousse	42.62863	8.93829	04 95 60 80 60	ce.7200216X@ac-corse.fr	
-uai:7200217Y	ecole	Ecole élémentaire A. Camus Ile Rousse LCC Bilingue		Lotissement du Moulin à Vent	20220	L'Ile-Rousse	42.62863	8.93829	04 95 60 80 60	ce.7200217Y@ac-corse.fr	
-uai:7200218Z	ecole	Ecole élémentaire Monticello		Place Mairie	20220	Monticello	42.61646	8.95449	04 95 60 28 14	ce.7200218Z@ac-corse.fr	
-uai:7200220B	ecole	Ecole primaire Hameau Poggio Sta Réparata di Balagna		POGGIO	20220	Santa-Reparata-di-Balagna	42.60246	8.92818	04 95 60 19 04	ce.7200220B@ac-corse.fr	
-uai:7200237V	ecole	Ecole primaire Algajola bilingue LCC		Village	20220	Algajola	42.60839	8.86242	04 95 60 79 60	ce.7200237V@ac-corse.fr	
-uai:7200238W	ecole	Ecole primaire Aregno		VIGNOLA	20220	Aregno	42.58339	8.89687	04 95 61 70 25	ce.7200238W@ac-corse.fr	
-uai:7200240Y	ecole	Ecole primaire Cateri		CATTERI	20225	Cateri	42.56769	8.90420	04 95 36 99 03	ce.7200240Y@ac-corse.fr	
-uai:7200241Z	ecole	Ecole primaire Feliceto		FELICETO	20225	Feliceto	42.54292	8.93643	04 95 61 74 80	ce.7200241Z@ac-corse.fr	
-uai:7200243B	ecole	Ecole élémentaire Muro		VILLAGE	20225	Muro	42.54542	8.91458	04 95 61 77 57	ce.7200243B@ac-corse.fr	
-uai:7200710J	ecole	Ecole Primaire Calvi Cardellu Bilingue		Chemin Notre Dame de la Serra	20260	Calvi	42.55788	8.74766	04 95 65 00 71	ce.7200710J@ac-corse.fr	
-uai:7200757K	ecole	Ecole maternelle publique bilingue de Moncale		00 Maison communale	20214	Moncale	42.50992	8.83681	04 95 35 38 73	ce.7200757K@ac-corse.fr	
+finess:2A0001228	ehpad	EHPAD Noel Sarrola	SAS Villa Verde	Ld Riba	20167	Sarrola Carcopino	42.02539	8.84131	04 95 27 98 00		44815225600039	
+finess:2A0003612	ehpad	EHPAD Valle Longa - Cargese	Union des Mutuelles de Corse Sante	Rte de Pero	20130	Cargese	42.14445	8.59840	04 95 71 88 97		82750059600065	
+finess:2A0003653	handicap_adultes	FAM de Guagno	Association Hd2a	Guagno les Bains	20125	Poggiolo	42.17425	8.89170	04 95 23 68 54		79017725700058	
+finess:2A0004313	domicile	Per Elli Siempre a Fianca a Voi	Association Per Elli	L'Ustaria - Mezzavia	20167	Peri	42.00487	8.92064	04 20 04 35 88		82494794900023	
+finess:2A0004479	domicile	Per Elli Sempre a Fianca a Voi Buriccia	Association Per Elli	Buriccia	20167	Peri	42.00668	8.86347	06 29 97 06 00		82494794900049	
+finess:2A0005278	domicile	Association d'ADMR du Canton de Cruzzini-Cinarca	Federation ADMR Corse du Sud	Vla les Oliviers	20121	Azzana	42.11762	8.92483			35179362500010	
+finess:2A0005294	domicile	Association Locale I Dui Sorri-Carghjese	Federation ADMR Corse du Sud	Crs Jean Etienne Colonna	20160	Vico	42.16624	8.79726			51008042700014	
+finess:2A0005328	domicile	Association Locale ADMR les Deux Sevi	Federation ADMR Corse du Sud		20147	Osani	42.32415	8.63243			51008041900011	
+finess:2A0022851	ehpad	EHPAD Maison Jeanne d'Arc	Association Hd2a	A Vignarella	20160	Vico	42.16668	8.79818	04 95 26 60 91		79017725700025	
+finess:2B0003057	ehpad	Etabliss Heberg Personnes Agees Dependantes l'Age d'Or	Association l Age d Or	Av Dr Jacques Orsoni	20220	L Ile Rousse	42.63038	8.94194	04 95 60 10 80		38301112900012	
+finess:2B0003420	hopital	Smur de Calvi	Centre Hospitalier de Bastia	Rte Santa Maria	20260	Calvi	42.56610	8.75477	04 95 65 11 25		26200009400231	
+finess:2B0005359	hopital	CH Calvi	Centre Hospitalier de Calvi	Lieu Dit Guazzole	20260	Calvi	42.56752	8.75689	04 95 65 11 22		20003097100010	
+finess:2B0005680	domicile	SAAD du CIAS de l'Ile Rousse Balagne	CIAS de la Cc Ile-Rousse - Balagne	Ld E Padule	20220	L Ile Rousse	42.62595	8.93644	04 95 46 31 34		20004431100088	
+finess:2B0006175	domicile	Association Mosellane d'Aide aux Personnes Agees	Association Amapa	Av Paul Doumer	20220	L Ile Rousse	42.63220	8.94324	04 95 60 27 88		79107985800324	
+finess:2B0006290	domicile	Federation ADMR Calenzana	Federation ADMR Hte Corse	Bp 26	20214	Calenzana	42.50743	8.85544	04 95 48 12 08		35252524000011	
+finess:2B0006308	domicile	Federation ADMR Calvi	Federation ADMR Hte Corse	R des Ecoles	20260	Calvi	42.56792	8.75720	04 95 65 02 12			
+finess:2B0006357	domicile	Federation ADMR Ile Rousse	Federation ADMR Hte Corse	Place Delaunay	20220	L Ile Rousse	42.63650	8.93771	04 95 60 47 72			
+finess:2B0006373	residence	Residence Autonomie U Trifoliu Di a Vita de Ccirb	CIAS de la Cc Ile-Rousse - Balagne	E Traule	20220	Santa Reparata Di Balagna	42.60276	8.92864			20004431100096	
+finess:2B0006654	handicap_enfants	CAMSP Santa Reparata Di Balagna	Association Departementale des Pep		20220	Santa Reparata Di Balagna	42.60276	8.92864	04 95 45 40 73			
+finess:2B0007033	jour	Ptaa Prev’Anima Ile Rousse	Prev'Anima		20220	L Ile Rousse	42.63650	8.93771	04 95 30 30 10		93448699400015	
+mairie:021ef5f3-ad7c-4b87-bef7-728e1b141e12	mairie	Mairie de Santa-Reparata-di-Balagna			20220	Santa-Reparata-di-Balagna	42.60420	8.92985	04 95 60 08 68	mairie.santareparata@wanadoo.fr	21200316400010	
+mairie:063a55db-81c0-4587-bebc-6575c100bf1c	mairie	Mairie de Piana		1 Piazza di a Casa Cumuna	20115	Piana	42.23803	8.63638	04 95 27 80 28	mairie.piana@orange.fr	21200212500012	
+mairie:07a37f83-8c24-424b-a031-1df92ee021e4	mairie	Mairie de Lopigna		Le Village	20139	Lopigna	42.09631	8.85282	04 95 28 94 33	mairie.lopigna@orange.fr	21200144000016	
+mairie:0c058bd4-679e-40d8-841d-a904cae5d56d	mairie	Mairie de Zilia		266 Strada di Zilia	20214	Zilia	42.53062	8.90057	04 95 62 71 59	mairie.zilia380@orange.fr	21200361000012	
+mairie:0c709c05-82bc-451a-a655-0abd40beda60	mairie	Mairie de Rezza		Village	20121	Rezza	42.12547	8.94316	04 95 28 90 01	mairie.rezza@wanadoo.fr	21200259600014	
+mairie:13162761-392b-466a-8bc0-b314e7ae7ae3	mairie	Mairie de Montegrosso			20214	Montegrosso	42.53544	8.87398	04 95 62 72 78	mairie.de.montegrosso@wanadoo.fr	21200167100016	
+mairie:14e8181c-a075-476f-958f-0843e222f712	mairie	Mairie de Sari-d'Orcino		Acquà in sù	20151	Sari-d'Orcino	42.06237	8.82438	04 95 27 20 02	mairie@saridorcino.fr	21200270300016	
+mairie:16238647-b5e4-4364-8088-d411a4c97859	mairie	Mairie de Ota		9 Pargolello	20150	Ota	42.25242	8.68183	04 95 26 10 05	mairie@mairieota.fr	21200198600018	
+mairie:1de78d13-67c9-406a-8705-655b4d78e6bb	mairie	Mairie de Guagno		Village	20160	Guagno	42.16802	8.95275	04 95 28 31 24	commune-de-guagno@orange.fr	21200131700016	
+mairie:20075652-a43b-4cee-a5ea-8f2d5576a3c5	mairie	Mairie de Sant'Antonino		36 Village	20220	Sant'Antonino	42.58936	8.90503	04 95 61 78 38	mairiesantantonino@wanadoo.fr	21200296800015	
+mairie:200ecb16-b772-4859-bc47-1f8cf040d053	mairie	Mairie de Murzo		14 stretta di u pratu	20160	Murzo	42.16838	8.82720	04 95 26 68 60	mairie.murzo@orange.fr	21200174700014	
+mairie:205b1732-143e-461f-b8f6-192f299152ad	mairie	Mairie de Albertacce		62 stradadi u paglia orba	20224	Albertacce	42.32748	8.98401	04 95 48 01 05	mairie.albertacce@orange.fr	21200007900013	
+mairie:249c60c8-9cbb-434b-a888-4456661e5bb9	mairie	Mairie de Algajola		Place du Monument-aux-Morts	20220	Algajola	42.60816	8.86105	04 95 60 70 47	mairie.algajola@gmail.com	21200010300011	
+mairie:2849969d-ef44-4cc2-afe4-048498e2f381	mairie	Mairie de L'Île-Rousse		1 avenue David-Dary	20220	L'Île-Rousse	42.63732	8.93608	04 95 63 01 80	contact@lilerousse.fr	21200134100016	
+mairie:2936b2a5-fc92-49c5-aadb-d4c057dca492	mairie	Mairie de Galéria		Place de la Mairie	20245	Galéria	42.40893	8.64823	04 95 62 00 09	galeria.mairie@wanadoo.fr	21200121800016	
+mairie:2978034b-65b0-4e84-b863-e8bf0d2b567b	mairie	Mairie de Lumio		14 route territoriale 30	20260	Lumio	42.57946	8.83139	04 95 60 89 00	casacumuna@mairie-lumio.fr	21200150700012	
+mairie:33ee7706-b9cf-455a-b9df-e6214147630a	mairie	Mairie de Cargèse		Rue Marbeuf	20130	Cargèse	42.13477	8.59527	04 95 26 41 01	mairie@cargese.corsica	21200065700016	
+mairie:38a1dc52-f4c4-40bc-997d-3116ac870078	mairie	Mairie de Aregno		105 place de l'Église	20220	Aregno	42.58010	8.89512	04 95 61 70 34	mairie.aregno@orange.fr	21200020200011	
+mairie:3a2a7420-0ec3-4bcd-ba19-fab2c0b80903	mairie	Mairie de Moncale		Place de l'Église	20214	Moncale	42.50984	8.83692	04 95 62 71 12	moncale.mairie@wanadoo.fr	21200165500019	
+mairie:404d2703-b3f8-4f69-a973-0c107ce9b505	mairie	Mairie de Pioggiola		22 Stradone di u pase paesolu di e Burnulacce	20259	Pioggiola	42.53773	8.99824	04 95 61 90 07	mairiepioggiola@orange.fr	21200235600013	
+mairie:42de70e7-33d6-4f8a-afb7-29aa208480e3	mairie	Mairie de Avapessa			20225	Avapessa	42.56098	8.89385	04 95 61 74 10	mairie.avapessa@wanadoo.fr	21200025100018	
+mairie:4bedd782-53a4-4de0-bb3d-df07d9d1e237	mairie	Mairie de Appietto		164 Strada Lieutenant-Toussaint-Gozzi	20167	Appietto	42.01505	8.76713	04 95 22 80 53	mairie@appietto.corsica	21200017800013	
+mairie:4f8182e7-c2a5-4ed5-9faa-55a2859ea289	mairie	Mairie de Serriera		Place de la Mairie	20147	Serriera	42.30140	8.70865	04 95 26 14 44	mairiedeserriera@gmail.com	21200279400015	
+mairie:512a4441-a9ae-43a9-8696-6ef34ccf37db	mairie	Mairie de Calvi		Avenue Gérard Marche	20260	Calvi	42.56804	8.75723	04 95 65 82 00	secretariat@ville-calvi.corsica	21200050900019	
+mairie:5880226e-22b8-45e4-bcff-5737cf3d0480	mairie	Mairie de Carbuccia			20133	Carbuccia	42.04053	8.95567	04 95 52 81 25	mairiecarbuccia@gmail.com	21200062400016	
+mairie:597dde2c-54a5-44ab-9d4e-a6f2b7d392b1	mairie	Mairie de Calcatoggio		Place du Docteur-Versini	20111	Calcatoggio	42.02844	8.76638	04 95 52 22 83	mairiedecalcatoggio@wanadoo.fr	21200048300017	
+mairie:6a4cacaa-b715-47f9-9d7f-0c4ba6e5394d	mairie	Mairie de Cateri		146 entrée du Village	20225	Cateri	42.57174	8.89245	04 95 61 81 70	mairiedecateri@wanadoo.fr	21200084800011	
+mairie:6e74008f-90d2-4195-8205-eaf82c52b76d	mairie	Mairie de Partinello		Le Village	20147	Partinello	42.31205	8.68127	04 95 27 30 23	mairie.partinello@wanadoo.fr	21200203400016	
+mairie:6f65c753-d848-48a7-afc1-acd8dd9d92e8	mairie	Mairie de Muro			20225	Muro	42.54557	8.91339	04 95 61 72 16	muromairie@gmail.com	21200173900011	
+mairie:72cb0bb4-e22b-425e-b4b3-f34853ab7a39	mairie	Mairie de Pigna		5 piazza à a ghjesgia	20220	Pigna	42.59940	8.90272	04 95 61 77 30	mairiepigna@orange.fr	21200231500019	
+mairie:753b5483-1da8-4871-ad77-97aabef9b8bb	mairie	Mairie de Rosazia		Quartier Pianutoli	20121	Rosazia	42.10535	8.91863	04 95 28 90 99	commune.rosaz@orange.fr	21200262000012	
+mairie:792ceb5d-14ed-489e-90e4-cd18bf0575e0	mairie	Mairie de Sant'Andréa-d'Orcino		Route Départementale	20151	Sant'Andréa-d'Orcino	42.04730	8.80070	09 64 35 26 22	mairie.santandreadorcino@orange.fr	21200295000013	
+mairie:7d323d75-d777-4198-9d0c-b2c9e1af7e6c	mairie	Mairie de Casaglione		1 Piazza di a Casa Cumuna	20111	Casaglione	42.06901	8.78751	04 95 52 22 80	casaglione@orange.fr	21200070700019	
+mairie:844fedf0-933d-4c9a-9ec0-294821619d80	mairie	Mairie de Nessa		134 Preta Piana	20225	Nessa	42.55012	8.94854	04 95 61 73 93	mairiedenessa@orange.fr	21200175400010	
+mairie:8aa80af7-0af2-4099-b232-993e9129e003	mairie	Mairie de Balogna			20160	Balogna	42.17906	8.78036	04 95 26 68 27	mairie.balogna@orange.fr	21200028500016	
+mairie:8de097ff-382a-4c00-9fa9-acbac33e1bec	mairie	Mairie de Soccia			20125	Soccia	42.19001	8.91063	04 95 28 30 08	mairie@soccia.corsica	21200282800011	
+mairie:991e580b-4964-45df-9881-e7f32ca06c94	mairie	Mairie de Feliceto		344 strado di belgude	20225	Feliceto	42.54337	8.93597	04 95 61 71 20	mairie.feliceto@orange.fr	21200112700019	
+mairie:a3048ee6-a6be-4304-b0b5-a8cafcbaf269	mairie	Mairie de Marignana		Le Village	20141	Marignana	42.23245	8.80055	04 95 26 21 03	mairie.marignana894@orange.fr	21200154900014	
+mairie:a363b0c1-9d2e-4905-a61e-40a76e8703c2	mairie	Mairie de Azzana			20121	Azzana	42.11747	8.92486	04 95 28 91 42	mairie.azzana@orange.fr	21200027700013	
+mairie:a737557e-f59c-4672-a463-38cdba8d7b1c	mairie	Mairie de Pruno		95 Sorbulu	20213	Pruno	42.62249	8.91430	04 95 39 26 04	mairiedepruno@wanadoo.fr	21200252100012	
+mairie:aa8c3993-19f4-4ccc-8f53-e7c5aeb43a43	mairie	Mairie de Salice			20121	Salice	42.11985	8.90059	04 95 28 91 84	mairie.salice@orange.fr	21200266100016	
+mairie:ab2700c4-08a8-426f-abcb-f2f39073d6d3	mairie	Mairie de Vico		Place Casanelli	20160	Vico	42.16657	8.79780	04 95 26 60 58	contact@vico.corsica	21200348700015	
+mairie:ac717161-89a0-480c-9e8f-a8beb186fbea	mairie	Mairie de Osani		Le Village	20147	Osani	42.07830	8.72435	04 95 27 30 74	mairie.osani@gmail.com	21200197800015	
+mairie:ae9e8c03-f42a-4717-8fa4-e46d7940a5ab	mairie	Mairie de Letia			20160	Letia	42.18996	8.85028	04 95 26 63 24	commune-de-letia@wanadoo.fr	21200141600016	
+mairie:b77e0a70-0665-4e12-8238-36806872d287	mairie	Mairie de Arro		Le Village	20151	Arro	42.09323	8.81469	04 95 28 94 20	mairie.arro@wanadoo.fr	21200022800016	
+mairie:c051f2de-3e90-4517-b0a5-6091e75c9982	mairie	Mairie de Lavatoggio		26 A Teppa	20225	Lavatoggio	42.57418	8.87760	04 95 61 70 70	mairie.lavatoghju@orange.fr	21200138200010	
+mairie:c1aa63ed-b8e9-4ef3-8bee-40e996f97346	mairie	Mairie de Corbara			20256	Corbara	42.61516	8.90740	04 95 63 06 50	accueil@corbara.fr	21200093900018	
+mairie:c52c1056-e306-43c0-afa0-6ca60344a184	mairie	Mairie de Cannelle		Village	20151	Cannelle	42.04863	8.82151	04 95 27 21 13	mairiecannelle@orange.fr	21200060800019	
+mairie:cc0ce165-26dc-4b61-abb8-1f57f2addd4a	mairie	Mairie de Vero			20172	Vero	42.06228	8.93194	04 95 52 81 22	mairie.vero@orange.fr	21200345300017	
+mairie:cc48892f-291b-40d4-b22d-58d1941f62f2	mairie	Mairie de Renno		Hameau-de-Poggio	20160	Renno	42.21026	8.82712	04 95 26 65 35	contact@rennu.corsica	21200258800011	
+mairie:cc93a887-6294-4373-a004-8512b807d571	mairie	Mairie de Sarrola-Carcopino			20167	Sarrola-Carcopino	42.01432	8.83579	04 95 25 63 68	accueil@mairie-sarrolacarcopino.fr	21200271100019	
+mairie:cf9aec6a-bd5f-4a69-bd23-30d124cccbea	mairie	Mairie de Speloncato		Place du Village	20226	Speloncato	42.56133	8.98096	04 95 61 59 00	commune.speloncato@orange.fr	21200290100016	
+mairie:d39e226a-c4e6-4bd1-823c-e0e3426527fd	mairie	Mairie de Poggiolo		Le Village	20125	Poggiolo	42.17253	8.91083	04 95 28 39 90	commune-de-poggiolo@orange.fr	21200240600016	
+mairie:d75a6441-f9c3-4664-ba6f-2923a68d31a0	mairie	Mairie de Évisa			20126	Évisa	42.25347	8.80190	04 95 26 20 09	mairie-evisa@orange.fr	21200108500019	
+mairie:d9d8fd52-7cb0-4f35-8d02-1ed06490157b	mairie	Mairie de Ucciani			20133	Ucciani	42.04124	8.97660	04 95 52 80 02	mairie.ucciani@wanadoo.fr	21200330500019	
+mairie:dceff702-154c-4871-8bca-33e88c03f60d	mairie	Mairie de Coggia			20160	Coggia	42.11214	8.75364	04 95 52 22 45	secretariat@mairie-coggia.corsica	21200090500019	
+mairie:e23f22ff-2949-4dfb-8f3c-33da0cd8f6c5	mairie	Mairie de Asco			20276	Asco	42.40207	8.92043	04 95 47 82 07	mairie.asco@orange.fr	21200023600019	
+mairie:e69efd6f-277c-4371-83e5-3b1d268d83f9	mairie	Mairie de Peri		Piazza di A-Nunziata	20167	Peri	42.00403	8.92096	04 95 25 63 53	contact@peri.corsica	21200209100016	
+mairie:e6a86b86-8f18-4018-81cb-6299dec05cef	mairie	Mairie de Arbori		Le Village	20160	Arbori	42.14280	8.79750	04 95 26 63 50	mairie.arbori@orange.fr	21200019400010	
+mairie:e826958d-feaa-4d9e-9a6c-0afbcb56d103	mairie	Mairie de Cristinacce			20126	Cristinacce	42.24352	8.83099	04 95 26 20 42	mairie.cristinacce@orange.fr	21200100200014	
+mairie:ea48b1ff-0db0-422a-94f3-484718b69124	mairie	Mairie de Ville-di-Paraso		Centre du Village	20279	Ville-di-Paraso	42.56563	8.98576	04 95 61 50 81	mairie.ville.di.paraso@wanadoo.fr	21200352900014	
+mairie:ed11cdd7-9ca6-49c0-9556-e2e275beebd2	mairie	Mairie de Calenzana		1 Place du Monument	20214	Calenzana	42.50879	8.85548	04 95 62 70 08	accueil@calenzana.fr	21200049100010	
+mairie:ee93145c-4cf2-41c8-9e67-8b2b1fa9b6af	mairie	Mairie de Ambiegna		Le Village	20151	Ambiegna	42.09390	8.71216	04 95 52 29 50	mairie.ambiegna@orange.fr	21200014500012	
+mairie:f25ce168-e729-4555-a387-11acb6c56fa8	mairie	Mairie de Pastricciola		Village	20121	Pastricciola	42.14036	8.98410	04 95 28 91 85	mairiedepastricciola@orange.fr	21200204200019	
+mairie:f3741cdf-8579-4e1a-98ee-d0067f5ad3aa	mairie	Mairie de Manso		Hameau de Bargiana	20245	Manso	42.37765	8.77783	04 95 62 02 61	mairie@manso.fr	21200153100012	
+mairie:f4f31f41-d3a8-4261-96b3-4b5bde61e55b	mairie	Mairie de Tavaco			20167	Tavaco	42.03486	8.89925	04 95 52 84 88	commune-de-tavaco@orange.fr	21200323000019	
+mairie:f7ebb93f-fc3a-4da5-8981-f1092b269ebc	mairie	Mairie de Monticello		160 route de Monticello	20220	Monticello	42.61650	8.95398	04 95 60 05 71	mairie@monticello.fr	21200168900018	
+mairie:fd06a2ed-a370-4a32-a44c-4eb49c6ab25e	mairie	Mairie de Valle-di-Mezzana			20167	Valle-di-Mezzana	42.02181	8.82690	04 95 25 61 94	valle-di-mezzana@orange.fr	21200336200010	
+mairie:fd1b6be4-f3ce-40ba-981c-80964aa8282d	mairie	Mairie de Orto		Le Village	20125	Orto	42.18751	8.93172	04 95 28 32 86	mairie.orto@orange.fr	21200196000013	
+uai:6200174V	ecole	Ecole primaire Carbuccia		CARBUCCIA	20133	Carbuccia	42.04083	8.95341	04 95 52 89 67	ce.6200174V@ac-corse.fr		
+uai:6200192P	ecole	Ecole élémentaire Bilingue Mezzana		ZI Sarrola Carcopino	20167	Sarrola-Carcopino	42.02550	8.84144	04 95 25 65 70	ce.6200192P@ac-corse.fr		
+uai:6200193R	ecole	Ecole maternelle Bilingue  Sarrola Mezzana		ZI Sarrola Carcopino	20167	Sarrola-Carcopino	42.02550	8.84144	04 95 25 85 05	ce.6200193R@ac-corse.fr		
+uai:6200402T	ecole	Ecole primaire Sagone		SAGONE	20118	Vico	42.13062	8.70368	04 95 28 00 18	ce.6200402T@ac-corse.fr		
+uai:6200455A	ecole	Ecole primaire Appietto		APPIETTO	20167	Appietto	42.01513	8.76691	04 95 22 81 18	ce.6200455A@ac-corse.fr		
+uai:6200472U	ecole	Ecole primaire bilingue Sari d'Orcino		SARI D'ORCINO	20151	Sari-d'Orcino	42.06181	8.82582	04 95 27 20 47	ce.6200472U@ac-corse.fr		
+uai:6200476Y	ecole	Ecole primaire Peri		PERIPHERIQUE	20167	Peri	42.00487	8.92060	04 95 25 55 40	ce.6200476Y@ac-corse.fr		
+uai:6200478A	ecole	Ecole primaire Sarrola Carcopino		la tour	20167	Sarrola-Carcopino	42.01350	8.83157	04 95 25 86 84	ce.6200478A@ac-corse.fr		
+uai:6200480C	ecole	Ecole primaire Valle di Mezzana		VALLE DI MEZZANA	20167	Valle-di-Mezzana	42.02364	8.82416	04 95 25 62 21	ce.6200480C@ac-corse.fr		
+uai:6200493S	ecole	Ecole primaire Vero		VERO	20172	Vero	42.06366	8.93191	04 95 52 85 84	ce.6200493S@ac-corse.fr		
+uai:6200506F	ecole	Ecole élémentaire Julien Colonna Tiuccia		Hameau de Tiuccia	20111	Casaglione	42.06491	8.74042	04 95 52 29 81	ce.6200506F@ac-corse.fr		
+uai:6200521X	ecole	Ecole primaire Bilingue Evisa		EVISA	20126	Evisa	42.25358	8.80359	04 95 26 22 86	ce.6200521X@ac-corse.fr		
+uai:6200527D	ecole	Ecole primaire Piana		PIANA	20115	Piana	42.23827	8.63717	04 95 27 80 59	ce.6200527D@ac-corse.fr		
+uai:6200529F	ecole	Ecole primaire Ota		OTA	20150	Ota	42.25822	8.74586	04 95 26 11 74	ce.6200529F@ac-corse.fr		
+uai:6200530G	ecole	Ecole primaire Cargèse		Rue Colonnel Fieschi	20130	Cargèse	42.13576	8.59741	04 95 26 41 79	ce.6200530G@ac-corse.fr		
+uai:6200540T	ecole	Ecole primaire Bilingue Camille Borossi Vico		BARALDELLU	20160	Vico	42.16658	8.79780	04 95 26 64 17	ce.6200540T@ac-corse.fr		
+uai:6200696M	ecole	Ecole maternelle Ucciani		UCCIANI	20133	Ucciani	42.04304	8.97663	04 95 52 92 35	ce.6200696M@ac-corse.fr		
+uai:7200061D	ecole	Ecole maternelle privée Notre-Dame Ile Rousse		1 place Paoli	20220	L'Ile-Rousse	42.63401	8.93948	04 95 60 28 80	ce.7200061d@ac-corse.fr		
+uai:7200124X	ecole	Ecole élémentaire Bariani Calvi Bilingue		8 rue Albert 1er	20260	Calvi	42.56747	8.75736	04 95 65 03 02	ce.7200124X@ac-corse.fr		
+uai:7200125Y	ecole	Ecole élémentaire M.Dominique Loviconi Calvi Bilingue		6 rue Albert 1er	20260	Calvi	42.56746	8.75735	04 95 65 05 42	ce.7200125Y@ac-corse.fr		
+uai:7200200E	ecole	Ecole élémentaire J.Balestrini Calenzana		Quartier Villanova	20214	Calenzana	42.50660	8.85876	04 95 62 81 49	ce.7200200E@ac-corse.fr		
+uai:7200201F	ecole	Ecole maternelle  Calenzana Balestrini bilingue LCC		Quartier VILLANOVA	20214	Calenzana	42.50667	8.85915	04 95 62 80 85	ce.7200201F@ac-corse.fr		
+uai:7200204J	ecole	Ecole primaire Galéria		VILLAGE	20245	Galéria	42.40925	8.64836	04 95 62 78 84	ce.7200204J@ac-corse.fr		
+uai:7200207M	ecole	Ecole primaire Montemaggiore		Quartier Costa	20214	Montegrosso	42.53684	8.88683	04 95 62 85 30	ce.7200207M@ac-corse.fr		
+uai:7200208N	ecole	Ecole élémentaire Zilia		VILLAGE	20214	Zilia	42.52972	8.90391	04 95 62 86 43	ce.7200208N@ac-corse.fr		
+uai:7200210R	ecole	Ecole primaire Lumio		VILLAGE	20260	Lumio	42.57760	8.83288	04 95 60 89 03	ce.7200210R@ac-corse.fr		
+uai:7200211S	ecole	Ecole maternelle Calvi Bilingue		24 route de Santore	20260	Calvi	42.56050	8.75381	04 95 65 27 36	ce.7200211S@ac-corse.fr		
+uai:7200215W	ecole	Ecole élémentaire Corbara		VILLAGE	20220	Corbara	42.61753	8.90657	04 95 61 39 03	ce.7200215W@ac-corse.fr		
+uai:7200216X	ecole	Ecole maternelle Le Petit Prince Ile Rousse LCC Bilingue		Lotissement du Moulin à Vent	20220	L'Ile-Rousse	42.62863	8.93829	04 95 60 80 60	ce.7200216X@ac-corse.fr		
+uai:7200217Y	ecole	Ecole élémentaire A. Camus Ile Rousse LCC Bilingue		Lotissement du Moulin à Vent	20220	L'Ile-Rousse	42.62863	8.93829	04 95 60 80 60	ce.7200217Y@ac-corse.fr		
+uai:7200218Z	ecole	Ecole élémentaire Monticello		Place Mairie	20220	Monticello	42.61646	8.95449	04 95 60 28 14	ce.7200218Z@ac-corse.fr		
+uai:7200220B	ecole	Ecole primaire Hameau Poggio Sta Réparata di Balagna		POGGIO	20220	Santa-Reparata-di-Balagna	42.60246	8.92818	04 95 60 19 04	ce.7200220B@ac-corse.fr		
+uai:7200237V	ecole	Ecole primaire Algajola bilingue LCC		Village	20220	Algajola	42.60839	8.86242	04 95 60 79 60	ce.7200237V@ac-corse.fr		
+uai:7200238W	ecole	Ecole primaire Aregno		VIGNOLA	20220	Aregno	42.58339	8.89687	04 95 61 70 25	ce.7200238W@ac-corse.fr		
+uai:7200240Y	ecole	Ecole primaire Cateri		CATTERI	20225	Cateri	42.56769	8.90420	04 95 36 99 03	ce.7200240Y@ac-corse.fr		
+uai:7200241Z	ecole	Ecole primaire Feliceto		FELICETO	20225	Feliceto	42.54292	8.93643	04 95 61 74 80	ce.7200241Z@ac-corse.fr		
+uai:7200243B	ecole	Ecole élémentaire Muro		VILLAGE	20225	Muro	42.54542	8.91458	04 95 61 77 57	ce.7200243B@ac-corse.fr		
+uai:7200710J	ecole	Ecole Primaire Calvi Cardellu Bilingue		Chemin Notre Dame de la Serra	20260	Calvi	42.55788	8.74766	04 95 65 00 71	ce.7200710J@ac-corse.fr		
+uai:7200757K	ecole	Ecole maternelle publique bilingue de Moncale		00 Maison communale	20214	Moncale	42.50992	8.83681	04 95 35 38 73	ce.7200757K@ac-corse.fr		

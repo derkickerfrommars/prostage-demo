@@ -49,15 +49,17 @@ const DOSSIER = new URL('../annuaire/', import.meta.url);
 const [infos, tuiles] = await Promise.all(['infos.json', 'tuiles.json'].map((f) => fetch(new URL(f, DOSSIER)).then((r) => r.json())));
 const existantes = new Set(tuiles), chargees = new Map(), enPlus = new Map(), zones = new Map(), memoire = new Map(), parRef = new Map();
 const tuile = (nom) => chargees.get(nom) || chargees.set(nom, fetch(new URL(`${nom}.tsv`, DOSSIER)).then((r) => { if (!r.ok) throw new Error('annuaire'); return r.text(); }).then((t) => t.trimEnd().split('\n').map((l) => {
-  const [ref, type, n, gestionnaire, adresse, cp, ville, lat, lon, tel, email, siret] = l.split('\t');
-  const o = { ref, type, nom: n, gestionnaire: gestionnaire || null, adresse: adresse || null, cp, ville, lat: Number(lat), lon: Number(lon), tel: tel || null, email: email || null, siret: siret || null };
+  const [ref, type, n, gestionnaire, adresse, cp, ville, lat, lon, tel, email, siret, origine] = l.split('\t');
+  const o = { ref, type, nom: n, gestionnaire: gestionnaire || null, adresse: adresse || null, cp, ville, lat: Number(lat), lon: Number(lon), tel: tel || null, email: email || null, siret: siret || null, origine: origine || null };
   parRef.set(ref, o);
   return o;
 })).catch((e) => { chargees.delete(nom); throw e; })).get(nom);
-const transports = ouvrirTransports(async (nom) => {
-  const r = await reseau(new URL(`transports/${nom}`, DOSSIER));
+const transports = ouvrirTransports(async () => {
+  const r = await reseau(new URL('transports.bin.gz', DOSSIER));
   if (!r.ok) throw new Error('transports');
-  return nom.endsWith('.json') ? r.json() : new Uint8Array(await r.arrayBuffer());
+  // Certains serveurs décompressent déjà le fichier en route.
+  const o = new Uint8Array(await r.arrayBuffer());
+  return o[0] === 0x1f && o[1] === 0x8b ? new Uint8Array(await new Response(new Blob([o]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()) : o;
 });
 const annuaire = {
   infos, transports,
@@ -140,7 +142,7 @@ silence = false;
 
 /* ---------- Remplace le réseau pour /api/ ---------- */
 const CLE = 'prostage-demo-session';
-const SANS_BASE = /^\/api\/(annuaire|adresse|trajet|isochrone|transports)$/;
+const SANS_BASE = /^\/api\/(annuaire|adresse|trajets?|isochrone|transports)$/;
 globalThis.fetch = async (url, o = {}) => {
   if (typeof url !== 'string' || !url.startsWith('/api/')) return reseau(url, o);
   const methode = o.method || 'GET';

@@ -1,10 +1,11 @@
 import {
+  ORIGINES,
   FILIERES, NIVEAUX, PUBLICS, TYPES, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, CRITERES, NOTES,
   REGLES_DEFAUT, MODELES_DEFAUT, TRAJET_MAX, aujourdhui, plusJours, semaines,
 } from '../js/regles.js';
 import { hacher, verifier, jeton, empreinte } from './secrets.js';
 import { ouvrirSession, limiteur } from './auth.js';
-import { geocoder, trajet, isochrone, telephone } from './ouvertes.js';
+import { geocoder, trajet, trajets, isochrone, telephone } from './ouvertes.js';
 import { proposerAffectations, proposerReferents } from './appariement.js';
 
 export class Erreur extends Error {
@@ -328,7 +329,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
       .filter((b) => b.periode_id === periode.id && !['pause', 'refus'].includes(structures.get(b.structure_id)?.statut))
       .map((b) => ({ ...b, libres: b.places - affectations.filter((a) => a.berceau_id === b.id).length }))
       .filter((b) => b.libres > 0);
-    const transports = new Map(await Promise.all(eleves.filter((e) => e.lat != null).map(async (e) => [e.id, await annuaire.transports(e).catch(() => null)])));
+    const transports = new Map(await Promise.all(eleves.filter((e) => e.lat != null).map(async (e) => [e.id, await annuaire.transports(e, { detail: false }).catch(() => null)])));
     return { eleves, berceaux, structures, classes, periode, passes, regles: regles(), transports };
   }
 
@@ -447,8 +448,8 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
         const s = v.vue.periodes.find((x) => x.id === c.periode_id)?.stage;
         if (!s?.lat) non(404, "L'adresse de la structure n'est pas localisée");
         const de = (await geocoder(V.texte(180)(c.adresse))) || non(404, 'Adresse introuvable');
-        const { voiture, pied, velo } = await trajet(de, s);
-        return { depart: de.nom, voiture: voiture.minutes, pied: pied.minutes, velo: velo.minutes };
+        const [{ voiture, pied, velo }, tc] = await Promise.all([trajet(de, s), annuaire.transports(de).catch(() => null)]);
+        return { depart: de.nom, voiture: voiture.minutes, pied: pied.minutes, velo: velo.minutes, tc: tc?.vers(s) || null };
       }
       const r = db.transaction(() => (tuteur ? actionTuteur(portailTuteur(p.t), c) : actionEleve(portailEleve(p.t), c)));
       diffuser();
@@ -565,7 +566,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     'POST /api/import/structures': ({ u, c }) => db.transaction(() => {
       const bilan = { ajoutes: 0, erreurs: [], ids: [] };
       const lignes = Array.isArray(c.refs)
-        ? c.refs.slice(0, 600).map((r) => annuaire.parRef(String(r))).filter(Boolean).map(({ gestionnaire, ...l }) => ({ ...l, notes: gestionnaire && gestionnaire !== l.nom ? `Gestionnaire : ${gestionnaire}` : null }))
+        ? c.refs.slice(0, 600).map((r) => annuaire.parRef(String(r))).filter(Boolean).map(({ gestionnaire, origine, ...l }) => ({ ...l, notes: [gestionnaire && gestionnaire !== l.nom && `Gestionnaire : ${gestionnaire}`, ORIGINES[origine] && `Numéro : ${ORIGINES[origine]}`].filter(Boolean).join('\n') || null }))
         : (Array.isArray(c.lignes) ? c.lignes.slice(0, 1000) : []);
       lignes.forEach((l, n) => {
         try {
@@ -592,14 +593,14 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     'POST /api/transports': async ({ c }) => {
       const t = await annuaire.transports(lieu(c.de));
       if (!Array.isArray(c.vers) || c.vers.length > 3000) non(400, 'Liste de lieux invalide');
-      return t && { depuis: t.depuis, exact: t.exact, jour: t.jour, trajets: c.vers.map((x) => t.vers(lieu(x))) };
+      return t && { jour: t.jour, trajets: c.vers.map((x) => t.vers(lieu(x))) };
     },
     'POST /api/adresse': async ({ c }) => (await geocoder(V.texte(180)(c.q))) || non(404, 'Adresse introuvable. Ajoutez le code postal ou la commune.'),
     // Pour chaque lieu, les élèves qui peuvent s'y rendre en 1 h 15 au plus depuis leur commune, du plus proche au plus éloigné.
     'POST /api/transports/eleves': async ({ c }) => {
       if (!Array.isArray(c.vers) || c.vers.length > 300 || !Array.isArray(c.eleves) || c.eleves.length > 300) non(400, 'Liste invalide');
       const ids = new Set(c.eleves.map(Number)), lieux = c.vers.map(lieu);
-      const departs = await Promise.all(tous('eleves').filter((e) => ids.has(e.id) && e.lat != null).map(async (e) => [e.id, await annuaire.transports(e)]));
+      const departs = await Promise.all(tous('eleves').filter((e) => ids.has(e.id) && e.lat != null).map(async (e) => [e.id, await annuaire.transports(e, { detail: false })]));
       return lieux.map((l) => departs.map(([i, t]) => [i, t?.vers(l)?.minutes]).filter(([, m]) => m <= TRAJET_MAX).sort((x, y) => x[1] - y[1]));
     },
     'POST /api/trajet': ({ c }) => {
@@ -607,8 +608,14 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
       const cle = [de.lat, de.lon, a.lat, a.lon].map((x) => x.toFixed(4)).join('|');
       return ephemere(`trajet|${cle}`, async () => {
         const [t, tc] = await Promise.all([trajet(de, a), annuaire.transports(de).catch(() => null)]);
-        return { ...t, tc: tc?.exact ? tc.vers(a) : null };
+        return { ...t, tc: tc?.vers(a) || null };
       });
+    },
+    // Voiture ou vélo, vers 20 lieux au plus : un itinéraire calculé pour chacun.
+    'POST /api/trajets': async ({ c }) => {
+      const de = lieu(c.de), mode = c.mode === 'velo' ? 'velo' : 'voiture';
+      if (!Array.isArray(c.vers) || c.vers.length > 20) non(400, 'Liste de lieux invalide');
+      return trajets(de, c.vers.map(lieu), mode);
     },
     'POST /api/isochrone': ({ c }) => {
       const de = lieu(c), min = V.entier(5, 60)(c.minutes, 'durée') || 30, profil = c.profil === 'pedestrian' ? 'pedestrian' : 'car';
@@ -745,7 +752,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
   }
 
   const PUBLIQUES = ['/api/depart', '/api/installer', '/api/rejoindre', '/api/connexion', '/api/nouveau-mdp', '/api/portail/'];
-  const SANS_EFFET = ['/api/annuaire', '/api/adresse', '/api/trajet', '/api/isochrone', '/api/transports', '/api/transports/eleves'];
+  const SANS_EFFET = ['/api/annuaire', '/api/adresse', '/api/trajet', '/api/trajets', '/api/isochrone', '/api/transports', '/api/transports/eleves'];
   const table = Object.entries(routes).map(([cle, f]) => {
     const [methode, chemin] = cle.split(' ');
     return { methode, f, motif: new RegExp(`^${chemin.replace(/:(\w+)/g, (_, n) => `(?<${n}>${n === 'id' ? '\\d+' : '[\\w-]+'})`)}$`), publique: PUBLIQUES.some((x) => chemin.startsWith(x)), poids: chemin.includes(':id') ? 0 : 1 };

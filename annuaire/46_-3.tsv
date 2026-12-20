@@ -1,55 +1,55 @@
-finess:850000191	hopital	Hopital Dumonte	Hopital Dumonte	17 Imp du Puits Raymond	85350	L Ile d Yeu	46.72194	-2.35166	02 51 26 08 00		26850028700019
-finess:850002155	ehpad	EHPAD Residence les Mathurins	EHPAD de Beauvoir/Mer	16 R du Puits Pineau	85230	Beauvoir sur Mer	46.91307	-2.04217	02 51 93 88 00	accueil@lesmathurins.com	26850026100014
-finess:850002403	hopital	Centre de Medecine Physique et Readaptation - Croix Rouge	Croix Rouge Francaise	1 R Henri Dunant	85167	St Jean de Monts	46.79318	-2.03249	02 51 59 91 00		77567227226756
-finess:850003179	ehpad	EHPAD les Chenes Verts	CCAS de l'Ile d'Yeu	17 Imp du Puits Raymond	85350	L Ile d Yeu	46.72194	-2.35166	02 51 26 04 04		26850051900023
-finess:850003302	ehpad	EHPAD Residence la Foret	CCAS de St Jean de Monts	Av de la Foret	85167	St Jean de Monts	46.78336	-2.06698	02 51 58 03 82		26850072500026
-finess:850005257	ehpad	EHPAD Residence Gilles-Artus	CCAS Notre Dame de Monts	2 R des Quenouilles	85690	Notre Dame de Monts	46.82653	-2.12912	02 51 59 89 89		26850071700023
-finess:850005364	domicile	SAAD ADMR Beauvoir sur Mer	ADMR Beauvoir sur Mer	2 R des Ecoles	85230	Beauvoir sur Mer	46.91478	-2.04184	02 22 06 89 50		78637981800051
-finess:850006453	domicile	SAAD ADMR Noirmoutier-Noroit	ADMR Service Noirmoutier-Noroit	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 85 29 76 10		41115331500022
-finess:850011263	handicap_adultes	Etablissement Accueil Medicalise la Maison du Vent d'Espoir	Association Handi Espoir	47 R de St Jean de Monts	85690	Notre Dame de Monts	46.82601	-2.13179	02 51 59 92 00		
-finess:850012261	handicap_adultes	Etablissement Service d'Aide par le Travail les Quatre Vents	Association les Quatre Vents	8 R des Eloux	85740	L Epine	46.96942	-2.26318	02 51 35 88 00		
-finess:850012279	handicap_adultes	Foyer d'Hebergement les Quatre Vents	Association les Quatre Vents	8 R des Eloux	85740	L Epine	46.96942	-2.26318	02 51 35 88 00		
-finess:850012493	ehpad	EHPAD l'Estran	Federation ADMR Vendee	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 28 10 98 16		53505014000065
-finess:850018706	domicile	SAD ADMR de l'Ile d'Yeu	Federation ADMR Vendee	6 R Jules Vernes	85350	L Ile d Yeu	46.72105	-2.35108	02 51 58 38 67	ssiad.yeu.admr@orange.fr	78641574500086
-finess:850020470	ehpad	EHPAD Ernest Guerin	EHPAD Ernest Guerin	Che des Plumets	85167	St Jean de Monts	46.78696	-2.06292	02 51 59 96 96		26850034500023
-finess:850021619	domicile	SAD Aide et Soins ADMR de l'Ile de Noirmoutier	Federation ADMR Vendee	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 51 39 07 88		41115175600045
-finess:850021700	domicile	SAD Adamad Pays de Monts	Adamad	6 R des Essepes	85160	St Jean de Monts	46.79023	-2.02366	02 51 59 16 96		50827746400139
-finess:850023607	protection	Lieu Accueil Caval Cap Horn Familles Monoparentales	Caval	11 Che des Borderies	85350	L Ile d Yeu	46.71053	-2.31009	02 51 58 35 71		31008369600032
-finess:850027095	handicap_adultes	Foyer d'Hebergement les 4 Vents	Association les Quatre Vents	8 R des Eloux	85740	L Epine	46.96942	-2.26318	02 51 35 88 06		
-finess:850028036	residence	Residence Autonomie la Rocterie	C C a S	6 R de la Cure	85630	Barbatre	46.94317	-2.17916	02 51 39 68 58		26850152500045
-finess:850029091	residence	Residence Autonomie l'Abri Montois	Federation ADMR Vendee	10 Av des Yoles	85690	Notre Dame de Monts	46.83013	-2.13281	02 44 51 21 90		
-finess:850030131	domicile	SAAD ADMR de l'Ile d'Yeu	ADMR Aide et Services de l'Ile d'Yeu	41 R Gabriel Guisthau	85350	L Ile d Yeu	46.72361	-2.35042	02 51 58 38 67		78641574500060
-finess:850030248	domicile	SAAD ADMR Sud'Ile	ADMR de Sud'Ile	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 85 29 76 10		41076130800031
-finess:850030552	domicile	SAAD ADMR Saint Jean de Monts	ADMR St Jean de Monts Notre Dame Monts	1 R Henry Dunant	85160	St Jean de Monts	46.79318	-2.03249	02 51 59 02 15		78835839800055
-finess:850030859	domicile	SAAD Villas Ginkgos le Clos St Jean	Villas Ginkgos le Clos St Jean	6 R de l'Avenir	85160	St Jean de Monts	46.79186	-2.05815	02 51 58 11 00		79272029400018
-finess:850031824	domicile	SAAD Bien Dans SA Maison Beauvoir sur Mer	Bien Dans SA Maison	16 R Charles Gallet	85230	Beauvoir sur Mer	46.91550	-2.04244	06 77 13 61 29		84024582300116
-finess:850031956	domicile	SAAD Bien Dans SA Maison St Jean de Monts	Bien Dans SA Maison	27 R de Challans	85160	St Jean de Monts	46.79370	-2.05348	06 78 90 06 17		84024582300215
-finess:850032533	domicile	Saa Adamad Pays de Monts	Adamad	6 R des Essepes	85160	St Jean de Monts	46.79023	-2.02366	06 86 18 55 35		50827746400204
-finess:850033598	domicile	SAD Aide	CCAS de l'Ile d'Yeu	11 Quai de la Mairie	85350	L'Île-d'Yeu	46.72453	-2.34851			26850051900064
-mairie:4640dd78-fe05-48cd-91f2-1e12b8f38a95	mairie	Mairie de Notre-Dame-de-Monts		4 rue de la Barre	85690	Notre-Dame-de-Monts	46.83120	-2.13074	02 51 58 83 02	mairie@notredamedemonts.fr	21850164100011
-mairie:4ca0dc1a-bbaf-4619-b12d-836c360103f5	mairie	Mairie de L'Épine		20 rue de l'Hôtel-de-Ville	85740	L'Épine	46.97920	-2.26560	02 51 39 11 17	mairie@lepine-iledenoirmoutier.fr	21850083300015
-mairie:6fc7def4-0a0c-4227-93cf-b4271a076592	mairie	Mairie de Barbâtre		Rue de l'Église	85630	Barbâtre	46.94350	-2.18050	02 51 39 68 58	accueil.mairie@barbatre.fr	21850011400010
-mairie:797c36ef-6f45-4892-81e0-55e8c3a87eb3	mairie	Mairie de La Guérinière		2 place René-Ganachaud	85680	La Guérinière	46.96775	-2.23342	02 51 39 80 32	mairie@la-gueriniere.fr	21850106200010
-mairie:88fc8b68-e104-4163-b9f3-6e6d7f2aa28d	mairie	Mairie de Saint-Jean-de-Monts		18 rue de la Plage	85160	Saint-Jean-de-Monts	46.79154	-2.06437	02 51 59 97 00	mairie@mairie-saintjeandemonts.fr	21850234200015
-mairie:95a8291e-7525-461c-9261-11f8b9cd8f05	mairie	Mairie de Beauvoir-sur-Mer		Place de l'Hôtel-de-Ville	85230	Beauvoir-sur-Mer	46.91570	-2.04375	02 51 68 70 32	secretariat@mairie-beauvoirsurmer.fr	21850018900012
-mairie:af921b0c-a4e7-4eb8-8f86-a36c5c815aae	mairie	Mairie de Saint-Urbain		22 rue de l'Église	85230	Saint-Urbain	46.87592	-2.00799	02 51 68 73 34	contact@sainturbain.fr	21850273000011
-mairie:cb445476-5a4b-4b92-84d4-cf4340895cb5	mairie	Mairie de Noirmoutier-en-l'Île		1 place de l'Hôtel-de-Ville	85330	Noirmoutier-en-l'Île	46.99990	-2.24389	02 51 35 99 99	mairie@ville-noirmoutier.fr	21850163300018
-mairie:de0fa23b-84f3-4108-b4db-82ce4ab2b4af	mairie	Mairie de La Barre-de-Monts		34 route de Saint-Jean-de-Monts	85550	La Barre-de-Monts	46.88160	-2.11910	02 51 68 52 31	mairie@ville-labarredemonts.fr	21850012200013
-mairie:fef2728e-9094-4718-b5a1-68998d92fd8e	mairie	Mairie de L'Île-d'Yeu		11 quai de la Mairie	85350	L'Île-d'Yeu	46.72450	-2.34838	02 51 59 45 45	mairie@ile-yeu.fr	21850113800018
-uai:0850206M	ecole	Ecole primaire publique La Porte des Iles		4 chemin du Querruy	85550	La Barre-de-Monts	46.88583	-2.11838	02 51 68 58 39	ce.0850206M@ac-nantes.fr	
-uai:0850214W	ecole	Ecole primaire publique du Gois		1 RUE DU GROUPE SCOLAIRE	85230	Beauvoir-sur-Mer	46.91796	-2.04713	02 51 49 22 11	ce.0850214W@ac-nantes.fr	
-uai:0850341J	ecole	Ecole primaire publique du Ponant		77 route des Sicardières	85350	L'Ile-d'Yeu	46.71607	-2.35296	02 51 58 32 55	ce.0850341J@ac-nantes.fr	
-uai:0850413M	ecole	Ecole primaire publique Les Embruns		2 rue de l'Abreuvoir	85690	Notre-Dame-de-Monts	46.82722	-2.13097	02 51 58 86 69	ce.0850413M@ac-nantes.fr	
-uai:0850610B	ecole	Ecole primaire publique La Rose des Dunes		37 chemin de la Barre Raguideau	85630	Barbâtre	46.94447	-2.17780	02 51 39 63 78	ce.0850610B@ac-nantes.fr	
-uai:0850616H	ecole	Ecole primaire publique les tilleuls		25 rue Charlemagne	85740	L'Epine	46.97861	-2.26830	02 51 39 11 92	ce.0850616H@ac-nantes.fr	
-uai:0850618K	ecole	Ecole primaire publique Pierre Loti		5 place des Pinsonnières	85680	La Guérinière	46.96891	-2.23487	02 51 39 67 43	ce.0850618K@ac-nantes.fr	
-uai:0850629X	ecole	Ecole primaire publique de la Plage		Rue des Moulins	85160	Saint-Jean-de-Monts	46.78855	-2.07333	02 51 58 05 84	ce.0850629X@ac-nantes.fr	
-uai:0850686J	ecole	Ecole primaire privée notre dame de bordevert		1 PLACE DE L'EGLISE	85230	Saint-Gervais	46.90157	-2.00041	02 51 49 11 58	ce.0850686J@ac-nantes.fr	
-uai:0850706F	ecole	Ecole primaire privée saint-joseph		5 rue de la Sablière	85230	Saint-Urbain	46.87650	-2.01102	02 51 68 83 54	ce.0850706F@ac-nantes.fr	
-uai:0850750D	ecole	école primaire privée nazareth		14 rue du Calvaire	85690	Notre-Dame-de-Monts	46.83130	-2.13413	02 51 59 65 75	ce.0850750D@ac-nantes.fr	
-uai:0850815Z	ecole	école primaire privée mixte saint jean		76 rue du Général de Gaulle	85160	Saint-Jean-de-Monts	46.79391	-2.06350	02 51 58 02 98	ce.0850815Z@ac-nantes.fr	
-uai:0850983G	ecole	Ecole primaire privée mixte Saint Joseph		26 rue du 8 Mai	85230	Beauvoir-sur-Mer	46.91816	-2.04389	02 51 68 72 33	ce.0850983G@ac-nantes.fr	
-uai:0851017U	ecole	Ecole primaire privée Notre-Dame		Rue de la Rampe	85680	La Guérinière	46.96632	-2.23324	02 51 39 37 08	ce.0851017U@ac-nantes.fr	
-uai:0851034M	ecole	Ecole Primaire privée Notre-Dame du Port		55 rue du Puits Neuf	85350	L'Ile-d'Yeu	46.72134	-2.35355	02 51 58 30 86	ce.0851034M@ac-nantes.fr	
-uai:0851277B	ecole	Ecole primaire privée Notre-Dame du Sacré-Coeur		11 ROUTE DU MARAIS	85550	La Barre-de-Monts	46.88349	-2.11743	02 51 68 59 65	ce.0851277B@ac-nantes.fr	
-uai:0851568T	ecole	Ecole primaire publique L'Avocette		31 rue de la Croix de Mission	85230	Saint-Urbain	46.87679	-2.00922	02 51 55 94 06	ce.0851568T@ac-nantes.fr	
+finess:850000191	hopital	Hopital Dumonte	Hopital Dumonte	17 Imp du Puits Raymond	85350	L Ile d Yeu	46.72194	-2.35166	02 51 26 08 00		26850028700019	
+finess:850002155	ehpad	EHPAD Residence les Mathurins	EHPAD de Beauvoir/Mer	16 R du Puits Pineau	85230	Beauvoir sur Mer	46.91307	-2.04217	02 51 93 88 00	accueil@lesmathurins.com	26850026100014	
+finess:850002403	hopital	Centre de Medecine Physique et Readaptation - Croix Rouge	Croix Rouge Francaise	1 R Henri Dunant	85167	St Jean de Monts	46.79318	-2.03249	02 51 59 91 00		77567227226756	
+finess:850003179	ehpad	EHPAD les Chenes Verts	CCAS de l'Ile d'Yeu	17 Imp du Puits Raymond	85350	L Ile d Yeu	46.72194	-2.35166	02 51 26 04 04		26850051900023	
+finess:850003302	ehpad	EHPAD Residence la Foret	CCAS de St Jean de Monts	Av de la Foret	85167	St Jean de Monts	46.78336	-2.06698	02 51 58 03 82		26850072500026	
+finess:850005257	ehpad	EHPAD Residence Gilles-Artus	CCAS Notre Dame de Monts	2 R des Quenouilles	85690	Notre Dame de Monts	46.82653	-2.12912	02 51 59 89 89		26850071700023	
+finess:850005364	domicile	SAAD ADMR Beauvoir sur Mer	ADMR Beauvoir sur Mer	2 R des Ecoles	85230	Beauvoir sur Mer	46.91478	-2.04184	02 22 06 89 50		78637981800051	
+finess:850006453	domicile	SAAD ADMR Noirmoutier-Noroit	ADMR Service Noirmoutier-Noroit	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 85 29 76 10		41115331500022	
+finess:850011263	handicap_adultes	Etablissement Accueil Medicalise la Maison du Vent d'Espoir	Association Handi Espoir	47 R de St Jean de Monts	85690	Notre Dame de Monts	46.82601	-2.13179	02 51 59 92 00			
+finess:850012261	handicap_adultes	Etablissement Service d'Aide par le Travail les Quatre Vents	Association les Quatre Vents	8 R des Eloux	85740	L Epine	46.96942	-2.26318	02 51 35 88 00			
+finess:850012279	handicap_adultes	Foyer d'Hebergement les Quatre Vents	Association les Quatre Vents	8 R des Eloux	85740	L Epine	46.96942	-2.26318	02 51 35 88 00			
+finess:850012493	ehpad	EHPAD l'Estran	Federation ADMR Vendee	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 28 10 98 16		53505014000065	
+finess:850018706	domicile	SAD ADMR de l'Ile d'Yeu	Federation ADMR Vendee	6 R Jules Vernes	85350	L Ile d Yeu	46.72105	-2.35108	02 51 58 38 67	ssiad.yeu.admr@orange.fr	78641574500086	
+finess:850020470	ehpad	EHPAD Ernest Guerin	EHPAD Ernest Guerin	Che des Plumets	85167	St Jean de Monts	46.78696	-2.06292	02 51 59 96 96		26850034500023	
+finess:850021619	domicile	SAD Aide et Soins ADMR de l'Ile de Noirmoutier	Federation ADMR Vendee	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 51 39 07 88		41115175600045	
+finess:850021700	domicile	SAD Adamad Pays de Monts	Adamad	6 R des Essepes	85160	St Jean de Monts	46.79023	-2.02366	02 51 59 16 96		50827746400139	
+finess:850023607	protection	Lieu Accueil Caval Cap Horn Familles Monoparentales	Caval	11 Che des Borderies	85350	L Ile d Yeu	46.71053	-2.31009	02 51 58 35 71		31008369600032	
+finess:850027095	handicap_adultes	Foyer d'Hebergement les 4 Vents	Association les Quatre Vents	8 R des Eloux	85740	L Epine	46.96942	-2.26318	02 51 35 88 06			
+finess:850028036	residence	Residence Autonomie la Rocterie	C C a S	6 R de la Cure	85630	Barbatre	46.94317	-2.17916	02 51 39 68 58		26850152500045	
+finess:850029091	residence	Residence Autonomie l'Abri Montois	Federation ADMR Vendee	10 Av des Yoles	85690	Notre Dame de Monts	46.83013	-2.13281	02 44 51 21 90			
+finess:850030131	domicile	SAAD ADMR de l'Ile d'Yeu	ADMR Aide et Services de l'Ile d'Yeu	41 R Gabriel Guisthau	85350	L Ile d Yeu	46.72361	-2.35042	02 51 58 38 67		78641574500060	
+finess:850030248	domicile	SAAD ADMR Sud'Ile	ADMR de Sud'Ile	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 85 29 76 10		41076130800031	
+finess:850030552	domicile	SAAD ADMR Saint Jean de Monts	ADMR St Jean de Monts Notre Dame Monts	1 R Henry Dunant	85160	St Jean de Monts	46.79318	-2.03249	02 51 59 02 15		78835839800055	
+finess:850030859	domicile	SAAD Villas Ginkgos le Clos St Jean	Villas Ginkgos le Clos St Jean	6 R de l'Avenir	85160	St Jean de Monts	46.79186	-2.05815	02 51 58 11 00		79272029400018	
+finess:850031824	domicile	SAAD Bien Dans SA Maison Beauvoir sur Mer	Bien Dans SA Maison	16 R Charles Gallet	85230	Beauvoir sur Mer	46.91550	-2.04244	06 77 13 61 29		84024582300116	
+finess:850031956	domicile	SAAD Bien Dans SA Maison St Jean de Monts	Bien Dans SA Maison	27 R de Challans	85160	St Jean de Monts	46.79370	-2.05348	06 78 90 06 17		84024582300215	
+finess:850032533	domicile	Saa Adamad Pays de Monts	Adamad	6 R des Essepes	85160	St Jean de Monts	46.79023	-2.02366	06 86 18 55 35		50827746400204	
+finess:850033598	domicile	SAD Aide	CCAS de l'Ile d'Yeu	11 Quai de la Mairie	85350	L'Île-d'Yeu	46.72453	-2.34851			26850051900064	
+mairie:4640dd78-fe05-48cd-91f2-1e12b8f38a95	mairie	Mairie de Notre-Dame-de-Monts		4 rue de la Barre	85690	Notre-Dame-de-Monts	46.83120	-2.13074	02 51 58 83 02	mairie@notredamedemonts.fr	21850164100011	
+mairie:4ca0dc1a-bbaf-4619-b12d-836c360103f5	mairie	Mairie de L'Épine		20 rue de l'Hôtel-de-Ville	85740	L'Épine	46.97920	-2.26560	02 51 39 11 17	mairie@lepine-iledenoirmoutier.fr	21850083300015	
+mairie:6fc7def4-0a0c-4227-93cf-b4271a076592	mairie	Mairie de Barbâtre		Rue de l'Église	85630	Barbâtre	46.94350	-2.18050	02 51 39 68 58	accueil.mairie@barbatre.fr	21850011400010	
+mairie:797c36ef-6f45-4892-81e0-55e8c3a87eb3	mairie	Mairie de La Guérinière		2 place René-Ganachaud	85680	La Guérinière	46.96775	-2.23342	02 51 39 80 32	mairie@la-gueriniere.fr	21850106200010	
+mairie:88fc8b68-e104-4163-b9f3-6e6d7f2aa28d	mairie	Mairie de Saint-Jean-de-Monts		18 rue de la Plage	85160	Saint-Jean-de-Monts	46.79154	-2.06437	02 51 59 97 00	mairie@mairie-saintjeandemonts.fr	21850234200015	
+mairie:95a8291e-7525-461c-9261-11f8b9cd8f05	mairie	Mairie de Beauvoir-sur-Mer		Place de l'Hôtel-de-Ville	85230	Beauvoir-sur-Mer	46.91570	-2.04375	02 51 68 70 32	secretariat@mairie-beauvoirsurmer.fr	21850018900012	
+mairie:af921b0c-a4e7-4eb8-8f86-a36c5c815aae	mairie	Mairie de Saint-Urbain		22 rue de l'Église	85230	Saint-Urbain	46.87592	-2.00799	02 51 68 73 34	contact@sainturbain.fr	21850273000011	
+mairie:cb445476-5a4b-4b92-84d4-cf4340895cb5	mairie	Mairie de Noirmoutier-en-l'Île		1 place de l'Hôtel-de-Ville	85330	Noirmoutier-en-l'Île	46.99990	-2.24389	02 51 35 99 99	mairie@ville-noirmoutier.fr	21850163300018	
+mairie:de0fa23b-84f3-4108-b4db-82ce4ab2b4af	mairie	Mairie de La Barre-de-Monts		34 route de Saint-Jean-de-Monts	85550	La Barre-de-Monts	46.88160	-2.11910	02 51 68 52 31	mairie@ville-labarredemonts.fr	21850012200013	
+mairie:fef2728e-9094-4718-b5a1-68998d92fd8e	mairie	Mairie de L'Île-d'Yeu		11 quai de la Mairie	85350	L'Île-d'Yeu	46.72450	-2.34838	02 51 59 45 45	mairie@ile-yeu.fr	21850113800018	
+uai:0850206M	ecole	Ecole primaire publique La Porte des Iles		4 chemin du Querruy	85550	La Barre-de-Monts	46.88583	-2.11838	02 51 68 58 39	ce.0850206M@ac-nantes.fr		
+uai:0850214W	ecole	Ecole primaire publique du Gois		1 RUE DU GROUPE SCOLAIRE	85230	Beauvoir-sur-Mer	46.91796	-2.04713	02 51 49 22 11	ce.0850214W@ac-nantes.fr		
+uai:0850341J	ecole	Ecole primaire publique du Ponant		77 route des Sicardières	85350	L'Ile-d'Yeu	46.71607	-2.35296	02 51 58 32 55	ce.0850341J@ac-nantes.fr		
+uai:0850413M	ecole	Ecole primaire publique Les Embruns		2 rue de l'Abreuvoir	85690	Notre-Dame-de-Monts	46.82722	-2.13097	02 51 58 86 69	ce.0850413M@ac-nantes.fr		
+uai:0850610B	ecole	Ecole primaire publique La Rose des Dunes		37 chemin de la Barre Raguideau	85630	Barbâtre	46.94447	-2.17780	02 51 39 63 78	ce.0850610B@ac-nantes.fr		
+uai:0850616H	ecole	Ecole primaire publique les tilleuls		25 rue Charlemagne	85740	L'Epine	46.97861	-2.26830	02 51 39 11 92	ce.0850616H@ac-nantes.fr		
+uai:0850618K	ecole	Ecole primaire publique Pierre Loti		5 place des Pinsonnières	85680	La Guérinière	46.96891	-2.23487	02 51 39 67 43	ce.0850618K@ac-nantes.fr		
+uai:0850629X	ecole	Ecole primaire publique de la Plage		Rue des Moulins	85160	Saint-Jean-de-Monts	46.78855	-2.07333	02 51 58 05 84	ce.0850629X@ac-nantes.fr		
+uai:0850686J	ecole	Ecole primaire privée notre dame de bordevert		1 PLACE DE L'EGLISE	85230	Saint-Gervais	46.90157	-2.00041	02 51 49 11 58	ce.0850686J@ac-nantes.fr		
+uai:0850706F	ecole	Ecole primaire privée saint-joseph		5 rue de la Sablière	85230	Saint-Urbain	46.87650	-2.01102	02 51 68 83 54	ce.0850706F@ac-nantes.fr		
+uai:0850750D	ecole	école primaire privée nazareth		14 rue du Calvaire	85690	Notre-Dame-de-Monts	46.83130	-2.13413	02 51 59 65 75	ce.0850750D@ac-nantes.fr		
+uai:0850815Z	ecole	école primaire privée mixte saint jean		76 rue du Général de Gaulle	85160	Saint-Jean-de-Monts	46.79391	-2.06350	02 51 58 02 98	ce.0850815Z@ac-nantes.fr		
+uai:0850983G	ecole	Ecole primaire privée mixte Saint Joseph		26 rue du 8 Mai	85230	Beauvoir-sur-Mer	46.91816	-2.04389	02 51 68 72 33	ce.0850983G@ac-nantes.fr		
+uai:0851017U	ecole	Ecole primaire privée Notre-Dame		Rue de la Rampe	85680	La Guérinière	46.96632	-2.23324	02 51 39 37 08	ce.0851017U@ac-nantes.fr		
+uai:0851034M	ecole	Ecole Primaire privée Notre-Dame du Port		55 rue du Puits Neuf	85350	L'Ile-d'Yeu	46.72134	-2.35355	02 51 58 30 86	ce.0851034M@ac-nantes.fr		
+uai:0851277B	ecole	Ecole primaire privée Notre-Dame du Sacré-Coeur		11 ROUTE DU MARAIS	85550	La Barre-de-Monts	46.88349	-2.11743	02 51 68 59 65	ce.0851277B@ac-nantes.fr		
+uai:0851568T	ecole	Ecole primaire publique L'Avocette		31 rue de la Croix de Mission	85230	Saint-Urbain	46.87679	-2.00922	02 51 55 94 06	ce.0851568T@ac-nantes.fr		

@@ -1,8 +1,8 @@
 import { html, poster, essayer, avis, km, pl, sansAccent, duree, csv, telecharger } from '../lib.js';
 import { E, I, ui, periode, charger, nomE, reservee, courtU, derniere, places, elevesDe, stage, etatStage } from '../etat.js';
-import { TYPES, FILIERES, STATUTS, RESULTATS, TRAJET_MAX, distance } from '../regles.js';
+import { TYPES, FILIERES, STATUTS, RESULTATS, ORIGINES, TRAJET_MAX, distance } from '../regles.js';
 import { poser, tracer, dansZone } from '../carte.js';
-import { telLien, blocTrajet } from '../fiches.js';
+import { telLien, chercherTel, blocTrajet } from '../fiches.js';
 
 const t = { source: 'annuaire', depart: 'lycee', adresse: null, rayon: 20, types: null, q: '', temps: String(TRAJET_MAX), profil: 'tc', proches: new Map(), demande: '', tc: null, couvert: null, res: null, iso: null, choix: new Set(), attente: false, trajet: null, n: 0, limite: 60 };
 const DEPART = () => (t.depart === 'adresse' ? t.adresse : t.depart === 'lycee' ? (E.lycee.lat ? { ...E.lycee } : null) : (() => { const e = I.eleves.get(Number(t.depart)); return e?.lat ? { lat: e.lat, lon: e.lon, nom: `${nomE(e)}, ${e.ville}` } : null; })());
@@ -91,11 +91,11 @@ export function trouver() {
     <div class="tete"><h2>${t.attente ? 'Recherche…' : pl(t.res?.total > 600 && t.source === 'annuaire' && !t.iso ? t.res.total : l.length, 'structure')}${t.res?.total > 600 && t.source === 'annuaire' && !t.attente ? html` <small>(la carte montre les 600 plus proches)</small>` : ''}</h2>
       ${t.source === 'annuaire' && l.length > 0 && html`<div class="boutons"><button data-a="tr-export">Exporter (tableur)</button><button data-a="tr-tout">Tout cocher</button>${choisis.length > 0 && html`<button class="fort" data-a="tr-ajouter">Ajouter ${pl(choisis.length, 'structure')} au carnet</button>`}</div>`}</div>
     ${t.source === 'annuaire' && t.res?.avis.map((a) => html`<p class="bandeau">${a}</p>`)}
-    ${t.couvert && html`<p class="doux">En transports : durée médiane pour un départ ${t.depart === 'lycee' && t.couvert.exact ? '' : html`du centre de ${t.couvert.depuis} `}entre 7 h et 8 h 30, attente et marche comprises. Horaires du ${t.couvert.jour.split('-').reverse().join('/')}, Île-de-France Mobilités.</p>`}
+    ${t.couvert && html`<p class="doux">En transports : durée médiane pour un départ ${I.eleves.has(Number(t.depart)) ? 'du centre de sa commune ' : ''}entre 7 h et 8 h 30, attente et marche comprises. Horaires du ${t.couvert.jour.split('-').reverse().join('/')}, Île-de-France Mobilités.</p>`}
     <ul class="lieux">${l.slice(0, t.limite).map((x) => html`<li class="${x.s ? 'connu' : ''}">
       ${t.source === 'annuaire' && (x.s ? html`<span class="coche-vide"></span>` : html`<input type="checkbox" data-c="tr-choix" value="${x.cle}" ${t.choix.has(x.cle) ? html`checked` : ''} aria-label="Choisir ${x.nom}">`)}
-      <div><b>${x.s ? html`<button class="lien" data-a="fiche" data-type="structure" data-id="${x.s.id}">${x.s.nom}</button>` : x.nom}</b><span>${TYPES[x.type].nom}, ${x.ville}${x.gestionnaire && x.gestionnaire !== x.nom ? ` (${x.gestionnaire})` : ''}</span>${x.s && html`<span class="doux">${situation(x.s, p)}</span>`}${lesPlusProches(x)}</div>
-      <div class="cote">${telLien(x.s?.tel || x.tel) || html`<a class="doux" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=${encodeURIComponent(`${x.nom} ${x.ville} téléphone`)}">Chercher le numéro</a>`}${x.tc && html`<span><b>${duree(x.tc)}</b> ${x.lignes === 'À pied' ? 'à pied' : 'en transports'}</span>${x.lignes && x.lignes !== 'À pied' && html`<small class="doux">${x.lignes}</small>`}`}<button class="lien" data-a="tr-trajet" data-cle="${x.cle}">${km(x.km) || 'Trajet'}, voir le trajet</button></div></li>`)}</ul>
+      <div><b>${x.s ? html`<button class="lien" data-a="fiche" data-type="structure" data-id="${x.s.id}">${x.s.nom}</button>` : x.nom}</b><span>${TYPES[x.type].nom}, ${x.ville}${x.gestionnaire && x.gestionnaire !== x.nom ? ` (${x.gestionnaire})` : ''}</span>${x.adresse && html`<span class="doux">${x.adresse}</span>`}${x.s && html`<span class="doux">${situation(x.s, p)}</span>`}${lesPlusProches(x)}</div>
+      <div class="cote">${telLien(x.s?.tel || x.tel) || chercherTel(x)}${!x.s?.tel && x.origine && html`<small class="doux">${ORIGINES[x.origine]}</small>`}${x.tc && html`<span><b>${duree(x.tc)}</b> ${x.lignes === 'À pied' ? 'à pied' : 'en transports'}</span>${x.lignes && x.lignes !== 'À pied' && html`<small class="doux">${x.lignes}</small>`}`}<button class="lien" data-a="tr-trajet" data-cle="${x.cle}">${km(x.km) || 'Trajet'}, voir le trajet</button></div></li>`)}</ul>
     ${l.length > t.limite && html`<button data-a="tr-plus">Afficher la suite</button>`}
     ${!t.attente && d && !l.length ? html`<p class="vide">${types().size || t.source === 'stages' ? 'Aucune structure avec ces critères. Élargissez le rayon ou retirez le temps de trajet.' : 'Cochez au moins un type de structure.'}</p>` : ''}
   </div></div>`;
@@ -133,8 +133,8 @@ export const actionsTrouver = (rendre) => ({
     const d = DEPART(), r = await essayer(() => requete(d, { tout: true }));
     if (!r) return;
     const l = t.iso ? r.lieux.filter((x) => dansZone(x, t.iso)) : r.lieux;
-    telecharger('lieux-de-stage.csv', csv([['Type', 'Filières', 'Nom', 'Gestionnaire', 'Adresse', 'Code postal', 'Commune', 'Téléphone', 'E-mail', 'Minutes en transports', 'Lignes', 'Km'],
-      ...l.map((x) => [TYPES[x.type].nom, TYPES[x.type].filieres.join(', '), x.nom, x.gestionnaire, x.adresse, x.cp, x.ville, x.tel, x.email, x.tc ?? '', x.lignes, x.km.toFixed(1).replace('.', ',')])]));
+    telecharger('lieux-de-stage.csv', csv([['Type', 'Filières', 'Nom', 'Gestionnaire', 'Adresse', 'Code postal', 'Commune', 'Téléphone', 'Origine du numéro', 'E-mail', 'Minutes en transports', 'Lignes', 'Km'],
+      ...l.map((x) => [TYPES[x.type].nom, TYPES[x.type].filieres.join(', '), x.nom, x.gestionnaire, x.adresse, x.cp, x.ville, x.tel, ORIGINES[x.origine], x.email, x.tc ?? '', x.lignes, x.km.toFixed(1).replace('.', ',')])]));
   },
   'tr-filiere': (b) => { t.types = new Set(Object.entries(TYPES).filter(([k, v]) => k !== 'autre' && v.filieres.includes(b.dataset.v)).map(([k]) => k)); chercher(rendre); },
   'tr-plus': () => { t.limite += 100; rendre(); },

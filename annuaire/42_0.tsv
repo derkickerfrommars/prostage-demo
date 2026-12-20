@@ -1,205 +1,205 @@
-finess:310000013	hopital	Les Hopitaux de Luchon Centre Convalescence et Gerontologie	Les Hopitaux de Luchon	4 Av Alexandre Dumas	31110	Bagneres de Luchon	42.79118	0.59727	05 61 79 93 00		26310015800017
-finess:310003173	domicile	Service Soins Infirmiers Domicile Garonne-Layrisse	Fédération ADMR de la Haute-Garonne	2 R des Usines	31440	Marignac	42.91567	0.65096	05 61 94 33 08		49916399600048
-finess:310019443	handicap_adultes	ESAT l'Edelweiss	Association Resilience Occitanie-Reso	Av de Venasque	31110	Bagneres de Luchon	42.77928	0.59873	05 61 94 16 20		77558124200176
-finess:310019450	handicap_adultes	EANM Foyer Hebergement le Portilhon	Association Resilience Occitanie-Reso	R Albert Camus	31110	Bagneres de Luchon	42.79939	0.59865	05 61 95 83 24		77558124200226
-finess:310020375	domicile	SSIAD Pays de Luchon	Fédération ADMR de la Haute-Garonne	R le Bie	31110	Montauban de Luchon	42.79305	0.61015	05 62 00 39 69		49916399600030
-finess:310022223	ehpad	EHPAD Noelie Secail	Les Hopitaux de Luchon	618 Chemin Departemental	31510	Antichan de Frontignes	42.97356	0.66779	05 31 07 08 00		26310015800082
-finess:310038120	handicap_enfants	Ditep le Comminges -Cierp -Gaud	Asei	15 R du Pic du Gar	31440	Cierp Gaud	42.91160	0.63973			
-finess:310038260	domicile	SAAD ADMR de Marignac	Fédération ADMR de la Haute-Garonne	Pl Francois Gabas	31440	Marignac	42.91368	0.65818			99473161000014
-finess:310784558	hopital	Les Hopitaux de Luchon Centre de Reeducation Fonctionnelle	Les Hopitaux de Luchon	5 Crs des Quinconces	31110	Bagneres de Luchon	42.78507	0.59561	05 61 79 94 00		26310015800041
-finess:310784673	protection	Maison d'Enfants a Caractere Social le Cecire	Anras	2 Bd Ludovic Dardenne	31110	Bagneres de Luchon	42.78964	0.59671	05 61 79 02 18		30587411700586
-finess:310785332	ehpad	EHPAD Era Caso	Association Edenis	Av du Bois Chantant	31110	Montauban de Luchon	42.79148	0.60263	05 61 79 37 90		33479505100385
-finess:310786884	domicile	SAAD CCAS Bagneres de Luchon	CCAS Bagneres de Luchon	23 All d'Etigny	31110	Bagneres de Luchon	42.78913	0.59254	05 61 94 68 80		26310101600032
-finess:310788021	ehpad	EHPAD Gabriel Rouy	Les Hopitaux de Luchon	1 Bd Charles de Gaulle	31110	Bagneres de Luchon	42.79382	0.59695	05 61 79 94 00		26310015800058
-finess:650004450	handicap_adultes	Maison d'Accueil Specialisee de Siradan	Asei	4 Av de la Barousse	65370	Siradan	42.96894	0.61723	05 62 99 24 09		77558122600815
-finess:650004955	domicile	Saas du Secteur d' Arreau	Fd des Associations ADMR des Hautes-Py	7 Av de la Gare	65240	Arreau	42.90708	0.35915	05 62 98 68 95		45054794800015
-finess:650006240	domicile	SAAD ADMR Arreau	ADMR Arreau	15 Grand Rue	65240	Arreau	42.90525	0.35881	05 62 98 61 68		77710258300062
-finess:650006349	domicile	Saa Bigorre Services a Domicile	Bigorre Services a Domicile	12 R Saint Exupere	65240	Arreau	42.90656	0.35853	05 62 49 29 16		50321740800015
-finess:650783749	ehpad	EHPAD les Logis d'Aure a Guchen	Fondation Partage et Vie	5 Che de la Magnette	65240	Guchen	42.86654	0.33810	05 62 39 91 78		43997564000046
-finess:650789175	ehpad	EHPAD Sainte-Marie a Siradan	SARL Maison de Retraite Sainte-Marie	4 Che Bouvour	65370	Siradan	42.96872	0.62266	05 62 99 24 01		38993272400013
-mairie:01efcb17-af91-4eee-911d-637b126d7c75	mairie	Mairie de Cazaux-Fréchet-Anéran-Camors		Le Village	65240	Cazaux-Fréchet-Anéran-Camors	42.83085	0.42022	05 62 99 65 20	com-cazaux-frechet-aneran-camors@orange.fr	21650141100013
-mairie:02d38012-553a-4359-8c36-a5f5d542c4bc	mairie	Mairie de Juzet-de-Luchon		1 place de la Mairie	31110	Juzet-de-Luchon	42.80860	0.60941	05 61 79 35 42	mairie@juzedeluchon.com	21310244500011
-mairie:052fb5da-c097-4678-b109-b06e8e4a28ba	mairie	Mairie de Pailhac		Place de la Mairie	65240	Pailhac	42.90938	0.36529	05 62 98 66 10	commune.pailhac@orange.fr	21650354000017
-mairie:06d966df-e676-4419-a3e6-d6b52549a5ee	mairie	Mairie de Ens		Le Village	65170	Ens	42.80635	0.33923	05 62 39 56 09	commune.ens@orange.fr	21650157700011
-mairie:0b4e4dd2-4db7-4bc9-b05c-46c7c94a921f	mairie	Mairie de Cazaux-Debat		4 rue Louis-et-Maria-Rey	65590	Cazaux-Debat	42.88910	0.38408	05 62 40 19 34	mairiedecazauxdebat@orange.fr	21650140300010
-mairie:0cddc962-2f76-4a1b-8ec0-1dab75377416	mairie	Mairie de Saint-Lary-Soulan		Place de la Mairie	65171	Saint-Lary-Soulan	42.81539	0.32089	05 62 40 87 87	mairie@mairie-saint-lary.fr	21650388800010
-mairie:0f89b4e8-885f-4ead-aaee-d962976daa49	mairie	Mairie de Viella		Le Village	65120	Viella	42.87646	0.01279	09 80 90 22 56	mairie.viella@gmail.com	21650463900016
-mairie:142c0137-28cc-479d-8527-d98479924fe0	mairie	Mairie de Billière		Village	31110	Billière	42.81100	0.52679	05 61 79 31 45	commune-de-billiere@orange.fr	21310068800018
-mairie:15a9bde1-7424-4045-bf95-c980dd2b5d75	mairie	Mairie de Herran		Place de la Mairie	31160	Herran	42.97270	0.91429	05 61 97 54 84	mairie@herran.fr	21310236100010
-mairie:170422ec-85ea-4e74-ac46-e6f338b791fa	mairie	Mairie de Fos		Place de la Mairie	31440	Fos	42.87238	0.73659	05 61 79 41 61	mairie@fos31.fr	21310190000016
-mairie:1729e639-5353-4396-b399-213fd69500b7	mairie	Mairie de Augirein			09800	Augirein	42.93127	0.91656	05 61 96 78 62	communeaugirein@orange.fr	21090027000013
-mairie:183ccc8e-bea6-4a31-8d2e-34e75320aea8	mairie	Mairie de Signac		Place de la Mairie	31440	Signac	42.90502	0.62802	05 61 79 50 04	mairie-signac@orange.fr	21310548900016
-mairie:1988f434-888c-4edc-b2ea-2b6e0e91c201	mairie	Mairie de Antras		4 rue des bleuets	09800	Antras	42.88297	0.94263	05 34 09 05 41	commune-d-antras@orange.fr	21090011400013
-mairie:1a9be17a-2252-47e7-a945-ac55551bd69b	mairie	Mairie de Esterre		2 rue de l'Église	65120	Esterre	42.87451	0.00689	05 62 92 89 74	contact@mairie-esterre.fr	21650173400018
-mairie:1b1fb9b8-ea3d-411f-b11e-fde6535b8408	mairie	Mairie de Viey		5 carrero det Centre	65120	Viey	42.88188	0.02363	05 62 92 92 95	mairiedeviey@orange.fr	21650469600016
-mairie:1b355781-e2a8-4d7a-9da4-b555c46e092d	mairie	Mairie de Gouaux-de-Luchon		Le Village	31110	Gouaux-de-Luchon	42.85525	0.62084	05 61 79 14 50	mairie.gouaux.de.luchon@wanadoo.fr	21310222100016
-mairie:1dde7b7b-4b15-4071-b005-0c14ad0deedf	mairie	Mairie de Argut-Dessous		23 Place de la Mairie	31440	Argut-Dessous	42.88882	0.71774	05 61 79 27 33	mairie.argutdessous@orange.fr	21310015900010
-mairie:1e5b4c4d-a02b-454c-81bf-2063b6af8185	mairie	Mairie de Estensan		2 place de la Mairie	65170	Estensan	42.81860	0.34375	05 62 39 52 04	mairie.estensan@wanadoo.fr	21650172600014
-mairie:1f78c7c1-3379-43ab-b4db-a9be39327fef	mairie	Mairie de Jézeau		Le Village	65240	Jézeau	42.90179	0.38304	05 62 40 19 57	mairie.jezeau@wanadoo.fr	21650234400015
-mairie:1fe95cb1-95b6-400f-aeff-a3f4e5f98e91	mairie	Mairie de Trébons-de-Luchon		Le Village	31110	Trébons-de-Luchon	42.80336	0.56615	05 61 94 27 85	mairie.trebons.luchon@orange.fr	21310559600018
-mairie:2171c98b-a072-4f1b-8f7b-e75e502b9272	mairie	Mairie de Grust		12 chemin des lavoirs	65120	Grust	42.88932	0.03223	09 79 00 01 55	mairiedegrust@orange.fr	21650210400013
-mairie:22e3622d-a1a2-4dba-9afe-425b0690aa81	mairie	Mairie de Arguenos		1 place des fontaines	31160	Arguenos	42.97082	0.72399	05 61 88 84 02	mairie.arguenos@orange.fr	21310014200016
-mairie:231947ae-e293-4041-a445-9645e45621df	mairie	Mairie de Bezins-Garraux		Place de la Mairie	31440	Bezins-Garraux	42.93285	0.69703	05 61 79 47 87	mairie.bezins-garraux@orange.fr	21310067000016
-mairie:24cc3a6b-16f7-4a14-a096-74c48fecac54	mairie	Mairie de Moustajon		2 place de la Mairie	31110	Moustajon	42.81503	0.59751	05 61 79 21 57	communemoustajon@wanadoo.fr	21310394800013
-mairie:252a79cd-edba-4a21-9695-8b3accf396fb	mairie	Mairie de Tramezaïgues		1 place de la Mairie	65170	Tramezaïgues	42.79716	0.28847	05 62 39 47 79	contact@mairie-tramezaygues.fr	21650450600017
-mairie:2672d319-22e9-4090-8f04-713b0a52bb10	mairie	Mairie de Cazarilh		Le Village	65370	Cazarilh	42.95722	0.58165	05 62 39 39 64	mairie.cazarilhbarousse@orange.fr	21650139500018
-mairie:284ed943-5c1d-4c0b-80b9-f0a7a0417acd	mairie	Mairie de Fréchet Aure		3 rue de l'Eglise	65240	Fréchet-Aure	42.93149	0.37146	05 62 40 17 65	frechet.aure.mairie@orange.fr	21650180900018
-mairie:2a21406e-4c14-4ef6-98bf-e15e9ff48274	mairie	Mairie de Saint-Lary		24 route de Portet	09800	Saint-Lary	42.93085	0.89349	05 61 96 81 08	secretariat@saint-lary-ariege-pyrenees.com	21090267200018
-mairie:2ca9ccb6-0b76-4dc4-9f5f-2daee1d478f6	mairie	Mairie de Gembrie		194 rue de l'église	65370	Gembrie	42.98943	0.57534	05 62 39 24 17	mairiegembrie@wanadoo.fr	21650193200018
-mairie:2f482945-b915-4c70-97e6-7928814675d5	mairie	Mairie de Ancizan		1 place de la Mairie	65440	Ancizan	42.87320	0.33806	05 62 39 92 29	secretariat@ancizan.fr	21650006600016
-mairie:2fb0f649-d42f-4727-b83a-2efdd12e8ba9	mairie	Mairie de Sengouagnet		6 place de la Mairie	31160	Sengouagnet	42.98609	0.78869	05 61 88 84 11	mairie.sengouagnet.31160@gmail.com	21310544800012
-mairie:30e6a99f-b92c-41ef-b9fc-bd9e55fc8bc9	mairie	Mairie de Sarrancolin		5 rue de l'Hôtel-de-Ville	65410	Sarrancolin	42.96680	0.37760	05 62 98 77 30	mairie@sarrancolin.fr	21650408400015
-mairie:31189275-1a44-41fb-ae8c-73302499223e	mairie	Mairie de Cier-de-Luchon		605 rue de l'Antenac	31110	Cier-de-Luchon	42.85611	0.60061	05 61 79 13 05	contact@cier-de-luchon.fr	21310142100013
-mairie:31844e59-ace8-4dcd-903c-fc14f4a5fc33	mairie	Mairie de Grailhen		Place de la Mairie	65170	Grailhen	42.84681	0.36098	05 62 40 04 19	commune.grailhen@wanadoo.fr	21650208800018
-mairie:3192c9eb-fcb4-41de-a4f5-aadabd262578	mairie	Mairie de Argein		30 route de Luchon	09800	Argein	42.93100	0.99282	05 61 96 78 90	commune.argein@wanadoo.fr	21090014800011
-mairie:31ecae98-7998-4895-b1ea-a442c8a92021	mairie	Mairie de Loudervielle		Village	65240	Loudervielle	42.80871	0.42063	05 62 99 65 70	mairiedeloudervielle@orange.fr	21650283100011
-mairie:3590e071-9f83-4ca4-87b6-0dc4b69aef37	mairie	Mairie de Thèbe		Village	65370	Thèbe	42.96506	0.58982	05 62 39 22 11	mairiedethebe@gmail.com	21650441500011
-mairie:381651c3-0e2a-4b5a-a933-901a6b672a6f	mairie	Mairie de Aspin-Aure		Village	65240	Aspin-Aure	42.93162	0.34100	05 62 40 10 47	commune.aspin.aure@orange.fr	21650039700015
-mairie:3856a942-24b5-43bb-b63a-b89c8a20982d	mairie	Mairie de Sost		50 route du Cap-de-la-Lane	65370	Sost	42.92510	0.55816	05 62 39 22 00	commune-de-sost@orange.fr	21650431600011
-mairie:39d155ef-d3a6-4ed6-8499-22f6eee8ca0f	mairie	Mairie de Benque-Dessous-et-Dessus		24 route d'Escostès	31110	Benque-Dessous-et-Dessus	42.81560	0.55362	05 61 79 21 80	mairie.benquedd@orange.fr	21310064700014
-mairie:3a0727fe-7072-47ae-a9bc-cba3c153aa03	mairie	Mairie de Génos		Le Village	65240	Génos	42.81097	0.40404	05 62 99 68 01	communedegenos.65@orange.fr	21650195700015
-mairie:3aeea93d-0fb5-4b0d-9424-854ab237afb4	mairie	Mairie de Gouaux		Le Village	65240	Gouaux	42.86452	0.36140	05 62 39 93 79	mairie.gouaux@orange.fr	21650205400010
-mairie:3ef10bec-8502-4112-b6fe-f6c676f1d88a	mairie	Mairie de Azet		6 Carrère de debat	65170	Azet	42.81126	0.35140	05 62 40 08 20	mairie.azet@orange.fr	21650058700011
-mairie:3f59d6d0-796d-49cf-a57a-d372f5812eef	mairie	Mairie de Binos		Le Village	31440	Binos	42.90077	0.61758	05 61 79 46 04	mairiedebinos@orange.fr	21310590100010
-mairie:4093955a-20db-4564-9baf-f85e25850b94	mairie	Mairie de Ore		10 rue de la Mairie	31510	Ore	42.97533	0.64945	05 61 79 67 30	mairie.ore@orange.fr	21310405200013
-mairie:44e73dc9-ec01-4595-b08f-0419cb34e6df	mairie	Mairie de Ilhet		15 impasse de la Mairie	65410	Ilhet	42.96373	0.38237	05 62 98 75 67	commune.ilhet@orange.fr	21650228600018
-mairie:47670cc0-f61b-4213-aefb-6f3434a22119	mairie	Mairie de Bagiry		1076 route de Luchon	31510	Bagiry	42.97895	0.62807	05 61 79 68 12	mairie.bagiry@orange.fr	21310041500016
-mairie:4a3e2503-99ae-4278-b76b-174417436b91	mairie	Mairie de Bordères-Louron		3 Rue du Louda	65590	Bordères-Louron	42.87209	0.39470	05 62 99 92 20	mairie@borderes-louron-ilhan.fr	21650099100015
-mairie:4c7306b2-748e-4059-a780-ee7399b70c18	mairie	Mairie de Boutx		Rue Gaty-Lépo	31440	Boutx	42.91890	0.71788	05 61 79 40 81	mairie@boutx.fr	21310085200010
-mairie:4c9e3210-723e-4280-9a62-ddc7436c21fa	mairie	Mairie de Galié		11 rue des Treize-Ponts	31510	Galié	42.98913	0.63294	05 61 79 68 36	secretariat@galie.fr	21310207200013
-mairie:4fc9970d-447d-47a7-a598-5333a3bfffa2	mairie	Mairie de Bourisp		2 rue de la Fontaine	65170	Bourisp	42.82845	0.33850	05 62 39 47 49	communebourisp@orange.fr	21650106400010
-mairie:4feba19b-976a-43c6-95f5-dea8cc31b7a5	mairie	Mairie de Lege		27 route de la Layrisse	31440	Lège	42.87693	0.60953	05 61 79 40 56	communedelege@orange.fr	21310290800018
-mairie:5104deba-b214-4b7a-9ae7-2db634744b55	mairie	Mairie de Barrancoueu		13 rue Saint-Martin	65240	Barrancoueu	42.90919	0.33427	05 62 40 96 24	mairie.barrancoueu@orange.fr	21650066000016
-mairie:536789f2-68f9-4e3e-8ecb-1414d86eebac	mairie	Mairie de Germ-Louron		Le Village	65240	Germ-Louron	42.79339	0.42601	05 62 99 66 94	mairie.germ@orange.fr	21650199900017
-mairie:54ec9a5f-1f1b-40d1-b7b9-0be3eeb855fe	mairie	Mairie de Cazaunous		2 rue de la salle	31160	Cazaunous	42.98592	0.73471	05 61 88 84 22	commune-de-cazaunous@orange.fr	21310131400010
-mairie:5636e7a8-ff68-4f48-94b0-c87bddf992c8	mairie	Mairie de Juzet-d'Izaut		1040 route des Cols	31160	Juzet-d'Izaut	42.97809	0.75866	05 61 88 85 16	mairie-juzetdizaut@orange.fr	21310245200017
-mairie:5647ab31-5324-4639-bc8a-3c6a21a0d6f4	mairie	Mairie de Guchen		3 place de l'Église	65240	Guchen	42.86251	0.33907	05 62 39 91 54	mairie.guchen@orange.fr	21650212000019
-mairie:5ebea7a6-bee1-4742-9012-ff28b3a8406f	mairie	Mairie de Saint-Aventin		75 route du Col de Peyresourde	31110	Saint-Aventin	42.80633	0.54446	05 61 79 21 72	mairie-st-aventin@wanadoo.fr	21310470600014
-mairie:5ebf5cbc-afce-4db8-b1a0-250201ac840b	mairie	Mairie de Fronsac		3 place Jean-Pierre-Ferrere	31440	Fronsac	42.95082	0.64849	05 61 79 63 11	mairie.fronsac34@orange.fr	21310199100015
-mairie:5ff0ae8d-aa23-49dd-934a-830c0ebe7a5b	mairie	Mairie de Burgalays		Place du Château	31440	Burgalays	42.89417	0.62891	05 61 79 70 10	commune-de-burgalays@orange.fr	21310092800018
-mairie:60df4387-e6e4-4a5a-96fe-d500859a9dfc	mairie	Mairie de Vielle-Aure		7 place de la Fontaine	65170	Vielle-Aure	42.82982	0.32691	05 62 39 58 93	contact@mairie-vielle-aure.fr	21650465400015
-mairie:60f6efee-0b5c-4057-8118-1c5a05b36281	mairie	Mairie de Lourde		3 route de Ore	31510	Lourde	42.97899	0.65748	05 61 79 65 27	commune.lourde@orange.fr	21310306200013
-mairie:614dce63-2b8e-4896-8060-17a500442406	mairie	Mairie de Sers		8 rue de la fontaine	65120	Sers	42.88701	0.03795	05 62 92 84 87	mairie.sers@wanadoo.fr	21650424100011
-mairie:64019dc5-0b70-4ec7-a038-f73fbc625519	mairie	Mairie de Chaum		2 camin de Palanquetto	31440	Chaum	42.93571	0.65324	05 61 79 55 57	mairie.chaum@orange.fr	21310139700015
-mairie:64ae6695-f5be-4c17-9a9d-380e23ae3b3d	mairie	Mairie de Ardengost		Village	65240	Ardengost	42.92533	0.40131	06 27 24 26 92	ardengost.mairie@hotmail.fr	21650023100016
-mairie:65654636-fdfa-4e1f-b6a5-7e04e8852c9a	mairie	Mairie de Cazeaux-de-Larboust		Rue de l'École	31110	Cazeaux-de-Larboust	42.74551	0.56356	05 61 79 43 01	mairiecazeauxdelarboust@wanadoo.fr	21310133000016
-mairie:67955f63-faaa-4a3c-bc1f-4d8ce6460d26	mairie	Mairie de Saléchan		16 place de la Mairie	65370	Saléchan	42.95622	0.62910	05 62 99 32 30	mairie.salechan@orange.fr	21650398700010
-mairie:699a2a75-a986-4c52-92f8-d72cf0d81d44	mairie	Mairie de Saccourvielle		40 rue du Moulin	31110	Saccourvielle	42.81570	0.56274	05 61 79 81 67	mairiesaccourvielle@gmail.com	21310465600011
-mairie:6a36a987-99b2-4adb-a0f5-4383d0c5649e	mairie	Mairie de Orgibet		Route des Pyrénées	09800	Orgibet	42.93417	0.93823	05 61 96 70 36	mairie.orgibet@wanadoo.fr	21090219300015
-mairie:6a36af6f-e80a-4687-b36a-2211f3fea216	mairie	Mairie de Adervielle-Pouchergues		1 place de la mairie	65240	Adervielle-Pouchergues	42.81935	0.40359	05 62 99 67 92	mairiedadervielle@wanadoo.fr	21650483700016
-mairie:6b64ed9a-cdf2-4f15-a856-2ed746808293	mairie	Mairie de Sode		Place de la Mairie	31110	Sode	42.81651	0.61554	05 62 00 58 90	commune-de-sode@orange.fr	21310549700019
-mairie:6c81734d-ef35-40c1-ab37-797a225e9612	mairie	Mairie de Moncaup		Rue du Lavoir	31160	Moncaup	42.97822	0.70565	05 61 88 83 40	mairiedemoncaup@wanadoo.fr	21310348400019
-mairie:6cc26062-6835-4a58-95ad-7672d756bdd3	mairie	Mairie de Beyrède-Jumet-Camous		1 route de Couplau	65410	Beyrède-Jumet-Camous	42.95725	0.37575	05 62 98 70 57	secretariat@mairie-beyredejumetcamous.fr	20008767400012
-mairie:6cfec67c-93dc-488a-a58d-0c93f57817f1	mairie	Mairie de Ferrère		Le Village	65370	Ferrère	42.95301	0.53720	05 62 39 23 65	commune-de-ferrere@orange.fr	21650175900015
-mairie:6e166400-152a-4984-b058-3590586d676e	mairie	Mairie de Guchan		Le Village	65170	Guchan	42.84798	0.35004	05 62 39 97 46	commune-de-guchan@orange.fr	21650211200016
-mairie:6fa95d85-2952-41a1-bab8-e50b462f4458	mairie	Mairie de Grézian		8 rue de la Moulette	65240	Grézian	42.86922	0.34997	05 62 39 97 06	commune-de-grezian@orange.fr	21650209600011
-mairie:6ff5886a-6a2f-46f5-8aca-cc707b43ebaa	mairie	Mairie de Lançon		4 route d'Arreau	65240	Lançon	42.88597	0.36657	05 62 99 65 64	commune-de-lancon@orange.fr	21650255900018
-mairie:7162b41f-1475-4f18-bbae-f9428a0fe5fc	mairie	Mairie de Saint-Pé-d'Ardet		17 route de Fronsac	31510	Saint-Pé-d'Ardet	42.98375	0.67102	05 61 79 68 31	mairie-saintpedardet@wanadoo.fr	21310509100010
-mairie:72ff0374-9535-4b84-a7d7-6af73ea46753	mairie	Mairie de Milhas		1 route de Paloumère	31160	Milhas	42.98806	0.80654	05 61 88 51 81	commune-de-milhas@orange.fr	21310342700018
-mairie:767e04c3-821d-41c4-a114-812c6100ba29	mairie	Mairie de Razecueillé		101 route de la peyrolise	31160	Razecueillé	42.96800	0.79856	05 61 88 84 15	mairie.razecueille@wanadoo.fr	21310447400019
-mairie:7827db11-1465-4b49-a115-bb7b4cee5b68	mairie	Mairie de Galey		4 place du Village	09800	Galey	42.93563	0.91461	05 61 04 71 83	commune.galey@orange.fr	21090129400012
-mairie:78babb22-b2d3-4427-8431-bf09b61e26cc	mairie	Mairie de Artigue		11 rue des Troupeaux	31110	Artigue	42.83113	0.61984	05 61 79 03 19	commune.artigue@orange.fr	21310019100013
-mairie:796b729f-8cfa-482d-a4d7-28ee2056d8c4	mairie	Mairie de Mauléon-Barousse		Rue de la République	65370	Mauléon-Barousse	42.95789	0.56724	05 62 39 23 18	mairie.mauleon.barousse@orange.fr	21650305200013
-mairie:83c3500d-ecda-4ab1-a513-ec9822891ba8	mairie	Mairie de Cierp-Gaud		1 rue du Château	31440	Cierp-Gaud	42.91402	0.63858	05 61 79 50 73	mairie@cierpgaud.fr	21310144700018
-mairie:83d828c4-bda7-4fc9-a732-1dc9ba83d7ba	mairie	Mairie de Buzan			09800	Buzan	42.94184	0.96340	05 61 96 14 38	mairie.buzan@wanadoo.fr	21090069200018
-mairie:84440dba-e854-4fa0-ba68-dfaa4b42385d	mairie	Mairie de Villeneuve		2 impasse de l'École	09800	Villeneuve	42.93784	0.98431	05 61 96 85 68	mairie.villeneuve09@wanadoo.fr	21090335700015
-mairie:8670416f-43a2-47d4-ad72-26a79d7c31cd	mairie	Mairie de Bonac-Irazein		Le Village	09800	Bonac-Irazein	42.87810	0.97470	05 34 14 03 60	bonacirazein@orange.fr	21090059300018
-mairie:8a64a171-17c6-4054-9c62-fd0bf1660fcb	mairie	Mairie de Oô		1 route d'Astau	31110	Oô	42.76663	0.50088	05 61 79 14 30	mairie@oo.fr	21310404500017
-mairie:8e703416-9063-4b2b-97c7-7e3160724497	mairie	Mairie de Garin		1 Route de Cathervielle	31110	Garin	42.81035	0.50602	05 61 79 04 24	mairie-garin@wanadoo.fr	21310213000019
-mairie:9080f2a0-51a6-4753-8e35-c3a1046342a4	mairie	Mairie de Portet-de-Luchon		Route du Peyresourde	31110	Portet-de-Luchon	42.81257	0.48498	05 61 94 35 54	mairie.portetdeluchon@wanadoo.fr	21310432600011
-mairie:90adafe7-1c29-4b83-bb2a-8d0160f9360e	mairie	Mairie de Eup		31 rue du Pic-du-Gar	31440	Eup	42.92678	0.68672	05 61 79 40 79	mairie.eup@orange.fr	21310177700018
-mairie:941e36cd-70ed-464c-ac5e-e9401982bc37	mairie	Mairie de Portet-d'Aspet		Place de la Mairie	31160	Portet-d'Aspet	42.94121	0.86476	05 61 96 81 76	mairie.portetdaspet@orange.fr	21310431800018
-mairie:945c0061-cef2-417e-be6e-386288ced334	mairie	Mairie de Gaudent		10 rue de la Mairie	65370	Gaudent	42.99374	0.56705	05 62 39 21 78	commgaudent@orange.fr	21650186600018
-mairie:96167016-7a76-450e-a1cc-8715e5298eb3	mairie	Mairie de Balacet		Le Village	09800	Balacet	42.88402	0.98123	05 61 04 95 44	mairiebalacet@wanadoo.fr	21090034600011
-mairie:99c6a0ec-f171-404a-baa3-6afa229e4618	mairie	Mairie de Saint-Jean-du-Castillonnais		6 Carréra Granu	09800	Saint-Jean-du-Castillonnais	42.93085	0.89350	05 61 96 79 99	mairie.st-jean@orange.fr	21090263100014
-mairie:9a29ebda-037c-45ea-944e-daaa627a125a	mairie	Mairie de Betpouey		Place de la Mairie	65120	Betpouey	42.88185	0.03304	05 62 92 90 08	mairie.betpouey@orange.fr	21650089200015
-mairie:9a88a99b-b09f-4c04-b230-0f9988b10a57	mairie	Mairie de Barèges		Place Urbain-Cazaux	65120	Barèges	42.89670	0.06457	05 62 92 68 01	mairie.bareges@orange.fr	21650481100011
-mairie:9b09247c-3870-471d-8156-6ee7e6b92d63	mairie	Mairie de Castillon-de-Larboust		1 place de l'Église	31110	Castillon-de-Larboust	42.80539	0.53372	05 61 79 15 19	mairie.castillondelarboust@orange.fr	21310123100016
-mairie:9c9c81bb-e406-45b9-b000-074fe794f663	mairie	Mairie de Sailhan		Place Bertrand-Menvielle	65170	Sailhan	42.82028	0.33398	05 62 39 51 13	commune-de-sailhan@orange.fr	21650384700016
-mairie:9d64070a-05e7-4009-92dd-809f7573d6f2	mairie	Mairie de Cadeilhan-Trachère		Le Village	65170	Cadeilhan-Trachère	42.81705	0.31492	05 62 39 56 66	mairie.cadeilhan-trachere@orange.fr	21650117100013
-mairie:9d6578ce-e66b-4983-80f6-21c2dbc8d029	mairie	Mairie de Baren		Place de la Mairie	31440	Baren	42.86879	0.62238	05 61 88 12 49	baren.mairie@hotmail.com	21310046400014
-mairie:a1c8b079-2acd-4d9c-ac72-c5f204bbf01c	mairie	Mairie de Guran		4 place de la Mairie	31440	Guran	42.89028	0.61688	05 61 88 59 77	commune-de-guran@orange.fr	21310235300017
-mairie:a6aa528c-68a0-4232-9e33-55d0f81e0c72	mairie	Mairie de Saint-Béat-Lez		2 avenue Gallieni	31440	Saint-Béat-Lez	42.91377	0.69313	05 61 79 40 05	contact@st-beat-lez.fr	20008119800018
-mairie:a6ded4a5-7333-429f-8fe9-c424e7b28040	mairie	Mairie de Aragnouet		Hameau Fabian	65170	Aragnouet	42.79817	0.26942	05 62 39 62 63	aragnouet@mairie-aragnouet.com	21650017300010
-mairie:a91df16d-690f-485a-9161-a52308991643	mairie	Mairie de Saint-Paul-d'Oueil		809 rue de l'Antenac	31110	Saint-Paul-d'Oueil	42.82947	0.55064	05 62 00 19 44	mairie.saint.paul.doueil@orange.fr	21310508300017
-mairie:a9bcaa01-0b67-46f7-a3ca-d394caf27685	mairie	Mairie de Gavarnie-Gèdre		Place Julien-Soulere	65120	Gavarnie-Gèdre	42.78640	0.01914	05 62 92 48 59	mairie.gavarniegedre@gmail.com	20006030900016
-mairie:aa71260a-9659-4b00-807d-aa204ecabebc	mairie	Mairie de Caubous		Place de la Mairie	31110	Caubous	42.85083	0.52258	05 61 79 24 60	mairiedecaubous@ozone.net	21310127200010
-mairie:ab85a071-fdc2-4fb9-9b3b-44efa9cabd83	mairie	Mairie de Camparan		Village	65170	Camparan	42.83836	0.35390	05 62 39 55 77	mairiecamparan@wanadoo.fr	21650124700011
-mairie:ac066c50-5f82-47ba-bbb1-a9f8ba14afc6	mairie	Mairie de Aucazein		5 place du Village	09800	Aucazein	42.93515	0.97486	05 61 04 71 72	mairie.aucazein@orange.fr	21090025400017
-mairie:adaae9fc-7ccb-4a5b-a6bf-2d956be0ab19	mairie	Mairie de Bareilles		Village	65240	Bareilles	42.89695	0.42419	05 62 98 67 41	commune-de-bareilles@orange.fr	21650064500017
-mairie:b0183e25-d647-4611-8913-d1631a44ab8a	mairie	Mairie de Samuran		19 rue Saint Vincent	65370	Samuran	42.98775	0.59361	05 62 40 97 21	mairiedesamuran65@gmail.com	21650402700014
-mairie:b0d32ec0-2e08-410d-8727-3ffbd592c12e	mairie	Mairie de Salles-et-Pratviel		Place de la Mairie	31110	Salles-et-Pratviel	42.82966	0.60528	05 61 79 18 71	salles.et.pratviel@wanadoo.fr	21310524000013
-mairie:b15b1d64-547d-4b6d-8cca-0a2d11024286	mairie	Mairie de Nistos		6 route du Sausset	65150	Nistos	42.98642	0.46069	05 62 99 03 27	commune.nistos@wanadoo.fr	21650329200015
-mairie:b39c9a98-26e8-4664-a08d-c0eeb7b5d07d	mairie	Mairie de Esbareich		Le Village	65370	Esbareich	42.94489	0.56130	05 62 39 20 39	communedesbareich@orange.fr	21650158500014
-mairie:b63d137d-937f-4d29-8d56-0f59b0965263	mairie	Mairie de Bourg-d'Oueil		Place de la Mairie	31110	Bourg-d'Oueil	42.85939	0.49881	05 61 79 60 42	mairiedebourgdoueil@ozone.net	21310081100016
-mairie:b6559832-80de-4810-b003-388d78e819ce	mairie	Mairie de Bazus-Aure		6 carrère Guiro	65170	Bazus-Aure	42.85631	0.34960	05 62 39 96 02	mairie-bazus-aure@wanadoo.fr	21650075100013
-mairie:be849a5b-aa02-4b63-9ca3-44ad367cbbfa	mairie	Mairie de Antichan		5 rue de Soulas	65370	Antichan	42.99370	0.58214	05 62 99 29 40	mairie.antichan65@gmail.com	21650014000019
-mairie:bf57b81c-46ad-49bd-8f48-9ec514571da7	mairie	Mairie de Loudenvielle		3 place de la Mairie	65510	Loudenvielle	42.79563	0.41283	05 62 99 68 02	mairie.de.loudenvielle@wanadoo.fr	20006032500012
-mairie:c1dc5e55-103d-4889-ae9b-cbb410c47e1b	mairie	Mairie de Troubat		1 chemin du Sarradet	65370	Troubat	42.91820	0.63730	05 62 39 23 48	mairietroubat@orange.fr	21650453000017
-mairie:c85699dd-96a2-4cda-befe-28bb7a30e138	mairie	Mairie de Poubeau		Place de la Mairie	31110	Poubeau	42.81273	0.49766	05 61 79 23 13	mairie.poubeau@wanadoo.fr	21310434200018
-mairie:ca70910f-3f78-4a27-8a6e-aff4d923dd3b	mairie	Mairie de Arreau		1 place de la Mairie	65240	Arreau	42.90470	0.35932	05 62 40 75 60	mairie-arreau@orange.fr	21650031400010
-mairie:cb6ef28e-fe9f-4177-ad90-7b2cba552904	mairie	Mairie de Frontignan-de-Comminges		Place de la Mairie	31510	Frontignan-de-Comminges	42.97118	0.65624	05 61 79 67 52	mairie.frontignandecomminges@wanadoo.fr	21310200700019
-mairie:cc0d84d8-810a-48ff-8dde-e81f0793ff79	mairie	Mairie de Cazaux Layrisse		Place de la Mairie	31440	Cazaux-Larysse	42.86855	0.60392			21310132200013
-mairie:cc2f3fc0-3f78-4d9d-aa43-eb92604c7e0a	mairie	Mairie de Vielle-Louron		Le Village	65240	Vielle-Louron	42.83316	0.40286	05 62 99 65 63	commune-de-vielle-louron@orange.fr	21650466200018
-mairie:cc4911b4-c66d-4998-99bf-5ae6b8ba1759	mairie	Mairie de Fougaron		15 rue Tuc-de-Peyre	31160	Fougaron	42.98586	0.93129	05 61 90 29 26	contact@fougaron.fr	21310191800018
-mairie:ccb75ba3-ac83-4448-95df-65e26e16a87f	mairie	Mairie de Antignac		Avenue de Luchon	31110	Antignac	42.82490	0.60033	05 61 79 17 71	mairie.antignac31@orange.fr	21310010000014
-mairie:ce4c88f8-a236-4132-a005-7d6690b0d65f	mairie	Mairie de Jurvielle		73 rue de la Fontaine des Cerdans	31110	Jurvielle	42.81741	0.48733	05 61 79 14 54	mairie-de.jurvielle@laposte.net	21310242900015
-mairie:cf4cbda8-f503-4714-ac05-f82381f5c8c2	mairie	Mairie de Mont		Place Jacques-et-Geneviève-Laporte	65240	Mont	42.81622	0.42952	05 62 99 69 50	mairie.mont.65@orange.fr	21650317700018
-mairie:cf527350-57bb-4cc4-868b-4cbd81dff6a5	mairie	Mairie de Antichan-de-Frontignes		13 route de Col-des-Ares	31510	Antichan-de-Frontignes	42.97370	0.66781	05 61 94 32 36	commune-antichandefrontignes@orange.fr	21310009200013
-mairie:d12cbe02-34ca-4e36-8f3b-627718b22b34	mairie	Mairie de Sainte-Marie		Le Village	65370	Sainte-Marie	42.97232	0.62072	05 62 99 38 36	commune-de-sainte-marie@orange.fr	21650391200018
-mairie:d191005b-00c6-419e-aaf9-01018f265372	mairie	Mairie de Aulon		82 Place du Village	65240	Aulon	42.85124	0.29633	05 62 39 96 83	communeaulon@wanadoo.fr	21650046200017
-mairie:d229d801-309f-40b5-9375-fb4f115d328a	mairie	Mairie de Arbas		1 Place de la Mairie	31160	Arbas	42.99567	0.90701	05 61 97 51 15	secretariat@arbas.fr	21310011800016
-mairie:d635ebef-3f60-452c-95a4-c49405a306ef	mairie	Mairie de Sireix		21 Route du Lac-d'Estaing	65400	Sireix	42.97477	0.14822	05 62 97 41 00	communedesireix@orange.fr	21650428200015
-mairie:d646eddb-46f6-4316-b78a-1753c7be9010	mairie	Mairie de Siradan		2 chemin de l'Anglade	65370	Siradan	42.96880	0.62267	05 62 99 24 14	mairie.siradan@wanadoo.fr	21650427400012
-mairie:d6cbf4fb-c972-48f6-b296-443974389afc	mairie	Mairie de Ourde		Le Village	65370	Ourde	42.95926	0.55590	05 62 39 22 01		21650347400019
-mairie:d71e8781-ee1b-448a-a8d2-8bf1c8481579	mairie	Mairie de Estarvielle		Village	65240	Estarvielle	42.81961	0.41563	06 82 39 30 26	commune.estarvielle@orange.fr	21650171800011
-mairie:d9fd8645-97c6-48db-b984-e5755121ac4d	mairie	Mairie de Avajan		Le Village	65240	Avajan	42.84247	0.40627	05 62 99 65 83	communeavajan@orange.fr	21650050400016
-mairie:da2fdbe3-a30d-483d-a35c-1a7515938006	mairie	Mairie de Ris		Village	65590	Ris	42.88759	0.39784	05 62 99 63 10	commune-de-ris@orange.fr	21650379700013
-mairie:db680096-ea11-49f8-b598-9771bb2611e3	mairie	Mairie de Salsein		63 Cami de la Messo	09800	Salsein	42.93100	0.99282	05 61 96 86 66	salsein.mairie@orange.fr	21090279700013
-mairie:dd49c0de-11e7-436e-9393-5625e25f9726	mairie	Mairie de Cirès		Place de la Mairie	31110	Cirès	42.85278	0.51756	05 61 79 18 88	mairie.de.cires@orange.fr	21310146200017
-mairie:df4fd8ed-8698-45e4-8815-9826e226cbf2	mairie	Mairie de Cadéac		Place de la Fontaine	65240	Cadéac	42.89013	0.34889	05 62 98 65 94	mairie.cadeac@orange.fr	21650116300010
-mairie:df96935e-7ecf-495a-9f69-2d4d311ec81c	mairie	Mairie de Sentein		Place de l'Église	09800	Sentein	42.87478	0.95377	05 61 96 73 92	secretariat@mairie-sentein.fr	21090290400015
-mairie:e0d1dc22-2304-4bb7-810d-223834442229	mairie	Mairie de Illartein		9 chemin de Reygoune	09800	Illartein	42.93623	0.96574	05 61 04 71 84	mairie.illartein@orange.fr	21090141900015
-mairie:e25d7d45-28d0-4783-a529-50f61f23a201	mairie	Mairie de Gouaux-de-Larboust		36 routes des Agudes	31110	Gouaux-de-Larboust	42.79441	0.48908	05 61 79 17 82	gouaux.de.larboust@orange.fr	21310221300013
-mairie:e3232752-ab87-4992-8f28-b9384f31eea1	mairie	Mairie de Melles		Place de la Mairie	31440	Melles	42.86846	0.75903	05 61 79 41 66	mairie-de-melles@wanadoo.fr	21310337700015
-mairie:e8d2d08a-b228-45c3-8f6b-74845405e944	mairie	Mairie de Saint-Mamet		Avenue de Gascogne	31110	Saint-Mamet	42.78298	0.60232	05 61 79 03 97	mairiesaint-mamet@wanadoo.fr	21310500000011
-mairie:e97dffbb-4fc5-4b99-8883-e5f667d5254f	mairie	Mairie de Cazarilh-Laspènes		Le Village	31110	Cazarilh-Laspènes	42.79893	0.57891	05 61 79 84 40	mairie.cazaril@gmail.com	21310129800015
-mairie:ef547628-5992-4112-b098-88677e076f48	mairie	Mairie de Arlos		Le Bourg	31440	Arlos	42.89188	0.70322	05 61 79 40 35	arlos@wanadoo.fr	21310017500016
-mairie:f16a982d-622c-4f5b-9534-1bca3528fa03	mairie	Mairie de Sacoué		Rue de la Mairie	65370	Sacoué	42.98769	0.56397	05 62 39 21 09	mairie@sacoue.fr	21650382100011
-mairie:f887b3cf-050c-447b-8fe5-4d922e56ec67	mairie	Mairie de Bachos		Place de la Mairie	31440	Bachos	42.89772	0.61892	05 61 94 34 99	mairie-bachos@live.fr	21310040700013
-mairie:f9fe87a8-4997-45b0-96d9-e4ba3601abbe	mairie	Mairie de Bramevaque		Place de la Mairie	65370	Bramevaque	42.97793	0.57496	05 62 39 37 75	mairiebramevaque@wanadoo.fr	21650109800018
-mairie:fbea6364-bd17-406c-b26d-09698b1f52f5	mairie	Mairie de Marignac		3 Place Lucien-Saint	31440	Marignac	42.91379	0.65794	05 61 79 50 69	mairie@marignac.fr	21310316100013
-mairie:fc033365-dcba-4caa-a3c7-9179138ba11a	mairie	Mairie de Esténos		1 place de la Toucouère	31440	Esténos	42.94727	0.64138	05 61 79 51 71	mairie.estenos@orange.fr	21310176900015
-mairie:fcc8016b-277f-45ec-8237-b52483281076	mairie	Mairie de Bagnères-de-Luchon		23 allée d'Étigny	31110	Bagnères-de-Luchon	42.79120	0.59119	05 61 94 68 68	accueil-mairie@mairie-luchon.fr	21310042300010
-mairie:fd483111-cead-4f5d-8f79-de094901342d	mairie	Mairie de Montauban-de-Luchon		4 rue Cargue	31110	Montauban-de-Luchon	42.79152	0.60699	05 61 79 04 39	accueil@mairie-montauban-de-luchon.fr	21310360900011
-mairie:fe951e6a-4b9f-4ec8-bb39-049237c7082f	mairie	Mairie de Mayrègne		350 rue d'Oueil	31110	Mayrègne	42.84373	0.54017	05 61 79 02 88	commune-de-mayregne6@orange.fr	21310335100010
-mairie:ffab30bf-7fda-487b-8e8b-3918d9c96f1b	mairie	Mairie de Vignec		1 Place de la Mairie	65170	Vignec	42.82354	0.31602	05 62 39 50 88	accueil@vignec.fr	21650471200011
-uai:0090393D	ecole	Ecole primaire		Avenue Alphonse Sentein	09800	Sentein	42.87440	0.95614	05 61 96 13 67	ce.0090393D@ac-toulouse.fr	
-uai:0090625F	ecole	Ecole élémentaire		VILLAGE	09800	Orgibet	42.93433	0.93806	05 61 96 72 77	ce.0090625F@ac-toulouse.fr	
-uai:0090635S	ecole	Ecole primaire publique		VILLAGE	09800	Saint-Jean-du-Castillonnais	42.93552	0.93175	05 61 96 45 77	ce.0090635S@ac-toulouse.fr	
-uai:0310163J	ecole	Ecole maternelle publique des éterlous		17 rue Azémar	31110	Bagnères-de-Luchon	42.79035	0.59026	05 61 79 08 27	ce.0310163J@ac-toulouse.fr	
-uai:0310258M	ecole	Ecole élémentaire publique		Village	31160	Arbas	42.99573	0.90804	05 61 90 20 49	ce.0310258M@ac-toulouse.fr	
-uai:0310408A	ecole	Ecole maternelle publique		28 rue de la Neste	31110	Cazeaux-de-Larboust	42.80675	0.53173	05 61 79 80 05	ce.0310408A@ac-toulouse.fr	
-uai:0310477A	ecole	Ecole primaire publique		Village	31440	Fos	42.87307	0.73541	05 61 79 23 50	ce.0310477A@ac-toulouse.fr	
-uai:0310622H	ecole	Ecole primaire publique Lucien Saint		6 rue des Ecoles	31440	Marignac	42.91475	0.65612	05 61 79 51 49	ce.0310622H@ac-toulouse.fr	
-uai:0310670K	ecole	Ecole primaire publique SIMONE VEIL		Rue du Moulin	31110	Montauban-de-Luchon	42.79325	0.60863	05 61 79 17 17	ce.0310670K@ac-toulouse.fr	
-uai:0310724U	ecole	Ecole élémentaire publique		Village	31110	Oô	42.79857	0.50674	09 61 36 00 16	ce.0310724U@ac-toulouse.fr	
-uai:0310809L	ecole	Ecole primaire publique		Village	31440	Saint-Béat-Lez	42.91057	0.70103	05 61 79 40 11	ce.0310809L@ac-toulouse.fr	
-uai:0310855L	ecole	Ecole primaire publique		51 boulevard de Gascogne	31110	Saint-Mamet	42.78268	0.60177	05 61 79 75 83	ce.0310855L@ac-toulouse.fr	
-uai:0310902M	ecole	Ecole primaire publique		Village	31160	Sengouagnet	42.98617	0.78903	05 61 88 85 40	ce.0310902M@ac-toulouse.fr	
-uai:0311681J	ecole	école primaire publique Jeanne Lewin		Place de la Toucouère	31440	Cierp-Gaud	42.91653	0.64115	05 61 79 55 06	ce.0311681J@ac-toulouse.fr	
-uai:0312133A	ecole	Ecole élémentaire publique		Village	31510	Saint-Pé-d'Ardet	42.98372	0.67098	05 61 79 68 32	ce.0312133A@ac-toulouse.fr	
-uai:0312329N	ecole	Ecole élémentaire publique Les isards		Rue Hortense	31110	Bagnères-de-Luchon	42.79145	0.59339	05 61 88 43 81	ce.0312329N@ac-toulouse.fr	
-uai:0312734D	ecole	Ecole primaire publique		Village	31510	Lourde	42.98423	0.66242	05 61 89 64 01	ce.0312734D@ac-toulouse.fr	
-uai:0650357K	ecole	Ecole primaire publique Hubert Reeves		6 rue Labatsus	65120	Barèges	42.89623	0.06179	05 62 92 67 37	ce.0650357K@ac-toulouse.fr	
-uai:0650404L	ecole	Ecole élémentaire publique Ancizan		18 rue Salcedo	65440	Ancizan	42.87205	0.33869	05 62 39 94 88	ce.0650404L@ac-toulouse.fr	
-uai:0650417A	ecole	Ecole primaire		6 place du Vivier	65410	Sarrancolin	42.96696	0.37614	05 62 98 71 74	ce.0650417A@ac-toulouse.fr	
-uai:0650422F	ecole	Ecole élémentaire		Village	65240	Génos	42.80877	0.40193	05 62 99 61 47	ce.0650422F@ac-toulouse.fr	
-uai:0650425J	ecole	Ecole primaire		2 place des Flocons du Soleil	65510	Loudenvielle	42.79522	0.41183	05 62 99 60 88	ce.0650425J@ac-toulouse.fr	
-uai:0650521N	ecole	Ecole primaire		9 chemin Barat de la Benque	65370	Siradan	42.97075	0.61430	05 62 99 29 84	ce.0650521N@ac-toulouse.fr	
-uai:0650574W	ecole	Ecole primaire		Hameau Fabian	65170	Aragnouet	42.78935	0.22918	05 62 39 63 92	ce.0650574W@ac-toulouse.fr	
-uai:0650580C	ecole	Ecole primaire		Village	65170	Vielle-Aure	42.83036	0.32555	05 62 39 52 69	ce.0650580C@ac-toulouse.fr	
-uai:0650725K	ecole	Ecole maternelle		39 rue Vincent Mir	65170	Saint-Lary-Soulan	42.81971	0.32608	05 62 39 51 49	ce.0650725K@ac-toulouse.fr	
-uai:0650903D	ecole	Ecole primaire publique Guchen		3 place Ecoles	65240	Guchen	42.86451	0.33849	05 62 39 94 87	ce.0650903D@ac-toulouse.fr	
-uai:0651007S	ecole	Ecole élémentaire Sainte-Marie de Campan		Bourg	65710	Campan	42.97797	0.20000	05 62 91 84 84	ce.0651007S@ac-toulouse.fr	
-uai:0651081X	ecole	Ecole primaire publique Arreau		3 esplanade DES ECOLES	65240	Arreau	42.90274	0.35779	05 62 98 62 61	ce.0651081X@ac-toulouse.fr	
+finess:310000013	hopital	Les Hopitaux de Luchon Centre Convalescence et Gerontologie	Les Hopitaux de Luchon	4 Av Alexandre Dumas	31110	Bagneres de Luchon	42.79118	0.59727	05 61 79 93 00		26310015800017	
+finess:310003173	domicile	Service Soins Infirmiers Domicile Garonne-Layrisse	Fédération ADMR de la Haute-Garonne	2 R des Usines	31440	Marignac	42.91567	0.65096	05 61 94 33 08		49916399600048	
+finess:310019443	handicap_adultes	ESAT l'Edelweiss	Association Resilience Occitanie-Reso	Av de Venasque	31110	Bagneres de Luchon	42.77928	0.59873	05 61 94 16 20		77558124200176	
+finess:310019450	handicap_adultes	EANM Foyer Hebergement le Portilhon	Association Resilience Occitanie-Reso	R Albert Camus	31110	Bagneres de Luchon	42.79939	0.59865	05 61 95 83 24		77558124200226	
+finess:310020375	domicile	SSIAD Pays de Luchon	Fédération ADMR de la Haute-Garonne	R le Bie	31110	Montauban de Luchon	42.79305	0.61015	05 62 00 39 69		49916399600030	
+finess:310022223	ehpad	EHPAD Noelie Secail	Les Hopitaux de Luchon	618 Chemin Departemental	31510	Antichan de Frontignes	42.97356	0.66779	05 31 07 08 00		26310015800082	
+finess:310038120	handicap_enfants	Ditep le Comminges -Cierp -Gaud	Asei	15 R du Pic du Gar	31440	Cierp Gaud	42.91160	0.63973				
+finess:310038260	domicile	SAAD ADMR de Marignac	Fédération ADMR de la Haute-Garonne	Pl Francois Gabas	31440	Marignac	42.91368	0.65818			99473161000014	
+finess:310784558	hopital	Les Hopitaux de Luchon Centre de Reeducation Fonctionnelle	Les Hopitaux de Luchon	5 Crs des Quinconces	31110	Bagneres de Luchon	42.78507	0.59561	05 61 79 94 00		26310015800041	
+finess:310784673	protection	Maison d'Enfants a Caractere Social le Cecire	Anras	2 Bd Ludovic Dardenne	31110	Bagneres de Luchon	42.78964	0.59671	05 61 79 02 18		30587411700586	
+finess:310785332	ehpad	EHPAD Era Caso	Association Edenis	Av du Bois Chantant	31110	Montauban de Luchon	42.79148	0.60263	05 61 79 37 90		33479505100385	
+finess:310786884	domicile	SAAD CCAS Bagneres de Luchon	CCAS Bagneres de Luchon	23 All d'Etigny	31110	Bagneres de Luchon	42.78913	0.59254	05 61 94 68 80		26310101600032	
+finess:310788021	ehpad	EHPAD Gabriel Rouy	Les Hopitaux de Luchon	1 Bd Charles de Gaulle	31110	Bagneres de Luchon	42.79382	0.59695	05 61 79 94 00		26310015800058	
+finess:650004450	handicap_adultes	Maison d'Accueil Specialisee de Siradan	Asei	4 Av de la Barousse	65370	Siradan	42.96894	0.61723	05 62 99 24 09		77558122600815	
+finess:650004955	domicile	Saas du Secteur d' Arreau	Fd des Associations ADMR des Hautes-Py	7 Av de la Gare	65240	Arreau	42.90708	0.35915	05 62 98 68 95		45054794800015	
+finess:650006240	domicile	SAAD ADMR Arreau	ADMR Arreau	15 Grand Rue	65240	Arreau	42.90525	0.35881	05 62 98 61 68		77710258300062	
+finess:650006349	domicile	Saa Bigorre Services a Domicile	Bigorre Services a Domicile	12 R Saint Exupere	65240	Arreau	42.90656	0.35853	05 62 49 29 16		50321740800015	
+finess:650783749	ehpad	EHPAD les Logis d'Aure a Guchen	Fondation Partage et Vie	5 Che de la Magnette	65240	Guchen	42.86654	0.33810	05 62 39 91 78		43997564000046	
+finess:650789175	ehpad	EHPAD Sainte-Marie a Siradan	SARL Maison de Retraite Sainte-Marie	4 Che Bouvour	65370	Siradan	42.96872	0.62266	05 62 99 24 01		38993272400013	
+mairie:01efcb17-af91-4eee-911d-637b126d7c75	mairie	Mairie de Cazaux-Fréchet-Anéran-Camors		Le Village	65240	Cazaux-Fréchet-Anéran-Camors	42.83085	0.42022	05 62 99 65 20	com-cazaux-frechet-aneran-camors@orange.fr	21650141100013	
+mairie:02d38012-553a-4359-8c36-a5f5d542c4bc	mairie	Mairie de Juzet-de-Luchon		1 place de la Mairie	31110	Juzet-de-Luchon	42.80860	0.60941	05 61 79 35 42	mairie@juzedeluchon.com	21310244500011	
+mairie:052fb5da-c097-4678-b109-b06e8e4a28ba	mairie	Mairie de Pailhac		Place de la Mairie	65240	Pailhac	42.90938	0.36529	05 62 98 66 10	commune.pailhac@orange.fr	21650354000017	
+mairie:06d966df-e676-4419-a3e6-d6b52549a5ee	mairie	Mairie de Ens		Le Village	65170	Ens	42.80635	0.33923	05 62 39 56 09	commune.ens@orange.fr	21650157700011	
+mairie:0b4e4dd2-4db7-4bc9-b05c-46c7c94a921f	mairie	Mairie de Cazaux-Debat		4 rue Louis-et-Maria-Rey	65590	Cazaux-Debat	42.88910	0.38408	05 62 40 19 34	mairiedecazauxdebat@orange.fr	21650140300010	
+mairie:0cddc962-2f76-4a1b-8ec0-1dab75377416	mairie	Mairie de Saint-Lary-Soulan		Place de la Mairie	65171	Saint-Lary-Soulan	42.81539	0.32089	05 62 40 87 87	mairie@mairie-saint-lary.fr	21650388800010	
+mairie:0f89b4e8-885f-4ead-aaee-d962976daa49	mairie	Mairie de Viella		Le Village	65120	Viella	42.87646	0.01279	09 80 90 22 56	mairie.viella@gmail.com	21650463900016	
+mairie:142c0137-28cc-479d-8527-d98479924fe0	mairie	Mairie de Billière		Village	31110	Billière	42.81100	0.52679	05 61 79 31 45	commune-de-billiere@orange.fr	21310068800018	
+mairie:15a9bde1-7424-4045-bf95-c980dd2b5d75	mairie	Mairie de Herran		Place de la Mairie	31160	Herran	42.97270	0.91429	05 61 97 54 84	mairie@herran.fr	21310236100010	
+mairie:170422ec-85ea-4e74-ac46-e6f338b791fa	mairie	Mairie de Fos		Place de la Mairie	31440	Fos	42.87238	0.73659	05 61 79 41 61	mairie@fos31.fr	21310190000016	
+mairie:1729e639-5353-4396-b399-213fd69500b7	mairie	Mairie de Augirein			09800	Augirein	42.93127	0.91656	05 61 96 78 62	communeaugirein@orange.fr	21090027000013	
+mairie:183ccc8e-bea6-4a31-8d2e-34e75320aea8	mairie	Mairie de Signac		Place de la Mairie	31440	Signac	42.90502	0.62802	05 61 79 50 04	mairie-signac@orange.fr	21310548900016	
+mairie:1988f434-888c-4edc-b2ea-2b6e0e91c201	mairie	Mairie de Antras		4 rue des bleuets	09800	Antras	42.88297	0.94263	05 34 09 05 41	commune-d-antras@orange.fr	21090011400013	
+mairie:1a9be17a-2252-47e7-a945-ac55551bd69b	mairie	Mairie de Esterre		2 rue de l'Église	65120	Esterre	42.87451	0.00689	05 62 92 89 74	contact@mairie-esterre.fr	21650173400018	
+mairie:1b1fb9b8-ea3d-411f-b11e-fde6535b8408	mairie	Mairie de Viey		5 carrero det Centre	65120	Viey	42.88188	0.02363	05 62 92 92 95	mairiedeviey@orange.fr	21650469600016	
+mairie:1b355781-e2a8-4d7a-9da4-b555c46e092d	mairie	Mairie de Gouaux-de-Luchon		Le Village	31110	Gouaux-de-Luchon	42.85525	0.62084	05 61 79 14 50	mairie.gouaux.de.luchon@wanadoo.fr	21310222100016	
+mairie:1dde7b7b-4b15-4071-b005-0c14ad0deedf	mairie	Mairie de Argut-Dessous		23 Place de la Mairie	31440	Argut-Dessous	42.88882	0.71774	05 61 79 27 33	mairie.argutdessous@orange.fr	21310015900010	
+mairie:1e5b4c4d-a02b-454c-81bf-2063b6af8185	mairie	Mairie de Estensan		2 place de la Mairie	65170	Estensan	42.81860	0.34375	05 62 39 52 04	mairie.estensan@wanadoo.fr	21650172600014	
+mairie:1f78c7c1-3379-43ab-b4db-a9be39327fef	mairie	Mairie de Jézeau		Le Village	65240	Jézeau	42.90179	0.38304	05 62 40 19 57	mairie.jezeau@wanadoo.fr	21650234400015	
+mairie:1fe95cb1-95b6-400f-aeff-a3f4e5f98e91	mairie	Mairie de Trébons-de-Luchon		Le Village	31110	Trébons-de-Luchon	42.80336	0.56615	05 61 94 27 85	mairie.trebons.luchon@orange.fr	21310559600018	
+mairie:2171c98b-a072-4f1b-8f7b-e75e502b9272	mairie	Mairie de Grust		12 chemin des lavoirs	65120	Grust	42.88932	0.03223	09 79 00 01 55	mairiedegrust@orange.fr	21650210400013	
+mairie:22e3622d-a1a2-4dba-9afe-425b0690aa81	mairie	Mairie de Arguenos		1 place des fontaines	31160	Arguenos	42.97082	0.72399	05 61 88 84 02	mairie.arguenos@orange.fr	21310014200016	
+mairie:231947ae-e293-4041-a445-9645e45621df	mairie	Mairie de Bezins-Garraux		Place de la Mairie	31440	Bezins-Garraux	42.93285	0.69703	05 61 79 47 87	mairie.bezins-garraux@orange.fr	21310067000016	
+mairie:24cc3a6b-16f7-4a14-a096-74c48fecac54	mairie	Mairie de Moustajon		2 place de la Mairie	31110	Moustajon	42.81503	0.59751	05 61 79 21 57	communemoustajon@wanadoo.fr	21310394800013	
+mairie:252a79cd-edba-4a21-9695-8b3accf396fb	mairie	Mairie de Tramezaïgues		1 place de la Mairie	65170	Tramezaïgues	42.79716	0.28847	05 62 39 47 79	contact@mairie-tramezaygues.fr	21650450600017	
+mairie:2672d319-22e9-4090-8f04-713b0a52bb10	mairie	Mairie de Cazarilh		Le Village	65370	Cazarilh	42.95722	0.58165	05 62 39 39 64	mairie.cazarilhbarousse@orange.fr	21650139500018	
+mairie:284ed943-5c1d-4c0b-80b9-f0a7a0417acd	mairie	Mairie de Fréchet Aure		3 rue de l'Eglise	65240	Fréchet-Aure	42.93149	0.37146	05 62 40 17 65	frechet.aure.mairie@orange.fr	21650180900018	
+mairie:2a21406e-4c14-4ef6-98bf-e15e9ff48274	mairie	Mairie de Saint-Lary		24 route de Portet	09800	Saint-Lary	42.93085	0.89349	05 61 96 81 08	secretariat@saint-lary-ariege-pyrenees.com	21090267200018	
+mairie:2ca9ccb6-0b76-4dc4-9f5f-2daee1d478f6	mairie	Mairie de Gembrie		194 rue de l'église	65370	Gembrie	42.98943	0.57534	05 62 39 24 17	mairiegembrie@wanadoo.fr	21650193200018	
+mairie:2f482945-b915-4c70-97e6-7928814675d5	mairie	Mairie de Ancizan		1 place de la Mairie	65440	Ancizan	42.87320	0.33806	05 62 39 92 29	secretariat@ancizan.fr	21650006600016	
+mairie:2fb0f649-d42f-4727-b83a-2efdd12e8ba9	mairie	Mairie de Sengouagnet		6 place de la Mairie	31160	Sengouagnet	42.98609	0.78869	05 61 88 84 11	mairie.sengouagnet.31160@gmail.com	21310544800012	
+mairie:30e6a99f-b92c-41ef-b9fc-bd9e55fc8bc9	mairie	Mairie de Sarrancolin		5 rue de l'Hôtel-de-Ville	65410	Sarrancolin	42.96680	0.37760	05 62 98 77 30	mairie@sarrancolin.fr	21650408400015	
+mairie:31189275-1a44-41fb-ae8c-73302499223e	mairie	Mairie de Cier-de-Luchon		605 rue de l'Antenac	31110	Cier-de-Luchon	42.85611	0.60061	05 61 79 13 05	contact@cier-de-luchon.fr	21310142100013	
+mairie:31844e59-ace8-4dcd-903c-fc14f4a5fc33	mairie	Mairie de Grailhen		Place de la Mairie	65170	Grailhen	42.84681	0.36098	05 62 40 04 19	commune.grailhen@wanadoo.fr	21650208800018	
+mairie:3192c9eb-fcb4-41de-a4f5-aadabd262578	mairie	Mairie de Argein		30 route de Luchon	09800	Argein	42.93100	0.99282	05 61 96 78 90	commune.argein@wanadoo.fr	21090014800011	
+mairie:31ecae98-7998-4895-b1ea-a442c8a92021	mairie	Mairie de Loudervielle		Village	65240	Loudervielle	42.80871	0.42063	05 62 99 65 70	mairiedeloudervielle@orange.fr	21650283100011	
+mairie:3590e071-9f83-4ca4-87b6-0dc4b69aef37	mairie	Mairie de Thèbe		Village	65370	Thèbe	42.96506	0.58982	05 62 39 22 11	mairiedethebe@gmail.com	21650441500011	
+mairie:381651c3-0e2a-4b5a-a933-901a6b672a6f	mairie	Mairie de Aspin-Aure		Village	65240	Aspin-Aure	42.93162	0.34100	05 62 40 10 47	commune.aspin.aure@orange.fr	21650039700015	
+mairie:3856a942-24b5-43bb-b63a-b89c8a20982d	mairie	Mairie de Sost		50 route du Cap-de-la-Lane	65370	Sost	42.92510	0.55816	05 62 39 22 00	commune-de-sost@orange.fr	21650431600011	
+mairie:39d155ef-d3a6-4ed6-8499-22f6eee8ca0f	mairie	Mairie de Benque-Dessous-et-Dessus		24 route d'Escostès	31110	Benque-Dessous-et-Dessus	42.81560	0.55362	05 61 79 21 80	mairie.benquedd@orange.fr	21310064700014	
+mairie:3a0727fe-7072-47ae-a9bc-cba3c153aa03	mairie	Mairie de Génos		Le Village	65240	Génos	42.81097	0.40404	05 62 99 68 01	communedegenos.65@orange.fr	21650195700015	
+mairie:3aeea93d-0fb5-4b0d-9424-854ab237afb4	mairie	Mairie de Gouaux		Le Village	65240	Gouaux	42.86452	0.36140	05 62 39 93 79	mairie.gouaux@orange.fr	21650205400010	
+mairie:3ef10bec-8502-4112-b6fe-f6c676f1d88a	mairie	Mairie de Azet		6 Carrère de debat	65170	Azet	42.81126	0.35140	05 62 40 08 20	mairie.azet@orange.fr	21650058700011	
+mairie:3f59d6d0-796d-49cf-a57a-d372f5812eef	mairie	Mairie de Binos		Le Village	31440	Binos	42.90077	0.61758	05 61 79 46 04	mairiedebinos@orange.fr	21310590100010	
+mairie:4093955a-20db-4564-9baf-f85e25850b94	mairie	Mairie de Ore		10 rue de la Mairie	31510	Ore	42.97533	0.64945	05 61 79 67 30	mairie.ore@orange.fr	21310405200013	
+mairie:44e73dc9-ec01-4595-b08f-0419cb34e6df	mairie	Mairie de Ilhet		15 impasse de la Mairie	65410	Ilhet	42.96373	0.38237	05 62 98 75 67	commune.ilhet@orange.fr	21650228600018	
+mairie:47670cc0-f61b-4213-aefb-6f3434a22119	mairie	Mairie de Bagiry		1076 route de Luchon	31510	Bagiry	42.97895	0.62807	05 61 79 68 12	mairie.bagiry@orange.fr	21310041500016	
+mairie:4a3e2503-99ae-4278-b76b-174417436b91	mairie	Mairie de Bordères-Louron		3 Rue du Louda	65590	Bordères-Louron	42.87209	0.39470	05 62 99 92 20	mairie@borderes-louron-ilhan.fr	21650099100015	
+mairie:4c7306b2-748e-4059-a780-ee7399b70c18	mairie	Mairie de Boutx		Rue Gaty-Lépo	31440	Boutx	42.91890	0.71788	05 61 79 40 81	mairie@boutx.fr	21310085200010	
+mairie:4c9e3210-723e-4280-9a62-ddc7436c21fa	mairie	Mairie de Galié		11 rue des Treize-Ponts	31510	Galié	42.98913	0.63294	05 61 79 68 36	secretariat@galie.fr	21310207200013	
+mairie:4fc9970d-447d-47a7-a598-5333a3bfffa2	mairie	Mairie de Bourisp		2 rue de la Fontaine	65170	Bourisp	42.82845	0.33850	05 62 39 47 49	communebourisp@orange.fr	21650106400010	
+mairie:4feba19b-976a-43c6-95f5-dea8cc31b7a5	mairie	Mairie de Lege		27 route de la Layrisse	31440	Lège	42.87693	0.60953	05 61 79 40 56	communedelege@orange.fr	21310290800018	
+mairie:5104deba-b214-4b7a-9ae7-2db634744b55	mairie	Mairie de Barrancoueu		13 rue Saint-Martin	65240	Barrancoueu	42.90919	0.33427	05 62 40 96 24	mairie.barrancoueu@orange.fr	21650066000016	
+mairie:536789f2-68f9-4e3e-8ecb-1414d86eebac	mairie	Mairie de Germ-Louron		Le Village	65240	Germ-Louron	42.79339	0.42601	05 62 99 66 94	mairie.germ@orange.fr	21650199900017	
+mairie:54ec9a5f-1f1b-40d1-b7b9-0be3eeb855fe	mairie	Mairie de Cazaunous		2 rue de la salle	31160	Cazaunous	42.98592	0.73471	05 61 88 84 22	commune-de-cazaunous@orange.fr	21310131400010	
+mairie:5636e7a8-ff68-4f48-94b0-c87bddf992c8	mairie	Mairie de Juzet-d'Izaut		1040 route des Cols	31160	Juzet-d'Izaut	42.97809	0.75866	05 61 88 85 16	mairie-juzetdizaut@orange.fr	21310245200017	
+mairie:5647ab31-5324-4639-bc8a-3c6a21a0d6f4	mairie	Mairie de Guchen		3 place de l'Église	65240	Guchen	42.86251	0.33907	05 62 39 91 54	mairie.guchen@orange.fr	21650212000019	
+mairie:5ebea7a6-bee1-4742-9012-ff28b3a8406f	mairie	Mairie de Saint-Aventin		75 route du Col de Peyresourde	31110	Saint-Aventin	42.80633	0.54446	05 61 79 21 72	mairie-st-aventin@wanadoo.fr	21310470600014	
+mairie:5ebf5cbc-afce-4db8-b1a0-250201ac840b	mairie	Mairie de Fronsac		3 place Jean-Pierre-Ferrere	31440	Fronsac	42.95082	0.64849	05 61 79 63 11	mairie.fronsac34@orange.fr	21310199100015	
+mairie:5ff0ae8d-aa23-49dd-934a-830c0ebe7a5b	mairie	Mairie de Burgalays		Place du Château	31440	Burgalays	42.89417	0.62891	05 61 79 70 10	commune-de-burgalays@orange.fr	21310092800018	
+mairie:60df4387-e6e4-4a5a-96fe-d500859a9dfc	mairie	Mairie de Vielle-Aure		7 place de la Fontaine	65170	Vielle-Aure	42.82982	0.32691	05 62 39 58 93	contact@mairie-vielle-aure.fr	21650465400015	
+mairie:60f6efee-0b5c-4057-8118-1c5a05b36281	mairie	Mairie de Lourde		3 route de Ore	31510	Lourde	42.97899	0.65748	05 61 79 65 27	commune.lourde@orange.fr	21310306200013	
+mairie:614dce63-2b8e-4896-8060-17a500442406	mairie	Mairie de Sers		8 rue de la fontaine	65120	Sers	42.88701	0.03795	05 62 92 84 87	mairie.sers@wanadoo.fr	21650424100011	
+mairie:64019dc5-0b70-4ec7-a038-f73fbc625519	mairie	Mairie de Chaum		2 camin de Palanquetto	31440	Chaum	42.93571	0.65324	05 61 79 55 57	mairie.chaum@orange.fr	21310139700015	
+mairie:64ae6695-f5be-4c17-9a9d-380e23ae3b3d	mairie	Mairie de Ardengost		Village	65240	Ardengost	42.92533	0.40131	06 27 24 26 92	ardengost.mairie@hotmail.fr	21650023100016	
+mairie:65654636-fdfa-4e1f-b6a5-7e04e8852c9a	mairie	Mairie de Cazeaux-de-Larboust		Rue de l'École	31110	Cazeaux-de-Larboust	42.74551	0.56356	05 61 79 43 01	mairiecazeauxdelarboust@wanadoo.fr	21310133000016	
+mairie:67955f63-faaa-4a3c-bc1f-4d8ce6460d26	mairie	Mairie de Saléchan		16 place de la Mairie	65370	Saléchan	42.95622	0.62910	05 62 99 32 30	mairie.salechan@orange.fr	21650398700010	
+mairie:699a2a75-a986-4c52-92f8-d72cf0d81d44	mairie	Mairie de Saccourvielle		40 rue du Moulin	31110	Saccourvielle	42.81570	0.56274	05 61 79 81 67	mairiesaccourvielle@gmail.com	21310465600011	
+mairie:6a36a987-99b2-4adb-a0f5-4383d0c5649e	mairie	Mairie de Orgibet		Route des Pyrénées	09800	Orgibet	42.93417	0.93823	05 61 96 70 36	mairie.orgibet@wanadoo.fr	21090219300015	
+mairie:6a36af6f-e80a-4687-b36a-2211f3fea216	mairie	Mairie de Adervielle-Pouchergues		1 place de la mairie	65240	Adervielle-Pouchergues	42.81935	0.40359	05 62 99 67 92	mairiedadervielle@wanadoo.fr	21650483700016	
+mairie:6b64ed9a-cdf2-4f15-a856-2ed746808293	mairie	Mairie de Sode		Place de la Mairie	31110	Sode	42.81651	0.61554	05 62 00 58 90	commune-de-sode@orange.fr	21310549700019	
+mairie:6c81734d-ef35-40c1-ab37-797a225e9612	mairie	Mairie de Moncaup		Rue du Lavoir	31160	Moncaup	42.97822	0.70565	05 61 88 83 40	mairiedemoncaup@wanadoo.fr	21310348400019	
+mairie:6cc26062-6835-4a58-95ad-7672d756bdd3	mairie	Mairie de Beyrède-Jumet-Camous		1 route de Couplau	65410	Beyrède-Jumet-Camous	42.95725	0.37575	05 62 98 70 57	secretariat@mairie-beyredejumetcamous.fr	20008767400012	
+mairie:6cfec67c-93dc-488a-a58d-0c93f57817f1	mairie	Mairie de Ferrère		Le Village	65370	Ferrère	42.95301	0.53720	05 62 39 23 65	commune-de-ferrere@orange.fr	21650175900015	
+mairie:6e166400-152a-4984-b058-3590586d676e	mairie	Mairie de Guchan		Le Village	65170	Guchan	42.84798	0.35004	05 62 39 97 46	commune-de-guchan@orange.fr	21650211200016	
+mairie:6fa95d85-2952-41a1-bab8-e50b462f4458	mairie	Mairie de Grézian		8 rue de la Moulette	65240	Grézian	42.86922	0.34997	05 62 39 97 06	commune-de-grezian@orange.fr	21650209600011	
+mairie:6ff5886a-6a2f-46f5-8aca-cc707b43ebaa	mairie	Mairie de Lançon		4 route d'Arreau	65240	Lançon	42.88597	0.36657	05 62 99 65 64	commune-de-lancon@orange.fr	21650255900018	
+mairie:7162b41f-1475-4f18-bbae-f9428a0fe5fc	mairie	Mairie de Saint-Pé-d'Ardet		17 route de Fronsac	31510	Saint-Pé-d'Ardet	42.98375	0.67102	05 61 79 68 31	mairie-saintpedardet@wanadoo.fr	21310509100010	
+mairie:72ff0374-9535-4b84-a7d7-6af73ea46753	mairie	Mairie de Milhas		1 route de Paloumère	31160	Milhas	42.98806	0.80654	05 61 88 51 81	commune-de-milhas@orange.fr	21310342700018	
+mairie:767e04c3-821d-41c4-a114-812c6100ba29	mairie	Mairie de Razecueillé		101 route de la peyrolise	31160	Razecueillé	42.96800	0.79856	05 61 88 84 15	mairie.razecueille@wanadoo.fr	21310447400019	
+mairie:7827db11-1465-4b49-a115-bb7b4cee5b68	mairie	Mairie de Galey		4 place du Village	09800	Galey	42.93563	0.91461	05 61 04 71 83	commune.galey@orange.fr	21090129400012	
+mairie:78babb22-b2d3-4427-8431-bf09b61e26cc	mairie	Mairie de Artigue		11 rue des Troupeaux	31110	Artigue	42.83113	0.61984	05 61 79 03 19	commune.artigue@orange.fr	21310019100013	
+mairie:796b729f-8cfa-482d-a4d7-28ee2056d8c4	mairie	Mairie de Mauléon-Barousse		Rue de la République	65370	Mauléon-Barousse	42.95789	0.56724	05 62 39 23 18	mairie.mauleon.barousse@orange.fr	21650305200013	
+mairie:83c3500d-ecda-4ab1-a513-ec9822891ba8	mairie	Mairie de Cierp-Gaud		1 rue du Château	31440	Cierp-Gaud	42.91402	0.63858	05 61 79 50 73	mairie@cierpgaud.fr	21310144700018	
+mairie:83d828c4-bda7-4fc9-a732-1dc9ba83d7ba	mairie	Mairie de Buzan			09800	Buzan	42.94184	0.96340	05 61 96 14 38	mairie.buzan@wanadoo.fr	21090069200018	
+mairie:84440dba-e854-4fa0-ba68-dfaa4b42385d	mairie	Mairie de Villeneuve		2 impasse de l'École	09800	Villeneuve	42.93784	0.98431	05 61 96 85 68	mairie.villeneuve09@wanadoo.fr	21090335700015	
+mairie:8670416f-43a2-47d4-ad72-26a79d7c31cd	mairie	Mairie de Bonac-Irazein		Le Village	09800	Bonac-Irazein	42.87810	0.97470	05 34 14 03 60	bonacirazein@orange.fr	21090059300018	
+mairie:8a64a171-17c6-4054-9c62-fd0bf1660fcb	mairie	Mairie de Oô		1 route d'Astau	31110	Oô	42.76663	0.50088	05 61 79 14 30	mairie@oo.fr	21310404500017	
+mairie:8e703416-9063-4b2b-97c7-7e3160724497	mairie	Mairie de Garin		1 Route de Cathervielle	31110	Garin	42.81035	0.50602	05 61 79 04 24	mairie-garin@wanadoo.fr	21310213000019	
+mairie:9080f2a0-51a6-4753-8e35-c3a1046342a4	mairie	Mairie de Portet-de-Luchon		Route du Peyresourde	31110	Portet-de-Luchon	42.81257	0.48498	05 61 94 35 54	mairie.portetdeluchon@wanadoo.fr	21310432600011	
+mairie:90adafe7-1c29-4b83-bb2a-8d0160f9360e	mairie	Mairie de Eup		31 rue du Pic-du-Gar	31440	Eup	42.92678	0.68672	05 61 79 40 79	mairie.eup@orange.fr	21310177700018	
+mairie:941e36cd-70ed-464c-ac5e-e9401982bc37	mairie	Mairie de Portet-d'Aspet		Place de la Mairie	31160	Portet-d'Aspet	42.94121	0.86476	05 61 96 81 76	mairie.portetdaspet@orange.fr	21310431800018	
+mairie:945c0061-cef2-417e-be6e-386288ced334	mairie	Mairie de Gaudent		10 rue de la Mairie	65370	Gaudent	42.99374	0.56705	05 62 39 21 78	commgaudent@orange.fr	21650186600018	
+mairie:96167016-7a76-450e-a1cc-8715e5298eb3	mairie	Mairie de Balacet		Le Village	09800	Balacet	42.88402	0.98123	05 61 04 95 44	mairiebalacet@wanadoo.fr	21090034600011	
+mairie:99c6a0ec-f171-404a-baa3-6afa229e4618	mairie	Mairie de Saint-Jean-du-Castillonnais		6 Carréra Granu	09800	Saint-Jean-du-Castillonnais	42.93085	0.89350	05 61 96 79 99	mairie.st-jean@orange.fr	21090263100014	
+mairie:9a29ebda-037c-45ea-944e-daaa627a125a	mairie	Mairie de Betpouey		Place de la Mairie	65120	Betpouey	42.88185	0.03304	05 62 92 90 08	mairie.betpouey@orange.fr	21650089200015	
+mairie:9a88a99b-b09f-4c04-b230-0f9988b10a57	mairie	Mairie de Barèges		Place Urbain-Cazaux	65120	Barèges	42.89670	0.06457	05 62 92 68 01	mairie.bareges@orange.fr	21650481100011	
+mairie:9b09247c-3870-471d-8156-6ee7e6b92d63	mairie	Mairie de Castillon-de-Larboust		1 place de l'Église	31110	Castillon-de-Larboust	42.80539	0.53372	05 61 79 15 19	mairie.castillondelarboust@orange.fr	21310123100016	
+mairie:9c9c81bb-e406-45b9-b000-074fe794f663	mairie	Mairie de Sailhan		Place Bertrand-Menvielle	65170	Sailhan	42.82028	0.33398	05 62 39 51 13	commune-de-sailhan@orange.fr	21650384700016	
+mairie:9d64070a-05e7-4009-92dd-809f7573d6f2	mairie	Mairie de Cadeilhan-Trachère		Le Village	65170	Cadeilhan-Trachère	42.81705	0.31492	05 62 39 56 66	mairie.cadeilhan-trachere@orange.fr	21650117100013	
+mairie:9d6578ce-e66b-4983-80f6-21c2dbc8d029	mairie	Mairie de Baren		Place de la Mairie	31440	Baren	42.86879	0.62238	05 61 88 12 49	baren.mairie@hotmail.com	21310046400014	
+mairie:a1c8b079-2acd-4d9c-ac72-c5f204bbf01c	mairie	Mairie de Guran		4 place de la Mairie	31440	Guran	42.89028	0.61688	05 61 88 59 77	commune-de-guran@orange.fr	21310235300017	
+mairie:a6aa528c-68a0-4232-9e33-55d0f81e0c72	mairie	Mairie de Saint-Béat-Lez		2 avenue Gallieni	31440	Saint-Béat-Lez	42.91377	0.69313	05 61 79 40 05	contact@st-beat-lez.fr	20008119800018	
+mairie:a6ded4a5-7333-429f-8fe9-c424e7b28040	mairie	Mairie de Aragnouet		Hameau Fabian	65170	Aragnouet	42.79817	0.26942	05 62 39 62 63	aragnouet@mairie-aragnouet.com	21650017300010	
+mairie:a91df16d-690f-485a-9161-a52308991643	mairie	Mairie de Saint-Paul-d'Oueil		809 rue de l'Antenac	31110	Saint-Paul-d'Oueil	42.82947	0.55064	05 62 00 19 44	mairie.saint.paul.doueil@orange.fr	21310508300017	
+mairie:a9bcaa01-0b67-46f7-a3ca-d394caf27685	mairie	Mairie de Gavarnie-Gèdre		Place Julien-Soulere	65120	Gavarnie-Gèdre	42.78640	0.01914	05 62 92 48 59	mairie.gavarniegedre@gmail.com	20006030900016	
+mairie:aa71260a-9659-4b00-807d-aa204ecabebc	mairie	Mairie de Caubous		Place de la Mairie	31110	Caubous	42.85083	0.52258	05 61 79 24 60	mairiedecaubous@ozone.net	21310127200010	
+mairie:ab85a071-fdc2-4fb9-9b3b-44efa9cabd83	mairie	Mairie de Camparan		Village	65170	Camparan	42.83836	0.35390	05 62 39 55 77	mairiecamparan@wanadoo.fr	21650124700011	
+mairie:ac066c50-5f82-47ba-bbb1-a9f8ba14afc6	mairie	Mairie de Aucazein		5 place du Village	09800	Aucazein	42.93515	0.97486	05 61 04 71 72	mairie.aucazein@orange.fr	21090025400017	
+mairie:adaae9fc-7ccb-4a5b-a6bf-2d956be0ab19	mairie	Mairie de Bareilles		Village	65240	Bareilles	42.89695	0.42419	05 62 98 67 41	commune-de-bareilles@orange.fr	21650064500017	
+mairie:b0183e25-d647-4611-8913-d1631a44ab8a	mairie	Mairie de Samuran		19 rue Saint Vincent	65370	Samuran	42.98775	0.59361	05 62 40 97 21	mairiedesamuran65@gmail.com	21650402700014	
+mairie:b0d32ec0-2e08-410d-8727-3ffbd592c12e	mairie	Mairie de Salles-et-Pratviel		Place de la Mairie	31110	Salles-et-Pratviel	42.82966	0.60528	05 61 79 18 71	salles.et.pratviel@wanadoo.fr	21310524000013	
+mairie:b15b1d64-547d-4b6d-8cca-0a2d11024286	mairie	Mairie de Nistos		6 route du Sausset	65150	Nistos	42.98642	0.46069	05 62 99 03 27	commune.nistos@wanadoo.fr	21650329200015	
+mairie:b39c9a98-26e8-4664-a08d-c0eeb7b5d07d	mairie	Mairie de Esbareich		Le Village	65370	Esbareich	42.94489	0.56130	05 62 39 20 39	communedesbareich@orange.fr	21650158500014	
+mairie:b63d137d-937f-4d29-8d56-0f59b0965263	mairie	Mairie de Bourg-d'Oueil		Place de la Mairie	31110	Bourg-d'Oueil	42.85939	0.49881	05 61 79 60 42	mairiedebourgdoueil@ozone.net	21310081100016	
+mairie:b6559832-80de-4810-b003-388d78e819ce	mairie	Mairie de Bazus-Aure		6 carrère Guiro	65170	Bazus-Aure	42.85631	0.34960	05 62 39 96 02	mairie-bazus-aure@wanadoo.fr	21650075100013	
+mairie:be849a5b-aa02-4b63-9ca3-44ad367cbbfa	mairie	Mairie de Antichan		5 rue de Soulas	65370	Antichan	42.99370	0.58214	05 62 99 29 40	mairie.antichan65@gmail.com	21650014000019	
+mairie:bf57b81c-46ad-49bd-8f48-9ec514571da7	mairie	Mairie de Loudenvielle		3 place de la Mairie	65510	Loudenvielle	42.79563	0.41283	05 62 99 68 02	mairie.de.loudenvielle@wanadoo.fr	20006032500012	
+mairie:c1dc5e55-103d-4889-ae9b-cbb410c47e1b	mairie	Mairie de Troubat		1 chemin du Sarradet	65370	Troubat	42.91820	0.63730	05 62 39 23 48	mairietroubat@orange.fr	21650453000017	
+mairie:c85699dd-96a2-4cda-befe-28bb7a30e138	mairie	Mairie de Poubeau		Place de la Mairie	31110	Poubeau	42.81273	0.49766	05 61 79 23 13	mairie.poubeau@wanadoo.fr	21310434200018	
+mairie:ca70910f-3f78-4a27-8a6e-aff4d923dd3b	mairie	Mairie de Arreau		1 place de la Mairie	65240	Arreau	42.90470	0.35932	05 62 40 75 60	mairie-arreau@orange.fr	21650031400010	
+mairie:cb6ef28e-fe9f-4177-ad90-7b2cba552904	mairie	Mairie de Frontignan-de-Comminges		Place de la Mairie	31510	Frontignan-de-Comminges	42.97118	0.65624	05 61 79 67 52	mairie.frontignandecomminges@wanadoo.fr	21310200700019	
+mairie:cc0d84d8-810a-48ff-8dde-e81f0793ff79	mairie	Mairie de Cazaux Layrisse		Place de la Mairie	31440	Cazaux-Larysse	42.86855	0.60392			21310132200013	
+mairie:cc2f3fc0-3f78-4d9d-aa43-eb92604c7e0a	mairie	Mairie de Vielle-Louron		Le Village	65240	Vielle-Louron	42.83316	0.40286	05 62 99 65 63	commune-de-vielle-louron@orange.fr	21650466200018	
+mairie:cc4911b4-c66d-4998-99bf-5ae6b8ba1759	mairie	Mairie de Fougaron		15 rue Tuc-de-Peyre	31160	Fougaron	42.98586	0.93129	05 61 90 29 26	contact@fougaron.fr	21310191800018	
+mairie:ccb75ba3-ac83-4448-95df-65e26e16a87f	mairie	Mairie de Antignac		Avenue de Luchon	31110	Antignac	42.82490	0.60033	05 61 79 17 71	mairie.antignac31@orange.fr	21310010000014	
+mairie:ce4c88f8-a236-4132-a005-7d6690b0d65f	mairie	Mairie de Jurvielle		73 rue de la Fontaine des Cerdans	31110	Jurvielle	42.81741	0.48733	05 61 79 14 54	mairie-de.jurvielle@laposte.net	21310242900015	
+mairie:cf4cbda8-f503-4714-ac05-f82381f5c8c2	mairie	Mairie de Mont		Place Jacques-et-Geneviève-Laporte	65240	Mont	42.81622	0.42952	05 62 99 69 50	mairie.mont.65@orange.fr	21650317700018	
+mairie:cf527350-57bb-4cc4-868b-4cbd81dff6a5	mairie	Mairie de Antichan-de-Frontignes		13 route de Col-des-Ares	31510	Antichan-de-Frontignes	42.97370	0.66781	05 61 94 32 36	commune-antichandefrontignes@orange.fr	21310009200013	
+mairie:d12cbe02-34ca-4e36-8f3b-627718b22b34	mairie	Mairie de Sainte-Marie		Le Village	65370	Sainte-Marie	42.97232	0.62072	05 62 99 38 36	commune-de-sainte-marie@orange.fr	21650391200018	
+mairie:d191005b-00c6-419e-aaf9-01018f265372	mairie	Mairie de Aulon		82 Place du Village	65240	Aulon	42.85124	0.29633	05 62 39 96 83	communeaulon@wanadoo.fr	21650046200017	
+mairie:d229d801-309f-40b5-9375-fb4f115d328a	mairie	Mairie de Arbas		1 Place de la Mairie	31160	Arbas	42.99567	0.90701	05 61 97 51 15	secretariat@arbas.fr	21310011800016	
+mairie:d635ebef-3f60-452c-95a4-c49405a306ef	mairie	Mairie de Sireix		21 Route du Lac-d'Estaing	65400	Sireix	42.97477	0.14822	05 62 97 41 00	communedesireix@orange.fr	21650428200015	
+mairie:d646eddb-46f6-4316-b78a-1753c7be9010	mairie	Mairie de Siradan		2 chemin de l'Anglade	65370	Siradan	42.96880	0.62267	05 62 99 24 14	mairie.siradan@wanadoo.fr	21650427400012	
+mairie:d6cbf4fb-c972-48f6-b296-443974389afc	mairie	Mairie de Ourde		Le Village	65370	Ourde	42.95926	0.55590	05 62 39 22 01		21650347400019	
+mairie:d71e8781-ee1b-448a-a8d2-8bf1c8481579	mairie	Mairie de Estarvielle		Village	65240	Estarvielle	42.81961	0.41563	06 82 39 30 26	commune.estarvielle@orange.fr	21650171800011	
+mairie:d9fd8645-97c6-48db-b984-e5755121ac4d	mairie	Mairie de Avajan		Le Village	65240	Avajan	42.84247	0.40627	05 62 99 65 83	communeavajan@orange.fr	21650050400016	
+mairie:da2fdbe3-a30d-483d-a35c-1a7515938006	mairie	Mairie de Ris		Village	65590	Ris	42.88759	0.39784	05 62 99 63 10	commune-de-ris@orange.fr	21650379700013	
+mairie:db680096-ea11-49f8-b598-9771bb2611e3	mairie	Mairie de Salsein		63 Cami de la Messo	09800	Salsein	42.93100	0.99282	05 61 96 86 66	salsein.mairie@orange.fr	21090279700013	
+mairie:dd49c0de-11e7-436e-9393-5625e25f9726	mairie	Mairie de Cirès		Place de la Mairie	31110	Cirès	42.85278	0.51756	05 61 79 18 88	mairie.de.cires@orange.fr	21310146200017	
+mairie:df4fd8ed-8698-45e4-8815-9826e226cbf2	mairie	Mairie de Cadéac		Place de la Fontaine	65240	Cadéac	42.89013	0.34889	05 62 98 65 94	mairie.cadeac@orange.fr	21650116300010	
+mairie:df96935e-7ecf-495a-9f69-2d4d311ec81c	mairie	Mairie de Sentein		Place de l'Église	09800	Sentein	42.87478	0.95377	05 61 96 73 92	secretariat@mairie-sentein.fr	21090290400015	
+mairie:e0d1dc22-2304-4bb7-810d-223834442229	mairie	Mairie de Illartein		9 chemin de Reygoune	09800	Illartein	42.93623	0.96574	05 61 04 71 84	mairie.illartein@orange.fr	21090141900015	
+mairie:e25d7d45-28d0-4783-a529-50f61f23a201	mairie	Mairie de Gouaux-de-Larboust		36 routes des Agudes	31110	Gouaux-de-Larboust	42.79441	0.48908	05 61 79 17 82	gouaux.de.larboust@orange.fr	21310221300013	
+mairie:e3232752-ab87-4992-8f28-b9384f31eea1	mairie	Mairie de Melles		Place de la Mairie	31440	Melles	42.86846	0.75903	05 61 79 41 66	mairie-de-melles@wanadoo.fr	21310337700015	
+mairie:e8d2d08a-b228-45c3-8f6b-74845405e944	mairie	Mairie de Saint-Mamet		Avenue de Gascogne	31110	Saint-Mamet	42.78298	0.60232	05 61 79 03 97	mairiesaint-mamet@wanadoo.fr	21310500000011	
+mairie:e97dffbb-4fc5-4b99-8883-e5f667d5254f	mairie	Mairie de Cazarilh-Laspènes		Le Village	31110	Cazarilh-Laspènes	42.79893	0.57891	05 61 79 84 40	mairie.cazaril@gmail.com	21310129800015	
+mairie:ef547628-5992-4112-b098-88677e076f48	mairie	Mairie de Arlos		Le Bourg	31440	Arlos	42.89188	0.70322	05 61 79 40 35	arlos@wanadoo.fr	21310017500016	
+mairie:f16a982d-622c-4f5b-9534-1bca3528fa03	mairie	Mairie de Sacoué		Rue de la Mairie	65370	Sacoué	42.98769	0.56397	05 62 39 21 09	mairie@sacoue.fr	21650382100011	
+mairie:f887b3cf-050c-447b-8fe5-4d922e56ec67	mairie	Mairie de Bachos		Place de la Mairie	31440	Bachos	42.89772	0.61892	05 61 94 34 99	mairie-bachos@live.fr	21310040700013	
+mairie:f9fe87a8-4997-45b0-96d9-e4ba3601abbe	mairie	Mairie de Bramevaque		Place de la Mairie	65370	Bramevaque	42.97793	0.57496	05 62 39 37 75	mairiebramevaque@wanadoo.fr	21650109800018	
+mairie:fbea6364-bd17-406c-b26d-09698b1f52f5	mairie	Mairie de Marignac		3 Place Lucien-Saint	31440	Marignac	42.91379	0.65794	05 61 79 50 69	mairie@marignac.fr	21310316100013	
+mairie:fc033365-dcba-4caa-a3c7-9179138ba11a	mairie	Mairie de Esténos		1 place de la Toucouère	31440	Esténos	42.94727	0.64138	05 61 79 51 71	mairie.estenos@orange.fr	21310176900015	
+mairie:fcc8016b-277f-45ec-8237-b52483281076	mairie	Mairie de Bagnères-de-Luchon		23 allée d'Étigny	31110	Bagnères-de-Luchon	42.79120	0.59119	05 61 94 68 68	accueil-mairie@mairie-luchon.fr	21310042300010	
+mairie:fd483111-cead-4f5d-8f79-de094901342d	mairie	Mairie de Montauban-de-Luchon		4 rue Cargue	31110	Montauban-de-Luchon	42.79152	0.60699	05 61 79 04 39	accueil@mairie-montauban-de-luchon.fr	21310360900011	
+mairie:fe951e6a-4b9f-4ec8-bb39-049237c7082f	mairie	Mairie de Mayrègne		350 rue d'Oueil	31110	Mayrègne	42.84373	0.54017	05 61 79 02 88	commune-de-mayregne6@orange.fr	21310335100010	
+mairie:ffab30bf-7fda-487b-8e8b-3918d9c96f1b	mairie	Mairie de Vignec		1 Place de la Mairie	65170	Vignec	42.82354	0.31602	05 62 39 50 88	accueil@vignec.fr	21650471200011	
+uai:0090393D	ecole	Ecole primaire		Avenue Alphonse Sentein	09800	Sentein	42.87440	0.95614	05 61 96 13 67	ce.0090393D@ac-toulouse.fr		
+uai:0090625F	ecole	Ecole élémentaire		VILLAGE	09800	Orgibet	42.93433	0.93806	05 61 96 72 77	ce.0090625F@ac-toulouse.fr		
+uai:0090635S	ecole	Ecole primaire publique		VILLAGE	09800	Saint-Jean-du-Castillonnais	42.93552	0.93175	05 61 96 45 77	ce.0090635S@ac-toulouse.fr		
+uai:0310163J	ecole	Ecole maternelle publique des éterlous		17 rue Azémar	31110	Bagnères-de-Luchon	42.79035	0.59026	05 61 79 08 27	ce.0310163J@ac-toulouse.fr		
+uai:0310258M	ecole	Ecole élémentaire publique		Village	31160	Arbas	42.99573	0.90804	05 61 90 20 49	ce.0310258M@ac-toulouse.fr		
+uai:0310408A	ecole	Ecole maternelle publique		28 rue de la Neste	31110	Cazeaux-de-Larboust	42.80675	0.53173	05 61 79 80 05	ce.0310408A@ac-toulouse.fr		
+uai:0310477A	ecole	Ecole primaire publique		Village	31440	Fos	42.87307	0.73541	05 61 79 23 50	ce.0310477A@ac-toulouse.fr		
+uai:0310622H	ecole	Ecole primaire publique Lucien Saint		6 rue des Ecoles	31440	Marignac	42.91475	0.65612	05 61 79 51 49	ce.0310622H@ac-toulouse.fr		
+uai:0310670K	ecole	Ecole primaire publique SIMONE VEIL		Rue du Moulin	31110	Montauban-de-Luchon	42.79325	0.60863	05 61 79 17 17	ce.0310670K@ac-toulouse.fr		
+uai:0310724U	ecole	Ecole élémentaire publique		Village	31110	Oô	42.79857	0.50674	09 61 36 00 16	ce.0310724U@ac-toulouse.fr		
+uai:0310809L	ecole	Ecole primaire publique		Village	31440	Saint-Béat-Lez	42.91057	0.70103	05 61 79 40 11	ce.0310809L@ac-toulouse.fr		
+uai:0310855L	ecole	Ecole primaire publique		51 boulevard de Gascogne	31110	Saint-Mamet	42.78268	0.60177	05 61 79 75 83	ce.0310855L@ac-toulouse.fr		
+uai:0310902M	ecole	Ecole primaire publique		Village	31160	Sengouagnet	42.98617	0.78903	05 61 88 85 40	ce.0310902M@ac-toulouse.fr		
+uai:0311681J	ecole	école primaire publique Jeanne Lewin		Place de la Toucouère	31440	Cierp-Gaud	42.91653	0.64115	05 61 79 55 06	ce.0311681J@ac-toulouse.fr		
+uai:0312133A	ecole	Ecole élémentaire publique		Village	31510	Saint-Pé-d'Ardet	42.98372	0.67098	05 61 79 68 32	ce.0312133A@ac-toulouse.fr		
+uai:0312329N	ecole	Ecole élémentaire publique Les isards		Rue Hortense	31110	Bagnères-de-Luchon	42.79145	0.59339	05 61 88 43 81	ce.0312329N@ac-toulouse.fr		
+uai:0312734D	ecole	Ecole primaire publique		Village	31510	Lourde	42.98423	0.66242	05 61 89 64 01	ce.0312734D@ac-toulouse.fr		
+uai:0650357K	ecole	Ecole primaire publique Hubert Reeves		6 rue Labatsus	65120	Barèges	42.89623	0.06179	05 62 92 67 37	ce.0650357K@ac-toulouse.fr		
+uai:0650404L	ecole	Ecole élémentaire publique Ancizan		18 rue Salcedo	65440	Ancizan	42.87205	0.33869	05 62 39 94 88	ce.0650404L@ac-toulouse.fr		
+uai:0650417A	ecole	Ecole primaire		6 place du Vivier	65410	Sarrancolin	42.96696	0.37614	05 62 98 71 74	ce.0650417A@ac-toulouse.fr		
+uai:0650422F	ecole	Ecole élémentaire		Village	65240	Génos	42.80877	0.40193	05 62 99 61 47	ce.0650422F@ac-toulouse.fr		
+uai:0650425J	ecole	Ecole primaire		2 place des Flocons du Soleil	65510	Loudenvielle	42.79522	0.41183	05 62 99 60 88	ce.0650425J@ac-toulouse.fr		
+uai:0650521N	ecole	Ecole primaire		9 chemin Barat de la Benque	65370	Siradan	42.97075	0.61430	05 62 99 29 84	ce.0650521N@ac-toulouse.fr		
+uai:0650574W	ecole	Ecole primaire		Hameau Fabian	65170	Aragnouet	42.78935	0.22918	05 62 39 63 92	ce.0650574W@ac-toulouse.fr		
+uai:0650580C	ecole	Ecole primaire		Village	65170	Vielle-Aure	42.83036	0.32555	05 62 39 52 69	ce.0650580C@ac-toulouse.fr		
+uai:0650725K	ecole	Ecole maternelle		39 rue Vincent Mir	65170	Saint-Lary-Soulan	42.81971	0.32608	05 62 39 51 49	ce.0650725K@ac-toulouse.fr		
+uai:0650903D	ecole	Ecole primaire publique Guchen		3 place Ecoles	65240	Guchen	42.86451	0.33849	05 62 39 94 87	ce.0650903D@ac-toulouse.fr		
+uai:0651007S	ecole	Ecole élémentaire Sainte-Marie de Campan		Bourg	65710	Campan	42.97797	0.20000	05 62 91 84 84	ce.0651007S@ac-toulouse.fr		
+uai:0651081X	ecole	Ecole primaire publique Arreau		3 esplanade DES ECOLES	65240	Arreau	42.90274	0.35779	05 62 98 62 61	ce.0651081X@ac-toulouse.fr		

@@ -10,6 +10,7 @@ const optPeriodes = () => E.periodes.map((p) => [p.id, `${p.nom} (${court(p.debu
 export const puce = (filiere) => html`<span class="puce ${filiere}">${filiere === 'AEPA' ? 'Animation' : 'ASSP'}</span>`;
 export const etiquette = (etat) => html`<span class="etat ${etat}">${ETATS[etat]}</span>`;
 export const telLien = (t) => t && html`<a class="tel" href="tel:${t.replace(/\s/g, '')}">${t}</a>`;
+export const chercherTel = (x) => html`<a class="doux" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=${encodeURIComponent(`${x.nom} ${x.ville} téléphone`)}">Chercher le numéro</a>`;
 
 /* ---------- Panneau ---------- */
 let ouverte = null;

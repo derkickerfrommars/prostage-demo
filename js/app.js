@@ -4,6 +4,7 @@ import * as F from './fiches.js';
 import { FILIERES, NIVEAUX, PUBLICS, TYPES, VARIABLES, MODELES_DEFAUT } from './regles.js';
 import { accueil } from './vues/accueil.js';
 import { trouver, apresTrouver, actionsTrouver, changementsTrouver, saisiesTrouver, envoisTrouver } from './vues/trouver.js';
+import { trajets, apresTrajets, actionsTrajets, changementsTrajets, saisiesTrajets, envoisTrajets } from './vues/trajets.js';
 import { structures, filtrees, choisies } from './vues/structures.js';
 import { affecterVue, placer, proposer, referents, sel, apresAffecter } from './vues/affecter.js';
 import { suivre, stagesFiltres } from './vues/suivre.js';
@@ -12,7 +13,7 @@ import { equipe } from './vues/equipe.js';
 import { reglages } from './vues/reglages.js';
 import { imprimer, exporterStages, exporterVisites } from './documents.js';
 
-const VUES = { accueil: ['Accueil', accueil], trouver: ['Trouver', trouver], structures: ['Structures', structures], affecter: ['Affecter', affecterVue], suivre: ['Suivre', suivre], eleves: ['Élèves', eleves], equipe: ['Équipe', equipe], reglages: ['Réglages', reglages] };
+const VUES = { accueil: ['Accueil', accueil], trouver: ['Trouver', trouver], trajets: ['Trajets', trajets], structures: ['Structures', structures], affecter: ['Affecter', affecterVue], suivre: ['Suivre', suivre], eleves: ['Élèves', eleves], equipe: ['Équipe', equipe], reglages: ['Réglages', reglages] };
 const AVEC_PERIODE = ['accueil', 'trouver', 'structures', 'affecter', 'suivre', 'eleves', 'equipe'];
 const app = document.querySelector('#app');
 const vue = () => (Object.hasOwn(VUES, location.hash.slice(1)) ? location.hash.slice(1) : 'accueil');
@@ -31,6 +32,7 @@ function rendre() {
   remplacer(page, VUES[v][1]());
   document.title = `${VUES[v][0]} - Prostage`;
   if (v === 'trouver') apresTrouver(() => { if (vue() === 'trouver') rendre(); });
+  if (v === 'trajets') apresTrajets(() => { if (vue() === 'trajets') rendre(); });
   if (v === 'affecter') apresAffecter(() => { if (vue() === 'affecter') rendre(); });
   if (v !== precedente) { if (precedente) { scrollTo(0, 0); page.focus({ preventScroll: true }); } precedente = v; document.querySelector('.haut [aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); }
   F.rafraichir();
@@ -139,10 +141,10 @@ const CHANGEMENTS = {
 };
 const SAISIES = { filtre: (e) => { ui.filtres[e.dataset.n] = e.value; ui.limite = 0; rendre(); } };
 const ENVOIS = { commenter: async (f) => { const texte = f.texte.value; if (!texte.trim()) return; const ok = await essayer(() => poster('commentaires', { entite: f.dataset.entite, entite_id: Number(f.dataset.id), texte })); if (ok) { f.texte.value = ''; await essayer(recharger); } } };
-Object.assign(ACTIONS, actionsTrouver(rendre));
-Object.assign(CHANGEMENTS, changementsTrouver(rendre));
-Object.assign(SAISIES, saisiesTrouver(rendre));
-Object.assign(ENVOIS, envoisTrouver(rendre));
+Object.assign(ACTIONS, actionsTrouver(rendre), actionsTrajets(rendre));
+Object.assign(CHANGEMENTS, changementsTrouver(rendre), changementsTrajets(rendre));
+Object.assign(SAISIES, saisiesTrouver(rendre), saisiesTrajets(rendre));
+Object.assign(ENVOIS, envoisTrouver(rendre), envoisTrajets(rendre));
 
 /* ---------- Classes, périodes, imports ---------- */
 const avecSuppression = (d, table, l) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'supprimer'; b.textContent = 'Supprimer'; b.onclick = async () => { if (await F.supprimer(table, l.id, l.nom)) { d.remove(); rendre(); } }; d.querySelector('footer').prepend(b); };
