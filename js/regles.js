@@ -47,8 +47,8 @@ export const RESULTATS = {
 
 // Quand a eu lieu un contact noté après coup.
 export const QUAND = { jour: "Aujourd'hui", annee: 'Plus tôt cette année scolaire', avant: 'Une année précédente' };
-// L'année scolaire commence fin août : 2026 pour 2026-2027.
-export const anneeScolaire = (jour) => Number(jour.slice(0, 4)) - (jour.slice(5) < '08-20' ? 1 : 0);
+// L'année scolaire commence le 1er septembre : 2026 pour 2026-2027.
+export const anneeScolaire = (jour) => Number(jour.slice(0, 4)) - (jour.slice(5) < '09-01' ? 1 : 0);
 
 export const ETAPES = {
   accord: 'Accord de la structure',
