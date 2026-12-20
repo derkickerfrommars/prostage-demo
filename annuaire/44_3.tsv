@@ -1,0 +1,719 @@
+finess:070004510	handicap_adultes	Foyer de Vie les Tilleuls	CCAS Saint Etiennes de Lugdares	155 R des Tilleuls	07590	St Etienne de Lugdares	44.65152	3.95197	04 66 46 70 00		20006824500022
+finess:070006226	handicap_adultes	ESAT de Coucouron	Apatph (Ass.Acc.Travail Pers.Handi.)	Plot de la Laonne	07470	Coucouron	44.80397	3.97100	04 75 94 74 53		
+finess:070006416	residence	Residence Autonomie la Laoune	CCAS de Coucouron	1433 R de la Laoune	07470	Coucouron	44.80961	3.97222	04 66 46 18 19		
+finess:070008909	domicile	ADMR les Pagels	Federation ADMR de l'Ardeche	778 Rte de Luc	07590	St Etienne de Lugdares	44.65059	3.95270	04 66 46 03 99		41265223200015
+finess:070008933	domicile	ADMR Montagne Ardechoise	Federation ADMR de l'Ardeche	8 R Jean Barbe	07470	Coucouron	44.80389	3.97109	04 66 46 18 36		45242029200024
+finess:070786033	ehpad	EHPAD Saint Joseph	CCAS de Coucouron	84 Rte de la Maison de Retraite	07470	Coucouron	44.80480	3.97256	04 66 46 18 19		26070041400022
+finess:120000153	hopital	Centre Hospitalier Maurice Fenaille Severac le Chateau	CH Maurice Fenaille	Engayresques	12520	Verrieres	44.20166	3.05827	05 65 70 22 00		26120013300013
+finess:120001839	hopital	Hj Adult Semard Millau	CH Millau	2 Av Pierre Semard	12100	Millau	44.10268	3.07534	05 65 61 43 21		26120014100107
+finess:120004569	hopital	Centre Hospitalier Communal de Millau	CH Millau	265 Bd Achille Souques	12101	Millau Cedex	44.09295	3.05191	05 65 59 30 00		26120014100016
+finess:120004940	domicile	SAAD Al ADMR Campagnac	Federation Departementale ADMR Aveyron	R de la Sagne la Place	12560	Campagnac	44.41815	3.08685	05 65 77 22 22		
+finess:120005137	domicile	SAAD Al ADMR Larzac Dourbie	Federation Departementale ADMR Aveyron	4 Rte de Millau	12230	Nant	44.02406	3.29993	05 65 77 22 22		
+finess:120005400	domicile	SAAD Al ADMR Causses et Vallees	Federation Departementale ADMR Aveyron	10 Av des Causses	12520	Aguessac	44.15384	3.09807	05 65 77 22 22		
+finess:120005483	domicile	SAAD Al ADMR Severagais	Federation Departementale ADMR Aveyron	3 Av Jean Jaures	12150	Severac d Aveyron	44.32446	3.05781	05 65 77 22 22		
+finess:120005509	ehpad	EHPAD les Cheveux d'Ange	Mutualite Francaise Aveyron	26 R Lucien Costes	12100	Millau	44.10557	3.08293	05 65 58 44 20		77555632700127
+finess:120005855	domicile	SAAD les Fleurines Millau	Association les Fleurines	18 Av Jean Jaures	12100	Millau	44.10135	3.07931	05 65 59 25 50		40885843900016
+finess:120006416	handicap_adultes	EAM Lucien Robert	Melia12	R 19 Mars 1962	12150	Severac d Aveyron	44.32114	3.06312	05 65 47 89 89		30204902800277
+finess:120007554	hopital	Soins de Suite et Readaptation Site Sainte Anne CH Millau	CH Millau	2 Av Pierre Semard	12100	Millau	44.10268	3.07534	05 65 61 43 21		
+finess:120007778	hopital	Hopital Jour Psy Infanto Juvenile CH Millau	CH Millau	14 R Mathieu Prevot	12101	Millau Cedex	44.10436	3.08178	05 65 60 61 06		26120014100115
+finess:120008396	domicile	SAAD Famill'O Services	SSIAD des Causses	12 Bd Emile Lauret	12100	Millau	44.10684	3.08286	06 12 88 18 56		
+finess:120008974	domicile	SAAD Sap 12 - O2 Millau	Sap 12	2 R des Lilas	12100	Millau	44.10440	3.07976	06 69 53 30 75		84999203700010
+finess:120009063	handicap_enfants	Uema Ecole Paul Bert - Jean Mace	Melia12	14 Pl Marechal Foch	12100	Millau	44.09757	3.08112	05 65 73 38 20		30204902800079
+finess:120009410	domicile	SAAD Millau	Mutualite Francaise Aveyron	5 R Clausel de Coussergues	12100	Millau	44.09789	3.08010			44249119701002
+finess:120009642	handicap_enfants	Ueea  -Ecole Beauregard Millau	Melia12	Av de Verdun	12100	Millau	44.09549	3.07282			
+finess:120780218	handicap_enfants	Dime la Roquette	Melia12	Lapanouse	12150	Severac d Aveyron	44.32223	3.07124	05 65 70 26 60		30204902800079
+finess:120780242	handicap_enfants	Institut Medico Educatif  les Hermeaux	Melia12	2 R Grand Champ	12560	St Laurent d Olt	44.43916	3.11250	05 65 47 59 60		30204902800095
+finess:120781075	ehpad	EHPAD Residence des Deux Vallees	Association Vie Heureuse	Rte de Millau	12230	Nant	44.02486	3.29919	05 65 58 40 00		77672695200018
+finess:120782156	handicap_adultes	Etablissement et Servic d'Aide par le Travail les Charmettes	Association les Charmettes	230 R de Roquefort	12100	Millau	44.09475	3.07005	05 65 59 28 51		77671967600038
+finess:120782420	ehpad	EHPAD Maison d'Accueil Sainte Marie	EHPAD Maison Accueil Ste Marie de Nant	R du Faubourg Haut	12230	Nant	44.02285	3.29943	05 65 62 25 10		83033714300010
+finess:120782461	ehpad	EHPAD Beau Soleil	Association Abbe Delmas	Quartier des Salles	12640	Riviere sur Tarn	44.19006	3.13623	05 65 61 49 00		77673430300014
+finess:120782511	ehpad	C.H.Imunal d Espalion Saint Laurent d Olt	Chi Espalion St Laurent d'Olt		12560	St Laurent d Olt	44.44597	3.11110	05 65 70 35 00		20001813300039
+finess:120782594	residence	Residence Autonomie Foyer Soleil	Ass de Bienfaisance et Gestion	R Sainte Claire	12100	Millau	44.10422	3.07418	05 65 60 39 52		30666709800017
+finess:120782602	ehpad	EHPAD les Terrases des Causses	EHPAD Public Autonome de Millau	4 R Jean Moulin	12100	Millau	44.09892	3.07379	05 65 61 50 50		20007087800034
+finess:120783097	hopital	Unite Soins Longue Duree CH Millau	CH Millau	2 Av Pierre Semard	12100	Millau	44.10268	3.07534	05 65 61 43 21		26120014100073
+finess:120783386	handicap_enfants	Dime du Puits de Calès	Fondation Opteo	420 Bd Achille Souques	12100	Millau	44.09357	3.05015	05 65 60 23 46		77555638400151
+finess:120783709	domicile	SSIAD Mutualite Francaise Aveyron de Millau	Mutualite Francaise Aveyron	6221 Av du Languedoc	12100	Millau	44.09085	3.08419	05 65 61 00 03		44249119700061
+finess:120783865	domicile	Service de Soins Infirmiers a Domicile aux Personnes Agees	Centre de Santé Polyvalent	Pl Saint Jacques	12230	Nant	44.02239	3.30011	05 65 62 25 91		34941604000013
+finess:120783956	domicile	Service de Soins Infirmiers a Domicile aux Personnes Agees	Ass.Ctresoins et Sante du Severagais	Av Aristide Briand	12150	Severac d Aveyron	44.32621	3.05673	05 65 47 62 65		31486948800028
+finess:120784038	domicile	SAD des Causses	SSIAD des Causses	44 Pas de la Tine	12100	Millau	44.10149	3.08022	05 65 60 00 83		32676549200037
+finess:120784517	handicap_adultes	EANM les Charmettes	Association les Charmettes	15 R de Roquefort	12100	Millau	44.09477	3.07046	05 65 59 28 56		77671967600046
+finess:120784988	handicap_adultes	EANM les Glycines	Melia12	Rue du 19 Mars 1962	12150	Severac d Aveyron	44.32114	3.06312	05 65 47 89 89		30204902800103
+finess:120785324	protection	Maison d'Enfants a Caractere Social Accueil Millau Segur	Ass. Accueil Millau Segur	65 R Montplaisir	12100	Millau	44.10489	3.07454	05 65 61 03 11		77675667800020
+finess:120785522	ehpad	EHPAD les Charmettes	Association les Charmettes	15 R de Roquefort	12100	Millau	44.09477	3.07046	05 65 53 28 63		77671967600053
+finess:120786249	hopital	Centre de Sante Mentale CH Millau	CH Millau	148 R du Printemps	12100	Millau	44.10491	3.06854	05 65 59 53 60		26120014100081
+finess:120786868	ehpad	EHPAD Gloriande	CCAS Severac d'Aveyron	2 R Henri Nogueres	12150	Severac d Aveyron	44.32006	3.07309	05 65 70 31 00		20005543200021
+finess:120786900	residence	EHPA Residence la Dourbie	Ass. Residence la Dourbie	Pl de l'Aire	12230	St Jean du Bruel	44.02351	3.36000	05 65 62 26 28		95062736400017
+finess:120786918	hopital	Unite Soins Longue Duree du CH Maurice Fenaille	CH Maurice Fenaille	Engayresques	12520	Verrieres	44.20166	3.05827	05 65 70 22 00		26120013300021
+finess:120787387	handicap_adultes	Foyer de Vie les Charmettes	Association les Charmettes	15 R de Roquefort	12100	Millau	44.09477	3.07046	05 65 59 28 54		77671967600020
+finess:150000149	hopital	Centre Hospitalier Pierre Raynal	CH Pierre Raynal	Av Pierre Vialard	15110	Chaudes Aigues	44.85466	3.00523	04 71 23 50 27		26150016900014
+finess:150004539	domicile	Saa ADMR de Chaudes Aigues - SAD Mixte	ADMR du Cantal	Mairie	15110	Chaudes Aigues	44.85509	3.00399			
+finess:150780385	ehpad	EHPAD Sainte Elisabeth	EHPAD Sainte Elisabeth	Pl Auguste Clavieres	15110	Chaudes Aigues	44.85266	3.00379	04 71 23 50 72		26150003700013
+finess:150780674	ehpad	EHPAD de Saint Urcize	Maison de Retraite de Saint Urcize	Le Bourg	15110	St Urcize	44.69766	3.00457	04 71 23 61 10		26150002900010
+finess:300000478	hopital	CH les Chataigniers Ponteils (Hop Proximite)	CH Ponteils	1817 Rte de Villefort	30450	Ponteils et Bresis	44.39808	3.93357	04 66 56 47 00		26300050700016
+finess:300003019	handicap_adultes	EAM  la Pradelle Sesame Autisme	Sesame Autisme Occitanie Est	La Pradelle	30125	Saumane	44.11397	3.77830	04 66 56 29 29		
+finess:300010832	residence	Residence Autonomie Soubeyran	Assoc Residence Soubeiran	Quartier de la Gare	30270	St Jean du Gard	44.10200	3.88294	04 66 85 30 73		77593458100015
+finess:300010980	ehpad	EHPAD Chateau de Labahou	Fondation Diaconesses de Reuilly	350 Che du Chateau	30140	Anduze	44.06226	3.96851	04 66 78 38 38		52150496900184
+finess:300011475	domicile	SSIAD Pa Fondation Rollin	Fondation Rollin	79 Che Figuiere	30140	Anduze	44.04619	3.98456	04 66 60 72 08		77585139700015
+finess:300013364	ehpad	EHPAD Centre Hospitalier de Ponteils	CH Ponteils	1817 Rte de Villefort	30450	Ponteils et Bresis	44.39808	3.93357	04 66 56 47 00		26300050700040
+finess:300018371	domicile	SAD ADMR Anduzenque	Federation Departementale ADMR du Gard	29 Av du Pasteur Rollin	30140	Anduze	44.05076	3.98529	04 66 61 95 20		30491468200048
+finess:300019304	domicile	SAD ADMR les Gardons	Federation Departementale ADMR du Gard	16 R Pelet de la Lozere	30270	St Jean du Gard	44.10536	3.88359	04 66 85 12 78		
+finess:300019965	handicap_enfants	Dime le Figaret - Pmo - Anduze	Aemc	19 R du Luxembourg	30140	Anduze	44.05087	3.98717			
+finess:300780616	handicap_adultes	Maison d'Accueil Specialisee la Jasse	Artes-les Olivettes	2375 Rte de la Jasse	30530	Chamborigaud	44.29830	3.99915	04 66 61 48 64		77558012900028
+finess:300781259	ehpad	EHPAD Fil d'Argent	Assoc Fil d'Argent	4 R Malbec	30570	Val d Aigoual	44.08108	3.64079	04 67 82 22 41		77594908400013
+finess:300781341	protection	Maison d'Enfants a Caractere Social la Famille	Association An.Ca	230 Che de l'Arbousset	30140	Anduze	44.05534	3.99974	06 68 47 77 70		77585140500024
+finess:300781457	ehpad	EHPAD Mr Protestante Fondation Rollin	Fondation Rollin	79 Che de la Figuiere	30140	Anduze	44.04619	3.98456	04 66 61 70 59		77585139700015
+finess:300783578	ehpad	EHPAD Residence Soubeiran	Assoc Residence Soubeiran	Qua de la Gare	30270	St Jean du Gard	44.10200	3.88294	04 66 85 30 73		77593458100015
+finess:300783933	handicap_adultes	ESAT la Cezarenque	Ared	671 Rte de Villefort	30450	Concoules	44.38003	3.93995	04 66 61 10 52		77586963900010
+finess:300783941	handicap_adultes	Foyer d'Hebergement la Cezarenque	Ared	Av du Mont Lozere	30450	Genolhac	44.36294	3.92462	04 66 61 10 52		77586963900044
+finess:300784816	domicile	Saas ADMR les Gardons	Federation Departementale ADMR du Gard	16 R Pellet de la Lozere	30270	St Jean du Gard	44.10536	3.88359	04 66 85 12 78		30593742700055
+finess:300784873	handicap_adultes	ESAT la Pradelle	Sesame Autisme Occitanie Est	La Pradelle	30125	Saumane	44.11397	3.77830	07 85 39 55 51		
+finess:300785524	residence	Residence Autonomie les Jardins	CCAS les Plantiers	Village	30122	Les Plantiers	44.11755	3.72298	04 66 83 94 71		26300053100016
+finess:300786118	ehpad	EHPAD les Glycines Lasalle	Residence les Glycines	Che de Fabreguette	30460	Lasalle	44.04777	3.85497	04 66 54 64 00		20002693800015
+finess:300786159	ehpad	EHPAD Residence Champorus Mr Publique Autonome	Mr Publique Autonome	All des Vivaraises	30450	Genolhac	44.34462	3.94809	04 66 61 20 62		20000632800013
+finess:300786407	handicap_adultes	Foyer d'Hebergement de la Pradelle	Sesame Autisme Occitanie Est	La Pradelle	30125	Saumane	44.11397	3.77830	07 85 39 55 51		
+finess:300786720	handicap_adultes	Foyer de Vie les Chambons	Ared	100 Av Pierre Olivier	30450	Genolhac	44.35249	3.94422	04 66 61 10 52		77586963900036
+finess:300787447	domicile	SSIAD Pa CH Ponteils	CH Ponteils		30450	Concoules	44.38132	3.93807	04 66 56 47 00		26300050700024
+finess:430000083	ehpad	EHPAD Saint-Jacques	EHPAD Saint-Jacques	1 R Fontaine des Mourgues	43170	Saugues	44.96261	3.54632	04 71 77 74 10		26430019500015
+finess:430000182	hopital	SSR l'Hort des Melleyrines	Association la Recoumene	52 R Saint Pierre	43150	Le Monastier sur Gazeille	44.93743	3.99561	04 71 03 80 51		33053348000019
+finess:430000240	handicap_adultes	ESAT de Meymac	Asea 43	2 Imp de Malaval	43150	Le Monastier sur Gazeille	44.93844	3.97374	04 71 03 80 31		77560377200119
+finess:430000331	protection	Maison d'Enfants a Caractere Social la Renouee	Association la Renouee	R du Mazel	43420	Pradelles	44.76873	3.88233	04 71 00 80 28		40889671000014
+finess:430002089	ehpad	Maison de Retraite du Monastier sur Gazeille	Maison de Retraite le Monastier	R Henri Debard	43150	Le Monastier sur Gazeille	44.93620	3.99189	04 71 03 81 68		26430007000036
+finess:430002113	ehpad	EHPAD Saint-Christophe	Maison de Retraite Saint Christophe	Pl Charles Boyer	43420	Pradelles	44.76971	3.88205	04 71 00 80 96		26430014600018
+finess:430003541	handicap_adultes	EAM Saint Nicolas Pradelles	Assoc Résidence St Nicolas	Qua Passerand	43420	Pradelles	44.77365	3.88059	04 71 00 86 80		32082549000024
+finess:430005488	ehpad	EHPAD Foyer Bon Accueil	Association Bon Accueil	Le Bourg	43370	Solignac sur Loire	44.96792	3.88794	04 71 03 18 82		30792078500010
+finess:430005595	ehpad	EHPAD Sainte Monique	Amrap 43	5 Rte de Dempeyre	43700	Coubon	44.99686	3.91847	04 71 08 80 27		80873503900030
+finess:430005884	handicap_adultes	Foyer d'Hebergement de Meymac	Asea 43	2 Pas de l'Ecole Menagere	43150	Le Monastier sur Gazeille	44.94068	3.97253	04 71 03 88 90		77560377200036
+finess:430007716	ehpad	EHPAD l'Hort des Melleyrines	Association la Recoumene	52 R Saint Pierre	43150	Le Monastier sur Gazeille	44.93743	3.99561	04 71 03 80 51		33053348000027
+finess:430007815	ehpad	EHPAD Residence Villa Marie	Association Hospitaliere Sainte Marie	Le Bourg	43510	Cayres	44.92494	3.80768	04 71 01 11 11		77563330800330
+finess:430007823	hopital	Centre Therapeutique de Gendriac	Association Hospitaliere Sainte Marie		43700	Coubon	44.99676	3.91752			77563330801197
+finess:430009175	handicap_adultes	Foyer de Vie de Meymac	Asea 43	2 Pas de l'Ecole Menagere	43150	Le Monastier sur Gazeille	44.94068	3.97253	04 71 03 80 31		
+finess:430009555	handicap_adultes	EANM Saint Nicolas Pradelles	Assoc Résidence St Nicolas	Qu Passerand	43420	Pradelles	44.77365	3.88059			
+finess:430009712	domicile	ADMR Bains - Solignac sur Loire	Fed.Dep.Associations ADMR Haute Loire	12 R de la Mairie	43370	St Christophe sur Dolaison	44.99754	3.82056	04 71 57 53 98		40439081700041
+finess:430009761	domicile	ADMR Cayres	Fed.Dep.Associations ADMR Haute Loire	4 Pl de la Mairie	43510	Cayres	44.92474	3.80771	04 71 57 81 74		42380668600048
+finess:430009795	domicile	ADMR Coubon Arsac en Velay	Fed.Dep.Associations ADMR Haute Loire	33 R de la Gare	43700	Coubon	44.99879	3.91637	04 71 03 99 86		40348147600055
+finess:430009860	domicile	ADMR Landos-Pradelles	Fed.Dep.Associations ADMR Haute Loire	6 Rte du Haut Allier	43340	Landos	44.84302	3.82969	04 71 01 09 26		38952373900024
+finess:430009969	domicile	ADMR Saugues	Fed.Dep.Associations ADMR Haute Loire	22 R de la Borie	43170	Saugues	44.96212	3.54751	04 71 77 63 06		77915847600043
+finess:480000017	hopital	Hopital Lozere Site Vallee du Lot Mende	Hopital Lozere	Av du Huit Mai 1945	48000	Mende	44.52860	3.48868	04 66 49 49 49		26480009500012
+finess:480000033	hopital	CH Fanny Ramadier Saint Chely d'Apcher (Hop Proximite)	CH Fanny Ramadier	Rte du Malzieu	48200	St Chely d Apcher	44.81007	3.28737	04 66 31 00 66		26480012900027
+finess:480000041	hopital	Centre Hospitalier de Florac Trois Rivieres (Hop Proximite)	CH Florac Trois Rivieres	Qua de l'Oultre	48400	Florac Trois Rivieres	44.32443	3.59769	04 66 49 63 00		26480004600015
+finess:480000058	hopital	CH Specialise Francois Tosquelles Hc Hj Adulte Saint Alban	Chs Francois Tosquelles	R de l'Hopital	48120	St Alban sur Limagnole	44.78119	3.38958	04 66 42 55 55		26480011100017
+finess:480000066	hopital	Centre Hospitalier Saint Jacques Marvejols (Hop Proximite)	CH Marvejols	Che Jean Fontugne	48100	Marvejols	44.56371	3.29427	04 66 49 68 00		26480008700019
+finess:480000074	hopital	Centre Hospitalier de Langogne (Hop Proximite)	CH Langogne	Av de la Tuilerie	48300	Langogne	44.72489	3.84444	04 66 69 78 00		26480005300011
+finess:480000660	handicap_adultes	Foyer de Vie l'Arc en Ciel de Pierrefiche	Assoc l'Arc en Ciel	Village	48300	Pierrefiche	44.69069	3.73330	04 66 69 75 00		77610295600013
+finess:480000694	hopital	Centre de Long Sejour du Centre Hospitalier de Florac	CH Florac Trois Rivieres	Qua de l'Oultre	48400	Florac Trois Rivieres	44.32443	3.59769	04 66 49 63 00		26480004600056
+finess:480000751	ehpad	EHPAD Residence Leon Picy	CCAS Recoules d'Aubrac		48260	Recoules d Aubrac	44.69228	3.02377	04 66 32 58 84		26480034300024
+finess:480000777	handicap_enfants	Ditep Bellessagne-le Sequoia-et les Cedres	Association au Service de l'Enfance	16 All Raymond Fages	48000	Mende	44.51704	3.51055	04 66 49 11 00		77596079200072
+finess:480000793	hopital	Smr Specialise en Pneumologie Antrenas	A2lfs	Rte de Nasbinals	48100	Antrenas	44.57838	3.26864	04 66 42 50 47		77609821200082
+finess:480000801	handicap_adultes	Maison d'Accueil Specialisee les Genets	Assoc les Genets	38 Av du Docteur Durand	48170	Chateauneuf de Randon	44.63606	3.68026	04 66 65 68 80		77610277400010
+finess:480000850	domicile	SSIAD Pa Langogne	Assoc Soins et Sante	10 R Felix Viallet	48300	Langogne	44.72796	3.85570	04 66 69 08 67		31615879900056
+finess:480000959	handicap_enfants	SESSAD Dispositif d'Accompagnement a Domicile Enfance	Assoc le Clos du Nid	2 Lot les Grillons	48100	Marvejols	44.56291	3.29010	04 66 42 64 00		77560897900222
+finess:480001015	ehpad	EHPAD Residence les Pins Saint Alban sur Limagnole	Assoc Residences des Hautes Terres	6 R des Pins	48120	St Alban sur Limagnole	44.77992	3.38420	04 66 31 42 44		47843906000037
+finess:480001023	handicap_adultes	EAM Abbe Bassier	Association d'Education par le Travail	155 Rte de Saint Chely	48600	Grandrieu	44.77959	3.63023	04 66 69 25 60		77610845800048
+finess:480001130	ehpad	EHPAD Nostr'Oustaou	Association d'Education par le Travail	Rte de St Alban	48600	Grandrieu	44.78439	3.63405	04 66 46 30 65		77610845800055
+finess:480001213	handicap_adultes	Foyer de Vie pour Adultes Handicapes	ADAPEI 48	Qua Lucalous	48150	Meyrueis	44.18077	3.43014	04 66 49 82 00		34057327800041
+finess:480001221	handicap_adultes	Maison d'Accueil Specialisee d'Entraygues	Assoc le Clos du Nid	4 Qu des Estradasses	48100	Bourgs sur Colagne	44.52292	3.26122	04 66 42 68 00		77560897900214
+finess:480001254	ehpad	EHPAD l'Alisier Fournels	Assoc Residences des Hautes Terres	Rte d'Albaret le Comtal	48310	Fournels	44.81977	3.11958	04 66 94 02 14		47843906000011
+finess:480001312	handicap_enfants	Centre d'Action Medico Sociale Precoce Mende	Hopital Lozere	Av du 8 Mai 1945	48000	Mende	44.52332	3.49390	04 66 49 59 61		26480009500103
+finess:480001320	handicap_adultes	MAS du Domaine de Booz	Assoc les Residences Lozeriennes d'Olt		48500	La Canourgue	44.43098	3.21490	04 66 32 61 01		77610155200011
+finess:480001346	handicap_adultes	Foyer de Vie l'Arc en Ciel de Prevencheres	Assoc l'Arc en Ciel	Village	48800	Prevencheres	44.52040	3.90998	04 66 46 51 30		45303508100018
+finess:480001353	handicap_adultes	Foyer de Vie pour Handicapes de l'Association Saint Nicolas	Assoc Résidence St Nicolas	Rte de St Chely	48120	St Alban sur Limagnole	44.77533	3.37308	04 66 31 03 97		32082549000032
+finess:480001585	hopital	Unite Admission Psychiatrie Paul Eluard Hc Adulte Ssc Mende	Chs Francois Tosquelles	3 Av Nelson Mandela	48000	Mende	44.52432	3.49064	04 66 47 20 30		26480011100223
+finess:480001593	hopital	Hj Adulte Soins Sans Consentement Saint Chely d'Apcher	Chs Francois Tosquelles	Che du Cros	48200	St Chely d Apcher	44.79518	3.27766	04 66 31 85 71		26480011100264
+finess:480001692	domicile	SAAD Presence Rurale 48	Presence Rurale 48	10 Cite des Carmes	48000	Mende	44.51938	3.49559	04 66 49 79 80		43043873900012
+finess:480001700	domicile	SSIAD Ph -Site Mende	Assoc les Residences Lozeriennes d'Olt	2bis Allée Paul Doumer	48000	Mende	44.52069	3.49860	04 66 42 82 37		77610155200052
+finess:480001759	handicap_adultes	MAS Eatu la Maison des Sources	Assoc le Clos du Nid	Qua de l'Empery	48100	Montrodat	44.55212	3.32964	04 66 32 82 24		77560897900248
+finess:480001809	domicile	SSIAD Pa Vallee Longue et Calbertois	SCIC Viv'la Vie	Rte Nationale 106	48160	Le Collet de Deze	44.24554	3.93410	04 11 29 00 13		49777363000049
+finess:480001817	domicile	SSIAD Pa ADMR Mont Lozere Cevennes	ADMR Mont Lozere Cevennes		48220	Pont de Montvert Sud Mont	44.36315	3.74555	04 66 65 37 03		49849523300013
+finess:480001890	ehpad	EHPAD Saint Martin le Massegros	Assoc des Amis de la Mr Saint Martin		48500	Massegros Causses Gorges	44.30989	3.17391	04 66 32 82 27		77610156000014
+finess:480001932	domicile	SSIAD Pa de l'EHPAD du Malzieu Ville	EHPAD Mr le Malzieu Ville	Qua des Chauffours	48140	Le Malzieu Ville	44.85762	3.33006	04 66 42 54 54		26480007900057
+finess:480002633	protection	Maison d'Enfants-Institut Notre Dame de la Providence	Assoc les Amis de la Providence	8 R de la Chicanette	48000	Mende	44.51624	3.50128	04 66 65 73 40		77560903500032
+finess:480002658	protection	Maison d'Enfants a Caractere Social la Renouee	Association la Renouee	31 Av Foch	48300	Langogne	44.72881	3.85648	04 71 00 80 28		40889671000014
+finess:480002716	hopital	Unite de Soins en Psychiatrie Adolescents Mende	Chs Francois Tosquelles	3 Av Nelson Mandela	48000	Mende	44.52432	3.49064	04 66 47 20 70		26480011100256
+finess:480002815	handicap_adultes	Foyer d'Accueil Medicalise Sainte Angele Serverette	Assoc Ste Angele	Rte de Saint Denis	48700	Serverette	44.70448	3.38691	04 66 48 30 56		77610330100029
+finess:480002948	hopital	Hopital Lozere Site Gevaudan Marvejols	Hopital Lozere	Che Jean Fontugne	48100	Marvejols	44.56371	3.29427	04 66 49 52 00		26480009500129
+finess:480002997	handicap_adultes	Foyer d'Accueil Medicalise Saint Helion Marvejols	Assoc le Clos du Nid	12 Av du Docteur de Framond	48100	Marvejols	44.56923	3.28671	04 66 32 03 11		77560897900388
+finess:480003003	handicap_adultes	Foyer d'Accueil Medicalise Residence du Val d'Allier	Assoc Résidence St Nicolas	Che du Val d'Allier	48300	Langogne	44.72850	3.85894	04 66 69 16 55		32082549000073
+finess:480003060	protection	Maison d'Enfants a Caractere Social du Bleymard le Sentier	Assoc Mie du Bleymard le Sentier	Pl de l'Eglise	48190	Mont Lozere et Goulet	44.55134	3.82486	04 66 47 77 67		82141118800013
+finess:480003185	domicile	SAAD Services 48	Services 48	6 R de la Liberte	48000	Mende	44.51811	3.49897	04 66 31 34 79		78881195800024
+finess:480003326	domicile	SAD ADMR la Vallee Longue	Federation ADMR Lozere	Maison de Sante	48160	Le Collet de Deze	44.24514	3.92217	04 66 65 37 03		33342981900027
+finess:480003342	domicile	SAD ADMR Lot Colagne	Federation ADMR Lozere	4 Bd Marechal Foch	48100	Marvejols	44.55143	3.29022	04 66 65 37 03		32907335700025
+finess:480003367	domicile	SAD ADMR la Pontoise	Federation ADMR Lozere	Mairie	48220	Pont de Montvert Sud Mont	44.36315	3.74555	04 66 65 37 03		33303372800010
+finess:480003383	domicile	SAD ADMR Mezere Randon	Federation ADMR Lozere	Mairie	48700	Monts de Randon	44.63340	3.47782	04 66 65 37 03		33886733600012
+finess:480003409	domicile	SAD ADMR l 'Empezou	Federation ADMR Lozere	2 Esplanade Marceau Farelle	48400	Florac Trois Rivieres	44.32483	3.59416	04 66 65 37 03		33886693200043
+finess:480003425	domicile	SAD ADMR le Mont Mimat	Federation ADMR Lozere	1 Bd Theophile Roussel	48000	Mende	44.51810	3.49647	04 66 65 37 03		33886712000010
+finess:480003441	domicile	SAD ADMR la Calbertoise	Federation ADMR Lozere	Mairie	48370	St Germain de Calberte	44.21814	3.80911	04 66 65 37 03		33886758300027
+finess:480003466	domicile	SAD ADMR la Limagnole	Federation ADMR Lozere	4 R du Razas	48120	St Alban sur Limagnole	44.77992	3.38830	04 66 65 37 03		33886746800047
+finess:480003482	domicile	SAD ADMR les Hautes Cevennes	Federation ADMR Lozere	Mairie	48110	Ste Croix Vallee Francaise	44.18045	3.74053	04 66 65 37 03		34025469700022
+finess:480003508	domicile	SAD ADMR la Truyere	Federation ADMR Lozere	Rte de Saugues	48140	Le Malzieu Ville	44.86680	3.34209	04 66 65 37 03		38080774300022
+finess:480003524	domicile	SAD ADMR Causse Tarn Jonte	Federation ADMR Lozere	Pl du Champ de Mars	48150	Meyrueis	44.17717	3.43001	04 66 65 37 03		40748204100032
+finess:480003540	domicile	SAD ADMR Nord Lozere	Federation ADMR Lozere	9 R du Barruel	48200	St Chely d Apcher	44.80240	3.27598	04 66 65 37 03		41511535100033
+finess:480003565	domicile	SAD ADMR Terre de Peyre	Federation ADMR Lozere	1 Av de Peyre	48130	Peyre en Aubrac	44.72179	3.28307	04 66 65 37 03		44087127500036
+finess:480003581	domicile	SAD ADMR Gargantua	Federation ADMR Lozere	8 Av Foch	48300	Langogne	44.72741	3.85637	04 66 65 37 03		47888518900033
+finess:480003607	domicile	SAD ADMR Canton de Nasbinals	Federation ADMR Lozere	Village	48260	Nasbinals	44.66280	3.04658	04 66 65 37 03		50536583300027
+finess:480003623	domicile	ADMR la Bruyere	Federation ADMR Lozere	1 Bd Theophile Roussel	48000	Mende	44.51810	3.49647	04 66 65 37 03		45166827100013
+finess:480003649	domicile	SAD ADMR la Regordane	Federation ADMR Lozere	17 Av des Cevennes	48800	Villefort	44.43815	3.93259	04 66 65 37 03		52196698600015
+finess:480003664	domicile	SAD ADMR Notre Margeride	Federation ADMR Lozere	Pl Saint Michel	48600	Grandrieu	44.78420	3.63419	04 66 65 37 03		78842288900014
+finess:480003706	domicile	SAD Aasd Mende	Aasd	5 R Droite	48000	Mende	44.51813	3.49978	06 76 86 15 24		49871959000099
+finess:480003722	domicile	SAD ADMR Schiste et Granit	Federation ADMR Lozere	Mairie	48190	Mont Lozere et Goulet	44.47958	3.70884	04 66 65 37 03		84386693000012
+finess:480003748	domicile	SAD ADMR les Orchidees	Federation ADMR Lozere	Mairie	48230	Chanac	44.46654	3.34015	04 66 65 37 03		84386688000019
+finess:480003821	residence	EHPA du Centre Hospitalier de Langogne	CH Langogne	Av de la Tuilerie	48300	Langogne	44.72489	3.84444	04 66 69 78 00		
+finess:480003987	handicap_enfants	Ditep Maria Vincent - Oustal	Pep 48	13 Av du 11 Novembre	48000	Mende	44.51872	3.48657	04 66 65 02 90		42169735000021
+finess:480003995	handicap_enfants	Ditep Maria Vincent - la Vignette	Pep 48	22 R de Bellevue	48000	Mende	44.52481	3.50422	04 66 31 60 31		42169735000021
+finess:480004019	handicap_enfants	Uema IME Dispositif Education et Formation Inclusives	Assoc le Clos du Nid	R des Ecoles	48230	Chanac	44.46599	3.34217	04 66 42 64 00		77560897900396
+finess:480004126	handicap_enfants	Ditep Bellesagne - le Devez	Association au Service de l'Enfance	1 R des Sauvagelles	48000	Mende	44.53247	3.46752			
+finess:480004134	handicap_enfants	Ditep Bellesagne - Beausejour -	Association au Service de l'Enfance	26 R Beausejour	48000	Mende	44.51301	3.50244			
+finess:480004167	residence	Ra la Maison de Jeanne	CCAS de Chanac	32 R des Aires	48230	Chanac	44.46645	3.34204			
+finess:480004282	residence	Ra Saint Nicolas a Saint Alban	Assoc Résidence St Nicolas	R de la Baisse	48120	St Alban sur Limagnole	44.78070	3.38676			32082549000131
+finess:480004316	residence	Résidence Autonomie Saint Nicolas a Langogne	Assoc Résidence St Nicolas	46-48 Av du Marechal Foch	48300	Langogne	44.73045	3.85717			
+finess:480004373	handicap_adultes	MAS Entraygues -Site Palheret	Assoc le Clos du Nid	Site Palheret	48100	Palhers	44.51638	3.30885			
+finess:480004381	handicap_adultes	MAS Entraygues -Site la Colagne	Assoc le Clos du Nid	Av Ds Martyrs de la Resistance	48100	Marvejols	44.55691	3.29316			
+finess:480004399	handicap_adultes	EAM Eatu la Maison des Sources	Assoc le Clos du Nid	Qua de l'Empery	48100	Montrodat	44.55196	3.32906			
+finess:480004498	handicap_adultes	MAS Aubrac	Assoc le Clos du Nid	Site Palheret	48100	Palhers	44.51638	3.30885			
+finess:480004506	handicap_adultes	EANM  Eatu la Maison des Sources	Assoc le Clos du Nid	Quartier de l'Empery	48100	Montrodat	44.55196	3.32906			
+finess:480004522	domicile	SAAD Famille Présence Rurale 48	Presence Rurale 48	10 Cite des Carmes	48000	Mende	44.51933	3.49533			
+finess:480780048	handicap_enfants	Di-IEM de Montrodat	A2lfs	Vimenet	48100	Montrodat	44.57189	3.32999	04 66 49 58 00		77609821200066
+finess:480780055	handicap_adultes	ESAT les Ateliers de la Colagne	Assoc le Clos du Nid	2 R des Chazelles	48100	Marvejols	44.57059	3.28012	04 66 42 93 35		77560897900347
+finess:480780089	residence	Residence Autonomie Piencourt	CIAS Coeur Lozere	4 Bd Theophile Roussel	48000	Mende	44.51891	3.49694	04 66 49 05 66		20000679900023
+finess:480780188	handicap_enfants	IME Pro Dispositif Education et Formation Inclusives	Assoc le Clos du Nid	Qua du Gallion	48100	Marvejols	44.55963	3.28832	04 66 42 60 90		77560897900016
+finess:480780204	handicap_adultes	FAM l ' Enclos	Assoc les Residences Lozeriennes d'Olt	1 Av Docteur de Framond	48100	Marvejols	44.56378	3.29031	04 66 32 01 20		77610155200029
+finess:480780212	hopital	Centre de Soins Smr Conduites Addictives le Boy Lanuejols	Assoc les Amis de la Providence	1 R du Boy	48000	Lanuejols	44.49271	3.56190	04 66 42 52 00		77560903500016
+finess:480780246	handicap_enfants	Imp les Genets	Assoc les Genets	38 Av du Docteur Durand	48170	Chateauneuf de Randon	44.63606	3.68026	04 66 65 68 80		77610277400010
+finess:480780253	handicap_adultes	Foyer de Vie Bertrand du Guesclin	Assoc Foyer Bertrand du Guesclin	Av du Dr Adrien Durand	48170	Chateauneuf de Randon	44.63759	3.67846	04 66 47 91 31		77610278200013
+finess:480780279	hopital	Smr Hopital Lozere Site Vallee du Lot (Chaldecoste)	Hopital Lozere	51 Av du 8 Mai 1945	48000	Mende	44.52304	3.49275	04 66 49 49 49		26480009500061
+finess:480780287	hopital	Soins Medicaux et Readaptation les Tilleuls Marvejols	Assoc de Gestion Smr les Tilleuls	8 R d'Aurelle de Paladines	48100	Marvejols	44.55246	3.28858	04 66 42 67 25		77611156900013
+finess:480780303	handicap_adultes	Foyer de Vie Horizon Saint Germain du Teil	Assoc le Clos du Nid	Qua l'Ensoleiade	48340	St Germain du Teil	44.47995	3.17061	04 66 32 43 43		77560897900172
+finess:480780311	ehpad	EHPAD Residence la Colagne	Cos Lozere	12 Qua du Pont de Peyre	48100	Marvejols	44.54999	3.29467	04 66 32 02 63		49329278300013
+finess:480780329	ehpad	EHPAD Jean Baptiste Ray	CCAS Marvejols	18 R Rochevalier	48100	Marvejols	44.54879	3.28980	04 66 32 20 13		26480016000022
+finess:480780337	handicap_adultes	Maison d'Accueil Specialisee de Civergols	A2lfs	Rte du Malzieu	48200	St Chely d Apcher	44.81007	3.28737	04 66 31 10 40		77609821200090
+finess:480780352	handicap_enfants	IME Dispositif Education et Formation Inclusives	Assoc le Clos du Nid	18 Av du 19 Mars 1962	48100	Marvejols	44.56041	3.29291	04 66 42 64 00		77560897900016
+finess:480780394	ehpad	EHPAD Residence Joseph Caupert	EHPAD du Bleymard	R du Couderc	48190	Mont Lozere et Goulet	44.48720	3.73632	04 66 48 61 15		26480002000010
+finess:480780428	handicap_adultes	ESAT de Bouldoire Montrodat	Assoc le Clos du Nid	292 Rte de Bouldoire	48100	Montrodat	44.54710	3.32884	04 66 32 03 52		77560897900255
+finess:480780436	handicap_adultes	ESAT le Prieure	Association d'Education par le Travail	Laval-Atger	48600	St Bonnet Laval	44.81609	3.71841	04 66 46 34 09		77610845800014
+finess:480780444	ehpad	EHPAD Saint Nicolas Auroux	Assoc Résidence St Nicolas	Rte Departementale 988	48600	Auroux	44.75368	3.72427	04 66 69 55 94		32082549000115
+finess:480780451	ehpad	EHPAD la Maison des Aires	CCAS de Chanac	15 R des Ecoles	48230	Chanac	44.46608	3.34223	04 66 48 20 25		26480022800035
+finess:480780477	ehpad	EHPAD Residence des Vallees Villefort	EHPAD Residence des Vallees	58 R des Cevennes	48800	Villefort	44.43594	3.93315	04 66 46 80 60		26480014500015
+finess:480780493	handicap_adultes	ESAT de Civergols	A2lfs	Site de Civergols	48200	St Chely d Apcher	44.81012	3.30172	04 66 31 02 10		77609821200132
+finess:480780527	ehpad	EHPAD le Rejal	Cos Lozere	Rte de Salanson	48320	Ispagnac	44.37678	3.53170	04 66 44 21 40		49329278300021
+finess:480780543	hopital	SSR Pediatrique les Ecureuils	A2lfs	Rte de Nasbinals	48100	Antrenas	44.57838	3.26864	04 66 42 50 00		77609821200157
+finess:480780584	handicap_adultes	ESAT la Valette	Assoc le Clos du Nid	Ld la Valette	48100	Bourgs sur Colagne	44.50492	3.24220	04 66 42 64 50		77560897900180
+finess:480780592	handicap_adultes	Maison d'Accueil Specialisee la Luciole	Assoc le Clos du Nid	Village	48340	St Germain du Teil	44.47995	3.17061	04 66 32 60 24		77560897900024
+finess:480780626	ehpad	EHPAD de Vialas	EHPAD de Vialas		48220	Vialas	44.33314	3.89624	04 66 41 01 63		26480013700012
+finess:480780659	ehpad	EHPAD Residence la Margeride	Hopital Lozere	53 R du Portail	48170	Chateauneuf de Randon	44.63819	3.67800	04 66 47 24 00		26480015200037
+finess:480780691	handicap_enfants	Ditep Maria Vincent	Pep 48	Village	48000	St Etienne du Valdonnez	44.43334	3.59527	04 66 48 02 84		42169735000021
+finess:480780766	ehpad	EHPAD Residence les Trois Sources	CH Florac Trois Rivieres	5 Esp Andre Chamson	48150	Meyrueis	44.17965	3.43183	04 66 45 62 41		
+finess:480780790	protection	Institut Notre Dame la Providence	Assoc les Amis de la Providence	8 R de la Chicanettte	48000	Mende	44.51624	3.50128	04 66 94 02 01		77560903500032
+finess:480780808	handicap_adultes	Foyer de Vie l'Arc en Ciel de Chaudeyrac	Assoc l'Arc en Ciel	Village	48170	Chaudeyrac	44.65961	3.75811	04 66 47 91 12		77610295600013
+finess:480780832	ehpad	EHPAD Chaldecoste CH de Mende	Hopital Lozere	Av du Huit Mai 1945	48000	Mende	44.52860	3.48868	04 66 49 47 63		26480009500038
+finess:480780857	handicap_adultes	Maison d'Accueil Specialisee Aubrac	Assoc le Clos du Nid	Rte de Combret	48340	St Germain du Teil	44.48257	3.16891	04 66 32 60 10		77560897900164
+finess:480780865	ehpad	EHPAD Cos la Ginestado	Cos Lozere	R Paillade	48130	Peyre en Aubrac	44.72336	3.28880	04 66 42 85 80		49329278300039
+finess:480781897	ehpad	EHPAD Villa Saint Jean a Chirac	Assoc Villa Saint Jean	43 Rte Val de Colagne	48100	Bourgs sur Colagne	44.52195	3.26681	04 66 49 78 00		77610331900013
+finess:480781905	ehpad	EHPAD Saint Martin	Assoc des Amis de la Mr Saint Martin	2 R du Maille	48500	La Canourgue	44.43494	3.21585	04 66 32 82 27		77610156000014
+finess:480781921	handicap_adultes	Foyer de Vie Sainte Angele Adultes Handicapees Serverette	Assoc Ste Angele	Rte de Saint Denis	48700	Serverette	44.70448	3.38691	04 66 48 30 56		77610330100029
+finess:480781939	handicap_adultes	Maison d'Accueil Specialisee Sainte Angele	Assoc Ste Angele	R de la Resistance	48100	Bourgs sur Colagne	44.52417	3.26591	04 66 32 70 21		77610330100011
+finess:480781962	handicap_adultes	Foyer de Vie Residence Saint Nicolas	Assoc Résidence St Nicolas	2 Qu du Langouyrou	48300	Langogne	44.72667	3.85768	04 66 69 16 55		32082549000016
+finess:480782341	handicap_adultes	Foyer d'Hebergement les Ateliers de la Colagne	Assoc le Clos du Nid	Av Martyrs Resistance	48100	Marvejols	44.55016	3.28981	04 66 42 62 00		77560897900313
+finess:480782358	handicap_adultes	Foyer d'Hebergement de Civergols	A2lfs	Civergols	48200	St Chely d Apcher	44.80834	3.30126	04 66 31 02 10		77609821200140
+finess:480782366	handicap_adultes	Foyer d'Hebergement de Palherets	Assoc le Clos du Nid	Site de Palheret	48100	Palhers	44.51598	3.30910	04 66 32 08 07		77560897900107
+finess:480782374	handicap_adultes	Foyer d'Hebergement pour Handicapes de Bouldoire	Assoc le Clos du Nid	239 Rte de Bouldoire	48100	Montrodat	44.54803	3.32859	04 66 32 23 81		77560897900271
+finess:480782382	handicap_adultes	Foyer d'Hebergement le Prieure	Association d'Education par le Travail	Laval-Atger	48600	St Bonnet Laval	44.81609	3.71841	04 66 46 34 09		77610845800014
+finess:480782408	hopital	Hj Ea Mandela Mende	Chs Francois Tosquelles	6 R Nelson Mandela	48000	Mende	44.52433	3.49079	04 66 47 20 81		26480011100041
+finess:480782549	handicap_adultes	Fdv  de  Chirac	Assoc Ste Angele	R de la Resistance	48100	Bourgs sur Colagne	44.52417	3.26591	04 66 32 70 21		77610330100011
+finess:480782564	handicap_adultes	Foyer de Vie Lucien Oziol	Assoc le Clos du Nid	5 R Jeanne d'Arc	48100	Marvejols	44.55100	3.28809	04 66 32 37 37		77560897900339
+finess:480782630	domicile	SSIAD Pa EHPAD Vialas	EHPAD de Vialas	Sagne	48220	Vialas	44.32932	3.89193	04 66 41 01 63		26480013700020
+finess:480783018	domicile	SSIAD Pa Margeride Aubrac Saint Chely d'Apcher	Centre Soins Margeride Aubrac	7 R du Docteur Yves Dalle	48200	St Chely d Apcher	44.80323	3.27463	04 66 31 02 11		31097506500023
+finess:480783034	hopital	Centre de Reeducation Fonctionnelle de Montrodat	A2lfs	Vimenet	48100	Montrodat	44.57189	3.32999	04 66 49 58 00		77609821200058
+finess:480783125	ehpad	EHPAD la Soleillade le Collet de Deze	CCAS Collet de Deze	Av de la Gare	48160	Le Collet de Deze	44.24603	3.92588	04 66 45 34 00		26480038400010
+finess:480783158	ehpad	EHPAD Centre Hospitalier Fanny Ramadier	CH Fanny Ramadier	Rte du Malzieu	48200	St Chely d Apcher	44.81007	3.28737	04 66 31 00 66		26480012900035
+finess:480783166	ehpad	EHPAD Saint Jacques Centre Hospitalier Marvejols	CH Marvejols	Av Theophile Roussel	48100	Marvejols	44.55980	3.29135	04 66 49 68 00		26480008700027
+finess:480783182	ehpad	EHPAD Hubert de Flers le Malzieu Ville	EHPAD Mr le Malzieu Ville	Qua Chauffours	48140	Le Malzieu Ville	44.85762	3.33006	04 66 42 54 54		26480007900024
+finess:480783190	ehpad	EHPAD Residence Lingonia a Langogne	CH Langogne	Av de la Tuilerie	48300	Langogne	44.72489	3.84444	04 66 69 78 00		26480005300029
+finess:480783208	hopital	Centre de Long Sejour du Centre Hospitalier de Langogne	CH Langogne		48300	Langogne	44.72723	3.85538	04 66 69 78 00		26480005300037
+finess:480783216	ehpad	EHPAD Theophile Roussel CH de Florac	CH Florac Trois Rivieres	6 Pl de l'Ancienne Gare	48400	Florac Trois Rivieres	44.32577	3.59753	04 66 49 63 00		26480004600023
+finess:480783224	hopital	Hj Ea Barry St Chely d'Apcher	Chs Francois Tosquelles	25 R du Barry	48200	St Chely d Apcher	44.80407	3.27560	04 66 31 35 81		26480011100140
+finess:480783372	ehpad	EHPAD Andre Aldebert	EHPAD Andre Aldebert	Rte de Malbouzon	48260	Nasbinals	44.68019	3.07607	04 66 42 59 50		26480010300022
+finess:480783430	domicile	SSIAD Pa la Colagne	Assoc la Colagne		48700	Monts de Randon	44.63340	3.47782	04 66 47 37 67		37831915600014
+finess:480783448	handicap_adultes	Foyer de Vie Residence Saint Nicolas Auroux	Assoc Résidence St Nicolas	Le Bourg	48600	Auroux	44.75287	3.72744	04 66 69 65 00		32082549000065
+finess:480783463	domicile	Saas Pr48	Presence Rurale 48	Qua du Pont de Pessil	48100	Marvejols	44.54240	3.28721	04 66 32 36 36		43043873900020
+finess:480783547	ehpad	EHPAD l'Adoration	Association l'Adoration	5 Av du Pere Coudrin	48000	Mende	44.51859	3.50572	04 66 42 53 00		41349988000016
+finess:480783695	domicile	SSIAD Pa la Marguerite Mende	ADMR Ssidpa la Marguerite	1 Bd Theophile Roussel	48000	Mende	44.51810	3.49647	04 66 65 37 03		38490318300018
+finess:480783711	handicap_adultes	Foyer de Vie Saint Helion	Assoc le Clos du Nid	Rte de Nasbinals	48100	Marvejols	44.57290	3.28185	04 66 32 21 21		77560897900305
+finess:480783752	domicile	SSIAD Pa Centre Hospitalier de Florac	CH Florac Trois Rivieres	Qua de l'Oultre	48400	Florac Trois Rivieres	44.32443	3.59769	04 66 49 63 33		26480004600031
+finess:480783786	handicap_adultes	FAM de Bernades	Assoc le Clos du Nid	21 Rte du Cros	48230	Chanac	44.46436	3.33697	04 66 65 64 30		77560897900156
+finess:480783810	hopital	Centre de Long Sejour du Centre Hospitalier de Mende	Hopital Lozere	1 Av du 8 Mai 1945	48001	Mende Cedex	44.52256	3.50061	04 66 49 49 49		26480009500079
+finess:480783836	handicap_adultes	Maison d'Accueil Specialisee les Bancels	ADAPEI 48	2 Av Michel Gillibert	48400	Florac Trois Rivieres	44.32541	3.58895	04 66 45 24 84		34057327800033
+finess:480783877	hopital	Hj Adulte Ssc le Pre Vival	Chs Francois Tosquelles	15 R du Pre Vival	48000	Mende	44.51957	3.50093	04 66 65 70 50		26480011100215
+finess:480783927	ehpad	EHPAD la Randonneraie Rieutort de Randon	Hopital Lozere		48700	Monts de Randon	44.63340	3.47782	04 66 47 47 47		26480009500087
+finess:480783950	domicile	SSIAD Ph -Site Marjevols	Assoc les Residences Lozeriennes d'Olt	2 Lotissement les Grillons	48100	Marvejols	44.56291	3.29010			
+mairie:018a4f77-764d-49b5-a481-72887469b291	mairie	Mairie de Salettes		28 rue du Presbytère	43150	Salettes	44.86281	3.96467	04 71 57 36 26	mairie.salettes702@orange.fr	21430231700018
+mairie:01d31061-47f3-4b20-8aee-4ea4e6bc859e	mairie	Mairie de Gatuzières		Village	48150	Gatuzières	44.19844	3.48957	04 66 45 62 64	mairie@meyrueis.fr	21480069000015
+mairie:03945fa3-83f8-403b-81aa-0dcacec123c2	mairie	Mairie de Sainte-Hélène		Le Village	48190	Sainte-Hélène	44.51922	3.60314	04 66 47 61 06	mairie.saintehelene@wanadoo.fr	21480157300012
+mairie:03d6366a-2fbe-4e20-a74c-85867d45040b	mairie	Mairie de Tornac		1543 route de Saint-Hippolyte-du-Fort	30140	Tornac	44.02268	3.99793	04 66 61 71 41	mairietornac@orange.fr	21300330400010
+mairie:051e883c-2ef7-4784-b163-5c3c280ba1be	mairie	Mairie de Prinsuéjols-Malbouzon		21 route d'Argent	48100	Prinsuéjols-Malbouzon	44.70065	3.13541	04 66 32 53 20	mairie.prinsuejolsmalbouzon@orange.fr	20006418600014
+mairie:06dcacdf-53e2-424c-99d3-2b52545bfadc	mairie	Mairie de Saint-Martin-de-Fugères		83 rue de Charcon	43150	Saint-Martin-de-Fugères	44.90544	3.93530	04 71 03 82 16	mairie.stmartindefugeres@orange.fr	21430210100016
+mairie:075eec3b-5e93-40d5-9116-2c0576bd983c	mairie	Mairie de Costaros		8 Place de la Mairie	43490	Costaros	44.89319	3.84912	04 71 57 16 61	mairie@costaros43.fr	21430077400012
+mairie:08007160-5214-4a3a-911c-348df8091f4e	mairie	Mairie de Lanuéjols		4 place Adrien-Vitrolles	48000	Lanuéjols	44.50073	3.57160	04 66 48 00 82	village.lanuejols@wanadoo.fr	21480081500018
+mairie:08c4a51b-2c00-4cd6-8a32-93ecfb19e2f2	mairie	Mairie des Laubies		1 rue de la mairie	48700	Les Laubies	44.68727	3.43212	04 66 47 31 82	mairie.leslaubies@orange.fr	21480083100015
+mairie:0987b6b1-d6df-4732-8ce5-465c56f0c57a	mairie	Mairie de Génolhac		54 Grand rue	30450	Génolhac	44.35030	3.95036	04 66 61 10 55	mairie@genolhac.fr	21300130800013
+mairie:09be230c-afc5-466f-97ce-22b6b26a682a	mairie	Mairie de Landos		1 route du Haut-Allier	43340	Landos	44.84103	3.83190	04 71 08 20 19	accueil.landos@orange.fr	21430111100016
+mairie:09c094cc-96cf-468a-a25a-7a14172b1aae	mairie	Mairie de Lorcières		5 Rue de la Roche-des-Bois	15320	Lorcières	44.95770	3.27550	04 71 23 42 09	mairie.lorcieres15@wanadoo.fr	21150107700013
+mairie:0af86a09-fb2d-4b01-9c05-aac624e0d34b	mairie	Mairie du Malzieu-Forain		34 Boulevard Robert-de-Flers	48140	Le Malzieu-Ville	44.85635	3.33065	04 66 31 70 41	mairie.malzieuforain@wanadoo.fr	21480089800014
+mairie:0b0636a8-bb14-4bbb-bf1b-4b9a1e23dcee	mairie	Mairie de Saint-Étienne-Vallée-Française		Avenue de l'Enclos	48330	Saint-Étienne-Vallée-Française	44.16601	3.84041	04 66 45 70 02	mairie.stevf@wanadoo.fr	21480148200016
+mairie:0c2c4fc0-05da-413f-88bc-7ea625e1f776	mairie	Mairie de Bassurels		Le Village	48400	Bassurels	44.17917	3.62485	04 66 60 32 56	mairiebassurels@orange.fr	21480020300017
+mairie:0d85f6b7-4fe2-4cbd-bb7f-81fa4e4287e4	mairie	Mairie de Saint-Étienne-du-Vigan		124 rue de l'Église Saint-Etienne	43420	Saint-Étienne-du-Vigan	44.77994	3.83705	04 71 00 86 26	mairie-stetienneduvigan@orange.fr	21430180600011
+mairie:0f5f2bc6-c9b1-4a03-84b1-fb86c2aa20c0	mairie	Mairie de Monoblet		4 impasse du Major	30170	Monoblet	44.00022	3.88593	04 66 85 24 97	communedemonoblet@orange.fr	21300172000076
+mairie:103fa8a2-54fb-4017-bc08-8239fd84cd38	mairie	Mairie de Moissac-Vallée-Française		1850 a route de la vallée Française	48110	Moissac-Vallée-Française	44.16556	3.76808	04 66 44 71 31	mairie.moissac.v.f@wanadoo.fr	21480097100019
+mairie:10442294-e581-47f0-b311-3099f9e0e4b8	mairie	Mairie de Albaret-le-Comtal		Le Village	48310	Albaret-le-Comtal	44.87560	3.12742	04 66 31 62 09	albaretlecomtal@orange.fr	21480001300010
+mairie:105dfffb-70e5-41d9-996d-4cd3c4434907	mairie	Mairie de Mont Lozère et Goulet		90 route de Mende	48190	Mont Lozère et Goulet	44.49052	3.73845	04 66 31 13 83	mairie@montlozeregoulet.fr	20006254500161
+mairie:1091d223-15e8-4298-b807-fe2821ae8166	mairie	Mairie de Peyrolles-en-Cévennes		400 route du Serre	30124	Peyrolles-en-Cévennes	44.11050	3.83364	04 66 85 13 01	mairie@peyrolles-en-cevennes.fr	21300195100010
+mairie:129bb37d-1867-4f6c-a5a8-8a293e603910	mairie	Mairie de Mialet		Place de la Mairie	30140	Mialet	44.11101	3.94349	04 66 85 02 97	communedemialet@wanadoo.fr	21300168800018
+mairie:130d727e-1c38-41c6-bde8-82652dfd1158	mairie	Mairie de Saint-Laurent-de-Muret		Le Bourg	48100	Saint-Laurent-de-Muret	44.60201	3.20758	04 66 32 20 40	mairie.st.laurent.le.muret@wanadoo.fr	21480165600015
+mairie:1455cf73-b3fe-41fd-944c-747691aaa8b1	mairie	Mairie de Allenc		Le Village	48190	Allenc	44.54176	3.66181	04 66 47 66 79	allenc.mairie@wanadoo.fr	21480003900015
+mairie:147d0e08-197e-449e-85ba-b986b1828f60	mairie	Mairie de Sainte-Croix-Vallée-Française		4 route de Gabriac	48110	Sainte-Croix-Vallée-Française	44.18041	3.74051	04 66 44 70 50	mairie@sainte-croix-vallee-francaise.com	21480144100012
+mairie:158b06d9-2654-485b-9adf-a2e25a10db58	mairie	Mairie de Veyreau		Place Agnes-Calas	12720	Veyreau	44.18550	3.29972	05 65 62 83 78	mairie@veyreau.fr	21120293200011
+mairie:1720cc49-c696-42f1-8936-43e72b3b95e3	mairie	Mairie des Bondons		Le Village	48400	Les Bondons	44.38625	3.61896	04 66 45 09 64	mairielesbondons@orange.fr	21480028600012
+mairie:17f4d2e6-15c1-4f65-bd29-98ca776be680	mairie	Mairie de Sévérac-d'Aveyron		9 rue Serge-Duhourquet	12150	Sévérac-d'Aveyron	44.32217	3.07089	05 65 71 66 84	contact@severacdaveyron.fr	20005542400010
+mairie:18b8c56a-2f58-4bde-bd54-af8069f120cd	mairie	Mairie des Bessons		445 rue de la Tourre	48200	Les Bessons	44.77386	3.25265	04 66 31 16 10	mairie.les.bessons@wanadoo.fr	21480025200014
+mairie:197d9b4f-06c4-4b5b-a561-bb960cd64530	mairie	Mairie de Altier		Village	48800	Altier	44.47333	3.85863	04 66 46 81 61	commune-altier@orange.fr	21480004700018
+mairie:19a8bd93-0f4e-4bd5-8b37-bc8d2b742180	mairie	Mairie de Marvejols		9 avenue Savorgnan-de-Brazza	48100	Marvejols	44.55040	3.28952	04 66 32 00 45	contact@ville-marvejols.fr	21480092200012
+mairie:19c4c88c-be67-4cfa-9b87-644f16a539b6	mairie	Mairie de Chastel-Nouvel		10 rue Principale	48000	Chastel-Nouvel	44.55846	3.50140	04 66 49 04 33	mairie@chastel-nouvel.fr	21480042700012
+mairie:1aee9a76-0f82-425c-9dc2-c7cbdd465bad	mairie	Mairie de Saint-Laurent-les-Bains-Laval-d'Aurelle		325 route des Caquets	07590	Saint-Laurent-les-Bains	44.60681	3.96951	04 66 46 00 71	mairie@saint-laurent-les-bains.fr	20008514000016
+mairie:1e71e970-9072-44a2-a8fa-6b590b58a33f	mairie	Mairie de Colognac		Le Village	30460	Colognac	44.03070	3.82017	04 66 85 27 88	mairie-colognac@wanadoo.fr	21300087000013
+mairie:1ffd111c-3c4f-45b8-a320-0ce0b42de4f4	mairie	Mairie de Creissels		16 rue du Moulin-Haut	12100	Creissels	44.08480	3.06256	05 65 60 16 52	accueil@creissels.fr	21120084500017
+mairie:21cc1080-d6f6-432f-a771-c32b7e41deec	mairie	Mairie de Saint-Paul-de-Tartas		39 route du Monastier	43420	Saint-Paul-de-Tartas	44.80374	3.90687	04 71 00 81 44	stpauldetartas@gmail.com	21430215000013
+mairie:2242c7a0-8e11-4835-9bae-bda607be9a27	mairie	Mairie de Saint-Germain-du-Teil		8 place de Layral	48340	Saint-Germain-du-Teil	44.47968	3.17102	04 66 32 60 16	mairiestgermainduteil@wanadoo.fr	21480156500018
+mairie:229ea65e-1df8-4a05-b016-ef5b299c6007	mairie	Mairie de Séneujols		2 place de la Mairie	43510	Séneujols	44.95798	3.78355	04 71 03 98 38	mairie.seneujols@wanadoo.fr	21430238200012
+mairie:22b94494-d455-4e0e-b76d-f33afd06cb7c	mairie	Mairie de Solignac-sur-Loire		1 place du Marchedial	43370	Solignac-sur-Loire	44.96800	3.88783	04 71 03 11 46	mairie.solignacsurloire@orange.fr	21430241600018
+mairie:232089a5-5b14-4c4a-ba51-8cb06068f34f	mairie	Mairie de Rimeize		6 avenue de la Mairie	48200	Rimeize	44.76632	3.32491	04 66 31 08 20	mairie.rimeize@wanadoo.fr	21480128400016
+mairie:254442d3-afa9-42a2-b1ec-b9ae63070c14	mairie	Mairie de Vielprat		10 place du Chomet	43490	Vielprat	44.85415	3.95404	04 71 57 30 63	mairie.vielprat@orange.fr	21430263000014
+mairie:254f04e2-329f-4668-acef-88360a52a017	mairie	Mairie du Plagnal		118 rue du Métier à Ferrer	07590	Le Plagnal	44.69968	3.94574	06 33 80 49 21	mairieleplagnal@gmail.com	21070175100013
+mairie:25677f67-1621-4d21-936d-901621099b52	mairie	Mairie de Badaroux		2 rue de l'Égalité	48000	Badaroux	44.53626	3.55035	04 66 47 71 32	badaroux3@wanadoo.fr	21480013800015
+mairie:25ac42ec-7704-4dd0-ae45-e149564e0282	mairie	Mairie de Saint-Martin-de-Boubaux		Le Village	48160	Saint-Martin-de-Boubaux	44.20022	3.92216	04 66 45 55 97	mairie-st-martin-boubaux@wanadoo.fr	21480170600018
+mairie:26c471e2-0666-48f0-9abe-9ef810ece54a	mairie	Mairie de Nasbinals		14 Rue Principale	48260	Nasbinals	44.66276	3.04661	04 66 32 50 17	mairie@communedenasbinals.fr	21480104500011
+mairie:279bad4e-bfc5-4a99-8184-cd259f1d8f8f	mairie	Mairie de Rocles		4 place de l'église	48300	Rocles	44.71377	3.78133	04 66 69 50 44	mairie-rocles@wanadoo.fr	21480129200019
+mairie:2995cce8-76c2-4faa-ba2c-27640dcc32e9	mairie	Mairie de Saint-Bonnet-de-Salendrinque		7 route de Vabres	30460	Saint-Bonnet-de-Salendrinque	44.03522	3.86718	04 66 85 23 40	mairie.saintbonnet@orange.fr	21300236300017
+mairie:2d454d2f-8596-44e7-b32d-25ec62354b8d	mairie	Mairie de Montrodat		16 rue des Manjo-Prunos	48100	Montrodat	44.55220	3.32939	04 66 32 10 68	mairie.montrodat@wanadoo.fr	21480103700018
+mairie:2e53f47c-44fe-4c4f-9780-d610a45e4c18	mairie	Mairie de Cheylard-l'Évêque		Le Bourg	48300	Cheylard-l'Évêque	44.64379	3.79996	04 66 69 03 14	mairie.cheylard.48@free.fr	21480048400013
+mairie:2ea8d282-7e2c-451a-9399-6788a7b42a60	mairie	Mairie du Brignon		65 route de la Cascade	43370	Le Brignon	44.93541	3.88074	04 71 57 19 88	mairielebrignon@wanadoo.fr	21430039400019
+mairie:2f0f5f67-2966-4f1b-90e9-d544b2200993	mairie	Mairie de Saint-Privat-d'Allier		72 rue de la Mairie	43580	Saint-Privat-d'Allier	44.99067	3.67830	04 71 57 22 13	info@mairie-saintprivatdallier.fr	20006594400015
+mairie:2f6fca14-4c0f-4479-b3f8-01360ed7f772	mairie	Mairie de Esplantas-Vazeilles		2 place Saint-Clair	43170	Esplantas-Vazeilles	44.90837	3.54720	04 71 74 45 34	mairie@esplantasvazeilles.fr	20005937600018
+mairie:2f86f988-e8a7-4df0-9c7e-720dfad206b3	mairie	Mairie de Gabriac		Le Village	48110	Gabriac	44.17855	3.72348	04 66 44 71 08	mairie.gabriac@wanadoo.fr	21480067400019
+mairie:2f8dd0c3-f211-4700-b7ee-e909c0bc6006	mairie	Mairie de Balsièges		94 route de Florac	48000	Balsièges	44.48201	3.45673	04 66 47 05 66	mairie.balsieges@orange.fr	21480016100017
+mairie:30ced330-22e7-4e5c-a63d-a30e89917411	mairie	Mairie du Pompidou			48110	Le Pompidou	44.19495	3.65486	04 66 60 32 00	mairiepompidou@wanadoo.fr	21480115100017
+mairie:31143b03-ec9a-4c1f-93c5-d309da87f879	mairie	Mairie de Florac-Trois-Rivières		2 place Louis-Dides	48400	Florac-Trois-Rivières	44.32392	3.59402	04 66 45 00 53	mairie@floractroisrivieres48.fr	20005692700011
+mairie:311a0e6c-4f7c-4d7f-baf9-509dae3fd69b	mairie	Mairie de Prévenchères		3 place de l'Église	48800	Prévenchères	44.42448	3.91967	04 66 46 01 58	mairie@prevencheres.fr	21480119300019
+mairie:312d7ff5-654c-436d-9dcb-25e51a5f5375	mairie	Mairie de Grèzes		1 Impasse de la Bergerie	48100	Grèzes	44.51246	3.33688	09 61 31 44 22	mairie.grezes@gmail.com	21480072400012
+mairie:344b5e8b-0691-4703-bf20-1e3f58dedee7	mairie	Mairie de La Tieule		1 Place de la Mairie	48500	La Tieule	44.38386	3.15534	04 66 48 85 88	commune.latieule@orange.fr	21480191200012
+mairie:35988a16-3114-4d64-9230-0a3aa2a207f7	mairie	Mairie de Sainte Eulalie		Village	48120	Sainte-Eulalie	44.79117	3.46601	04 66 31 57 58	commune-ste-eulalie@orange.fr	21480149000019
+mairie:3743182e-8c5f-4d63-801a-9c0b9667df8b	mairie	Mairie de Saint-Jean-du-Gard		1 rue Maréchal-de-Thoiras	30270	Saint-Jean-du-Gard	44.10559	3.88493	04 66 56 26 36	contact@ville-saintjeandugard.fr	21300269400015
+mairie:3922434b-f4b7-47cf-b7b8-4c4e22ba986f	mairie	Mairie de Lavillatte		Le Village	07660	Lavillatte	44.74426	3.95223	04 66 69 40 00	mairielavillatte@orange.fr	21070137100010
+mairie:3d13b5d8-2733-4fdb-b1a4-c578834ef4d0	mairie	Mairie de Hures-la-Parade			48150	Hures-la-Parade	44.24475	3.35265	04 66 45 61 38	mairie.hureslaparade@wanadoo.fr	21480074000018
+mairie:3d74030c-6e74-45e9-a5f6-5f02506aa5ae	mairie	Mairie de Julianges		Le Village	48140	Julianges	44.93020	3.30742	04 66 31 77 44	communejulianges@orange.fr	21480077300019
+mairie:3d85e5ca-02da-4e8d-86e6-f05de048912b	mairie	Mairie de La Roque-Sainte-Marguerite		Le Bourg	12100	La Roque-Sainte-Marguerite	44.13025	3.22234	05 65 62 81 00	mairie@laroquesaintemarguerite.fr	21120204900014
+mairie:3f74e905-ad39-4314-8544-f0a2b84f97d5	mairie	Mairie de Meyrueis		Rue des Apiès	48150	Meyrueis	44.18050	3.42928	04 66 45 62 64	mairie@meyrueis.fr	21480096300016
+mairie:401cafa1-d42a-4ecd-9f63-038d6bdf32f3	mairie	Mairie de Cubières		7 place Saint Etienne	48190	Cubières	44.47363	3.77309	04 66 48 66 80	mairie.cubieres@orange.fr	21480053400015
+mairie:403656be-c820-4a85-b660-6b2dc18be0ec	mairie	Mairie de L'Estréchure		Le Village	30124	L'Estréchure	44.10783	3.78348	04 66 83 91 08	secretariat@mairiedelestrechure.fr	21300108400010
+mairie:42e050c7-295f-4e20-a78e-1616eb4ec5b5	mairie	Mairie de Saint-Hilaire-de-Lavit		Village	48160	Saint-Hilaire-de-Lavit	44.25445	3.86512	04 66 45 50 63	mairie.sthilairedelavit@wanadoo.fr	21480158100015
+mairie:43862795-bb7a-4d0f-a837-5d3d3a30cf18	mairie	Mairie de Ouides		266 route de l'Église Saint-Jean-Baptiste	43510	Ouides	44.90426	3.73509	04 71 57 31 75	commune.ouides@orange.fr	21430145900019
+mairie:4636bb0e-bd22-47a1-985f-9cff94481088	mairie	Mairie de Val-d'Arcomie		9 rue des Sources, Loubaresse	15320	Val-d'Arcomie	44.93373	3.21167	04 71 73 70 11	mairie@valdarcomie.fr	20005410400019
+mairie:468d6211-016c-4dd4-8ad2-446be47986a2	mairie	Mairie de Saint-Alban-en-Montagne		5 route du Plagnal	07590	Saint-Alban-en-Montagne	44.70350	3.90985	04 66 69 27 56	mairiedest-albanenmontagne@wanadoo.fr	21070206400010
+mairie:473059bd-a63a-4c04-ab33-5eaa88648f9a	mairie	Mairie de Chaudeyrac		19 rue Hubert Libourel	48170	Chaudeyrac	44.65959	3.75807	04 66 47 91 07	mairie@chaudeyrac.fr	21480045000014
+mairie:476154e3-f07c-4959-800d-6a9e28860599	mairie	Mairie de La Cavalerie		Place de la Mairie	12230	La Cavalerie	44.00870	3.15842	05 65 62 70 11	mairie@lacavalerie.fr	21120063900014
+mairie:47be6d46-1e18-4ba2-a6aa-09c019d8b47b	mairie	Mairie de Cultures		1 place de la mairie	48230	Cultures	44.49276	3.37817	04 66 48 25 75	communedecultures@orange.fr	21480055900012
+mairie:485c74bb-e32a-4fb0-971b-954ccaec0a5a	mairie	Mairie de Paulhac-en-Margeride		Le Village	48140	Paulhac-en-Margeride	44.94680	3.38106	04 66 31 75 87	com-paulhac-margeride@orange.fr	21480110200010
+mairie:4d5d996c-0eef-41f0-b3bc-a90075a61317	mairie	Mairie de Ispagnac		Place Jules-Laget	48320	Ispagnac	44.37050	3.53500	04 66 44 20 50	mairie@ispagnac.fr	21480075700012
+mairie:4d6b90d8-c194-4c29-9e41-7323524749ef	mairie	Mairie de Lafarre		Le Bourg	43490	Lafarre	44.84229	3.99025	04 71 57 39 74	mairie.commune-lafarre@orange.fr	21430109500011
+mairie:4f25e0fe-0f16-4abb-a3e4-338a380a7f1c	mairie	Mairie de Saint-Saturnin		Le Village	48500	Saint-Saturnin	44.41168	3.18866	04 66 32 93 20	commune-de-st-saturnin@orange.fr	21480181300012
+mairie:509b81cc-2933-41fc-86bd-4999e133c515	mairie	Mairie de La Capelle-Bonance		1070 route du Bourg	12130	La Capelle-Bonance	44.44146	3.01198	05 65 47 52 85	mairie@capelle-bonance.fr	21120055500012
+mairie:5201db4d-b1eb-4b9f-9a83-b5b71bd05934	mairie	Mairie de Cellier-du-Luc		Le Village	07590	Cellier-du-Luc	44.67967	3.90138	04 66 46 66 01	commune-cellier-du-luc@orange.fr	21070047200017
+mairie:5216e4a6-96c8-4c5f-a09f-f86407c8c8c0	mairie	Mairie de Saint-Vénérand		15 rue Saint-Bruno	43580	Saint-Vénérand	44.86755	3.68034	04 66 69 16 82	mairie.stvenerand@orange.fr	21430225900012
+mairie:528d8f98-ea97-40a2-9032-e205126fb1e1	mairie	Mairie de Esclanèdes		10 Place de la Mairie	48230	Esclanèdes	44.48247	3.35888	04 66 48 25 24	mairie.esclanedes@wanadoo.fr	21480056700015
+mairie:52ec8b63-67e6-4a06-8030-cf4e5ad4841b	mairie	Mairie de Langogne		Boulevard des Capucins	48300	Langogne	44.72690	3.85456	04 66 69 10 33	contact@mairie-Langogne.fr	21480080700015
+mairie:532fb53a-f0f0-4cb4-9759-54822fa37be3	mairie	Mairie de La Fage-Montivernoux			48310	La Fage-Montivernoux	44.75765	3.15298	04 66 31 68 89	mairie.fage@wanadoo.fr	21480058300012
+mairie:53b5c2e8-31e2-4898-8dfe-5129ddceaffe	mairie	Mairie de Massegros-Causses-Gorges		4 place de la Mairie	48500	Massegros-Causses-Gorges	44.30978	3.17389	04 66 48 80 11	contact@massegros-causses-gorges.fr	20007261900014
+mairie:563b6946-1fb1-4b93-8220-521ef2db2ca5	mairie	Mairie du Malzieu-Ville		305 boulevard Général-Brun-de-Villeret	48140	Le Malzieu-Ville	44.85201	3.33012	04 66 31 70 25	secretariat@lemalzieu.fr	21480090600015
+mairie:5672342d-1a94-4ab2-86e4-d9e963143505	mairie	Mairie de Bourgs-sur-Colagne		26 avenue de la République	48100	Bourgs-sur-Colagne	44.51343	3.25310	04 66 32 72 17	mairie@bourgssurcolagne.fr	20005850100012
+mairie:57ffbbb9-f2e6-4ff0-b56f-ea8c8e4c8fd3	mairie	Mairie de Monts-de-Randon		Rue de Salassous	48700	Monts-de-Randon	44.63217	3.47883	04 66 47 33 31	montsderandon@orange.fr	20008522300010
+mairie:58076556-6dad-43fa-8ba3-aaf8c187f856	mairie	Mairie de Saint-Bonnet-Laval		Le Village	48600	Saint-Bonnet-Laval	44.81612	3.71856	04 66 46 49 91	mairie.stbonnetlaval@gmail.com	20006467300011
+mairie:58fc631a-19c4-49c3-a96d-9192c9fd8ea1	mairie	Mairie de Saint-Juéry		Le Village	48310	Saint-Juéry	44.82752	3.08596	04 66 31 20 58	mairiesaintjuery@orange.fr	21480161500011
+mairie:59006616-f9d1-45b1-9962-c0c2a64848de	mairie	Mairie de Trélans		Le Village	48340	Trélans	44.49927	3.09224	04 66 32 61 24	commune-de-trelans@orange.fr	21480192000015
+mairie:59c14460-4b8d-4e5a-8402-7580ec5b5b43	mairie	Mairie de Lamelouze		1 Place de la Mairie	30110	Lamelouze	44.20305	3.96234	04 66 34 06 77	communedelamelouze@orange.fr	21300137300017
+mairie:5aa590dc-a45c-4ff6-9892-11bef881cd1a	mairie	Mairie de Générargues		1 route de Mialet	30140	Générargues	44.08145	3.98168	04 66 61 72 04	contact@mairie-generargues.fr	21300129000013
+mairie:5daa4eb8-1b3c-484d-9436-5402b27b2742	mairie	Mairie de La Malène		180 route de La Canourgue	48210	La Malène	44.30138	3.32025	04 66 48 51 16	lamalenemairie@gmail.com	21480088000012
+mairie:5e3ad837-46a5-457c-a763-0b32c16086c3	mairie	Mairie de Pierrefiche		425 route de Pierrefiche	48300	Pierrefiche	44.66630	3.70373	04 66 69 51 57	secretariat.pierrefiche@orange.fr	21480112800015
+mairie:5ecc7304-e333-4e10-8500-0ec00ac3142c	mairie	Mairie de Saint-Laurent-de-Veyrès		Village	48310	Saint-Laurent-de-Veyrès	44.77266	3.13317	04 66 31 68 56	mairie.st.laurent.de.veyres@wanadoo.fr	21480167200012
+mairie:6093f529-5887-4403-b398-74ac68b16b53	mairie	Mairie de La Canourgue		1 place du Pré-Commun	48500	La Canourgue	44.43080	3.21545	04 66 32 81 47	mairie@la-canourgue.com	21480034400019
+mairie:60c971e4-c753-4ea9-a4dd-f1775918054d	mairie	Mairie de Grèzes		Le Bourg	43170	Grèzes	44.91915	3.48727	04 71 74 43 69	mairie.grezes@free.fr	21430104600014
+mairie:61a10b8e-f0a8-4d1f-92c2-730fee6c7fea	mairie	Mairie de Serverette		Route Principale	48700	Serverette	44.70490	3.38603	04 66 48 30 36	mairie.serverette@gmail.com	21480188800014
+mairie:638f4d7d-ed9b-4204-beb8-cbd611423e92	mairie	Mairie de Clavières		Le Bourg	15320	Clavières	44.98559	3.27785	04 71 23 43 16	mairie.clavieres15@wanadoo.fr	21150051700019
+mairie:6493db4b-7a67-4e98-a4cc-8e6664ce6d12	mairie	Mairie de Saint-Gal		Le Village	48700	Saint-Gal	44.66954	3.42455	04 66 47 36 57	communedestgal@orange.fr	21480153200018
+mairie:652b8aee-8530-49a5-a6bf-18470e30e96e	mairie	Mairie de Saint-Bonnet-de-Chirac			48100	Saint-Bonnet-de-Chirac	44.50880	3.27851	04 66 32 79 55	mairiestbonnetdechirac@orange.fr	21480138300016
+mairie:66f3d036-9c7a-48d3-ab3d-6299198331a8	mairie	Mairie de Saint-Martial		2 rue du 4 Avril 1944	15110	Saint-Martial	44.87327	3.04536	04 71 23 59 95	saint-martial.mairie@wanadoo.fr	21150199400019
+mairie:66fd5692-ac72-423c-8df5-6da6e2cd893d	mairie	Mairie de Rauret		25 place de la Mairie	43340	Rauret	44.81730	3.79157	04 71 08 24 51	mairie@rauret.fr	21430160800011
+mairie:679c34d7-4219-4e0a-bad0-198f4aa8bb36	mairie	Mairie de Peyre-en-Aubrac		1430 route du Languedoc	48130	Peyre en Aubrac	44.70837	3.28261	04 66 42 84 70	mairie@peyreenaubrac.fr	20006473100017
+mairie:68a7df00-227c-4692-b39e-37ab18e7dad1	mairie	Mairie de Chastanier		Le Bourg	48300	Chastanier	44.72473	3.75482	04 66 69 50 70	chastanier.mairie@orange.fr	21480041900019
+mairie:68fbbad4-357c-40c0-bc45-a4bcc53893c5	mairie	Mairie de Saint-Jean-du-Bruel		1 allée du Parc	12230	Saint-Jean-du-Bruel	44.02312	3.35938	05 65 62 26 16	contact@saintjeandubruel.fr	21120231200016
+mairie:6cd8d481-c35d-4e7f-8fee-2db87c3010d7	mairie	Mairie de La Fage-Saint-Julien			48200	La Fage-Saint-Julien	44.79980	3.19193	04 66 31 22 83	contact@lafagesaintjulien.fr	21480059100015
+mairie:6e6d10a3-b7e1-4219-b8e7-b2c28dbb8351	mairie	Mairie de Bel-Air-Val-d'Ance		11 place des Chirac	48600	Bel-Air-Val-d'Ance	44.85307	3.65996	04 66 69 69 84	mairie.belairvaldance@gmail.com	20008334300018
+mairie:6f801727-2726-4891-b541-c15abf88a110	mairie	Mairie de Saint-Pierre-le-Vieux		34 rue de la Crête	48200	Saint-Pierre-le-Vieux	44.84766	3.30883	04 66 31 80 08	mairiestpierrelevieux@wanadoo.fr	21480177100012
+mairie:7128ab5b-3e1d-4da0-afa5-debf2dbd28ca	mairie	Mairie de Deux-Verges		Le Bourg	15110	Deux-Verges	44.80650	3.02350	04 71 23 52 70	mairie.deux-verges@wanadoo.fr	21150060800016
+mairie:713e1489-26a0-4731-b101-6bff27604cf6	mairie	Mairie de Saint-Chély-d'Apcher		67 rue Théophile-Roussel	48200	Saint-Chély-d'Apcher	44.80277	3.27566	04 66 31 00 67	mairie@stchelydapcher.fr	21480140900019
+mairie:71bda7b8-48d1-4619-8701-2abd907df883	mairie	Mairie de Saint-Félix-de-Pallières		61 place de la Mairie	30140	Saint-Félix-de-Pallières	44.02309	3.93138	04 66 61 64 45	contact@saintfelixdepallieres.fr	21300252000012
+mairie:72679f7a-9c8e-480f-b438-c69d1e7fd78e	mairie	Mairie de Termes		178 rue de la Mairie	48310	Termes	44.81169	3.16653	04 66 31 62 52	mairie.termes.48@orange.fr	21480190400019
+mairie:7355fc84-7b70-4331-a24f-60be4083552a	mairie	Mairie de Saint-Paul-la-Coste		Quartier du Temple	30480	Saint-Paul-la-Coste	44.16611	3.93831	04 66 30 64 49	mairie@saint-paul-la-coste.eu	21300291800018
+mairie:73bbc6b6-a13c-4ce9-b019-fc77cbf21c93	mairie	Mairie de Chaudes-Aigues		3 place de la Mairie	15110	Chaudes-Aigues	44.85510	3.00366	04 71 23 52 47	contact@chaudes-aigues.fr	21150045900014
+mairie:74713a32-dee7-4ec7-81e3-627a49448566	mairie	Mairie de Pelouse		35 Rue Sagnelongue	48000	Pelouse	44.56816	3.61701	04 66 47 70 92	mairie.pelouse@orange.fr	21480111000013
+mairie:76019c9c-c40d-49f8-88e4-7bdf1c7c1a41	mairie	Mairie de La Panouse		Le Village	48600	La Panouse	44.72917	3.58881	04 66 46 41 46	mairie.lapanouse@wanadoo.fr	21480108600015
+mairie:776bd9be-bd4b-4536-9dd4-b20f175cb7b6	mairie	Mairie de Arlempdes		Le Bourg	43490	Arlempdes	44.86513	3.92256	04 71 57 10 97	mairie.commune-arlempdes@orange.fr	21430008900015
+mairie:777a1efc-1b29-4cd3-87c6-500550815afa	mairie	Mairie de Causse-Bégon		Le Village	30750	Causse-Bégon	44.06116	3.35959	04 67 82 75 74	mairie.caussebegon@orange.fr	21300074800011
+mairie:78468561-fa15-4947-9bd9-d910bbad27f8	mairie	Mairie de Auvers		1 place de la bête	43300	Auvers	44.99562	3.40192	04 71 77 66 79	mairie.auvers@wanadoo.fr	21430015400017
+mairie:7c89e7c4-1039-4b42-b0ab-709369060194	mairie	Mairie de Saint-André-Capcèze		65 place de la Mairie	48800	Saint-André-Capcèze	44.41716	3.94836	04 66 46 86 25	mairie.st.andre.capceze@gmail.com	21480135900016
+mairie:7dac9172-539d-46cc-bce7-a0b01ecabe25	mairie	Mairie de Chaliers		3 rue Saint-Martin	15320	Chaliers	44.95603	3.22306	04 71 23 44 64	mairiede.chaliers@wanadoo.fr	21150034300010
+mairie:7e2e4149-bf27-4af2-881c-bfafa6ebf61e	mairie	Mairie du Bouchet-Saint-Nicolas		Le Bourg	43510	Le Bouchet-Saint-Nicolas	44.89047	3.79178	04 71 57 32 22	mairie.lebouchetstnicolas@orange.fr	21430037800012
+mairie:7e2e8a80-98e5-493e-a081-a96f3a0fdf80	mairie	Mairie de Maurines		Le Bourg	15110	Maurines	44.87082	3.08573	04 71 23 56 04	mairie.maurines@wanadoo.fr	21150121800013
+mairie:7e529704-6d7f-44a1-a51e-28dba57a17b4	mairie	Mairie de Cussac-sur-Loire		5 rue des Écoles	43370	Cussac-sur-Loire	44.99018	3.87073	04 71 03 11 30	contact@cussacsurloire.fr	21430084000011
+mairie:7e62e030-2d78-45f7-80b2-146b7c6ac018	mairie	Mairie de Saint-Martin-de-Lansuscle		Le Village	48110	Saint-Martin-de-Lansuscle	44.21677	3.75324	04 66 45 92 84	stmartinmairie@wanadoo.fr	21480171400012
+mairie:7eaf419c-af32-4877-8b80-31607c6f0456	mairie	Mairie de Saint-Christophe-sur-Dolaison		10 rue de la Mairie	43370	Saint-Christophe-sur-Dolaison	44.99762	3.82101	04 71 03 10 78	mairie@saintchristophesurdolaizon.fr	21430174900013
+mairie:7ebeadfd-3206-4fbc-a5b8-aae2f04e5675	mairie	Mairie de Prunières		Le Bourg	48200	Prunières	44.82666	3.34221	04 66 31 08 77	mairie.prunieres@wanadoo.fr	21480121900012
+mairie:7ee738a9-f39d-4577-9fcd-4c30f501f847	mairie	Mairie des Monts-Verts			48200	Les Monts-Verts	44.85770	3.20453	04 66 31 93 04	monts-verts.commune@wanadoo.fr	21480012000013
+mairie:7fcf1217-c41e-4d5b-ba4d-18542502d5c5	mairie	Mairie de Barges		17 rue de la Rodde	43340	Barges	44.83598	3.89231	04 71 08 29 70	mairiedebarges@9business.fr	21430019600018
+mairie:8051f086-cf22-4349-b693-45615e0f2b5f	mairie	Mairie de Chadron		88 rue de la Mairie	43150	Chadron	44.96044	3.93517	04 71 03 81 62	contact@mairiedechadron.fr	21430047700012
+mairie:82173772-e3f6-48a8-b3db-661e3b41024c	mairie	Mairie de Saint-Christophe-d'Allier		Le Bourg	43340	Saint-Christophe-d'Allier	44.85626	3.70543	04 66 69 63 36	commune-st-christophe-d-allier@orange.fr	21430173100011
+mairie:828da435-0baa-403f-ad92-6d7cdae6424e	mairie	Mairie de Coucouron		Le Village	07470	Coucouron	44.80493	3.97103	04 66 46 10 22	secretariat@coucouron.fr	21070071200016
+mairie:83322d80-de6e-4f62-88ae-bcae97fb70f3	mairie	Mairie de Saint-Sébastien-d'Aigrefeuille		1 place de la Mairie	30140	Saint-Sébastien-d'Aigrefeuille	44.12984	3.98612	04 66 61 70 84	contact@mairiedesaintsebastiendaigrefeuille.fr	21300298300012
+mairie:836c0de5-1131-40ff-a3b3-3133b186dca4	mairie	Mairie de Brion		Le Bourg	48310	Brion	44.75350	3.09299	04 66 31 66 65	commune-de-brion0978@orange.fr	21480031000010
+mairie:841dcaad-736f-40e7-8ef7-df3eb3ed877b	mairie	Mairie du Born		172 Rue Victorin-Galière	48000	Le Born	44.55911	3.56135	04 66 47 70 45	mairieleborn48@orange.fr	21480029400016
+mairie:853af5a7-8b48-413b-b054-f72f73d9122d	mairie	Mairie de Recoules-d'Aubrac		Place de la Mairie	48260	Recoules-d'Aubrac	44.69236	3.02456	04 66 32 52 14	mairie.recoules.aubrac@orange.fr	21480123500018
+mairie:86c50826-b817-4b3a-825d-824a5257da35	mairie	Mairie de Verrières		8 avenue du Lumensonesque	12520	Verrières	44.20161	3.05816	05 65 59 71 52	mairie-verrieres12@orange.fr	21120291600014
+mairie:876caf18-5dce-4f6e-b3d5-e394afe0ddfd	mairie	Mairie de Branoux-les-Taillades		1 place de l'Hôtel-de-Ville	30110	Branoux-les-Taillades	44.21970	3.98956	04 66 34 06 82	mairie@branouxlestaillades.fr	21300051600012
+mairie:87744e35-e418-487d-a9b6-5b8af18bfda3	mairie	Mairie de Banassac-Canilhac		4 place de l'Église-Saint-Médard	48500	Banassac-Canilhac	44.43479	3.20147	04 66 32 82 10	mairie.banassac-canilhac@orange.fr	20005448400015
+mairie:87f6e6ed-d97f-44a2-be90-fe8d50a7696c	mairie	Mairie de Cans-et-Cévennes		Village Saint-Laurent-de-Treves	48400	Saint-Laurent-de-Trèves	44.30151	3.66312	04 66 45 01 94	mairie.cc@orange.fr	20005685100013
+mairie:88457e0e-bf73-4a00-a372-bae3c70bfff3	mairie	Mairie de Naussac-Fontanes		Rue de l'Église	48300	Naussac-Fontanes	44.72696	3.83912	04 66 69 16 59	naussac-fontanes.mairie@orange.fr	20005453400017
+mairie:886eb588-9351-4fac-8009-f01e1d7d9186	mairie	Mairie de Barre-des-Cévennes		29 Grande-Rue	48400	Barre-des-Cévennes	44.24472	3.65353	04 66 45 05 07	contact@barredescevennes.fr	21480019500015
+mairie:890e82b4-5907-460c-8229-1fb9217af6da	mairie	Mairie de Chaulhac		Le Village	48140	Chaulhac	44.92274	3.25706	04 66 31 91 63	mairie.chaulhac@wanadoo.fr	21480046800016
+mairie:8b7152ce-94ba-4eee-a3c7-045e31c8bca7	mairie	Mairie de Aulas		1 rue du Fossé	30120	Aulas	44.00065	3.58586	04 67 81 10 26	mairie.aulas@laposte.net	21300024300013
+mairie:8c036b36-775f-4dae-9867-c38bcb784261	mairie	Mairie de Fraissinet-de-Fourques		Village	48400	Fraissinet-de-Fourques	44.21512	3.53904	04 66 44 01 51	commune-de-fraissinet6@orange.fr	21480065800012
+mairie:8c16f1a7-d9c1-4a5a-82b5-5b75d0b8ae7e	mairie	Mairie de Saint-Bauzile		226 route du Causse	48000	Saint-Bauzile	44.48192	3.50303	04 66 47 00 45	mairie@saint-bauzile.fr	21480137500012
+mairie:8c30fff9-dfc0-45b5-9caa-e61b3bfd3f05	mairie	Mairie des Ternes		2 place du 19-mars-1962	15100	Les Ternes	44.99619	3.01299	04 71 73 00 60	mairie.lesternes@wanadoo.fr	21150235600010
+mairie:918c074b-aea0-44f2-8fbd-78012dce79c3	mairie	Mairie de Saint-Frézal-d'Albuges		22 Place de la Mairie	48170	Saint-Frézal-d'Albuges	44.56841	3.75545	04 66 47 95 36	mairie.stfrezaldalbuges@wanadoo.fr	21480151600011
+mairie:91cb6a66-cc97-47f5-a400-2e7052155f7b	mairie	Mairie de Cassagnas		1 traverse du mas	48400	Cassagnas	44.27104	3.74615	04 66 45 06 56	contact@mairiecassagnas.fr	21480036900016
+mairie:9229d386-02b8-40bc-a637-ede82c2cf186	mairie	Mairie de Saint-Michel-de-Dèze		Le Village	48160	Saint-Michel-de-Dèze	44.23891	3.89105	04 66 45 51 83	mairie.stmicheldedeze@orange.fr	21480173000018
+mairie:9284b6eb-5b8b-4198-a834-ccd43fcb987a	mairie	Mairie de Saint-André-de-Lancize		Le Village	48240	Saint-André-de-Lancize	44.27660	3.83973	04 66 45 90 97	mairie@st-andredelancize.net	21480136700019
+mairie:932e3ce9-ecb4-4a53-924d-00a2b7b9d343	mairie	Mairie de Cubierettes		2 rue de la Calade	48190	Cubierettes	44.46012	3.78747	04 66 48 61 62	commune-de-cubierettes@orange.fr	21480054200018
+mairie:933589dc-0c37-42be-b7ae-d8ce41221b86	mairie	Mairie de Lajo		Le Village	48120	Lajo	44.83714	3.42691	04 66 31 53 91	mairielajo@orange.fr	21480079900014
+mairie:9496ce59-78d5-409c-ac73-20e9041e65be	mairie	Mairie de La Besseyre-Saint-Mary		Le Bourg	43170	La Besseyre-Saint-Mary	44.97032	3.41736	04 71 77 67 46	mairielabesseyresaintmary@orange.fr	21430029500018
+mairie:9520f969-4156-42e2-9aff-d9de74d6843c	mairie	Mairie de Blavignac		1 place de la mairie	48200	Blavignac	44.88470	3.28609	04 66 31 92 97	mairieblavignac@wanadoo.fr	21480026000017
+mairie:95db43f1-5ea5-4d01-9bfb-03b6cb7e4d13	mairie	Mairie de Arzenc-de-Randon		7 rue de l'Église	48170	Arzenc-de-Randon	44.66248	3.63262	04 66 47 94 91	mairie@arzenc-de-randon.fr	21480008800012
+mairie:9685689b-7353-44b7-8671-21f8821ae1b4	mairie	Mairie de Vialas		134 rue Basse	48220	Vialas	44.33414	3.89686	04 66 41 00 05	contact@mairievialas.fr	21480194600010
+mairie:97a1fcbc-eb06-4c44-8ddf-daca596d77f4	mairie	Mairie de Chauchailles		Le Bourg	48310	Chauchailles	44.79523	3.08328	04 66 31 63 51	commune.chauchailles@orange.fr	21480044300019
+mairie:9a70ecb3-e049-4bde-ac78-10e7b0cf15f6	mairie	Mairie de Rousses		Le Village	48400	Rousses	44.20622	3.59312	04 66 44 08 74	communederousses@wanadoo.fr	21480130000010
+mairie:9af23b1d-70b1-4dea-8592-03e08d99b7d3	mairie	Mairie de Pomayrols		8 place de la Fontaine-du-Consul	12130	Pomayrols	44.47107	3.02424	05 65 47 44 02	mairie@pomayrols.fr	21120184300011
+mairie:9b808754-adba-45ef-be1a-d9da3020f86f	mairie	Mairie de Saint-Privat-de-Fau		1 impasse de l'Église Saint-Privat	48140	Saint-Privat-du-Fau	44.91693	3.34145	04 66 31 81 55	communestprivatdufau@orange.fr	21480179700017
+mairie:9c44ff42-acff-457f-901d-c8b65f6feeb7	mairie	Mairie de Saint-Étienne-de-Lugdarès		788 route de Luc	07590	Saint-Étienne-de-Lugdarès	44.65071	3.95266	04 66 46 60 49	contact@mairie-stedl.fr	21070232000016
+mairie:9cd86d5b-7ef9-4643-8c0b-ef3448d1a9b7	mairie	Mairie de Saint-Pierre-des-Tripiers			48150	Saint-Pierre-des-Tripiers	44.19978	3.25849	05 65 62 66 77	mairie.saintpierredestripiers@orange.fr	21480176300019
+mairie:9daba497-0294-49b5-8d4f-3bc3c194a4dc	mairie	Mairie de Alleyras		15 Via Barreyre	43580	Alleyras	44.90705	3.68159	04 71 57 56 67	mairie.alleyras@orange.fr	21430005500016
+mairie:9e4a1ff7-34aa-426c-b516-e22f5126e749	mairie	Mairie du Rozier			48150	Le Rozier	44.19164	3.20694	05 65 62 64 64	mairie@lerozier.fr	21480131800012
+mairie:a005ae93-86f4-45bc-9826-dca1955516d2	mairie	Mairie de Gabrias			48100	Gabrias	44.54480	3.37300	04 66 32 14 93	gabrias.mairie@wanadoo.fr	21480068200012
+mairie:a11bff05-f94e-4f6e-bf06-8f6683145c19	mairie	Mairie de Chanaleilles		Le Bourg	43170	Chanaleilles	44.86154	3.48755	04 71 74 41 07	chanaleilles@wanadoo.fr	21430054300011
+mairie:a11f4200-3d34-4261-99b5-9a87a9797e5d	mairie	Mairie de Saint-Laurent-d'Olt		1 place de la Mairie	12560	Saint-Laurent-d'Olt	44.44603	3.11108	05 65 47 45 26	mairie@saintlaurentdolt.fr	21120237900015
+mairie:a188873a-1724-45cc-a4a5-14f63955ecc1	mairie	Mairie de Saint-Arcons-de-Barges		34 place de l'Orme	43420	Saint-Arcons-de-Barges	44.83917	3.92293	04 71 08 25 89	mairiestarconsdebarges@orange.fr	21430168100018
+mairie:a348223b-0563-4d82-9699-b1f343627214	mairie	Mairie de Pourcharesses		15 rue de l'Église	48800	Villefort	44.43870	3.93303	04 66 46 89 08	mairie.pourcharesses@orange.fr	21480117700012
+mairie:a4af73ac-6cdd-4b23-b6e8-5966f0ae9a3a	mairie	Mairie de Saint-Germain-de-Calberte		Le Village	48370	Saint-Germain-de-Calberte	44.27660	3.83973	04 66 45 90 06	mairie@st-germain.net	21480155700015
+mairie:a7dfe602-026c-40ce-8c4a-46712c10e2dd	mairie	Mairie de Thoiras-Corbès		44 Chemin des Écoles	30140	Thoiras-Corbès	44.06529	3.92734	04 66 61 62 82	mairie@thoirascorbes.fr	93195338400019
+mairie:a839e329-3667-4e1a-b5a3-d6d7134d2bec	mairie	Mairie de Sainte-Marguerite-Lafigère		41 chemin de Cordes	07140	Sainte-Marguerite-Lafigère	44.47658	3.98740	04 66 69 86 75	sml.mairie@wanadoo.fr	21070266800018
+mairie:a8bf9be7-d565-458a-87f3-b30a93969336	mairie	Mairie des Plantiers		30 route du col du Pas	30122	Les Plantiers	44.11710	3.72320	04 66 83 90 33	contact@mairielesplantiers.fr	21300198500018
+mairie:a9313ede-70ba-433c-acf9-1ff74cbdcb11	mairie	Mairie de Molezon			48110	Molezon	44.20790	3.68200	04 66 45 28 79	secretariat.molezon@orange.fr	21480098900011
+mairie:a935f05d-3691-4f89-a247-e2c5c38b4f4a	mairie	Mairie de Saint-Saturnin-de-Lenne		Avenue de la Gare	12560	Saint-Saturnin-de-Lenne	44.42231	3.01861	05 65 70 41 69	mairie-stsaturnindelenne@wanadoo.fr	21120247800015
+mairie:a9a8c91b-9ce2-40f0-b2c8-6bce51688e1f	mairie	Mairie de Saumane		2815 route de la Vallée Borgne	30125	Saumane	44.11844	3.76277	04 66 83 91 42	mairie.saumane@orange.fr	21300310600019
+mairie:aa941a60-bd58-4144-8424-19130aa38f9b	mairie	Mairie de Thoras		45 rue de la Mairie	43170	Thoras	44.86500	3.56333	04 71 74 40 61	mairiedethoras@orange.fr	20005932700011
+mairie:aa997c0d-a438-4539-a41e-46215806f6f6	mairie	Mairie de Pied-de-Borne		90 route des aydons	48800	Pied-de-Borne	44.47521	3.98512	04 66 69 82 23	mairie.pieddeborne@orange.fr	21480015300014
+mairie:abd1dddd-0c7b-40ca-b187-376744b95c6b	mairie	Mairie de Montbel		150 rue du Passadou	48170	Montbel	44.59201	3.71568	04 66 47 96 15	mairie-montbel@orange.fr	21480100300010
+mairie:ac1dbef2-6007-43b8-ade9-1a6f448abcac	mairie	Mairie du Collet-de-Dèze		12 route de sauveplane	48160	Le Collet-de-Dèze	44.24548	3.92309	04 66 45 50 14	mairie-du-collet-de-deze@orange.fr	21480051800018
+mairie:ae891424-96bd-4656-8c0f-ee1c4aa1c778	mairie	Mairie de Revens		1 rue du Causse-Noir	30750	Revens	44.08801	3.29701	04 67 82 75 14	mairie.de.revens@orange.fr	21300213200016
+mairie:aebbf3c2-4c6c-4605-90e8-d5e68b3c9ed5	mairie	Mairie de Arsac-en-Velay		3 route du Puy	43700	Arsac-en-Velay	44.99135	3.94323	04 71 08 80 94	mairie.arsac43700@gmail.com	21430010500019
+mairie:af3f7c4b-da57-4a0a-ab36-cbd4a172b80b	mairie	Mairie de Compeyre		5 place du Perié	12520	Compeyre	44.16093	3.09980	05 65 59 87 92	secretariat.mairie@compeyre.fr	21120070400016
+mairie:afc3d001-d6c1-4a06-a181-2b84eb1aeeb5	mairie	Mairie de Luc		Le Village	48250	Luc	44.65016	3.89126	04 66 46 60 07	mairie.luc48@wanadoo.fr	21480086400016
+mairie:b367700a-5575-46bd-b853-80121e7ffd88	mairie	Mairie de Mandagout		10 route de l'Espérou	30120	Mandagout	44.09253	3.54700	04 67 81 13 83	mairie.mandagout@wanadoo.fr	21300154800014
+mairie:b3d9acc6-85b6-4297-9243-44b23cbb3921	mairie	Mairie de Laval-du-Tarn		Le Village	48500	Laval-du-Tarn	44.35353	3.35236	04 66 48 55 72	communelavaldutarn@orange.fr	21480085600012
+mairie:b581ad58-4a75-4769-9f0a-2149bb78515e	mairie	Mairie de Chanac		9 place de la Bascule	48230	Chanac	44.46618	3.34351	04 66 48 20 21	mairie@chanac.fr	21480039300016
+mairie:b58a814d-ca52-4d7f-bc84-8c3506689307	mairie	Mairie de Fournels		1 Place de la Mairie	48310	Fournels	44.81702	3.12131	04 66 31 60 15	mairie@fournels48.fr	21480064100018
+mairie:b5f6b7e0-2afe-4a7b-8e00-94cac586c27f	mairie	Mairie de Anduze		1 Plan de Brie	30140	Anduze	44.05370	3.98660	04 66 61 80 08	contact@mairie-anduze.fr	21300010200011
+mairie:b63f0050-0c8f-4d3f-807a-8a54cc89975b	mairie	Mairie de Saint-Étienne-du-Valdonnez		Place de la Mairie	48000	Saint-Étienne-du-Valdonnez	44.45532	3.56138	04 66 48 01 66	mairie.valdonnez@orange.fr	21480147400013
+mairie:b6597652-a52b-4894-83e4-e8e8a2bb20ce	mairie	Mairie de Millau		17 avenue de la République	12100	Millau	44.10071	3.07787	05 65 59 50 00	contact@millau.fr	21120145400017
+mairie:b6f153fc-f1ae-41b1-8ea9-2008b2277a69	mairie	Mairie de Saint-Julien-des-Points			48160	Saint-Julien-des-Points	44.25490	3.96493	04 66 45 53 02	saint-julien-des-points@wanadoo.fr	21480163100018
+mairie:b7401e8b-0416-4305-b2d4-dacbe6fc7b33	mairie	Mairie de Auroux		Place du Village	48600	Auroux	44.75342	3.72626	04 66 69 55 17	mairie@auroux.fr	21480010400017
+mairie:b7f7fdcc-9801-468e-930f-dc0ad2317b27	mairie	Mairie de Ventalon-en-Cévennes		Le Géripon	48240	Ventalon-en-Cévennes	44.28530	3.85529	04 66 45 56 15	mairie.ventalon@gmail.com	20005841000016
+mairie:b94f5ea3-afe2-45b3-b4a7-c820824a2772	mairie	Mairie de Dourbies		6 rue de la Mairie	30750	Dourbies	44.06430	3.44464	04 67 82 72 46	mairie@dourbies.fr	21300105000011
+mairie:ba3c4657-5149-407e-8da1-8754319eea1e	mairie	Mairie du Truel		1109 Route de Villefranche	12430	Le Truel	44.21610	3.15031	05 65 46 57 66	commune@letruel.fr	21120284100014
+mairie:ba9cd685-80da-45ef-ac82-23f4e990c342	mairie	Mairie de Saint-Alban-sur-Limagnole		17 place du Breuil	48120	Saint-Alban-sur-Limagnole	44.78160	3.38645	04 66 31 50 29	mairie.stalban48@orange.fr	21480132600015
+mairie:baa765b3-c40a-4920-9c30-611bbd06c782	mairie	Mairie du Monastier-sur-Gazeille		1 place du Pôle Laurent Eynac	43150	Le Monastier-sur-Gazeille	44.93816	3.99514	04 71 03 80 01	secretariat@lemonastiersurgazeille.fr	21430135000101
+mairie:bac070cb-bb42-4f55-9379-c11982d51423	mairie	Mairie de Vabres		1 place des anciens Maires	30460	Vabres	44.03218	3.88788	04 66 85 28 79	mairie30-vabres@wanadoo.fr	21300335300017
+mairie:bb9d959d-cff3-4a22-b3ac-103815bf0835	mairie	Mairie de Coubon		Place Clément-Janequin	43700	Coubon	44.99700	3.91759	04 71 08 80 32	mairie@coubon.fr	21430078200015
+mairie:bc8f10a6-c4e0-4ec6-9b1d-9422d7bbf1df	mairie	Mairie de Sainte-Croix-de-Caderle		Place Fernand-Volpelière	30460	Sainte-Croix-de-Caderle	44.07238	3.86044	04 66 85 22 63	mairie-ste-croix30@wanadoo.fr	21300246200017
+mairie:bdba43a6-591e-4034-a5cf-4aa90c15fee9	mairie	Mairie de Saint-Privat-de-Vallongue			48240	Saint-Privat-de-Vallongue	44.27828	3.83646	04 66 45 51 13	mairie@stprivatdevallongue.fr	21480178900014
+mairie:bdc1f5f0-e734-4c88-9a06-ad4ca365cd4a	mairie	Mairie de Albaret-Sainte-Marie		601 route du Gévaudan	48200	Albaret-Sainte-Marie	44.88190	3.24646	04 66 31 92 83	asm48200@gmail.com	21480002100013
+mairie:bf0487a6-062f-4522-8ae9-04f540bc0641	mairie	Mairie de Saint-Denis-en-Margeride		73 rue du Barry	48700	Saint-Denis-en-Margeride	44.73592	3.47114	04 66 47 38 66	mairiestdenismargeride@orange.fr	21480145800016
+mairie:bfb027a8-9525-4cc6-b095-5a061bb601b8	mairie	Mairie de Arzenc-d'Apcher		Le Village	48310	Arzenc-d'Apcher	44.85509	3.09789	04 66 45 31 46	mairie@ville-arzencdapcher.fr	21480007000010
+mairie:c040dd07-07f5-4bfe-bac7-bb0b885a4cd8	mairie	Mairie de Saint-Rémy-de-Chaudes-Aigues		Le Bourg	15110	Saint-Rémy-de-Chaudes-Aigues	44.77568	3.03109	04 71 23 57 45	mairie.st-remy-de-chaudes-aigues@wanadoo.fr	21150209100013
+mairie:c06289c5-0b21-49b7-a277-76b360404c91	mairie	Mairie de Antrenas		Le Village	48100	Antrenas	44.58098	3.26655	04 66 32 18 45	mairie.antrenas@wanadoo.fr	21480005400014
+mairie:c1340965-ebcd-46ee-b09f-59f2fba790e9	mairie	Mairie de Lasalle		Place Jean-Gazaix	30460	Lasalle	44.04526	3.85401	04 66 85 20 34	contact@lasalle.fr	21300140700013
+mairie:c2538fcc-267d-4eec-9663-a46ec9629301	mairie	Mairie de Fridefont		Le Bourg	15110	Fridefont	44.90199	3.08593	04 71 23 59 01	mairie.fridefont@wanadoo.fr	21150073100016
+mairie:c2c662dc-b66e-427f-8cd9-94c380ecbc8f	mairie	Mairie de Saint-Sauveur-Camprieu		110 rue Principale	30750	Saint-Sauveur-Camprieu	44.11563	3.47719	04 67 82 60 26	mairie@saint-sauveur-camprieu.com	21300297500018
+mairie:c567e997-c80e-4920-88b7-2ac2b87dc98a	mairie	Mairie de Saint-Martial		Le Village	30440	Saint-Martial	44.03554	3.73550	04 67 81 30 82	claude.mairie@wanadoo.fr	21300283500014
+mairie:c632cd28-a958-434b-b252-46af10ad003c	mairie	Mairie de Lachamp-Ribennes		2 impasse du Sabotier	48700	Lachamp-Ribennes	44.63865	3.39510	04 66 47 36 09	lachamp-ribennes@orange.fr	20008333500014
+mairie:c678901a-4955-4527-b1af-482f3ba593d3	mairie	Mairie de Saint-Sauveur-de-Ginestoux		10 route de Saint Sauveur	48170	Saint-Sauveur-de-Ginestoux	44.70546	3.60706	04 66 47 91 92	mairie.st.sauveur.de.gtx@wanadoo.fr	21480182100015
+mairie:c6b6500d-0939-4149-b702-b3de1ed30508	mairie	Mairie de Saint-Léger-du-Malzieu		233 rue de la londe	48140	Saint-Léger-du-Malzieu	44.88849	3.31341	04 66 31 77 75	mairie.stlegerdumalzieu@wanadoo.fr	21480169800017
+mairie:c7eb477b-2007-472c-b982-00da8a514910	mairie	Mairie de Monistrol-d'Allier		187 rue des Jacquets	43580	Monistrol-d'Allier	44.96868	3.64490	04 71 57 21 21	mairie.monistroldallier@orange.fr	21430136800012
+mairie:c894f9f5-868b-40d3-8a66-ea3f42fad0ce	mairie	Mairie de Gorges du Tarn Causses		11 route de Mende	48210	Gorges du Tarn Causses	44.36669	3.41041	04 66 48 50 09	mairie-gtc@orange.fr	20006314700017
+mairie:c895a582-15bc-453f-8075-8f0231c10267	mairie	Mairie de Peyreleau		16 rue du Valet	12720	Peyreleau	44.18846	3.20875	05 65 62 61 33	commune-peyreleau1@orange.fr	21120180100019
+mairie:cacd8c70-754e-4adf-98ee-77d73ccba80e	mairie	Mairie de Chamborigaud		10 place de la Mairie	30530	Chamborigaud	44.30375	3.97457	04 66 61 47 36	contact@chamborigaud.com	21300080500019
+mairie:cc3df238-1890-462f-8a9d-6ad4788531e8	mairie	Mairie des Hermaux		Le Village	48340	Les Hermaux	44.51529	3.13054	04 66 32 69 44	commune-les-hermaux@orange.fr	21480073200015
+mairie:cc732f40-9e06-4174-ae89-631b7a3dc0bd	mairie	Mairie de Recoules-de-Fumas		2 route du Pont-du-Sucre	48100	Recoules-de-Fumas	44.64666	3.33549	04 66 42 91 34	commune-recoules-de-fumas@orange.fr	21480124300012
+mairie:cc7d3e35-bb78-46b1-851d-34ea8155a0db	mairie	Mairie de Villefort		19 rue de l'Église	48800	Villefort	44.43844	3.93288	04 66 46 80 26	contact@mairievillefort.com	21480198700014
+mairie:ccb218dd-f24d-465a-af7c-e8cd87d4bbe0	mairie	Mairie de Saint-Jean-Lachalm		Le Bourg	43510	Saint-Jean-Lachalm	44.94380	3.71475	04 71 57 57 27	mairie.stjeanlachalm@wanadoo.fr	21430198800017
+mairie:d0e6b5d1-65d4-4d6e-84a4-e67a9a81b07d	mairie	Mairie de Mas-Saint-Chély		4 rue de la mairie	48210	Mas-Saint-Chély	44.30865	3.39629	04 66 48 52 31	contact@massaintchely.com	21480141700012
+mairie:d2074e60-5f90-435a-a460-a412f20983bd	mairie	Mairie de Goudet		Le Bourg	43150	Goudet	44.88886	3.92237	04 71 57 15 80	mairiedegoudet@orange.fr	21430101200016
+mairie:d2fd3487-7ad2-4589-82fc-cc708fff85d9	mairie	Mairie de Lespéron		255 rue Perdigon	07660	Lespéron	44.73027	3.89782	09 62 52 64 16	communelesperon@orange.fr	21070142100013
+mairie:d5c83304-7575-4b99-85f2-133a657add8c	mairie	Mairie de Saint-André-de-Valborgne			30940	Saint-André-de-Valborgne	44.15674	3.68197	04 66 60 30 08	mairie.valborgne@orange.fr	21300231400010
+mairie:d621ccd8-acb8-4c4c-8084-edb1fd96d1df	mairie	Mairie de Palhers		Rue du Val-Jordane	48100	Palhers	44.51973	3.29951	04 66 32 31 17	palhers.mairie@orange.fr	21480107800012
+mairie:d67fdf3d-78ab-45a7-839b-206e2b30bada	mairie	Mairie de Nant		31 place du Claux	12230	Nant	44.02206	3.30259	05 65 62 25 12	contact@nant-mairie.fr	21120168600014
+mairie:d9c123d0-166c-4c8e-8a3f-c29f392c4a5f	mairie	Mairie des Salelles		91 rue des Fontaines	48230	Les Salelles	44.48135	3.27991	04 66 48 21 61	mairiedessalelles@gmail.com	21480185400016
+mairie:dad217be-929d-4acc-96f2-be42d8b9e5f9	mairie	Mairie de Grandvals		Le Village	48260	Grandvals	44.74003	3.03703	04 66 32 52 43	commune-de-grandvals@orange.fr	21480071600018
+mairie:dcfc38b2-59c8-4373-b76a-858053a90399	mairie	Mairie de Pont de Montvert - Sud Mont Lozère		55 rue des écoles	48220	Pont de Monvert Sud Mont Lozère	44.36318	3.74527	04 34 09 06 10	accueil@pdmsml.fr	20005759400018
+mairie:dd47c19b-fbbe-4308-86e6-3f4044726994	mairie	Mairie de Laveyrune		Le Village	48250	Laveyrune	44.62994	3.89488	04 66 46 64 09	mairie-de-laveyrune@orange.fr	21070136300017
+mairie:df30c311-7e7d-4e1e-aa69-563d7fea5206	mairie	Mairie des Salces		Le Village	48100	Les Salces	44.53386	3.16191	04 66 32 69 24	commune-les-salces@orange.fr	21480187000012
+mairie:e11eeb6d-fe97-40e4-afa1-9103cd1c8f07	mairie	Mairie de Concoules		689 rue Regordane	30450	Concoules	44.38130	3.93803	04 66 61 15 62	mairie@concoules.fr	21300090400010
+mairie:e3e5f8f3-6dd6-422c-9c0e-2d167849a0c8	mairie	Mairie de Saint-Jean-la-Fouillouse		Le Village	48170	Saint-Jean-la-Fouillouse	44.70000	3.69053	04 66 69 55 29	secretariat-st-jean-fouillouse@orange.fr	21480160700018
+mairie:e481e102-1f6f-40a8-92bb-2e3e817cded4	mairie	Mairie de Saint-Paul-le-Froid			48600	Saint-Paul-le-Froid	44.79126	3.57214	04 66 46 40 33	mairiestpaullefroid@orange.fr	21480174800010
+mairie:e4af38ec-3329-4b73-bfa3-dea47a545420	mairie	Mairie de Barjac		1 place de la Mairie	48000	Barjac	44.50470	3.41142	04 66 47 01 04	mairie-de-barjac48@wanadoo.fr	21480018700012
+mairie:e51b5852-84d3-4106-bc9c-1b7c23134676	mairie	Mairie de Chadenet		Village	48190	Chadenet	44.51643	3.63668	04 66 47 61 41	mairie.chadenet@wanadoo.fr	21480037700019
+mairie:e58c1888-8266-472b-8459-8c514aa51e9d	mairie	Mairie de La Cresse		Grand'Rue	12640	La Cresse	44.17750	3.12934	05 65 59 01 49	contact@mairiedelacresse.fr	21120086000016
+mairie:e61f8d1c-d5fd-49f9-b74f-df1bf8a172bd	mairie	Mairie de Bédouès-Cocurès		1 place de la Croix	48400	Bédouès-Cocurès	44.34839	3.62159	04 66 45 23 49		20005756000050
+mairie:e6fbfecc-138b-480a-8323-2daa936a6a4c	mairie	Mairie de Pradelles		Rue du Jeu-de-Paume	43420	Pradelles	44.76980	3.88245	04 71 00 80 37	mairie-pradelles@wanadoo.fr	21430154100014
+mairie:e70f8e14-c9cf-46be-b446-def118666a99	mairie	Mairie de Châteauneuf-de-Randon		1 place Duguesclin	48170	Châteauneuf-de-Randon	44.64082	3.67556	04 66 47 91 43	mairie.chateauneuf@wanadoo.fr	21480043500015
+mairie:e8735016-0d00-4fff-a54b-2849d80f4aa4	mairie	Mairie de Val-d'Aigoual		1 Place Francis-Cavalier-Bénézet	30570	Val-d'Aigoual	44.08113	3.64132	04 67 81 79 60	mairie@valdaigoual.fr	20008272500017
+mairie:e887928b-e214-4423-8ff3-c5027707eeb8	mairie	Mairie de Venteuges		215 rue de la Mairie	43170	Venteuges	44.98590	3.49850	04 71 77 81 71	mairieventeuges@wanadoo.fr	21430256400015
+mairie:e91a27d2-5b4f-4f7b-b407-200e69c9a672	mairie	Mairie de Trèves		2 Carrefour Saint-Blaise	30750	Trèves	44.10261	3.39938	04 67 82 72 90	mairie.treves@wanadoo.fr	21300332000016
+mairie:e92d9546-ed6b-42e7-a02b-d8d1ad380a75	mairie	Mairie de Marchastel		Le Bourg	48260	Marchastel	44.65087	3.10639	04 66 32 53 61	mairie.marchastel@wanadoo.fr	21480091400019
+mairie:ea114236-2cdf-4cb5-9ce1-210309e96d2e	mairie	Mairie de Noalhac		Le Bourg	48310	Noalhac	44.81159	3.10808	04 66 31 68 64	mairie.noalhac@orange.fr	21480106000010
+mairie:ea8796c0-d515-420f-95e3-a0c59907bcde	mairie	Mairie de Lanuéjols		55 Place de la Fontaine	30750	Lanuéjols	44.13057	3.38126	04 67 82 70 83	mairie@lanuejols.fr	21300139900012
+mairie:eb52451a-d507-41e8-8704-03192bcd51ec	mairie	Mairie de Aguessac		28 avenue des Causses	12520	Aguessac	44.15600	3.09806	05 65 59 80 15	mairie@aguessac.fr	21120002700012
+mairie:eb8fcaf3-073e-430e-ba31-dad45735f323	mairie	Mairie de Fontans		Le Bourg	48700	Fontans	44.73923	3.38665	04 66 48 31 00	communedefontans@orange.fr	21480063300015
+mairie:ed191d6f-e1c8-4984-b2df-105e70d4a14e	mairie	Mairie de Alleuze			15100	Alleuze	44.96191	3.08616	04 71 73 04 87	mairie@alleuze.com	21150002000014
+mairie:ef8e1af1-ab3c-414c-8486-d3916cbc46a2	mairie	Mairie de Saint-Léger-de-Peyre		Le Village	48100	Saint-Léger-de-Peyre	44.59380	3.30265	04 66 32 13 06	commune.stlegerdepeyre@wanadoo.fr	21480168000015
+mairie:eff90d3d-4699-4c67-932a-bdae312bc62f	mairie	Mairie de Arphy		Hameau La Matte	30120	Arphy	44.02799	3.59243	04 67 81 15 50	mairie.arphy@orange.fr	21300015100018
+mairie:f0448b4c-151d-4c4d-95ee-a2c73b2a1018	mairie	Mairie de Rivière-sur-Tarn		9 route de Fontaneilles	12640	Rivière-sur-Tarn	44.18890	3.13012	05 65 59 80 74	contact@rivieresurtarn.fr	21120200700012
+mairie:f0a0224a-e072-4c25-99b1-34196147c127	mairie	Mairie de Sainte-Cécile-d'Andorge		4 place de la mairie	30110	Sainte-Cécile-d'Andorge	44.25331	3.97310	04 66 54 81 26	accueil.mairiedesaintececile@laposte.net	21300239700015
+mairie:f0c673b2-b714-4bdb-a36f-d8d4e30ca61f	mairie	Mairie de Ponteils-et-Brésis		21 route de Theron	30450	Ponteils-et-Brésis	44.40284	3.97667	04 66 61 11 74	mairie.ponteils@gmail.com	21300201700019
+mairie:f0fd1b7b-0446-483f-ad3c-482b1c09459f	mairie	Mairie de Saint-Flour-de-Mercoire		Le Village	48300	Saint-Flour-de-Mercoire	44.69586	3.82570	04 66 69 01 71	mairie.st.flour.mercoire@wanadoo.fr	21480150800018
+mairie:f17fe5e5-f175-40d0-9384-2cb1897cf9b9	mairie	Mairie de Mostuéjouls		6 chemin des Caves	12720	Mostuéjouls	44.20274	3.18180	05 65 62 60 43	contact@mostuejouls.fr	21120160300019
+mairie:f2bb6b03-c900-403e-9c97-0407e0185e7f	mairie	Mairie de Saint-André-de-Vézines		119 Route Millau	12720	Saint-André-de-Vézines	44.15154	3.25947	05 65 61 23 64	commune.st.andre.vezines@orange.fr	21120211400016
+mairie:f2e4f5a3-776e-422c-a82d-e3b90b13f2b0	mairie	Mairie de Paulhe		1 rue de la Mairie	12520	Paulhe	44.15225	3.10285	05 65 59 87 10	contact@mairie-paulhe.fr	21120178500014
+mairie:f323b0cb-4644-4ca3-a187-60e40bf055c7	mairie	Mairie de Cayres		2 place de la Mairie	43510	Cayres	44.92501	3.80788	04 71 57 30 88	mairie.cayres@gmail.com	21430042800015
+mairie:f3dee854-d082-45bb-9ac0-090b206973c1	mairie	Mairie de Saint-Haon		24 route de Saint-haon	43340	Saint-Haon	44.84573	3.75961	04 71 08 20 64	mairie.sthaon@wanadoo.fr	21430192100018
+mairie:f3ecd4fe-89b2-4986-8ffd-87363df42d14	mairie	Mairie de Vebron		Le Village	48400	Vebron	44.23914	3.57858	04 66 44 00 18	mairie.vebron@wanadoo.fr	21480193800017
+mairie:f4922cb7-34aa-4014-8f92-9c9a6afae291	mairie	Mairie de Mende		1 place du Général-de-Gaulle	48000	Mende	44.51782	3.50117	04 66 49 40 00	contact@mende.fr	21480095500012
+mairie:f51fc3f8-0051-464a-9e11-49521f81617d	mairie	Mairie de Saint-Préjet-d'Allier		Le Bourg	43580	Saint-Préjet-d'Allier	44.95946	3.55537	04 71 74 43 09	mairie@saintprejetdallier.com	21430220000016
+mairie:f5d84a5f-6444-4a7e-b088-7621673ad2f0	mairie	Mairie de Saint-Urcize		1 place Soeur-Saint-Jean-de-la-Croix	15110	Saint-Urcize	44.69772	3.00496	04 71 23 21 39	mairiesturcize@orange.fr	21150216600013
+mairie:f6833785-7c24-43dd-96eb-489372271ea3	mairie	Mairie de Vabres		11 Rue du Forgeron	15100	Vabres	44.03218	3.88788	04 71 23 90 03	mairie-vabres@wanadoo.fr	21150245500010
+mairie:f6b1cdda-9686-4a53-b39b-e0977c8a605a	mairie	Mairie de Campagnac		Rue de la Mairie	12560	Campagnac	44.41714	3.08493	05 65 70 41 27	accueil@campagnac.fr	21120047200010
+mairie:f826f844-b28a-4521-918c-de3444b3b861	mairie	Mairie de La Bastide-Puylaurent		Le Village	48250	La Bastide-Puylaurent	44.59051	3.90563	04 66 46 00 59	mairie.labastide@orange.fr	21480021100010
+mairie:f8331a00-91d8-4cfc-8985-4d59de9f29f9	mairie	Mairie du Buisson		203 route du Buisson	48100	Le Buisson	44.62731	3.23504	04 66 32 09 25	mairie.le.buisson@orange.fr	21480032800012
+mairie:f93b07b7-95c1-4060-985f-113428524e94	mairie	Mairie de La Bastide-Pradines		8 chemin des Baumes	12490	La Bastide-Pradines	44.00152	3.04673	05 65 62 72 87	mairie@labastidepradines.fr	21120022500012
+mairie:f976611d-0416-4f7f-b1d6-4725dc1e7c55	mairie	Mairie de Grandrieu		43 avenue Principale	48600	Grandrieu	44.78410	3.63389	04 66 46 30 26	mairie.grandrieu@wanadoo.fr	21480070800015
+mairie:fabec451-8574-4533-9ac6-fd485c39c904	mairie	Mairie de Alleyrac		Le Bourg	43150	Alleyrac	44.89054	3.98482	04 71 57 37 33	mairie.alleyrac@orange.fr	21430004800011
+mairie:fbc6bc7e-cc8c-418e-9f1a-e0e4993cb4de	mairie	Mairie de Brenoux		2 place de l'Église	48000	Brenoux	44.48353	3.53342	04 66 48 06 34	mairie@brenoux.fr	21480030200017
+mairie:fc295c85-27d9-4e49-83e2-1f35f2c3d9dd	mairie	Mairie de Saint-Roman-de-Codières		Le Village	30440	Saint-Roman-de-Codières	44.00150	3.77751	04 67 81 30 50	mairie@saintromandecodieres.fr	21300296700015
+mairie:fc721815-794c-4858-94c1-f434bc063566	mairie	Mairie de Anterrieux		Le Bourg	15110	Anterrieux	44.83637	3.04401	04 71 23 54 91	mairie.anterrieux@orange.fr	21150007900010
+mairie:fca54726-ba64-4ee0-a1ff-3e30ce5ac1c1	mairie	Mairie de Soudorgues		1708 route de Soudorgues	30460	Soudorgues	44.06370	3.82904	04 66 85 21 12	mairie.soudorgues@gmail.com	21300322100016
+mairie:fd24aceb-dce4-4d31-bb7b-04cd001b8bc7	mairie	Mairie de Saint-André-de-Majencoules		2 Montée Guichard-de-la-Ligniere	30570	Saint-André-de-Majencoules	44.02813	3.67469	04 67 82 40 33	mairie.saintandredemajencoules@wanadoo.fr	21300229800015
+mairie:fd88fe69-3ba7-4aa5-8c90-197df87b4ee0	mairie	Mairie de Saint-Pierre-de-Nogaret		Nogardel	48340	Saint-Pierre-de-Nogaret	44.46229	3.13650	04 66 32 64 08	mairie.st-pierre-nogaret.48@wanadoo.fr	21480175500015
+mairie:fe0063d9-2bcd-44de-ac53-c69f662ec9ba	mairie	Mairie de Laubert		1 place de la mairie	48170	Laubert	44.58449	3.64026	04 66 47 71 37	mairielaubert@orange.fr	21480082300012
+mairie:fe5f3a44-2593-4234-a4f8-a209296c8596	mairie	Mairie de Saugues		8 rue de l'Hôtel-de-Ville	43170	Saugues	44.96010	3.54628	04 71 77 71 30	secretariat@saugues.fr	21430234100018
+uai:0070251K	ecole	Ecole primaire		171 rue des Ecoles	07590	Saint-Etienne-de-Lugdarès	44.65111	3.95332	04 66 46 65 41	ce.0070251K@ac-grenoble.fr	
+uai:0071030G	ecole	Ecole primaire privée Marie Rivier		Place de l'Eglise	07470	Coucouron	44.80523	3.97092	04 66 46 10 15	ce.0071030G@ac-grenoble.fr	
+uai:0071255B	ecole	Ecole primaire		104 route de Villeverte	07470	Coucouron	44.80428	3.96919	04 66 46 18 16	ce.0071255B@ac-grenoble.fr	
+uai:0120353U	ecole	Ecole primaire publique Les Cascades		Avenue des Cascades	12100	Creissels	44.08472	3.06358	05 65 60 19 97	ce.0120353U@ac-toulouse.fr	
+uai:0120357Y	ecole	Ecole primaire publique		LE BOURG	12640	La Cresse	44.17760	3.12938	05 65 59 18 03	ce.0120357Y@ac-toulouse.fr	
+uai:0120407C	ecole	Ecole élémentaire publique Lavernhe		LAVERNHE	12150	Sévérac d'Aveyron	44.30837	3.00221	05 65 47 70 89	ce.0120407C@ac-toulouse.fr	
+uai:0120448X	ecole	Ecole primaire publique Le Crès-Albert Séguier		25 avenue Charles de Gaulle	12100	Millau	44.10686	3.07425	05 65 60 04 39	ce.0120448X@ac-toulouse.fr	
+uai:0120451A	ecole	Ecole primaire publique Edouard-Alfred Martel		Rue Hector Berlioz	12100	Millau	44.11250	3.08072	05 65 60 10 32	ce.0120451A@ac-toulouse.fr	
+uai:0120459J	ecole	Ecole primaire publique Beauregard		Avenue de Verdun	12100	Millau	44.09600	3.07137	05 65 60 15 00	ce.0120459J@ac-toulouse.fr	
+uai:0120461L	ecole	Ecole primaire publique Jean-Henri Fabre		Rue Paul Ramadier	12100	Millau	44.09807	3.06563	05 65 60 15 37	ce.0120461L@ac-toulouse.fr	
+uai:0120588Z	ecole	Ecole primaire publique Marie Rouanet		LE BOURG	12640	Rivière-sur-Tarn	44.18949	3.12972	05 65 59 81 55	ce.0120588Z@ac-toulouse.fr	
+uai:0120696S	ecole	Ecole primaire publique		Rue du Barry des Aurels	12560	Saint-Laurent-d'Olt	44.44559	3.11091	05 65 47 45 79	ce.0120696S@ac-toulouse.fr	
+uai:0120778F	ecole	Ecole maternelle publique Jules Ferry		34 rue Serge Duhourquet	12150	Sévérac d'Aveyron	44.32268	3.06255	05 65 71 61 96	ce.0120778F@ac-toulouse.fr	
+uai:0120826H	ecole	Ecole primaire publique		LE BOURG	12720	Veyreau	44.18564	3.29819	05 65 62 80 18	ce.0120826H@ac-toulouse.fr	
+uai:0120917G	ecole	Ecole primaire publique Bellevue		2 chemin de la Treille	12520	Aguessac	44.15139	3.09869	05 65 47 70 07	ce.0120917G@ac-toulouse.fr	
+uai:0120919J	ecole	Ecole primaire publique Lapanouse		Route de la Fontaine	12150	Sévérac d'Aveyron	44.33740	3.02974	05 65 71 69 73	ce.0120919J@ac-toulouse.fr	
+uai:0120924P	ecole	Ecole élémentaire publique Jean Moulin		Rue des Douves	12150	Sévérac d'Aveyron	44.32163	3.07117	05 65 47 62 23	ce.0120924P@ac-toulouse.fr	
+uai:0120979Z	ecole	Ecole primaire privée Sacré-Coeur		7 rue Jean Moulin	12100	Millau	44.09870	3.07433	05 65 60 00 84	ce.0120979Z@ac-toulouse.fr	
+uai:0120990L	ecole	Ecole primaire privée Claude Peyrot		2 rue des Ecoles	12520	Aguessac	44.15605	3.09763	05 65 59 83 43	ce.0120990L@ac-toulouse.fr	
+uai:0121024Y	ecole	Ecole primaire privée Sainte-Bernadette		9 rue du Portalou	12230	La Cavalerie	44.00790	3.15778	05 65 62 70 23	ce.0121024Y@ac-toulouse.fr	
+uai:0121112U	ecole	Ecole primaire privée Bon Pasteur		5 rue du Barry	12150	Sévérac d'Aveyron	44.32265	3.07216	05 65 70 34 02	ce.0121112U@ac-toulouse.fr	
+uai:0121153N	ecole	Ecole primaire privée Marguerite-Marie		19 rue de la Fraternité	12100	Millau	44.10214	3.07960	05 65 60 04 35	ce.0121153N@ac-toulouse.fr	
+uai:0121155R	ecole	Ecole primaire privée Saint-Martin Les Lauriers roses		26 route des Aumières	12100	Millau	44.10091	3.06871	05 65 60 30 99	ce.0121155R@ac-toulouse.fr	
+uai:0121164A	ecole	Ecole primaire publique		LA SAGNE	12560	Campagnac	44.41844	3.08998	05 65 52 70 02	ce.0121164A@ac-toulouse.fr	
+uai:0121165B	ecole	Ecole primaire publique Jules Verne		Route de la Tune	12230	La Cavalerie	44.00732	3.15992	05 65 62 77 37	ce.0121165B@ac-toulouse.fr	
+uai:0121194H	ecole	Ecole primaire publique du Roc Nantais		LE BOURG	12230	Nant	44.02287	3.30119	05 65 62 28 17	ce.0121194H@ac-toulouse.fr	
+uai:0121204U	ecole	Ecole primaire publique Marie-Laurence Egrefeuille-Quatrefages		32 grand'rue	12230	Saint-Jean-du-Bruel	44.02269	3.35986	05 65 62 24 87	ce.0121204U@ac-toulouse.fr	
+uai:0121218J	ecole	Ecole primaire publique Eugene Selles		29 avenue Jean Jaurès	12100	Millau	44.10204	3.07929	05 65 60 04 40	ce.0121218J@ac-toulouse.fr	
+uai:0121276X	ecole	Ecole primaire publique Jules Ferry		6 rue de la Liberté	12100	Millau	44.09951	3.07646	05 65 60 10 18	ce.0121276X@ac-toulouse.fr	
+uai:0121301Z	ecole	Ecole primaire publique Paul Bert - Jean Macé		Place Maréchal Foch	12100	Millau	44.09782	3.08062	05 65 60 10 95	ce.0121301Z@ac-toulouse.fr	
+uai:0121340S	ecole	Ecole primaire publique Puits de Calès		Impasse du Docteur Barsalou	12100	Millau	44.09269	3.05676	05 65 60 42 73	ce.0121340S@ac-toulouse.fr	
+uai:0121473L	ecole	Ecole primaire privée Calendreta		215 rue de Lattre de Tassigny	12100	Millau	44.09776	3.06330	05 65 46 79 60	ce.0121473L@ac-toulouse.fr	
+uai:0150138U	ecole	Ecole élémentaire		LE BOURG	15110	Saint-Urcize	44.69733	3.00345	04 71 23 20 32	ce.0150138U@ac-clermont.fr	
+uai:0150229T	ecole	Ecole élémentaire		11 rue des Ecoliers	15320	Val d'Arcomie	44.93541	3.21002	06 82 70 61 53	ce.0150229T@ac-clermont.fr	
+uai:0150296R	ecole	Ecole élémentaire		FAVEROLLES	15320	Val d'Arcomie	44.93984	3.14618	06 31 01 83 97	ce.0150296R@ac-clermont.fr	
+uai:0150324W	ecole	Ecole élémentaire		3 avenue du Docteur Mallet	15110	Chaudes-Aigues	44.85619	3.00607	04 71 23 56 60	ce.0150324W@ac-clermont.fr	
+uai:0150401E	ecole	Ecole élémentaire		27 rue du Moulin	15100	Anglards-de-Saint-Flour	44.98107	3.15349	04 71 20 26 25	ce.0150401E@ac-clermont.fr	
+uai:0150516E	ecole	Ecole élémentaire		LE BOURG	15100	Les Ternes	44.99694	3.01433	04 71 73 02 15	ce.0150516E@ac-clermont.fr	
+uai:0150568L	ecole	Ecole élémentaire		1 rue des Ecoles	15100	Villedieu	44.99945	3.06418	04 71 73 03 50	ce.0150568L@ac-clermont.fr	
+uai:0300203H	ecole	Ecole élémentaire André Clavel		Place Albert Cabrière	30140	Anduze	44.05622	3.98602	04 66 61 81 11	ce.0300203H@ac-montpellier.fr	
+uai:0300205K	ecole	Ecole maternelle Roger Bastide		2 boulevard Jean Jaurès	30140	Anduze	44.05394	3.98443	04 66 61 82 97	ce.0300205K@ac-montpellier.fr	
+uai:0300222D	ecole	Ecole primaire		Rue du Fossé	30120	Aulas	44.00132	3.58625	04 67 81 86 94	ce.0300222D@ac-montpellier.fr	
+uai:0300329V	ecole	Ecole primaire		12 place de la Mairie	30530	Chamborigaud	44.30368	3.97351	04 22 91 12 04	ce.0300329V@ac-montpellier.fr	
+uai:0300392N	ecole	Ecole maternelle		Place du Village	30140	Générargues	44.08110	3.98336	04 66 61 65 06	ce.0300392N@ac-montpellier.fr	
+uai:0300394R	ecole	Ecole élémentaire		Rue Jean François Pellet	30450	Génolhac	44.34913	3.94896	04 66 61 13 88	ce.0300394R@ac-montpellier.fr	
+uai:0300474C	ecole	Ecole élémentaire		Route Montjardin	30750	Lanuéjols	44.12984	3.38505	04 67 82 70 47	ce.0300474C@ac-montpellier.fr	
+uai:0300505L	ecole	Ecole primaire		LE VILLAGE	30120	Mandagout	44.02051	3.62541	04 67 81 08 08	ce.0300505L@ac-montpellier.fr	
+uai:0300528L	ecole	Ecole élémentaire		Rue Montplaisir	30140	Mialet	44.10974	3.94560	04 66 85 03 76	ce.0300528L@ac-montpellier.fr	
+uai:0300611B	ecole	Ecole maternelle Notre Dame de la Rouvière		NOTRE DAME DE LA ROUVIERE	30570	Val-d'Aigoual	44.04641	3.69237	04 67 82 47 21	ce.0300611B@ac-montpellier.fr	
+uai:0300620L	ecole	Ecole élémentaire		VILLAGE	30122	Les Plantiers	44.11595	3.72308	04 66 83 94 94	ce.0300620L@ac-montpellier.fr	
+uai:0300682D	ecole	Ecole élémentaire		Rue Neuve	30940	Saint-André-de-Valborgne	44.15712	3.68242	04 66 60 32 22	ce.0300682D@ac-montpellier.fr	
+uai:0300691N	ecole	Ecole primaire		VILLAGE	30110	Sainte-Cécile-d'Andorge	44.25234	3.97678	04 66 34 48 11	ce.0300691N@ac-montpellier.fr	
+uai:0300745X	ecole	Ecole maternelle		Place Carnot	30270	Saint-Jean-du-Gard	44.10915	3.89014	04 66 85 33 91	ce.0300745X@ac-montpellier.fr	
+uai:0300804L	ecole	Ecole primaire		Rue des Ecoles	30750	Saint-Sauveur-Camprieu	44.11477	3.48005	07 85 58 87 28	ce.0300804L@ac-montpellier.fr	
+uai:0300805M	ecole	Ecole élémentaire		14 route de l'Amous	30140	Saint-Sébastien-d'Aigrefeuille	44.10709	3.99362	04 66 61 63 09	ce.0300805M@ac-montpellier.fr	
+uai:0300830P	ecole	Ecole maternelle		VILLAGE	30125	Saumane	44.11831	3.76255	04 66 83 94 47	ce.0300830P@ac-montpellier.fr	
+uai:0300849K	ecole	Ecole primaire Milreille et Christian Pibarot		LE PORTAL	30460	Soudorgues	44.06401	3.82908	04 66 85 26 69	ce.0300849K@ac-montpellier.fr	
+uai:0300860X	ecole	Ecole primaire		LE PUECH	30140	Thoiras-Corbès	44.06443	3.92683	04 66 61 69 41	ce.0300860X@ac-montpellier.fr	
+uai:0301039S	ecole	Ecole primaire Valleraugue		3 place Francis Cavalier Benezet	30570	Val-d'Aigoual	44.08105	3.64108	04 67 82 21 48	ce.0301039S@ac-montpellier.fr	
+uai:0301198P	ecole	Ecole primaire		Place de la Mairie	30140	Tornac	44.02259	3.99756	04 66 61 62 95	ce.0301198P@ac-montpellier.fr	
+uai:0301260G	ecole	Ecole élémentaire Robert Lavesque		Quartier Les Fumades	30270	Saint-Jean-du-Gard	44.10914	3.89024	04 66 85 35 32	ce.0301260G@ac-montpellier.fr	
+uai:0301295V	ecole	Ecole maternelle		Rue Pasteur	30450	Génolhac	44.34848	3.95019	04 66 61 13 20	ce.0301295V@ac-montpellier.fr	
+uai:0301471L	ecole	Ecole primaire		LE VILLAGE	30750	Trèves	44.07724	3.38853	04 67 82 73 99	ce.0301471L@ac-montpellier.fr	
+uai:0301674G	ecole	Ecole primaire		Place Robert Francisque	30460	Lasalle	44.04564	3.85494	04 66 85 42 58	ce.0301674G@ac-montpellier.fr	
+uai:0301845T	ecole	Ecole privée Team Etud' (Ecole élémentaire privée)		28 zone d'activité de Labahou	30140	Anduze	44.05971	3.97174	07 69 90 08 93	ce.0301845t@ac-montpellier.fr	
+uai:0430226M	ecole	Ecole élémentaire		Le Bourg	43510	Le Bouchet-Saint-Nicolas	44.89026	3.79011	04 71 57 33 84	ce.0430226M@ac-clermont.fr	
+uai:0430231T	ecole	Ecole Elémentaire		Le Bourg	43490	Costaros	44.89421	3.85024	04 71 57 13 92	ce.0430231T@ac-clermont.fr	
+uai:0430240C	ecole	Ecole Elémentaire		1 rue du Jeu de Paume	43420	Pradelles	44.76961	3.88186	04 71 00 84 37	ce.0430240C@ac-clermont.fr	
+uai:0430258X	ecole	Ecole Elémentaire		Le Bourg	43510	Séneujols	44.95811	3.78344	04 71 03 13 14	ce.0430258X@ac-clermont.fr	
+uai:0430262B	ecole	Ecole Elémentaire		Le Bourg	43370	Le Brignon	44.93543	3.88062	04 71 57 10 27	ce.0430262B@ac-clermont.fr	
+uai:0430278U	ecole	Ecole Maternelle		8 rue Via Croze	43150	Le Monastier-sur-Gazeille	44.93553	3.99719	04 71 08 37 04	ce.0430278U@ac-clermont.fr	
+uai:0430287D	ecole	Ecole Elémentaire		Le Bourg	43150	Saint-Martin-de-Fugères	44.90558	3.93506	04 71 08 30 20	ce.0430287D@ac-clermont.fr	
+uai:0430294L	ecole	Ecole Elémentaire		Route du Puy	43370	Solignac-sur-Loire	44.96911	3.88194	04 71 01 39 22	ce.0430294L@ac-clermont.fr	
+uai:0430297P	ecole	Yves COPPENS		Chemin de l'Ecole	43700	Arsac-en-Velay	44.99213	3.94420	04 71 08 85 17	ce.0430297P@ac-clermont.fr	
+uai:0430313G	ecole	Ecole Primaire		Rue des Ecoles	43370	Cussac-sur-Loire	44.98961	3.87092	04 71 03 67 55	ce.0430313G@ac-clermont.fr	
+uai:0430319N	ecole	Ecole Elémentaire		Le Bourg	43370	Saint-Christophe-sur-Dolaizon	44.99779	3.82091	04 71 03 16 29	ce.0430319N@ac-clermont.fr	
+uai:0430647V	ecole	Ecole Elémentaire		Le Bourg	43580	Saint-Privat-d'Allier	44.99085	3.67822	04 71 57 24 13	ce.0430647V@ac-clermont.fr	
+uai:0430651Z	ecole	Ecole Elémentaire		Rue Yan Pallach	43170	Saugues	44.95799	3.54621	04 71 77 82 38	ce.0430651Z@ac-clermont.fr	
+uai:0430724D	ecole	Ecole élémentaire privée Saint Dominique		14 rue Langlade	43150	Le Monastier-sur-Gazeille	44.94070	3.99326	04 71 08 30 47	ce.0430724D@ac-clermont.fr	
+uai:0430783T	ecole	Ecole élémentaire privée La Présentation		Rue des Tours Neuves	43170	Saugues	44.95999	3.54829	04 71 77 83 74	ce.0430783T@ac-clermont.fr	
+uai:0430788Y	ecole	Ecole élémentaire privée M Audier Bauzac		Place de l'Eglise	43370	Solignac-sur-Loire	44.96926	3.88786	04 71 03 11 38	ce.0430788Y@ac-clermont.fr	
+uai:0430800L	ecole	Ecole Elémentaire		Rue des Ecoles	43150	Le Monastier-sur-Gazeille	44.93629	3.99842	04 71 08 37 09	ce.0430800L@ac-clermont.fr	
+uai:0430806T	ecole	Ecole du Deves		Le Bourg	43510	Cayres	44.92543	3.80705	04 71 01 16 20	ce.0430806T@ac-clermont.fr	
+uai:0430971X	ecole	Ecole Elémentaire		Le Bourg	43510	Saint-Jean-Lachalm	44.95729	3.71975	04 71 57 50 80	ce.0430971X@ac-clermont.fr	
+uai:0430984L	ecole	Ecole Elémentaire		Le Bourg	43340	Landos	44.84310	3.83012	04 71 08 21 59	ce.0430984L@ac-clermont.fr	
+uai:0480057B	ecole	école primaire		1 CHEMIN REJAL	48320	Ispagnac	44.37244	3.53378	04 66 44 21 34	ce.0480057B@ac-montpellier.fr	
+uai:0480063H	ecole	école primaire		VILLAGE	48100	Lachamp-Ribennes	44.63567	3.36649	04 66 47 38 52	ce.0480063H@ac-montpellier.fr	
+uai:0480071S	ecole	Ecole maternelle		354 rue du Pré de la Foire	48300	Langogne	44.72404	3.85491	04 66 69 04 76	ce.0480071S@ac-montpellier.fr	
+uai:0480072T	ecole	école primaire de Lanuéjols		VILLAGE	48000	Lanuéjols	44.50041	3.57158	04 66 48 05 12	ce.0480072T@ac-montpellier.fr	
+uai:0480080B	ecole	Ecole primaire		VILLAGE	48250	Luc	44.64867	3.88998	04 66 46 00 43	ce.0480080B@ac-montpellier.fr	
+uai:0480088K	ecole	école primaire		84 rue de La Combe	48500	Massegros Causses Gorges	44.30716	3.17442	04 66 48 85 94	ce.0480088K@ac-montpellier.fr	
+uai:0480103B	ecole	école primaire		Rue Sadi Carnot	48100	Marvejols	44.55308	3.28998	06 45 68 09 67	ce.0480103B@ac-montpellier.fr	
+uai:0480108G	ecole	école primaire		LA GARDE	48200	Albaret-Sainte-Marie	44.88067	3.24669	04 66 31 90 15	ce.0480108G@ac-montpellier.fr	
+uai:0480113M	ecole	école primaire		VILLAGE	48800	Altier	44.47341	3.85878	04 66 46 91 25	ce.0480113M@ac-montpellier.fr	
+uai:0480116R	ecole	école primaire		VILLAGE	48100	Antrenas	44.58027	3.26609	04 66 32 94 72	ce.0480116R@ac-montpellier.fr	
+uai:0480134K	ecole	école primaire éliane rajchnudel		Rue Jules Ferry	48000	Badaroux	44.53412	3.54499	04 66 47 74 00	ce.0480134K@ac-montpellier.fr	
+uai:0480136M	ecole	Ecole primaire publique Marthe et Pierrette Dupeyron		Avenue de la Gare	48190	Mont Lozère et Goulet	44.50833	3.65913	04 66 47 66 13	ce.0480136M@ac-montpellier.fr	
+uai:0480139R	ecole	Ecole primaire le Sycomore		Rue Magdeleine Quarante	48500	Banassac-Canilhac	44.43425	3.19895	09 64 18 14 23	ce.0480139R@ac-montpellier.fr	
+uai:0480141T	ecole	école primaire		VILLAGE	48000	Barjac	44.50404	3.41026	04 66 47 01 24	ce.0480141T@ac-montpellier.fr	
+uai:0480145X	ecole	école primaire		VILLAGE	48400	Barre-des-Cévennes	44.24403	3.65345	04 66 45 05 21	ce.0480145X@ac-montpellier.fr	
+uai:0480147Z	ecole	école primaire		Rue les Huttes	48250	La Bastide-Puylaurent	44.58759	3.90168	04 66 46 00 01	ce.0480147Z@ac-montpellier.fr	
+uai:0480148A	ecole	école primaire		Village Bédouès	48400	Bédouès-Cocurès	44.34103	3.60478	04 66 45 04 72	ce.0480148A@ac-montpellier.fr	
+uai:0480157K	ecole	école primaire		Rue des Ecoles	48190	Mont Lozère et Goulet	44.48929	3.73835	04 66 48 62 94	ce.0480157K@ac-montpellier.fr	
+uai:0480166V	ecole	école primaire		229 route du Buisson	48100	Le Buisson	44.62741	3.23534	04 66 32 19 02	ce.0480166V@ac-montpellier.fr	
+uai:0480176F	ecole	Ecole primaire Guy Martin		Route de Langogne	48600	Bel-Air-Val-d'Ance	44.85209	3.66149	04 66 69 63 03	ce.0480176F@ac-montpellier.fr	
+uai:0480177G	ecole	école primaire		Rue des Ecoles	48230	Chanac	44.46597	3.34174	04 66 48 23 67	ce.0480177G@ac-montpellier.fr	
+uai:0480186S	ecole	école primaire		VILLAGE	48000	Chastel-Nouvel	44.55858	3.50210	04 66 65 04 32	ce.0480186S@ac-montpellier.fr	
+uai:0480202J	ecole	Ecole primaire Marceau Crespin		Place Léonie Guerrier	48100	Bourgs sur Colagne	44.52305	3.26539	04 66 32 74 35	ce.0480202J@ac-montpellier.fr	
+uai:0480205M	ecole	Ecole maternelle Les Solelhons		2 rue du Pré Claux	48000	Mende	44.51874	3.50275	04 66 65 05 05	ce.0480205M@ac-montpellier.fr	
+uai:0480206N	ecole	Ecole primaire Simone Veil		42 rue du lavoir	48000	Mende	44.52965	3.45012	04 66 65 12 10	ce.0480206N@ac-montpellier.fr	
+uai:0480208R	ecole	Ecole primaire Guilhem Adémar		Lotissement du Claouzet	48150	Meyrueis	44.17811	3.43119	04 66 45 63 53	ce.0480208R@ac-montpellier.fr	
+uai:0480211U	ecole	école primaire		SAINT ROMAN DE TOUSQUE	48110	Moissac-Vallée-Française	44.14774	3.77280	04 66 44 70 91	ce.0480211U@ac-montpellier.fr	
+uai:0480213W	ecole	Ecole primaire Claude Erignac		Rue l'Escole	48100	Bourgs sur Colagne	44.51581	3.25703	04 66 32 70 87	ce.0480213W@ac-montpellier.fr	
+uai:0480221E	ecole	école primaire		VILLAGE	48260	Nasbinals	44.66277	3.04592	04 66 32 50 60	ce.0480221E@ac-montpellier.fr	
+uai:0480237X	ecole	école primaire		LE CHAMBON	48800	Pied-de-Borne	44.47485	3.98597	04 66 69 80 80	ce.0480237X@ac-montpellier.fr	
+uai:0480245F	ecole	école primaire		L 'ESTOURNAL	48220	Pont de Montvert - Sud Mont Lozère	44.36507	3.74586	04 66 45 86 30	ce.0480245F@ac-montpellier.fr	
+uai:0480251M	ecole	école primaire		Village	48800	Prévenchères	44.52274	3.90930	04 66 46 06 52	ce.0480251M@ac-montpellier.fr	
+uai:0480253P	ecole	Ecole primaire du Lion		251 avenue de la gare	48000	Balsièges	44.48691	3.46239	04 66 47 00 11	ce.0480253P@ac-montpellier.fr	
+uai:0480258V	ecole	école primaire		VILLAGE	48200	Prunières	44.82564	3.33874	04 66 31 68 35	ce.0480258V@ac-montpellier.fr	
+uai:0480268F	ecole	Ecole primaire Graines de plume		Rue  de Salassous	48700	Monts-de-Randon	44.63162	3.48005	04 66 47 41 76	ce.0480268F@ac-montpellier.fr	
+uai:0480273L	ecole	école primaire Jacqueline et Edmond Fournier		VILLAGE	48200	Rimeize	44.76637	3.32554	04 66 31 08 17	ce.0480273L@ac-montpellier.fr	
+uai:0480274M	ecole	école primaire		VILLAGE	48300	Rocles	44.71372	3.78171	04 66 69 56 43	ce.0480274M@ac-montpellier.fr	
+uai:0480278S	ecole	école primaire		Route de Meyrueis	48150	Le Rozier	44.19118	3.20657	05 65 62 62 39	ce.0480278S@ac-montpellier.fr	
+uai:0480280U	ecole	école primaire		Rue du 19 Mars 1962	48120	Saint-Alban-sur-Limagnole	44.77886	3.38938	04 66 31 54 67	ce.0480280U@ac-montpellier.fr	
+uai:0480286A	ecole	Ecole primaire Saint-Amans		VILLAGE	48700	Monts-de-Randon	44.66871	3.48743	04 66 47 32 11	ce.0480286A@ac-montpellier.fr	
+uai:0480287B	ecole	école primaire		11 chemin de Maoussal	48800	Saint-André-Capcèze	44.40404	3.94802	04 66 46 89 02	ce.0480287B@ac-montpellier.fr	
+uai:0480290E	ecole	école primaire		360 rue de l'école	48000	Saint-Bauzile	44.47993	3.49585	04 66 47 06 45	ce.0480290E@ac-montpellier.fr	
+uai:0480300R	ecole	Ecole maternelle		Boulevard Guérin d'Apcher	48200	Saint-Chély-d'Apcher	44.80695	3.27123	04 66 31 21 14	ce.0480300R@ac-montpellier.fr	
+uai:0480307Y	ecole	école primaire		VILLAGE	48160	Le Collet-de-Dèze	44.24400	3.92003	04 66 45 53 09	ce.0480307Y@ac-montpellier.fr	
+uai:0480333B	ecole	Ecole maternelle Simone Serriere		8 rue Marthe Boissier	48400	Florac Trois Rivières	44.32057	3.59823	04 66 45 02 08	ce.0480333B@ac-montpellier.fr	
+uai:0480336E	ecole	école primaire		LE BOURG	48310	Fournels	44.81745	3.12159	04 66 31 65 53	ce.0480336E@ac-montpellier.fr	
+uai:0480343M	ecole	Ecole élémentaire		Village	48110	Gabriac	44.17820	3.71935	04 66 44 70 48	ce.0480343M@ac-montpellier.fr	
+uai:0480347S	ecole	école primaire		1 impasse du petit bois	48600	Grandrieu	44.78347	3.63500	04 66 46 38 38	ce.0480347S@ac-montpellier.fr	
+uai:0480364K	ecole	école primaire		Village	48110	Saint-Martin-de-Lansuscle	44.21680	3.75336	09 62 11 36 79	ce.0480364K@ac-montpellier.fr	
+uai:0480366M	ecole	école primaire		16 allée des 5 et 6 juin 1944	48160	Saint-Michel-de-Dèze	44.25006	3.89603	06 73 46 78 02	ce.0480366M@ac-montpellier.fr	
+uai:0480380C	ecole	école primaire		Village	48240	Saint-Privat-de-Vallongue	44.27845	3.83488	04 66 45 40 02	ce.0480380C@ac-montpellier.fr	
+uai:0480390N	ecole	école primaire		Village	48130	Peyre en Aubrac	44.65732	3.28746	04 66 42 88 78	ce.0480390N@ac-montpellier.fr	
+uai:0480404D	ecole	Ecole primaire de Sainte-Colombe-de-Peyre		Village	48130	Peyre en Aubrac	44.69004	3.23879	04 66 42 92 52	ce.0480404D@ac-montpellier.fr	
+uai:0480407G	ecole	Ecole primaire Louis Veylet		Village	48110	Sainte-Croix-Vallée-Française	44.17967	3.74067	04 66 44 57 11	ce.0480407G@ac-montpellier.fr	
+uai:0480408H	ecole	Ecole maternelle		Village Pont Ravagers	48110	Sainte-Croix-Vallée-Française	44.18938	3.72064	04 66 44 71 16	ce.0480408H@ac-montpellier.fr	
+uai:0480413N	ecole	école primaire		Village	48210	Gorges du Tarn Causses	44.36501	3.42435	04 66 48 53 20	ce.0480413N@ac-montpellier.fr	
+uai:0480416S	ecole	école primaire		VILLAGE	48000	Saint-Etienne-du-Valdonnez	44.45492	3.56171	04 66 48 02 11	ce.0480416S@ac-montpellier.fr	
+uai:0480420W	ecole	école primaire		VILLAGE	48330	Saint-Etienne-Vallée-Française	44.16697	3.84187	04 66 45 70 38	ce.0480420W@ac-montpellier.fr	
+uai:0480425B	ecole	école primaire		VILLAGE	48300	Saint-Flour-de-Mercoire	44.69601	3.82608	04 66 69 22 09	ce.0480425B@ac-montpellier.fr	
+uai:0480435M	ecole	école primaire Lucie Aubrac		VILLAGE	48370	Saint-Germain-de-Calberte	44.21618	3.80827	04 66 32 13 62	ce.0480435M@ac-montpellier.fr	
+uai:0480438R	ecole	Ecole primaire Le Teil		1 rue du 19 mars 1962	48340	Saint-Germain-du-Teil	44.47797	3.17373	04 66 32 66 65	ce.0480438R@ac-montpellier.fr	
+uai:0480447A	ecole	école primaire		VILLAGE	48100	Saint-Laurent-de-Muret	44.60248	3.20664	04 66 32 34 59	ce.0480447A@ac-montpellier.fr	
+uai:0480468Y	ecole	école primaire		Route Palhères	48800	Villefort	44.44021	3.92521	04 66 46 81 00	ce.0480468Y@ac-montpellier.fr	
+uai:0480484R	ecole	Ecole élémentaire Michel del Castillo		1 rue du Faubourg Montbel	48000	Mende	44.51968	3.49676	04 66 65 07 94	ce.0480484R@ac-montpellier.fr	
+uai:0480492Z	ecole	Ecole maternelle Gérard Pons		7 rue de Fontanilles	48000	Mende	44.52284	3.51409	04 66 65 08 48	ce.0480492Z@ac-montpellier.fr	
+uai:0480528N	ecole	école primaire privée La Présentation		11 RUE DU GEVAUDAN	48130	Peyre en Aubrac	44.72352	3.28677	04 66 42 81 78	ce.0480528n@ac-montpellier.fr	
+uai:0480530R	ecole	école primaire privée Sainte Marie d'Auxillac		7 rue DE LA FRATERNITE	48500	La Canourgue	44.46792	3.22935	04 66 32 67 40	ce.0480530r@ac-montpellier.fr	
+uai:0480531S	ecole	Ecole primaire privée du sacré-coeur		Avenue du Gévaudan	48000	Badaroux	44.53560	3.54444	04 66 47 70 86	ce.0480531s@ac-montpellier.fr	
+uai:0480538Z	ecole	école primaire privée marie rivier		Rue du Séminaire	48230	Chanac	44.46552	3.33913	04 66 48 25 73	ce.0480538z@ac-montpellier.fr	
+uai:0480539A	ecole	école primaire privée la Farandole		VILLAGE	48000	Chastel-Nouvel	44.56010	3.50109	04 66 49 26 04	ce.0480539a@ac-montpellier.fr	
+uai:0480540B	ecole	école primaire privée		Rue du Portail	48170	Châteauneuf-de-Randon	44.64020	3.67612	04 66 47 91 83	ce.0480540b@ac-montpellier.fr	
+uai:0480541C	ecole	Ecole primaire privée Sainte Angèle		Quartier du Rieu	48100	Bourgs sur Colagne	44.52548	3.26596	04 66 32 77 40	ce.0480541c@ac-montpellier.fr	
+uai:0480546H	ecole	école primaire privée Sainte Emilie		Village	48310	Fournels	44.81729	3.12031	04 66 31 65 04	ce.0480546h@ac-montpellier.fr	
+uai:0480548K	ecole	Ecole primaire privée Saint Roch		Village	48340	Les Hermaux	44.51541	3.13059	04 66 32 62 45	ce.0480548k@ac-montpellier.fr	
+uai:0480549L	ecole	école primaire privée sainte ursule		31 rue de la Ville	48320	Ispagnac	44.37025	3.53697	04 66 44 20 00	ce.0480549l@ac-montpellier.fr	
+uai:0480552P	ecole	école primaire privée jeanne d'arc		7 rue Félix Viallet	48300	Langogne	44.72815	3.85543	04 66 69 18 27	ce.0480552p@ac-montpellier.fr	
+uai:0480554S	ecole	école primaire privée la présentation		Boulevard Robert de Flers	48140	Le Malzieu-Ville	44.85624	3.33014	04 66 31 70 17	ce.0480554s@ac-montpellier.fr	
+uai:0480556U	ecole	Ecole primaire privée la Sainte-Famille		1  AVENUE THEOPHILE ROUSSEL	48100	Marvejols	44.55456	3.29185	04 66 32 36 27	ce.0480556u@ac-montpellier.fr	
+uai:0480558W	ecole	école primaire privée  saint joseph		1  RUE CHAPTAL	48000	Mende	44.51692	3.49772	04 66 65 22 40	ce.0480558w@ac-montpellier.fr	
+uai:0480559X	ecole	école primaire privée les tilleuls		Quartier de Fontanilles	48000	Mende	44.52406	3.51458	04 66 65 07 12	ce.0480559x@ac-montpellier.fr	
+uai:0480560Y	ecole	école primaire privée Sainte Marie		1 RUE SAINT BLAISE	48150	Meyrueis	44.17792	3.42901	04 66 45 60 47	ce.0480560y@ac-montpellier.fr	
+uai:0480563B	ecole	Ecole primaire privée Saint Joseph		Village	48260	Nasbinals	44.66176	3.04519	04 66 32 57 03	ce.0480563b@ac-montpellier.fr	
+uai:0480566E	ecole	Ecole primaire privée Saint Ferréol		VILLAGE	48700	Monts-de-Randon	44.66871	3.48743	04 66 47 33 35	ce.0480566e@ac-montpellier.fr	
+uai:0480568G	ecole	Ecole primaire privée Sainte Marie		Place du 19 Mars 1962	48200	Saint-Chély-d'Apcher	44.79878	3.27586	04 66 31 01 29	ce.0480568g@ac-montpellier.fr	
+uai:0480572L	ecole	école primaire privée sainte marie		Rue des Ecoles	48340	Saint-Germain-du-Teil	44.47909	3.17040	04 66 32 60 30	ce.0480572l@ac-montpellier.fr	
+uai:0480580V	ecole	école primaire		Place de l'Eglise	48140	Le Malzieu-Ville	44.85513	3.32967	04 66 31 71 08	ce.0480580V@ac-montpellier.fr	
+uai:0480581W	ecole	Ecole primaire Noémie et Jean Augustin Dalle		459 route de la Margeride	48130	Peyre en Aubrac	44.72186	3.29083	04 66 42 80 15	ce.0480581W@ac-montpellier.fr	
+uai:0480582X	ecole	école primaire les sources		Place du Pré Commun	48500	La Canourgue	44.43103	3.21510	04 66 32 81 26	ce.0480582X@ac-montpellier.fr	
+uai:0480586B	ecole	école primaire privée du sacré-coeur		Place du Pré Commun	48500	La Canourgue	44.43175	3.21348	04 66 32 81 35	ce.0480586b@ac-montpellier.fr	
+uai:0480588D	ecole	école élémentaire Suzette Agulhon		8 rue Marthe Boissier	48400	Florac Trois Rivières	44.32082	3.59802	04 66 45 02 53	ce.0480588D@ac-montpellier.fr	
+uai:0480590F	ecole	école primaire		Espace Franck Arnal	48220	Vialas	44.33286	3.89641	04 66 41 04 23	ce.0480590F@ac-montpellier.fr	
+uai:0480595L	ecole	école élémentaire les terres bleues		Quartier de Fontanilles	48000	Mende	44.52297	3.51227	04 66 65 03 67	ce.0480595L@ac-montpellier.fr	
+uai:0480644P	ecole	Ecole maternelle les Chênes		8 rue des Carmes	48000	Mende	44.51934	3.49588	04 66 65 32 02	ce.0480644P@ac-montpellier.fr	
+uai:0480655B	ecole	école primaire		LES ABRITS	48240	Ventalon en Cévennes	44.29302	3.86416	04 66 45 56 06	ce.0480655B@ac-montpellier.fr	
+uai:0480659F	ecole	école élémentaire		354 rue du Pré de la Foire	48300	Langogne	44.72404	3.85491	04 66 69 09 96	ce.0480659F@ac-montpellier.fr	
+uai:0480667P	ecole	école primaire groupe scolaire		Boulevard Guérin d'Apcher	48200	Saint-Chély-d'Apcher	44.80665	3.26944	04 66 31 03 69	ce.0480667P@ac-montpellier.fr	
+uai:0480668R	ecole	Ecole primaire Jean Bonijol		4 rue du Pré Claux	48000	Mende	44.51894	3.50342	04 66 65 15 66	ce.0480668R@ac-montpellier.fr	
+uai:0480681E	ecole	école primaire		VILLAGE	48400	Vebron	44.24068	3.57816	04 66 47 16 75	ce.0480681E@ac-montpellier.fr	
+uai:0480685J	ecole	école primaire les chazelles		MONTRODAT VILLAGE	48100	Montrodat	44.55377	3.33002	04 66 32 35 96	ce.0480685J@ac-montpellier.fr	
+uai:0480686K	ecole	Ecole Perle 2000		Village	48170	Laubert	44.58463	3.64062	04 66 47 73 70	ce.0480686K@ac-montpellier.fr	
+uai:0480687L	ecole	école primaire privée jeanne d'arc		20 rue du Torrent	48000	Mende	44.51681	3.50311	04 66 65 03 19	ce.0480687l@ac-montpellier.fr	
+uai:0480690P	ecole	école primaire privée Saint Régis		Place du Breuil	48120	Saint-Alban-sur-Limagnole	44.78148	3.38753	04 66 31 50 33	ce.0480690p@ac-montpellier.fr	
+uai:0480691R	ecole	école primaire		LA PARADE	48150	Hures-la-Parade	44.24605	3.35236	04 66 45 64 93	ce.0480691R@ac-montpellier.fr	

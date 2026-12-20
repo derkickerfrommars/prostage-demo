@@ -1,0 +1,857 @@
+finess:080002041	ehpad	EHPAD de l'Abbaye	Maison de Retraite	Pl de l'Abbaye	08210	Mouzon	49.60597	5.07735	03 24 26 11 23		26080004000016
+finess:080005374	residence	Residence Autonomie les Marronniers	C.C.a.S. de Mouzon	3 Av Moulin Lavigne	08210	Mouzon	49.60651	5.07627	03 24 26 15 34		20005855000027
+finess:080005705	ehpad	EHPAD Solferino	Croix Rouge Francaise	28 R de la Piece du Roi	08110	Carignan	49.63563	5.16875	03 66 72 86 74		77567227206188
+finess:080011323	domicile	SAAD Hello Domicile	SARL Hello Domicile	8 R Porte de France	08210	Mouzon	49.60543	5.07487	09 86 28 79 89		80809906300030
+finess:080012248	domicile	SAAD ADMR de Mouzon	Federation Departementale ADMR	2 R de la Gare	08210	Mouzon	49.60326	5.07108	03 24 27 33 28		78027278700018
+finess:080012263	domicile	SAAD ADMR du Pays d'Yvois	Federation Departementale ADMR	47 Rte Nationale	08110	Blagny	49.62282	5.18410	03 24 26 87 78		32542139400025
+finess:080012537	domicile	SAAD Amdr de la Chiers	Federation Departementale ADMR	2 Pl du 11 Novembre 1918	08140	Douzy	49.66945	5.04349			92302382400017
+finess:540000775	ehpad	Maison de Retraite les Lilas Groupe Sos Seniors	Groupe Sos Seniors	65 R Emile Zola	54800	Jarny	49.15906	5.86972	03 82 33 06 52		77561815000525
+finess:540000791	ehpad	EHPAD Louis Quinquet a Longuyon	Epc de Longuyon	29 R Louis Quinquet	54260	Longuyon	49.44777	5.59529	03 82 26 51 11		26540024200011
+finess:540000817	handicap_enfants	Institut Medico Educatif les Orchides (Aeim)	Aeim	10 R Albert 1er	54153	Briey Cedex	49.28420	5.89429	03 82 46 31 60		77561559400121
+finess:540000833	handicap_enfants	Institut Medico Educatif les 3 Tilleuls (Aeim)	Aeim	1 R des Tilleuls	54720	Chenieres	49.47355	5.76618	03 82 26 05 05		77561559400097
+finess:540001070	hopital	Centre Hospitalier de Briey - Hopital Maillot	Centre Hospitalier de Briey	31 Av Albert de Briey	54151	Briey Cedex	49.25268	5.93695	03 82 47 50 00		26540020000019
+finess:540001096	hopital	Centre Hospitalier de Mont St Martin ( Groupe Sos Sante )	Association Groupe Sos Sante	4 R Alfred Labbe.	54350	Mont St Martin	49.53805	5.77949	03 82 44 70 00		30289111400266
+finess:540002581	ehpad	EHPAD Jean Francois Fidry a Labry	Epc de Labry	26 R Roland Daret	54800	Labry	49.17217	5.87885	03 82 33 10 15		26540022600014
+finess:540002607	ehpad	EHPAD Saint Louis Longwy	Epc de Longuyon	2 R Saint Louis	54400	Longwy	49.51522	5.77131	03 82 24 35 77		26540024200029
+finess:540002615	ehpad	Maison de Retraite de Mars la Tour	Maison de Retraite	70 R de Metz	54800	Mars la Tour	49.09874	5.89434	03 82 33 92 34		26540021800011
+finess:540002649	protection	MECS la Cour des Grands Accueils Educatifs du Pays Haut	La Vie au Grand Air - Priorité Enfance	6 Av des Droits de l Homme	54150	Val de Briey	49.25703	5.93708	03 82 20 90 26		77568340200348
+finess:540003308	ehpad	EHPAD les Merisiers CH de Briey	Centre Hospitalier de Briey	17 R du Rond Poirier	54150	Val de Briey	49.25852	5.93688	03 82 47 50 00		26540020000167
+finess:540003639	hopital	Cmp et Cattp Pr Adultes a Villerupt du Groupe Sos Sante	Association Groupe Sos Sante	4 R Joseph Ferry	54190	Villerupt	49.47165	5.93153	03 82 89 90 50		30289111400209
+finess:540004108	protection	Remm Unite d'Accueil Adolescents de Longwy	Direction des Solidarites	4 R 9e Btn Chasseurs a Pied	54400	Longwy	49.51439	5.76858	03 83 40 16 57		22540001901411
+finess:540004389	handicap_adultes	Foyer ESAT Villers la Montagne (Aeim)	Aeim	Zi Zone Industrielle	54920	Villers la Montagne	49.47074	5.81989	03 82 44 50 64		77561559400519
+finess:540004397	handicap_adultes	Etablissement et Service d'Aide par le Travail Val de Briey	Aeim	3 R Jean Prouve	54150	Val de Briey	49.25256	5.96897	03 82 46 13 58	esatbriey@aeim54.fr	77561559400782
+finess:540004462	ehpad	EHPAD Stern Dept du Centre Hospitalier de Briey	Centre Hospitalier de Briey	4 Av Clemenceau	54150	Val de Briey	49.24721	5.93049	03 82 47 50 00		26540020000027
+finess:540004579	ehpad	Maison de Retraite les Iris Groupe Sos Seniors	Groupe Sos Seniors	5 R des Plantes au Bo	54890	Onville	49.01611	5.96519	03 83 81 82 21		77561815000582
+finess:540004710	handicap_adultes	ESAT de Villers la Montagne ( Aeim )	Aeim	Zi Zone Industrielle	54920	Villers la Montagne	49.47074	5.81989	03 82 44 02 67	esatvillers@aeim54.fr	77561559400113
+finess:540004736	protection	Foyer d'Hebergement d'Enfants et Adolescents	Association Avenir	1 Av du Mal Foch	54400	Longwy	49.51862	5.76969	03 82 23 49 22		34327649900021
+finess:540004900	residence	Residence Autonomie Denfert Rochereau	Office d'Hygiene Sociale de Lorraine	R Denfert Rochereau	54310	Homecourt	49.22672	5.99218	03 82 22 34 46		77561531300894
+finess:540004959	residence	Foyer pour Personnes Agees le Rameau	Etabl Public de Gestion Margaine Levy	1 R Stanislas	54400	Longwy	49.52293	5.76110	03 82 23 39 73		26540063000025
+finess:540005105	residence	Foyer Residence Ambroise Croizat	CCAS  d'Audun le Roman	2 R Ambroise Croizat	54560	Audun le Roman	49.37125	5.89372	03 82 21 66 17		26540045700023
+finess:540005121	residence	Residence Autonomie Rene Pernet	Office d'Hygiene Sociale de Lorraine	R de la Kaukenne	54150	Val de Briey	49.25163	5.94067	03 82 46 21 08		77561531300860
+finess:540005147	residence	Foyer pour Personnes Agees les Remparts	Amli	50 Av du 8 Mai 1945	54400	Longwy	49.52665	5.76880	03 82 23 64 17		77561892900324
+finess:540005535	residence	Residence Autonomie Monmousseau	Office d'Hygiene Sociale de Lorraine	5 R de l'Eglise	54580	Auboue	49.21132	5.97446	03 82 22 20 10		77561531300944
+finess:540006392	residence	Residence Benoit Frachon	Amli	R du Moulin	54810	Longlaville	49.53324	5.79516	03 82 24 60 98		21540321300071
+finess:540006830	hopital	Cmp Cattp Hopital de Jour Pr Enfants Dept du CH de Briey	Centre Hospitalier de Briey	Qua des Vignottes	54150	Val de Briey	49.24811	5.93700	03 82 47 18 10		26540020000142
+finess:540008232	ehpad	EHPAD Residence les Hibiscus	SAS la Roche aux Carmes	2 R du Sauci Fosse	54135	Mexy	49.50065	5.79021	03 82 25 85 67		33421500100010
+finess:540008851	hopital	Cmp et Hopital de Jour pour Adultes Rattaché au CH de Briey	Centre Hospitalier de Briey	14 R d'Orme	54150	Val de Briey	49.24612	5.93702	03 82 46 16 81		26540020000076
+finess:540009859	hopital	USLD Site CH Hotel Dieu Mont Saint Martin (Groupe Sos Sante)	Association Groupe Sos Sante	4 R Alfred Labbe	54350	Mont St Martin	49.53805	5.77949	03 82 44 70 00		
+finess:540010535	handicap_adultes	Residence Haucourt St Charles - Foyer d'Hebergement Ah	Aeim	21 R de la Meuse	54860	Haucourt Moulaine	49.51509	5.80571	03 82 25 25 40		77561559400618
+finess:540011079	handicap_adultes	Foyer Jean Collon	Aeim	4 Av Clemenceau	54150	Val de Briey	49.24721	5.93049	03 82 20 25 25		77561559400352
+finess:540012259	protection	Remm Unite Pedagogique de Longwy	Direction des Solidarites	5 R de la Marne	54400	Longwy	49.51653	5.77642	03 83 40 16 57		22540001900819
+finess:540012580	domicile	Sce de Soins Inf a Domicile Mt St Martin du Groupe Sos Sante	Association Groupe Sos Sante	4 R de la Bannie	54350	Mont St Martin	49.53750	5.77948	03 82 44 74 92		30289111400225
+finess:540012853	domicile	SSIAD de la Communaute de Communes Orne Lorraine Confluences	Ccolc	19 R Gambetta	54800	Jarny	49.15706	5.88181	03 82 20 19 19		20007084500058
+finess:540013661	ehpad	EHPAD le Haut de Tichemont	SAS les Opalines Giraumont	3 Av Ste Barbe	54780	Giraumont	49.17007	5.91249	03 82 47 11 47		37806222800036
+finess:540014016	handicap_adultes	Maison du Pre St Charles	Aeim	21 R de la Meuse	54860	Haucourt Moulaine	49.51509	5.80571	03 82 25 88 93		77561559400626
+finess:540014321	hopital	Cmp et Cattp pour Enfants Dept du CH de Briey a Longwy	Centre Hospitalier de Briey	2 R Hyppolite Huart	54400	Longwy	49.51423	5.77186	03 82 25 39 20		26540020000126
+finess:540016888	handicap_adultes	Etablissement d'Accueil Non Medicalise Personnes Handicapees	Caps	18 R du Baron d'Huart	54111	Mont Bonvillers	49.32766	5.82796	03 82 21 05 14		26540150500259
+finess:540018488	ehpad	EHPAD Michel Dinet Groupe Sos Seniors	Groupe Sos Seniors	13 R Gambetta	54190	Villerupt	49.47001	5.92679	03 82 39 90 00		77561815001002
+finess:540018538	ehpad	EHPAD  la Maison des Mirabelliers	Adef Residences	4 R du Commandant Spicq	54720	Lexy	49.49967	5.73271	03 82 23 01 40		32364952500595
+finess:540018728	handicap_enfants	Internat Ditep de Briey (Ohs)	Office d'Hygiene Sociale de Lorraine	4 Av Georges Clemenceau	54150	Val de Briey	49.24721	5.93049	03 82 20 68 00		
+finess:540018751	hopital	Cmp et Cattp pour Adultes Rattache au CH de Briey	Centre Hospitalier de Briey	40 Av Jean Jaures	54800	Jarny	49.16557	5.86863	03 82 20 84 63		26540020000134
+finess:540018926	protection	Maison d'Enfants a Caractere Social - Accueil Educatif	La Vie au Grand Air - Priorité Enfance	1 Av de la Republique	54150	Val de Briey	49.28307	5.89518	03 82 20 90 26		77568340200306
+finess:540019296	handicap_adultes	Maison d'Accueil Specialisee a Mont Saint Martin de l'Alagh	Alagh	101 R de la Bannie	54350	Mont St Martin	49.53503	5.77385	03 82 24 00 00		31740084400047
+finess:540019452	domicile	SAAD U2af-54 a Longwy	U2af-54 (Union Ass Aide Famille du 54)	5 R Stanislas	54400	Longwy	49.52322	5.76126	03 82 23 19 22		77561556000064
+finess:540019585	ehpad	Residence au Gre du Vent	Association  les Bruyeres	R de la Piscine	54490	Joudreville	49.29688	5.78527	03 82 21 44 55		39830264600078
+finess:540019700	protection	MECS la Farandole - Accueil Educatif du Pays Haut	La Vie au Grand Air - Priorité Enfance	2 R Louis Pergaud	54800	Jarny	49.15354	5.87162	03 82 20 90 26		77568340200322
+finess:540019775	handicap_enfants	Ctre d'Action Medico Sociale Precoce	Aeim	12 R de Bordeaux	54350	Mont St Martin	49.54442	5.78768	03 82 39 52 30		77561559400832
+finess:540019825	handicap_enfants	Annexe du SESSAD de Villers a Val de Briey	Aeim	29 Av Albert de Briey	54150	Val de Briey	49.25529	5.93547	03 82 20 58 22		77561559400741
+finess:540020260	ehpad	EHPAD les Jardins de la Vire	SAS  les Jardins de la Vire	20 R du 22 Aout 1914	54730	Ville Houdlemont	49.54666	5.64772	03 82 25 20 50		53217441400021
+finess:540020807	ehpad	EHPAD la Clairiere Groupe Sos Seniors	Groupe Sos Seniors	19 R de Lille	54350	Mont St Martin	49.54723	5.79612	03 82 44 22 00		77561815000897
+finess:540021151	handicap_enfants	Ditep de Briey (Ohs)	Office d'Hygiene Sociale de Lorraine	13 R Rene Dorme	54150	Val de Briey	49.24623	5.93694	03 82 20 68 00		
+finess:540021375	domicile	SAAD Adavie l'Esprit Tranquille	Adavie	Ctre d'Affaires Eurobase 1 Rdc	54810	Longlaville	49.53295	5.79700	03 82 26 53 49		
+finess:540021615	domicile	SAAD ADMR du Val de l'Orne	Federation ADMR 54	25 Av Albert 1er	54150	Val de Briey	49.25255	5.94552	03 82 21 26 79		49854173900047
+finess:540021656	domicile	SAAD ADMR Entraide du Pays Haut	Federation ADMR 54	Zone du Ped	54810	Longlaville	49.53295	5.79700	03 82 39 48 14		48148547200015
+finess:540021771	domicile	SAAD Adapah Nord 54	Adapah Nord 54	51 R Ernest Hemingway	54810	Longlaville	49.54027	5.80723	03 82 23 39 12		78330323300036
+finess:540023371	ehpad	EHPAD la Maison des Cerisiers	Adef Residences	14 All de la Fraternite	54590	Hussigny Godbrange	49.49306	5.86648	03 82 25 20 10		32364952500694
+finess:540023389	ehpad	EHPAD Ohs Homecourt	Office d'Hygiene Sociale de Lorraine	6 R du General de Gaulle	54310	Homecourt	49.22689	5.98564	03 87 80 55 40		77561531300886
+finess:540023645	handicap_enfants	Antenne SESSAD Vivre Avec l'Autisme a Mont Saint Martin	Association Vivre Avec l'Autisme	19 Bd de Metz	54350	Mont St Martin	49.54253	5.77904	03 82 24 36 88		43414401000064
+finess:540023652	domicile	Sce de Soins Infirmiers a Dom Filieris Longwy a Longlaville	Canssm Filieris	2 R Rene Blenny	54810	Longlaville	49.53437	5.79998	03 65 90 04 65		77568531603870
+finess:540023769	domicile	SSIAD Filieris d'Audun le Roman et Equipe Spec  Alzheimer	Canssm Filieris	2 R Rene Blenny	54810	Longlaville	49.53437	5.79998	03 65 90 04 62		77568531603813
+finess:540023959	handicap_enfants	SESSAD du Cem de Flavigny Territoire de Briey (Ohs)	Office d'Hygiene Sociale de Lorraine	14 R Rene d'Orme	54150	Val de Briey	49.24612	5.93702	03 83 26 81 34		77561531300910
+finess:540024890	domicile	SAAD Castel Services - Domidom	SARL Castel Services	12 R Voltaire	54400	Longwy	49.52454	5.76218	03 82 89 09 09		52010120500059
+finess:540024957	domicile	Service Autonomie Aide Axiome	Axiome	43 Av du General Patton	54800	Jarny	49.16208	5.87108	06 69 57 90 94		82913026900014
+finess:540024973	handicap_adultes	Foyer Village Michelet Site Briey	Aeim	4 Av Clemenceau	54150	Val de Briey	49.24721	5.93049	03 82 20 25 25		77561559400709
+finess:540025145	domicile	SAAD Coviva	SAS Jmsap	12 Av de la Republique	54800	Jarny	49.15827	5.87948	03 82 20 32 32		
+finess:540025251	domicile	SAAD Azae Thionville Longwy	Azae Thionville	74 R Emile Curicque	54920	Villers la Montagne	49.47156	5.82254	06 14 17 01 84		49517464100029
+finess:540025368	domicile	SAAD Avec	Ohsmose	Espa Jean Monet	54810	Longlaville	49.53372	5.78798	03 82 23 44 62		10014826100371
+finess:540026382	protection	Maison d'Enfants a Carctere Social - Accueil Educatif	La Vie au Grand Air - Priorité Enfance	13 R du Chiers	54400	Longwy	49.52139	5.77658	03 82 20 90 26		
+finess:540026390	protection	Maison d'Enfants a Caractere Social - Accueil Educatif	La Vie au Grand Air - Priorité Enfance	9 Qua de l'Esperance	54580	Moineville	49.20573	5.94786	03 82 20 90 26		
+finess:540026499	hopital	Lbm Multisite Ght Lorraine Nord (Chr Metz-Thionville)	Chr Metz-Thionville	31 Av Albert de Briey	54150	Val de Briey	49.25268	5.93695			26570280300601
+finess:540026671	domicile	SAAD Maison Ages & Vie	SAS Avs Besancon (Ages & Vie)	32 R Muzillon	54910	Valleroy	49.20493	5.93279	07 56 02 63 69		
+finess:540026838	handicap_enfants	Ant Longlaville SESSAD Pro St Camille	Institution Saint Camille	Parc International d'Activites	54810	Longlaville	49.53295	5.79700	03 83 23 20 04		
+finess:540027851	domicile	Service Aide et Accompagnement a Domicile Familles U2af-54	U2af-54 (Union Ass Aide Famille du 54)	5 R Stanislas	54400	Longwy	49.52322	5.76126	03 82 23 19 22		77561556000064
+finess:540028131	handicap_adultes	Antenne les Charmilles Msm	Association Vivre Avec l'Autisme	19 Bd de Metz	54350	Mont St Martin	49.54253	5.77904			43414401000080
+finess:540028586	handicap_enfants	Dispositif d'Auto Regulation Vaamm	Association Vivre Avec l'Autisme	2 R de Marseille	54350	Mont St Martin	49.54662	5.78966			
+finess:550000012	hopital	Centre Hospitalier Verdun/St Mihiel - Hopital St Nicolas	Centre Hospitalier Verdun/Saint Mihiel	2 R d'Anthouard	55107	Verdun Cedex	49.15648	5.38177	03 29 83 84 85		20003978200012
+finess:550000079	ehpad	EHPAD d'Argonne - Site de Clermont en Argonne	Etab. Public Interco. EHPAD d'Argonne	10 R Thiers	55120	Clermont en Argonne	49.10622	5.07205	03 29 87 41 44		20005834500048
+finess:550000087	ehpad	Maison de Retraite Jean Guillot de Stenay	Etab Soc Medico-Soc Communal Mr Stenay	3 R Basse des Remparts	55700	Stenay	49.49142	5.18527	03 29 80 32 80		26550021500016
+finess:550000103	handicap_enfants	Institut Therapeutique Educatif Pedagogique Montmedy Seisaam	Seisaam	14 R Maryse Bastie	55600	Montmedy	49.52400	5.37225	03 29 80 10 25		20008438200411
+finess:550000137	handicap_enfants	Institut Medico-Educatif	ADAPEI de la Meuse	74 Av Pierre Goubet	55840	Thierville sur Meuse	49.16741	5.35557	03 29 86 17 35		77561659200033
+finess:550000186	hopital	CH Verdun/Stmihiel- Site St Joseph - Uha (Unite Hospit Ados)	Centre Hospitalier Verdun/Saint Mihiel	18 R d'Anthouard	55100	Verdun	49.15706	5.38348	03 29 83 41 41		
+finess:550000590	handicap_adultes	Etab et Service d'Aide par le Travail les Islettes	Seisaam	Rte de Locheres	55120	Clermont en Argonne	49.12157	5.03816	03 29 88 23 06	accueil@seisaam.fr	20008438200338
+finess:550000681	handicap_adultes	ESAT Belleville	Seisaam	R du Bataillon Xii 20	55430	Belleville sur Meuse	49.18456	5.37122	03 29 88 23 06		20008438200312
+finess:550000699	protection	Maison de l'Enfance	Seisaam	34 R du Port	55700	Stenay	49.49102	5.18365	03 29 80 79 90		20008438200205
+finess:550000939	handicap_adultes	Site Éclaté de l'ESAT des Islettes - Seisaam	Seisaam	Qua Chanzy	55700	Stenay	49.49152	5.18693	03 29 88 23 06		20008438200346
+finess:550000988	protection	Maison de l'Enfance	Seisaam	38 Av Aristide Briand	55430	Belleville sur Meuse	49.17268	5.38652	03 29 84 25 71		20008438200189
+finess:550001689	handicap_enfants	SESSAD Professionnel de l'IME	ADAPEI de la Meuse	1 R Niel	55840	Thierville sur Meuse	49.16485	5.36518	03 29 84 70 26		
+finess:550001788	handicap_enfants	SESSAD  Professionnel Montmedy - Seisaam	Seisaam	14 R Maryse Bastie	55600	Montmedy	49.52400	5.37225	03 29 45 73 77		
+finess:550002216	ehpad	Maison de Retraite Eugenie de Dun-sur-Meuse	Maison de Retraite de Dun	52 R de l'Hotel de Ville	55110	Dun sur Meuse	49.38385	5.18469	03 29 80 90 57		26550014000016
+finess:550002224	ehpad	Maison de Retraite Lataye	Maison de Retraite d'Etain	4 R Lataye	55400	Etain	49.21577	5.63628	03 29 87 12 81		26550015700010
+finess:550002257	ehpad	EHPAD d'Argonne - Site de Montfaucon en Argonne	Etab. Public Interco. EHPAD d'Argonne	3 Pl du General Pershing	55270	Montfaucon d Argonne	49.27135	5.13342	03 29 85 19 79		20005834500022
+finess:550002273	ehpad	EHPAD d'Argonne - Site de Varennes en Argonne	Etab. Public Interco. EHPAD d'Argonne	2 Rte de Cheppy	55270	Varennes en Argonne	49.22835	5.03678	03 29 80 71 24		20005834500014
+finess:550002315	protection	Foyer d'Accueil Educatif du Jeune Meusien	Amseaa	9 R de la Marne	55100	Verdun	49.16259	5.38052	03 29 86 70 13		31752800800053
+finess:550003024	domicile	Service Soins Infirmiers a Domicile de Montmedy/Stenay	Federation ADMR de la Meuse	1 R du Luxembourg	55600	Montmedy	49.52035	5.36719	03 29 80 23 07		31110931800049
+finess:550003040	domicile	SAAD ADMR Clermont	Federation ADMR de la Meuse	22 R Thiers	55120	Clermont en Argonne	49.10697	5.07409	03 29 88 43 44		31167624100038
+finess:550003081	domicile	SAAD ADMR Fresnes en Woevre	Federation ADMR de la Meuse	16 R des Eparges	55160	Fresnes en Woevre	49.09409	5.62541	03 29 87 39 51		37976817900028
+finess:550003115	domicile	SAAD ADMR Varennes	Federation ADMR de la Meuse	20 Rte de Cheppy	55270	Varennes en Argonne	49.22864	5.04086	03 29 80 75 60		38292770500022
+finess:550003206	domicile	SAAD ADMR Montmedy	Federation ADMR de la Meuse	1 R du Luxembourg	55600	Montmedy	49.52035	5.36719	03 29 80 14 34		31110931800049
+finess:550003222	domicile	SAAD ADMR Pays de Spincourt	Federation ADMR de la Meuse	12 R de l'Hotel de Ville	55230	Spincourt	49.32933	5.66722	03 29 85 39 13		39382678900017
+finess:550003362	hopital	CH Verdun/St Mihiel - Hopital Desandrouins	Centre Hospitalier Verdun/Saint Mihiel	Route d'Etain	55107	Verdun Cedex	49.16432	5.41399	03 29 83 84 85	dsecretariat@ch-verdun.fr	
+finess:550003370	hopital	Unite de Soins de Longue Duree du CH  Verdun/St Mihiel	Centre Hospitalier Verdun/Saint Mihiel	56 R Saint Sauveur	55100	Verdun	49.15576	5.38868	03 29 83 64 67		20003978200079
+finess:550003412	domicile	SAAD ADMR Vallee de l'Orne	Federation ADMR de la Meuse	5 R Nouvelle	55400	Etain	49.21203	5.63959	03 29 83 34 86		31775107100042
+finess:550003487	handicap_adultes	Etablissement et Service d'Aide par le Travail de Verdun	ADAPEI de la Meuse	4 R de Cumieres	55100	Verdun	49.16261	5.37668	03 29 86 40 34		77561659200066
+finess:550003511	handicap_adultes	Residence Niel	ADAPEI de la Meuse	5 R du Clos de Jardin Fontaine	55840	Thierville sur Meuse	49.16741	5.36449	03 29 86 15 57		77561659200116
+finess:550003594	ehpad	EHPAD Victor Bonal de Bouligny	Maison de Retraite d'Etain	4 R de la Fontaine	55240	Bouligny	49.29168	5.74254	03 29 87 93 24		26550015700051
+finess:550003610	residence	Residence Autonomie Mirabelle	Alys	Pl Saint Nicolas	55100	Verdun	49.15679	5.38105	03 29 86 06 00		78341433700098
+finess:550003628	residence	Residence Autonomie Souville	Alys	2 R de la Charronniere	55100	Verdun	49.16509	5.39177	03 29 86 06 00		78341433700106
+finess:550003727	ehpad	Maison de Retraite Residence Jacques Barat-Dupont	C C a S  de Sommedieue	12 R du Parc	55320	Sommedieue	49.08733	5.46762	03 29 87 71 06		26550067800031
+finess:550003735	residence	Residence Autonomie des Cotes de Meuse	Office d'Hygiene Sociale de Lorraine	19 Av de la Promenade	55210	Hannonville sous les Cotes	49.03599	5.65505	03 29 87 34 69		77561531300951
+finess:550003750	domicile	SAAD ADMR Pays de Damvillers	Federation ADMR de la Meuse	15 Gr Grande Rue	55150	Damvillers	49.34192	5.39890	03 29 85 68 90		30384581200047
+finess:550003867	handicap_adultes	Etablissement et Service d'Aide par le Travail de Lachaussee	APF France Handicap	Dom du Vieux Moulin	55210	Lachaussee	49.03671	5.81944	03 29 89 36 02		77568873202935
+finess:550003909	handicap_adultes	Maison Accueil Specialisee Pr Polyhandicapes Verdun-Seisaam	Seisaam	13 All Desandrouins	55100	Verdun	49.16108	5.41488	03 29 73 55 81	mas.verdun@seisaam.fr	20008438200155
+finess:550004055	ehpad	EHPAD Glorieux Saint Joseph	Office d'Hygiene Sociale de Lorraine	1 All Saint Amand	55100	Verdun	49.16070	5.36298	03 29 84 61 39		
+finess:550004576	domicile	Serv. Soins Inf. a Domicile des 3 Cantons Dun sur Meuse	Maison de Retraite de Dun	52 R de l'Hotel de Ville	55110	Dun sur Meuse	49.38385	5.18469	03 29 80 90 57		26550014000024
+finess:550004584	handicap_enfants	Service Education Spe. Soins a Domic.Deficients Auditifs	Ass Pupilles Enseignement Public	2 Av du 30eme Corps	55100	Verdun	49.16722	5.39872	03 29 79 31 24		31830255100102
+finess:550004600	domicile	SAAD ADMR Vallons Boises	Federation ADMR de la Meuse	14 R Raymond Poincare	55100	Bras sur Meuse	49.21077	5.37528	03 29 83 93 88		32088073500024
+finess:550004774	handicap_enfants	Service Education Speciale et Soins a Domicile de l'Adapeim	ADAPEI de la Meuse	1 R Niel	55840	Thierville sur Meuse	49.16485	5.36518	03 29 86 17 35		77561659200199
+finess:550004808	hopital	CH Verdun/St Mihiel-Sce Psych Infanto-Juv-Cmp/Cattp/Hop Jour	Centre Hospitalier Verdun/Saint Mihiel	72 R St Sauveur	55107	Verdun Cedex	49.15551	5.38900	03 29 83 83 09		
+finess:550004881	domicile	SAAD ADMR Verdunois	Federation ADMR de la Meuse	20 Av de Douaumont	55100	Verdun	49.15993	5.38758	03 29 83 96 73		43803447200029
+finess:550004972	handicap_enfants	Service Educ. Spec.-Soins  Domic. Enfts/ Ados. Hand. Moteurs	APF France Handicap	3 R du Docteur Alexis Carrel	55100	Verdun	49.15089	5.40284	03 29 83 21 59		77568873207322
+finess:550005060	protection	Maison d'Enfants a Caractere Social	Seisaam	Rte de Locheres	55120	Clermont en Argonne	49.12157	5.03816	03 29 88 23 13		20008438200163
+finess:550005177	ehpad	EHPAD Ste Catherine du CH Verdun/St Mihiel	Centre Hospitalier Verdun/Saint Mihiel	54 R Saint Sauveur	55100	Verdun	49.15640	5.38835	03 29 83 57 70		20003978200152
+finess:550005201	handicap_adultes	Etablissement et Service d'Aide par le Travail Montvillers	ADAPEI de la Meuse	16 R de Villers sous Bonchamp	55160	Bonzee	49.10255	5.57402	03 29 46 46 02		77561659200132
+finess:550005250	ehpad	EHPAD Saint Georges Ohs	Office d'Hygiene Sociale de Lorraine	14 Av de la Promenade	55210	Hannonville sous les Cotes	49.03649	5.65567	03 29 87 35 55		77561531300878
+finess:550005268	handicap_adultes	Residence Widranges	ADAPEI de la Meuse	18 R Maginot	55160	Fresnes en Woevre	49.09642	5.62843	03 29 88 80 02		77561659200140
+finess:550005482	protection	Centre Parental	Seisaam	Rte de Locheres	55120	Clermont en Argonne	49.12157	5.03816	03 29 88 28 19		20008438200064
+finess:550005490	handicap_adultes	Foyer d'Accueil Specialise de Clermont	Seisaam	Rte de Locheres	55120	Les Islettes	49.11679	5.01897	03 29 88 23 07		20008438200114
+finess:550005524	hopital	Cmp Adultes et Hopital de Jour  de Montmedy	Centre Hospitalier Verdun/Saint Mihiel	20 R de la 2eme Db Usa	55600	Montmedy	49.51950	5.36653	03 29 80 13 03		
+finess:550005532	handicap_enfants	CAMSP du Nord Meusien	Office d'Hygiene Sociale de Lorraine	4 R du Bastion Saint Paul	55100	Verdun	49.16392	5.38271	03 29 73 77 20		77561531301116
+finess:550005540	handicap_enfants	Centre d'Action Medico Sociale Precoce	Office d'Hygiene Sociale de Lorraine	15 R Andre Theuriet	55700	Stenay	49.49240	5.18651	03 29 80 38 80	camsp-verdun@apamsp.fr	
+finess:550005698	handicap_adultes	Foyer d'Accueil Medicalise Residence J.Fontaine Site Verdun	ADAPEI de la Meuse	5 R du Clos de Jardin Fontaine	55840	Thierville sur Meuse	49.16741	5.36449	03 29 86 11 70		77561659200157
+finess:550005730	handicap_adultes	Foyer d'Accueil Specialise Nord Meusien - Accueil Jour	Seisaam	5 Av des Ardennes	55700	Stenay	49.49309	5.19216	03 29 80 37 49		20008438200668
+finess:550005755	handicap_adultes	Foyer Occupationnel pour Adultes Handicapes	Fondation Perce Neige	2 R de l'Abbaye	55600	Juvigny sur Loison	49.46635	5.34090	03 29 88 18 18		78504100500055
+finess:550005870	hopital	Appartement Therapeutique	Centre Hospitalier Verdun/Saint Mihiel	4 R J Bouin	55100	Verdun	49.16777	5.38499			
+finess:550005904	domicile	Service de Soins Infirmiers a Domicile d'Hannonville/Fresnes	Federation ADMR de la Meuse	16 R des Eparges	55160	Fresnes en Woevre	49.09409	5.62541	03 29 88 80 19		48526609200033
+finess:550005946	handicap_enfants	IME Verdun - Seisaam	Seisaam	26 Rue du General Lemaire	55100	Verdun	49.16595	5.39414	03 29 86 15 11		20008438200387
+finess:550005953	handicap_enfants	IME Stenay - Seisaam	Seisaam	R de Munnerstadt	55700	Stenay	49.48765	5.20095	03 29 80 69 47		20008438200379
+finess:550005979	handicap_enfants	SESSAD Stenay - Seisaam	Seisaam	R de Munnerstadt	55700	Stenay	49.48765	5.20095	03 29 80 69 47		20008438200452
+finess:550005987	handicap_enfants	SESSAD Verdun -Seisaam	Seisaam	26 R du General Lemaire	55100	Verdun	49.16595	5.39414	03 29 86 71 03		20008438200478
+finess:550006142	domicile	Service Soins Infirmiers a Domicile de Verdun	Centre Hospitalier Verdun/Saint Mihiel	Prom de la Digue	55107	Verdun Cedex	49.15709	5.38740	03 29 83 83 85		20003978200020
+finess:550006241	domicile	Service Soins Infirmiers a Domicile Filieris de Spincourt	Canssm Filieris	12 R de l'Hotel de Ville	55230	Spincourt	49.32933	5.66722	03 29 85 93 03		77568531600264
+finess:550006274	domicile	Service Soins Infirmiers a Domicile des Monthairons	Federation ADMR de la Meuse	6 R du Rattentout	55320	Dieue sur Meuse	49.07242	5.42976	03 29 85 72 33		41031085800023
+finess:550006365	ehpad	EHPAD les Eaux Vives de Souilly	Les Nouvelles Eaux Vives	10 Chemin Derriere les Jardins	55220	Souilly	49.03030	5.28920	03 29 83 43 20		92521914900059
+finess:550006480	hopital	Cmp Adulte CH Verdun/St Mihiel	Centre Hospitalier Verdun/Saint Mihiel	12 Pl Saint Nicolas	55100	Verdun	49.15672	5.38181	03 29 83 85 33		20003978200129
+finess:550006597	domicile	Service d'Aide a Domicile les Colombes	Association les Colombes	16 R des Eparges	55160	Fresnes en Woevre	49.09409	5.62541	09 67 47 28 14		50897264300052
+finess:550006696	handicap_enfants	ITEP Professionnel du Nord Meusien - Seisaam	Seisaam	81 Av Miribel	55100	Verdun	49.16761	5.39634	03 29 73 50 35		20008438200429
+finess:550006829	ehpad	EHPAD de Spincourt	Maison de Retraite d'Etain	16 R Nouvelle	55230	Spincourt	49.33099	5.66211	03 29 73 73 10		26550015700044
+finess:550007041	handicap_adultes	FAM Adosse au Fo ( Assoc Perce Neige )	Fondation Perce Neige	2 R de l'Abbaye	55600	Juvigny sur Loison	49.46635	5.34090	03 29 88 18 18		78504100500055
+finess:550007058	handicap_adultes	Foyer d'Accueil Medicalise - Seisaam	Seisaam	Rte de Locheres	55120	Les Islettes	49.11679	5.01897			20008438200106
+finess:550007215	protection	Dispositif d'Accueil pour Mineurs Non Accompagnés	Seisaam	48 Av du Luxembourg	55100	Verdun	49.16670	5.38716	03 29 88 28 28		20008438200098
+finess:550007405	residence	Residence Autonomie de Montmedy	Etab Soc Medico-Soc Communal Mr Stenay	4 R de Montrichard	55600	Montmedy	49.51386	5.37567			
+finess:550007629	protection	Dispositif d'Accueil pour Mineurs Non Accompagnes	Seisaam	6 R de la Republique	55700	Stenay	49.49232	5.18872	03 29 88 28 28		20008438200593
+finess:550007637	protection	Service d' Accompagnement a l'Autonomie Mineurs Non Accomp	Amseaa	23 R des Freres Boulhaut	55100	Verdun	49.16355	5.38592	03 29 88 28 28		31752800800285
+finess:550007702	domicile	Service Aide et Accompagnement a Domicile	Alys	5 R du Docteur Alexis Carrel	55100	Verdun	49.15071	5.40249			78341433700155
+finess:550007710	protection	Dispositif d'Acces À l'Autonomie de Verdun	Amseaa	9 R de la Marne	55100	Verdun	49.16259	5.38052	03 29 75 92 52		31752800800244
+finess:550007744	domicile	Service d'Aide et d'Accompagnement a Domicile	Alys	5 R du Docteur Alexis Carrel	55100	Verdun	49.15071	5.40249			78341433700155
+finess:550007751	domicile	SAAD Maison Ages & Vie	SAS Avs Besancon (Ages & Vie)	6 R du Rattentout	55320	Dieue sur Meuse	49.07242	5.42976			
+finess:550007785	domicile	SAAD ADMR Val de Meuse et Plateau de Souilly	Federation ADMR de la Meuse	1 Rte de Senoncourt	55320	Ancemont	49.07189	5.40334	03 29 87 63 51		30200438700049
+finess:550007801	domicile	SAAD Alys Personnes Agees Personnes Handicapees 55	Alys	5 R Docteur Carrel	55100	Verdun	49.15895	5.38668	03 29 86 06 00		78341433700155
+finess:550007819	protection	Assistance Educative en Milieu Ouvert Renforce Avec Hebt	Amseaa	23 R des Freres Boulhaut	55100	Verdun	49.16355	5.38592	03 29 86 09 90		31752800800301
+finess:550007827	domicile	SAAD Adhap Services Verdun	SAS Nt Lorraine Champagne Service	1 R Louis Maury	55100	Verdun	49.16177	5.38158	03 29 88 07 47		48106159600062
+finess:550007835	handicap_adultes	Foyer du Grand Etang	APF France Handicap	4 R Riauvaux	55210	Lachaussee	49.03732	5.81900	03 29 90 02 48		
+finess:550007843	handicap_adultes	Maison des Apprentissages (Mda)	APF France Handicap	12 Grande Rue	55210	Lachaussee	49.03630	5.81790	03 29 90 02 48		
+finess:550007868	hopital	SSR Clinea Verdun	SAS Emeis Cliniques		55100	Verdun	49.15895	5.38668			
+finess:550007983	protection	Maison d'Enfants a Caractere Social	Federation des APAJH	2 R de l'Envie	55150	Damvillers	49.34241	5.39994	06 82 82 83 80		78457968202993
+finess:550007991	protection	Dipade Damvillers	Federation des APAJH	2 R de l'Envie	55150	Damvillers	49.34241	5.39994	06 82 82 83 80		78457968202993
+finess:550008007	protection	Maison d'Enfants a Caractere Social Mediation Animale	Amseaa	39 Av Goubet Van Heeghe	55840	Thierville sur Meuse	49.16806	5.35414	03 57 83 00 90		31752800800319
+finess:550008320	protection	Maison de l'Enfance la Maisonnee	Seisaam	Rte de Lochere	55120	Clermont en Argonne	49.12157	5.03816			
+finess:550008551	domicile	Service Autonomie Aide Azae A2micile Verdun	A2micile Region Sud	15 Av Marechal Joffre	55100	Verdun	49.16397	5.39677			52756104700285
+finess:570000257	handicap_enfants	Institut Medico-Educatif la Sapiniere	APEI Moselle	5 R du Puits	57710	Aumetz	49.42211	5.94724	03 82 91 91 25		77561959600064
+finess:570001867	hopital	Unite de Soins de Longue Duree de Gorze	Et Public Departemental de Sante Gorze	163 R de la Meuse	57680	Gorze	49.05440	5.99490	03 87 38 53 00		26570304100011
+finess:570005397	residence	Residence Amli Audun-le-Tiche	Amli	15 R Pierre Maitre	57390	Audun le Tiche	49.47706	5.95986	03 82 52 21 62		77561892900159
+finess:570012369	hopital	Centre de Moyen Sejour de Gorze	Et Public Departemental de Sante Gorze	163 R de la Meuse	57133	Ars sur Moselle Cedex	49.05440	5.99490	03 87 38 53 00		26570304100029
+finess:570012690	ehpad	EHPAD Angel Filippetti	Association Fondation Bompard	15 R du Marechal Foch	57390	Audun le Tiche	49.47252	5.95702	03 82 82 20 00		
+finess:570024075	ehpad	EHPAD de Gorze	Et Public Departemental de Sante Gorze	163 R de la Meuse	57680	Gorze	49.05440	5.99490	03 87 38 53 00		26570304100037
+mairie:0118e9e5-045f-417d-859a-6830becac068	mairie	Mairie de Murville		1 rue Jeanne-d'Arc	54490	Murville	49.33836	5.82388	03 82 21 78 88	mairie@murville.fr	21540394000012
+mairie:014e56a5-d3d8-4310-baf1-745d6831e729	mairie	Mairie de Froidos		21 Grande-Rue	55120	Froidos	49.06244	5.12582	03 29 88 43 76	mairie.froidos55120@orange.fr	21550199000018
+mairie:01597703-c70f-41a5-bc33-f4f0a536f48c	mairie	Mairie de Avioth		12 rue de l'Abbé-Delhotel	55600	Avioth	49.56660	5.39139	03 29 88 90 96	commune-d-avioth@orange.fr	21550022400013
+mairie:01ad87b8-354d-4d24-91fb-284ed175148a	mairie	Mairie de Dombasle-en-Argonne		122 rue de la République	55120	Dombasle-en-Argonne	49.13860	5.19206	03 29 86 80 55	dombasle-mairie@orange.fr	21550155200016
+mairie:01f6dde8-e354-4eca-84fd-afbb90834d16	mairie	Mairie de Béthelainville		12 rue Haute	55100	Béthelainville	49.16598	5.23195	03 29 86 92 70	bethelainville.commune-de@orange.fr	21550047100010
+mairie:01faa210-6661-4d68-bf71-09022536e0f2	mairie	Mairie de Saulmory-Villefranche		8 rue de l'Église	55110	Saulmory-Villefranche	49.43424	5.17816	03 29 80 17 36	saulmory-villfranche55110@orange.fr	21550471300011
+mairie:024fa34c-b479-4e71-8101-299b0fb7aa5b	mairie	Mairie de Rédange		78 rue de la Tour	57390	Rédange	49.49311	5.91902	03 82 82 05 20	mairie@redange.fr	21570565800072
+mairie:029da5df-8a45-40cd-a8b9-a58aecd9d134	mairie	Mairie de Murvaux		2 rue Mi-la-Ville	55110	Murvaux	49.39110	5.24431	03 29 80 92 58	mairie.murvaux@gmail.com	21550365700011
+mairie:02faaf75-4223-44aa-ba9a-496b881fdc47	mairie	Mairie de Piennes		2 rue du Colonel-Fabien	54490	Piennes	49.30860	5.78425	03 82 21 93 43	mairie.piennes@wanadoo.fr	21540425200011
+mairie:03055815-5bdc-49c6-9fc5-0954bc55064f	mairie	Mairie de Carignan		1 place du Docteur-Gairal	08110	Carignan	49.63160	5.16775	03 24 22 07 89	etatcivil@ville-carignan.fr	21080083500014
+mairie:0338014d-54c5-450b-9b0a-f85253d0e2e5	mairie	Mairie de Signy-Montlibert		14 Bis Grande-rue	08370	Signy-Montlibert	49.57904	5.30124	03 24 26 71 13	mairie-signy-montlibert@wanadoo.fr	21080383900013
+mairie:033854aa-c980-4730-8855-9df6e4893e31	mairie	Mairie de Villers-la-Chèvre		5 rue du 25e-Régiment-d'Artillerie	54870	Villers-la-Chèvre	49.50057	5.69843	03 82 44 91 79	mairie@villerslachevre.fr	21540574700019
+mairie:0372a166-b077-42d3-bc35-52c0c9bb4647	mairie	Mairie de Audun-le-Roman		7A place du Général-de-Gaulle	54560	Audun-le-Roman	49.36900	5.89488	03 82 21 60 23	mairie@audunleroman.fr	21540029200011
+mairie:03a71b79-694d-46a4-9dce-4aaaaaaa1c7d	mairie	Mairie de Brandeville		24 bis Grand'rue	55150	Brandeville	49.39201	5.30307	03 29 85 55 09	mairie.brandeville@wanadoo.fr	21550071100019
+mairie:03d17f9b-1fa4-4f41-9324-f27d8e40ea4e	mairie	Mairie de Boinville-en-Woëvre		5 rue du Chauffour	55400	Boinville-en-Woëvre	49.18447	5.67392	03 29 87 07 61	mairie.boinville@sfr.fr	21550057000019
+mairie:043aac6f-e800-4450-92a0-b5d4779b4b03	mairie	Mairie de Gorze		22 rue de l'Église	57680	Gorze	49.05360	5.99755	03 87 52 00 19	mairie.gorze@orange.fr	21570254900019
+mairie:04820e9d-123f-4a63-866d-8564edd2a25d	mairie	Mairie de Woël		36 rue Principale	55210	Woël	49.03869	5.72888	03 29 87 55 16	mairie@woel55.fr	21550583500011
+mairie:04a8d5e4-4893-443a-ae2c-5a933e8fcc4e	mairie	Mairie de Rezonville-Vionville		78 rue de Metz	57130	Rezonville-Vionville	49.09820	5.99043	03 87 31 41 30	mairie.rez-vion@orange.fr	20008523100013
+mairie:068e0c1d-e753-4ced-a93b-e77f9bf22cf3	mairie	Mairie de Wavrille		10 rue principale	55150	Wavrille	49.32755	5.38902	03 29 85 69 64	communedewavrille@orange.fr	21550580100013
+mairie:06d5617e-7a3d-4aec-a9ac-b7df2eed9b4d	mairie	Mairie de Moulotte		1 rue de la Mairie	55160	Moulotte	49.08191	5.70965	03 29 87 54 86	commune-de-moulotte@orange.fr	21550363200014
+mairie:0728fe82-484a-4f09-9bc1-4e6239ebddbc	mairie	Mairie de Anderny		3 rue de Sancy	54560	Anderny	49.33555	5.88262	03 82 20 40 72	accueil@mairie-anderny.fr	21540015100019
+mairie:07898522-d067-47c7-9b0e-ab2d296b7035	mairie	Mairie de Herméville-en-Woëvre		17 rue Haute	55400	Herméville-en-Woëvre	49.17898	5.59248	03 29 88 33 90	commune-hermeville-en-woevre@orange.fr	21550244400015
+mairie:07b2b332-f826-4f8b-919a-030d57d764e7	mairie	Mairie de Domprix		2 rue de l'Église	54490	Domprix	49.33089	5.75683	03 82 21 91 20	mairie@domprix.fr	21540169600012
+mairie:07e16b5e-27fe-47d9-b4ab-0cc95d03a2ac	mairie	Mairie de Samogneux		4 rue Gaston-Thiébaut	55100	Samogneux	49.25444	5.33772	03 29 85 86 39	communedesamogneux@orange.fr	21550468900013
+mairie:080db319-560e-4ed6-b2e8-42fb1abf16c3	mairie	Mairie de La Ferté-sur-Chiers		Place de la Mairie	08370	La Ferté-sur-Chiers	49.57554	5.24135	03 24 22 60 83	mairie-la-ferte@wanadoo.fr	21080153600017
+mairie:08286fce-5b5b-4cee-bf3b-44667d84cdf4	mairie	Mairie de Moranville		1 rue Haute	55400	Moranville	49.17558	5.54617	03 29 88 33 76	commune.moranville@wanadoo.fr	21550356600014
+mairie:08b12257-ee57-4250-9e45-71bc8ec02563	mairie	Mairie de Chauvency-le-Château		10 rue Saint-Amand	55600	Chauvency-le-Château	49.51880	5.30946	03 29 80 06 34	chauvencylechateau@wanadoo.fr	21550109900018
+mairie:09211438-eb3d-491b-96bd-8260db38ba5e	mairie	Mairie de Waville		24 rue de Joyeuse	54890	Waville	49.00970	5.94974	03 83 81 81 47	mairie.waville@wanadoo.fr	21540593700016
+mairie:09252691-ab54-4eae-87ab-883801d69cf4	mairie	Mairie de Amel-sur-l'Étang		15 rue de l'Église	55230	Amel-sur-l'Étang	49.26590	5.64887	03 29 87 91 57	communeamelsuretang@orange.fr	21550008300013
+mairie:09dc5e0a-ddd2-47bf-8c9e-cad4310271d9	mairie	Mairie de Villécloye		1 rue de la Mairie	55600	Villécloye	49.51147	5.39628	03 29 80 03 04	mairie@villecloye.fr	21550554600014
+mairie:0a24e331-66db-417a-90d7-b2b81965502e	mairie	Mairie de Hatrize		6 rue de la Gare	54800	Hatrize	49.19430	5.90736	03 82 33 02 20	secretariat@mairie-hatrize.fr	21540253800015
+mairie:0b731c51-c6d8-4cab-ac9f-67d1e16e31c9	mairie	Mairie de Chauvency-Saint-Hubert		2 rue du Four	55600	Chauvency-Saint-Hubert	49.53440	5.29558	03 29 80 03 60	mairiedechauvencysainthubert@nordnet.fr	21550110700019
+mairie:0cdca4db-65ba-4a3c-a44b-965e6470e229	mairie	Mairie des Hauts-Talican		9 place des Tilleuls	60390	Les Hauts-Talican	49.71700	5.03241	03 44 47 71 14	mairie@leshautstalican.fr	20008348300061
+mairie:0dc9f8b7-2e1d-4f82-9c2a-71083639188c	mairie	Mairie de Tiercelet		12 rue Émile-Zola	54190	Tiercelet	49.46237	5.88376	03 82 89 12 80	secretariat@tiercelet.fr	21540525900015
+mairie:0e92dffb-e2f6-420a-adb6-a5750d6587a5	mairie	Mairie de Gesnes-en-Argonne		8 route de Varennes	55110	Gesnes-en-Argonne	49.30495	5.06249	03 29 85 12 16	gesnes.en.argonne.mairie@wanadoo.fr	21550208900018
+mairie:0ec72be7-e9df-4233-8a6d-c2c0357c6fa9	mairie	Mairie de Jonville-en-Woëvre		16 rue de l'Église	55160	Jonville-en-Woëvre	49.06684	5.78552	03 29 87 53 68	mairiejonvilleenwoevre@gmail.com	21550256800011
+mairie:0f64b8e1-41f8-4fc2-b439-be1198bc971d	mairie	Mairie de Sachy		Rue de l'Église	08110	Sachy	49.66890	5.13247	03 24 22 26 79	sachymairie@gmail.com	21080339100015
+mairie:0fac6103-5fb1-4d15-b353-a52dbabb9340	mairie	Mairie de Beauclair		20 rue Principale	55700	Beauclair	49.45812	5.11413	03 29 88 56 52	mairiebeauclair@orange.fr	21550036400017
+mairie:10905be8-6dc2-48c1-bd63-1179cdad119f	mairie	Mairie de Baâlon		1 rue de la Mairie	55700	Baâlon	49.48786	5.24083	03 29 86 30 76	contact@commune-baalon.fr	21550025700013
+mairie:11031210-6e25-4d00-9f92-4caa11f4942d	mairie	Mairie de Margny		4 Grande-Rue	08370	Margny	49.61528	5.35265	03 24 22 66 73	mairie.margny@wanadoo.fr	21080247600015
+mairie:110518eb-0459-4f9e-88ad-2c1f6ddd5343	mairie	Mairie de Pintheville		10 route de Pareid	55160	Pintheville	49.10925	5.66489	03 29 88 37 19	mairie.pintheville@orange.fr	21550406900018
+mairie:114a7f78-c7ad-4d5e-bf27-f305e8c102aa	mairie	Mairie de Béthincourt		Place du 21-Juillet-1944	55270	Béthincourt	49.25193	5.23174	03 29 85 84 92	mairie.bethincourt@orange.fr	21550048900012
+mairie:1197c9e9-9033-4113-a2a2-d7a905dc3ca8	mairie	Mairie de Chambley-Bussières		12 rue de l'Église	54890	Chambley-Bussières	49.04894	5.89930	03 82 33 75 32	mchambleybussieres@hotmail.com	21540112600010
+mairie:12271c2f-1e15-43c8-82d9-1d2acada5e2e	mairie	Mairie de Lantéfontaine		2 rue de Metz	54150	Lantéfontaine	49.24897	5.90439	03 82 46 00 97	mairie.lantefontaine@ornethd.fr	21540302300017
+mairie:125a5723-799d-43a6-99cb-988ff7707061	mairie	Mairie de Doncourt-lès-Conflans		3 rue Jean-et-Léon-Michel	54800	Doncourt-lès-Conflans	49.14381	5.93333	03 82 33 07 42	mairie@doncourtlesconflans.fr	21540171200017
+mairie:1260b056-c6d2-4e15-8afe-0d4d6de3e0f9	mairie	Mairie de Osnes		24 Grand'Rue	08110	Osnes	49.65546	5.16386	03 24 27 30 64	commune.osnes@wanadoo.fr	21080303700014
+mairie:12d81077-a3e2-4b4e-9764-e1a65b77c0d5	mairie	Mairie de Bruville		1 bis rue de l'École	54800	Bruville	49.13105	5.91600	03 82 33 67 38	bruville@orange.fr	21540103500013
+mairie:12fa8d75-7462-437b-bcd3-97936ef59b7c	mairie	Mairie de Brainville		26 Grande-Rue	54800	Brainville	49.12853	5.80320	03 82 33 84 12	mairie.brainville@orange.fr	21540093800019
+mairie:13204ec5-c733-465a-9580-7a764f8100e5	mairie	Mairie de Sainte-Marie-aux-Chênes		2 place François-Mitterrand	57255	Sainte-Marie-aux-Chênes	49.19195	5.99979	03 87 61 91 01	mairie@saintemarieauxchenes.fr	21570620100013
+mairie:134d1984-a66e-45e0-b188-4dd28364116c	mairie	Mairie de Sivry-la-Perche		5 rue du Cul-de-Sac	55100	Sivry-la-Perche	49.14439	5.25102	03 29 86 93 48	sivrylaperchemairie@orange.fr	21550489500016
+mairie:1478b13f-2fe2-4704-b5db-c8fc4943aac2	mairie	Mairie de Pierrepont		12 rue de la Vallée	54620	Pierrepont	49.41562	5.71208	03 82 89 70 76	mairie@pierrepont.fr	21540428600019
+mairie:14d55dd8-f531-4c26-acd9-99c94289cb77	mairie	Mairie de Belleray		Rue Haute	55100	Belleray	49.13172	5.40026	03 29 84 53 93	mairiedebelleray@orange.fr	21550042200013
+mairie:14daf9fe-7599-4b9e-be6e-38a401c86be4	mairie	Mairie de Boureuilles		12 route de Varennes	55270	Boureuilles	49.20555	5.03836	03 29 80 77 50	communedeboureuilles123@orange.fr	21550065300013
+mairie:151919f1-a2af-42e7-9f2d-4d34586ed39c	mairie	Mairie de Norroy-le-Sec		36 rue Pasteur	54150	Norroy-le-Sec	49.27921	5.80925	03 82 21 90 46	secretariat@mairie-norroylesec.fr	21540402100010
+mairie:156f2ba9-2e8a-4add-aa38-10a4fd836f00	mairie	Mairie de Fléville-Lixières		11 B rue de Verdun	54150	Fléville-Lixières	49.24516	5.82264	03 82 46 18 67	fleville.lixieres@orange.fr	21540198500019
+mairie:1573ea2b-7ba1-42e4-9913-65c09ecb8135	mairie	Mairie de Hannonville-Suzémont		48 Grand'Rue	54800	Hannonville-Suzémont	49.09698	5.83277	03 82 33 90 04	commune-d-hannonville@orange.fr	21540249600016
+mairie:158124b0-da76-44e1-868d-0a09290b306f	mairie	Mairie de Saint-Pierrevillers		3 rue Principale	55230	Saint-Pierrevillers	49.37727	5.68404	03 29 85 96 43	commune-de-st-pierrevillers@orange.fr	21550464800019
+mairie:160f5429-0727-472c-8eb2-1bffcea7e84c	mairie	Mairie de Cuisy		4 Grande-Rue	55270	Cuisy	49.26743	5.17870	03 29 85 11 01	commune.cuisy@gmail.com	21550137000013
+mairie:174bc019-db81-4ebe-927b-d02caa5991d9	mairie	Mairie de Neuvilly-en-Argonne		18 rue André-Maginot	55120	Neuvilly-en-Argonne	49.16131	5.05880	03 29 88 45 18	mairie.neuvilly55120@gmail.com	21550383000014
+mairie:17bff2b1-1c60-4351-8326-585f364eb7b3	mairie	Mairie de Giraumont		6 place de la Mairie	54780	Giraumont	49.17029	5.91711	03 82 33 10 46	secretariat@mairie-giraumont.fr	21540227200011
+mairie:17cafd10-3cde-4b9e-962b-e7388940d0e7	mairie	Mairie de Vandelainville		13 Grande-Rue	54890	Vandelainville	49.01725	5.97685	03 83 81 83 44	mairievandelainville@gmail.com	21540544000011
+mairie:18b3daa5-28fe-4dee-bec7-b3936d20916c	mairie	Mairie de Beuveille		1 rue Victor-Hugo	54620	Beuveille	49.43126	5.68848	03 82 89 72 57	mairie@beuveille.fr	21540067200063
+mairie:1b3df079-2b8f-4651-804b-1b926e40f6df	mairie	Mairie de Blagny		3 rue de l'Église	08110	Blagny	49.61973	5.19178	03 24 22 01 21	mairie.blagny@gmail.com	21080061100019
+mairie:1b79f428-2b82-401d-9e69-be74770f0316	mairie	Mairie de Saint-Remy-la-Calonne		31 rue Alain-Fournier	55160	Saint-Remy-la-Calonne	49.04634	5.60169	03 29 88 81 41	mairie.saintremy55@laposte.net	21550465500014
+mairie:1dbf358e-8044-4620-8c75-8937ae4b5fbd	mairie	Mairie de Longwy		4 avenue de la Grande-Duchesse-Charlotte	54400	Longwy	49.51426	5.76842	03 82 44 54 00	accueil@mairie-longwy.fr	21540323900019
+mairie:1dd7e5b7-972f-450b-b279-5395e9beae4a	mairie	Mairie de Beaufort-en-Argonne		6 rue du Château	55700	Beaufort-en-Argonne	49.47262	5.11360	06 16 47 71 30	mairiebeaufort55@gmail.com	21550037200010
+mairie:1deacccc-1178-4fe5-8c50-a2e0d570b48b	mairie	Mairie de Williers		Rue Principale	08110	Williers	49.66709	5.31006	03 24 27 91 19	mairie-williers@wanadoo.fr	21080458900013
+mairie:1e669812-f992-4927-bd93-bc7598441235	mairie	Mairie de Montigny-sur-Chiers		3 rue Albert-Iehlen	54870	Montigny-sur-Chiers	49.47850	5.66901	03 82 44 92 06	mairie.montigny-chiers@wanadoo.fr	21540378300016
+mairie:1e77e4b7-c1ff-46b7-939b-a45883d9bee6	mairie	Mairie de Pouru-aux-Bois		1 place de la Mairie	08140	Pouru-aux-Bois	49.70633	5.09186	03 24 26 41 53	pouruauxboismairie@free.fr	21080308600011
+mairie:1ee97efd-1a72-4dcd-93b5-194c939ebdbd	mairie	Mairie de Damvillers		3 place Liégeois	55150	Damvillers	49.34310	5.39990	03 29 85 60 28	mairie-damvillers@wanadoo.fr	21550145300017
+mairie:1eee817c-7555-44e7-a273-f3e59b272703	mairie	Mairie de Boismont		1 bis rue de la Mairie	54620	Boismont	49.40556	5.73798	03 82 89 80 06	boismont@orange.fr	21540081300014
+mairie:1f232e83-bc96-4fbf-af0b-b63629ab4be9	mairie	Mairie de Nepvant		22 Grande-Rue	55700	Nepvant	49.53816	5.22376	03 29 80 64 77	commune.nepvant@orange.fr	21550377200018
+mairie:1f9366e0-b936-454f-b3b4-034a0b221c56	mairie	Mairie de Villette		7 rue de l'École	54260	Villette	49.47353	5.54776	03 82 26 66 14	mairievillette54@orange.fr	21540582000014
+mairie:1fe597ba-2146-470c-95f5-9f10bd90d927	mairie	Mairie de Nantillois		6 rue du Ruisseau	55270	Nantillois	49.29908	5.13968	03 29 85 12 55	commune-de-nantillois@orange.fr	21550375600011
+mairie:207681ec-00ce-4048-afc4-cf1159e0ccce	mairie	Mairie de Arrancy-sur-Crusnes		1 rue de la Mairie	55230	Arrancy-sur-Crusnes	49.41276	5.65566	03 29 85 90 15	mairie@arrancy-sur-crusnes.fr	21550013300016
+mairie:20b37020-2b23-4b46-8af7-b0c2e4122340	mairie	Mairie de Villers-sur-Meuse		25 rue Principale	55220	Villers-sur-Meuse	49.01870	5.41730	03 29 85 23 55	mairie.villers55@wanadoo.fr	21550566000013
+mairie:21bfb15b-48fd-45ba-99fb-198789a4f131	mairie	Mairie de Èvres		Place de la Halle	55250	Èvres	49.03525	5.13809	03 29 92 05 97	evres@orange.fr	21550185900015
+mairie:21d11c02-1f59-495b-b848-dc4aeb22229a	mairie	Mairie de Belval-Bois-des-Dames		Rue Principale	08240	Belval-Bois-des-Dames	49.46943	5.03593	03 24 30 01 03	mairie.belval@mcom.fr	21080053800014
+mairie:21ddc5b6-0913-47a9-a591-44751882c7f5	mairie	Mairie de Romagne-sous-Montfaucon		6 rue de l'Argonne	55110	Romagne-sous-Montfaucon	49.32960	5.08277	03 29 85 14 15	commune-romagne-montfaucon@wanadoo.fr	21550438200015
+mairie:21efb523-2d0b-42d8-8cba-93f2913c280d	mairie	Mairie de Saint-Maurice-sous-les-Côtes		35 rue de l'Église	55210	Saint-Maurice-sous-les-Côtes	49.01512	5.67776	03 29 89 56 95	mairie@saint-maurice-souslescotes.fr	21550462200014
+mairie:225d6ce6-831c-4652-bbd7-eb3d748ecf51	mairie	Mairie de Moirey-Flabas-Crépion		6 rue de la Mairie	55150	Moirey-Flabas-Crépion	49.30648	5.40377	03 29 85 66 59	mairie55@hotmail.fr	21550341800018
+mairie:22bf27b0-f066-47ad-8ea5-15e584c3f96d	mairie	Mairie de Homécourt		9 rue Georges-Clemenceau	54310	Homécourt	49.22526	5.99219	03 82 47 15 30	contact@mairie-homecourt.fr	21540263700015
+mairie:22f93e63-1bc9-4138-a7e2-1edff6323ec6	mairie	Mairie de Montigny-devant-Sassey		5 Grande rue	55110	Montigny-devant-Sassey	49.43150	5.15273	03 29 80 93 64	montignydevantsassey.mairie@wanadoo.fr	21550349100015
+mairie:23222169-3c9e-4db9-bc85-daa3921d59f1	mairie	Mairie de Moulainville		7 rue Basse	55400	Moulainville	49.16240	5.49588	03 29 88 36 02	mairie.moulainville@orange.fr	21550361600017
+mairie:2347d55d-bb9f-46e2-8817-e7f203c9f0b2	mairie	Mairie de Anoux		31 rue Pasteur	54150	Anoux	49.27456	5.86780	03 82 21 33 06	mairie.anoux@wanadoo.fr	21540018500017
+mairie:234a4b6b-5fbd-4c49-b15c-5d8b9a349c54	mairie	Mairie des Monthairons		2 place de la Mairie	55320	Les Monthairons	49.04897	5.41275	03 29 85 72 77	mairie.lesmonthairons@wanadoo.fr	21550347500018
+mairie:23fa3147-deff-44b1-99d0-8a12dffc26dc	mairie	Mairie de Osches		6 Grande rue	55220	Osches	49.08380	5.25181	03 29 83 71 93	communedeosches@yahoo.fr	21550395400012
+mairie:23fad951-7648-4a54-99fe-93d5502199a7	mairie	Mairie de Mexy		28 rue Jules-Ferry	54135	Mexy	49.50123	5.77875	03 82 24 28 22	accueil@commune-mexy.fr	21540367600012
+mairie:242a40b8-9ab9-420f-bf3b-d2d1043a3313	mairie	Mairie de Verneuil-Grand		19 route d'Écouviez	55600	Verneuil-Grand	49.52678	5.41748	03 29 74 69 19	mairieverneuil-grand@orange.fr	21550546200014
+mairie:24cf8950-38de-413d-9bbb-463c9e841132	mairie	Mairie de Écouviez		4 rue de l'Église	55600	Écouviez	49.52780	5.45549	03 29 80 14 05	mairie-ecouviez@orange.fr	21550169300018
+mairie:25682895-ba02-4840-87a3-c0da3e534e25	mairie	Mairie de Mont-Saint-Martin		1 boulevard du 8-Mai-1945	54350	Mont-Saint-Martin	49.54380	5.78629	03 82 25 23 70	mairie@mairie-montsaintmartin.fr	21540382500015
+mairie:266177ba-d636-4b6a-a6f4-ab9b4c9d32b8	mairie	Mairie de Fromeréville-les-Vallons		2 place de la Mairie	55100	Fromeréville-les-Vallons	49.15433	5.29467	03 29 86 90 92	mairie-fromereville.les.vallons@wanadoo.fr	21550200600012
+mairie:268799fd-d73d-42ff-a1bf-e5c8955ad246	mairie	Mairie de Dommartin-la-Chaussée		3 rue de l'Église	54470	Dommartin-la-Chaussée	49.01123	5.86180	03 83 83 52 91	mairie.dommartin-la-chaussee@wanadoo.fr	21540166200014
+mairie:26eb58b1-a542-47c6-8929-0d85d2722774	mairie	Mairie de Petit-Failly		15 rue de la Mairie	54260	Petit-Failly	49.44488	5.49955	03 82 89 99 52	mairie54420pf@laposte.net	21540420300048
+mairie:270f6a89-d20e-463c-a0e6-5455ff96e080	mairie	Mairie de Récourt-le-Creux		6 Grande-Rue	55220	Récourt-le-Creux	49.00539	5.39124	03 29 85 24 37	communerecourtlecreux@orange.fr	21550420000019
+mairie:2778485b-9887-4feb-b14a-546b73679450	mairie	Mairie de Valleroy		7 place de la Mairie	54910	Valleroy	49.20959	5.93487	03 82 46 26 78	contactsmairie@valleroy54.fr	21540542400015
+mairie:27c8906e-3bb2-4cc7-98c1-04f465733e8e	mairie	Mairie de Tucquegnieux		Rue Clemenceau	54640	Tucquegnieux	49.31191	5.90168	03 82 21 32 65	contact@mairie-tucquegnieux.fr	21540536600018
+mairie:28952240-792c-4b24-aff9-884bb30fde04	mairie	Mairie de Billy-sous-Mangiennes		3 place de la Mairie	55230	Billy-sous-Mangiennes	49.33295	5.57566	03 29 88 00 48	mairie.billy55@orange.fr	21550053900014
+mairie:28a2a76a-b66f-4f0b-8f83-fb6c60acf063	mairie	Mairie de Abergement-le-Grand		1 route de Salins	39600	Abergement-le-Grand	49.91546	5.68375	03 84 73 90 25	mairie.abergementlegrand@wanadoo.fr	21390002000016
+mairie:292a3ffd-df82-40da-9b24-81252b4fa60e	mairie	Mairie de Marville		10 place Saint-Benoît	55600	Marville	49.45404	5.45866	03 29 88 15 15	mairie.marville@orange.fr	21550324400018
+mairie:29c9a081-cddc-4963-9656-0308554d5aaa	mairie	Mairie de Errouville		13 rue du Château	54680	Errouville	49.41590	5.90283	03 82 89 21 00	mairie.errouville@orange.fr	21540181100017
+mairie:2aee12a4-e64b-4ea7-ac35-5d500cc2989e	mairie	Mairie de Brieulles-sur-Meuse		3 place du 9e-Arrondissement	55110	Brieulles-sur-Meuse	49.33480	5.18071	03 29 80 93 17	mairie.brieulles.55@mcom.fr	21550078600011
+mairie:2b6b06f0-f322-405a-b2be-350b70862a37	mairie	Mairie de Verneuil-Petit		22 Grande-Rue	55600	Verneuil-Petit	49.54372	5.41397	03 29 80 07 32	verneuil-petit.mairie@wanadoo.fr	21550547000017
+mairie:2b8a1ed5-2bac-4cde-a94b-8ef4138447e7	mairie	Mairie de Chaumont-devant-Damvillers		2 Grande-Rue	55150	Chaumont-devant-Damvillers	49.30791	5.42805	07 65 71 14 35	mairie.chaumontdtdamvillers55@gmail.com	21550107300013
+mairie:2cac8d2c-1bf3-4193-b8ee-ff065006eed1	mairie	Mairie des Deux-Villes		Rue Haute	08110	Les Deux-Villes	49.65041	5.23173	03 24 22 10 60	mairielesdeuxvilles@wanadoo.fr	21080124700011
+mairie:2d556926-a104-4fda-b525-a746ea47a813	mairie	Mairie de Aumetz		6 place de l'Hôtel-de-Ville	57710	Aumetz	49.41790	5.94201	03 82 91 90 63	mairie@aumetz.fr	21570041000016
+mairie:2d5f8ddf-8002-4d06-8868-7b7c221d7372	mairie	Mairie de Latour-en-Woëvre		1 rue de l'École	55160	Latour-en-Woëvre	49.08778	5.81267	03 29 74 98 63	mairie.latour@orange.fr	21550281600014
+mairie:2d69d1df-8dd4-467f-9c88-1ad00d31eefd	mairie	Mairie de Tellancourt		Place Marcel-Bigeard	54260	Tellancourt	49.50780	5.63412	03 82 26 77 11	mairiedetellancourt@orange.fr	21540514300011
+mairie:2dd042f1-9ac7-4f09-a2a6-99410a601b97	mairie	Mairie de Baslieux		5 rue des Écoles	54620	Baslieux	49.43220	5.76018	03 82 89 80 32	commune@baslieux.fr	21540049000011
+mairie:2f44d437-bdc3-4ed0-ab3d-abbbf885d4e3	mairie	Mairie de Landres-et-Saint-Georges		9 rue Docteur-Bernard	08240	Landres-et-Saint-Georges	49.35237	5.00951	03 24 71 04 11	communedelandresstgeorges@orange.fr	21080223700011
+mairie:2fad13d3-1598-4f03-bb39-a0f72069003a	mairie	Mairie de Viviers-sur-Chiers		10 rue du Gai-Coteau	54260	Viviers-sur-Chiers	49.47288	5.63303	03 82 26 52 59	viviers.chiers@wanadoo.fr	21540590300083
+mairie:2fce177a-ba14-45a9-a609-e269c0144cb7	mairie	Mairie de Gremilly		4 Grande-Rue	55150	Gremilly	49.27695	5.47721	06 76 32 88 43	mairie.gremilly55@orange.fr	21550218800018
+mairie:3102903f-ef72-469e-9360-a876c686414b	mairie	Mairie de Béchamps		1 Grande-Rue	54800	Béchamps	49.21064	5.73840	03 82 33 86 13	bechampsma@west-telecom.com	21540058100017
+mairie:311212d7-2e1e-4e0a-b6fb-9a28cfce59c8	mairie	Mairie de Val de Briey		1 place de l'Hôtel-de-Ville	54150	Val de Briey	49.24830	5.93709	03 82 47 16 00	mairie.briey@valdebriey.fr	20006334500017
+mairie:31238b98-acc7-45f5-9b0b-026e362a8317	mairie	Mairie de Châtillon-sous-les-Côtes		1 rue Haute	55400	Châtillon-sous-les-Côtes	49.14390	5.52285	03 29 88 31 13	mairie@commune-chatillon-sous-les-cotes.fr	21550105700016
+mairie:31b2cade-4323-4e4b-b1c1-867a0e9cdad9	mairie	Mairie des Baroches		5 rue de l'Église	54150	Les Baroches	49.23129	5.89130	03 82 46 62 32	contact@lesbaroches.fr	21540048200018
+mairie:338c57a9-f195-4ac2-8e19-1eff13f1c002	mairie	Mairie de Gouraincourt		4 rue Maxime	55230	Gouraincourt	49.29343	5.66425	03 29 85 97 74	commune-de-gouraincourt@orange.fr	21550216200013
+mairie:33f650de-bcd8-4bb4-b897-247db31820b0	mairie	Mairie de Aubréville		8 place Jean-Blaise	55120	Aubréville	49.14361	5.08155	03 29 86 36 02	commune-d-aubreville@orange.fr	21550014100019
+mairie:34bf0638-57ab-4f72-b617-94e9d2a8c0d9	mairie	Mairie de Riaville		9 bis rue du Tonnerre	55160	Riaville	49.10199	5.66892	03 29 87 53 92	commune.riaville@orange.fr	21550429100018
+mairie:35a8fd63-b2a2-4bf5-9141-203150320ba4	mairie	Mairie de Han-devant-Pierrepont		6 rue d'Alsace	54620	Han-devant-Pierrepont	49.39612	5.70653	03 82 89 78 42	han.dvt.pierrepont@wanadoo.fr	21540804800019
+mairie:36f74165-5560-467a-93e7-1488368b32de	mairie	Mairie des Éparges		2 place Maurice-Genevoix	55160	Les Éparges	49.06382	5.59415	03 29 83 65 69	mairie.leseparges@orange.fr	21550172700014
+mairie:373c22ef-9921-44bc-9223-47635f9383b5	mairie	Mairie de Cheppy		2 rue de Varennes	55270	Cheppy	49.23129	5.05690	03 29 80 75 44	mairie.de.cheppy349@orange.fr	21550113100019
+mairie:376bccc2-eda3-4de8-b681-79dc7b816525	mairie	Mairie de Jouy-en-Argonne		7 Grande rue	55120	Jouy-en-Argonne	49.13500	5.22194	03 29 86 82 83	mairie.jouyenargonne@orange.fr	21550257600014
+mairie:377b132e-c505-43b1-affe-71f36d8a2d71	mairie	Mairie de Charny-sur-Meuse		4 place de la Mairie	55100	Charny-sur-Meuse	49.20668	5.36352	03 29 86 67 06	mairie.charny.sur.meuse@orange.fr	21550102400016
+mairie:379d279b-fe52-47ba-89ec-f8ea87856c7b	mairie	Mairie de Étain		1 place Jean-Baptiste-Rouillon	55400	Étain	49.21320	5.63599	03 29 87 10 35	mairie@ville-etain.fr	21550181800011
+mairie:37f703b9-fa0c-4fe0-9a38-b65a7c3d14e2	mairie	Mairie de Rarécourt		9 rue de la Salle	55120	Rarécourt	49.07708	5.12315	03 29 87 43 30	communederarecourt@orange.fr	21550416800018
+mairie:3a8164e6-df7e-4343-b62e-3b8080c51302	mairie	Mairie de Jametz		33 Grande-Rue	55600	Jametz	49.43090	5.38063	03 29 88 16 89	jametz@orange.fr	21550255000019
+mairie:3ade2d5c-2758-49fc-96d2-5deda0cbee38	mairie	Mairie de Cléry-le-Petit		1 rue Montante	55110	Cléry-le-Petit	49.36800	5.18040	03 29 80 95 39	clerylepetit@wanadoo.fr	21550119800018
+mairie:3ba98b14-45f4-480a-a38a-52b2429fa98c	mairie	Mairie de Rupt-sur-Othain		10 Grande-Rue	55150	Rupt-sur-Othain	49.41843	5.48787	03 29 88 15 67	mairie.rupt.sur.othain@wanadoo.fr	21550450700017
+mairie:3bf00139-445a-42e0-843e-42f249f43c0c	mairie	Mairie de Ancemont		8 rue de l'Église	55320	Ancemont	49.06980	5.40683	03 29 87 65 92	commune.ancemont@wanadoo.fr	21550009100016
+mairie:3c0c4288-c217-4cae-b038-108575ff5b2c	mairie	Mairie de Thillot-sous-les-Côtes		6 place de la Mairie	55210	Thillot	49.02704	5.66869	03 29 89 32 77	mairiedethillot@gmail.com	21550507400017
+mairie:3c2dba6d-9f86-4b1d-a911-d76f1ec57dd2	mairie	Mairie de Merles-sur-Loison		4 rue de la Vaux	55150	Merles-sur-Loison	49.37915	5.48018	03 29 88 07 24	mairiemerles@orange.fr	21550336800015
+mairie:3c33625f-b551-4075-bc47-dca78b224b84	mairie	Mairie de Lavoye		3 rue du Pont	55120	Lavoye	49.04590	5.13638	03 29 70 79 31	mairie.lavoye@wanadoo.fr	21550285700018
+mairie:3e775cb0-4dd3-4871-9d21-225580bc5b2b	mairie	Mairie de Doulcon		28 bis avenue des Tilleuls	55110	Doulcon	49.38136	5.16942	03 29 80 91 93	mairie.doulcon@orange.fr	21550165100016
+mairie:3f817e1e-27e5-41d8-bfee-f7ecde2e5176	mairie	Mairie de Lexy		2 B rue de Longwy	54720	Lexy	49.50060	5.73219	03 82 23 31 09	commune.de.lexy@mairielexy.fr	21540314800012
+mairie:3fa39b3c-1bfb-4a8f-84f7-201979e2fcef	mairie	Mairie de Saint-Jean-lès-Longuyon		9 rue du Château	54260	Saint Jean-Lès-Longuyon	49.45325	5.46312	03 83 26 62 58	communestjeanleslonguyon@wanadoo.fr	21540476500012
+mairie:4002ef49-9541-4686-b27b-f733d550cb4c	mairie	Mairie de Belleville-sur-Meuse		21 rue du Général-de-Gaulle	55430	Belleville-sur-Meuse	49.17436	5.38073	03 29 84 31 81	contact@belleville-sur-meuse.com	21550043000016
+mairie:40797a7a-b5ef-458b-8da9-eaff8ee255d0	mairie	Mairie de Autréville-Saint-Lambert		1 rue du Lavoir	55700	Autréville-Saint-Lambert	49.56100	5.12790	03 29 80 33 91	autreville55@orange.fr	21550018200013
+mairie:407f1936-e850-4128-b9fb-4fbb24926b1d	mairie	Mairie de Puxe		1 rue de l'École	54800	Puxe	49.15666	5.79371	03 82 33 86 48	communepuxe@orange.fr	21540440100014
+mairie:412c2356-4108-4dde-92dc-498d05109f3f	mairie	Mairie de Ville-au-Montois		Place de l'Échanson	54620	Ville-au-Montois	49.41210	5.78140	03 82 89 82 82	mairievilleaumontois@orange.fr	21540568900013
+mairie:41539cba-0e18-4b5e-9d1b-d1fd1771c310	mairie	Mairie de Gincrey		1 place André-Maginot	55400	Gincrey	49.24524	5.57348	03 29 87 17 90	mairie.gincrey@orange.fr	21550211300016
+mairie:415c55c1-c198-4de4-b16a-558601b5a2ff	mairie	Mairie de Dampvitoux		19 rue de la Mairie	54470	Dampvitoux	49.01293	5.84375	03 82 22 05 72	commune.dampvitoux@orange.fr	21540153000013
+mairie:417bb923-a8bd-4a15-b231-6faced41992b	mairie	Mairie de Vaux-lès-Mouzon		Place du Témois	08210	Vaux-lès-Mouzon	49.60729	5.13085	03 24 26 11 74	commune-vaux-les-mouzon@wanadoo.fr	21080425800015
+mairie:42e8a673-e92e-4575-b034-00d744452e37	mairie	Mairie de Lion-devant-Dun		1 Grande-Rue	55110	Lion-devant-Dun	49.41140	5.22929	03 29 80 86 80	lion-devant-dun.mairie@orange.fr	21550293100011
+mairie:44a953bc-1849-491b-b383-dbf42b469ab1	mairie	Mairie de Maucourt-sur-Orne		1 Grande-Rue	55400	Maucourt-sur-Orne	49.24844	5.51111	03 29 88 35 91	mairie.maucourt@yahoo.fr	21550325100013
+mairie:465d1eca-70ae-467c-bbce-34d9c4126454	mairie	Mairie de Ville-en-Woëvre		1 rue de Lapée	55160	Ville-en-Woëvre	49.13043	5.62682	03 29 88 83 32	mairie.villeenwoevre@wanadoo.fr	21550557900015
+mairie:469433d2-bfa1-43d9-974d-144eb1b5ac88	mairie	Mairie de Bantheville		27 rue Saint-Rémy	55110	Bantheville	49.35367	5.08929	03 29 80 96 78	communebantheville@orange.fr	21550028100013
+mairie:46ebb16f-6822-4ed9-9799-e5e8ae58f0d7	mairie	Mairie de Trésauvaux		Route de Fresnes	55160	Trésauvaux	49.07567	5.60603	03 29 87 36 35	mairie.tresauvaux@orange.fr	21550515700010
+mairie:471c1e3b-7420-4b3f-86ab-97c621bf9e31	mairie	Mairie de Éclaires		31 Grande-Rue	51800	Éclaires	49.00165	5.00503	03 26 60 28 91	maireclaires@wanadoo.fr	21510205400016
+mairie:47ec7185-9201-4d50-bc41-bb9e8b2d62df	mairie	Mairie de Fossé		Place de la Mairie	08240	Fossé	49.44549	5.00430	03 24 71 09 38	commune.fosse08@orange.fr	21080161900011
+mairie:4844267e-ca64-4094-a604-e7020b61adb6	mairie	Mairie de Épinonville		5 rue du Centre	55270	Épinonville	49.27690	5.08036	03 29 85 12 10	commune-d-epinonville@orange.fr	21550174300011
+mairie:484acea9-7335-4bb8-85ea-1c1f823ae8e9	mairie	Mairie de Abbéville-lès-Conflans		Place Roy-Tandy	54800	Abbéville-lès-Conflans	49.19760	5.84502	03 82 33 09 06	abbeville.mairie@wanadoo.fr	21540002900017
+mairie:48dd61b6-96cb-4af5-abb1-19fe234e4ac6	mairie	Mairie de Eix		5 rue Basse	55400	Eix	49.17909	5.49846	03 29 88 34 40	mairiedeeix@wanadoo.fr	21550171900011
+mairie:49614fc2-629f-4bcd-bfc1-f48de0fc498b	mairie	Mairie de Cunel		12 rue de la Fontaine	55110	Cunel	49.33568	5.11476	09 86 16 68 47	mairie.cunel@ozone.net	21550140400010
+mairie:497c59a1-847d-4b08-8a5e-ed2be655bff6	mairie	Mairie de Montzéville		14 Grande-Rue	55100	Montzéville	49.18976	5.22232	03 29 85 01 71	mairiedemontzeville@orange.fr	21550355800011
+mairie:49fe9a78-1aea-47f8-8dfc-ba7719ae3554	mairie	Mairie de Lamouilly		8 bis rue des Ponts	55700	Lamouilly	49.54697	5.23495	03 29 80 36 25	lamouilly55@wanadoo.fr	21550275800018
+mairie:4a0df519-f18b-4825-9f82-b49b0c3f0b91	mairie	Mairie de Belrupt-en-Verdunois		2 Grande-Rue	55100	Belrupt-en-Verdunois	49.14177	5.44171	03 29 86 50 27	mairie.belrupt55@wanadoo.fr	21550045500013
+mairie:4a18e550-9867-4456-809d-3bc152fad423	mairie	Mairie de Tétaigne		Grande-Rue	08110	Tétaigne	49.65099	5.13050	03 24 27 42 24	mairie.tetaigne@wanadoo.fr	21080402700014
+mairie:4a352df5-d2b1-4ec8-b796-5929d7f023f3	mairie	Mairie de Véry		2 rue de Tabur	55270	Véry	49.24921	5.06779	09 61 24 63 34	communedevery@orange.fr	21550549600012
+mairie:4a56fea6-f3c3-4c98-9acf-15e68004a886	mairie	Mairie de Pouru-Saint-Remy		45 Petite rue	08140	Pouru-Saint-Remy	49.67857	5.08207	03 24 26 30 89	mairie@pourustremy.fr	21080309400015
+mairie:4b4ae55f-6409-49ed-8658-a56db886233b	mairie	Mairie de Septsarges		2 rue Haute	55270	Septsarges	49.28054	5.16743	03 29 85 14 92	mairie.septsarges@gmail.com	21550484600019
+mairie:4b526bc4-bd38-4793-aa57-d66519b37e06	mairie	Mairie de Dieue-sur-Meuse		Rue du Capitaine-Marlin	55320	Dieue-sur-Meuse	49.07025	5.42190	03 29 87 61 68	mairie@dieue-sur-meuse.fr	21550154500010
+mairie:4bab3c05-cfb4-4e17-a6da-076f460e153e	mairie	Mairie de Haudiomont		23 rue Principale	55160	Haudiomont	49.11554	5.55923	03 29 87 30 70	mairie.haudiomont@orange.fr	21550237800015
+mairie:4bf468c4-bfb9-43ab-81d1-02a0b7238846	mairie	Mairie de Xivry-Circourt		4 rue de l'Église	54490	Xivry-Circourt	49.35483	5.76150	03 82 21 96 39	mairie-xivry-circourt@orange.fr	21540598600013
+mairie:4ca715b2-e41d-46ec-a3ab-c8cea807a858	mairie	Mairie de Villerupt		5 avenue Albert-Lebrun	54190	Villerupt	49.47099	5.93022	03 82 89 33 11	accueil@mairie-villerupt.fr	21540580400018
+mairie:4d5bc576-ecaf-4641-8ad5-ba80156f735f	mairie	Mairie de Bazeilles-sur-Othain		3 rue Sous-l'Église	55600	Bazeilles-sur-Othain	49.49694	5.42974	03 29 80 20 66	mairie-bazeilles@orange.fr	21550034900018
+mairie:4dc40da4-5ace-4f19-a938-9292988290c0	mairie	Mairie de Gussainville		place de la Liberté	55400	Gussainville	49.21298	5.63652	06 73 70 39 16	mairie.gussainville55@gmail.com	21550222000019
+mairie:4e22517f-931e-4fb5-bdee-72019ff48c5f	mairie	Mairie de Vilosnes-Haraumont		1 place de la Mairie	55110	Vilosnes-Haraumont	49.32880	5.23121	03 29 85 83 90	communevilosnesharaumont@orange.fr	21550571000016
+mairie:4e5d284f-7521-4c82-8a45-b1ea95c6aae4	mairie	Mairie de Bouligny		Place Daniel-Mayer	55240	Bouligny	49.29360	5.74041	03 29 87 93 08	bouligny.mairie@wanadoo.fr	21550063800014
+mairie:4e7ba426-f42a-4b96-9336-84666036c904	mairie	Mairie de Joppécourt		28 Grand'rue	54620	Joppécourt	49.38858	5.79659	03 82 89 66 03	communejoppecourt@orange.fr	21540282700012
+mairie:4e8f4bfe-6e8f-418a-ab0d-2c0fef76f576	mairie	Mairie de Sorbey		1 place de la Mairie	55230	Sorbey	49.39546	5.57760	03 29 88 07 43	ns.mairiesorbey@yahoo.fr	21550495200015
+mairie:4f09fc35-0e2a-4db8-b968-2dae916f11f1	mairie	Mairie de Saint-Laurent-sur-Othain		3 rue de la Poste	55150	Saint-Laurent-sur-Othain	49.39529	5.53032	03 29 88 01 51	commune.stlaurentsuroth@wanadoo.fr	21550461400011
+mairie:4f75baee-2cbd-48a1-9a7a-463f09f067f9	mairie	Mairie de Herserange		Place Victore Zaffagni	54440	Herserange	49.51870	5.78454	03 82 26 06 26	mairieherserange@wanadoo.fr	21540261100010
+mairie:4f8b19c7-9f22-4182-af69-789c08f59cb4	mairie	Mairie de Mouzay		1 place Charles-de-Gaulle	55700	Mouzay	49.46258	5.21689	03 29 80 33 76	mairie.mouzay997@orange.fr	21550364000017
+mairie:50cff436-ce80-4a5b-a926-14c4ec303c68	mairie	Mairie de Vauquois		1 rue d'Orléans	55270	Vauquois	49.20396	5.07360	03 29 80 72 14	commune.vauquois@orange.fr	21550536300014
+mairie:50d14a89-7ab3-4050-a93e-0c393b43a7e1	mairie	Mairie de Villers-devant-Dun		4 rue Haute	55110	Villers-devant-Dun	49.39476	5.11066	03 29 80 84 94	commune-villers-dvt-dun@orange.fr	21550561100016
+mairie:51d93857-52ee-47b3-ab58-5a37d97e22d5	mairie	Mairie de Baulny		Rue de l'Église	55270	Baulny	49.26225	5.01272	03 29 80 70 59		21550033100016
+mairie:51e127bd-5f10-434a-9273-e34b6c4ae3c5	mairie	Mairie de Villers-devant-Mouzon		4 Grand'Rue	08210	Villers-devant-Mouzon	49.62497	5.03116	03 24 26 16 94	villersdevantmouzon@wanadoo.fr	21080435700015
+mairie:540904fa-477a-454e-866c-431542fd76a1	mairie	Mairie de Bièvres		1 rue de la Mairie	08370	Bièvres	49.55611	5.26484	06 22 38 14 33	mairiedebievres@wanadoo.fr	21080059500014
+mairie:548db299-70f2-4d9e-9294-f49687e64470	mairie	Mairie de Ville-Houdlémont		7 bis rue des Écoles	54730	Ville-Houdlémont	49.54489	5.64996	03 82 26 80 54	houdlemont@wanadoo.fr	21540572100014
+mairie:55560149-5203-4c2a-bb8e-242c86c5bd3d	mairie	Mairie de La Chapelle		49 Grande-Rue	08200	La Chapelle	49.74120	5.01437	03 24 29 32 73	lachapelle2@wanadoo.fr	21080092600011
+mairie:55dd83db-dc89-481e-bfaf-f26e651c2800	mairie	Mairie de Fillières		2 place de l'Église	54560	Fillières	49.40320	5.84383	03 82 25 01 08	commune.fillieres@wanadoo.fr	21540194400057
+mairie:5640afce-c237-4eba-9382-b8d39e076b84	mairie	Mairie de Beaumont-en-Argonne		Place de la Mairie	08210	Beaumont-en-Argonne	49.53810	5.05644	03 24 26 17 34	mairie.beaumont.en.argonne@wanadoo.fr	21080049600015
+mairie:570f954c-1641-4ee3-bba2-b79657c24708	mairie	Mairie de Russange		26 rue Jean-Moulin	57390	Russange	49.48180	5.95341	03 82 52 10 36	mairie-russange@wanadoo.fr	21570603700011
+mairie:57ee1310-5584-4e73-a613-a367be952186	mairie	Mairie de Saint-Jean-lès-Buzy		16 rue de la Mairie	55400	Saint-Jean-lès-Buzy	49.16559	5.72739	03 29 87 13 29	mairie.stjeanlesbuzy@wanadoo.fr	21550458000014
+mairie:596d30f1-6aa4-444b-9175-8eaa4b259bbd	mairie	Mairie de Moulins-Saint-Hubert		21 Grande-Rue	55700	Moulins-Saint-Hubert	49.57944	5.12411	03 29 80 45 89	mairie@moulinssainthubert.fr	21550362400011
+mairie:5996769a-77f4-48f9-a193-eb5b60e9a4ca	mairie	Mairie de Thonne-les-Près		1 rue des Roses	55600	Thonne-les-Près	49.52650	5.34919	03 29 80 05 13	mairie@thonnelespres.fr	21550510800013
+mairie:5ac2799d-b4bc-4ade-a380-7d36138ebc1f	mairie	Mairie de Batilly		12 ter avenue des Tilleuls	54980	Batilly	49.17050	5.97099	03 82 22 64 13	secretariat@mairiebatilly.fr	21540051600013
+mairie:5b23b17d-867e-4f68-b98d-5b2e2683b862	mairie	Mairie de Dommartin-la-Montagne		6 rue Basse	55160	Dommartin-la-Montagne	49.03131	5.60872	03 29 86 43 58	mairie.dommartin@ozone.net	21550157800011
+mairie:5b3703b6-3333-441f-bd43-1ca8a2e893a3	mairie	Mairie de Mairy-Mainville		4 b Grand'rue	54150	Mairy-Mainville	49.30350	5.85992	03 82 21 32 25	mairy-mainville@ornethd.fr	21540334600012
+mairie:5b83fa3b-7e7e-4677-9f57-a9aa1e6dda53	mairie	Mairie de Vadelaincourt		1 route de Souhesmes	55220	Vadelaincourt	49.07169	5.26377	03 29 80 55 59	communevadelaincourt@orange.fr	21550525600010
+mairie:5ba06d82-0452-4917-8506-a44f52535dc9	mairie	Mairie de Sponville		21 rue Notre-Dame	54800	Sponville	49.07307	5.83053	03 82 20 50 97	mairie-de-sponville@hotmail.com	21540511900011
+mairie:5d27a4e6-7b7d-4ff3-b9ed-f98026090b96	mairie	Mairie de Jarny		Place Paul-Mennegand	54801	Jarny	49.15716	5.88319	03 82 33 14 54	accueil@jarny.fr	21540273600015
+mairie:5ddc14e5-2a2e-44db-bebc-02ce0b7ba6e4	mairie	Mairie de Marre		6 place du Pignon	55100	Marre	49.21096	5.30237	03 29 85 01 38	mairie.marre@gmail.com	21550321000019
+mairie:5de9091d-ab36-40ac-a6c7-b74395e60ee1	mairie	Mairie de Peuvillers		7 rue basse	55150	Peuvillers	49.37039	5.39423	03 29 85 61 07	mairie.peuvillers@orange.fr	21550403600017
+mairie:5e42406f-c535-4b9a-8775-6e321ca9d961	mairie	Mairie de Récicourt		17 Grande-Rue	55120	Récicourt	49.14079	5.15757	03 29 87 42 03	mairie.recicourt@gmail.com	21550419200018
+mairie:5fabe0e4-6377-4af0-980d-a761f17d2070	mairie	Mairie de Cosnes-et-Romain		2 rue de Bourgogne	54400	Cosnes-et-Romain	49.52021	5.71251	03 82 24 34 95	mairie@mairie-cosnes.fr	21540138100011
+mairie:5ff1343c-67dc-4032-8e35-bca12b63659c	mairie	Mairie de Foameix-Ornel		1 rue des Écoles	55400	Foameix-Ornel	49.23324	5.60673	03 29 87 00 24	mairie.foameix-ornel@wanadoo.fr	21550191700011
+mairie:60db4cde-54dd-450e-ab40-cbd5ffd69b75	mairie	Mairie de Han-lès-Juvigny		2 rue du Haut-du-Retour	55600	Han-lès-Juvigny	49.48363	5.33458	03 29 88 12 84	mairie.hanlesjuvigny@wanadoo.fr	21550226100013
+mairie:62403222-87ee-4e35-9876-d07ab2fd368b	mairie	Mairie de Saint-Pancré		3 place de la Fontaine	54730	Saint-Pancré	49.52969	5.65056	03 82 26 77 36	mairie.stpancre@orange.fr	21540485600019
+mairie:632afc6a-8ff4-4c72-b58b-332ca9f05963	mairie	Mairie de Exermont		Rue Principale	08250	Exermont	49.29476	5.00588	06 49 98 98 92	communedexermont@outlook.fr	21080146000010
+mairie:64172078-1c0d-448f-94be-a4571df24085	mairie	Mairie de Villy		1 place Saint-Martin	08370	Villy	49.59371	5.22668	03 24 26 84 79	mvilly@wanadoo.fr	21080443100018
+mairie:64759def-1b2e-465f-8de5-5f322dc8d387	mairie	Mairie de Mont-devant-Sassey		3 rue Baudin	55110	Mont-devant-Sassey	49.41120	5.16724	03 29 74 87 47	mairiedemontdevantsassey@orange.fr	21550345900012
+mairie:6482dc20-2390-4abb-9cf0-b107f6e647fd	mairie	Mairie de Blanzée		3 rue Principale	55400	Blanzée	49.15843	5.53736	09 88 28 67 61	mairiedeblanzee@orange.fr	21550055400013
+mairie:65059093-6a14-4c83-beaf-f45a5e28a0a8	mairie	Mairie de Ozerailles		6 Grande-Rue	54150	Ozerailles	49.23098	5.84203	03 82 20 24 42	mairie@ozerailles.fr	21540413800012
+mairie:65bb06ad-d7fd-4eb5-a975-27a91a3466a3	mairie	Mairie de Abaucourt-Hautecourt		3 rue Saint-Martin	55400	Abaucourt-Hautecourt	49.19133	5.51922	03 29 88 31 42	mairie.abaucourthautecourt@orange.fr	21550002600012
+mairie:66ce0ee1-bade-4512-a599-a41d94038825	mairie	Mairie de Thierville-sur-Meuse		35 place Eugène-Goubet	55840	Thierville-sur-Meuse	49.16740	5.35482	03 29 86 05 97	compta@thierville.fr	21550505800010
+mairie:66d2cc76-fa38-4ac6-a288-7b2c433f36f9	mairie	Mairie de Haudainville		1 rue de Verdun	55100	Haudainville	49.12910	5.42112	03 29 84 62 86	mairie-haudainville@grandverdun.fr	21550236000013
+mairie:66fe35d7-1fe8-48ca-a3fd-70fc65f7ea54	mairie	Mairie des Islettes		37 rue Jules-Bancelin	55120	Les Islettes	49.10937	5.00331	03 29 88 28 12	mairie@lesislettes.com	21550253500010
+mairie:689580c0-fc8b-469b-8eec-6e3a48a97025	mairie	Mairie de Génicourt-sur-Meuse		8 rue du Château	55320	Génicourt-sur-Meuse	49.03580	5.43979	03 29 87 75 01	genicourt.mairie@orange.fr	21550204800014
+mairie:68bbf3c2-b559-440f-bed5-58f4c80c9230	mairie	Mairie de Bayonville-sur-Mad		1 rue de Biard	54890	Bayonville-sur-Mad	49.01416	5.99121	03 83 81 82 27	mairie-bayonville@wanadoo.fr	21540055700017
+mairie:69c4b990-02d6-4bd4-9c2e-e6842678050a	mairie	Mairie de Cléry-le-Grand		1 rue Haute	55110	Cléry-le-Grand	49.36447	5.15527	03 29 80 85 46	clerylegrand.mairie@sfr.fr	21550844100015
+mairie:69f87925-b44c-4298-beec-c2104b511d15	mairie	Mairie de Rouvres-en-Woëvre		2 place de l'Église	55400	Rouvres-en-Woëvre	49.21934	5.68945	03 29 84 39 68	mairie.rouvres@wanadoo.fr	21550443200018
+mairie:6a1f2746-9c2f-4461-9908-3c969290da9e	mairie	Mairie de Milly-sur-Bradon		1 rue de la Cure	55110	Milly-sur-Bradon	49.39798	5.20603	03 29 80 96 06	milly.sur.bradon.mairie@wanadoo.fr	21550338400012
+mairie:6a9a41a9-d539-4caa-8f10-cca479e324d2	mairie	Mairie de Delut		5 Petite rue	55150	Delut	49.40758	5.43033	03 29 85 50 67	mairie.de.delut@ozone.net	21550149500018
+mairie:6b19bf0d-8514-4000-b1f0-962d23c4557f	mairie	Mairie de Villers-les-Mangiennes		2 Rue de l'École	55150	Villers-les-Mangiennes	49.37171	5.50526	03 29 88 09 04	commune-villers-mangiennes@orange.fr	21550563700011
+mairie:6bf20a97-01ad-4e0c-8c9c-70b2303915e8	mairie	Mairie de Avocourt		2 place François-Nourrissier	55270	Avocourt	49.20784	5.14201	09 65 37 04 56	communeavocourt@orange.fr	21550023200016
+mairie:6c7c699a-addd-4a8c-840a-b5e4af5c9c18	mairie	Mairie de Saulvaux		17 Grande-Rue	55500	Saulvaux	49.20784	5.14201	03 29 78 36 90	mairie@saulvaux.fr	21550472100014
+mairie:6cbcf9a6-d6c4-4d18-a028-7d28f4659b4e	mairie	Mairie de Sailly		Place de l'Église	08110	Sailly	49.61170	5.17488	03 24 26 36 72	mairie.sailly@orange.fr	21080340900015
+mairie:6d294264-4a10-4231-9d6e-cb4e327a8762	mairie	Mairie de Dannevoux		3 rue de Bonvaux	55110	Dannevoux	49.30754	5.23670	03 29 74 83 73	mairiedannevoux@orange.fr	21550146100010
+mairie:6e46a6fc-aa69-4db1-bbcb-30ea2e650d90	mairie	Mairie de Vittarville		6 rue Boëmont	55150	Vittarville	49.39429	5.41299	03 29 85 52 81	commune.vittarville@orange.fr	21550572800018
+mairie:6e8ba09e-3675-494b-8659-150b106174e3	mairie	Mairie de Mouzon		Place de l'Hôtel-de-Ville	08210	Mouzon	49.60600	5.07768	03 24 26 10 63	mairie.mouzon08@orange.fr	20005854300014
+mairie:6f3a4ec2-631f-4bf5-bb3c-2262a0837b37	mairie	Mairie de Brizeaux		2 Grande-Rue	55250	Brizeaux	49.00522	5.05441	03 29 90 40 60	commune-de-brizeaux@orange.fr	21550081000019
+mairie:708e0a3c-a642-49c8-ad66-2887f9b09154	mairie	Mairie de Longuyon		1 place de l'Hôtel-de-Ville	54260	Longuyon	49.44602	5.60080	03 82 44 55 00	ville.longuyon@longuyon.fr	21540322100017
+mairie:70c87bc3-d43f-4ff5-956f-aa101ac028ad	mairie	Mairie de Yoncq		20 Grand'Rue	08210	Yoncq	49.56682	5.01729	03 24 26 45 22	commune-de-yoncq@orange.fr	21080459700016
+mairie:71c1be06-bd3d-4d25-9d0f-9feecd72fd33	mairie	Mairie de Braquis		17 rue Saint-Georges	55400	Braquis	49.15449	5.62662	03 29 87 34 51	commune-de-braquis@orange.fr	21550072900011
+mairie:71cbd635-bf27-42e6-be6f-3a0cd1e2ad7c	mairie	Mairie de Létanne		4 rue de la Mairie	08210	Létanne	49.54020	5.10905	03 24 26 84 23	mairie.letanne@wanadoo.fr	21080229400012
+mairie:71f55e25-9c1f-4fd3-8c7e-94bbbe1570df	mairie	Mairie de Iré-le-Sec		2 route Nationale	55600	Iré-le-Sec	49.47562	5.38739	03 29 88 10 83	mairie.irelesec@wanadoo.fr	21550252700017
+mairie:723d4e2d-c9e6-461d-87be-4eddddb7120a	mairie	Mairie de Allamont		26 rue Saint-Hilaire	54800	Allamont	49.12354	5.76437	09 63 53 09 86	mairie.allamont@orange.fr	21540009400011
+mairie:72543e42-45d4-4e1b-a74d-bd34a71e54f0	mairie	Mairie de Brabant-en-Argonne		18 rue des Brouets	55120	Brabant-en-Argonne	49.12380	5.13617	03 29 84 37 83	mairie.brabant0515@orange.fr	21550068700011
+mairie:72cc1436-68f9-4184-b04d-854c06bb0c20	mairie	Mairie de Mogues		1 ruelle des Pièces	08110	Mogues	49.65182	5.27723	03 24 22 02 06	mairie-mogues@orange.fr	21080261700014
+mairie:737bd245-4101-4dbc-aca3-9a65a16fb9cf	mairie	Mairie de Beuvillers		12 rue de l'Église	54560	Beuvillers	49.38322	5.91522	03 82 21 52 97	secretariat@mairiebeuvillers54.fr	21540069800019
+mairie:73dc8571-a238-46eb-acd2-5758547d0799	mairie	Mairie de Écurey-en-Verdunois		5 rue de la Chaussée	55150	Écurey-en-Verdunois	49.36381	5.34989	03 29 85 62 36	mairie-ecurey-en-verdunois@wanadoo.fr	21550170100019
+mairie:74c1373e-0f3e-49db-b54f-baf3590e5332	mairie	Mairie de Waly		1 place de l'Église	55250	Waly	49.01979	5.10652	03 29 70 68 59	mairie.waly@yahoo.com	21550577700015
+mairie:75468964-fd2b-4c21-a1ff-5e91f356e4e4	mairie	Mairie de Doncourt-aux-Templiers		11 Grande-Rue	55160	Doncourt-aux-Templiers	49.05829	5.71756	03 29 80 82 43	mairie@doncourt-aux-templiers.com	21550163600017
+mairie:75c8bec0-bf63-4206-9789-a611b8beb0e6	mairie	Mairie de Marchéville-en-Woëvre		2 rue du Pont-de-Pierre	55160	Marchéville-en-Woëvre	49.08960	5.68075	03 29 87 52 07	mairie.marcheville-en-woevre@orange.fr	21550320200016
+mairie:760af760-2c89-43bf-b18f-861420ff5a6a	mairie	Mairie de Colmey		13 avenue d'Antioche	54260	Colmey	49.45770	5.55721	03 82 26 54 05	mairiecolmey@gmail.com	21540134000017
+mairie:764d3cf4-4605-48db-a290-f1d154fdf8d6	mairie	Mairie de Dun-sur-Meuse		39 rue de l'Hôtel-de-Ville	55110	Dun-sur-Meuse	49.38407	5.18471	03 29 80 90 55	mairie@dunsurmeuse.com	21550167700011
+mairie:774a829a-9204-4e9b-b621-77e449c19a82	mairie	Mairie de Remoiville		2 rue Dombasle	55600	Remoiville	49.44394	5.36047	03 29 88 14 00	mairie.remoiville@orange.fr	21550425900015
+mairie:78435dbb-396a-4567-9f78-902dad4ace2a	mairie	Mairie de Serrouville		11 rue de l'Église	54560	Serrouville	49.39890	5.88767	03 82 21 63 83	commune.serrouville@outlook.com	21540504400011
+mairie:78dd69f6-c838-4590-aae3-c4702efd08db	mairie	Mairie de Saint-André-en-Barrois		Rue Basse	55220	Saint-André-en-Barrois	49.02620	5.28546	03 29 80 56 54	commune-st-andre-en-barrois@orange.fr	21550453100017
+mairie:79751fff-9ea8-4bdf-a333-ac39747a4e61	mairie	Mairie de Montblainville		8 Grande-Rue	55270	Montblainville	49.24710	5.01212	03 29 80 77 61	mairie.montblainville@orange.fr	21550343400015
+mairie:79a70e3c-12b6-4d98-a4f0-f971260b41b9	mairie	Mairie des Souhesmes-Rampont		27 Grande-Rue	55220	Les Souhesmes-Rampont	49.08232	5.25361	03 29 80 50 61	mairiesouhesmesrampont@orange.fr	21550497800010
+mairie:7b83d4c0-cb6e-41d3-be16-c2f88972dee2	mairie	Mairie de Olizy-sur-Chiers		10 rue de la Mairie	55700	Olizy-sur-Chiers	49.55700	5.22248	03 29 80 34 84	olizy55700@orange.fr	21550391300018
+mairie:7ba54925-6c24-4d78-a7d2-5bbe0b3dc006	mairie	Mairie de Romagne-sous-les-Côtes		3 rue de Dessous	55150	Romagne-sous-les-Côtes	49.32458	5.47022	03 29 85 10 29	mairie.romagnesouslescotes@outlook.fr	21550437400012
+mairie:7cdafc52-9e2b-4a13-adb8-333e7ac7db78	mairie	Mairie de Saulx-lès-Champlon		23 rue Principale	55160	Saulx-lès-Champlon	49.07009	5.65239	03 29 88 83 83	saulxleschamplon@gmail.com	21550473900016
+mairie:7d146b5b-820e-48a5-b4ee-d01091e3e122	mairie	Mairie de Thonnelle		28 rue Henri-de-Prémorel	55600	Thonnelle	49.55424	5.36531	03 29 80 14 21	mairie.thonnelle@gmail.com	21550511600016
+mairie:7dd924f9-16e0-4162-8789-cba6f22fa0ce	mairie	Mairie de Velosnes		5 rue du Trou-aux-Hus	55600	Velosnes	49.50566	5.45650	03 29 80 08 21	mairie-velosnes@mcom.fr	21550544700015
+mairie:7ebe3a04-4301-46bb-ac1b-805b3715f6a8	mairie	Mairie de Quincy-Landzécourt		3 Grande-Rue	55600	Quincy-Landzécourt	49.49421	5.29696	03 29 80 13 16	mairie.de.quincy.landzecourt@ozone.net	21550410100019
+mairie:7f1c50ea-619f-449b-811e-55c184db997b	mairie	Mairie de Lissey		Place Jean-Rouyer	55150	Lissey	49.37270	5.34698	03 29 85 55 64	mairie.lissey@orange.fr	21550297200015
+mairie:805ffe69-6756-4d99-965b-3dcee3362643	mairie	Mairie de Duzey		Rue de l'Église	55230	Duzey	49.36065	5.63288	03 29 85 06 11	mairiededuzey@orange.fr	21550168500014
+mairie:81d23274-ee36-4ead-b14f-3fd92c59289f	mairie	Mairie de Haucourt-Moulaine		1 rue Pasteur	54860	Haucourt-Moulaine	49.48860	5.80580	03 82 24 30 41	secretariat@mairie-haucourtmoulaine.com	21540254600018
+mairie:82180ebb-459d-4492-a334-8d04a85a6d4f	mairie	Mairie de Mars-la-Tour		37 rue de Verdun	54800	Mars-la-Tour	49.09818	5.88575	03 82 33 92 12	mairie.mlt@outlook.fr	21540353600018
+mairie:8227d0a1-17cf-4069-81f7-c962044d7e66	mairie	Mairie de Gorcy		1 place Roland-Labbé	54730	Gorcy	49.53370	5.68472	03 82 26 80 11	mairie@gorcy.fr	21540234800019
+mairie:8255d58a-e729-4d93-9c6d-7bb99356145e	mairie	Mairie de Verdun		11 rue du Président-Poincaré	55100	Verdun	49.15850	5.38705	03 29 83 44 22	mairie-verdun@grandverdun.fr	21550545400011
+mairie:831fb456-1e8b-4c99-bf7f-07d648d1fe4d	mairie	Mairie de Pareid		15 rue de l'Église	55160	Pareid	49.11776	5.71546	03 29 85 25 12	mairie.pareid55@wanadoo.fr	21550399600013
+mairie:83580224-23d4-4434-85fe-af722a9e8b90	mairie	Mairie de Domremy-la-Canne		2 route de Baroncourt	55240	Domremy-la-Canne	49.29605	5.69211	03 29 87 98 70	domremy-la-canne@orange.fr	21550162800014
+mairie:859c64b5-1806-474f-8250-501345efd724	mairie	Mairie de Thonne-le-Thil		6 rue de l'Église	55600	Thonne-le-Thil	49.57081	5.35017	03 29 80 00 94	commune-de-thonne-le-thil@orange.fr	21550509000013
+mairie:85ef1f76-ed94-48e9-8045-f1ac5b36cf4a	mairie	Mairie de Regnéville-sur-Meuse		1 rue Charles-Souhaut	55110	Regnéville-sur-Meuse	49.25350	5.32614	03 29 85 89 37	regneville422@free.fr	21550422600014
+mairie:860857fa-4e7a-4fae-92e9-9aee243e9266	mairie	Mairie de Fontoy		7 rue de Metz	57650	Fontoy	49.35610	5.99972	03 82 84 88 88		21570226700018
+mairie:862b10a4-b438-4599-aa12-ae1bacb69260	mairie	Mairie de Joudreville		25 rue Victor-Hugo	54490	Joudreville	49.28690	5.77854	03 82 21 90 50	contact@mairie-joudreville.fr	21540284300019
+mairie:878b94b1-5891-4516-aa46-5fa93cee8d3c	mairie	Mairie de Bréhain-la-Ville		11 rue de l'École	54190	Bréhain-la-Ville	49.43732	5.88312	03 82 89 19 80	commune-brehainville@wanadoo.fr	21540096100011
+mairie:881b657d-fe9f-44e8-a90a-344b22a2ecb0	mairie	Mairie de Cons-la-Grandville		1 rue de la Poste	54870	Cons-la-Grandville	49.48275	5.70148	03 82 44 90 17	conslagrandville@wanadoo.fr	21540137300067
+mairie:895cfebd-0c7d-4c15-8968-2d0c8a51a2b9	mairie	Mairie de Sassey-sur-Meuse		4 Grande rue	55110	Sassey-sur-Meuse	49.41383	5.18913	03 29 80 99 34	mairiesassey@outlook.fr	21550469700016
+mairie:898b62b6-c227-4112-8ca3-d74eb473e85d	mairie	Mairie de Auflance		8 rue Cocque	08370	Auflance	49.61790	5.29334	03 24 22 60 80	mairie.auflance.ardennes@wanadoo.fr	21080027200010
+mairie:8cc92e5e-274c-4ef7-ba77-2c1aac01a976	mairie	Mairie de Autrecourt-et-Pourron		69 Grand'rue	08210	Autrecourt-et-Pourron	49.61258	5.03039	03 24 26 10 13	mairie.autrecourtetpourron@orange.fr	21080032200013
+mairie:8cd03f78-ab5c-4f43-939f-d9477a947b35	mairie	Mairie de Azannes-et-Soumazannes		1 rue Haute	55150	Azannes-et-Soumazannes	49.29082	5.46636	03 29 85 62 03	mairie.azannesetsoumazannes55@gmail.com	21550024000019
+mairie:8d38515e-2886-42cb-9570-2a1f0e2efaba	mairie	Mairie de Jouaville		5 bis rue de l'Église	54800	Jouaville	49.16054	5.95528	03 82 33 01 67	commune-de-jouaville@orange.fr	21540283500015
+mairie:8e874cd8-ad13-4194-9748-67a9c143ea6c	mairie	Mairie de Boulange		3 rue des Écoles	57655	Boulange	49.38196	5.95577	03 82 59 44 55	mairie@boulange.fr	21570096400012
+mairie:8eab7b0e-b66f-439a-a151-a684500077c0	mairie	Mairie de Manheulles		15 rue du Général-Margueritte	55160	Manheulles	49.11111	5.59807	03 29 88 82 14	commune-de-manheulles@orange.fr	21550317800018
+mairie:8f1454db-ef16-4f6f-ad59-26f4547eac6c	mairie	Mairie de Consenvoye		22 bis Petite-Rue	55110	Consenvoye	49.28684	5.28392	03 29 85 86 75	mairie@consenvoye.fr	21550124800011
+mairie:8f1fb80b-e6d8-4690-9242-74f6cdbff2fd	mairie	Mairie de Buzy-Darmont		15 place du Chaudfour	55400	Buzy-Darmont	49.16881	5.70892	03 29 87 21 63	mairie.buzy.darmont@wanadoo.fr	21550094300018
+mairie:8fb1b05e-3546-48b6-9345-671f6a3421c0	mairie	Mairie de Dommary-Baroncourt		2 place du Commandant-Hoche	55240	Dommary-Baroncourt	49.28540	5.70046	03 29 85 41 90	mairie.dommarybaroncourt@wanadoo.fr	21550158600063
+mairie:90684620-f16f-49ae-8cf4-3f9b5f685271	mairie	Mairie de Harville		28 route de Metz	55160	Harville	49.09808	5.72783	03 29 87 56 24	mairie.harville55@wanadoo.fr	21550232900018
+mairie:90863c0e-4b7c-4606-a717-f9101ad2f4b6	mairie	Mairie de Ville-sur-Yron		15 rue du Château	54800	Ville-sur-Yron	49.11904	5.86610	03 82 33 91 70	mairie.villesuryron@wanadoo.fr	21540581200011
+mairie:9164a12b-7c23-4ad4-b159-e7d0117797f5	mairie	Mairie de Bréhéville		1 rue des Écoles	55150	Bréhéville	49.38247	5.32948	03 29 85 50 17	mairiebreheville@wanadoo.fr	21550076000016
+mairie:92d233c6-b582-4345-991b-70af8e9e7562	mairie	Mairie de Avillers-Sainte-Croix		Grande-Rue	55210	Avillers-Sainte-Croix	49.03305	5.70109	03 29 85 32 61	mairie.avillers@gmail.com	21550021600019
+mairie:93dd6442-5b08-41ed-9f6c-b48292ab4291	mairie	Mairie de Preutin-Higny		4 rue de la Mairie	54490	Preutin-Higny	49.34436	5.79109	03 82 21 83 89	commune-preutin-higny@orange.fr	21540436900013
+mairie:95b798bf-0493-4280-8115-6fa995411aff	mairie	Mairie de Landres		8 rue du 22-Août-1914	54970	Landres	49.32090	5.80382	03 82 21 91 45	mairie.landres@orange.fr	21540295900054
+mairie:95c53bcb-9bbc-49d1-b412-e089d91ae62d	mairie	Mairie de Escombres-et-le-Chesnois		3 place de la Mairie	08110	Escombres-et-le-Chesnois	49.69401	5.12326	03 24 26 58 50	mairie@escombres-et-le-chesnois.fr	21080139500018
+mairie:9665dc73-d381-48a4-8ce2-50b9caef0dcf	mairie	Mairie de Louppy-sur-Loison		17 rue de la Porte-Haute	55600	Louppy-sur-Loison	49.44430	5.34837	03 29 88 16 47	mairie.louppy@orange.fr	21550306100016
+mairie:9707a3b0-b68a-462a-8160-5b069917eef9	mairie	Mairie de Villers-la-Montagne		114 rue Émile-Curicque	54920	Villers-la-Montagne	49.47059	5.81995	03 82 44 01 09	mairie.vlm@orange.fr	21540575400015
+mairie:974b7187-a064-4201-8f50-2a3ab853931d	mairie	Mairie de Charpentry		8 Grande rue	55270	Charpentry	49.25893	5.03107	03 29 74 89 46	commune.charpentry55@laposte.net	21550103200019
+mairie:9b408269-6e55-4252-9647-89f35153bb04	mairie	Mairie de Cierges-sous-Montfaucon		Rue de la Vierge	55270	Cierges-sous-Montfaucon	49.29827	5.09250	03 29 80 33 03	commune-de-cierges-sous-montfau@orange.fr	21550115600016
+mairie:9be98e64-6650-4d21-b302-36a7a2f03db4	mairie	Mairie de Ugny		12 ter rue de Fontigny	54870	Ugny	49.47182	5.69756	03 82 44 90 62	commune.ugny@orange.fr	21540537400012
+mairie:9c5ddbb9-176d-4ca6-83dd-b9f10b0c1e7a	mairie	Mairie de Fromy		23 route Nationale	08370	Fromy	49.59751	5.25176	03 24 36 08 42	mairiedefromy@wanadoo.fr	21080167600011
+mairie:9e14dc1b-cea1-4471-bd0e-5fbbea5991c2	mairie	Mairie de Brocourt-en-Argonne		2 rue Basse	55120	Brocourt-en-Argonne	49.11534	5.16589		mairie.brocourt@mcom.fr	21550082800011
+mairie:9e597c27-bda2-4e03-bbe1-bfe6ffb4c1c0	mairie	Mairie de Allondrelle-la-Malmaison		2 place de la Mairie	54260	Allondrelle-la-Malmaison	49.50958	5.56539	03 82 26 71 36	mairieallondrellelamalmaison@gmail.com	21540011000015
+mairie:a0714e12-dac0-4116-89db-5cfc6c669134	mairie	Mairie de Tilly-sur-Meuse		2 rue sur l'Eau	55220	Tilly-sur-Meuse	49.00520	5.44106	03 29 85 23 00	mairiedetillysurmeuse@wanadoo.fr	21550512400010
+mairie:a1b36aab-a190-46de-bea2-7a54392985bc	mairie	Mairie de Combres-sous-les-Côtes		45 rue Maurice-Genevoix	55160	Combres-sous-les-Côtes	49.05819	5.62216	03 29 88 81 76	mairie-combres@orange.fr	21550121400013
+mairie:a21bc247-1c4a-4f19-932a-d66932395944	mairie	Mairie de Moiry		1 place de la Mairie	08370	Moiry	49.59215	5.27602	03 24 22 66 10	mairie-de-moiry@wanadoo.fr	21080262500017
+mairie:a25b1217-9528-4cca-8e45-7482cbbb7f36	mairie	Mairie de Hennemont		27 bis Grande-Rue	55160	Hennemont	49.13343	5.66764	03 29 87 37 60	mairie.hennemont55@orange.fr	21550242800018
+mairie:a319d224-c628-4496-adcf-27a80cb766c7	mairie	Mairie de Gercourt-et-Drillancourt		2 rue Alexis-Vautrin	55110	Gercourt-et-Drillancourt	49.28474	5.23819	03 29 85 88 60	mairie.gercourt@wanadoo.fr	21550206300054
+mairie:a374089b-de53-4cdf-9292-7021e2209021	mairie	Mairie de Nixéville-Blercourt		4 rue Haute-du-Pêche	55120	Nixéville-Blercourt	49.10965	5.27477	03 29 86 80 40	mairie@nixeville-blercourt.fr	21550385500011
+mairie:a38df12e-988b-407b-960c-b3b91726267a	mairie	Mairie de Boncourt		43 Grande-Rue	54800	Boncourt	49.16834	5.82865	03 82 33 32 91	communedeboncourt@orange.fr	21540082100058
+mairie:a42aded0-b338-4237-afba-e23778dc72aa	mairie	Mairie de Puxieux		37 Grande-Rue	54800	Puxieux	49.07660	5.89009	03 82 33 96 88	mairiepuxieux@wanadoo.fr	21540441900016
+mairie:a458b3cb-9af5-4e43-88a1-8dd536658e9f	mairie	Mairie de Ranzières		8 rue de l'Église	55300	Ranzières	49.01867	5.49318	09 63 24 94 51	ranzieres.mairie@laposte.net	21550415000016
+mairie:a5511c3d-d0ef-450d-bc6c-abedf471b86c	mairie	Mairie de Aincreville		10 rue du Temple	55110	Aincreville	49.36748	5.12153	03 29 80 88 31	commune-d-aincreville@orange.fr	21550004200019
+mairie:a553c88d-9298-4194-9368-d8bf3c4eb21a	mairie	Mairie de Warcq		7 Grande-Rue	55400	Warcq	49.19288	5.65228	03 29 87 02 66	mairie.warcq55@wanadoo.fr	21550578500018
+mairie:a60e95d5-98b5-4003-ab69-3300bc0989c7	mairie	Mairie de Dieppe-sous-Douaumont		55 rue Mazel	55400	Dieppe-sous-Douaumont	49.22053	5.50975	03 29 88 31 93	mairie@dieppe-sous-douaumont.fr	21550153700017
+mairie:a6288856-3690-49e4-a611-f8ff9bb09ffb	mairie	Mairie de Francheval		Place de la Mairie	08140	Francheval	49.70125	5.04871	03 24 26 31 43	mairie.francheval@orange.fr	21080163500017
+mairie:a62bb9cb-8b3a-4ed5-9cbd-6135bb8f956d	mairie	Mairie de Charey		10 rue Edmond-Henry	54470	Charey	49.00189	5.88128	03 83 83 52 18	mairie.charey@wanadoo.fr	21540119100014
+mairie:a6c3d43c-669e-4563-bf4e-403e382674b9	mairie	Mairie de Varennes-en-Argonne		12 rue Louis-XVI	55270	Varennes-en-Argonne	49.22560	5.03234	03 29 80 71 01	mairievarennesenargonne@orange.fr	21550527200017
+mairie:a701d30d-f9ef-4508-8b07-c0b2de0cf5d7	mairie	Mairie de Brouennes		9 Grande-Rue	55700	Brouennes	49.51691	5.26419	03 29 80 49 02	brouennes.commune@orange.fr	21550083600014
+mairie:a76d7a19-4137-46d1-83b8-8d96102e228c	mairie	Mairie de Nubécourt		15 ruelle Mathieu	55250	Nubécourt	49.00043	5.17424	03 29 70 61 12	mairie.nubecourt@orange.fr	21550389700013
+mairie:a794d551-14ff-46b2-9616-7fe822c999a5	mairie	Mairie de Laneuville-sur-Meuse		1 rue de la Lieuse	55700	Laneuville-sur-Meuse	49.49047	5.16386	03 29 80 31 62	commune-de-laneuville@orange.fr	21550279000045
+mairie:a8077e65-90ae-4a90-8867-a99f24d59a54	mairie	Mairie de Bazailles		2 rue de la Mairie	54620	Bazailles	49.40730	5.76345	03 82 89 80 19	mairie.bazailles54620@gmail.com	21540056500010
+mairie:a8762e40-b5ef-4628-87b9-d86749aa144c	mairie	Mairie de Mogeville		6 rue de la Violette	55400	Mogeville	49.24208	5.52965	03 29 88 32 92	mairie.mogeville55@gmail.com	21550339200015
+mairie:a8fad375-e4fa-47e4-bf02-71cd1285a3bb	mairie	Mairie de Futeau		59 Grande-Rue	55120	Futeau	49.07644	5.00212	03 29 88 27 06	mairiefuteau@orange.fr	21550202200019
+mairie:a96cce72-270d-47f3-88a1-1284af3fa0b8	mairie	Mairie de Rupt-en-Woëvre		4 place Maurice-Genevoix	55320	Rupt-en-Woëvre	49.05281	5.48953	03 29 87 74 06	mairieruptenwoevre@wanadoo.fr	21550449900017
+mairie:aa1c226f-8158-42dd-a90e-8de20b93421b	mairie	Mairie de Ornes		6 rue Émile-Saint-Vanne	55150	Ornes	49.25307	5.47229	06 81 77 59 52	mairie@ornes.fr	21550394700016
+mairie:aa281c1a-e1bf-4fae-a45c-2b8f704edc21	mairie	Mairie de Grand-Failly		14 rue de l'Église	54260	Grand-Failly	49.42037	5.51143	03 82 26 55 01	secretariat@grandfailly.fr	21540236300018
+mairie:ab311472-e348-44a9-bec8-d000959c446c	mairie	Mairie de Épiez-sur-Chiers		2 bis rue du Faubourg	54260	Épiez-sur-Chiers	49.49177	5.50470	03 82 26 64 30	mairie.epiez@wanadoo.fr	21540178700019
+mairie:ad404662-97ac-4663-918a-13b1994413fb	mairie	Mairie de Labry		22 rue des Frères-Morel	54800	Labry	49.17240	5.88339	03 82 33 14 74	accueil@mairie-labry.fr	21540286800016
+mairie:ad9d5d83-7104-4e40-be36-a40418962f06	mairie	Mairie de Montfaucon-d'Argonne		1 place du Général-Pershing	55270	Montfaucon-d'Argonne	49.33280	5.08594	03 29 85 11 55	mairie.montfaucon55@gmail.com	21550346700015
+mairie:ae2d1f38-f62b-4dce-a852-a8db5f13a2b5	mairie	Mairie de Labeuville		1 rue de l'Église	55160	Labeuville	49.08250	5.70644	03 29 87 53 46	mairie.labeuville@orange.fr	21550265900018
+mairie:afcfbeb6-8044-4b3c-9848-bcbf283125c7	mairie	Mairie de Lubey		26 rue de Verdun	54150	Lubey	49.24780	5.89511	03 82 46 01 98	lubey@orange.fr	21540326200011
+mairie:b03fc7e3-795c-4cef-8b27-d4fa4e8e389a	mairie	Mairie de Dugny-sur-Meuse		6 place de la République	55100	Dugny-sur-Meuse	49.10702	5.38715	03 29 85 70 54	mairie-dugny-meuse@orange.fr	21550166900018
+mairie:b1109a7a-ed9e-4890-b0f7-e688d633973e	mairie	Mairie de Xonville		Grande-Rue	54800	Xonville	49.05499	5.84940	03 82 33 70 61	mairie-de-xonville@orange.fr	21540599400017
+mairie:b131ee5c-2a28-4f50-b9a0-6163eef43a42	mairie	Mairie de Dombras		32 rue de l'orme	55150	Dombras	49.39362	5.45757	09 65 03 20 44	mairie.dombras@orange.fr	21550156000019
+mairie:b1ac0c80-4380-4adb-b31f-09cc7b374c5f	mairie	Mairie de Messincourt		Place de la Mairie	08110	Messincourt	49.68030	5.15406	03 24 22 07 42	messincourt.mairie@gmail.com	21080260900011
+mairie:b2038a18-10d8-44b8-aea8-9db1f2a599c4	mairie	Mairie de Pillon		19 Grande-Rue	55230	Pillon	49.37624	5.57384	03 29 88 05 08	communedepillon@orange.fr	21550405100016
+mairie:b2e789d2-14b3-459c-9cd5-6d6a05e06907	mairie	Mairie de Matton-et-Clémency		2 rue de Carignan	08110	Matton-et-Clémency	49.66487	5.20092	03 24 22 01 36	mattonm@wanadoo.fr	21080253400011
+mairie:b2f2094c-35c4-423a-a0bc-4f5ec8e19291	mairie	Mairie de Thumeréville		11 Grande-Rue	54800	Thumeréville	49.20035	5.79635	03 82 33 80 66	mairie.thumereville@wanadoo.fr	21540524200011
+mairie:b3eaa5ab-71b2-4b59-b1ee-0db00aa0cb22	mairie	Mairie de Douaumont-Vaux		22 allée des Tilleuls	55400	Douaumont-Vaux	49.21159	5.47419	06 18 40 92 93		20008644500018
+mairie:b4fe9af1-909b-4fe2-96a1-95d0c31d5b77	mairie	Mairie de Halles-sous-les-Côtes		2 rue de l'École	55700	Halles-sous-les-Côtes	49.44920	5.12095	03 29 80 31 54	mairie.hallessouslescotes@orange.fr	21550225300010
+mairie:b56c6c12-1bf2-47fd-9aea-7a9951fa60c1	mairie	Mairie de Loison		14 bis Grande-Rue	55230	Loison	49.27900	5.64081	03 29 85 97 04	loison.mairie@wanadoo.fr	21550299800010
+mairie:b61f1046-4f17-4df6-b65e-829fbbd5fe9e	mairie	Mairie de Villecey-sur-Mad		1 rue de la Mairie	54890	Villecey-sur-Mad	49.00628	5.95936	03 83 81 86 19	mairie.villecey@orange.fr	21540570500017
+mairie:b625a5fc-3d14-4259-82ba-b4eb746df407	mairie	Mairie de Friauville		2 rue de l'Église	54800	Friauville	49.14493	5.84126	03 82 33 00 12	mairie.friauville@orange.fr	21540213200017
+mairie:b6a24023-d031-4523-a0e0-452bc29c250f	mairie	Mairie de Brabant-sur-Meuse		1 rue Basse	55100	Brabant-sur-Meuse	49.27187	5.31089	03 29 85 87 68	mairie.brabant.sur.meuse@outlook.fr	21550070300016
+mairie:b6c60005-2a2d-4a79-ad98-00ce39713698	mairie	Mairie de Cesse		7 rue du Trou-des-Hoquettes	55700	Cesse	49.51200	5.15761	03 29 80 25 78	commune.de-cesse@wanadoo.fr	21550095000013
+mairie:b70ba3c2-56df-4fe1-acc3-3fed9c4990e8	mairie	Mairie de Othe		4 rue du Lavoir	54260	Othe	49.49453	5.44202	03 29 80 20 93	mairie.othe54@gmail.com	21540412000010
+mairie:b763b1ed-4f43-4cd1-aadf-1ac7a919c02f	mairie	Mairie de Autrécourt-sur-Aire		4 rue de l'Église	55120	Autrécourt-sur-Aire	49.03598	5.13719		mairie.autrecourtsuraire55120@orange.fr	21550017400010
+mairie:b7a07ba0-0c10-4449-a9ea-c7f9cd509b8b	mairie	Mairie de Conflans-en-Jarnisy		5 rue de Verdun	54800	Conflans-en-Jarnisy	49.16720	5.85632	03 82 33 06 46	accueil@conflans54.fr	21540136500014
+mairie:b7c0d150-60ac-4084-b95c-600d8c057b6e	mairie	Mairie de Malancourt		11 rue Principale	55270	Malancourt	49.24141	5.18124	03 29 85 00 19	mairie.malancourt@orange.fr	21550313700014
+mairie:b7d02096-119f-4e50-915d-6f21ca125a99	mairie	Mairie de Nouart		5 rue du Ruisselet	08240	Nouart	49.44020	5.04937	03 24 30 01 18	mairie.nouart@wanadoo.fr	21080293000011
+mairie:b8668636-8861-4778-ad0a-44cca5bb152c	mairie	Mairie de Brévilly		9 rue de l'Église	08140	Brévilly	49.66320	5.07775	03 24 26 39 77	mairie.brevilly@wanadoo.fr	21080076900015
+mairie:b908f846-b1c3-4932-a262-004459cbc37a	mairie	Mairie de Gondrecourt-Aix		Rue de la Mairie	54800	Gondrecourt-Aix	49.24590	5.76789	03 82 21 81 93	gondrecouma@west-telecom.com	21540231400011
+mairie:ba524744-22fe-4993-91c1-e8495ca68c17	mairie	Mairie de Troyon		7 rue de la Mairie	55300	Troyon	49.00343	5.46422	03 29 85 25 24	mairie.de.troyon@orange.fr	21550521500016
+mairie:bb4ba67c-b2d0-4cac-905e-3455d23543e2	mairie	Mairie de Étraye		13 Grande-Rue	55150	Étraye	49.33350	5.37251	03 29 85 56 59	mairie.etraye@wanadoo.fr	21550183400018
+mairie:bb530e73-db38-4161-8774-6fb6e9fcd777	mairie	Mairie de Luzy-Saint-Martin		Grande-Rue	55700	Luzy-Saint-Martin	49.52390	5.15634	03 29 80 39 01	commune-de-luzy-st-martin@orange.fr	21550310300016
+mairie:bb8b5fc7-c787-4fa7-8741-a2aa4c579910	mairie	Mairie de Mont-Bonvillers		9 rue de la République	54111	Mont-Bonvillers	49.32753	5.83423	03 82 21 80 09	accueil@mairie-montbonvillers.fr	21540084700012
+mairie:bbbf395e-69ab-4350-b9ac-0ac08494b496	mairie	Mairie de Landrecourt-Lempire		Rue Haute	55100	Landrecourt-Lempire	49.10380	5.34718	03 29 87 63 28	mairie.landrecourtlempire@orange.fr	21550276600011
+mairie:bd831001-4dc0-4596-8104-66f00141fec2	mairie	Mairie de Martincourt-sur-Meuse		3 place de l'Église	55700	Martincourt-sur-Meuse	49.53341	5.17316	03 29 80 66 72	mairie@martincourtsurmeuse.fr	21550323600014
+mairie:bf1f2cb9-6841-4617-bd51-9d7d5f1819f4	mairie	Mairie de Spincourt		14 rue de l'Hôtel-de-Ville	55230	Spincourt	49.32929	5.66681	03 29 85 93 30	spincourt@wanadoo.fr	21550500900013
+mairie:bfbc0521-1a5c-45b0-9363-88a02f8f263f	mairie	Mairie de Ville-sur-Cousances		10 rue de la Guillotte	55120	Ville-sur-Cousances	49.08241	5.17506	09 67 46 58 13	mairie.villesurcousances@wanadoo.fr	21550567800015
+mairie:c0074e11-aa7d-48a1-88d9-4f2a9b4e52a5	mairie	Mairie de Champneuville		9 rue de l'Église	55100	Champneuville	49.23428	5.32395	03 29 85 87 38	mairie.champneuville@orange.fr	21550099200015
+mairie:c008c0fb-55a4-4b0a-984d-d9455d5dbe7b	mairie	Mairie de Morfontaine		1 rue Jean-Moulin	54920	Morfontaine	49.44440	5.80976	03 82 44 01 74	mairie.morfontaine@outlook.fr	21540385800016
+mairie:c1f37465-867a-440d-bb34-92946a3fb636	mairie	Mairie de Senon		3 rue de l'Église	55230	Senon	49.27860	5.64297	03 29 85 95 04	mairie@senon55.fr	21550481200011
+mairie:c2846f51-285f-40bd-b28a-e897742b81eb	mairie	Mairie de Flassigny		1 Grande-Rue	55600	Flassigny	49.47213	5.44054	07 66 55 10 25		21550188300015
+mairie:c3b57483-dfaf-4bee-95a6-9f2a61ef2f4b	mairie	Mairie de Laix		1 Grand'rue	54720	Laix	49.44546	5.77977	03 82 44 01 67	mairielaix@gmail.com	21540290000017
+mairie:c3dbac12-3f09-46fa-a1d8-0f8124703b50	mairie	Mairie de Fromezey		Rue du Pont	55400	Fromezey	49.21320	5.63271	03 29 87 24 32	communedefromezey@orange.fr	21550201400016
+mairie:c3f201bd-cd51-4daf-b8df-e03c178bbf32	mairie	Mairie de Mercy-le-Bas		87 route Nationale	54960	Mercy-le-Bas	49.38533	5.75493	03 82 89 63 87	mairie.mercylebas@gmail.com	21540362700015
+mairie:c450a939-6ec2-46b9-881f-a49784c7fed9	mairie	Mairie de Réhon		7 rue de Longwy	54430	Réhon	49.50061	5.75559	03 82 24 90 70	accueil@mairie-rehon.fr	21540451800015
+mairie:c4716fb7-3c66-4b19-b28f-5fe0fae7efed	mairie	Mairie de Senoncourt-les-Maujouy		14 rue Principale	55220	Senoncourt-les-Maujouy	49.05881	5.33227	03 29 80 55 21	commune-de-senoncourt@orange.fr	21550482000014
+mairie:c47492fd-ae82-48fe-82d0-9a4b27627a1b	mairie	Mairie de Maizeray		5 rue Principale	55160	Maizeray	49.10260	5.70182	03 29 88 33 82		21550311100019
+mairie:c4a42793-8eeb-4b49-9e45-f6a809696392	mairie	Mairie de Auboué		16 rue du Colonel-Fabien	54580	Auboué	49.21334	5.97394	03 82 22 40 00	mairie.auboue@wanadoo.fr	21540028400018
+mairie:c4ca139b-9474-48ea-a3fd-5b43fd9b1eb1	mairie	Mairie de Havange		13 rue de la Mairie	57650	Havange	49.38780	5.99428	03 82 91 04 05	mairie-havange@wanadoo.fr	21570305900018
+mairie:c51643f6-9079-4200-be33-65675a090cb2	mairie	Mairie de Cutry		2 place Louis-Dorion	54720	Cutry	49.48400	5.74385	03 82 24 30 36	mairie-de-cutry@wanadoo.fr	21540151400017
+mairie:c519c451-ffd5-4ac5-95b1-85e5e97ac001	mairie	Mairie de Trieux		1 place Jean-Jaurès	54750	Trieux	49.32469	5.93054	03 82 46 56 00	mairie.trieux@orange.fr	21540533300018
+mairie:c559ecd5-d673-4052-88d4-4881d32cd0fc	mairie	Mairie de Saulnes		2 rue de Longwy	54650	Saulnes	49.53153	5.82278	03 82 24 33 01	contact-mairie@saulnes.fr	21540493000012
+mairie:c5a411a0-a98f-441f-96a9-cd3e6ac8e9cc	mairie	Mairie de Audun-le-Tiche		12 rue du Maréchal-Foch	57390	Audun-le-Tiche	49.47270	5.95731	03 82 59 15 00	mairie@audun-le-tiche.fr	21570038600018
+mairie:c5ad0c2c-0be7-4ef7-abf1-83405c989c6e	mairie	Mairie de Ville-devant-Chaumont		7 rue du Bois-des-Caures	55150	Ville-devant-Chaumont	49.29389	5.42656	03 29 80 06 03	mairie.villedevantchaumont@orange.fr	21550556100013
+mairie:c6586e7c-91cb-44df-a512-64a084c48cc3	mairie	Mairie de Grimaucourt-en-Woëvre		4 rue de la Mairie	55400	Grimaucourt-en-Woëvre	49.17362	5.55663	03 29 88 35 39	grimaucourtenwoevre@orange.fr	21550219600011
+mairie:c66d8a2e-a4c9-45c1-a562-f2bf8df148bf	mairie	Mairie de Tailly		1 rue de l'Église	08240	Tailly	49.43522	5.08267	03 24 30 02 22	mairie.tailly@wanadoo.fr	21080398700010
+mairie:c6d7198c-cede-4012-a620-0e1fe094d894	mairie	Mairie de Fontaines-Saint-Clair		2 rue du Petit-Paris	55110	Fontaines-Saint-Clair	49.36915	5.23450	03 29 80 83 07	mairie.fontainesaintclair@orange.fr	21550192500014
+mairie:c89b9f8f-bf03-4fd4-a42f-dffb5f36da5d	mairie	Mairie de Souilly		22 voie Sacrée	55220	Souilly	49.02802	5.28596	03 29 80 52 76	mairie.souilly@orange.fr	21550498600013
+mairie:c925aac0-6a4b-4be5-a053-64ff6916955e	mairie	Mairie de Onville		1 rue de la Mairie	54890	Onville	49.01575	5.97035	03 83 81 80 54	mairie-onville@wanadoo.fr	21540410400014
+mairie:c9299f7e-33d0-4dff-9409-087c0e6639fb	mairie	Mairie de Vaux-lès-Palameix		5 place de la Fontaine	55300	Vaux-lès-Palameix	49.01842	5.53857	03 29 90 15 75	mairie.vauxlespalameix@orange.fr	21550842500018
+mairie:ca72bf06-d8e7-48ee-ab65-dbbf26f6f526	mairie	Mairie de Jeandelize		51 rue de Verdun	54800	Jeandelize	49.16240	5.79103	03 82 33 83 18	mairie.jeandelize@wanadoo.fr	21540277700019
+mairie:cba3ab5d-c4c5-4992-81aa-65ab27d6e8cb	mairie	Mairie de Saint-Ail		4 rue des Jardins	54580	Saint-Ail	49.18003	5.99735	03 82 22 72 33	commune@saint-ail54.fr	21540469000012
+mairie:ccc9a293-87ab-49ab-8faf-2d8f1a9d883b	mairie	Mairie de Parfondrupt		3 rue Principale	55400	Parfondrupt	49.15667	5.72653	03 29 87 22 58	mairie.parfondrupt@orange.fr	21550400200019
+mairie:ccfde8c2-e8b6-4f77-9a46-6d3543aa902c	mairie	Mairie de Saint-Supplet		1 rue de la Mairie	54620	Saint-Supplet	49.38203	5.73566	03 82 89 60 07	saint.supplet@wanadoo.fr	21540489800011
+mairie:cda9fef7-9dbd-417d-81a2-d47572f3d1d0	mairie	Mairie de Thil		6 place du 8-Mai-1945	54880	Thil	49.47297	5.90742	03 82 89 45 92	Mairie@ville-thil54.fr	21540521800011
+mairie:cdbaa42b-325e-4e3a-ba17-8a05ba2c1a2f	mairie	Mairie de Douzy		2 place du 11-Novembre	08140	Douzy	49.66945	5.04349	03 24 26 31 48	secretariat@douzy.fr	20005343700014
+mairie:ce4004b0-f061-4980-b99c-c45cba149660	mairie	Mairie de Malavillers		1 rue d'Audun-le-Roman	54560	Malavillers	49.35636	5.87025	03 82 21 60 75	malavillers@wanadoo.fr	21540337900013
+mairie:cea85e47-45ec-4363-8936-001bbb05701f	mairie	Mairie de Malandry		Rue des Sept-Fontaines	08370	Malandry	49.57885	5.19510	03 24 22 09 17	mairie.malandry@wanadoo.fr	21080242700018
+mairie:ceb18bee-1cce-439d-8e2e-27fc5fea93d9	mairie	Mairie de Fresnes-en-Woëvre		6 place du Général-Margueritte	55160	Fresnes-en-Woëvre	49.09574	5.63121	03 29 87 31 47	fresnes.mairie@wanadoo.fr	21550198200015
+mairie:cededa38-0722-4cc1-9718-f572100e302d	mairie	Mairie de Sommedieue		4 place de la Mairie	55320	Sommedieue	49.08549	5.46355	03 29 87 61 46	mairiedesommedieue@gmail.com	21550492900013
+mairie:cf3294aa-b305-4879-8fc3-6d602882e38e	mairie	Mairie de Montmédy		1 place Raymond-Poincaré	55600	Montmédy	49.51948	5.36669	03 29 80 10 40	mairie@montmedy.fr	21550351700017
+mairie:cf7c4382-5203-418d-bed3-d0669126265f	mairie	Mairie de Hussigny-Godbrange		1 rue du Maréchal-Foch	54590	Hussigny-Godbrange	49.49323	5.87259	03 82 44 40 16	mairiedehussigny@orange.fr	21540270200017
+mairie:d106d416-8b16-4a36-94cb-b3917a728b04	mairie	Mairie de Thonne-la-Long		17 Grande-Rue	55600	Thonne-la-Long	49.56180	5.42266	03 29 88 92 52	thonne-la-long-mairie@wanadoo.fr	21550508200010
+mairie:d1aa0740-4da9-4b24-aa32-616428fc6b6f	mairie	Mairie de Wiseppe		5 Grande-Rue	55700	Wiseppe	49.45683	5.17344	03 29 80 42 08	wiseppe.mairie@wanadoo.fr	21550582700018
+mairie:d1b3ff12-1f88-49dd-9f61-bae1597ffe7e	mairie	Mairie de Inor		17 route Principale	55700	Inor	49.54608	5.16341	03 29 80 41 49	commune.inor@wanadoo.fr	21550250100012
+mairie:d28d4317-fde6-4712-853b-8c2164dfb1bf	mairie	Mairie de Saint-Marcel		106 rue Blantoc	54800	Saint-Marcel	49.12180	5.95437	03 72 61 17 13	mairiedesaintmarcel@west-telecom.com	21540478100019
+mairie:d2d022d2-2947-4cc4-8488-7f93369e1662	mairie	Mairie de Bonzée		3 place de l'Église	55160	Bonzée	49.09596	5.59374	03 29 87 30 38	mairiedebonzee@orange.fr	20004091300010
+mairie:d36689ae-2edf-4bdb-abf3-a4764cce8544	mairie	Mairie de Herbeuville		1 place de la Mairie	55210	Herbeuville	49.04577	5.63690	03 29 87 38 13	herbeuville.mairie@orange.fr	21550243600011
+mairie:d3bf2cf8-f2c7-49df-9aef-f640203460f0	mairie	Mairie de Forges-sur-Meuse		Place Raymond-Poincaré	55110	Forges-sur-Meuse	49.26283	5.29077	03 29 85 81 53	mairie.forges.55@wanadoo.fr	21550193300018
+mairie:d3d337f1-0ba8-4d7c-a32c-0e509f1c33c1	mairie	Mairie de Ippécourt		2 bis rue Basse	55220	Ippécourt	49.03605	5.20889		mairie.ippecourt55220@orange.fr	21550251900014
+mairie:d401e39e-faa9-4b64-b563-3116e88d81db	mairie	Mairie de Lachaussée		2 rue des Hongres	55210	Lachaussée	49.03677	5.81949	03 29 45 98 78	mairie.lachaussee@gmail.com	21550267500014
+mairie:d4dcb27d-1de0-4a34-b8be-e7e747daef4e	mairie	Mairie de Chattancourt		2 Petite-Rue	55100	Chattancourt	49.21664	5.26736	03 29 85 02 48	mairie-chattancourt@grandverdun.fr	21550106500019
+mairie:d5038307-85f0-45a2-b36c-649750e50574	mairie	Mairie de Morgemoulin		Route d'Étain	55400	Morgemoulin	49.23256	5.58175	03 29 87 14 59	commune.morgemoulin@orange.fr	21550357400018
+mairie:d50661fe-8054-4c4d-9213-f2c9894b9fa5	mairie	Mairie de Tressange		2 place Charles-de-Gaulle	57710	Tressange	49.40247	5.98018	03 82 59 10 30	mairie@tressange.fr	21570678900017
+mairie:d589f352-85c1-4f7b-805b-40cb23049d13	mairie	Mairie de Watronville		5 rue Principale	55160	Watronville	49.13760	5.53944	03 29 88 32 07	mairiewatronville@orange.fr	21550579300012
+mairie:d5ef2ae0-62ca-46a5-aaa1-fc5eb8c40032	mairie	Mairie de Vaudoncourt		14 route de Billy	55230	Vaudoncourt	49.31781	5.64792	03 29 85 94 51	commune.de.vaudoncourt@wanadoo.fr	21550535500010
+mairie:d67b65e9-52b8-4bbd-8460-4e7a93cd34f0	mairie	Mairie de Juvigny-sur-Loison		3 rue Grande	55600	Juvigny-sur-Loison	49.46679	5.33977	03 29 88 16 37	juvignysurloison@gmail.com	21550262600017
+mairie:d6e59e4b-25a5-493e-adac-fd222b87fade	mairie	Mairie de Mouilly		9 rue Basse	55320	Mouilly	49.04984	5.53319	03 29 85 24 11	mairiedemouilly@gmail.com	21550360800014
+mairie:d810ce50-15fd-4201-aa78-f31230c527e0	mairie	Mairie de Rouvrois-sur-Othain		3 rue de la Mairie	55230	Rouvrois-sur-Othain	49.37747	5.63036	03 29 85 97 40	commune.rouvrois@gmail.com	21550445700015
+mairie:d8dd75e7-eb1b-48bd-b34b-21aee18fa962	mairie	Mairie de Hagéville		1 rue Claire Roman	54470	Hagéville	49.03160	5.86124	03 82 33 70 59	mairie.hageville@orange.fr	21540244700019
+mairie:d92fd69b-0704-42d8-96f7-fcc3b11ba21b	mairie	Mairie de Mangiennes		24 Grande-Rue	55150	Mangiennes	49.35532	5.52689	03 29 88 07 04	communedemangiennes@orange.fr	21550316000016
+mairie:d99cc4d5-e9f5-4bb0-ad07-9f9043ade7af	mairie	Mairie de Avril		4 rue de la Mairie	54150	Avril	49.28800	5.96455	03 82 46 00 75	administration@mairieavril.fr	21540036700011
+mairie:da7398a2-efa9-4fe9-a82b-663f118c3ce4	mairie	Mairie de Éton		4 rue du Bois	55240	Éton	49.27444	5.67950	03 29 85 30 12	mairie.eton.55@orange.fr	21550182600014
+mairie:dae6fb93-f73c-4535-bbfa-6f7514e6d62b	mairie	Mairie de Pouilly-sur-Meuse		1 place de la Mairie	55700	Pouilly-sur-Meuse	49.54014	5.10915	03 29 80 38 25	mairie@pouillysurmeuse.fr	21550408500014
+mairie:dafd395d-5e75-4942-bcf2-7997a2f68cb9	mairie	Mairie de Moutiers		8 rue de Metz	54660	Moutiers	49.23130	5.96487	03 82 46 08 76	mairie@ville-moutiers.com	21540391600012
+mairie:db588eef-5954-4347-af1f-191dca333d89	mairie	Mairie de Linay		2 place de la Mairie	08110	Linay	49.61528	5.22294	03 24 22 25 85	commune-de-linay@wanadoo.fr	21080231000016
+mairie:dcef7c58-6827-49d9-a8d0-0832f79fafc3	mairie	Mairie de Lemmes		14 Grande-Rue	55220	Lemmes	49.06765	5.28624	03 29 80 54 30	commune-de-lemmes@orange.fr	21550286500011
+mairie:de1ae154-d66a-4723-815b-b336e2a59d9b	mairie	Mairie de Fresnois-la-Montagne		1 bis rue de la Huilière	54260	Fresnois-la-Montagne	49.49267	5.64833	03 82 26 77 14	mairie@commune-fresnois.fr	21540212400048
+mairie:de53ac15-ba6a-4b79-92f4-c983c31b02d0	mairie	Mairie de Tremblois-lès-Carignan		Rue Maréchal-Foch	08110	Tremblois-lès-Carignan	49.65802	5.25616	03 24 22 68 58	mairie.detrembloislescarignan@orange.fr	21080418300015
+mairie:dea74703-eb39-4894-8f19-8c4a65ff4cf1	mairie	Mairie de Villers-le-Rond		2 place de la Mairie	54260	Villers-le-Rond	49.46377	5.48840	03 82 26 68 06	mairie.villerslerond@orange.fr	21540576200018
+mairie:df13baf1-5abe-4808-8c60-c7805b005afc	mairie	Mairie de Vigneul-sous-Montmédy		6 rue de la Mairie	55600	Vigneul-sous-Montmédy	49.50948	5.33321	09 62 17 12 57	mairie.vigneul.so@orange.fr	21550552000019
+mairie:e0a135d8-0ad5-40f9-a787-200ea1c8fcf2	mairie	Mairie de Clermont-en-Argonne		Place de la République	55120	Clermont-en-Argonne	49.10540	5.06975	03 29 87 41 15	mairie@clermont-en-argonne.fr	21550117200013
+mairie:e1957d9e-b3d2-4376-af55-c542822e306c	mairie	Mairie de Saint-Hilaire-en-Woëvre		9 bis rue du Moulin-de-Moncelle	55160	Saint-Hilaire-en-Woëvre	49.08133	5.70469	03 29 80 78 92	mairie55sainthilaireenwoevre@wanadoo.fr	20004084800018
+mairie:e1ea9acf-50f5-4cd6-96b1-55c85651f043	mairie	Mairie de Stenay		14 place de la République	55700	Stenay	49.49249	5.18843	03 29 80 30 31	mairie@stenay.fr	21550502500019
+mairie:e3655e7f-013a-44dd-9286-d63b34c6d5eb	mairie	Mairie de Chenières		2 rue de la Corvée	54720	Chenières	49.47280	5.76687	03 82 24 20 80	mairiechenieres@wanadoo.fr	21540127400034
+mairie:e3a3eb6d-129c-409b-a122-e366f8b89618	mairie	Mairie de Villers-sous-Pareid		16 Grande rue	55160	Villers-sous-Pareid	49.12437	5.73395	03 29 87 51 96	mairie.villers.sous.pareid@wanadoo.fr	21550565200010
+mairie:e453941d-5cd3-4f81-b72a-0f52d3b9d544	mairie	Mairie de Doncourt-lès-Longuyon		5 rue de la Victoire	54620	Doncourt-lès-Longuyon	49.44023	5.71258	03 82 89 79 23	mairie-doncourt@orange.fr	21540172000010
+mairie:e4c02fd2-f13b-4fc3-9257-df2a057b87da	mairie	Mairie de Pure		Grande-Rue	08110	Pure	49.66720	5.19214	03 24 22 02 03	mairiedepure@gmail.com	21080314400018
+mairie:e4f0f092-8bf3-4947-8c16-f3dd6861bc85	mairie	Mairie de Charency-Vezin		2 rue de la Poste	54260	Charency-Vezin	49.48165	5.51186	03 82 26 65 20	mairiecharencyvezin@orange.fr	21540118300011
+mairie:e50f75f8-7182-4cf4-be9f-84cbff0d4c29	mairie	Mairie de Mercy-le-Haut		77 rue de Boudrezy	54560	Mercy-le-Haut	49.36881	5.82547	03 82 21 61 04	contact@mercy-le-haut.fr	21540363500018
+mairie:e6149fb9-8591-45fc-b366-5de3bc1d12d9	mairie	Mairie de Hannonville-sous-les-Côtes		24 rue Froide	55210	Hannonville-sous-les-Côtes	49.04038	5.65982	03 29 87 33 08	mairie55hannonville@gmail.com	21550228700018
+mairie:e772b236-50da-4df2-9353-bf6a032847f0	mairie	Mairie de Euilly-et-Lombut		19 Grand'Rue	08210	Euilly-et-Lombut	49.62921	5.12032	03 24 26 54 33	mairie.euilly-lombut@wanadoo.fr	21080144500011
+mairie:e8905260-fe2d-46ae-b773-5f8f86991ab3	mairie	Mairie de Passavant-en-Argonne		38 Grande-Rue	51800	Passavant-en-Argonne	49.02215	5.00233	03 26 60 20 45	passavant.argonne@wanadoo.fr	21510392000017
+mairie:e97a122d-a652-4563-afca-cc2cf4da6975	mairie	Mairie de Julvécourt		8 bis Petite-Rue	55120	Julvécourt	49.06258	5.19151	03 29 86 08 75	commune.julvecourt@orange.fr	21550260000012
+mairie:ec1ed441-4f8a-4714-a18b-59de8c6e9e8a	mairie	Mairie de Olley		6 rue Pasteur	54800	Olley	49.16497	5.76156	03 82 33 83 20	secret.mairieolley@orange.fr	21540408800019
+mairie:ec8cd1e5-251c-4979-99fe-e66be0272351	mairie	Mairie de Réville-aux-Bois		10 rue des Vignes	55150	Réville-aux-Bois	49.34730	5.35679	03 29 85 64 09	mairierevilleauxbois@wanadoo.fr	21550428300015
+mairie:ecf6a613-83fd-4dfc-94fc-2865cd851ac4	mairie	Mairie de Esnes-en-Argonne		2 rue du Château	55100	Esnes-en-Argonne	49.20747	5.21093	09 71 48 71 10	mairie@esnes-en-argonne.fr	21550180000019
+mairie:ecf7fac0-241a-4836-ad5d-e7f124a89ef0	mairie	Mairie de Damloup		2 rue de la Lauffée	55400	Damloup	49.20094	5.49120	03 29 88 37 92	mairie-de-damloup@wanadoo.fr	21550143800018
+mairie:ed78a0e6-aa14-4fc6-8de7-494d30c99f72	mairie	Mairie de Beaulieu-en-Argonne		19 Grande-Rue	55250	Beaulieu-en-Argonne	49.03187	5.06723		beaulieuenargonne@orange.fr	21550038000013
+mairie:edafb3d2-4c76-4f8a-8c5d-4065a3e4f51c	mairie	Mairie de Sancy		2 rue de l'École	54560	Sancy	49.34733	5.92499	03 82 21 66 41	mairie.sancy@ornethd.fr	21540491400016
+mairie:ee83d369-0176-489b-b771-e2d440b3c649	mairie	Mairie de Nouillonpont		2 rue François-Oefele	55230	Nouillonpont	49.35822	5.64028	03 29 85 90 75	mairie-nouillonpont@orange.fr	21550387100018
+mairie:eee4d854-8355-4765-89ee-5e7830835297	mairie	Mairie de Muzeray		5 rue Raymond-Poincaré	55230	Muzeray	49.33872	5.62264	03 29 85 96 32	commune-de-muzeray@orange.fr	21550367300018
+mairie:ef83b1a4-1c8f-41a4-8381-7943027da943	mairie	Mairie de Herbeuval		Place du Village	08370	Herbeuval	49.60289	5.33941	03 24 22 64 24	mairie-herbeuval@wanadoo.fr	21080205400010
+mairie:efab6e12-04dd-43b1-9b1d-3190a582fd4d	mairie	Mairie de Moineville		40 rue de la Mairie	54580	Moineville	49.20634	5.94548	03 82 46 14 92	accueil@moineville54.fr	21540371800012
+mairie:f0c7461a-28b3-4a9a-b3cf-bb77e587454a	mairie	Mairie de Margut		14 bis rue de Verdun	08370	Margut	49.58369	5.25940	03 24 22 61 00	mairie-margut@wanadoo.fr	21080248400019
+mairie:f151cb1e-e44e-4d23-a59e-ecd847f4f4e3	mairie	Mairie de Crusnes		2 rue de la Mairie	54680	Crusnes	49.43443	5.91554	03 82 89 30 03	mairiedecrusnes@wanadoo.fr	21540149800013
+mairie:f1c06aaa-2d43-4082-815d-10f175a5ba0d	mairie	Mairie de Ronvaux		1 place de Vierzon	55160	Ronvaux	49.13010	5.55442	03 29 87 36 06	mairie.ronvaux55@gmail.com	21550439000018
+mairie:f1c31748-8c67-4ee7-81a0-0a396fa0b772	mairie	Mairie de Tronville		16 Grand'Rue	54800	Tronville	49.08577	5.92098	03 82 33 96 09	communedetronville@wanadoo.fr	21540535800015
+mairie:f24b58a4-ff77-4f24-8212-6b4e130bf283	mairie	Mairie de Bras-sur-Meuse		3 place de la Mairie	55100	Bras-sur-Meuse	49.21012	5.37714	03 29 84 51 59	mairie@bras-sur-meuse.fr	21550073700014
+mairie:f34fd80b-97f1-4b51-b6d7-dafb4a54b90a	mairie	Mairie de Saint-Julien-lès-Gorze		22 Grand'rue	54470	Saint-Julien-lès-Gorze	49.01459	5.89956	03 82 33 75 27	stjulienlesgorze@wanadoo.fr	21540477300016
+mairie:f3c33418-f2e6-406c-a7fb-759ca550e024	mairie	Mairie de Mouaville		2 rue du Château-d'Eau	54800	Mouaville	49.21026	5.76750	03 82 33 85 04	mairiemouaville@orange.fr	21540389000019
+mairie:f4155d13-baf3-43d2-b7e5-70e7b14b2469	mairie	Mairie de Sivry-sur-Meuse		67 route Nationale	55110	Sivry-sur-Meuse	49.32111	5.26848	03 29 85 81 94	mairie.sivrysurmeuse@orange.fr	21550490300018
+mairie:f718d739-e20b-4d4e-987a-8f2087752c05	mairie	Mairie de Bayonville		Grande-Rue	08240	Bayonville	49.39591	5.00554	03 24 30 04 32	mairie.bayonville08@gmail.com	21080047000010
+mairie:f75beee6-447a-4a79-95b6-027fbafea403	mairie	Mairie de Affléville		2 rue des Écoles	54800	Affléville	49.26984	5.76171	03 82 21 76 01	mairie@affleville.fr	21540004500013
+mairie:f78b2b3f-0bbf-4bd9-9db0-5b2389b8f516	mairie	Mairie de Longlaville		18 place du 24-Juillet-1897	54810	Longlaville	49.53310	5.79690	03 82 24 50 96	mairie@longlaville.fr	21540321300014
+mairie:f8f506ab-b137-4397-8c13-d9292cdd100b	mairie	Mairie de Vacherauville		15 rue du Colonel-Driant	55100	Vacherauville	49.22130	5.35917	03 29 83 93 97	mairie.vacherauville@orange.fr	21550523100013
+mairie:f8fd0baf-4ff3-48ab-a3d1-877d286bf118	mairie	Mairie de Lanhères		1 bis rue Principale	55400	Lanhères	49.20776	5.71334	03 29 87 09 35	mairiedelanheres@wanadoo.fr	21550280800011
+mairie:f9cd0b15-7805-4ef7-bd53-be161a2a7857	mairie	Mairie de Sapogne-sur-Marche		3 place Gillard	08370	Sapogne-sur-Marche	49.60039	5.31959	03 24 22 62 67	commune.sapmar@wanadoo.fr	21080362300011
+mairie:fb3249ab-c3f0-4eb3-8e2b-6372eada53ab	mairie	Mairie de Bettainvillers		19 rue du Noyer	54640	Bettainvillers	49.29942	5.90625	03 82 21 29 31	mairie.bettainvillers@ornethd.fr	21540066400011
+mairie:fd579632-da96-41eb-8371-c1329cfcdcd2	mairie	Mairie de Liny-devant-Dun		2 place de la Mairie	55110	Liny-devant-Dun	49.35539	5.19726	03 29 80 84 32	liny-dvt-dun.mairie@wanadoo.fr	21550292300018
+mairie:ff2168ac-87c1-4582-8466-a6bd197d0e12	mairie	Mairie de Breux		17 Grand'rue	55600	Breux	49.58301	5.38947	03 29 88 92 95	mairie.breux@orange.fr	21550077800018
+mairie:ff5c8222-81fb-4891-a718-91e93985fb6e	mairie	Mairie de Ambly-sur-Meuse		15 Grande-Rue	55300	Ambly-sur-Meuse	49.01944	5.44314	03 29 85 24 19	mairie-ambly@orange.fr	21550007500019
+mairie:ff76e8ab-b4ec-40aa-a5ef-f579695bc679	mairie	Mairie de Avillers		6 rue de la Mairie	54490	Avillers	49.32406	5.73570	03 82 21 97 25	mairie@avillers.fr	21540033400011
+mairie:fff78c88-87c3-4dc9-8bab-8031b7b99318	mairie	Mairie de Puilly-et-Charbeaux		10 bis route d'Orval	08370	Puilly-et-Charbeaux	49.62962	5.27550	03 24 22 10 47	mairie-puilly-charbeaux@wanadoo.fr	21080312800011
+uai:0080116H	ecole	Ecole primaire		8 rue des Ecoles	08110	Blagny	49.62356	5.18832	03 24 57 35 24	ce.0080116H@ac-reims.fr	
+uai:0080122P	ecole	Ecole primaire		21 rue des Ecoles	08110	Carignan	49.63279	5.16796	03 24 22 01 56	ce.0080122P@ac-reims.fr	
+uai:0080136E	ecole	Ecole primaire		11  ROUTE DE SAINT WALFROY	08370	Margut	49.58391	5.26604	03 24 22 63 52	ce.0080136E@ac-reims.fr	
+uai:0080137F	ecole	Ecole primaire		Grand'rue	08110	Matton-et-Clémency	49.66554	5.20180	03 24 22 18 06	ce.0080137F@ac-reims.fr	
+uai:0080138G	ecole	Ecole primaire		11  RUE DU MOULIN	08110	Messincourt	49.68008	5.15578	03 24 29 04 69	ce.0080138G@ac-reims.fr	
+uai:0080146R	ecole	Ecole élémentaire		GRANDE RUE	08110	Pure	49.67211	5.17404	03 24 22 02 05	ce.0080146R@ac-reims.fr	
+uai:0080412E	ecole	Ecole primaire		6 rue des Cabrits	08210	Beaumont-en-Argonne	49.53945	5.05647	03 24 26 22 87	ce.0080412E@ac-reims.fr	
+uai:0080421P	ecole	Ecole élémentaire		Place Ernest Cardot	08140	Douzy	49.67291	5.03980	03 24 26 35 04	ce.0080421P@ac-reims.fr	
+uai:0080438H	ecole	Ecole primaire du Centre		Rue Albert Ollivet	08210	Mouzon	49.60692	5.07279	03 24 26 13 12	ce.0080438H@ac-reims.fr	
+uai:0080664D	ecole	Ecole primaire		Place de la Mairie	08140	Francheval	49.70096	5.04934	03 24 26 48 95	ce.0080664D@ac-reims.fr	
+uai:0080671L	ecole	Ecole primaire		43 petite rue	08140	Pouru-Saint-Remy	49.67923	5.08200	03 24 26 44 86	ce.0080671L@ac-reims.fr	
+uai:0080965F	ecole	Ecole maternelle		17 rue Raoul Pagnier	08140	Douzy	49.67397	5.04190	03 24 26 37 63	ce.0080965F@ac-reims.fr	
+uai:0540125T	ecole	Ecole Primaire Edouard Dreux		1 RUE EDOUARD DREUX	54400	Longwy	49.53002	5.77697	03 82 23 20 81	ce.0540125T@ac-nancy-metz.fr	
+uai:0540146R	ecole	Ecole élémentaire		11 rue des Ecoles	54800	Affléville	49.26982	5.76108	03 82 21 77 65	ce.0540146R@ac-nancy-metz.fr	
+uai:0540152X	ecole	ECOLE ELEMENTAIRE		2 place de la Mairie	54260	Allondrelle-la-Malmaison	49.50973	5.56524	03 82 26 79 19	ce.0540152X@ac-nancy-metz.fr	
+uai:0540178A	ecole	Ecole maternelle Henry Wallon		1  IMPASSE DE LA MATERNELLE	54580	Auboué	49.21150	5.97022	03 82 46 76 83	ce.0540178A@ac-nancy-metz.fr	
+uai:0540219V	ecole	Ecole maternelle François Guizot		5 rue Guizot	54980	Batilly	49.18952	5.96954	03 82 22 68 15	ce.0540219V@ac-nancy-metz.fr	
+uai:0540239S	ecole	Ecole primaire des Paquis		1 rue Jules Ferry	54620	Beuveille	49.43429	5.68956	03 82 89 73 76	ce.0540239S@ac-nancy-metz.fr	
+uai:0540280L	ecole	Ecole élémentaire Louis Pergaud		Avenue du Roi de Rome	54150	Val de Briey	49.25315	5.93969	09 62 66 20 92	ce.0540280L@ac-nancy-metz.fr	
+uai:0540283P	ecole	Ecole élémentaire Jacques Prévert		Rue de la Liberté	54150	Val de Briey	49.25919	5.92923	03 82 46 20 23	ce.0540283P@ac-nancy-metz.fr	
+uai:0540284R	ecole	Ecole maternelle Saint-Exupéry		23 rue de Metz	54150	Val de Briey	49.24535	5.93822	03 82 46 13 96	ce.0540284R@ac-nancy-metz.fr	
+uai:0540285S	ecole	Ecole maternelle Yvonne Imbert		7 rue de la liberte	54150	Val de Briey	49.25902	5.92763	03 82 46 23 75	ce.0540285S@ac-nancy-metz.fr	
+uai:0540320E	ecole	Ecole élémentaire		26 rue de la Mairie	54720	Chenières	49.47119	5.76452	03 82 25 10 41	ce.0540320E@ac-nancy-metz.fr	
+uai:0540337Y	ecole	Ecole primaire Paul Fort		1 rue des Ecoles	54870	Cons-la-Grandville	49.48339	5.70513	03 82 44 90 78	ce.0540337Y@ac-nancy-metz.fr	
+uai:0540339A	ecole	Ecole maternelle Saint-Exupéry		1 rue de Larigaudie	54400	Cosnes-et-Romain	49.52258	5.72192	03 82 24 56 18	ce.0540339A@ac-nancy-metz.fr	
+uai:0540341C	ecole	Ecole élémentaire Jean de la Fontaine		13 rue d'Anjou	54400	Cosnes-et-Romain	49.51881	5.71602	03 82 24 90 69	ce.0540341C@ac-nancy-metz.fr	
+uai:0540396M	ecole	Ecole élémentaire Paul Peche		5 rue Arsène Wanham	54800	Doncourt-lès-Conflans	49.14422	5.93309	09 67 42 43 81	ce.0540396M@ac-nancy-metz.fr	
+uai:0540413F	ecole	Ecole élémentaire Jules Ferry		Rue Verlaine	54680	Errouville	49.42326	5.90689	03 82 89 11 30	ce.0540413F@ac-nancy-metz.fr	
+uai:0540429Y	ecole	Ecole élémentaire		11 rue des Ecoles	54560	Fillières	49.40295	5.84446	03 82 25 00 44	ce.0540429Y@ac-nancy-metz.fr	
+uai:0540504E	ecole	ECOLE PRIMAIRE PUBLIQUE Thomas PESQUET		2 rue du Rouvion	54800	Hatrize	49.19083	5.90877	09 75 12 17 76	ce.0540504E@ac-nancy-metz.fr	
+uai:0540525C	ecole	Ecole maternelle Michael Pellegrini		Allée des Chalets	54440	Herserange	49.51932	5.78334	03 82 24 27 43	ce.0540525C@ac-nancy-metz.fr	
+uai:0540531J	ecole	Ecole maternelle Hélène Defaut		Rue Jeanne d'Arc	54310	Homécourt	49.22425	5.99459	03 82 22 25 85	ce.0540531J@ac-nancy-metz.fr	
+uai:0540532K	ecole	Ecole maternelle Danielle Casanova		84 rue Henri Barbusse	54310	Homécourt	49.22339	5.98004	03 82 22 23 85	ce.0540532K@ac-nancy-metz.fr	
+uai:0540534M	ecole	Ecole maternelle Elsa Triolet		Rue des 4 Vents	54310	Homécourt	49.21568	5.98899	03 82 22 23 69	ce.0540534M@ac-nancy-metz.fr	
+uai:0540543X	ecole	Ecole primaire Jacques Prévert		25 rue Piermantier	54590	Hussigny-Godbrange	49.49506	5.86347	03 82 44 41 36	ce.0540543X@ac-nancy-metz.fr	
+uai:0540552G	ecole	Ecole primaire Jules Ferry		3 rue Jules Ferry	54800	Jarny	49.16401	5.87031	03 82 33 01 74	ce.0540552G@ac-nancy-metz.fr	
+uai:0540553H	ecole	Ecole élémentaire Langevin-Wallon		Rue Clément Humbert	54800	Jarny	49.15978	5.88272	03 82 33 19 04	ce.0540553H@ac-nancy-metz.fr	
+uai:0540569A	ecole	Ecole primaire		51 rue de Verdun	54800	Jeandelize	49.16274	5.79066	03 82 33 85 36	ce.0540569A@ac-nancy-metz.fr	
+uai:0540585T	ecole	Ecole primaire Jean Morette		3 rue Marcon	54800	Labry	49.17166	5.88497	03 82 33 05 45	ce.0540585T@ac-nancy-metz.fr	
+uai:0540590Y	ecole	Ecole maternelle Yves Duteil		4 Grand'Rue	54720	Laix	49.44546	5.78079	03 82 44 04 43	ce.0540590Y@ac-nancy-metz.fr	
+uai:0540609U	ecole	Ecole Primaire Centre		4 rue de Metz	54150	Lantéfontaine	49.24869	5.90472	03 82 46 63 78	ce.0540609U@ac-nancy-metz.fr	
+uai:0540652R	ecole	Ecole élémentaire Hameau de Revemont		13 rue des Ecoles	54260	Viviers-sur-Chiers	49.47847	5.63033	03 82 39 29 30	ce.0540652R@ac-nancy-metz.fr	
+uai:0540655U	ecole	Ecole élémentaire Albert 1er		Avenue Albert 1er	54400	Longwy	49.51598	5.76685	03 82 24 33 37	ce.0540655U@ac-nancy-metz.fr	
+uai:0540671L	ecole	Ecole maternelle Dartein		10 RUE RAYMOND POINCARE	54400	Longwy	49.51883	5.76777	03 82 24 31 83	ce.0540671L@ac-nancy-metz.fr	
+uai:0540672M	ecole	Ecole maternelle Porte de Bourgogne		40 rue Aristide Briand	54400	Longwy	49.52676	5.76368	03 82 23 26 17	ce.0540672M@ac-nancy-metz.fr	
+uai:0540721R	ecole	Ecole élémentaire Robert Dehlinger		2 place de la Mairie Mance	54150	Val de Briey	49.26785	5.91620	03 82 46 28 73	ce.0540721R@ac-nancy-metz.fr	
+uai:0540749W	ecole	Ecole élémentaire Joliot-Curie		Rue des Ecoles	54960	Mercy-le-Bas	49.39049	5.75790	03 82 89 63 34	ce.0540749W@ac-nancy-metz.fr	
+uai:0540764M	ecole	Ecole élémentaire Léon Jacquemaire		4 rue de l'Eglise	54580	Moineville	49.20449	5.94298	03 72 61 62 05	ce.0540764M@ac-nancy-metz.fr	
+uai:0540778C	ecole	Ecole primaire Jules Ferry		54 rue Jeanne d'Arc	54350	Mont-Saint-Martin	49.54011	5.77708	03 82 23 30 80	ce.0540778C@ac-nancy-metz.fr	
+uai:0540789P	ecole	Ecole primaire Georges Sand		rue du 149è RIF	54920	Morfontaine	49.44560	5.83509	03 72 61 19 74	ce.0540789P@ac-nancy-metz.fr	
+uai:0540797Y	ecole	Ecole élémentaire Danielle Casanova		Rue Maréchal Foch	54660	Moutiers	49.23414	5.96456	03 82 46 06 03	ce.0540797Y@ac-nancy-metz.fr	
+uai:0540799A	ecole	Ecole maternelle Joliot-Curie		2 rue Mangin	54660	Moutiers	49.22737	5.96734	03 82 46 07 42	ce.0540799A@ac-nancy-metz.fr	
+uai:0540890Z	ecole	Ecole primaire		36 rue Pasteur	54150	Norroy-le-Sec	49.27938	5.80937	03 82 21 08 23	ce.0540890Z@ac-nancy-metz.fr	
+uai:0540917D	ecole	Ecole élémentaire Jean Zay		89 rue de Verdun	54490	Piennes	49.31027	5.76924	03 82 21 91 96	ce.0540917D@ac-nancy-metz.fr	
+uai:0540920G	ecole	Ecole primaire du Fayel		Rue des Ecoles	54620	Pierrepont	49.41953	5.70503	03 82 89 71 39	ce.0540920G@ac-nancy-metz.fr	
+uai:0540950P	ecole	Ecole primaire		Rue du Gué	54800	Puxieux	49.07711	5.89000	09 64 11 46 91	ce.0540950P@ac-nancy-metz.fr	
+uai:0540988F	ecole	Ecole élémentaire publique		22 GRANDE RUE GDE RUE	54470	Saint-Julien-lès-Gorze	49.01451	5.89956	03 82 33 42 55	ce.0540988F@ac-nancy-metz.fr	
+uai:0541015K	ecole	Ecole maternelle Joliot-Curie		58 rue sous Chatier	54650	Saulnes	49.53174	5.81916	03 82 24 34 88	ce.0541015K@ac-nancy-metz.fr	
+uai:0541026X	ecole	Ecole primaire		16 rue de la Poste	54560	Serrouville	49.39901	5.88653	03 82 21 55 24	ce.0541026X@ac-nancy-metz.fr	
+uai:0541038K	ecole	Ecole primaire		1 PLACE DU GENERAL BIGEARD	54260	Tellancourt	49.50753	5.63370	03 82 26 78 69	ce.0541038K@ac-nancy-metz.fr	
+uai:0541054C	ecole	Ecole Marie Marvingt		Rue de la Fontaine	54190	Tiercelet	49.46175	5.88487	03 82 89 19 85	ce.0541054C@ac-nancy-metz.fr	
+uai:0541081G	ecole	Ecole élémentaire		16 GRANDE RUE	54800	Tronville	49.08566	5.92082	03 82 33 96 09	ce.0541081G@ac-nancy-metz.fr	
+uai:0541086M	ecole	Ecole primaire		21 rue de Fontigny	54870	Ugny	49.47197	5.69769	03 82 44 96 92	ce.0541086M@ac-nancy-metz.fr	
+uai:0541096Y	ecole	Ecole primaire du Val de Mad		Route Nationale	54890	Vandelainville	49.01614	5.97460	03 83 80 00 78	ce.0541096Y@ac-nancy-metz.fr	
+uai:0541132M	ecole	Ecole maternelle		5 rue des Preyons	54620	Ville-au-Montois	49.41072	5.78433	03 82 89 84 92	ce.0541132M@ac-nancy-metz.fr	
+uai:0541150G	ecole	Ecole élémentaire Jules Ferry		16 rue Clémenceau	54190	Villerupt	49.46898	5.92752	03 82 89 43 09	ce.0541150G@ac-nancy-metz.fr	
+uai:0541153K	ecole	Ecole primaire Raymond Poincaré		3 rue Roosevelt	54190	Villerupt	49.47194	5.92850	03 82 89 43 24	ce.0541153K@ac-nancy-metz.fr	
+uai:0541177L	ecole	Ecole maternelle Hameau de Braumont		7 rue des Ecoles	54260	Viviers-sur-Chiers	49.47767	5.63090	03 82 39 29 31	ce.0541177L@ac-nancy-metz.fr	
+uai:0541180P	ecole	Ecole primaire		Rue Joyeuse	54890	Waville	49.00968	5.94934	03 83 80 36 59	ce.0541180P@ac-nancy-metz.fr	
+uai:0541208V	ecole	Ecole élémentaire		57 rue sous-Chatier	54650	Saulnes	49.53215	5.81870	03 82 24 39 11	ce.0541208V@ac-nancy-metz.fr	
+uai:0541212Z	ecole	Ecole élémentaire Albert Iéhlen		2 rue de Marseille	54350	Mont-Saint-Martin	49.54668	5.78844	03 82 23 27 40	ce.0541212Z@ac-nancy-metz.fr	
+uai:0541217E	ecole	Ecole maternelle d'application Jacqueline BRIGIDI-GODEY		Rue de Marseille	54350	Mont-Saint-Martin	49.54670	5.78664	03 82 23 35 01	ce.0541217E@ac-nancy-metz.fr	
+uai:0541275T	ecole	Ecole maternelle 4 vents		Avenue de la Concorde	54440	Herserange	49.52402	5.79858	03 82 24 29 87	ce.0541275T@ac-nancy-metz.fr	
+uai:0541276U	ecole	Ecole maternelle Jacques Cartier		15 rue Emile Zola	54260	Longuyon	49.44046	5.59264	03 82 39 31 49	ce.0541276U@ac-nancy-metz.fr	
+uai:0541277V	ecole	Ecole primaire Pulventeux		Rue de Boismont	54400	Longwy	49.51311	5.75614	06 99 36 11 18	ce.0541277V@ac-nancy-metz.fr	
+uai:0541409N	ecole	Ecole élémentaire Jacques Cartier		Rue Emile Zola	54260	Longuyon	49.44027	5.59238	03 82 39 30 66	ce.0541409N@ac-nancy-metz.fr	
+uai:0541426G	ecole	Ecole maternelle Joseph Bara		2 rue de Verdun	54190	Villerupt	49.46667	5.93315	03 82 89 10 90	ce.0541426G@ac-nancy-metz.fr	
+uai:0541432N	ecole	Ecole maternelle Louise Michel		Rue Louis Papis	54640	Tucquegnieux	49.30342	5.88251	03 82 21 24 76	ce.0541432N@ac-nancy-metz.fr	
+uai:0541483U	ecole	Ecole maternelle Yvonne Imbert		Rue Montesquieu	54800	Jarny	49.15464	5.87707	03 82 33 18 15	ce.0541483U@ac-nancy-metz.fr	
+uai:0541487Y	ecole	Ecole maternelle Bel Arbre		Rue Bossuet	54400	Longwy	49.52170	5.75502	03 82 23 20 11	ce.0541487Y@ac-nancy-metz.fr	
+uai:0541599V	ecole	Ecole maternelle Langevin-Wallon		Rue Clément Humbert	54800	Jarny	49.16054	5.88246	03 82 33 01 59	ce.0541599V@ac-nancy-metz.fr	
+uai:0541600W	ecole	Ecole primaire Jean de La Fontaine		Boulevard du 8 Mai 1945	54350	Mont-Saint-Martin	49.54372	5.78419	03 82 23 27 00	ce.0541600W@ac-nancy-metz.fr	
+uai:0541622V	ecole	Ecole primaire privée Sainte Chrétienne		11 rue Mazelle	54260	Longuyon	49.44977	5.60022	03 82 26 51 26	ce.0541622V@ac-nancy-metz.fr	
+uai:0541624X	ecole	Ecole primaire privée Notre-Dame		5 rue du Parc	54400	Longwy	49.51735	5.76708	03 82 25 99 20	ce.0541624X@ac-nancy-metz.fr	
+uai:0541686P	ecole	Ecole primaire Pierre Brossolette		Rue des Ecoles	54135	Mexy	49.50132	5.77947	03 82 24 90 64	ce.0541686P@ac-nancy-metz.fr	
+uai:0541730M	ecole	Ecole maternelle Elsa Triolet		9 rue Jean Moulin	54490	Piennes	49.30613	5.79125	09 67 86 90 26	ce.0541730M@ac-nancy-metz.fr	
+uai:0541733R	ecole	Ecole maternelle Danielle Casanova		Route Nationale	54960	Mercy-le-Bas	49.38998	5.75603	03 82 89 62 90	ce.0541733R@ac-nancy-metz.fr	
+uai:0541746E	ecole	Ecole élémentaire Cités		35 avenue Cinquieme Avenue	54680	Crusnes	49.43061	5.93344	03 82 89 24 98	ce.0541746E@ac-nancy-metz.fr	
+uai:0541756R	ecole	Ecole primaire Hameau de Heumont		8 A rue des Ecoles	54430	Réhon	49.49482	5.75522	03 82 24 36 91	ce.0541756R@ac-nancy-metz.fr	
+uai:0541763Y	ecole	Ecole primaire Marcel Pagnol		Rue des Ormes	54800	Jarny	49.15925	5.89020	03 82 33 16 96	ce.0541763Y@ac-nancy-metz.fr	
+uai:0541795H	ecole	Ecole primaire Jean de La Fontaine		2 place du 19 Mars 1962	54590	Hussigny-Godbrange	49.49358	5.87148	03 82 44 41 38	ce.0541795H@ac-nancy-metz.fr	
+uai:0541796J	ecole	Ecole primaire Pablo Picasso		Rue Gabriel Péri	54800	Jarny	49.14328	5.88175	03 82 33 12 58	ce.0541796J@ac-nancy-metz.fr	
+uai:0541862F	ecole	Ecole maternelle Emile Duhamel		13 place de la Mairie	54910	Valleroy	49.20991	5.93550	03 82 46 60 97	ce.0541862F@ac-nancy-metz.fr	
+uai:0541893P	ecole	Ecole maternelle Arc en Ciel		14 rue du Stade	54730	Gorcy	49.53707	5.68006	03 82 26 81 74	ce.0541893P@ac-nancy-metz.fr	
+uai:0541899W	ecole	Ecole maternelle Jacques Prévert		Rue Honoré de Balzac	54800	Conflans-en-Jarnisy	49.16214	5.85833	03 82 33 04 16	ce.0541899W@ac-nancy-metz.fr	
+uai:0541909G	ecole	Ecole maternelle		Rue du Parc	54720	Lexy	49.49842	5.73077	03 82 23 61 18	ce.0541909G@ac-nancy-metz.fr	
+uai:0541912K	ecole	Ecole primaire Marie Loizillon		Rue des Pins	54350	Mont-Saint-Martin	49.53626	5.76336	03 82 23 30 83	ce.0541912K@ac-nancy-metz.fr	
+uai:0541942T	ecole	Ecole primaire		15 rue de la République	54111	Mont-Bonvillers	49.32832	5.83432	03 82 21 99 12	ce.0541942T@ac-nancy-metz.fr	
+uai:0541943U	ecole	Ecole élémentaire Jean Morette		Place de la Mairie	54910	Valleroy	49.20972	5.93498	03 82 46 11 30	ce.0541943U@ac-nancy-metz.fr	
+uai:0541944V	ecole	Ecole primaire Paul Langevin		RUE Paul Vaillant Couturier	54190	Villerupt	49.46074	5.93740	03 82 26 20 85	ce.0541944V@ac-nancy-metz.fr	
+uai:0541945W	ecole	Ecole primaire Hervé Bazin		2 place de l'Hôtel de Ville	54790	Val de Briey	49.28541	5.89364	06 47 09 38 25	ce.0541945W@ac-nancy-metz.fr	
+uai:0541979H	ecole	Ecole primaire		5 rue de l'Eglise	54890	Chambley-Bussières	49.04909	5.89947	03 82 33 78 97	ce.0541979H@ac-nancy-metz.fr	
+uai:0541981K	ecole	Ecole primaire Albert Lebrun		Rue des Ecoles	54800	Mars-la-Tour	49.09949	5.88566	03 82 33 91 47	ce.0541981K@ac-nancy-metz.fr	
+uai:0541984N	ecole	Ecole maternelle Cités		5 AVENUE 5 AVENUE	54680	Crusnes	49.43056	5.93334	03 82 89 27 07	ce.0541984N@ac-nancy-metz.fr	
+uai:0542010S	ecole	Ecole primaire Alphonse DAUDET		7 place de la Mairie	54780	Giraumont	49.17055	5.91721	03 82 33 46 00	ce.0542010S@ac-nancy-metz.fr	
+uai:0542011T	ecole	Ecole primaire Louis Pergaud		2 rue des Pâquis	54920	Villers-la-Montagne	49.47244	5.81913	03 82 44 03 07	ce.0542011T@ac-nancy-metz.fr	
+uai:0542051L	ecole	Ecole maternelle Jules FERRY		13 A rue Paul Bruque	54800	Doncourt-lès-Conflans	49.14237	5.93490	03 82 33 50 84	ce.0542051L@ac-nancy-metz.fr	
+uai:0542072J	ecole	Ecole primaire Madeleine Riffaud		Place du Général de Gaulle	54560	Audun-le-Roman	49.36923	5.89526	03 82 21 66 39	ce.0542072J@ac-nancy-metz.fr	
+uai:0542073K	ecole	Ecole primaire		4 rue des Ecoles	54150	Avril	49.28715	5.96553	09 74 36 97 47	ce.0542073K@ac-nancy-metz.fr	
+uai:0542154Y	ecole	Ecole primaire d'application Chadelle		17 rue d'Halanzy	54400	Longwy	49.53185	5.76039	03 82 23 41 43	ce.0542154Y@ac-nancy-metz.fr	
+uai:0542170R	ecole	Ecole primaire Victor Chevalier		6 rue Pasteur	54860	Haucourt-Moulaine	49.48768	5.80599	03 82 24 43 21	ce.0542170R@ac-nancy-metz.fr	
+uai:0542173U	ecole	Ecole élémentaire Albert Camus		3 rue du Colonel Fabien	54490	Piennes	49.30865	5.78426	03 82 21 90 05	ce.0542173U@ac-nancy-metz.fr	
+uai:0542174V	ecole	Ecole primaire Liegey		Rue Jules Ferry	54490	Joudreville	49.29765	5.78486	03 82 21 88 20	ce.0542174V@ac-nancy-metz.fr	
+uai:0542182D	ecole	Ecole élémentaire Henry Barbusse		Rue Barbusse	54310	Homécourt	49.22398	5.97988	03 82 22 22 90	ce.0542182D@ac-nancy-metz.fr	
+uai:0542191N	ecole	Ecole élémentaire Jean Macé		19 rue de Longwy	54720	Lexy	49.50383	5.73363	03 82 25 04 15	ce.0542191N@ac-nancy-metz.fr	
+uai:0542192P	ecole	Ecole primaire Thomas Pesquet		1 rue Guy Môquet	54810	Longlaville	49.53298	5.80100	03 72 26 03 49	ce.0542192P@ac-nancy-metz.fr	
+uai:0542200Y	ecole	Ecole primaire LA MARELLE		26 rue de Beuveille	54720	Cutry	49.47954	5.73970	03 82 25 11 30	ce.0542200Y@ac-nancy-metz.fr	
+uai:0542213M	ecole	Ecole primaire Joliot-Curie		Place Joliot Curie	54190	Villerupt	49.45817	5.92772	03 82 89 02 83	ce.0542213M@ac-nancy-metz.fr	
+uai:0542214N	ecole	Ecole élémentaire Jules Ferry		12 avenue des Tilleuls	54980	Batilly	49.17153	5.96953	03 82 22 44 99	ce.0542214N@ac-nancy-metz.fr	
+uai:0542215P	ecole	Ecole élémentaire Saint-Exupéry		Rue Jean Jacques Rousseau	54800	Jarny	49.15507	5.87611	03 82 33 09 58	ce.0542215P@ac-nancy-metz.fr	
+uai:0542217S	ecole	Ecole primaire Louise Michel		1 avenue O'GORMAN	54260	Longuyon	49.44257	5.60228	03 82 39 30 54	ce.0542217S@ac-nancy-metz.fr	
+uai:0542220V	ecole	Ecole maternelle Mairy Mainville		GRANDE RUE	54150	Mairy-Mainville	49.30357	5.85987	03 82 21 30 00	ce.0542220V@ac-nancy-metz.fr	
+uai:0542226B	ecole	Ecole primaire Jules Vallès		Place Jean Jaurès	54750	Trieux	49.32425	5.93051	03 82 46 56 07	ce.0542226B@ac-nancy-metz.fr	
+uai:0542227C	ecole	Ecole élémentaire Joliot-Curie		7 rue Maurice Thorez	54310	Homécourt	49.21826	5.99251	03 82 22 20 93	ce.0542227C@ac-nancy-metz.fr	
+uai:0542228D	ecole	Ecole élémentaire Jacques Prévert		3 rue Jeanne d'Arc	54730	Gorcy	49.53614	5.68515	03 82 26 80 31	ce.0542228D@ac-nancy-metz.fr	
+uai:0542229E	ecole	Ecole primaire Langevin-Wallon		ALLONDIERES RUE DU 19 MA	54260	Longuyon	49.43666	5.61312	03 82 26 55 92	ce.0542229E@ac-nancy-metz.fr	
+uai:0542233J	ecole	Ecole primaire Emile Zola		Rue Raymond Poincaré	54970	Landres	49.32154	5.80377	03 82 21 92 24	ce.0542233J@ac-nancy-metz.fr	
+uai:0542243V	ecole	Ecole élémentaire Porte de Bourgogne		36 rue Aristide Briand	54400	Longwy	49.52617	5.76363	03 82 23 41 61	ce.0542243V@ac-nancy-metz.fr	
+uai:0542244W	ecole	Ecole primaire Michel Dinet		29 rue Sainte Geneviève	54430	Réhon	49.49797	5.75438	03 82 24 35 58	ce.0542244W@ac-nancy-metz.fr	
+uai:0542270Z	ecole	Ecole élémentaire Landrivaux		Rue de Landrivaux	54440	Herserange	49.52603	5.79546	03 82 24 28 44	ce.0542270Z@ac-nancy-metz.fr	
+uai:0542271A	ecole	Ecole élémentaire Jules Simon		40 rue de Paris	54440	Herserange	49.51712	5.78027	03 82 24 27 93	ce.0542271A@ac-nancy-metz.fr	
+uai:0542281L	ecole	Ecole primaire Paul Langevin		100 RUE PAUL LANGEVIN	54880	Thil	49.47251	5.90474	03 82 89 43 85	ce.0542281L@ac-nancy-metz.fr	
+uai:0542318B	ecole	Ecole élémentaire Albert Lebrun		2 rue Amédée Lamoine	54640	Tucquegnieux	49.31568	5.91399	03 82 20 50 46	ce.0542318B@ac-nancy-metz.fr	
+uai:0542321E	ecole	Ecole Primaire Groupe Scolaire Jean Moulin		Rue de la Meuse-Saint-Charles	54860	Haucourt-Moulaine	49.51525	5.80460	03 82 24 33 55	ce.0542321E@ac-nancy-metz.fr	
+uai:0542345F	ecole	Ecole élémentaire Romain Rolland		1 parc Alexis Leonov	54580	Auboué	49.21049	5.97888	03 82 22 01 90	ce.0542345F@ac-nancy-metz.fr	
+uai:0542346G	ecole	Ecole élémentaire Paul Bert		Place Aristide Briand	54800	Conflans-en-Jarnisy	49.16671	5.85663	03 82 33 18 43	ce.0542346G@ac-nancy-metz.fr	
+uai:0542347H	ecole	Ecole élémentaire Paul Mansard		Avenue Paul Mansard	54400	Longwy	49.52102	5.76189	03 82 23 27 60	ce.0542347H@ac-nancy-metz.fr	
+uai:0542582N	ecole	Ecole de la Vallée de l'Othain		1 rue Irénée Leroy	54260	Saint-Jean-lès-Longuyon	49.45637	5.47102	03 82 26 60 58	ce.0542582N@ac-nancy-metz.fr	
+uai:0550066Y	ecole	Ecole primaire publique		Rue du Pillon	55230	Rouvrois-sur-Othain	49.38169	5.62732	03 29 85 92 74	ce.0550066Y@ac-nancy-metz.fr	
+uai:0550074G	ecole	Ecole primaire de la tour		29 bis rue Raymond Poincaré	55270	Montfaucon-d'Argonne	49.27206	5.13257	03 29 85 13 06	ce.0550074G@ac-nancy-metz.fr	
+uai:0550077K	ecole	Ecole élémentaire publique		10 rue PETITE RUE	55110	Consenvoye	49.28793	5.28514	03 29 85 85 87	ce.0550077K@ac-nancy-metz.fr	
+uai:0550082R	ecole	Ecole maternelle Les Volettes		82 route Nationale	55110	Sivry-sur-Meuse	49.32126	5.26856	03 29 85 87 11	ce.0550082R@ac-nancy-metz.fr	
+uai:0550086V	ecole	Ecole maternelle publique		22 rue de la Pièce Madame	55600	Montmédy	49.52274	5.36523	03 29 80 11 09	ce.0550086V@ac-nancy-metz.fr	
+uai:0550128R	ecole	Ecole primaire publique		Place de la Mairie	55700	Laneuville-sur-Meuse	49.49135	5.16389	03 29 80 47 73	ce.0550128R@ac-nancy-metz.fr	
+uai:0550137A	ecole	Ecole primaire publique		10 bis rue DE LA CROUEE	55230	Spincourt	49.33008	5.66851	03 29 85 95 06	ce.0550137A@ac-nancy-metz.fr	
+uai:0550407U	ecole	Ecole primaire publique Les Coutiats		10 route de Woël	55210	Saint-Maurice-sous-les-Côtes	49.01824	5.68123	09 77 24 87 79	ce.0550407U@ac-nancy-metz.fr	
+uai:0550456X	ecole	Ecole élémentaire publique		9 rue du Moulin	55300	Troyon	49.00323	5.46426	03 29 85 22 33	ce.0550456X@ac-nancy-metz.fr	
+uai:0550545U	ecole	Ecole maternelle publique		5 rue du Cul de Sac	55100	Sivry-la-Perche	49.14453	5.25148	03 29 86 92 51	ce.0550545U@ac-nancy-metz.fr	
+uai:0550560K	ecole	Ecole primaire publique Ligier Richier		8 rue de Recourt	55220	Souilly	49.02727	5.28634	03 29 80 55 96	ce.0550560K@ac-nancy-metz.fr	
+uai:0550568U	ecole	Ecole primaire publique Alfred Pettazzoni		41 rue de Verdun	55320	Les Monthairons	49.05341	5.41054	03 72 61 05 00	ce.0550568U@ac-nancy-metz.fr	
+uai:0550570W	ecole	Ecole élémentaire publique De Nixéville		4 rue Haute du Peché	55120	Nixéville-Blercourt	49.10951	5.27484	03 29 86 82 48	ce.0550570W@ac-nancy-metz.fr	
+uai:0550575B	ecole	Ecole élémentaire publique		3 rue de l'Eau	55220	Tilly-sur-Meuse	49.00495	5.44060	03 72 85 01 51	ce.0550575B@ac-nancy-metz.fr	
+uai:0550579F	ecole	Ecole maternelle publique		6 rue du Château	55160	Fresnes-en-Woëvre	49.09394	5.63160	03 29 87 31 49	ce.0550579F@ac-nancy-metz.fr	
+uai:0550598B	ecole	Ecole maternelle publique Le Petit Prince		Rue de la Vignette	55400	Etain	49.21042	5.64191	03 29 87 18 73	ce.0550598B@ac-nancy-metz.fr	
+uai:0550620A	ecole	Ecole maternelle publique Jules Ferry		45 avenue Jules Ferry	55100	Verdun	49.15124	5.39442	03 29 84 36 46	ce.0550620A@ac-nancy-metz.fr	
+uai:0550629K	ecole	Ecole primaire publique Danielle Mitterrand		Place Commandant Galland	55100	Verdun	49.15663	5.39054	03 29 86 08 08	ce.0550629K@ac-nancy-metz.fr	
+uai:0550635S	ecole	Ecole maternelle publique Jacques Prévert		Allée du Dragon	55100	Verdun	49.15005	5.40222	03 29 84 32 44	ce.0550635S@ac-nancy-metz.fr	
+uai:0550636T	ecole	Ecole maternelle publique		15 rue GRANDE RUE	55300	Ambly-sur-Meuse	49.01944	5.44329	03 29 85 21 12	ce.0550636T@ac-nancy-metz.fr	
+uai:0550679P	ecole	Ecole primaire publique		122 rue de la République	55120	Dombasle-en-Argonne	49.13813	5.19224	03 29 86 81 36	ce.0550679P@ac-nancy-metz.fr	
+uai:0550682T	ecole	Ecole primaire publique Michèle Drouet		64 rue Bancelin	55120	Les Islettes	49.10907	5.00438	03 29 88 21 83	ce.0550682T@ac-nancy-metz.fr	
+uai:0550692D	ecole	Ecole élémentaire publique		12 rue Haute	55100	Béthelainville	49.16601	5.23193	03 29 86 92 13	ce.0550692D@ac-nancy-metz.fr	
+uai:0550693E	ecole	Ecole maternelle publique Arc en Ciel		5 chemin du Paquis	55100	Bras-sur-Meuse	49.20856	5.37516	03 29 83 71 97	ce.0550693E@ac-nancy-metz.fr	
+uai:0550696H	ecole	Ecole élémentaire publique		2 place Poincaré	55100	Fromeréville-les-Vallons	49.15895	5.28785	03 29 86 92 55	ce.0550696H@ac-nancy-metz.fr	
+uai:0550705T	ecole	Ecole élémentaire publique Georges Brassens		14 rue Sylvain Bailleux	55600	Montmédy	49.52158	5.36678	03 29 80 04 57	ce.0550705T@ac-nancy-metz.fr	
+uai:0550706U	ecole	Ecole primaire publique Des Trois Vallées		Route de Montquintin	55600	Ecouviez	49.52858	5.45935	03 29 80 22 18	ce.0550706U@ac-nancy-metz.fr	
+uai:0550712A	ecole	Ecole maternelle publique		Place de la Mairie	55100	Belrupt-en-Verdunois	49.14201	5.44160	03 29 86 32 74	ce.0550712A@ac-nancy-metz.fr	
+uai:0550756Y	ecole	Ecole maternelle publique Charles Perrault		41 avenue Gaston Demenois	55430	Belleville-sur-Meuse	49.17333	5.38980	03 29 84 26 56	ce.0550756Y@ac-nancy-metz.fr	
+uai:0550757Z	ecole	Ecole maternelle publique Langevin		46 rue Marcel Cachin	55240	Bouligny	49.28809	5.75653	03 29 87 92 44	ce.0550757Z@ac-nancy-metz.fr	
+uai:0550783C	ecole	Ecole primaire privée Sainte Marie		18 rue Jeanne d'Arc	55700	Stenay	49.49200	5.18620	03 29 80 31 73	ce.0550786F@aceslor.fr	
+uai:0550786F	ecole	Ecole primaire privée Sainte Anne		24 rue des Prêtres	55100	Verdun	49.15973	5.38062	03 29 83 36 50	ce.0550786F@aceslor.fr	
+uai:0550798U	ecole	Ecole maternelle publique		18 boulevard Micheler	55120	Clermont-en-Argonne	49.10787	5.07399	03 29 88 43 99	ce.0550798U@ac-nancy-metz.fr	
+uai:0550807D	ecole	Ecole élémentaire publique		12 rue Thiers	55120	Clermont-en-Argonne	49.10653	5.07316	03 29 87 46 80	ce.0550807D@ac-nancy-metz.fr	
+uai:0550822V	ecole	Ecole primaire publique		Place du Maréchal Gérard	55150	Damvillers	49.34325	5.39998	03 29 85 60 86	ce.0550822V@ac-nancy-metz.fr	
+uai:0550824X	ecole	Ecole élémentaire publique De la Woëvre		Rue du Château	55160	Fresnes-en-Woëvre	49.09341	5.63194	03 29 87 31 59	ce.0550824X@ac-nancy-metz.fr	
+uai:0550827A	ecole	Ecole primaire publique Les Petits Moulins		Place Saint-Benoît	55600	Marville	49.45377	5.45856	03 29 88 15 14	ce.0550827A@ac-nancy-metz.fr	
+uai:0550831E	ecole	Ecole élémentaire publique Village		15 rue de la Libération	55840	Thierville-sur-Meuse	49.17084	5.35281	03 29 86 72 69	ce.0550831E@ac-nancy-metz.fr	
+uai:0550832F	ecole	Ecole maternelle publique Centre		Place Eugène Goubet	55840	Thierville-sur-Meuse	49.16702	5.35519	03 29 86 46 73	ce.0550832F@ac-nancy-metz.fr	
+uai:0550834H	ecole	Ecole Jean Babin		26 rue de Tabur	55270	Varennes-en-Argonne	49.22751	5.03643	03 29 80 75 06	ce.0550834H@ac-nancy-metz.fr	
+uai:0550869W	ecole	Ecole primaire publique Jardin Fontaine		21 avenue Pierre Goubet	55840	Thierville-sur-Meuse	49.16417	5.36402	03 29 86 71 65	ce.0550869W@ac-nancy-metz.fr	
+uai:0550898C	ecole	Ecole primaire publique Pierre Méchin		Place de la République	55100	Dugny-sur-Meuse	49.10720	5.38694	03 72 85 01 48	ce.0550898C@ac-nancy-metz.fr	
+uai:0550900E	ecole	Ecole élémentaire publique Maginot		Place Maginot	55430	Belleville-sur-Meuse	49.17469	5.37993	03 29 84 25 87	ce.0550900E@ac-nancy-metz.fr	
+uai:0550916X	ecole	Ecole élémentaire publique Robespierre		123 rue de la Libération	55240	Bouligny	49.29075	5.72630	03 29 87 92 42	ce.0550916X@ac-nancy-metz.fr	
+uai:0550924F	ecole	Ecole primaire publique		Rue des Ecoles	55320	Dieue-sur-Meuse	49.06942	5.42402	03 72 85 01 46	ce.0550924F@ac-nancy-metz.fr	
+uai:0550926H	ecole	Ecole primaire publique Porte de France		Allée des Soupirs	55100	Verdun	49.16098	5.37792	03 29 86 20 67	ce.0550926H@ac-nancy-metz.fr	
+uai:0550972H	ecole	Ecole élémentaire publique		Rue du Château	55320	Génicourt-sur-Meuse	49.03545	5.43928	03 29 87 62 09	ce.0550972H@ac-nancy-metz.fr	
+uai:0550976M	ecole	Ecole élémentaire publique Jules Ferry		45 avenue Jules Ferry	55100	Verdun	49.15167	5.39511	03 29 84 31 39	ce.0550976M@ac-nancy-metz.fr	
+uai:0550977N	ecole	Ecole maternelle publique De Blercourt		2 rue DE LA GRAND	55120	Nixéville-Blercourt	49.11148	5.23732	03 29 86 81 41	ce.0550977N@ac-nancy-metz.fr	
+uai:0550982U	ecole	Ecole primaire publique		1 place DU HAUT RELAIS	55700	Mouzay	49.46341	5.21480	03 29 80 60 33	ce.0550982U@ac-nancy-metz.fr	
+uai:0550988A	ecole	Ecole élémentaire publique Le Grand Meaulnes		19 rue des Ecoles	55400	Etain	49.21330	5.64067	03 29 87 22 81	ce.0550988A@ac-nancy-metz.fr	
+uai:0550995H	ecole	Ecole primaire publique Edgar Gascon		2 rue des Ecoles	55100	Haudainville	49.12628	5.42284	03 29 84 58 77	ce.0550995H@ac-nancy-metz.fr	
+uai:0550996J	ecole	Ecole élémentaire publique Albert Toussaint		5 rue Albert Toussaint	55700	Stenay	49.49354	5.18611	03 29 80 31 49	ce.0550996J@ac-nancy-metz.fr	
+uai:0551003S	ecole	Ecole primaire publique		Rue des Ecoles	55320	Sommedieue	49.08549	5.46232	03 29 87 67 83	ce.0551003S@ac-nancy-metz.fr	
+uai:0551012B	ecole	Ecole primaire publique		9 rue la Ruelle	55320	Ancemont	49.07192	5.40721	03 72 85 01 61	ce.0551012B@ac-nancy-metz.fr	
+uai:0551013C	ecole	Ecole primaire publique Glorieux		Avenue Georges Clemenceau	55100	Verdun	49.15934	5.36561	03 29 86 15 60	ce.0551013C@ac-nancy-metz.fr	
+uai:0551030W	ecole	Ecole élémentaire publique Louise Michel		22 rue Romain Rolland	55100	Verdun	49.15155	5.40112	03 29 84 48 57	ce.0551030W@ac-nancy-metz.fr	
+uai:0551051U	ecole	Ecole primaire publique Bernard Courtaux		Route de Milly	55110	Dun-sur-Meuse	49.39147	5.19220	03 29 80 99 99	ce.0551051U@ac-nancy-metz.fr	
+uai:0551052V	ecole	Ecole primaire publique Jean de la Fontaine		19 rue du Château	55400	Eix	49.17962	5.49751	03 29 88 36 14	ce.0551052V@ac-nancy-metz.fr	
+uai:0551069N	ecole	Ecole primaire publique		Route de Han les Juvigny	55600	Juvigny-sur-Loison	49.46674	5.33608	03 29 88 16 46	ce.0551069N@ac-nancy-metz.fr	
+uai:0551070P	ecole	Ecole élémentaire publique La Clé des Champs		21 rue sous le Moulin	55100	Charny-sur-Meuse	49.21140	5.36237		ce.0551070P@ac-nancy-metz.fr	
+uai:0551072S	ecole	Ecole primaire publique Jean Ferrat		33 bis route d'Etain	55400	Buzy-Darmont	49.17140	5.70589	03 29 87 09 46	ce.0551072S@ac-nancy-metz.fr	
+uai:0551074U	ecole	Ecole maternelle publique Les Courlis		18 avenue des Tilleuls	55700	Stenay	49.49942	5.18681	03 29 80 40 45	ce.0551074U@ac-nancy-metz.fr	
+uai:0551079Z	ecole	Ecole primaire publique Caroline Aigle		1 rue DU GENERAL LEMAIRE	55100	Verdun	49.16432	5.39380	03 29 85 48 48	ce.0551079Z@ac-nancy-metz.fr	
+uai:0551081B	ecole	Ecole primaire publique		Rue Raymonde Genay	55240	Dommary-Baroncourt	49.28895	5.70787	03 29 85 30 14	ce.0551081B@ac-nancy-metz.fr	
+uai:0551091M	ecole	Groupe Scolaire de Mangiennes		Rue du stade	55150	Mangiennes	49.34806	5.52786		ce.0551091M@ac-nancy-metz.fr	
+uai:0570453H	ecole	Ecole maternelle les Petits Chênes		22 rue Rabelais	57255	Sainte-Marie-aux-Chênes	49.19122	5.99841	03 87 61 93 09	ce.0570453H@ac-nancy-metz.fr	
+uai:0571472R	ecole	Ecole primaire Centre Rousseau		10 rue MARECHAL FOCH	57390	Audun-le-Tiche	49.47272	5.95722	03 82 52 13 46	ce.0571472R@ac-nancy-metz.fr	
+uai:0571580H	ecole	Ecole maternelle La Dell		136 rue de la Meuse	57390	Audun-le-Tiche	49.47397	5.94223	03 82 91 21 11	ce.0571580H@ac-nancy-metz.fr	
+uai:0571581J	ecole	Ecole maternelle Mandelot		22 rue de l'Etang	57390	Audun-le-Tiche	49.46778	5.95167	03 82 52 13 37	ce.0571581J@ac-nancy-metz.fr	
+uai:0571582K	ecole	Ecole maternelle Francbois		Rue des Bosquets	57390	Audun-le-Tiche	49.47879	5.96483	03 82 52 23 55	ce.0571582K@ac-nancy-metz.fr	
+uai:0571965B	ecole	Ecole Elémentaire du Pré vert		78 rue de Metz	57130	Rezonville-Vionville	49.09884	5.99360	03 87 31 41 23	ce.0571965B@ac-nancy-metz.fr	
+uai:0572232S	ecole	Ecole primaire		1 place du Général de Gaulle	57680	Gorze	49.05246	5.99808	03 87 69 95 14	ce.0572232S@ac-nancy-metz.fr	
+uai:0572319L	ecole	Ecole Primaire J.J. Welter		4-6 place de l'église	57390	Rédange	49.49300	5.91991	03 82 91 12 36	ce.0572319L@ac-nancy-metz.fr	
+uai:0572428E	ecole	Ecole maternelle		101 CITE DU BOIS	57655	Boulange	49.38234	5.93549	03 82 91 04 11	ce.0572428E@ac-nancy-metz.fr	
+uai:0572888E	ecole	Ecole Elémentaire Victor Hugo		3 rue des Ecoles	57655	Boulange	49.38172	5.95256	03 82 59 44 51	ce.0572888E@ac-nancy-metz.fr	
+uai:0573204Y	ecole	Ecole élémentaire La Dell		136 rue de la Meuse	57390	Audun-le-Tiche	49.47397	5.94223	03 82 52 13 01	ce.0573204Y@ac-nancy-metz.fr	
+uai:0573241N	ecole	Ecole élémentaire Marie Curie		7 rue Leclerc	57390	Audun-le-Tiche	49.46952	5.95678	03 82 52 13 44	ce.0573241N@ac-nancy-metz.fr	
+uai:0573257F	ecole	Ecole primaire les Crayons Magiques		3 rue de la Forêt	57710	Tressange	49.41004	5.98325	03 82 50 34 70	ce.0573257F@ac-nancy-metz.fr	
+uai:0573337T	ecole	Ecole primaire Centre		Rue de Metz	57650	Fontoy	49.35554	5.99993	03 57 32 36 23	ce.0573337T@ac-nancy-metz.fr	
+uai:0573364X	ecole	Groupe Scolaire Marie Curie		5 rue du Cimetière	57710	Aumetz	49.41977	5.94156	03 82 91 89 55	ce.0573364X@ac-nancy-metz.fr	
+uai:0573477V	ecole	Ecole primaire Jean de la Fontaine		23 rue Jules Ferry	57390	Russange	49.48182	5.95749	03 82 91 23 11	ce.0573477V@ac-nancy-metz.fr	

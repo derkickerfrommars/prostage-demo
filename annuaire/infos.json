@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-20",
+  "total": 125411,
+  "types": {
+    "hopital": {
+      "total": 5505,
+      "tel": 4844,
+      "email": 38
+    },
+    "handicap_enfants": {
+      "total": 4518,
+      "tel": 4012,
+      "email": 238
+    },
+    "ehpad": {
+      "total": 7407,
+      "tel": 7336,
+      "email": 73
+    },
+    "domicile": {
+      "total": 12898,
+      "tel": 10706,
+      "email": 166
+    },
+    "residence": {
+      "total": 2567,
+      "tel": 2382,
+      "email": 13
+    },
+    "handicap_adultes": {
+      "total": 6678,
+      "tel": 6211,
+      "email": 327
+    },
+    "jour": {
+      "total": 325,
+      "tel": 293,
+      "email": 1
+    },
+    "protection": {
+      "total": 2394,
+      "tel": 2222,
+      "email": 155
+    },
+    "mairie": {
+      "total": 35005,
+      "tel": 34898,
+      "email": 34607
+    },
+    "ecole": {
+      "total": 48114,
+      "tel": 47661,
+      "email": 48015
+    }
+  }
+}

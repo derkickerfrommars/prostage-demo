@@ -1,0 +1,731 @@
+finess:150000024	hopital	Centre Hospitalier de Condat en Feniers	CH de Condat en Feniers	Rte de Bort	15190	Condat	45.34025	2.75300	04 71 78 40 00		26150283500018
+finess:150000164	hopital	Centre Hospitalier de Mauriac	CH de Mauriac	Av Fernand Talandier	15200	Mauriac	45.21668	2.34008	04 71 68 00 40		26150005200012
+finess:150000180	hopital	Centre Hospitalier de Murat	CH de Murat	4 Pte Saint Esprit	15300	Murat	45.11067	2.87243	04 71 20 30 40		26150007800017
+finess:150001659	domicile	SSIAD ADMR - SAD Mixte Champs Tarentaine Lanobre	Asso Aide Dom Milieu Rural Bort	175 Av de la Resistance	15270	Lanobre	45.43536	2.53234	05 55 96 76 01		33484765400038
+finess:150002269	handicap_adultes	Service d'Accueil de Jour	ADAPEI du Cantal	4 Bd a Vermenouze	15200	Mauriac	45.21691	2.34124	04 71 67 32 96		
+finess:150002418	ehpad	EHPAD du Pays Vert du CH de Mauriac	CH de Mauriac	Av Fernand Talandier	15200	Mauriac	45.21668	2.34008	04 71 67 33 33		26150005200020
+finess:150002582	handicap_adultes	Foyer d'Accueil Medicalise de Saint Illide	Adsea du Cantal	Centre Albart	15310	St Illide	45.06177	2.31463	04 71 49 74 10		77556255600271
+finess:150002608	hopital	Clinique du Souffle les Clarines	Clinique du Souffle les Clarines	8 R des Docteurs Roche	15400	Riom Es Montagnes	45.28147	2.66037	04 71 78 97 64		48963654800021
+finess:150002715	ehpad	EHPAD les Vaysses	Chemins d'Esperance	8 Av Jean Baptiste Serres	15200	Mauriac	45.22530	2.32504	04 71 68 07 76		
+finess:150002749	handicap_adultes	MAS Accueil Soins Sclerose en Plaques	Ass. Genevieve Champsaur-Nafsep (Agcn)	1 R des Docteurs Roche	15400	Riom Es Montagnes	45.28147	2.66037	04 71 67 45 45		77695171700052
+finess:150003770	handicap_adultes	Foyer de Vie de Mauriac	ADAPEI du Cantal	Les Redines	15200	Mauriac	45.21783	2.33241			
+finess:150003887	domicile	Association Service aux Personnes - SAD Mixte Asp15	Association Services aux Personnes	3 R Saint Pierre	15200	Mauriac	45.21744	2.33229	04 15 40 10 40		38881330500041
+finess:150004364	handicap_enfants	Dime Pays de Mauriac Site la Passerelle	Adsea du Cantal	4 R du 11 Novembre	15200	Mauriac	45.21843	2.33350			
+finess:150004562	domicile	Saa ADMR Pays de Mauriac	ADMR du Cantal	19 Av Charles Perie	15200	Mauriac	45.21959	2.33590			
+finess:150004588	domicile	Saa ADMR Murat - SAD Condat Riom Es Montagne	ADMR du Cantal	Mairie	15300	Murat	45.11067	2.86963			
+finess:150004596	domicile	Saa ADMR Pleaux	ADMR du Cantal	Mairie	15700	Pleaux	45.20299	2.20325			
+finess:150004604	domicile	Saa ADMR du Pays Gentiane - SAD Condat Riom Es Montagne	ADMR du Cantal	20 R Lieutenant Basset	15400	Riom Es Montagnes	45.28337	2.65578			
+finess:150004638	domicile	Saa ADMR Surmene Artense - SAD Mixte	ADMR du Cantal	8 Place de la Poste	15240	Saignes	45.33519	2.48104			
+finess:150004646	domicile	Saa ADMR Saint Cernin Salers	ADMR du Cantal	Mairie	15310	St Cernin	45.05784	2.42201			
+finess:150780120	hopital	Clinique du Haut Cantal	Colisee France	14 R des Docteurs Roche	15400	Riom Es Montagnes	45.28210	2.66827	04 71 67 41 00		
+finess:150780161	ehpad	EHPAD Pierre Jarry	EHPAD Pierre Jarry	8 Rte Roche Grande	15160	Allanche	45.22478	2.93195	04 71 20 43 19		26150001100026
+finess:150780179	ehpad	EHPAD les Champs Fleuris	EHPAD les Champs Fleuris	Rte de Salers	15700	Ally	45.17099	2.31652	04 71 40 58 30		26150009400014
+finess:150780401	ehpad	EHPAD Tible	Maison de Retraite Tible	Le Bourg	15190	Marcenat	45.30634	2.82712	04 71 78 80 22		26150004500016
+finess:150780419	handicap_enfants	Dime Pole Enfance (Ancien IME la Sapiniere)	ADAPEI du Cantal	R Emile Duclaux	15250	Marmanhac	45.00670	2.48169	04 71 47 30 13		32198413000047
+finess:150780435	handicap_enfants	Dime Pays de Mauriac	Adsea du Cantal	Crouzit-Haut	15200	Mauriac	45.22373	2.28503	04 71 68 04 24		77556255600057
+finess:150780518	ehpad	EHPAD Residence de l'Alagnon	CCAS Neussargues en Pinatelle	R de la Passerelle	15170	Neussargues en Pinatelle	45.12720	2.97787	04 71 20 50 51		20006518300028
+finess:150780534	ehpad	EHPAD le Bocage	EHPAD le Bocage	R du Bocage	15700	Pleaux	45.13110	2.22649	04 71 40 46 24		26150010200023
+finess:150780575	ehpad	Etablissement Personnes Agees Dependantes Brun Vergeade	EHPAD  Brun Vergeade	18 Av Fernand Brun	15400	Riom Es Montagnes	45.28013	2.66079	04 71 78 02 33		26150011000018
+finess:150780682	ehpad	EHPAD le Lizet	Maison de Retraite de Salers	R Notre Dame	15140	Salers	45.13890	2.49479	04 71 40 71 08		26150015100012
+finess:150781904	ehpad	EHPAD l'Oree du Bois	Cites Cantaliennes de l'Automne	2 R des Gentianes	15240	Saignes	45.33685	2.47903	04 71 40 64 78		77556256400069
+finess:150781995	handicap_adultes	ESAT d'Anjoigny	Adsea du Cantal	Dom d'Anjoigny	15310	St Cernin	45.06387	2.42992	04 71 47 69 77		77556255600313
+finess:150782076	handicap_adultes	Foyer d Hebergement pour Handicapes	Adsea du Cantal	Centre d'Anjoigny	15310	St Cernin	45.06387	2.42992	04 71 47 69 77		77556255600123
+finess:150782282	ehpad	EHPAD les Jardins de St Illide	EHPAD les Jardins de St Illide	Le Bourg	15310	St Illide	45.06177	2.31463	04 71 49 71 01		26150012800010
+finess:150782332	hopital	USLD CH Murat	CH de Murat	4 Pte Saint Esprit	15300	Murat	45.11067	2.87243	04 71 20 30 40		26150007800025
+finess:150782548	ehpad	EHPAD CH de Condat en Feniers	CH de Condat en Feniers	Rte de Bort	15190	Condat	45.34025	2.75300	04 71 78 40 00		26150283500026
+finess:150782555	ehpad	Etablissement pour Personnes Agees Dependantes de Murat	CH de Murat	4 R Porte Saint-Esprit	15300	Murat	45.11061	2.87379	04 71 20 30 40		26150007800033
+finess:150782654	domicile	SSIAD CH Murat - SAD Mixte	CH de Murat	4 R Porte Saint Esprit	15300	Murat	45.11061	2.87379	04 71 20 30 40		26150007800041
+finess:150782704	residence	Residence de l'Auzelaire	CCAS Mauriac	R du Pont Vert	15200	Mauriac	45.21636	2.33274	04 71 67 32 77		26150359300020
+finess:150782803	domicile	SSIAD CH Condat en Feniers - SAD Mixte	CH de Condat en Feniers	18 Rte de Bort	15190	Condat	45.34047	2.75290	04 71 78 48 90		26150283500034
+finess:150782811	handicap_adultes	Foyer de Vie(Section Promotionnelle)	Adsea du Cantal	Albart	15310	St Illide	45.06168	2.29553	04 71 49 74 10		77556255600289
+finess:150782910	domicile	SSIAD CH Mauriac - Asp 15	CH de Mauriac	25 Avenue Fernand Talandier	15200	Mauriac	45.21710	2.33961	04 71 67 33 33		26150005200038
+finess:150782936	domicile	SSIAD ADMR Nord Cantal - SAD Mixte	ADMR du Cantal	4 R du Cul de Lampe	15400	Riom Es Montagnes	45.28075	2.65952	04 71 78 05 32		84003174400013
+finess:150783181	hopital	Centre de Soins de Longue Duree	CH de Mauriac	Av Fernand Talandier	15200	Mauriac	45.21668	2.34008	04 71 67 33 33		26150005200046
+finess:150783371	handicap_adultes	ESAT la Redonde ADAPEI 15	ADAPEI du Cantal	Av Augustin Chauvet	15200	Mauriac	45.21826	2.34469	04 71 67 32 21		32198413000286
+finess:150783462	handicap_adultes	Foyer d'Hebergement l'Oiselet	ADAPEI du Cantal	1 R Raymond Cortat	15200	Mauriac	45.21233	2.34014	04 71 68 20 10		32198413000203
+finess:150783702	ehpad	EHPAD la Sumene	Cites Cantaliennes de l'Automne	1 R de la Mine	15210	Ydes	45.34924	2.43580	04 71 40 89 00		77556256400085
+finess:150783801	residence	Maison d'Accueil Rurale pour Personnes Agees	CCAS Saint Martin Valmeroux	Rte de Fontanges	15140	St Martin Valmeroux	45.12791	2.45659	04 71 69 49 00		26150412000021
+finess:150783934	residence	Res.Heberg.Temporaire.P.a. la Roseraie	CH de Murat	4 Pte Saint Esprit	15300	Murat	45.11067	2.87243	04 71 20 30 40		26150007800058
+finess:150783959	handicap_adultes	EAM Centre Genevieve Champsaur	Ass. Genevieve Champsaur-Nafsep (Agcn)	Rte de Condat	15400	Riom Es Montagnes	45.28611	2.66879	04 71 67 45 45		51303262300011
+finess:190000034	hopital	Hopital Local de Bort-les-Orgues	Hopital Local Bort-les-Orgues	190 R Gustave Parre	19110	Bort les Orgues	45.39272	2.49730	05 55 46 33 33		26190280300012
+finess:190000083	ehpad	EHPAD Neuvic	EHPAD de Neuvic	1 Che de la Grive	19160	Neuvic	45.38040	2.26852	05 55 46 18 20		26191480800017
+finess:190000091	hopital	Centre Hospitalier d'Ussel	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel Cedex	45.54422	2.31274	05 55 96 40 00		26192750300019
+finess:190000182	handicap_enfants	Institut Medico-Educatif la Peyrotte	Adpep de la Correze	36 R des Peyrottes	19200	Ussel	45.55145	2.30813	05 55 72 21 70		77796706800092
+finess:190000190	handicap_adultes	Foyer Occupationnel	Etab Public Dptal Autonome Correze	1 Pl du Vieux Chene	19220	Servieres le Chateau	45.13268	2.02175	05 55 28 55 00		26192582000027
+finess:190000711	hopital	Centre Hospitalier du Pays d'Eygurande Monestier-Merlines	Asso de Gestion du CH Pays Eygurande	La Cellette	19340	Monestier Merlines	45.63913	2.51066	05 55 94 32 07		77556684700023
+finess:190001651	handicap_adultes	EANM Foyer la Saule	Fondation Jacques Chirac	1620 Rte du Saut de la Saule	19110	Bort les Orgues	45.38126	2.50836	05 55 46 18 98		49384425200061
+finess:190002063	handicap_adultes	ESAT les Ateliers du Vallon	Fondation Jacques Chirac	15 Rte de la Courtine	19340	Eygurande	45.66175	2.44561	05 55 46 17 00		49384425200103
+finess:190002121	ehpad	EHPAD de Meymac	EHPAD de Meymac	13 Pl de la Coulee Verte	19250	Meymac	45.53462	2.14184	05 55 95 11 78		26191360200015
+finess:190002188	ehpad	EHPAD Ernest Coutaud	Vyv3 Coeur d'Aquitaine	Rte du Rat	19290	Peyrelevade	45.70576	2.05153	05 55 94 70 14		77571667301095
+finess:190002220	handicap_enfants	Centre d'Accueil Peyrelevadois pour Enfants Peyrelevade	Fondation Jacques Chirac	12 R du Puy Chabrol	19290	Peyrelevade	45.70464	2.05711	05 55 94 72 66		49384425200160
+finess:190002436	handicap_enfants	ITEP de Liginiac	MSA Services Limousin	Le Bourg	19160	Liginiac	45.41321	2.33193	05 55 93 42 55		50965224400054
+finess:190002451	handicap_adultes	ESAT Ateliers la Source	Fondation Jacques Chirac	2 Rte de Beaune	19290	Sornac	45.67352	2.18740	05 55 94 61 20		49384425200087
+finess:190002568	handicap_adultes	Maison d'Accueil Specialisee	Etab Public Dptal Autonome Correze	1 Pl du Vieux Chene	19220	Servieres le Chateau	45.13268	2.02175	05 55 28 55 00		26192582000019
+finess:190002717	hopital	Unite de Soins de Longue Duree Ussel	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel Cedex	45.54422	2.31274	05 55 96 40 00		26192750300050
+finess:190002725	hopital	Unite Soins Longue Duree de Bort-les-Orgues	Hopital Local Bort-les-Orgues	190 R Gustave Parre	19110	Bort les Orgues	45.39272	2.49730	05 55 46 33 33		26190280300020
+finess:190002733	ehpad	EHPAD de l'Hopital Local de Bort les Orgues	Hopital Local Bort-les-Orgues	190 R Gustave Parre	19110	Bort les Orgues	45.39272	2.49730	05 55 46 33 33		26190280300038
+finess:190002972	domicile	SSIAD ADMR Bort les Orgues	Asso Aide Dom Milieu Rural Bort	771 Bd Jean Jaures	19110	Bort les Orgues	45.39641	2.49183	05 55 96 76 01		33484765400020
+finess:190003665	ehpad	EHPAD Merlines	Association le Chavanon	48 Av Paul Vergely	19340	Merlines	45.64746	2.45703	05 55 94 35 73		31840342500016
+finess:190003731	ehpad	EHPAD J et M Colaud	CIAS Xaintrie Val'Dordogne	11 R de Bellevue	19220	St Privat	45.13802	2.09091	05 55 28 26 54		20007407800029
+finess:190003764	ehpad	EHPAD Marcillac-la-Croisille	CCAS de Marcillac	3 R Marthe Metivier	19320	Marcillac la Croisille	45.27061	2.02244	05 55 27 87 87		26191250500052
+finess:190003830	residence	Residence Autonomie Pre Mongeal	CCAS de Bort-les-Orgues	77 R Jean Giono	19110	Bort les Orgues	45.39377	2.49052	05 55 96 72 62		26190281100049
+finess:190003863	residence	Residence Autonomie les Acacias	CCAS d'Ussel	7 Bd de la Jaloustre	19200	Ussel	45.54087	2.31775	05 55 46 54 19		26192751100087
+finess:190003913	handicap_adultes	Maison d'Accueil Specialisee les Tilleuls	Fondation Jacques Chirac	8 Rte de Beaune	19290	Sornac	45.67527	2.18569	05 55 94 60 33		49384425200020
+finess:190003921	handicap_adultes	EANM Foyer les Tamaris	Fondation Jacques Chirac	1 Rte de Beaune	19290	Sornac	45.67500	2.18551	05 55 94 60 33		49384425200111
+finess:190004028	ehpad	Etab Hebergeant des Personnes Agees Dependantes	CCAS de Sornac	2 Rte de l'Etang	19290	Sornac	45.66982	2.18952	05 55 94 62 76		26192610900024
+finess:190004036	ehpad	EHPAD Egletons	Ass Gest Mais Ret Egletons	6 R du Cardinal Fabri	19300	Egletons	45.40619	2.04006	05 55 93 00 03		77793405000017
+finess:190004119	ehpad	EHPAD Residence les Ecureuils	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel Cedex	45.54422	2.31274	05 55 96 40 20		26192750300027
+finess:190004135	handicap_adultes	EANM Centre d'Habitat de Sornac	Fondation Jacques Chirac	2 Rte de Beaune	19290	Sornac	45.67352	2.18740	05 55 94 43 60		49384425200152
+finess:190004143	handicap_adultes	EANM Ctre Habitat le Vallon de Fouleix	Fondation Jacques Chirac	15 Rte de la Courtine	19340	Eygurande	45.66175	2.44561	05 55 46 17 00		49384425200079
+finess:190004176	handicap_adultes	ESAT ADAPEI le Theil	ADAPEI  Correze	Zi le Theil	19200	Ussel	45.55667	2.32081	05 55 46 01 25		77556664900130
+finess:190004184	handicap_adultes	EANM la Vialatte	ADAPEI  Correze	Imp la Vialatte	19200	Ussel	45.55119	2.32786	05 55 96 25 16		77556664900122
+finess:190004382	domicile	SSIAD Ugecam Ussel	Union Gestion Ets Assurance Maladie	20 R General Antony Prouzergue	19200	Ussel	45.54439	2.30899	05 55 96 15 08		42397779200187
+finess:190004408	handicap_adultes	ESAT Ateliers la Saule	Fondation Jacques Chirac	1620 Rte du Saut de la Saule	19110	Bort les Orgues	45.38126	2.50836	05 55 46 18 98		49384425200194
+finess:190004416	handicap_adultes	EANM Centre Habitat la Saule	Fondation Jacques Chirac	1620 Rte du Saut de la Saule	19110	Bort les Orgues	45.38126	2.50836	05 55 46 18 98		49384425200178
+finess:190004796	hopital	Utma (Addictologie Niveau 2) les Rouchauds	Asso de Gestion du CH Pays Eygurande	L'Abeille	19340	Monestier Merlines	45.65259	2.46292	05 55 94 84 59		77556684700056
+finess:190005108	handicap_adultes	Maison de la Vallee des Orgues	Fondation Jacques Chirac	898 Av de l'Aigle	19110	Bort les Orgues	45.38260	2.48437	05 55 46 01 50		49384425200053
+finess:190005116	handicap_adultes	Maison d'Accueil Specialisee de Peyrelevade	Fondation Jacques Chirac	Le Bourg	19290	Peyrelevade	45.70556	2.04976	05 55 94 72 66		49384425200038
+finess:190005462	handicap_adultes	EANM Residence le Lierre	Fondation Jacques Chirac	2 Rte de Beaune	19290	Sornac	45.67352	2.18740	05 55 94 66 15		49384425200335
+finess:190005520	ehpad	EHPAD Eygurande	EHPAD Residence du Parc	2 R du Parc	19340	Eygurande	45.66262	2.45043	05 55 94 35 01		20000745800017
+finess:190005611	residence	Residence Autonomie Martegane	C C a S  Liginiac	18 R du Chateau de Peyroux	19160	Liginiac	45.41556	2.32858	05 55 95 91 84		26191130900027
+finess:190005967	domicile	SSIAD Ugecam Egletons	Union Gestion Ets Assurance Maladie	6 R du Cardinal Fabri	19300	Egletons	45.40619	2.04006	05 55 93 08 10		42397779200146
+finess:190005975	hopital	Unité de Soins le Cantou	Asso de Gestion du CH Pays Eygurande	5 R des Rouchauds	19340	Merlines	45.63803	2.46357	05 55 94 40 08		77556684700064
+finess:190006098	handicap_adultes	Maison d'Accueil Specialisee	Etab Public Dptal Autonome Correze	13 R de Bellevue	19220	St Privat	45.13733	2.08968	05 55 28 74 87		26192582000043
+finess:190006403	domicile	SSIAD Lapleau Neuvic	Asso Gestion du SSIAD Lapleau Neuvic	23 Av de la Nauche	19550	Lapleau	45.29136	2.17012	05 55 27 53 02		35178172900022
+finess:190006429	domicile	Service de Soins a Domicile Bugeat Meymac Sornac	Asso ADMR Bugeat-Meymac-Sornac	R de la Prairie	19250	Meymac	45.53306	2.14508	05 55 95 15 36		40277886400015
+finess:190008409	domicile	SSIAD Neuvic	Asso Gestion du SSIAD Lapleau Neuvic	3 R des Ganottes	19160	Neuvic	45.38368	2.27680	05 55 72 52 58		35178172900022
+finess:190009639	hopital	Hopital de Jour	Asso de Gestion du CH Pays Eygurande	28 Av Jean Jaures	19200	Ussel	45.55686	2.31729	05 55 72 31 79		77556684700197
+finess:190009928	domicile	Antenne du SSIAD de Bort les Orgues	Asso Aide Dom Milieu Rural Bort	3 Pl de l'Eglise	19340	Eygurande	45.66189	2.45145	05 55 94 28 91		33484765400020
+finess:190009969	domicile	SSIAD Saint Privat	SSIAD de la Xaintrie	3 Tour de Merle	19220	St Privat	45.13657	2.09990	05 55 91 95 20		44417294400027
+finess:190009985	hopital	Soins Medicaux et de Readaptation en Addictologie	Asso de Gestion du CH Pays Eygurande	L'Abeille	19340	Monestier Merlines	45.65259	2.46292	05 55 94 84 59		77556684700080
+finess:190010025	handicap_enfants	SESSAD Ussel	Adpep de la Correze	36 R des Peyrottes	19200	Ussel	45.55145	2.30813	05 55 29 26 94		77796706800217
+finess:190010488	handicap_adultes	Residence les Myosotis	Fondation Jacques Chirac	15 Rte de la Courtine	19340	Eygurande	45.66175	2.44561	05 55 46 17 00		49384425200244
+finess:190010728	handicap_adultes	MAS la Maison d'Hestia	Fondation Jacques Chirac	Rte de Beaune	19290	St Setiers	45.69616	2.13096	05 55 96 93 30		49384425200301
+finess:190010785	handicap_adultes	Foyer Occupationel de Rilhac Xantrie	Adef Residences Correze	16 Rte de Saint-Privat	19220	Rilhac Xaintrie	45.16617	2.18829	01 46 70 16 02		48301781000019
+finess:190010892	hopital	CH Tulle - Antenne Smur au CH d'Ussel	Centre Hospitalier Coeur de Correze	2 Av du Docteur Roullet	19200	Ussel	45.54422	2.31274	05 55 29 79 00		26192720600209
+finess:190011106	hopital	Cegidd - Antenne d'Ussel	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19200	Ussel	45.54422	2.31274	05 55 96 40 17		26192750300019
+finess:190011213	domicile	SSIAD Goulles	SSIAD de la Xaintrie	2 Av Xaintrie Blanche	19430	Goulles	45.04026	2.07826	05 55 28 18 54		44417294400027
+finess:190011411	handicap_adultes	Foyer d'Accueil Medicalise	Fondation Jacques Chirac	1 Rte de Beaune	19290	Sornac	45.67500	2.18551	05 55 94 60 33		49384425200277
+finess:190011684	hopital	Unite de Soins l'Atrium	Asso de Gestion du CH Pays Eygurande	Rte d'Eygurande	19340	Monestier Merlines	45.65503	2.46576	05 55 94 12 05		77556684700080
+finess:190011775	handicap_enfants	SESSAD Ripi Esi	Fondation Jacques Chirac	2 Av Pre Pascal	19200	Ussel	45.54541	2.31405	05 44 40 64 00		49384425200319
+finess:190012534	handicap_enfants	SESSAD Limarel	MSA Services Limousin	Le Bourg	19160	Liginiac	45.41321	2.33193	05 55 93 42 55		50965224400153
+finess:190012682	hopital	Unite d'Hospitalisation Psychiatrique - Ussel	Asso de Gestion du CH Pays Eygurande	2 Av Docteur Roullet	19208	Ussel Cedex	45.54445	2.31320	05 55 96 43 11		77556684700171
+finess:190012773	domicile	SAAD Callunae	E.V. SAD	R de la Grande Emanee	19250	Meymac	45.53797	2.13367	05 55 95 11 51		82404608000027
+finess:190013086	domicile	Service d'Aide a Domicile Profession Domicile	Profession Domicile	61 Av Carnot	19200	Ussel	45.54988	2.31217	05 55 72 88 38		48443161400029
+finess:190013912	domicile	SAD Ohsmose Ussel	Ohsmose	23 Av Carnot	19200	Ussel	45.54794	2.31080	05 55 72 10 97		10014826100520
+finess:190014381	domicile	Saa Auxi Life 19 Ussel	Auxi Life 19	31 Av Carnot	19200	Ussel	45.54830	2.31106	05 87 51 00 39		50370680600075
+finess:190015081	domicile	Saa ADMR de Saint Privat	Association Locale ADMR de Saint Priva	3 R des Tours de Merle	19220	St Privat	45.13662	2.09983			94184088600019
+finess:190015107	domicile	Saa ADMR de Lapleau	Association Locale ADMR de Lapleau	24 Av de l'Epinette	19550	Lapleau	45.29357	2.16574			94184074600015
+finess:190015123	domicile	Saa ADMR de Marcillac la Croisille	Asso Local ADMR Marcillac la Croisille	Pl de la Mairie	19320	Marcillac la Croisille	45.27337	2.03180			94389165500012
+finess:190015149	domicile	Saa ADMR d'Egletons	Association Locale ADMR d'Egletons	20 Pl des Anciens Combattants	19300	Egletons	45.40606	2.04638			94305261300016
+finess:190015164	domicile	Saa ADMR du Pays de Neuvic	Asso Locale ADMR du Pays de Neuvic	Pl de la Mairie	19160	Neuvic	45.38497	2.28007			94334576900013
+finess:190015180	domicile	Saa ADMR du Pays de Bort les Orgues	Asso ADMR du Pays de Bort les Orgues	33 Pl du Dix Neuf Octobre	19110	Bort les Orgues	45.40101	2.49548			94389164800017
+finess:190015206	domicile	Saa ADMR d'Ussel	Association Locale ADMR d'Ussel	26 Av Marmontel	19200	Ussel	45.54568	2.31189			94389163000015
+finess:190015222	domicile	Saa ADMR d'Eygurande	Association Locale ADMR d'Eygurande	10 Pl de la Mairie	19340	Eygurande	45.66264	2.45215			94184066200014
+finess:190015248	domicile	Saa ADMR de Sornac	Association Locale ADMR de Sornac	5 Pl de l'Eglise	19290	Sornac	45.66667	2.19373			94305260500012
+finess:190015263	domicile	Saa ADMR de Meymac	Association Locale ADMR de Meymac	20 Pl de l'Hotel de Ville	19250	Meymac	45.53671	2.14656			94305262100019
+finess:230000036	handicap_adultes	Foyer les Meris	ADAPEI  de la Creuse	R les Meris	23200	Aubusson	45.96293	2.17200	05 55 66 24 08		30673554900132
+finess:230000093	domicile	Service de Soins a Domicile pour Personnes Agees d'Aubusson	Centre Hospitalier d'Aubusson	20 R Saint Jean	23200	Aubusson	45.95308	2.17056	05 55 66 81 37		26230080900098
+finess:230000283	ehpad	Etab Hebergeant des Personnes Agees Dependantes	EHPAD de Bellegarde-en-Marche	7 R des Bouquets	23190	Bellegarde en Marche	45.97842	2.29881	05 55 67 61 11		26232672100012
+finess:230000317	handicap_adultes	Residence les Albizias	Fondation Jacques Chirac	19 Rte de Sornac	23100	La Courtine	45.69949	2.26300	05 55 66 79 40		49384425200137
+finess:230000663	hopital	Centre Soins Psychotherapie Adultes	Centre Hospitalier  Saint Vaury	Rte de la Foret	23200	Blessac	45.96224	2.12733	05 55 83 82 10		26232470000422
+finess:230000838	hopital	Centre Hospitalier d'Aubusson	Centre Hospitalier d'Aubusson	50 R Henri Dunant	23200	Aubusson	45.95976	2.18200	05 55 83 50 50		26230080900015
+finess:230003303	handicap_enfants	SESSAD Sud Creusois Pierre Louchet III	Alefpa	14 R des Fusilles	23200	Aubusson	45.95713	2.17453	05 55 66 49 28		77562407501425
+finess:230003402	domicile	SAAD Agardom	Assoc Aide a Domicile Aubusson	1 Pl Maurice Dayras	23200	Aubusson	45.95497	2.16689	05 55 83 35 00		77797655600038
+finess:230003659	ehpad	EHPAD de la Courtine	Centre Hospitalier d'Aubusson	All du Chabanou	23100	La Courtine	45.69921	2.25975	05 55 67 77 10		26230080900056
+finess:230004129	ehpad	EHPAD le Mont (Ex Long Sejour)	Centre Hospitalier d'Aubusson	50 R Henri Dunant	23200	Aubusson	45.95976	2.18200	05 55 83 50 50		26230080900064
+finess:230004657	hopital	Site Croix Blanche - CH Aubusson	Centre Hospitalier d'Aubusson	3 Cote Ribiere	23200	Moutier Rozeille	45.94026	2.17189	05 55 83 50 50		26230080900080
+finess:230004889	hopital	CH Gueret - Site Croix Blanche	Centre Hospitalier de Gueret	3 Cote Ribiere	23200	Moutier Rozeille	45.94026	2.17189			
+finess:230005050	handicap_enfants	SESSAD Ripi Esi - Aubusson	Fondation Jacques Chirac	30 R Jean Jaures	23200	Aubusson	45.95356	2.17479	05 18 06 12 10		
+finess:230780132	handicap_enfants	IME Denis Forestier	Alefpa	33 R des Granges	23500	Felletin	45.88852	2.18646	05 55 66 43 03		77562407500310
+finess:230780371	handicap_adultes	ESAT les Meris	ADAPEI  de la Creuse	Zi du Mont	23200	Aubusson	45.95812	2.17354	05 55 66 29 32		30673554900165
+finess:230781585	ehpad	Etab Hbgt des Personnes Agees Dependantes	Centre Hospitalier d'Aubusson	23 R St Jean	23200	Aubusson	45.95204	2.17040	05 55 66 21 91		26230080900023
+finess:230781635	ehpad	EHPAD Residence Jean Mazet	Fondation Partage et Vie	46 Rte d'Aubusson	23500	Felletin	45.89018	2.17959	05 55 66 50 88		43997564000301
+finess:230782716	hopital	Unite de Soins de Longue Duree d'Aubusson	Centre Hospitalier d'Aubusson	50 R Henri Dunant	23200	Aubusson	45.95976	2.18200	05 55 83 50 50		26230080900031
+finess:630000016	hopital	Centre Hospitalier du Mont Dore	CH du Mont Dore	2 R Capitaine Chazotte	63240	Le Mont Dore	45.57459	2.80857	04 73 65 33 33		26630787500010
+finess:630004539	domicile	Saas du Massif du Sancy	CIAS de la Cc du Massif du Sancy	4 Bd Mirabeau	63240	Le Mont Dore	45.57592	2.80550	04 73 79 52 82		
+finess:630005759	residence	Marpa	CCAS Saint Sauves d'Auvergne	Le Bourg	63950	St Sauves d Auvergne	45.60715	2.68806	04 73 81 00 62		26630141500011
+finess:630007359	handicap_adultes	Foyer Occupationnel Internat	Aasph	All du Puy Gros	63150	La Bourboule	45.59184	2.75687	04 73 21 78 50		77926263300026
+finess:630007409	handicap_adultes	Foyer Occupationnel Internat	ADAPEI du Puy-de-Dome	La Ruderre	63640	St Priest des Champs	45.99143	2.76313	04 73 52 70 21		
+finess:630007458	handicap_adultes	EAM St Priest des Champs	ADAPEI du Puy-de-Dome	La Ruderre	63640	St Priest des Champs	45.99143	2.76313	04 73 52 70 21		77563435500710
+finess:630009256	handicap_adultes	Service d'Accueil de Jour & d'Hebergement	Aasph	Che de la Plane	63210	Rochefort Montagne	45.68115	2.79982	04 73 65 82 46		
+finess:630009322	ehpad	EHPAD le Relais de Poste	CCAS Pontgibaud	R du Commerce	63230	Pontgibaud	45.83305	2.84985	04 73 88 37 00		26630431000029
+finess:630012656	domicile	Service d'Aide a Domicile	CIAS Chavanon Combrailles et Volcans	6 Av du Marronnier	63380	Pontaumur	45.86827	2.67531	04 73 88 75 58		20007419300026
+finess:630014348	domicile	Saa ADMR Massif du Sancy - SAD Mixte	Federation Departemt. ADMR Puy-de-Dome	153 Avenue Guillaume Duliège	63150	La Bourboule	45.58761	2.74414	04 73 81 26 61		
+finess:630014421	domicile	ADMR Rochefort Montagne	ADMR Rochefort Montagne	Pl de la Fontaine	63210	Rochefort Montagne	45.68415	2.80492	04 73 62 79 64		33914606000019
+finess:630014645	domicile	Cote a Cote	Eurl Cote a Cote	Combas	63820	Briffons	45.69910	2.65990	04 73 21 67 95		51116862700012
+finess:630014850	domicile	Ssasad	Eurl Ssasad	1 R de la Sagnole	63230	Chapdes Beaufort	45.88918	2.86576	06 73 69 44 05		80857102000011
+finess:630014975	domicile	Service Aide Accompagnement Domicile	CIAS Combrailles Sioule Morge	21 R Victor Mazuel	63410	Manzat	45.96115	2.94120	04 73 97 19 67		20007433400067
+finess:630014991	domicile	Service Aide Accompagnement Domicile	Comm de Communes Domes Sancy Artense	23 Rte de Clermont	63210	Rochefort Montagne	45.68602	2.80465	04 73 65 87 63		20006916900023
+finess:630015089	handicap_adultes	FAM de la Bourboule	Aasph	261 All du Puy Gros	63150	La Bourboule	45.59188	2.75701			77926263300034
+finess:630015337	domicile	SSIAD de Tauves	Mutualite Francaise 42 - 43 - 63 Ssam	Rte de Clermont	63690	Tauves	45.56401	2.62757			77560243601342
+finess:630016590	hopital	MECS l'Ile aux Enfants	Assoc.d'Education Populaire	41 R Henri Pourrat	63150	La Bourboule	45.58907	2.74508	04 73 81 30 60		77917910000036
+finess:630016780	domicile	SAAD Age et Vie	SAS Avs Besancon (Ages & Vie)	6 Rte de Saint Georges a Paugnat	63410	Charbonnieres les Varennes	45.89544	2.98717			49348120400045
+finess:630017473	protection	MECS Multi Site Anef 03-63	Anef 03 - 63	2 R des Myosotis	63750	Messeix	45.61810	2.55504	04 43 10 00 55		50146483800421
+finess:630780559	hopital	SSR MECS Tza-Nou - Ugecam	Union Gestion Ets Assurance Maladie	230 R Vercingetorix	63150	La Bourboule	45.58430	2.73527	04 73 81 31 31		42397779200088
+finess:630781169	handicap_adultes	ESAT de Rochefort Montagne	Aasph	Che de la Plane	63210	Rochefort Montagne	45.68115	2.79982	04 73 65 82 46		77926263300018
+finess:630781557	ehpad	Maison de Retraite Ste Elisabeth	EHPAD Sainte Elisabeth		63210	Rochefort Montagne	45.68398	2.80481	04 73 65 82 27		26630011000035
+finess:630781649	ehpad	Maison de Retraite les Roches	Maison de Retraite les Roches	R Montaigne	63380	Pontaumur	45.86440	2.67300	04 73 79 92 01		26630770100018
+finess:630784841	ehpad	EHPAD Residence Jeanson	Ufvg - Residence - Foyer Jeanson	Che de Say	63710	St Nectaire	45.58510	2.99037	04 73 88 50 87		42238351300013
+finess:630784858	ehpad	EHPAD le Grand Megnaud	EHPAD le Grand Megnaud	18 R du Mont Dore	63680	La Tour d Auvergne	45.53468	2.69372	04 73 21 52 17		26630796600017
+finess:630785830	ehpad	EHPAD Residence la Couze Pavin	CCAS Besse et Saint Anastaise	11 R de la Resistance	63610	Besse et St Anastaise	45.51377	2.92953	04 73 79 55 40		26630061500033
+finess:630786135	ehpad	EHPAD les Bruyeres	CCAS Bourg Lastic	3 All Marcel Pagnol	63760	Bourg Lastic	45.64912	2.55968	04 73 21 86 66		26630229800028
+finess:630786739	handicap_adultes	Foyer d'Hebergement pour Handicapes Mentaux	Aasph	Bordas	63210	Rochefort Montagne	45.68398	2.80481	04 73 65 82 46		
+finess:630787687	ehpad	EHPAD le Montel	CIAS Cc Combrailles Sioule Morge	35 Rte de Riom	63410	Manzat	45.96311	2.94851	04 73 86 57 45		20002320800032
+finess:630788107	ehpad	EHPAD Saint Paul	CH du Mont Dore	Pl Charles de Gaulle	63240	Le Mont Dore	45.57542	2.80895	04 73 65 33 33		26630787500028
+finess:630790715	ehpad	EHPAD les Roches a Saint Ours les Roches	SA les Roches	17 Rte des Volcans	63230	St Ours	45.84832	2.89981	04 73 88 50 59		38399646900011
+finess:630790806	domicile	SAD Mixte du Mont-Dore	CH du Mont Dore	2 R Capitaine Chazotte	63240	Le Mont Dore	45.57459	2.80857	04 73 65 33 33		26630787500044
+finess:630790988	ehpad	EHPAD du Lac	CIAS Cc Combrailles Sioule Morge	31 R des Fades	63770	Les Ancizes Comps	45.92936	2.80556	04 73 86 81 59		20007433400034
+finess:630791788	ehpad	Maison d'Accueil pour Personnes Agees Dependantes	CCAS Giat	Pl du Champ de Foire	63620	Giat	45.80174	2.46802	04 73 21 77 41		26630459100024
+finess:630791895	hopital	Unite de Soins de Longue Duree	CH du Mont Dore	2 R Capitaine Chazotte	63240	Le Mont Dore	45.57459	2.80857	04 73 65 33 33		26630787500036
+finess:630791911	ehpad	Maison de Retraite les Mesanges Bleues	CCAS Charensat	Le Bourg	63640	Charensat	45.98594	2.63609	04 73 52 24 83		26630479900023
+mairie:00b905c5-5c01-4afa-a74d-375c89697675	mairie	Mairie de Gros-Chastang		Route des Eaux-Vives	19320	Gros-Chastang	45.22256	2.00481	05 55 29 12 63	mairiegroschastang@wanadoo.fr	21190890000015
+mairie:02358418-93b4-4e30-97ec-847b1acd3fe0	mairie	Mairie de Champs-sur-Tarentaine-Marchal		23 bis place de l'Église	15270	Champs-sur-Tarentaine-Marchal	45.39561	2.56098	04 71 78 72 75	contact@champs-marchal.org	21150038400014
+mairie:03701759-26fc-4aeb-9e1a-19c8d0de404a	mairie	Mairie de Saint-Cirgues-la-Loutre		11 route de saint-Privat	19220	Saint-Cirgues-la-Loutre	45.07870	2.09886	05 55 28 27 04	mairiecirgues@wanadoo.fr	21191930300019
+mairie:03c775cb-616a-469d-a222-c4d8aec4f8cb	mairie	Mairie de La Bourboule		15 place de la République	63150	La Bourboule	45.58767	2.73840	04 73 81 31 00	ville-labourboule@wanadoo.fr	21630047500011
+mairie:0422624c-0450-42c0-9e32-f27f366914a2	mairie	Mairie de Bromont-Lamothe		20 place de la Mairie	63230	Bromont-Lamothe	45.84048	2.81822	04 73 88 71 16	secretariat@bromont-lamothe.fr	21630055800014
+mairie:043a4f1b-4ca0-4e23-8d47-7bc470d5ff99	mairie	Mairie du Puy-Saint-Gulmier		1 route de Bellevue	63470	Puy-Saint-Gulmier	45.79114	2.62789	04 73 79 90 93	m.puysaintgulmier@laposte.net	21630292700019
+mairie:043b68a6-8f6a-42fc-910d-d574d4d61f68	mairie	Mairie de Riom-ès-Montagnes		Place Charles-de-Gaulle	15400	Riom-ès-Montagnes	45.28120	2.66031	04 71 78 04 82	mairie@riomesmontagnes.fr	21150162200016
+mairie:04f55305-d217-460d-acdf-24868da01526	mairie	Mairie de Compains		1 rue de la mairie	63610	Compains	45.46791	2.98701	04 73 71 21 43	mairie.compains@wanadoo.fr	21630117600014
+mairie:07c66bb4-90ad-4801-a6c7-0cff5c91a384	mairie	Mairie de Saint-Quentin-la-Chabanne		8 rue de l'Église	23500	Saint-Quentin-la-Chabanne	45.86400	2.15552	05 55 66 50 63	mairie.st-quentin@orange.fr	21232380200018
+mairie:0a8bdaf1-03b3-4f0c-8ddd-0f14cdf4db92	mairie	Mairie de Aix		4 rue de la mairie	19200	Aix	45.61603	2.38208	05 55 72 17 06	mairie.aix@orange.fr	21190020400010
+mairie:0b71000c-669e-4bc0-826d-86d309a917c8	mairie	Mairie de Veyrières		3 place de la Mairie	15350	Veyrières	45.32902	2.37576	04 71 69 63 02	mairie-veyrieres@wanadoo.fr	21150254700014
+mairie:0d2f3ff1-9e77-4bd6-b50b-cb2c3601a7d5	mairie	Mairie de Ally		16 rue de la Minoterie	15700	Ally	45.17377	2.31752	04 71 69 00 69	mairiedally@orange.fr	21150003800016
+mairie:0deb7092-926a-4104-a51b-25588b3a323d	mairie	Mairie de Saint-Victor		2 route du Claux	15150	Saint-Victor	45.01009	2.28843	04 71 62 92 46	mairie.stvictorcantal@orange.fr	21150217400017
+mairie:0e742d0b-e63e-4be0-a08b-deb448b8e2b1	mairie	Mairie de Marcenat		3 place de la Mairie	15190	Marcenat	45.30608	2.82692	04 71 78 82 53	marcenat.mairie@wanadoo.fr	21150114300013
+mairie:0ed5c4c2-a038-480b-88fb-207dd5132975	mairie	Mairie de Gelles		46 Grand'Rue	63740	Gelles	45.76901	2.76307	04 73 87 80 20	contact@mairie-gelles.fr	21630163000010
+mairie:10075bf6-5e8a-407d-869c-c7eb935472ff	mairie	Mairie de Sainte-Eulalie		6 cour des Écoles	15140	Sainte-Eulalie	45.11913	2.37575	04 71 69 21 03	m.eulalie@wanadoo.fr	21150186100010
+mairie:101ee7ce-7760-41a0-9ba5-febe3a22630f	mairie	Mairie de Olby		14 place de la Fontaine	63210	Olby	45.74378	2.86692	04 73 87 10 77	secretariat@olby.fr	21630257000017
+mairie:1070d3a5-2930-4519-86f6-1511c7b79f90	mairie	Mairie de Néoux		6 rue du Forgeron	23200	Néoux	45.91496	2.25868	05 55 66 24 59	mairie.neoux@orange.fr	21231420700011
+mairie:1134818c-e55d-4aae-8349-89ba44d99a00	mairie	Mairie de Freix-Anglards		8 rue des forges	15310	Freix-Anglards	45.02069	2.38734	04 71 46 66 53	freixanglards.mairie@wanadoo.fr	21150072300013
+mairie:123bf5f7-8fd5-4adb-87d7-0c7eaaf29bf5	mairie	Mairie de Barriac-les-Bosquets		2 rue Saint-Louis	15700	Barriac-les-Bosquets	45.14516	2.26786	04 71 40 40 38	mairie.barriac@orange.fr	21150018600013
+mairie:12eb4a80-bd86-4f8c-a964-5e161a33c10b	mairie	Mairie de Yssandon		929 rue Jean Prodel Lieu	19310	Yssandon	45.40604	2.04629	05 55 25 11 73	yssandon@mairie19.fr	21192890800014
+mairie:12fa9f76-a0d1-49f4-84f3-6076bb1bd2a1	mairie	Mairie de Saint-Amandin		10 rue des Écoles	15190	Saint-Amandin	45.34348	2.69491	04 71 78 53 51	mairie.saintamandin@orange.fr	21150170500019
+mairie:139df419-9996-4b0c-a4e3-9c541c7543fe	mairie	Mairie de Saint-Nectaire		1 place de la Mairie	63710	Saint-Nectaire	45.58887	2.99318	04 73 88 50 41	accueil@ville-saint-nectaire.fr	21630380000017
+mairie:1417b847-ae65-422f-8153-00773094bd5e	mairie	Mairie de Chavagnac		1 rue de la Mairie	15300	Chavagnac	45.15306	2.88319	04 71 20 10 19	mairie@chavagnac.fr	21150047500010
+mairie:14748c7a-db5d-4978-b9c3-c34985bfea96	mairie	Mairie de Saint-Bonnet-de-Salers		2 place de la Plaine	15140	Saint-Bonnet-de-Salers	45.15931	2.45310	04 71 69 12 56	mairie.saintbonnetdesalers@wanadoo.fr	21150174700011
+mairie:15afa693-64fb-4a11-b2c6-7913ffb3b66d	mairie	Mairie de Veyrières		10 le parel	19200	Veyrières	45.48936	2.39244	05 55 94 81 35	commune.veyrieres19@wanadoo.fr	21192830400016
+mairie:15b28163-503d-4df4-8549-1d5808030a7b	mairie	Mairie de Sourniac		1 Place de la Mairie	15200	Sourniac	45.27578	2.34051	04 71 69 71 45	mairie-sourniac@orange.fr	21150230700013
+mairie:15c1f7c6-3b62-467f-8fbf-63c605b2c1ac	mairie	Mairie de Rochefort-Montagne		7 place de la Fontaine	63210	Rochefort-Montagne	45.68407	2.80494	04 73 65 82 51	mairie.rochefort@rochefort-montagne.fr	21630305700014
+mairie:17e47f68-cbca-473f-9dfe-308b5f396201	mairie	Mairie de Avèze		12 route des Gorges	63690	Avèze	45.59940	2.59916	04 73 21 11 80	commune_aveze@orange.fr	21630024400011
+mairie:1808c6a5-76a8-49d3-8cf7-fed8095ca9ef	mairie	Mairie de Saint-Privat		Place de l'Église	19220	Saint-Privat	45.13670	2.09903	05 55 28 28 77	mairie@saint-privat-19.fr	21192370100018
+mairie:18a28d4c-13dd-4cec-a972-f45738934cc3	mairie	Mairie de Sexcles		2 place des Xaintries	19430	Sexcles	45.04768	2.00899	05 55 28 71 65	mairie@sexcles.fr	21192590400016
+mairie:18c8f5c7-3eaa-4eeb-a1a8-77cccb0aa029	mairie	Mairie de Vebret		5 place de la Forge	15240	Vebret	45.33929	2.52011	04 71 40 20 86	mairie.vebret@orange.fr	21150250500012
+mairie:18d84e15-5158-4bf1-b87a-e2b9a441d07f	mairie	Mairie de Saint-Merd-la-Breuille		20 Route de Giat	23100	Saint-Merd-la-Breuille	45.74320	2.43073	05 55 67 80 67	stmerdlabreuille@orange.fr	21232210100016
+mairie:1a39f55c-efc0-49f8-9c98-c2768a1802ba	mairie	Mairie de Basville		6 rue de la Mairie	23260	Basville	45.87193	2.39798	05 55 67 43 06	mairie.basville@orange.fr	21230170900011
+mairie:1b798890-a634-4cc3-ad43-46236d585305	mairie	Mairie de Thalamy		Le Bourg	19200	Thalamy	45.51342	2.45973	05 55 94 50 14	mairie.thalamy@gmail.com	21192660500018
+mairie:1da0ea05-0a44-4ded-a576-dca55dd84dea	mairie	Mairie du Vernet-Sainte-Marguerite		1 place de l'Église	63710	Le Vernet-Sainte-Marguerite	45.60977	2.94861	04 73 88 63 30	mairie@le-vernet-sainte-marguerite.fr	21630449300010
+mairie:1db4ed90-cef2-446e-9400-bb52568f4240	mairie	Mairie de La Chaussade		15 le Bourg	23200	La Chaussade	45.98940	2.23755	05 55 83 81 57	mairiedelachaussade@wanadoo.fr	21230590800015
+mairie:1df4a09d-96c2-4f75-add6-8153c1d0c520	mairie	Mairie de Saint-Bonnet-près-Bort		Le Bourg	19200	Saint-Bonnet-près-Bort	45.50398	2.41705	05 55 94 80 41	mairiestbonnetpresbort@wanadoo.fr	21191900600018
+mairie:1eacba01-61de-4022-90b5-17ed5d61f275	mairie	Mairie de Mandailles-Saint-Julien		44 route des Volcans	15590	Mandailles-Saint-Julien	45.06940	2.65780	04 71 47 93 52	mairie.mandailles-stjulien@orange.fr	21150113500019
+mairie:1ef8b48e-b0dd-472a-80be-6c4a98199a60	mairie	Mairie du Claux		40 route du Puy-Mary	15400	Le Claux	45.15973	2.70577	04 71 78 93 11	mairie.leclaux@wanadoo.fr	21150050900016
+mairie:1f9f4c4e-02bf-476a-a98f-61d69c754cf3	mairie	Mairie de Landogne		2 rue de la Mairie	63380	Landogne	45.87701	2.65849	04 73 79 82 60	mairie.landogne@orange.fr	21630186100011
+mairie:1fa79eb6-992c-4387-9d1f-b8d7bf4fba4e	mairie	Mairie de Saint-Cernin		10 rue de la Mairie	15310	Saint-Cernin	45.05016	2.42359	04 71 47 60 09	mairie@saint-cernin.fr	21150175400017
+mairie:200e3894-8cef-4595-917a-fcff3933e5b1	mairie	Mairie de Soursac		59 Grand'rue	19550	Soursac	45.27573	2.20100	05 55 27 52 61	mairie.soursac@wanadoo.fr	21192640700019
+mairie:20c6189c-9fe8-48df-b2f6-5ae30e98ef8f	mairie	Mairie de Saint-Saturnin		2 Rue de l'Etang	15190	Saint-Saturnin	45.25520	2.79507	04 71 20 73 22	mairie.saint-saturnin15@wanadoo.fr	21150213300013
+mairie:22536994-e526-4405-9876-c712612a3bd0	mairie	Mairie de Lioux-les-Monges		1 la Côte	23700	Lioux-les-Monges	45.95258	2.45298	05 55 67 64 60	mairie.lioux-lesmonges@orange.fr	21231100500012
+mairie:22f84298-2802-4d49-ad83-823633a2617a	mairie	Mairie de Saulzet-le-Froid		22 rue des anciennes-écoles	63970	Saulzet-le-Froid	45.64167	2.91830	04 73 79 33 65	mairie@saulzet-le-froid.com	21630407100014
+mairie:23853e41-4403-427f-8bb3-572db5ecbf8a	mairie	Mairie de Poussanges		33 le Bourg	23500	Poussanges	45.82606	2.21734	05 55 66 49 44	mairie-poussanges23@orange.fr	21231580800015
+mairie:2743c94e-7b64-40ed-991c-e2a4a11df5b1	mairie	Mairie de Saint-Pardoux-le-Neuf		Le Bourg	19200	Saint-Pardoux-le-Neuf	45.61146	2.33112	05 55 72 18 74	mairie-stpardouxleneuf@orange.fr	21192320600018
+mairie:279f238d-f980-4932-8c85-68861f482207	mairie	Mairie de Saint-Donat		59 rue de la Mairie	63680	Saint-Donat	45.46834	2.71749	04 73 22 30 13	mairie.stdonat@wanadoo.fr	21630336200018
+mairie:283a62dd-b519-445e-aa4d-07f176ba3f00	mairie	Mairie de Saint-Yrieix-la-Montagne		2 route de Royere	23460	Saint-Yrieix-la-Montagne	45.88379	2.02026	05 55 66 02 71	mairie.styriexmgne@wanadoo.fr	21232490900010
+mairie:28908c1e-1b96-4646-89fe-586b7284725d	mairie	Mairie de Saint-Santin-Cantalès		8 route d'Aurillac	15150	Saint-Santin-Cantalès	45.02744	2.25609	04 71 62 91 04	mairie.saint-santin-cantales@wanadoo.fr	21150211700016
+mairie:29a570d0-2c2a-42f4-af22-c0e785302da9	mairie	Mairie de Valiergues		3 Le Bourg	19200	Valiergues	45.47707	2.29167	05 55 72 33 20	mairie@valiergues.fr	21192770200012
+mairie:2ad559ed-c98d-4092-998e-7e5154e01286	mairie	Mairie de Cros-de-Montvert		1 rue de Lavoir	15150	Cros-de-Montvert	45.05266	2.14811	04 71 45 08 75	mairie.crosdemontvert@wanadoo.fr	21150057400010
+mairie:2aec2d3e-ee3d-4b74-9342-edd285297789	mairie	Mairie de Albepierre-Bredons		7 rue de la Bargeade	15300	Albepierre-Bredons	45.07794	2.83281	04 71 20 02 80	mairie.albepierre@wanadoo.fr	21150025100015
+mairie:2b8b7b47-c6dd-4f0b-a7e6-39dd79d1454a	mairie	Mairie de Magnat-l Étrange		27 Chemin de la Ceinture	23260	Magnat-l'Étrange	45.79327	2.27896	05 55 67 82 07	mairie-magnat-letrange@wanadoo.fr	21231150000012
+mairie:2bea1423-f475-4787-8a27-19de117700e8	mairie	Mairie de Lanobre		Place de l'Église	15270	Lanobre	45.43650	2.53419	04 71 40 31 75	mairie@lanobre15.fr	21150092100013
+mairie:2bef2411-e83e-4c8f-a23a-eb5cf55171b0	mairie	Mairie de Chanterelle		1 route de Condat	15190	Chanterelle	45.37897	2.81346	04 71 78 57 90	mairie-chanterelle@wanadoo.fr	21150040000018
+mairie:2c5c562b-6c15-4447-af15-186aec5d208e	mairie	Mairie de Valette		Rue des écoliers	15400	Valette	45.26857	2.60203	04 71 78 00 41	mairievalette@orange.fr	21150246300014
+mairie:2df7c058-6815-45b7-8a1e-7cf921c209cf	mairie	Mairie de Combrailles		48 rue des Basaltes	63380	Combrailles	45.83846	2.63122	04 73 79 90 65	mairie-combrailles@orange.fr	21630115000019
+mairie:2e599bca-7c1c-4920-8b72-add3bfea6e0b	mairie	Mairie de Crocq		2 place Marie-Thérèse-Goumy	23260	Crocq	45.86821	2.36723	05 55 67 40 32	mairiedecrocq@orange.fr	21230690600018
+mairie:30669a0a-398b-410f-99bb-b535b7e46af1	mairie	Mairie de Gioux		Le Bourg	23500	Gioux	45.80991	2.12149	05 55 66 91 71	mairie-de-gioux@wanadoo.fr	21230910800018
+mairie:3107eeda-cbb4-4014-a826-e296616d4e1f	mairie	Mairie de Fernoël		5 rue Charles-Rouchon	63620	Fernoël	45.81136	2.43717	04 73 21 70 22	commune-de-fernoel@orange.fr	21630159800019
+mairie:313d86d7-f053-4b66-9d49-6f0ed6231c7e	mairie	Mairie de Montel-de-Gelat		12 rue de la Mairie	63380	Montel-de-Gelat	45.93574	2.58265	04 73 79 94 28	mairie.montel@orange.fr	21630237200018
+mairie:31897056-28d9-4e5a-8611-efd3c74b0859	mairie	Mairie de Menet		1 rue des Écoles	15400	Menet	45.29591	2.58600	04 71 78 30 69	secretariat@menet.fr	21150124200013
+mairie:32b1a96b-5993-4fd4-9bfb-b5208526537f	mairie	Mairie de Monestier-Port-Dieu		Le Bourg	19110	Monestier-Port-Dieu	45.49183	2.50270	05 55 94 32 47	mairie.monestierportdieu@gmail.com	21191420500011
+mairie:33fc3efc-6fe7-4b67-ab72-612fd92c8f35	mairie	Mairie de Brageac		15 rue Marcel-Mazar	15700	Brageac	45.20532	2.28964	04 71 69 04 30	mairie.brageac@gmail.com	21150024400010
+mairie:35c12ca2-f114-4157-a997-43e7d8c153cd	mairie	Mairie du Compas		3 le Theil	23700	Le Compas	45.99601	2.46163	05 55 83 91 21	mairie.lecompas997@orange.fr	21230660900018
+mairie:373f7d45-6c81-48e7-aed4-6525cce48c29	mairie	Mairie de Sornac		5 place de l'Église	19290	Sornac	45.66661	2.19378	05 55 94 61 27	commune@sornac.fr	21192611800095
+mairie:38435c6c-071e-4658-b090-117efb3e066c	mairie	Mairie de La Chapelle-d'Alagnon		Le Bourg	15300	La Chapelle-d'Alagnon	45.10755	2.89513	04 71 20 08 37	chapellealagnon.mairie@orange.fr	21150041800010
+mairie:3a646da4-1c30-4248-b5e0-4a78d5a48e98	mairie	Mairie de Saint-Priest-des-Champs		16 rue de la mairie	63640	Saint-Priest-des-Champs	45.99312	2.68257	04 73 52 51 45	mairie.priest.champs@wanadoo.fr	21630388300013
+mairie:3ab8df5f-8918-464a-aa16-0d094a7598d7	mairie	Mairie de Messeix		6 rue des Merisiers	63750	Messeix	45.61574	2.54064	04 73 21 40 25	mairie-messeix@wanadoo.fr	21630225700011
+mairie:3b723422-53a9-4868-8af8-a920d731b9f3	mairie	Mairie de Arnac		40 rue Saint-Laurent	15150	Arnac	45.05990	2.23408	04 71 62 90 57	mairiearnac@wanadoo.fr	21150011100011
+mairie:3b941474-5efc-4cac-ade9-c837d5b66afb	mairie	Mairie de Chalinargues		4 route de Rachaldrat	15170	Neussargues-en-Pinatelle	45.15472	2.93434	04 71 20 07 60	chalinargues.mairie@wanadoo.fr	21150035000015
+mairie:3ce605b1-b584-41a6-a1dd-34432b3547ec	mairie	Mairie de Bourg-Lastic		20 route de Clermont	63760	Bourg-Lastic	45.64796	2.55895	04 73 21 80 28	mairie.bourg.lastic@orange.fr	21630048300015
+mairie:3d14702c-1224-4d58-a665-b54bab020ae0	mairie	Mairie de Saint-Étienne-aux-Clos		1 rue de la Mairie	19200	Saint-Étienne-aux-Clos	45.56775	2.45804	05 55 94 52 56	mairie@stetienneauxclos.fr	21191990700017
+mairie:3dec24ac-b063-42d6-a78b-7e560c0e6cad	mairie	Mairie de Pontcharraud		14 route de Crocq	23260	Pontcharraud	45.86472	2.27374	05 55 66 56 66	mairie-pontcharraud@orange.fr	21231560000016
+mairie:3f6f1911-f493-4559-9376-8679889a60c9	mairie	Mairie de Girgols		8 chemins des estives	15310	Girgols	45.03957	2.48073	04 71 47 64 25	girgols@wanadoo.fr	21150075600013
+mairie:3f8e409e-7d40-44d9-9236-b7e05369e865	mairie	Mairie de Méallet		15 rue Saint-Georges	15200	Méallet	45.25481	2.43019	04 71 40 08 10	mairie-de-meallet@wanadoo.fr	21150123400010
+mairie:41d1f6e9-3b6d-4d94-a1cf-a13943b91fc8	mairie	Mairie de Singles		Le Bourg	63690	Singles	45.55112	2.53869	04 73 21 12 15	mairie-singles@orange.fr	21630421200014
+mairie:42254de3-c58f-4158-ac2d-f84ba77f8253	mairie	Mairie de Peyrelevade		55 rue du Limousin	19290	Peyrelevade	45.70569	2.04995	05 55 94 73 13	mairie@peyrelevade.fr	21191640800019
+mairie:42c4e8fb-9313-40dd-ae58-1e97a72cf45b	mairie	Mairie du Monteil		8 route de Saignes	15240	Le Monteil	45.33420	2.48156	04 71 40 64 02	mairie.lemonteil2@wanadoo.fr	21150131700013
+mairie:43b300c1-e3b6-46bf-b850-65adb7cf63ee	mairie	Mairie de Saint-Cirgues-de-Jordanne		9 rue du Rocher	15590	Saint-Cirgues-de-Jordanne	45.02795	2.58088	04 71 47 92 10	mairiestcirguesjordanne@wanadoo.fr	21150178800015
+mairie:445a98b0-887d-4757-ad35-315731aafcfc	mairie	Mairie de Saint-Jacques-d'Ambur		Le Bourg	63230	Saint-Jacques-d'Ambur	45.89953	2.77554	04 73 87 72 57	mairie@stjacquesdambur.fr	21630363600015
+mairie:44c62d26-cb67-4dc4-9225-94f53c6ef23a	mairie	Mairie de Giat		1 place du Champ-de-Foire	63620	Giat	45.80183	2.46873	04 73 21 71 67	secretariat@mairie-giat.fr	21630165500017
+mairie:45470687-75ab-4c1f-9a0a-481a90ab20aa	mairie	Mairie de Charensat		2 place de l'église	63640	Charensat	45.98588	2.63745	04 73 52 21 11	mairie.charensat.63@wanadoo.fr	21630094700019
+mairie:4670a165-c0c1-4b8b-8d0e-70af17dc0070	mairie	Mairie de Neussargues-Moissac		4 place Administrative	15170	Neussargues-Moissac	45.12631	2.97836	04 71 20 50 82	mairie@neussarguesmoissac.fr	20006517500016
+mairie:4678aa69-7f02-4e50-95d9-a63ba76a9e5b	mairie	Mairie du Mas-d Artige		18 Lieu-dit Le Pomet	23100	Le Mas-d'Artige	45.73536	2.20837	05 55 66 77 57	communelemasdartige@wanadoo.fr	21231250800014
+mairie:47bc6da8-4722-455c-9939-5ad37bc3c80a	mairie	Mairie de Mérinchal		6 rue du Château-de-la-Mothe	23420	Mérinchal	45.91709	2.48675	05 55 67 20 19	commune@merinchal.fr	21231310000019
+mairie:482674d3-2d70-469d-ae92-3bd4e9fdb688	mairie	Mairie de Valbeleix		14 rue du Cézallier	63610	Valbeleix	45.46858	2.98771	04 73 71 20 50	mairie.valbeleix@wanadoo.fr	21630440200011
+mairie:49aaa57e-3ee8-4ae3-ab63-a88c7cae694b	mairie	Mairie de Blessac		4 rue du Château	23200	Blessac	45.95850	2.12781	05 55 66 17 40	mairie.blessac@wanadoo.fr	21230240000016
+mairie:49fe998a-c868-4e66-8ff0-082bb5eaadef	mairie	Mairie de Lavigerie		2 route de la Mairie	15300	Lavigerie	45.13883	2.74840	04 71 20 80 61	mairie.lavigerie@wanadoo.fr	21150102800016
+mairie:4a0909cc-f45c-4d07-a3b5-afe69661583e	mairie	Mairie de Queuille		29 avenue du Méandre	63780	Queuille	45.97073	2.84500	04 73 86 70 80	mairiedequeuille@gmail.com	21630294300016
+mairie:4adc74cd-d9d4-4766-abd3-1278c705aed3	mairie	Mairie de Saint-Projet-de-Salers		4 route des Estives	15140	Saint-Projet-de-Salers	45.08522	2.52760	04 71 69 23 57	mairie.stprojetdesalers@orange.fr	21150208300010
+mairie:4b3c3c57-5c4d-4884-a0bb-de26ade47aa8	mairie	Mairie de Saint-Bonnet-de-Condat		2 Rue de la Fontoire	15190	Saint-Bonnet-de-Condat	45.27889	2.78846	04 71 78 41 64	mairie.stbonnetdecondat@orange.fr	21150173900018
+mairie:4b7ac004-660c-4293-a4da-dbf2c088dcc1	mairie	Mairie de Condat		2 place de la Mairie	15190	Condat	45.34182	2.75752	04 71 78 52 06	condat.mairie@wanadoo.fr	21150054100019
+mairie:4bad4a56-1bfd-4edb-b7dc-93b8fc148f28	mairie	Mairie de Saint-Paul-de-Salers		2 route du Puy Violent	15140	Saint-Paul-de-Salers	45.14313	2.59545	04 71 40 71 66	saintpauldesalers@wanadoo.fr	21150205900010
+mairie:4c8106f0-7ac8-4863-b868-e3e1066c7006	mairie	Mairie de Allanche		28 Grande-Rue-de-l'Abbé-de-Pradt	15160	Allanche	45.22898	2.93450	04 71 20 41 59	accueilmairie@allanche15.fr	21150001200011
+mairie:4d1fd1bb-51a4-458a-a1df-377f94acc3d2	mairie	Mairie de La Monselie		12 place Saint-Jean-Baptiste	15240	La Monselie	45.32290	2.55498	04 71 78 33 03	monselie.mairie@wanadoo.fr	21150128300017
+mairie:4dd6ccc8-08f2-4f09-acd2-22b64263d260	mairie	Mairie de Ségur-les-Villas		19 rue de la Porte-du-Cézallier	15300	Ségur-les-Villas	45.22512	2.81727	04 71 20 70 06	mairie.segur@wanadoo.fr	21150225700010
+mairie:4e04c901-82fa-4453-9109-435c9734232f	mairie	Mairie de Chavanac		Le Bourg	19290	Chavanac	45.56536	2.11086	05 55 95 49 59	chavanac.mairie@orange.fr	21190520300017
+mairie:4e453510-5cf3-4480-af64-ac01788eeb1e	mairie	Mairie de Collandres		Le Bourg	15400	Collandres	45.23607	2.65805	04 71 78 03 54	mairie.collandres@wanadoo.fr	21150052500012
+mairie:4ebab5b7-9a84-4d46-bc5c-89a6f0348ec5	mairie	Mairie de Raulhac			15800	Raulhac	45.20802	2.71720	04 71 49 55 21	commune-de-raulhac@wanadoo.fr	21150159800018
+mairie:4fe55733-9481-4607-bf81-fa9b6ec56acd	mairie	Mairie de La Villeneuve		10 rue de la Mairie	23260	La Villeneuve	45.89780	2.40803	05 55 67 24 09	mairie-la-villeneuve@orange.fr	21232650800018
+mairie:52246323-1cd5-4c10-92ab-98db00888577	mairie	Mairie de Saint-Étienne-de-Chomeil		18 route des Trois-Tilleuls	15400	Saint-Étienne-de-Chomeil	45.34266	2.60215	04 71 78 32 15	stetiennechomeil.mairie@orange.fr	21150185300017
+mairie:533975c5-aa59-4c81-a14a-d8faed246347	mairie	Mairie de Biollet		1 place de la mairie le bourg	63640	Biollet	45.99319	2.68178	04 73 52 23 79	commune.biollet@gmail.com	21630041800011
+mairie:53f50fe5-1d70-4baf-afb2-2950e22406b2	mairie	Mairie de Servières-le-Château		2 rue du Vieux-Bourg	19220	Servières-le-Château	45.13212	2.02299	05 55 28 21 92	mairieserviereslechateau@orange.fr	21192580500015
+mairie:541ea91a-3cca-4f17-a70a-78efb2d34dd5	mairie	Mairie de Saint-Ours		11 rue de la Mairie	63230	Saint-Ours	45.84882	2.89469	04 73 88 72 13	mairie@saintourslesroches.fr	21630381800019
+mairie:54c52d84-a4b1-4123-b5ae-506c51884a5f	mairie	Mairie de Chastreix		Le Bourg	63680	Chastreix	45.51210	2.73471	04 73 21 51 43	communedechastreix@orange.fr	21630098800013
+mairie:54efe8b7-b428-4517-8e90-1b1220dfe66f	mairie	Mairie de Pontaumur		8 avenue du Marronnier	63380	Pontaumur	45.86836	2.67507	04 73 79 90 07	mairie@pontaumur.fr	21630283600012
+mairie:55c57d7d-7d6b-4cea-b9c8-c16d1313b376	mairie	Mairie de Tournemire		1 rue Édouard-Marty	15310	Tournemire	45.05327	2.48385	04 71 47 61 34	tournemire3@wanadoo.fr	21150238000010
+mairie:55caaab9-f02e-49c0-8b6d-c5a64f308bce	mairie	Mairie de Alleyrat		12 La Ribière	23200	Alleyrat	45.98967	2.15315	05 55 66 89 50	mairie.alleyrat23200@gmail.com	21230030500019
+mairie:57be81f9-1bfc-431f-b5d8-647083bdc539	mairie	Mairie de Sauret-Besserve		Le Bourg	63390	Sauret-Besserve	45.99332	2.80994	04 73 85 70 82	mairie.sauret.besserve@wanadoo.fr	21630408900016
+mairie:583225c9-97a0-437b-8a9d-3d983470eaf6	mairie	Mairie de Herment		23 Grande-Rue	63470	Herment	45.75389	2.56810	04 73 22 10 58	mairie.herment@wanadoo.fr	21630175400018
+mairie:58ac8f59-12f3-461a-98a3-fdfbbb52d6e1	mairie	Mairie de Liginiac		1 place de l'Église	19160	Liginiac	45.41616	2.33170	05 55 95 90 01	contact@liginiac.fr	21191130000013
+mairie:58fdd63a-843f-4098-97d3-68b61a838e4c	mairie	Mairie de Ambrugeat		1 place la Mairie	19250	Ambrugeat	45.52624	2.11897	05 55 95 12 83	mairie.ambrugeat@wanadoo.fr	21190080800018
+mairie:59668d52-0b93-4f68-a524-2c8d86b815df	mairie	Mairie de Saint-Amand		3 rue de la Mairie	23200	Saint-Amand	45.98087	2.20405	09 61 28 00 57	mairie.saint.amand@orange.fr	21231800000016
+mairie:5b452f18-b065-497a-9c50-aa1923d7ff66	mairie	Mairie de Auzers		Le Bourg	15240	Auzers	45.26529	2.46077	04 71 78 62 56	auzers.mairie@orange.fr	21150015200015
+mairie:5b4bf84c-ca47-4b0d-abc6-21fde7d94c0a	mairie	Mairie de Saint-Fréjoux		Le Bourg	19200	Saint-Fréjoux	45.54445	2.37271	05 55 72 27 87	mairie.stfrejoux@gmail.com	21192040000010
+mairie:5bc0b6f9-77e5-4463-8d17-b0455cb42488	mairie	Mairie de Laqueuille		166 route du Puy-de-Dôme	63820	Laqueuille	45.65522	2.74178	04 73 22 01 02	mairiedelaqueuille@orange.fr	21630189500019
+mairie:5c5f7ed3-b337-4e45-a493-ad7422c5b9a8	mairie	Mairie de Saint-Victor-la-Rivière		70 route de Murol	63790	Saint-Victor-la-Rivière	45.55042	2.94030	04 73 88 66 72	mairie.saintvictor@wanadoo.fr	21630401400014
+mairie:5c629cbd-b5fd-4d5e-b65b-0db2feaed812	mairie	Mairie de La Courtine		1 place de la Mairie	23100	La Courtine	45.69893	2.26306	05 55 66 76 58	mairiedelacourtine@orange.fr	21230670800018
+mairie:5fd6435a-94d0-4d1d-8a5b-72e6c80b9516	mairie	Mairie de Beissat		Le Bourg	23260	Beissat	45.77295	2.27690	05 55 67 86 33		21230190700011
+mairie:60af7a11-192f-410d-9f6d-e879a2c2b742	mairie	Mairie de Saint-Exupéry-les-Roches		2 rue Antoine-de-Saint-Exupéry	19200	Saint-Exupéry-les-Roches	45.51564	2.37004	05 55 72 81 59	mairie.stexuperylesroches@wanadoo.fr	21192010300010
+mairie:626de0d7-9d79-43e8-a824-b904474c5204	mairie	Mairie de Saint-Oradoux-de-Chirouze		1 Allée de la Paix	23100	Saint-Oradoux-de-Chirouze	45.73203	2.33104	05 55 66 72 41	mairiesaintoradoux@orange.fr	21232240800015
+mairie:6286d726-eb1f-4d59-be1a-c8894c547672	mairie	Mairie de Mazaye		1 rue des Écoles	63230	Mazaye	45.78825	2.86121	04 73 88 90 95	mairie.mazayes@orange.fr	21630219000014
+mairie:629dbb6f-b185-4b9f-a4cd-00cf6a621535	mairie	Mairie de Besse-et-Saint-Anastaise		2 place de la Mairie	63610	Besse-et-Saint-Anastaise	45.49789	2.90129	04 73 79 50 12	secretariat@mairiedebesse.fr	21630038400015
+mairie:62db93f4-0475-428b-86f2-b346c44e3b51	mairie	Mairie de Goulles		1 avenue de Xaintrie-Blanche	19430	Goulles	45.03993	2.07812	05 55 28 70 84	mairie@goulles.fr	21190860300015
+mairie:640255fc-4971-4d0a-a6f3-d64edd493c10	mairie	Mairie de Saint-Sulpice-les-Bois		1 route de Millevaches	19250	Saint-Sulpice-les-Bois	45.61500	2.14543	05 55 95 21 10	mairie@stsulpicelesbois.fr	21192440200012
+mairie:642168ad-3a20-4ecb-9b6f-ce2bba7d00dd	mairie	Mairie de Jaleyrac		11 place de l'Église	15200	Jaleyrac	45.26406	2.37073	04 71 69 70 12	mairie.jaleyrac@wanadoo.fr	21150079800015
+mairie:644a9521-080b-4e8f-959e-480c0a9d6508	mairie	Mairie de Salers		1 Place Tyssandier-d'Escous	15140	Salers	45.13760	2.49375	04 71 40 72 33	contact@mairiesalers.fr	21150219000013
+mairie:6528e1d0-c543-4241-8241-c36044ae79ce	mairie	Mairie du Fau		Le Bourg	15140	Le Fau	45.10178	2.58395	04 71 40 73 11	mairie.lefau@wanadoo.fr	21150067300010
+mairie:6548a0fe-29d4-4092-b24c-ceaa0c6738fa	mairie	Mairie de Champagnac		2 Place des Tilleuls	15350	Champagnac	45.35705	2.39948	04 71 69 61 55	mairie@champagnac.fr	21150037600010
+mairie:65f2ac64-6680-4c93-936d-eab021dc6655	mairie	Mairie de Picherande		45 rue de la Mairie	63113	Picherande	45.46420	2.77031	04 73 22 30 84	mairiedepicherande@orange.fr	21630279400013
+mairie:66f6683f-28f4-4356-8b6b-5f3d72214ae9	mairie	Mairie de Ydes		10 place Georges-Pompidou	15210	Ydes	45.34610	2.43612	04 71 40 82 51	mairie@ydes.fr	21150265300010
+mairie:6708e41b-2e6b-463e-adcf-20619d2a587c	mairie	Mairie de Laval-sur-Luzège			19550	Laval-sur-Luzège	45.24790	2.16110	05 55 27 51 37	mairie.lavalsurluzege@orange.fr	21191110200013
+mairie:67b4f7f0-55f2-4b23-8f80-d27623f99439	mairie	Mairie de La Mazière-aux-Bons-Hommes		Le Bourg	23260	La Mazière-aux-Bons-Hommes	45.88359	2.44096	05 55 67 44 90	mairie.lamaziere23260@laposte.net	21231290400015
+mairie:67bfbce1-b079-4442-bda1-e9274dfa2c0f	mairie	Mairie de Féniers		1 allée de la Commanderie	23100	Féniers	45.74973	2.12539	05 55 66 91 51	mairie.feniers@gmail.com	21230800100016
+mairie:68b2c405-095d-4bc9-9105-723bfbed4dcc	mairie	Mairie de Vernines		Le Bourg	63210	Vernines	45.66906	2.87858	04 73 65 67 09	mairie.vernines63@orange.fr	21630451900012
+mairie:6afac16d-018e-4dec-bf91-5888963bc3dc	mairie	Mairie de Champagnac-la-Noaille		10 rue Jean-Baptiste-Dumond	19320	Champagnac-la-Noaille	45.30689	2.01531	05 55 27 85 10	mairie@champagnaclanoaille.fr	21190390100018
+mairie:6b449dd1-a12a-4082-af68-6a88bc15682c	mairie	Mairie de Sainte-Anastasie			15170	Sainte-Anastasie	45.17252	2.97031	04 71 20 53 43	mairie@sainteanastasie.fr	21150171300013
+mairie:6beaafb4-4189-42e1-a615-5ad5ba4f310c	mairie	Mairie de Valuéjols		1 place de la Mairie	15300	Valuéjols	45.05337	2.93352	04 71 73 23 71	mairie.valuejols@orange.fr	21150248900019
+mairie:6c70e29f-89c5-4192-abc8-2f16f5feaccf	mairie	Mairie de Monestier-Merlines		1 Veyrières	19340	Monestier-Merlines	45.65971	2.49838	05 55 94 33 61	mairie@monestiermerlines.fr	21191410600011
+mairie:6f033302-aded-4a9f-9d7f-d0ac605ca16c	mairie	Mairie de Bassignac-le-Haut		3 rue du Peyrat	19220	Bassignac-le-Haut	45.21121	2.07219	05 55 28 24 72	mairie@bassignaclehaut.fr	21190180600011
+mairie:6f32f0a2-3791-4914-914a-69109c8a3c22	mairie	Mairie de Paulhac		18 route du Col de Prat-de-Bouc	15430	Paulhac	45.00608	2.90510	04 71 73 32 35	communepaulhac@orange.fr	21150148100017
+mairie:6f76b46e-bb86-4374-8cdf-c032da29410f	mairie	Mairie de Villossanges		5 rue de la Mairie	63380	Villossanges	45.91332	2.64705	04 73 79 90 57	mairie.de.villossanges@wanadoo.fr	21630460000010
+mairie:6fa0b22f-a857-467c-ac83-a429fd0fd579	mairie	Mairie de Saint-Jacques-des-Blats		36 avenue Adrien-Ruelle	15800	Saint-Jacques-des-Blats	45.05282	2.71129	04 71 47 05 90	mairie-st-jacques-des-blats@orange.fr	21150192900015
+mairie:6fa0f312-7df9-427c-8fa7-7bdd22c319a8	mairie	Mairie de Murat		1 place de l'Hôtel-de-Ville	15300	Murat	45.11057	2.86929	04 71 20 03 80	administration@mairiedemurat.fr	20007170200019
+mairie:6fd9bb4e-4ad5-4ec1-ab99-f8dfa54407e9	mairie	Mairie de Escorailles		Le Bourg	15700	Escorailles	45.17256	2.33005	04 71 69 00 33	mairie.escorailles@wanadoo.fr	21150064000019
+mairie:70db3e8b-e0d2-4841-bb29-d2cfb6744a30	mairie	Mairie de Saint-Sulpice-les-Champs		2 route d'Aubusson	23480	Saint-Sulpice-les-Champs	45.95409	2.16894	05 55 66 60 34	stsulpiceleschamps@wanadoo.fr	21232460200011
+mairie:73415221-6c2e-4abe-a24e-1bd8d24e1aba	mairie	Mairie de Antignac		19 rue Paul-Antoine-Mirande	15240	Antignac	45.34100	2.54191	04 71 40 21 16	mairie.antignac@orange.fr	21150008700013
+mairie:74009f28-9888-40f7-a950-0e750245de5f	mairie	Mairie de Saint-Sauves-d'Auvergne		10 rue Henri-Pourrat	63950	Saint-Sauves-d'Auvergne	45.60717	2.68802	04 73 81 10 55	mairie@saint-sauves-auvergne.fr	21630397400010
+mairie:74da15e9-c42d-4145-9f67-02f7623b0b80	mairie	Mairie de Montboudif		Le Bourg	15190	Montboudif	45.37107	2.73152	04 71 78 53 88	mairie-montboudif@orange.fr	21150129100010
+mairie:75df9078-89c4-4525-86fa-e28285fbcf56	mairie	Mairie de Saint-Geniez-ô-Merle		10 Soult	19220	Saint-Geniez-ô-Merle	45.08309	2.06457	05 55 28 21 86	st.geniez.o.merle@wanadoo.fr	21192050900018
+mairie:7657ee7e-a110-4b8b-8058-8f48353fd0da	mairie	Mairie de Saint-Silvain-Bellegarde		1 le Bourg	23190	Saint-Silvain-Bellegarde	45.97293	2.30275	05 55 67 62 47	mairie@saintsilvainbellegarde.fr	21232410700011
+mairie:76dfbfb0-d955-498a-a9f6-abc9ca44e087	mairie	Mairie de Saint-Chamant		3 place Roger-Rigaudière	15140	Saint-Chamant	45.09125	2.43613	04 71 69 22 20	mairie.saintchamant@wanadoo.fr	21150176200010
+mairie:779c2620-0367-4bd5-b5e2-d52102ba95d8	mairie	Mairie de Millevaches		Le Bourg	19290	Millevaches	45.64116	2.09441	05 55 95 62 42	mairie.millevaches@orange.fr	21191390000018
+mairie:77ec0f9d-af9f-46cf-bcf5-6abe2c4320f7	mairie	Mairie de Saint-Victour		2 Le Bourg	19200	Saint-Victour	45.46657	2.38332	05 55 94 80 63	saint-victour@mairie19.fr	21192470900010
+mairie:79cfc108-d182-483c-ada1-3b95d1fca118	mairie	Mairie de Verneugheol		3 route de la Breuille	63470	Verneugheol	45.76828	2.53413	04 73 22 11 75	mairie.verneugheol@wanadoo.fr	21630450100010
+mairie:79f2ff2b-5e5e-46fe-933c-962d6229ac91	mairie	Mairie de Condat-en-Combraille		Le Bourg	63380	Condat-en-Combraille	45.85252	2.56385	04 73 79 00 09	mairie-de-condat-en-combraille@orange.fr	21630118400018
+mairie:7b24e6fd-4d39-4b1a-91a7-e456596a5de4	mairie	Mairie de Latronche		2 Le Bourg	19160	Latronche	45.29973	2.23043	05 55 27 57 64	mairie@latronche19.fr	21191100300013
+mairie:7c8d7326-a308-47d6-b12d-c8f6689f99dd	mairie	Mairie de Saint-Alpinien		20 Grande-Rue	23200	Saint-Alpinien	45.99274	2.25078	05 55 66 22 02	saint-alpinien@orange.fr	21231790300012
+mairie:7c91b58b-4ff6-487c-99ee-a91e6895a003	mairie	Mairie de Laveissenet		1 rue du 19 mars 1962	15300	Laveissenet	45.08188	2.89038	04 71 73 25 69	mairie@laveissenet.fr	21150100200011
+mairie:7cb023e7-3a9f-4913-9a52-1b906fb1f72b	mairie	Mairie de Darazac		11 rue de la Mairie	19220	Darazac	45.17542	2.08265	05 55 28 21 98	accueil@mairiedarazac.fr	21190690400019
+mairie:7cc1a969-1e3b-483e-8945-840f6d221cfa	mairie	Mairie de Saint-Julien-le-Pèlerin		16 Rue des Monts-d'Auvergne	19430	Saint-Julien-le-Pèlerin	45.01753	2.07673	05 55 28 72 26	mairie@stjulienlepelerin.fr	21192150700011
+mairie:7cd38157-67be-4712-84b1-0c1496a8a629	mairie	Mairie de Saint-Pardoux-le-Vieux		7 rue des chênes	19200	Saint-Pardoux-le-Vieux	45.60588	2.27529	05 55 72 16 54	mairie.saint.pardoux.le.vieux@wanadoo.fr	21192330500018
+mairie:7dcbe42f-dc23-47bc-a3fd-e50f2d0385e5	mairie	Mairie de Trémouille		Le Bourg	15270	Trémouille	45.37203	2.67684	04 71 78 50 76	mairie@tremouille.fr	21150240600013
+mairie:7dd23ebd-8fd0-4a54-a0d3-9ca96bd5c027	mairie	Mairie de Croze		18 la Grattade	23500	Croze	45.81907	2.16957	05 55 66 93 52	mairie-croze23@orange.fr	21230710200013
+mairie:7df622ff-67a7-4c18-aacf-26adfe3cd294	mairie	Mairie du Vaulmier		Le Bourg	15380	Le Vaulmier	45.18912	2.56763	04 71 69 52 13	mairie.levaulmier@wanadoo.fr	21150249700012
+mairie:7e46285b-e6fa-43c3-abc6-8422d3b850e1	mairie	Mairie de Saint-Hilaire-les-Monges		8 rue de la mairie	63380	Saint-Hilaire-les-Monges	45.81365	2.66415	04 73 79 91 23	mairie.sthilairemonges@wanadoo.fr	21630359400016
+mairie:7e580f40-781c-4129-8ac1-1c8be1b7c531	mairie	Mairie de Chalvignac		4 impasse de la Mairie	15200	Chalvignac	45.27578	2.34051	04 71 68 11 19	mairie.chalvignac@wanadoo.fr	21150036800017
+mairie:7eaea5bd-cf4a-4de5-a5bd-7e1d3592e331	mairie	Mairie de Mont-Dore		1 rue Côte-Boissy	63240	Mont-Dore	45.57525	2.80953	04 73 65 20 00	mont-dore@sancy.com	21630236400015
+mairie:7fbf91f6-f5e0-4484-b1e6-c9d3cd763fe2	mairie	Mairie de Bassignac		18 rue de la Rongiaire	15240	Bassignac	45.31638	2.40757	04 71 40 82 33	mairie.bassignac@laposte.net	21150019400017
+mairie:808e20e9-ec03-478d-9a39-527d4cf0b43d	mairie	Mairie de Manzat		13 rue Victor-Mazuel	63410	Manzat	45.96141	2.94095	04 73 86 60 23	mairiemanzat@wanadoo.fr	21630206700014
+mairie:80bb8a27-989f-4d99-b9df-abe33bf6b935	mairie	Mairie de Tralaigues		4 rue de la cave	63380	Tralaigues	45.90089	2.59389	04 73 79 75 82	mairie.tralaigues@wanadoo.fr	21630436000011
+mairie:80d16b51-876b-4c9a-9227-96254ef4101e	mairie	Mairie de Saint-Oradoux-près-Crocq		2 Le Bourg	23260	Saint-Oradoux-près-Crocq	45.87823	2.38817	05 55 67 43 67	mairie.st.oradoux.pres.crocq@orange.fr	21232250700014
+mairie:82490575-02a7-4be4-98af-833228e3b38c	mairie	Mairie de Voingt		12 route de Giat	63620	Voingt	45.80472	2.53525	04 73 21 76 39	mairie-voingt63@wanadoo.fr	21630467500012
+mairie:82fe74f7-882f-4425-9149-644207d4f9d1	mairie	Mairie de Arches		1 place de la Tour	15200	Arches	45.30588	2.32809	04 71 69 70 64	mairie.arches@wanadoo.fr	21150010300018
+mairie:833913bc-8a46-470b-91e7-a8113662aef3	mairie	Mairie de Saint-Cirgues-de-Malbert		3 route du Lacarel	15140	Saint-Cirgues-de-Malbert	45.09906	2.38637	04 71 44 61 42	mairie.stcirguesdemalbert@wanadoo.fr	21150179600018
+mairie:835a3699-2d7c-4cc0-b817-9f51a79ea69b	mairie	Mairie de Pleaux		2 place Georges-Pompidou	15700	Pleaux	45.13388	2.22614	04 71 40 41 18	contact@pleaux.fr	21150153100019
+mairie:839199a9-69e9-4942-be88-c1dd7f8231b3	mairie	Mairie de Cros		Le Bourg	63810	Cros	45.47335	2.59845	04 73 22 21 65	mairiedecros@gmail.com	21630129100011
+mairie:857f5c1a-3e4b-43d6-ba4a-2e07ebbd8d3c	mairie	Mairie de Saint-Julien-aux-Bois		1 place du Souvenir	19220	Saint-Julien-aux-Bois	45.12977	2.13892	05 55 28 25 49	mairie@communedesaintjulienauxbois.fr	21192140800012
+mairie:85d40d76-e3bf-4825-a5e4-9263015e532e	mairie	Mairie de Fontanges		18 route de la pierre-plate	15140	Fontanges	45.11377	2.50343	04 71 40 71 49	mairie.fontanges2@wanadoo.fr	21150070700016
+mairie:85dfefca-e36a-4214-9eba-02cb8329524a	mairie	Mairie de Cublac		2 rue de la Liberté	19520	Cublac	45.12977	2.13892	05 55 85 22 89	mairie@cublac.fr	21190660700018
+mairie:85e86360-7d6b-4c92-9f57-e3ed974002c1	mairie	Mairie de Bellegarde-en-Marche		1 place de la Poste	23190	Bellegarde-en-Marche	45.98110	2.29390	05 55 67 65 27	mairie.bellegarde23@orange.fr	21230200400016
+mairie:86aae171-c260-47a7-b378-caedc2127088	mairie	Mairie de Saint-Avit-le-Pauvre		2 rue Principale	23480	Saint-Avit-le-Pauvre	45.99690	2.04482	05 55 66 68 20	mairie.saintavitlepauvre@wanadoo.fr	21231830700015
+mairie:8772c31a-1120-438c-bf01-a60886848eb2	mairie	Mairie de Saint-Maurice-près-Crocq		4 Route de Felletin	23260	Saint-Maurice-Près-Crocq	45.87439	2.32592	05 55 67 48 85	mairie.stmauriceprescrocq@orange.fr	21232180600011
+mairie:87786905-fade-42da-9b12-0b6d46e30bfa	mairie	Mairie des Mars		1 rue de la Mairie	23700	Les Mars	45.98150	2.47675	05 55 67 11 08	mairie.les.mars@wanadoo.fr	21231230000016
+mairie:88529110-2053-4a96-9af5-1db60a81593d	mairie	Mairie de Égliseneuve-d'Entraigues		Route de picherande	63850	Égliseneuve-d'Entraigues	45.40797	2.82710	04 73 71 90 13	egliseneuve@free.fr	21630144000014
+mairie:888664e8-d25a-4524-800b-dfb09aa00a50	mairie	Mairie de Margerides		1901 route de Margerides	19200	Margerides	45.45642	2.40353	05 55 94 80 14	mairie.margerides@orange.fr	21191280300015
+mairie:8a3f0ed6-a60f-43c5-bf93-fd38e8bb8d48	mairie	Mairie de Saint-Bonnet-près-Orcival		37 route de la Vallée	63210	Saint-Bonnet-près-Orcival	45.70698	2.85871	04 73 65 80 79	mairiestbonnetpresorcival@wanadoo.fr	21630326300018
+mairie:8a7f1517-d5c1-485f-b2b0-0983318a47be	mairie	Mairie de Saint-Frion		111 route de l'Église	23500	Saint-Frion	45.86253	2.22614	05 55 66 42 74	mairie@st-frion.fr	21231960200018
+mairie:8bc9bb59-d72d-460f-abe9-7178ec164282	mairie	Mairie de Saint‑Avit‑d'Auvergne		9 route de l'Eclauze	63380	Saint‑Avit‑d'Auvergne	45.87234	2.52289	04 73 79 01 35	mairie.st.avit@wanadoo.fr	21630320600017
+mairie:8c462754-b0d6-470c-a5a5-dd0915840c33	mairie	Mairie de Nébouzat		32 place de l'Église	63210	Nébouzat	45.71576	2.90443	04 73 87 10 10	communedenebouzat@orange.fr	21630248900010
+mairie:8d3becab-1d3e-4b31-b6c8-ea03b6ad1488	mairie	Mairie de Saint-Vincent-de-Salers		Le Bourg	15380	Saint-Vincent-de-Salers	45.20345	2.53205	04 71 69 52 39	mairie-stvincent@orange.fr	21150218200010
+mairie:8e08bd50-f3b7-40da-b91a-3abe3a9b0d9d	mairie	Mairie de Saint-Germain-Lavolps		6 Le Bourg	19290	Saint-Germain-Lavolps	45.61263	2.20466	05 55 94 63 24	commune-st-germain-lavolps@orange.fr	21192060800018
+mairie:8e5bd276-fa65-4c8c-9460-99907abc6671	mairie	Mairie de Lamazière-Haute		Le Bourg	19340	Lamazière-Haute	45.66993	2.39774	05 55 94 37 16	communedelamazierehaute@wanadoo.fr	21191030200010
+mairie:8e6d28b1-6516-44c0-a7dc-ae378b13e3b1	mairie	Mairie de Saint-Angel		1 place de la Mairie	19200	Saint-Angel	45.50265	2.23260	05 55 96 18 09	contact@saint-angel.fr	21191800800015
+mairie:8e9c230f-53b2-4114-9da0-d25060cb63b0	mairie	Mairie de Vallière		13 rue de la Mairie	23120	Vallière	45.90682	2.03506	05 55 66 00 33	mairie-valliere@wanadoo.fr	21232570800015
+mairie:8f1fc1f0-9792-4657-b756-03d5aab534a1	mairie	Mairie de Apchon		1 les Écoles	15400	Apchon	45.28242	2.65968	04 71 78 03 98	mairie.apchon@wanadoo.fr	21150009500016
+mairie:9036f742-15ea-4f6a-b51d-80fa6c6e9203	mairie	Mairie de La Nouaille		Le Bourg	23500	La Nouaille	45.84639	2.06505	05 55 66 01 09	mairie.nouaille@wanadoo.fr	21231440500011
+mairie:91092ea0-6da0-47ee-ba71-d49c103f71d3	mairie	Mairie de Saint-Hilaire-Foissac		8 rue de la Mairie	19550	Saint-Hilaire-Foissac	45.33264	2.12568	05 55 27 51 63	mairesthilairefoissac@wanadoo.fr	21192080600018
+mairie:94bb363b-cefc-4ef9-b679-a456e30f5216	mairie	Mairie de Merlines		1 place de la République	19340	Merlines	45.64698	2.45994	05 55 94 32 20	mairie@merlines.fr	21191340500018
+mairie:95760ed0-ec83-401e-93ec-17b2dba3fb01	mairie	Mairie de Clairavaux		23 le Bourg	23500	Clairavaux	45.78262	2.16636	05 55 66 91 13	mairie-clairavaux23@orange.fr	21230630200010
+mairie:95f5a862-5598-4528-997a-23fff7aa2a6b	mairie	Mairie de Meymac		20 place de l'Hôtel-de-Ville	19250	Meymac	45.53670	2.14635	05 55 46 19 90	mairie@meymac.fr	21191360300018
+mairie:963f43a0-bc84-4a24-b033-8f8eacf85b07	mairie	Mairie de Chaveroche		4 Rue des Fontaines	19200	Chaveroche	45.57417	2.25645	05 55 72 85 83	mairie.chaveroche@wanadoo.fr	21190530200017
+mairie:964804fd-fb13-45a4-bb39-74cdab8a221e	mairie	Mairie de Courteix		Le Bourg	19340	Courteix	45.64861	2.34258	05 55 94 40 51	mairie.courteix@wanadoo.fr	21190650800018
+mairie:96777ef1-1f98-41da-ba53-74b8182ce601	mairie	Mairie de Aurières		10 A place Sainte-Anne	63210	Aurières	45.68389	2.90600	04 73 65 67 31	mairie.aurieres@orange.fr	21630020200019
+mairie:97485d46-fbfc-4bd0-bfe5-e75df6588389	mairie	Mairie de Saint-Bonnet-les-Tours-de-Merle		1 place de la Paix	19430	Saint-Bonnet-les-Tours-de-Merle	45.06002	2.06251	05 55 28 73 17	stbonnettoursmerle@wanadoo.fr	21191890900014
+mairie:97798b4f-22f7-4efa-a8c5-bf05d6715b20	mairie	Mairie de Ussel		26 avenue Marmontel	19200	Ussel	45.54484	2.31383	05 55 46 54 00	mairie@ussel19.fr	21192750400012
+mairie:978aa662-3737-4c16-ab92-e72dfd70185d	mairie	Mairie de Saint-Pardoux-le-Neuf		Le Bourg	23200	Saint-Pardoux-le-Neuf	45.93167	2.23088	05 55 66 39 85	mairie.stpardouxleneuf@orange.fr	21232280400015
+mairie:99d87e4f-b62b-43c6-ba9a-0eea20e5ce33	mairie	Mairie de Neuvic		Place de la Mairie	19160	Neuvic	45.38280	2.27278	05 55 95 80 16	mairie@neuvic19.fr	21191480900010
+mairie:9a15a401-69fb-4bb2-b1da-22cda5059e43	mairie	Mairie de Saint-Hippolyte		3 rue du Puy-Mary	15400	Saint-Hippolyte	45.22428	2.70442	04 71 78 93 48	mairie.sthippolyte@wanadoo.fr	21150190300010
+mairie:9b14779f-8225-4c05-9e58-18fec254aa1a	mairie	Mairie de Cheylade		2 rue de la Lettre	15400	Cheylade	45.20903	2.71634	04 71 78 90 67	mairie.cheylade@wanadoo.fr	21150049100017
+mairie:9cdc64ad-9010-43f8-a11e-6e7dfd29dae6	mairie	Mairie de Rilhac-Xaintrie		6 route de saint-privat	19220	Rilhac-Xaintrie	45.16626	2.19718	05 55 28 25 86	rilhac-xaintrie@mairie19.fr	21191730700012
+mairie:9d4677df-6a70-40af-a5fb-bb197803d600	mairie	Mairie de Saint-Illide		1 place de l'Église	15310	Saint-Illide	45.06291	2.31165	04 71 49 70 80	mairie@saint-illide.fr	21150191100013
+mairie:9d82e4ad-eaf0-42ce-9758-787d91601ebe	mairie	Mairie de Felletin		12 place Charles-de-Gaulle	23500	Felletin	45.88490	2.17331	05 55 66 51 11	contact@felletin.fr	21230790400012
+mairie:9dc1a8c1-eceb-4153-8a67-b482daf90d8e	mairie	Mairie de Marmanhac		2 place du Monument-des-Anciens-Combattants	15250	Marmanhac	45.00379	2.48163	04 71 47 30 43	mairie.marmanhac@orange.fr	21150118400017
+mairie:9e1a1703-b806-433d-abeb-1e9e4942c653	mairie	Mairie de Vernols		3 place Saint-Jean-Baptiste	15160	Vernols	45.22514	2.89110	04 71 20 41 98	commune-de-vernols@wanadoo.fr	21150253900011
+mairie:9f0bf2fa-6b2e-4172-a9c3-afee2b00cef9	mairie	Mairie de Laroche-près-Feyt		1 rue de la Méouzette	19340	Laroche-près-Feyt	45.70624	2.50541	05 55 94 30 61	mairie@larochepresfeyt.fr	21191080700018
+mairie:9f142bbb-ec27-4454-9b05-81281bba2fa6	mairie	Mairie de Pulvérières		26 avenue des Volcans	63230	Pulvérières	45.88653	2.90831	04 73 79 25 06	mairie.pulverieres@wanadoo.fr	21630290100014
+mairie:a26ef4c2-2381-4d3d-b03e-37d6fd7f6b4e	mairie	Mairie de Lugarde		4 rue des Écoles	15190	Lugarde	45.29115	2.76509	04 71 78 40 15	mairie.lugarde@wanadoo.fr	21150110100011
+mairie:a2ad89e4-115d-4784-b370-229909986874	mairie	Mairie de La Villetelle		7 place Saint-Laurent	23260	La Villetelle	45.91823	2.34003	05 55 67 33 70	mairie.lavilletelle@wanadoo.fr	21232660700018
+mairie:a3231e16-5280-4702-a8c4-f425d68341d6	mairie	Mairie de Saint-Pierre-Colamine		2 place de l'Église	63610	Saint-Pierre-Colamine	45.53030	2.97513	04 73 96 78 47	mairie-st-pierre-colamine@wanadoo.fr	21630383400016
+mairie:a4251229-f9be-4363-8c66-6203c4ca17f3	mairie	Mairie de Feyt		1 Le Bourg	19340	Feyt	45.68986	2.47449	05 55 94 33 03	mairiedefeyt@orange.fr	21190830600015
+mairie:a432f565-772f-4c47-b8d9-6013b1505b1b	mairie	Mairie de Murol		Place de l'Hôtel-de-Ville	63790	Murol	45.57324	2.94372	04 73 88 60 67	mairie.murol@wanadoo.fr	21630247100018
+mairie:a48bcf69-7f65-4e11-8df6-cae3463eaaf0	mairie	Mairie de Sauvat		11 rue du Puy l'Abbé	15240	Sauvat	45.31530	2.44320	04 71 40 64 80	commune-de-sauvat@orange.fr	21150223200013
+mairie:a5080817-ad94-44f4-8f48-02d1821094c5	mairie	Mairie de Ussel		3 rue des Écoles	15300	Ussel	45.08196	2.93593	04 71 73 21 84	mairie@ussel.fr	21150244800015
+mairie:a6b19fa4-a5b9-4331-a9b5-6336ca9b0797	mairie	Mairie de Orcival		1 place Hugues-de-la-Tour	63210	Orcival	45.68296	2.84232	04 73 65 82 13	mairie.orcival@hotmail.fr	21630264600015
+mairie:a7101917-1376-476c-a73a-622a34ba1f38	mairie	Mairie de Sérandon		3 route du Moulin de Barrié	19160	Sérandon	45.36020	2.33730	05 55 95 88 33	mairie@serandon.fr	21192560700015
+mairie:a71cdbac-a5de-46d9-90b0-9a6ddd84a54f	mairie	Mairie de Chirac-Bellevue		5 rue de la Mairie	19160	Chirac-Bellevue	45.45186	2.30566	05 55 95 82 10	accueil@chiracbellevue.com	21190550000016
+mairie:a8791072-6662-4537-9820-68a655cd6f2b	mairie	Mairie de Trizac		1 place de la Mairie	15400	Trizac	45.25334	2.53797	04 71 78 60 37	mairie@trizac.fr	21150243000013
+mairie:a8de3157-2a11-4b45-a0a6-254218ff57cb	mairie	Mairie de Confolent-Port-Dieu		2 rue Joseph Picard	19200	Confolent-Port-Dieu	45.54286	2.49619	05 55 94 50 49	confolent.mairie@wanadoo.fr	21191670500018
+mairie:a9bdf133-7d48-4fb0-aae2-b3670f34d586	mairie	Mairie de Montgreleix		Le Bourg	15190	Montgreleix	45.34432	2.87013	04 71 78 83 62	mairie.montgreleix@wanadoo.fr	21150132500016
+mairie:aa45109a-3ad8-41ab-8bf7-65d3be123fb3	mairie	Mairie de Mauriac		20 place Georges-Pompidou	15200	Mauriac	45.21804	2.33150	04 71 68 01 85	mairie@mauriac.fr	21150120000011
+mairie:ab12f0d2-37e2-4d06-a619-387b0659e67b	mairie	Mairie de Hautefage		80 route de l'École	19400	Hautefage	45.08300	2.00146	05 55 28 08 43	mairie@hautefage.fr	21190910600018
+mairie:acd98967-db9b-4fbb-989b-689dd71263cf	mairie	Mairie de Auriac		12 rue du Sudour	19220	Auriac	45.20413	2.14755	05 55 28 23 02	commune.auriac@orange.fr	21190140000013
+mairie:ad3e15e4-6873-4138-ab5b-8f06486ba734	mairie	Mairie de Saint-Rémy		Le Bourg	19290	Saint-Rémy	45.65474	2.27133	05 55 94 65 98	mairie.saintremy@orange.fr	21192380000018
+mairie:ae3544bf-47ea-4b88-9cfa-09866952d419	mairie	Mairie de Péret-Bel-Air		3 rue du Moulin de Péret	19300	Péret-Bel-Air	45.47668	2.03881	05 55 93 38 83	mairie@peret-bel-air.fr	21191590500015
+mairie:ae89238e-e6e1-4055-bb1e-01c1ca850cc7	mairie	Mairie de Saint-Avit-de-Tardes		6 rue de l'École	23200	Saint-Avit-de-Tardes	45.91866	2.28420	05 55 67 34 22	mairie@saintavitdetardes.fr	21231820800015
+mairie:ae9d13d8-c400-4c94-83bf-8662e06715ef	mairie	Mairie de Lapleau		24 avenue l’Épinette	19550	Lapleau	45.29358	2.16577	05 55 27 53 17	secretariat@mairiedelapleau-correze.net	21191060900018
+mairie:afc031e8-2a77-4830-b35b-1a39e68b195a	mairie	Mairie de Saint-Étienne-la-Geneste		1 route de Liginiac	19160	Saint-Étienne-la-Geneste	45.44821	2.34289	05 55 95 99 71	mairie.stetiennelageneste@orange.fr	21192000400010
+mairie:afdb1943-b1d5-42e9-a2b0-2b55df301004	mairie	Mairie de Saint-Georges-Nigremont		4 le Bourg	23500	Saint-Georges-Nigremont	45.83694	2.26369	05 55 66 43 40	st-georges.mairie@orange.fr	21231980000018
+mairie:afe408b2-35b4-4f39-bce1-d90320707517	mairie	Mairie de Saint-Michel-de-Veisse		1 le Bourg	23480	Saint-Michel-de-Veisse	45.95136	2.05382	05 55 83 01 38	mairie.stmicheldeveisse@wanadoo.fr	21232220000016
+mairie:b078ffa1-c50e-40f1-ab7e-52883c8b2975	mairie	Mairie de Laveissière		38 rue de Peyre-Arse	15300	Laveissière	45.11630	2.80745	04 71 20 04 42	secretariat@laveissiere.fr	21150101000014
+mairie:b1473c04-ce8b-4ace-8f41-015e409db225	mairie	Mairie de Bagnols		3 rue de la mairie	63810	Bagnols	45.49916	2.63183	04 73 22 20 04	mairie.bagnols63@wanadoo.fr	21630028500014
+mairie:b15554e7-cc67-4a18-a3a7-d000a392e3a1	mairie	Mairie de Saint-Martin-Valmeroux		13 rue du Bailliage	15140	Saint-Martin-Valmeroux	45.11660	2.42752	04 71 69 20 32	mairie.saint-martin-valmeroux@wanadoo.fr	21150202600019
+mairie:b2223a7c-4b22-4292-88dd-cb299c404111	mairie	Mairie de Palisse		3 place de la Mairie	19160	Palisse	45.41868	2.20649	05 55 95 97 15	mairie-palisse19@wanadoo.fr	21191570700015
+mairie:b2537ab8-5a70-4839-af4e-b758fb292294	mairie	Mairie de Roche-le-Peyroux		Le Bourg	19160	Roche-le-Peyroux	45.42180	2.38226	05 55 95 90 03	mairie.roche.le.peyroux@wanadoo.fr	21191750500011
+mairie:b3571398-ffaa-48c2-9672-3ef0e635add1	mairie	Mairie de Lamazière-Basse		1 place de la Mairie	19160	Lamazière-Basse	45.37175	2.17077	05 55 95 88 79	mairie@lamazierebasse.fr	21191020300010
+mairie:b4adaa00-9b93-42a5-819d-ab9d1b4ed13b	mairie	Mairie de Thiézac		10 Grand'rue	15800	Thiézac	45.01528	2.66820	04 71 47 01 21	mairie@thiezac.fr	21150236400014
+mairie:b4de1f1b-7106-4182-b11d-b8cc4b7ce4e0	mairie	Mairie de Saint-Pierre		3 Place du 23-Avril-1961	15350	Saint-Pierre	45.38802	2.38894	04 71 69 62 14	mairie.stpierre@wanadoo.fr	21150206700013
+mairie:b516d0b3-db0e-4472-bb95-e81019002f9a	mairie	Mairie de Lupersat		3 place de la République	23190	Lupersat	45.98191	2.35350	05 55 67 67 51	mairielupersat@wanadoo.fr	21231130200013
+mairie:b56769bd-8f83-46b6-a1ef-2c3c73d3e679	mairie	Mairie de Moustier-Ventadour		Le Bourg	19300	Moustier-Ventadour	45.39603	2.10450	05 55 93 08 76	mairie.moustier.ventadour@wanadoo.fr	21191450200011
+mairie:b617b709-4e88-4d73-9a90-e6bc0cb79f90	mairie	Mairie de Anglards-de-Salers		4 Rue des Marionniers	15380	Anglards-de-Salers	45.20267	2.43948	04 71 40 00 02	mairie@anglards-de-salers.fr	21150006100018
+mairie:b61d9e0f-5950-4e5e-a5cc-31012913ce5a	mairie	Mairie de Rouffiac		11 route des écoles	15150	Rouffiac	45.02273	2.13717	04 71 45 07 50	mairie.rouffiac@wanadoo.fr	21150165500016
+mairie:b633a320-182f-451f-88e9-f2ca86700044	mairie	Mairie de La Goutelle		2 place de l'Église	63230	La Goutelle	45.84147	2.75849	04 73 87 70 86	contact@lagoutelle.fr	21630170500010
+mairie:b6dc68b7-ef48-4703-8dfb-c98f80bdada0	mairie	Mairie de Saint-Agnant-près-Crocq		3 Grande-rue	23260	Saint-Agnant-près-Crocq	45.80485	2.34793	05 55 67 80 11	lamairiedesaintagnant@orange.fr	21231780400012
+mairie:b78cbc20-0671-4433-a5d5-43d2e38eb83c	mairie	Mairie de Briffons		131 route du Sancy	63820	Briffons	45.75262	2.57077	04 73 22 02 43	mairie.briffons@wanadoo.fr	21630053300017
+mairie:b8420e81-d6f6-4ada-b025-e7ade7bf619d	mairie	Mairie de Labessette		Le Bourg	63690	Labessette	45.48922	2.53733	04 73 22 22 34	mairiedelabessette@gmail.com	21630183800019
+mairie:b8434568-208e-4f78-88e2-ea6d6e9a3d1a	mairie	Mairie de Sauvagnat		233 Rue de la Bonde	63470	Sauvagnat	45.75262	2.57077	04 73 22 12 78	sauvagnat.pres.herment@orange.fr	21630410500010
+mairie:b851a029-9eed-4281-91aa-3568078c8328	mairie	Mairie de Larodde		18 place de la Mairie	63690	Larodde	45.52588	2.55060	04 73 22 22 13	mairie.larodde@gmail.com	21630190300011
+mairie:b9206ec1-cff9-40c3-aa50-34ac731839c7	mairie	Mairie de Saint-Sulpice		1 Rue de la Mairie	63760	Saint-Sulpice	45.64294	2.62768	04 73 21 84 27	saintsulpice.mairie@wanadoo.fr	21630399000016
+mairie:b9e908a6-b0ed-44e1-8c11-fe38675219e6	mairie	Mairie de Saint-Merd-les-Oussines		1 Place de la Maïade	19170	Saint-Merd-les-Oussines	45.63303	2.03981	05 55 95 57 65	mairie-st-merd-les-oussines@wanadoo.fr	21192260400015
+mairie:bd857b0c-7164-4047-8a18-7084971c207a	mairie	Mairie de Moussages		19 rue Saint-Barthélémy	15380	Moussages	45.23490	2.46977	04 71 40 07 68	mairie-moussages@wanadoo.fr	21150137400014
+mairie:bdab95c9-a989-48af-8a8d-efddd5908224	mairie	Mairie de Perpezat		1 place Saint-Martin	63210	Perpezat	45.67903	2.77312	04 73 65 81 24	mairie.perpezat@wanadoo.fr	21630274500015
+mairie:be3388bb-ed18-4dd8-9d75-ee5466e6d3e9	mairie	Mairie de Saint-Julien-Puy-Lavèze		42 place de la Mairie	63820	Saint-Julien-Puy-Lavèze	45.66588	2.67297	04 73 22 02 04	mairie.st.julien.puy.laveze@wanadoo.fr	21630370100017
+mairie:be62467d-1faf-49d7-965a-223c242a49be	mairie	Mairie de Saint-Germain-près-Herment		132 route de la Mairie	63470	Saint-Germain-près-Herment	45.73429	2.53750	04 73 22 10 50	st.germain.pres.herment@wanadoo.fr	21630351100010
+mairie:bf9433a1-a464-4bc2-92ff-e22b76cb6b52	mairie	Mairie de La Chapelle-Spinasse		Le Bourg	19300	La Chapelle-Spinasse	45.39325	2.00814	05 55 93 33 10	commune.chapellespinasse@orange.fr	21190460200011
+mairie:c1dae4c8-81ff-4c54-bbb0-38db5a13c6c0	mairie	Mairie de Landeyrat		Le Bourg	15160	Landeyrat	45.27345	2.86448	04 71 20 48 64	landeyrat.mairie@wanadoo.fr	21150091300010
+mairie:c2cac9cf-a7c3-483b-9d23-6eb68c251fef	mairie	Mairie de Bort-les-Orgues		33 place du 19-Octobre 1943	19110	Bort-les-Orgues	45.40101	2.49548	05 55 46 17 60	mairie@bort-les-orgues.com	21190280400015
+mairie:c2f23d9a-ae0a-437d-9efb-cbcead2dded6	mairie	Mairie du Vigean		7 rue de la Mairie	15200	Le Vigean	45.22639	2.35352	04 71 68 04 37	mairie.levigean@wanadoo.fr	21150261200016
+mairie:c3b1e8cc-d49a-4b97-a025-6dae7b58f71e	mairie	Mairie de Chaussenac		4-6 rue de la Mairie	15700	Chaussenac	45.17743	2.27774	04 71 69 02 01	mairie@chaussenac.fr	21150046700017
+mairie:c5f8b96a-b2e8-4d0d-a376-7e850b23cd7f	mairie	Mairie de Madic		4 place de l'École	15210	Madic	45.37913	2.45567	04 71 40 82 16	mairie@madic.fr	21150111900013
+mairie:c70a1b0b-12ce-4339-be37-ab6bb6d31235	mairie	Mairie de Chard		11 route du Cher	23700	Chard	45.94608	2.47706	05 55 67 24 84	mairiechard@wanadoo.fr	21230530400017
+mairie:c89fc11d-dbac-4210-b87f-277e5882d9b1	mairie	Mairie de Ceyssat		1 rue de la Vialle	63210	Ceyssat	45.76296	2.89454	04 73 87 11 04	mairie.ceyssat@wanadoo.fr	21630071500010
+mairie:c8c990b1-f1bf-4e9d-adfa-de3cc618f4d1	mairie	Mairie de Davignac		3 place de la mairie	19250	Davignac	45.48445	2.09360	05 55 94 22 13	mairie.davignac@wanadoo.fr	21190710000013
+mairie:c9778657-a283-463d-9b9e-42b47cad0234	mairie	Mairie de Lignareix		Le Bourg	19200	Lignareix	45.61108	2.29583	05 55 72 89 96	mairie.de.lignareix@wanadoo.fr	21191140900012
+mairie:c9a96346-55e3-40b9-9434-dec5511af174	mairie	Mairie de Espinchal		1 place de l'Église	63850	Espinchal	45.39365	2.87971	04 73 71 91 51	mairie.espinchal@orange.fr	21630153100010
+mairie:caa758fc-ec30-42ec-a42a-3ddaa369a492	mairie	Mairie de Saint-Maixant		1495 Rue principale	23200	Saint-Maixant	45.99377	2.20801	05 55 66 12 56	m-saint-maixant@wanadoo.fr	21232100400013
+mairie:cadf0a9c-0b7c-4d80-9702-3738a2515ddc	mairie	Mairie de Alleyrat		Le Bourg	19200	Alleyrat	45.57609	2.21597	05 55 95 10 43	mairie@alleyrat19.fr	21190060000019
+mairie:ccae7323-7410-4d72-a986-b19e05b66b3d	mairie	Mairie de Maussac		10 avenue de la Mairie	19250	Maussac	45.47061	2.14072	05 55 94 21 87	mairie@maussac.fr	21191300900018
+mairie:cd3309eb-93f8-4707-9307-24fd3237e236	mairie	Mairie de Saint-Pantaléon-de-Lapleau		1 Le Bourg	19160	Saint-Pantaléon-de-Lapleau	45.32413	2.20491	05 55 27 51 58	mairie.spdl19@gmail.com	21192280200015
+mairie:cd445c4e-dc10-41c9-8c1e-e4cc473c5a7d	mairie	Mairie de Sermur		6 rue de la Mairie	23700	Sermur	45.97492	2.43111	05 55 67 08 01	communedesermur@orange.fr	21231710100013
+mairie:ce3bf0d3-e364-4938-8994-1d89baba78d4	mairie	Mairie de Saint-Martial-le-Vieux			23100	Saint-Martial-le-Vieux	45.67160	2.28014	05 55 66 72 56	saintmartiallevieux@wanadoo.fr	21232150900011
+mairie:cf43a437-c82a-42b5-930e-26f47474c308	mairie	Mairie de Pontgibaud		2 rue de l'Hôtel-de-Ville	63230	Pontgibaud	45.83244	2.85092	04 73 88 70 42	mairie.pontgibaud@orange.fr	21630285100011
+mairie:cffd222b-8bd3-45d4-bfd2-1a6eaeb1801b	mairie	Mairie de Sarroux-Saint-Julien		76 Le Bourg de Sarroux	19110	Sarroux-Saint-Julien	45.41680	2.40258	05 55 96 04 07	sarrouxsaintjulien@orange.fr	20006293300011
+mairie:d03dc86d-faca-4fdd-98f5-6c5973b9b172	mairie	Mairie de Moutier-Rozeille		1 place de la Mairie	23200	Moutier-Rozeille	45.91630	2.19724	05 55 66 13 16	mairie.moutierrozeille@orange.fr	21231400900011
+mairie:d0880afd-6203-447d-910d-813fc78b4728	mairie	Mairie de Saint-Georges-de-Mons		2 avenue de la Libération	63780	Saint-Georges-de-Mons	45.94071	2.84199	04 73 86 71 84	mairie.stgeorges-mons@wanadoo.fr	21630349500016
+mairie:d22e0cfb-3e4b-4dd3-9e34-a6d38bf00e27	mairie	Mairie de Saint-Genès-Champespe		144 rue Georges-Ladevie	63850	Saint-Genès-Champespe	45.41817	2.72459	04 73 22 31 84	mairie.stgeneschampespe@orange.fr	21630346100018
+mairie:d3889b0a-f4df-4ede-bd52-0a34e4b915ad	mairie	Mairie de Charbonnières-les-Vieilles		2 rue de la Trinité	63410	Charbonnières-les-Vieilles	45.99380	2.99806	04 73 86 63 07	mairieclv@orange.fr	21630093900016
+mairie:d3e5ea4b-d1d5-43f6-93c4-624e9b60e7ac	mairie	Mairie de Sainte-Marie-Lapanouze		5 Le Bourg	19160	Sainte-Marie-Lapanouze	45.43037	2.34104	05 55 95 89 79	mairie.stemarielapanouze@gmail.com	21192190300012
+mairie:d680b20f-1fd4-4b8a-9338-a32f3a329344	mairie	Mairie de Charbonnières-les-Varennes		8 rue de l'Ambène	63410	Charbonnières-les-Varennes	45.90791	2.99816	04 73 33 52 98	mairie@clv63.fr	21630092100014
+mairie:d737413d-a6d0-4329-b6da-1c4aaff0ef06	mairie	Mairie de Coltines		21 rue Charreire-de-la-Font	15170	Coltines	45.09163	2.98695	04 71 73 21 35	mairie@coltines.fr	21150053300016
+mairie:d844e962-4e79-4a47-927b-a2313b40efde	mairie	Mairie de Dienne		2 route du Puy-Mary	15300	Dienne	45.13060	2.84318	04 71 20 80 84	secretariat@mairie-dienne.fr	21150061600019
+mairie:d8a288cc-f38a-4b22-868e-8ab16041c5a1	mairie	Mairie de Darnets		3 rue de la Bourre	19300	Darnets	45.42666	2.11141	05 55 93 09 91	mairie@darnets.fr	21190700100013
+mairie:d96df134-dcb4-4cdc-8787-5c5463c059d3	mairie	Mairie de Saint-Marc-à-Frongier		28 rue de la Planchette	23200	Saint-Marc-à-Frongier	45.97492	2.43111	05 55 66 18 87	mairie.st.marc.a.frongier@orange.fr	21232110300013
+mairie:d99289e3-2e45-4b9e-9bcf-73a3d3578d5f	mairie	Mairie de Saint-Pierre-Roche		1 place de la Mairie	63210	Saint-Pierre-Roche	45.72650	2.82456	04 73 65 93 19	mairie.saintpierreroche@orange.fr	21630386700016
+mairie:d9947931-9587-464d-87c7-49222e72121e	mairie	Mairie de Trémouille-Saint-Loup		Le Bourg	63810	Trémouille-Saint-Loup	45.48959	2.56102	04 73 22 21 31	tremouillestloup@wanadoo.fr	21630437800013
+mairie:db3f8f20-b2cb-4bd6-ac78-5e71960624f3	mairie	Mairie de Flayat		6 rue du Puy-de-la-Belle	23260	Flayat	45.77504	2.38176	05 55 67 81 04	mairie@flayat.fr	21230810000016
+mairie:db753b5e-5a95-4eca-ab5e-f8b102d4c03b	mairie	Mairie de Celles		15 route d'Ussel	15170	Celles	45.11463	2.95438	04 71 20 51 21	mairie@celles15.fr	21150031900010
+mairie:dbae1de0-4e18-4474-b5df-897efa8316ae	mairie	Mairie de Drugeac		15 place Jean-Brun	15140	Drugeac	45.16700	2.38556	04 71 69 10 11	mairie.drugeac@wanadoo.fr	21150063200016
+mairie:dbde99e2-f2bc-4dd4-9c8d-56c7e5a396b8	mairie	Mairie de Salins		1 Rue de L'auze	15200	Salins	45.19108	2.39305	04 71 69 11 33	communedesalins@orange.fr	21150220800013
+mairie:dcbb1020-0ec2-4571-9c59-36e223b3e028	mairie	Mairie de Châtelard		Le Bourg	23700	Châtelard	45.96377	2.47011	05 55 67 27 04	mairie-chatelard@orange.fr	21230550200016
+mairie:dce2627c-c8c3-443c-ab33-fd7fa824e6ad	mairie	Mairie de Tauves		1 Place de l'Église	63690	Tauves	45.55943	2.62207	04 73 21 11 30	mairie@tauves.fr	21630426100011
+mairie:dcfb97b2-b474-431a-b9e1-f3ff5b1358a8	mairie	Mairie de Chapdes-Beaufort		3 place Marie et Marius Viple	63230	Chapdes-Beaufort	45.89285	2.86361	04 73 79 25 26	chapdes-beaufort@orange.fr	21630085500014
+mairie:de29b3ab-fdc5-429e-bf61-03d1717222cb	mairie	Mairie de Combressol		1 place Saint-Pierre	19250	Combressol	45.47454	2.16046	05 55 94 21 12	accueil@combressol.fr	21190580700015
+mairie:dee4261e-66d0-4738-8ad3-1f9e0e7c02df	mairie	Mairie de Tanavelle		1 place de la Mairie	15100	Tanavelle	45.02256	2.99955	04 71 73 03 37	mairie-tanavelle@orange.fr	21150232300010
+mairie:def450d3-8c49-4847-af43-1f286c08e4f4	mairie	Mairie de Montfermy		2 rue de l'Eglise	63230	Montfermy	45.88053	2.80945	04 73 87 74 69	contact@commune-montfermy.fr	21630238000011
+mairie:df3e7c63-044a-413d-be81-80c71519aa8c	mairie	Mairie de Savennes		Le Bourg	63750	Savennes	45.52712	2.54534	04 73 21 42 81	mairie-savennes-63@wanadoo.fr	21630416200011
+mairie:df74120f-6ba5-44af-b9a5-ee894dff2e09	mairie	Mairie de Eygurande		10 place de la Mairie	19340	Eygurande	45.66237	2.45223	05 55 94 30 21	mairie.eygurande@wanadoo.fr	21190800900015
+mairie:e3bfa0cb-9f7e-4520-a3da-af875277440d	mairie	Mairie de Murat-le-Quaire		108 Route de la Banne-d'Ordanche	63150	Murat-le-Quaire	45.60739	2.75741	04 73 81 01 59	mairie.mlquaire@wanadoo.fr	21630246300015
+mairie:e45497ae-2350-4697-9b2f-cca6699313fe	mairie	Mairie de Tortebesse		33 rue des Jonquilles	63470	Tortebesse	45.73102	2.64972	04 73 22 11 29	mairie.tortebesse@wanadoo.fr	21630433700019
+mairie:e5727966-7f01-48a5-a9cd-59397bd19ca9	mairie	Mairie de La Godivelle		Le Bourg	63850	La Godivelle	45.38826	2.92237	04 73 71 94 80	mairie.lagodivelle@orange.fr	21630169700019
+mairie:e59e6405-b954-4bce-8f4c-dd181f14f232	mairie	Mairie de Saint-Alyre-ès-Montagne		Le Bourg Largelier	63420	Saint-Alyre-ès-Montagne	45.41170	2.99901	04 73 71 77 12	mairie-de-st-alyre@wanadoo.fr	21630313100017
+mairie:e63ff0a8-6df0-4c8d-a2a7-f1d53c272a2f	mairie	Mairie des Ancizes-Comps		5 avenue du Plan-d'Eau	63770	Les Ancizes-Comps	45.92575	2.80865	04 73 86 80 14	contact.mairie@ancizes.fr	21630004600010
+mairie:e6965a92-a797-4867-ab17-0ed9ddf6133e	mairie	Mairie de Saint-Angel		1 place du Rempo	63410	Saint-Angel	45.99543	2.93327	04 73 86 64 55	contact@mairie-saint-angel.fr	21630318000014
+mairie:e71781ac-271c-4d75-baca-ab7dec3de5cb	mairie	Mairie de Chambon-sur-Lac		Rue de la Mairie	63790	Chambon-sur-Lac	45.57121	2.89695	04 73 88 61 21	chambon@sancy.com	21630077200011
+mairie:e7bf1fb8-c6d9-4cd8-9ac5-0a21011ebb5e	mairie	Mairie de Besse		2 route de Roche-Buchée	15140	Besse	45.09652	2.35108	04 71 44 60 98	mairie.besse15@wanadoo.fr	21150269500011
+mairie:e7fff671-1b57-4278-9319-1d8dd939e40d	mairie	Mairie de La Tour-d'Auvergne		Place du Docteur-Godonnèche	63680	La Tour-d'Auvergne	45.53349	2.69142	04 73 21 50 12	latourauvergne.mairie@orange.fr	21630192900016
+mairie:e883308b-647f-4e3e-b630-41700b3fcf0c	mairie	Mairie de Égletons		20 place des Anciens-Combattants	19300	Égletons	45.40604	2.04629	05 55 93 00 36	contact@mairie-egletons.fr	21190730800012
+mairie:e8fb39c0-972f-4b41-9b98-0f0b7a096e12	mairie	Mairie de Lafage-sur-Sombre		2 place de l'Oratoire	19320	Lafage-sur-Sombre	45.29628	2.07102	05 55 27 83 88	mairielafage@wanadoo.fr	21190970000018
+mairie:e99f5731-3b75-4641-b987-a5229707b57d	mairie	Mairie de Laroquevieille		4 route de l'Authre	15250	Laroquevieille	45.01568	2.51138	04 71 47 31 91	mairie@laroquevieille.fr	21150095400014
+mairie:e9f0bdaf-2b21-45b0-9ae7-06a132a71d3d	mairie	Mairie de Saint-Merd-de-Lapleau		11 Rue Saint-Médard	19320	Saint-Merd-de-Lapleau	45.25697	2.08378	05 55 27 83 70	secretariat@mairie-stmerd.fr	21192250500014
+mairie:e9fc95aa-2908-46bd-aa1a-a8e46f1ad276	mairie	Mairie de Heume-l'Église		1 route de l'Escadou	63210	Heume-l'Église	45.71867	2.73300	04 73 22 04 46	mairie.heume-eglise@orange.fr	21630176200011
+mairie:eb753128-9974-42b4-bd40-ca1805970c22	mairie	Mairie de Aubusson		Esplanade Charles de Gaulle	23200	Aubusson	45.95686	2.17013	05 55 83 08 00	contact@aubusson.fr	21230080000019
+mairie:ec1eefe1-0131-4080-82ae-7984dadff6b6	mairie	Mairie de Sainte-Feyre-la-Montagne		46 lieu-dit Margnat	23500	Sainte-Feyre-la-Montagne	45.89950	2.24315	05 55 66 34 80	communestefeyrelamontagne@orange.fr	21231940400019
+mairie:ec36aaca-70fc-464f-8b3a-84ad782cc43b	mairie	Mairie du Falgoux		Le Bourg	15380	Le Falgoux	45.15485	2.62335	04 71 69 51 28	mairie.lefalgoux@wanadoo.fr	21150066500016
+mairie:ed193acb-49c6-43be-a0e6-55701eb21dba	mairie	Mairie de Miremont		136 route de Rochecivière	63380	Miremont	45.89889	2.71484	04 73 79 92 52	mairie-miremont@wanadoo.fr	21630228100011
+mairie:ee629a1a-7d37-40fa-b018-df7e58462fe5	mairie	Mairie de Bosroger		1 le Bourg	23200	Bosroger	45.99283	2.25104	05 55 83 31 97	mairie.bosroger@wanadoo.fr	21230280600014
+mairie:eefb53a9-de95-45ce-bdf0-51cbcdca20c3	mairie	Mairie de Marchastel		Le Bourg	15400	Marchastel	45.28285	2.72479	04 71 78 40 22	marchastel.mairie@wanadoo.fr	21150116800010
+mairie:f058ce8b-8990-4d27-ae4d-73386a4a4305	mairie	Mairie de Saignes		15 rue de l'Hôtel-de-Ville	15240	Saignes	45.33700	2.47934	04 71 40 62 80	saignes.mairie@wanadoo.fr	21150169700018
+mairie:f05e0ee4-dc1b-44e3-863f-7a222ce0e10a	mairie	Mairie de Velzic		10 rue du Lavoir	15590	Velzic	45.00048	2.55298	04 71 47 93 04	mairie@velzic.fr	21150252100019
+mairie:f0d4f5f6-256c-4315-b711-b95f0c5ab13f	mairie	Mairie de Vitrac		2 rue de la Mairie	63410	Vitrac	45.96923	2.87659	04 73 86 62 26	mairie.vitrac.63@wanadoo.fr	21630464200012
+mairie:f0fa3ced-af66-47d2-8aec-9dc18841e9c9	mairie	Mairie de Prondines		4 rue de l'Église	63470	Prondines	45.76069	2.67640	04 73 87 81 79	prondines.mairie@wanadoo.fr	21630289300013
+mairie:f10f9cb8-2808-41ee-9618-9d39d3423e27	mairie	Mairie de Saint-Martin-Cantalès		29 route du Bac	15140	Saint-Martin-Cantalès	45.09186	2.30270	04 71 69 40 55	mairie.stmartincantales@wanadoo.fr	21150200000014
+mairie:f15fdaf3-b69c-4f63-91b8-a7933c193f69	mairie	Mairie de Pradiers		Le Bourg	15160	Pradiers	45.26983	2.92449	04 71 20 44 05	mairie.pradiers@wanadoo.fr	21150155600016
+mairie:f21c1138-b1f6-4bce-a078-7b415f915ee9	mairie	Mairie de Brousse		2 le Bourg	23700	Brousse	45.97202	2.45582	05 55 67 09 25	mairie.brousse@orange.fr	21230340800018
+mairie:f32e8310-de81-4431-af29-e2a8227526e1	mairie	Mairie de Saint-Bard		2 impasse Sainte-Marguerite	23260	Saint-Bard	45.91484	2.40047	05 55 67 23 56	mairie@st-bard.fr	21231840600015
+mairie:f377a5a6-7b3f-4b2d-b939-926a01238b37	mairie	Mairie de Cisternes-la-Forêt		2 rue de la Mairie	63740	Cisternes-la-Forêt	45.79005	2.70589	04 73 87 81 05	mairie-cisternes@wanadoo.fr	21630110100012
+mairie:f4c71025-7008-4e7a-85c4-54ec98665e81	mairie	Mairie de Mautes		10 rue de la Mairie	23190	Mautes	45.94427	2.38533	05 55 67 30 48	mairiedemautes@orange.fr	21231270600014
+mairie:f5b41a10-2993-405c-8a6a-a5f44a8c172f	mairie	Mairie de Bellechassagne		6 Le Bourg	19290	Bellechassagne	45.64474	2.22599	05 55 94 65 17	mairie@bellechassagne.fr	21190210100016
+mairie:f6017fbc-4e4e-48a1-a361-68fb668886ba	mairie	Mairie de Soudeilles		Le Bourg	19300	Soudeilles	45.39925	2.00545	05 55 93 08 38	mairiesoudeille@wanadoo.fr	21192630800019
+mairie:f6aaace4-d85d-4ebf-a531-207155921be8	mairie	Mairie de Saint-Pierre-le-Chastel		1 place de la Mairie	63230	Saint-Pierre-le-Chastel	45.79893	2.84280	04 73 88 95 80	mairie-st-pierre-le-chastel@orange.fr	21630385900013
+mairie:f7a996b6-a039-405f-b302-04c34b263c97	mairie	Mairie de Mestes		19 Grande rue de La Serre	19200	Mestes	45.49249	2.31020	05 55 72 10 92	mairie.mestes@gmail.com	21191350400018
+mairie:f80bf744-1df4-4bca-b0ba-52d3864f127c	mairie	Mairie de Saint-Étienne-des-Champs		401 route Principale	63380	Saint-Étienne-des-Champs	45.83057	2.57725	04 73 79 00 81	mairie.stetiennedeschamps@wanadoo.fr	21630339600016
+mairie:f82c3fec-2871-449c-a620-4671cb8571cd	mairie	Mairie de Saint-Hilaire-Luc		4 route du Vianon	19160	Saint-Hilaire-Luc	45.36183	2.20668	05 55 95 97 23	mairiesthilaireluc@gmail.com	21192100200013
+mairie:f89ee9c0-e2e1-427d-b3e9-924c81b6daeb	mairie	Mairie de Virargues		Le Bourg	15300	Virargues	45.12417	2.91023	04 71 60 89 18	mairie.virargues@sfr.fr	21150263800011
+mairie:f8b46ecf-b160-49c1-b08e-782eb82cb600	mairie	Mairie de Saint-Setiers		2 rue de la Mairie	19290	Saint-Setiers	45.69787	2.13019	05 55 95 61 51	mairie.stsetiers@wanadoo.fr	21192410500011
+mairie:fae7353d-d789-47fc-bebb-73f6302427fb	mairie	Mairie de Marcillac-la-Croisille		4 place de la Mairie	19320	Marcillac-la-Croisille	45.27328	2.03182	05 55 27 82 05	accueil@marcillac-la-croisille.fr	21191250600014
+mairie:fb27f7f9-66b9-4253-bac6-5a62175752c1	mairie	Mairie de Dontreix		2 rue de la Mairie	23700	Dontreix	45.98686	2.55909	05 55 67 04 19	mairie.dontreix@orange.fr	21230730000013
+mairie:fb412f33-d31c-4086-bf11-7a71a209dd51	mairie	Mairie de Rosiers-d Égletons		15 rue de l'Ancien-Lavoir	19300	Rosiers-d'Égletons	45.37848	2.00804	05 55 93 08 14	secretariat@mairie-rosiers-egletons.fr	21191760400012
+mairie:fb8946ce-2470-4763-bb92-69a64b363263	mairie	Mairie de Couffy-sur-Sarsonne		Le Bourg	19340	Couffy-sur-Sarsonne	45.66130	2.32873	05 55 94 68 06	couffysursasonne@orange.fr	21190640900019
+mairie:ff8362ce-3de8-4109-81b0-2d75a73d6e18	mairie	Mairie de Lastic		1 route de la Mairie	63760	Lastic	45.70951	2.56772	04 73 21 82 97	mairie.lastic@orange.fr	21630191100014
+mairie:ffd912d5-8cb0-482a-92c1-fa89f29c77ff	mairie	Mairie de Vèze		Le Bourg	15160	Vèze	45.26593	2.92498	04 71 20 41 18	mairie.veze@wanadoo.fr	21150256200013
+uai:0150095X	ecole	Ecole élémentaire Simone VEIL		24 rue du Forail	15310	Saint-Illide	45.05999	2.31686	04 71 49 71 55	ce.0150095X@ac-clermont.fr	
+uai:0150112R	ecole	Ecole primaire		2 rue du Pré de Mergue	15140	Saint-Martin-Valmeroux	45.11657	2.42711	04 71 69 22 81	ce.0150112R@ac-clermont.fr	
+uai:0150145B	ecole	Ecole élémentaire		LE BOURG	15380	Moussages	45.23857	2.46736	04 71 40 06 06	ce.0150145B@ac-clermont.fr	
+uai:0150146C	ecole	Ecole élémentaire Jean-Jacques Trillat		2 rue de la Coste	15300	Murat	45.10917	2.86413	04 71 20 01 95	ce.0150146C@ac-clermont.fr	
+uai:0150169C	ecole	Ecole élémentaire		1 rue Charles Cérou	15430	Paulhac	45.00661	2.90411	04 71 73 30 71	ce.0150169C@ac-clermont.fr	
+uai:0150177L	ecole	Ecole élémentaire		Rue du Luguet	15700	Pleaux	45.13424	2.22289	04 71 40 44 44	ce.0150177L@ac-clermont.fr	
+uai:0150197H	ecole	Ecole élémentaire		3 rue des Ecoles	15400	Menet	45.29600	2.58623	04 71 78 30 60	ce.0150197H@ac-clermont.fr	
+uai:0150219G	ecole	Ecole primaire		13 place des Granges	15190	Marcenat	45.30512	2.83040	04 71 78 82 94	ce.0150219G@ac-clermont.fr	
+uai:0150225N	ecole	Ecole élémentaire		4 rue des Ecoles	15190	Lugarde	45.28771	2.76074	04 71 78 43 58	ce.0150225N@ac-clermont.fr	
+uai:0150274S	ecole	Ecole élémentaire		113 rue du 19 Mars 1962	15270	Lanobre	45.43877	2.53036	04 71 40 86 52	ce.0150274S@ac-clermont.fr	
+uai:0150279X	ecole	Ecole élémentaire		VERCUERES	15250	Laroquevieille	45.02198	2.52960	04 71 47 30 25	ce.0150279X@ac-clermont.fr	
+uai:0150280Y	ecole	Ecole élémentaire		67 route du Volcan	15590	Lascelle	45.02261	2.57571	04 71 47 96 40	ce.0150280Y@ac-clermont.fr	
+uai:0150286E	ecole	Ecole élémentaire		6 rue du 19 mars 1962	15300	Laveissière	45.11583	2.80591	04 71 20 10 93	ce.0150286E@ac-clermont.fr	
+uai:0150302X	ecole	Ecole élémentaire		14 rue de l'Abbé Filiol	15140	Drugeac	45.16727	2.38523	04 71 69 14 89	ce.0150302X@ac-clermont.fr	
+uai:0150306B	ecole	Ecole élémentaire		LE BOURG	15300	Dienne	45.15873	2.78772	09 62 67 80 11	ce.0150306B@ac-clermont.fr	
+uai:0150317N	ecole	Ecole élémentaire		LE BOURG	15190	Condat	45.34109	2.75794	04 71 78 50 08	ce.0150317N@ac-clermont.fr	
+uai:0150318P	ecole	Ecole élémentaire		LE BOURG	15170	Coltines	45.09159	2.98776	04 71 73 26 11	ce.0150318P@ac-clermont.fr	
+uai:0150330C	ecole	Ecole primaire		2 rue de la Lettre	15400	Cheylade	45.20950	2.71694	04 71 40 09 98	ce.0150330C@ac-clermont.fr	
+uai:0150350Z	ecole	Ecole élémentaire Vendes		VENDES	15240	Bassignac	45.29745	2.38619	04 71 40 84 44	ce.0150350Z@ac-clermont.fr	
+uai:0150373Z	ecole	Ecole élémentaire		Route de Rachaldrat	15170	Chalinargues	45.15473	2.93435	04 71 20 00 39	ce.0150373Z@ac-clermont.fr	
+uai:0150377D	ecole	Ecole élémentaire		LE BOURG	15200	Chalvignac	45.24123	2.24593	09 66 93 38 31	ce.0150377D@ac-clermont.fr	
+uai:0150380G	ecole	Ecole élémentaire		4 place des Tilleuls	15350	Champagnac	45.35734	2.39914	04 71 69 63 62	ce.0150380G@ac-clermont.fr	
+uai:0150384L	ecole	Ecole élémentaire		2 rue des Ecoles	15270	Champs-sur-Tarentaine-Marchal	45.39569	2.56081	04 71 78 70 76	ce.0150384L@ac-clermont.fr	
+uai:0150397A	ecole	Ecole élémentaire		LE BOURG	15700	Ally	45.17365	2.31751	04 71 69 04 85	ce.0150397A@ac-clermont.fr	
+uai:0150403G	ecole	Ecole élémentaire		LE BOURG	15380	Anglards-de-Salers	45.20263	2.43931	04 71 40 03 82	ce.0150403G@ac-clermont.fr	
+uai:0150439W	ecole	Ecole élémentaire privée Institution Notre-Dame		Rue du 08 mai	15200	Mauriac	45.21676	2.33223	04 71 68 07 43	ce.0150439W@ac-clermont.fr	
+uai:0150443A	ecole	Ecole élémentaire Georges Pompidou		Rue Marguerite Meynial	15400	Riom-ès-Montagnes	45.28211	2.66368	04 71 78 10 58	ce.0150443A@ac-clermont.fr	
+uai:0150451J	ecole	Ecole élémentaire		LE BOURG	15150	Rouffiac	45.02258	2.13720	04 71 45 05 00	ce.0150451J@ac-clermont.fr	
+uai:0150459T	ecole	Ecole élémentaire		17 rue de l'Hôtel de Ville	15240	Saignes	45.33581	2.47933	04 71 40 61 58	ce.0150459T@ac-clermont.fr	
+uai:0150466A	ecole	Ecole élémentaire		LE BOURG	15310	Saint-Cernin	45.05746	2.42204	04 71 47 63 40	ce.0150466A@ac-clermont.fr	
+uai:0150469D	ecole	Ecole élémentaire		LE BOURG	15140	Saint-Chamant	45.09036	2.43948	04 71 69 28 66	ce.0150469D@ac-clermont.fr	
+uai:0150471F	ecole	Ecole primaire		LE BOURG	15590	Saint-Cirgues-de-Jordanne	45.02789	2.58233	04 71 47 95 06	ce.0150471F@ac-clermont.fr	
+uai:0150491C	ecole	Ecole élémentaire		Rue du Couvent	15140	Salers	45.13792	2.49499	04 71 40 73 15	ce.0150491C@ac-clermont.fr	
+uai:0150495G	ecole	Ecole élémentaire		LE BOURG	15240	Sauvat	45.31588	2.44329	04 71 40 67 90	ce.0150495G@ac-clermont.fr	
+uai:0150506U	ecole	Ecole élémentaire		LE BOURG	15200	Sourniac	45.27713	2.33944	07 89 51 78 96	ce.0150506U@ac-clermont.fr	
+uai:0150518G	ecole	Ecole élémentaire		LE BOURG	15800	Thiézac	45.01482	2.66249	04 71 47 03 48	ce.0150518G@ac-clermont.fr	
+uai:0150529U	ecole	Ecole élémentaire		LE BOURG	15400	Trizac	45.25344	2.53821	04 71 78 61 81	ce.0150529U@ac-clermont.fr	
+uai:0150533Y	ecole	Ecole élémentaire		LE BOURG	15300	Ussel	45.08100	2.93500	04 71 73 28 61	ce.0150533Y@ac-clermont.fr	
+uai:0150537C	ecole	Ecole élémentaire		10 rue des Ecoliers	15400	Valette	45.26843	2.60212	04 71 40 65 30	ce.0150537C@ac-clermont.fr	
+uai:0150545L	ecole	Ecole élémentaire		LE BOURG	15300	Valuéjols	45.05296	2.93305	04 71 73 25 02	ce.0150545L@ac-clermont.fr	
+uai:0150550S	ecole	Ecole élémentaire		4 place de la forge	15240	Vebret	45.33966	2.51962	04 71 40 23 77	ce.0150550S@ac-clermont.fr	
+uai:0150553V	ecole	Ecole élémentaire		LE BOURG	15590	Velzic	45.00124	2.55233	04 71 47 96 22	ce.0150553V@ac-clermont.fr	
+uai:0150566J	ecole	Ecole élémentaire		5 rue de l'Ecole	15200	Le Vigean	45.22738	2.35238	04 71 67 33 76	ce.0150566J@ac-clermont.fr	
+uai:0150575U	ecole	Groupe scolaire La Fayette		3 rue Victor Hugo	15210	Ydes	45.34373	2.43749	04 71 67 90 96	ce.0150575U@ac-clermont.fr	
+uai:0150586F	ecole	Ecole élémentaire privée Institution Notre-Dame des Oliviers		30 avenue du Docteur Louis Mallet	15300	Murat	45.10948	2.86774	04 71 20 08 08	ce.0150586F@ac-clermont.fr	
+uai:0150589J	ecole	Ecole élémentaire privée Institution Saint Joseph		63 place Georges Pompidou	15700	Pleaux	45.13362	2.22630	04 71 40 42 60	ce.0150589J@ac-clermont.fr	
+uai:0150590K	ecole	Ecole élémentaire privée du Sacré-Coeur		7 rue Saint Michel	15400	Riom-ès-Montagnes	45.28053	2.65817	04 71 68 35 01	ce.0150590K@ac-clermont.fr	
+uai:0150609F	ecole	Ecole maternelle		33 avenue Adrien RUELLE	15800	Saint-Jacques-des-Blats	45.05320	2.71101	04 71 47 06 96	ce.0150609F@ac-clermont.fr	
+uai:0150610G	ecole	Ecole élémentaire		Rue du 8 Mai	15200	Mauriac	45.21742	2.33555	04 71 68 11 30	ce.0150610G@ac-clermont.fr	
+uai:0150623W	ecole	Ecole élémentaire privée Saint-Joseph		4 place de la Halle	15140	Saint-Martin-Valmeroux	45.11792	2.42819	04 71 69 20 39	ce.0150623W@ac-clermont.fr	
+uai:0150677E	ecole	Ecole élémentaire		LASBORIE	15250	Marmanhac	45.00497	2.48461	04 71 47 30 65	ce.0150677E@ac-clermont.fr	
+uai:0150687R	ecole	Ecole élémentaire		1 place DU CEZALLIER	15160	Allanche	45.23104	2.93525	04 71 20 46 85	ce.0150687R@ac-clermont.fr	
+uai:0150693X	ecole	Ecole élémentaire		6 rue des Ecoles	15170	Neussargues-Moissac	45.12833	2.97579	04 71 20 56 29	ce.0150693X@ac-clermont.fr	
+uai:0150732P	ecole	Ecole élémentaire Lavaurs		LAVAURS	15200	Jaleyrac	45.25051	2.34954	04 71 69 73 65	ce.0150732P@ac-clermont.fr	
+uai:0190297V	ecole	Ecole primaire		LE BOURG	19290	Saint-Rémy	45.65552	2.27046	06 08 28 29 76	ce.0190297V@ac-limoges.fr	
+uai:0190301Z	ecole	Ecole maternelle		9 rue Michelet	19200	Ussel	45.54648	2.30694	05 55 72 16 80	ce.0190301Z@ac-limoges.fr	
+uai:0190307F	ecole	Ecole élémentaire La Serre		LA SERRE	19200	Mestes	45.49260	2.31074	05 55 72 87 99	ce.0190307F@ac-limoges.fr	
+uai:0190308G	ecole	Ecole primaire		LE BOURG	19200	Saint-Angel	45.50267	2.23248	05 55 72 46 55	ce.0190308G@ac-limoges.fr	
+uai:0190310J	ecole	Ecole primaire		LE BOURG	19200	Saint-Etienne-aux-Clos	45.56758	2.45793	05 55 94 39 95	ce.0190310J@ac-limoges.fr	
+uai:0190314N	ecole	Ecole élémentaire		LE BOURG	19200	Saint-Pardoux-le-Vieux	45.60588	2.27529	05 55 72 85 69	ce.0190314N@ac-limoges.fr	
+uai:0190338P	ecole	Ecole primaire		1 avenue DE LA XAINTRIE BLANCHE	19430	Goulles	45.03985	2.07818	05 55 28 06 27	ce.0190338P@ac-limoges.fr	
+uai:0190350C	ecole	Ecole primaire		LE BOURG	19220	Rilhac-Xaintrie	45.16755	2.19582	05 55 28 21 91	ce.0190350C@ac-limoges.fr	
+uai:0190353F	ecole	Ecole élémentaire		9 rue des Ecoles	19220	Saint-Julien-aux-Bois	45.12967	2.14168	05 55 28 43 86	ce.0190353F@ac-limoges.fr	
+uai:0190356J	ecole	Ecole primaire		LE BOURG	19220	Servières-le-Château	45.13191	2.02238	05 55 28 44 25	ce.0190356J@ac-limoges.fr	
+uai:0190373C	ecole	Ecole maternelle Damien Madesclaire		11 BOULEVARD DU CLOS	19300	Egletons	45.40798	2.04781	05 55 93 05 10	ce.0190373C@ac-limoges.fr	
+uai:0190374D	ecole	Ecole élémentaire Simone Veil		Rue de Beyne	19300	Egletons	45.40230	2.05027	05 55 93 07 28	ce.0190374D@ac-limoges.fr	
+uai:0190379J	ecole	Ecole primaire		15 rue Roger Peyricot	19300	Rosiers-d'Egletons	45.37741	2.00872	05 87 49 09 67	ce.0190379J@ac-limoges.fr	
+uai:0190384P	ecole	Ecole primaire		LE BOURG	19550	Lapleau	45.29357	2.16565	05 55 27 57 62	ce.0190384P@ac-limoges.fr	
+uai:0190425J	ecole	Ecole primaire		Place de la Mairie	19340	Eygurande	45.66279	2.45208	05 55 94 38 15	ce.0190425J@ac-limoges.fr	
+uai:0190426K	ecole	Ecole élémentaire		LE BOURG	19200	Aix	45.61522	2.38281	05 55 72 91 14	ce.0190426K@ac-limoges.fr	
+uai:0190437X	ecole	Ecole élémentaire La Prairie		Boulevard du Pré Soubise	19250	Meymac	45.53262	2.14791	05 55 95 16 78	ce.0190437X@ac-limoges.fr	
+uai:0190438Y	ecole	Ecole maternelle Niki de Saint Phalle		9 rue de la Prairie	19250	Meymac	45.53413	2.14632	05 55 95 12 50	ce.0190438Y@ac-limoges.fr	
+uai:0190443D	ecole	Ecole maternelle		LE BOURG	19250	Combressol	45.47460	2.15993	05 55 94 26 19	ce.0190443D@ac-limoges.fr	
+uai:0190444E	ecole	Ecole élémentaire		LE BOURG	19300	Darnets	45.42656	2.11131	05 55 93 26 65	ce.0190444E@ac-limoges.fr	
+uai:0190445F	ecole	Ecole élémentaire		LE BOURG	19250	Davignac	45.48373	2.09296	05 55 94 25 77	ce.0190445F@ac-limoges.fr	
+uai:0190447H	ecole	Ecole élémentaire		Rue de la Gare	19250	Maussac	45.47073	2.14062	05 55 94 26 89	ce.0190447H@ac-limoges.fr	
+uai:0190449K	ecole	Ecole élémentaire		LE BOURG	19300	Soudeilles	45.44584	2.07751	05 55 93 29 48	ce.0190449K@ac-limoges.fr	
+uai:0190451M	ecole	Ecole élémentaire		Place de la Mairie	19160	Neuvic	45.38290	2.27241	05 55 95 95 90	ce.0190451M@ac-limoges.fr	
+uai:0190453P	ecole	Ecole primaire		LE BOURG	19160	Lamazière-Basse	45.37318	2.17144	05 55 95 81 88	ce.0190453P@ac-limoges.fr	
+uai:0190455S	ecole	Ecole primaire		Rue du Tacot	19160	Liginiac	45.41350	2.33346	05 55 95 91 40	ce.0190455S@ac-limoges.fr	
+uai:0190456T	ecole	Ecole élémentaire		LE BOURG	19160	Palisse	45.41828	2.20611	06 07 84 31 37	ce.0190456T@ac-limoges.fr	
+uai:0190461Y	ecole	Ecole primaire		11 rue des Ecoles	19290	Sornac	45.66779	2.19349	05 55 94 64 33	ce.0190461Y@ac-limoges.fr	
+uai:0190465C	ecole	Ecole primaire		LE BOURG	19290	Peyrelevade	45.70550	2.04973	05 55 94 73 54	ce.0190465C@ac-limoges.fr	
+uai:0190499P	ecole	Ecole élémentaire Jean Jaurès		Boulevard Jean Jaurès	19110	Bort-les-Orgues	45.39637	2.49202	05 55 96 03 55	ce.0190499P@ac-limoges.fr	
+uai:0190501S	ecole	Ecole maternelle		Rue Lyautey	19110	Bort-les-Orgues	45.39867	2.49459	05 55 96 00 11	ce.0190501S@ac-limoges.fr	
+uai:0190504V	ecole	Ecole primaire		LE BOURG	19200	Margerides	45.45637	2.40356	05 55 94 81 97	ce.0190504V@ac-limoges.fr	
+uai:0190506X	ecole	Ecole élémentaire		LE BOURG	19200	Saint-Bonnet-près-Bort	45.50225	2.41430	05 55 94 83 51	ce.0190506X@ac-limoges.fr	
+uai:0190507Y	ecole	GROUPE SCOLAIRE LES ALOUETTES		LE BOURG DE SARROUX	19110	Sarroux - Saint Julien	45.41433	2.43188	05 55 96 09 06	ce.0190507Y@ac-limoges.fr	
+uai:0190630G	ecole	Ecole primaire		LE BOURG	19320	Marcillac-la-Croisille	45.27347	2.03164	05 55 27 80 99	ce.0190630G@ac-limoges.fr	
+uai:0190680L	ecole	Ecole primaire privée Notre-Dame de La Providence		19 rue du Général de Gaulle	19200	Ussel	45.54901	2.30766	05 55 72 11 33	ce.0190680l@ac-limoges.fr	
+uai:0190742D	ecole	Ecole maternelle		Rue de la Triouzoune	19160	Neuvic	45.38131	2.27690	05 55 95 87 61	ce.0190742D@ac-limoges.fr	
+uai:0190816J	ecole	Ecole maternelle		LE BOURG	19300	Moustier-Ventadour	45.39484	2.10415	05 55 93 21 32	ce.0190816J@ac-limoges.fr	
+uai:0190838H	ecole	Ecole primaire		Rue des Tours de Merle	19220	Saint-Privat	45.13656	2.09909	05 55 28 45 75	ce.0190838H@ac-limoges.fr	
+uai:0190846S	ecole	Ecole élémentaire		LE BOURG	19550	Soursac	45.27587	2.20089	05 55 27 58 23	ce.0190846S@ac-limoges.fr	
+uai:0190850W	ecole	Ecole primaire La Gare		9 rue Pierre et Marie Curie	19340	Merlines	45.64703	2.46171	05 55 94 35 74	ce.0190850W@ac-limoges.fr	
+uai:0190851X	ecole	Ecole primaire La Jaloustre		1 boulevard RHIN ET DANUBE	19200	Ussel	45.53781	2.31799	05 55 72 24 85	ce.0190851X@ac-limoges.fr	
+uai:0195004L	ecole	Ecole maternelle La Gare		10 rue LACHAZE	19200	Ussel	45.55440	2.31402	05 55 72 28 91	ce.0195004L@ac-limoges.fr	
+uai:0195011U	ecole	Ecole élémentaire Jean Jaurès		Boulevard Goudouneche	19200	Ussel	45.55211	2.31125	05 55 72 11 45	ce.0195011U@ac-limoges.fr	
+uai:0230069A	ecole	Ecole maternelle Villeneuve		Rue Williams Dumazet	23200	Aubusson	45.95317	2.16602	05 55 66 19 85	ce.0230069A@ac-limoges.fr	
+uai:0230072D	ecole	ECOLE MATERNELLE PUBLIQUE		4 rue du Château	23200	Blessac	45.95883	2.12785	05 55 83 83 67	ce.0230072D@ac-limoges.fr	
+uai:0230074F	ecole	Ecole primaire		LE BOURG	23200	Néoux	45.91496	2.25867	05 55 66 25 19	ce.0230074F@ac-limoges.fr	
+uai:0230076H	ecole	Ecole primaire		LE BOURG	23200	Saint-Alpinien	45.97646	2.23741	05 55 83 32 26	ce.0230076H@ac-limoges.fr	
+uai:0230077J	ecole	Ecole maternelle		LE BOURG	23200	Saint-Amand	45.98086	2.20404	05 55 83 31 55	ce.0230077J@ac-limoges.fr	
+uai:0230078K	ecole	Ecole primaire		LE BOURG	23200	Saint-Maixant	45.99404	2.20824	05 55 83 84 98	ce.0230078K@ac-limoges.fr	
+uai:0230079L	ecole	Ecole primaire		LE BOURG	23200	Saint-Avit-de-Tardes	45.91901	2.28439	06 32 47 35 10	ce.0230079L@ac-limoges.fr	
+uai:0230080M	ecole	Ecole primaire		LE BOURG	23200	Saint-Marc-à-Frongier	45.93128	2.12124	05 55 83 80 61	ce.0230080M@ac-limoges.fr	
+uai:0230090Y	ecole	Ecole primaire		Route de Charensat	23700	Dontreix	45.98521	2.56051	05 55 83 90 02	ce.0230090Y@ac-limoges.fr	
+uai:0230103M	ecole	Ecole primaire		LE BOURG	23190	Saint-Silvain-Bellegarde	45.97267	2.30330		ce.0230103M@ac-limoges.fr	
+uai:0230215J	ecole	Ecole maternelle		3 rue de Beaumont	23500	Felletin	45.88431	2.17563	05 55 66 47 50	ce.0230215J@ac-limoges.fr	
+uai:0230217L	ecole	Ecole maternelle		1 place de la Mairie	23200	Moutier-Rozeille	45.91718	2.19716	05 55 66 23 96	ce.0230217L@ac-limoges.fr	
+uai:0230220P	ecole	ECOLE PRIMAIRE		LE BOURG	23500	Saint-Frion	45.86261	2.22601	05 55 66 59 45	ce.0230220P@ac-limoges.fr	
+uai:0230221R	ecole	Ecole primaire		12 rue de l'école	23500	Saint-Quentin-la-Chabanne	45.86479	2.15444	05 55 66 50 70	ce.0230221R@ac-limoges.fr	
+uai:0230222S	ecole	Ecole primaire		LE BOURG	23460	Saint-Yrieix-la-Montagne	45.88392	2.02042	05 55 66 05 86	ce.0230222S@ac-limoges.fr	
+uai:0230228Y	ecole	Ecole primaire		LE BOURG	23500	Gioux	45.81005	2.12115	05 55 66 95 65	ce.0230228Y@ac-limoges.fr	
+uai:0230229Z	ecole	Ecole primaire		LE BOURG	23500	La Nouaille	45.84610	2.06417	05 55 66 06 59	ce.0230229Z@ac-limoges.fr	
+uai:0230262K	ecole	ECOLE PRIMAIRE PUBLIQUE		LE BOURG	23260	Magnat-l'Etrange	45.79324	2.27891	05 55 67 84 00	ce.0230262K@ac-limoges.fr	
+uai:0230271V	ecole	ECOLE PRIMAIRE PUBLIQUE		LE BOURG	23260	Flayat	45.77499	2.38170	05 55 67 83 48	ce.0230271V@ac-limoges.fr	
+uai:0230331K	ecole	Ecole primaire		LE BOURG	23480	Saint-Sulpice-les-Champs	45.99403	2.02330	05 55 66 65 98	ce.0230331K@ac-limoges.fr	
+uai:0230462C	ecole	ECOLE ELEMENTAIRE PUBLIQUE LA CLE DES CHAMPS		Rue Paul Pauly	23200	Aubusson	45.95733	2.15957	05 55 66 20 10	ce.0230462C@ac-limoges.fr	
+uai:0230466G	ecole	Ecole élémentaire		8 rue Jean et Robert Judet	23260	Crocq	45.86389	2.36766	05 55 67 46 49	ce.0230466G@ac-limoges.fr	
+uai:0230467H	ecole	ECOLE MATERNELLE PUBLIQUE		2 GRANDE RUE	23260	Crocq	45.86647	2.37057	05 55 67 47 93	ce.0230467H@ac-limoges.fr	
+uai:0230468J	ecole	Ecole primaire privée Saint Louis		7 rue William Dumazet	23200	Aubusson	45.95349	2.16566	05 55 66 14 85	ce.0230468J@ac-limoges.fr	
+uai:0230483A	ecole	ECOLE MATERNELLE PUBLIQUE		2 rue des Ecoles	23420	Mérinchal	45.91607	2.48727	05 55 67 22 17	ce.0230483A@ac-limoges.fr	
+uai:0230497R	ecole	Ecole primaire		1 chemin des Ecoles	23190	Bellegarde-en-Marche	45.98004	2.29812	05 55 67 65 40	ce.0230497R@ac-limoges.fr	
+uai:0230528Z	ecole	Ecole élémentaire		3 rue des Ecoles	23420	Mérinchal	45.91616	2.48769	05 55 67 20 05	ce.0230528Z@ac-limoges.fr	
+uai:0230548W	ecole	Ecole primaire		Place de la Mairie	23100	La Courtine	45.69932	2.26288	05 55 66 70 74	ce.0230548W@ac-limoges.fr	
+uai:0230556E	ecole	Ecole élémentaire		1  RUE PETITE RUE DES ECOLES	23500	Felletin	45.88488	2.17382	05 55 66 42 29	ce.0230556E@ac-limoges.fr	
+uai:0230564N	ecole	ECOLE ELEMENTAIRE PUBLIQUE AUGUSTE-JEAN MARTIN		Place de l'Eglise	23120	Vallière	45.90659	2.03603	05 55 66 01 54	ce.0230564N@ac-limoges.fr	
+uai:0630156C	ecole	Ecole primaire		LE BOURG	63210	Aurières	45.68411	2.90377	04 73 65 60 08	ce.0630156C@ac-clermont.fr	
+uai:0630169S	ecole	Ecole élémentaire		Rue des Ecoliers	63970	Aydat	45.66164	2.97558	04 73 79 37 86	ce.0630169S@ac-clermont.fr	
+uai:0630171U	ecole	Ecole primaire		LE BOURG	63810	Bagnols	45.49881	2.63260	09 61 40 48 08	ce.0630171U@ac-clermont.fr	
+uai:0630192S	ecole	Ecole maternelle Jean Mazeron		LE BOURG	63640	Biollet	45.99382	2.68246	04 73 52 20 87	ce.0630192S@ac-clermont.fr	
+uai:0630205F	ecole	Ecole primaire		5 rue des Ecoles	63760	Bourg-Lastic	45.64695	2.55767	04 73 21 85 07	ce.0630205F@ac-clermont.fr	
+uai:0630221Y	ecole	Ecole primaire Robert Bresson		Chemin du Chabanial	63230	Bromont-Lamothe	45.84003	2.81019	04 73 88 97 13	ce.0630221Y@ac-clermont.fr	
+uai:0630251F	ecole	Ecole élémentaire		LE BOURG	63740	Cisternes-la-Forêt	45.79028	2.70561	04 73 87 80 37	ce.0630251F@ac-clermont.fr	
+uai:0630253H	ecole	Ecole maternelle Lavergne		4  rue des Més	63740	Cisternes-la-Forêt	45.80249	2.71696	04 73 87 84 58	ce.0630253H@ac-clermont.fr	
+uai:0630318D	ecole	Ecole primaire		1 chemin des Ecoliers	63210	Ceyssat	45.76312	2.89511	04 73 87 16 84	ce.0630318D@ac-clermont.fr	
+uai:0630332U	ecole	Ecole élémentaire de la Save		LE BOURG	63790	Chambon-sur-Lac	45.57026	2.89565	04 73 88 68 16	ce.0630332U@ac-clermont.fr	
+uai:0630343F	ecole	Ecole primaire		2 place du Patural	63230	Chapdes-Beaufort	45.89162	2.86559	04 73 79 27 98	ce.0630343F@ac-clermont.fr	
+uai:0630349M	ecole	Ecole primaire L'Ambène		Rue des Sagnes	63410	Charbonnières-les-Varennes	45.90974	2.99726	04 73 33 69 56	ce.0630349M@ac-clermont.fr	
+uai:0630353S	ecole	Ecole élémentaire		LE BOURG	63640	Charensat	45.98636	2.63816	04 73 52 20 49	ce.0630353S@ac-clermont.fr	
+uai:0630364D	ecole	Ecole primaire		LE BOURG	63610	Compains	45.44236	2.92641	04 73 71 23 21	ce.0630364D@ac-clermont.fr	
+uai:0630366F	ecole	Ecole élémentaire		LE BOURG	63380	Condat-en-Combraille	45.85198	2.56384	04 73 79 04 02	ce.0630366F@ac-clermont.fr	
+uai:0630428Y	ecole	Ecole primaire		LE BOURG	63740	Gelles	45.76941	2.76141	04 73 87 85 28	ce.0630428Y@ac-clermont.fr	
+uai:0630440L	ecole	Ecole primaire		2 route DE CISTERNES-LA-FORET	63230	La Goutelle	45.84029	2.75730	04 73 87 72 72	ce.0630440L@ac-clermont.fr	
+uai:0630446T	ecole	Ecole primaire		Rue de la Mairie	63470	Herment	45.75373	2.56981	04 73 22 14 43	ce.0630446T@ac-clermont.fr	
+uai:0630471V	ecole	Ecole primaire		LE BOURG	63820	Laqueuille	45.65125	2.73217	04 73 22 05 68	ce.0630471V@ac-clermont.fr	
+uai:0630472W	ecole	Ecole élémentaire		LE BOURG	63690	Larodde	45.52437	2.54864	04 73 22 25 67	ce.0630472W@ac-clermont.fr	
+uai:0630476A	ecole	Ecole primaire		Route du Mont Dore	63680	La Tour-d'Auvergne	45.53422	2.69187	04 73 21 54 92	ce.0630476A@ac-clermont.fr	
+uai:0630517V	ecole	Ecole primaire		le Bourg	63230	Mazaye	45.79017	2.86016	04 73 87 17 24	ce.0630517V@ac-clermont.fr	
+uai:0630551G	ecole	Ecole primaire du Sancy		4 boulevard Mirabeau	63240	Mont-Dore	45.57571	2.80518	04 73 65 02 31	ce.0630551G@ac-clermont.fr	
+uai:0630565X	ecole	Ecole élémentaire		Rue de l'Hôtel de Ville	63790	Murol	45.57337	2.94297	04 73 88 62 91	ce.0630565X@ac-clermont.fr	
+uai:0630567Z	ecole	Ecole primaire		185 rue du Général de Gaulle	63210	Nébouzat	45.71594	2.90298	04 73 87 16 99	ce.0630567Z@ac-clermont.fr	
+uai:0630578L	ecole	Ecole primaire		LE BOURG	63210	Olby	45.74377	2.86608	04 73 87 14 98	ce.0630578L@ac-clermont.fr	
+uai:0630588X	ecole	Ecole primaire		50 route du Puy de Dôme	63870	Orcines	45.76840	2.99511	04 73 62 10 70	ce.0630588X@ac-clermont.fr	
+uai:0630606S	ecole	Ecole primaire		LE BOURG	63210	Perpezat	45.67846	2.77397	04 73 65 88 86	ce.0630606S@ac-clermont.fr	
+uai:0630617D	ecole	Ecole élémentaire Bois Joli		LE BOURG	63113	Picherande	45.46446	2.77022	04 73 22 33 03	ce.0630617D@ac-clermont.fr	
+uai:0630628R	ecole	Ecole primaire Aimé Coulaudon		Rue des Ecoles	63230	Pontgibaud	45.83332	2.85276	04 73 88 98 73	ce.0630628R@ac-clermont.fr	
+uai:0630634X	ecole	Ecole élémentaire		2 rue de l'école	63230	Pulvérières	45.88642	2.90857	04 73 79 27 55	ce.0630634X@ac-clermont.fr	
+uai:0630658Y	ecole	Ecole primaire		Rue des Ecoles	63210	Rochefort-Montagne	45.68395	2.80675	04 73 65 82 80	ce.0630658Y@ac-clermont.fr	
+uai:0630687E	ecole	Ecole élémentaire		LE BOURG	63410	Saint-Angel	45.99554	2.93419	04 73 86 64 50	ce.0630687E@ac-clermont.fr	
+uai:0630692K	ecole	Ecole primaire		LE BOURG	63380	Saint-Avit-d'Auvergne	45.87235	2.52194	04 73 79 04 59	ce.0630692K@ac-clermont.fr	
+uai:0630699T	ecole	Ecole maternelle Alain Ollier		LE BOURG	63210	Saint-Bonnet-près-Orcival	45.70714	2.86075	04 73 65 80 78	ce.0630699T@ac-clermont.fr	
+uai:0630710E	ecole	Ecole primaire		LE BOURG	63680	Saint-Donat	45.46826	2.71825	04 73 22 36 32	ce.0630710E@ac-clermont.fr	
+uai:0630756E	ecole	Ecole élémentaire		LE BOURG	63230	Saint-Jacques-d'Ambur	45.90146	2.77725	04 73 87 79 04	ce.0630756E@ac-clermont.fr	
+uai:0630764N	ecole	Ecole primaire		LE BOURG	63820	Saint-Julien-Puy-Lavèze	45.66463	2.67371	04 73 22 05 05	ce.0630764N@ac-clermont.fr	
+uai:0630777C	ecole	Ecole élémentaire Ernest et Germaine Blaise		Chemin Parre	63710	Saint-Nectaire	45.58805	2.99501	04 73 88 52 46	ce.0630777C@ac-clermont.fr	
+uai:0630783J	ecole	Ecole élémentaire Lomprat		LOMPRAT	63610	Saint-Pierre-Colamine	45.53038	2.97443	04 73 96 30 80	ce.0630783J@ac-clermont.fr	
+uai:0630792U	ecole	Ecole primaire		14 rue de la mairie	63640	Saint-Priest-des-Champs	45.99150	2.76312	04 73 52 50 64	ce.0630792U@ac-clermont.fr	
+uai:0630807K	ecole	Ecole primaire		Rue Henri Pourrat	63950	Saint-Sauves-d'Auvergne	45.60720	2.68825	04 73 81 10 67	ce.0630807K@ac-clermont.fr	
+uai:0630843Z	ecole	Ecole primaire de la Mortagne		LE BOURG	63690	Tauves	45.56040	2.62146	04 73 21 16 23	ce.0630843Z@ac-clermont.fr	
+uai:0630868B	ecole	Ecole élémentaire		LE BOURG	63610	Valbeleix	45.46813	2.98791	04 73 71 23 06	ce.0630868B@ac-clermont.fr	
+uai:0630880P	ecole	Ecole élémentaire		LE BOURG	63470	Verneugheol	45.76795	2.53568	04 73 22 16 39	ce.0630880P@ac-clermont.fr	
+uai:0630881R	ecole	Ecole élémentaire des Dômes		LE BOURG	63210	Vernines	45.66967	2.87627	04 73 65 60 48	ce.0630881R@ac-clermont.fr	
+uai:0630895F	ecole	Ecole élémentaire		LE BOURG	63380	Villossanges	45.91334	2.64534	04 73 79 94 88	ce.0630895F@ac-clermont.fr	
+uai:0630899K	ecole	Ecole primaire		LE BOURG	63410	Vitrac	45.96894	2.87695	04 73 86 57 31	ce.0630899K@ac-clermont.fr	
+uai:0630982A	ecole	Ecole primaire Moulet Marcenat		4 bis route Coussedière	63530	Volvic	45.88102	2.99926	04 73 33 63 09	ce.0630982A@ac-clermont.fr	
+uai:0631027Z	ecole	Ecole maternelle		Rue des écoles	63780	Saint-Georges-de-Mons	45.94066	2.84097	04 73 86 78 80	ce.0631027Z@ac-clermont.fr	
+uai:0631244K	ecole	Ecole maternelle		Route des Fades	63770	Les Ancizes-Comps	45.92832	2.80583	04 73 86 80 55	ce.0631244K@ac-clermont.fr	
+uai:0631245L	ecole	Ecole élémentaire		Rue des Ecoles	63770	Les Ancizes-Comps	45.92665	2.80852	04 73 86 80 41	ce.0631245L@ac-clermont.fr	
+uai:0631255X	ecole	Ecole primaire Léonard de Vinci		Place du Foirail	63380	Pontaumur	45.86918	2.67540	04 73 79 97 80	ce.0631255X@ac-clermont.fr	
+uai:0631311H	ecole	Ecole élémentaire privée du Sacré-Coeur		16 rue du Muscadet	63230	Chapdes-Beaufort	45.89139	2.86179	04 73 79 26 79	ce.0631311H@ac-clermont.fr	
+uai:0631370X	ecole	Ecole élémentaire privée Notre Dame		LE BOURG	63710	Le Vernet-Sainte-Marguerite	45.60949	2.94865	04 73 88 62 76	ce.0631370X@ac-clermont.fr	
+uai:0631385N	ecole	Ecole primaire		9 rue des Ecoles	63610	Besse-et-Saint-Anastaise	45.51075	2.93382	04 73 79 53 65	ce.0631385N@ac-clermont.fr	
+uai:0631388S	ecole	Ecole primaire		LE BOURG	63850	Egliseneuve-d'Entraigues	45.40920	2.82365	04 73 71 95 77	ce.0631388S@ac-clermont.fr	
+uai:0631399D	ecole	Ecole primaire		13 rue DE LA MAIRIE	63230	Saint-Ours	45.84883	2.89436	04 73 88 92 63	ce.0631399D@ac-clermont.fr	
+uai:0631422D	ecole	Ecole primaire		2 rue de l'Ecole	63410	Charbonnières-les-Vieilles	45.99651	2.99629	04 73 86 69 44	ce.0631422D@ac-clermont.fr	
+uai:0631425G	ecole	Ecole primaire la Dordogne		Quai Féron	63150	La Bourboule	45.58805	2.74201	04 73 81 04 25	ce.0631425G@ac-clermont.fr	
+uai:0631440Y	ecole	Ecole primaire Michel Matinier		LES MASSARDS	63380	Montel-de-Gelat	45.93955	2.58103	04 73 79 72 79	ce.0631440Y@ac-clermont.fr	
+uai:0631498L	ecole	Ecole élémentaire		Rue des Ecoles	63780	Saint-Georges-de-Mons	45.94086	2.84125	04 73 86 70 55	ce.0631498L@ac-clermont.fr	
+uai:0631586G	ecole	Ecole maternelle Les lacs		LE BOURG	63970	Aydat	45.66053	2.97519	04 73 79 32 57	ce.0631586G@ac-clermont.fr	
+uai:0631592N	ecole	Ecole maternelle		38 impasse Jean Desserre	63790	Murol	45.57275	2.94036	04 73 88 64 70	ce.0631592N@ac-clermont.fr	
+uai:0631713V	ecole	Ecole primaire Simone Veil		Avenue de la Gare	63620	Giat	45.79983	2.46986	04 73 21 76 11	ce.0631713V@ac-clermont.fr	
+uai:0631881C	ecole	Ecole primaire les 3 Vallées		Route de Savennes	63750	Messeix	45.61269	2.53512	04 73 21 47 33	ce.0631881C@ac-clermont.fr	
+uai:0631934K	ecole	Ecole primaire		Rue des Ecoles	63410	Manzat	45.96020	2.94136	04 73 86 62 06	ce.0631934K@ac-clermont.fr	
+uai:0632061Y	ecole	L'AVENTURINE		Le Bourg	63810	Cros	45.47388	2.59922		ecole-aventurine@riseup.net	

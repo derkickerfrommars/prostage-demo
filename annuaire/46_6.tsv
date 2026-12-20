@@ -1,0 +1,979 @@
+finess:010000081	hopital	Centre Hospitalier du Pays de Gex	CH du Pays de Gex	160 R Marc Panissod	01174	Gex Cedex	46.32241	6.05799	04 50 40 38 38		26010010200011
+finess:010004059	ehpad	EHPAD le Clos Chevalier Ornex	Orsac	7 R Pere Adam	01210	Ornex	46.26345	6.11232	04 50 99 11 00		77554456201205
+finess:010006849	handicap_adultes	Association Eclat	Association  Eclat	690 R Jean Belleville	01630	St Genis Pouilly	46.23881	6.02026	04 50 42 28 05		39350188700078
+finess:010008860	handicap_adultes	Association Eclat	Association  Eclat	Qua du Pre Journans	01170	Gex	46.33981	6.07551	04 50 42 28 05		39350188700086
+finess:010009157	jour	Accueil de Jour Pays de Gex	Le Reseau Mnemosis	50 R Alexandre Reverchon	01170	Gex	46.33147	6.05816	04 50 42 63 00		53398838200016
+finess:010009348	handicap_enfants	SESSAD APF France Handicap de Ferney Voltaire	APF France Handicap	13 Che du Levant	01210	Ferney Voltaire	46.26115	6.11345	04 50 40 41 82		77568873207140
+finess:010010668	residence	Residence Autonomie les Jardins du Conservatoire	Centre Commu Action Social	8 Che des Potiers	01210	Ferney Voltaire	46.25505	6.11387	04 50 40 71 21		26010358500022
+finess:010010692	handicap_enfants	SESSAD Autisme Pep01	Adpep de l'Ain Bourg-en-Bresse	20 Che des Tattes du Moulin	01280	Prevessin Moens	46.26763	6.07491	04 50 42 10 92		31550201300081
+finess:010010965	handicap_enfants	CAMSP APF France Handicap de l'Ain	APF France Handicap	13 a  Chemin du Levant	01210	Ferney Voltaire	46.26047	6.11347	04 50 40 41 82		77568873207199
+finess:010011732	handicap_enfants	Ditep de Gex	Itinova	115 Pl Georges Charpak	01170	Gex	46.33616	6.06525	04 50 40 10 13		
+finess:010012094	residence	Accueil de Jour  Ornex	Orsac	7 R du Pere Adam	01210	Ornex	46.26345	6.11232			
+finess:010012193	domicile	SAAD Oxygene Homeservices	Oxygene Home Services	110 R Germaine Tillion	01630	St Genis Pouilly	46.24079	6.03369	06 52 69 71 14		
+finess:010012920	hopital	Site CH du Pays de Gex	Gie Scanner Irm du Sud Leman	106 R Marc Panissod	01170	Gex	46.32270	6.05719			
+finess:010013886	residence	Residence Autonomie Eclat	Association  Eclat	R de la Cite	01220	Divonne les Bains	46.35245	6.13693			39350188700060
+finess:010780013	ehpad	EHPAD le Cret de la Neige de Divonne les Bains du CH de Gex	CH du Pays de Gex	131 All des Frenes	01220	Divonne les Bains	46.34620	6.14185	04 50 40 38 38		26010010200052
+finess:010780864	protection	Maison d'Enfants a Caractere Social les Marmousets	Orsac	12 R de Gex	01210	Ferney Voltaire	46.25892	6.10737	04 50 40 57 78		77554456200074
+finess:010784510	ehpad	EHPAD CH Pays de Gex Sites Gex Divonne	CH du Pays de Gex	160 R Marc Panissod	01174	Gex Cedex	46.32241	6.05799	04 50 40 38 38		26010010200029
+finess:010788818	domicile	SSIAD du Pays de Gex	Mutualite Francaise Ain Ssam	110 R Germaine Tillion	01630	St Genis Pouilly	46.24079	6.03369	04 50 41 47 12		44429988700240
+finess:010789022	hopital	USLD CH du Pays de Gex	CH du Pays de Gex	160 R Marc Panissod	01174	Gex Cedex	46.32241	6.05799	04 50 40 38 38		26010010200037
+finess:250000049	handicap_enfants	Dame Haut Doubs Ahs Fc	Ahs Fc	3 Grande Rue	25270	Villeneuve d Amont	46.93898	6.03061	03 81 89 51 23		77557130000026
+finess:250000288	hopital	Clinique Saint Pierre Pontarlier	SAS Clinique Saint Vincent	6 R Emile Thomas	25302	Pontarlier Cedex	46.90559	6.34915	03 81 38 83 00		31945006000060
+finess:250000411	handicap_enfants	Dame Pluriel Haut Doubs/Doubs Central	Fondation Pluriel	31 Roc Georges Pompidou	25300	Pontarlier	46.90068	6.34319	03 81 26 12 12		79174781900591
+finess:250000502	handicap_enfants	Dispositif Item Granges Narboz	Addsea	9 R de Pontarlier	25300	Granges Narboz	46.88883	6.33426	03 81 39 02 22		77557132600583
+finess:250000619	hopital	Unite Psy Adulte le Grandvallier Chihc	Chi Haute Comte	R du 3 Rta	25304	Pontarlier Cedex	46.90410	6.35419	03 81 38 64 43		26250462400087
+finess:250000700	hopital	Chi Hc Site Rives du Doubs Pontarlier	Chi Haute Comte	2 Fg Saint Etienne	25304	Pontarlier Cedex	46.90104	6.36009	03 81 38 54 54		26250462400012
+finess:250000734	hopital	Chi Haute Comte Site R Salins Mouthe	Chi Haute Comte	9 R Cart Broumet	25240	Mouthe	46.71154	6.19183	03 81 69 22 81		26250462400178
+finess:250002177	handicap_adultes	Etablissement d'Accueil Non Medicalise Pontarlier Pluriel	Fondation Pluriel	34 R de la Liberation	25300	Pontarlier	46.91248	6.34054	03 81 46 22 48		79174781900344
+finess:250002854	protection	Maison d'Enfants a Caractere  Social  la Grange Rousset	Ahs Fc	9 R de Morteau	25300	Pontarlier	46.90840	6.35733	03 81 39 28 19		77557130000158
+finess:250002862	ehpad	EHPAD Fernand Michaud Levier	Chi Haute Comte	16 R du Rocheret	25270	Levier	46.95723	6.12162	03 81 49 50 24		26250462400210
+finess:250004041	ehpad	EHPAD du Larmont	Chi Haute Comte	10 R Jules Grevy	25300	Doubs	46.92295	6.33942	03 81 38 68 00		26250462400152
+finess:250004652	handicap_adultes	ESAT Pluriel Pontarlier	Fondation Pluriel	34 R de la Liberation	25303	Pontarlier Cedex	46.91248	6.34054	03 81 46 22 41		79174781900625
+finess:250007234	hopital	USLD Pontarlier	Chi Haute Comte	10 R Jules Grevy	25300	Doubs	46.92295	6.33942	03 81 38 68 00		26250462400236
+finess:250007762	ehpad	EHPAD Rene Salins Mouthe	Chi Haute Comte	9 R Cart Broumet	25240	Mouthe	46.71154	6.19183	03 81 69 22 81		26250462400186
+finess:250009347	domicile	Association Pontissalienne d'Aide Menagere	Ass. Pont. Aide Menagere	3 R Parc	25300	Pontarlier	46.90387	6.35107	03 81 46 53 70		77834173500034
+finess:250009602	handicap_adultes	Etablissement d'Accueil Non Medicalisé Rousset	Ahs Fc	1 R Alexis Rousset	25270	Levier	46.95290	6.11853	03 81 49 52 83		77557130000141
+finess:250010139	domicile	Service d'Aides Menageres - ADMR	Association Locale ADMR Pays Courbet	28 R de Salins	25270	Levier	46.95363	6.11388	03 81 89 58 04		
+finess:250010170	domicile	ADMR Lacs et Montagnes du Haut Doubs	ADMR Lacs et Montagnes du Haut Doubs	8 R Cart Broumet	25240	Mouthe	46.71348	6.19370	03 81 69 13 33		77833386400024
+finess:250010295	domicile	Service d'Aides Menageres	Association Locale ADMR Pays Courbet	47 Gr Rue	25520	Bians les Usiers	46.95282	6.25615	03 81 38 24 52		
+finess:250010451	domicile	Service de Tele-Alarme	CCAS Pontarlier	6 R des Capucins	25300	Pontarlier	46.90635	6.34989	03 81 46 51 36		
+finess:250010527	domicile	SSIAD Pontarlier	Chi Haute Comte	2 Fg Saint Etienne	25304	Pontarlier Cedex	46.90104	6.36009	03 81 38 54 54		26250462400269
+finess:250011863	ehpad	EHPAD les Gentianes Fleuries Frasne	Mutualite Francaise Comtoise Ssam	3 R des Ateliers	25560	Frasne	46.85395	6.15742	03 81 38 61 00		77557127600408
+finess:250014644	protection	MECS Andre Marguet Ahs-Fc	Ahs Fc	21 R Jeanne d'Arc	25300	Pontarlier	46.90394	6.35709	03 81 39 28 19		77557130000356
+finess:250014818	domicile	SSIAD Levier	Chi Haute Comte	12 R du Rocheret	25270	Levier	46.95637	6.12248	03 81 49 28 76		26250462400228
+finess:250014958	protection	Relais Parental du Haut-Doubs	Addsea	36 R de Besancon	25300	Pontarlier	46.90730	6.35030	03 81 39 81 84		77557132600492
+finess:250015328	jour	Accueil de Jour Eliad Pontarlier	Eliad Association	11 R Pierre Dechanet	25300	Pontarlier	46.90391	6.33315	03 81 46 27 33		79217485600056
+finess:250016474	hopital	Hdj Cmp Enfant Pontarlier Chs Novillar	Centre Hospitalier de Novillars	17 R de Morteau	25300	Pontarlier	46.90959	6.35767	03 81 46 87 12		26250429300487
+finess:250016631	domicile	S.S.I.a.d du Pays de Mouthe et  Alentours	SSIAD Pays de Mouthe et Alentours	7 R Cart Broumet	25240	Mouthe	46.71187	6.19211	03 81 69 21 62		44131926600017
+finess:250019452	handicap_adultes	EAM les Maisonnées Pluriel	Fondation Pluriel	9 R des Tourbieres	25560	Frasne	46.84776	6.15932	03 81 38 74 14		79174781900971
+finess:250020245	handicap_adultes	Fhmo Pontarlier Pluriel	Fondation Pluriel	83a Rue de Salins	25300	Pontarlier	46.90808	6.34126	03 81 46 22 48	shmopontarlier@fpluriel.org	79174781901003
+finess:250020278	handicap_adultes	Uphmv	Fondation Pluriel	34 R de la Liberation	25300	Pontarlier	46.91248	6.34054			
+finess:250020724	handicap_adultes	Établissement d'Accueil Médicalisé Bellevue	Ahs Fc	R 3è Rég. Tirailleurs Algériens	25300	Pontarlier	46.90410	6.35419	03 81 49 58 20		77557130000745
+finess:250021433	domicile	Service d'Aide & Accompagnement a Domicile Adomis Pontarlier	Adomis - Senior Compagnie Besancon		25300	Pontarlier	46.90410	6.35419	03 81 61 71 17		49475372600129
+finess:250022050	jour	Accueil de Jour Eliad Levier	Eliad Association	1 R de l'Eglise	25270	Levier	46.97750	6.07765			79217485600056
+finess:250022183	domicile	Service d'Aide & Accompagnement Azaé Pontarlier	Domicile Adoré Sap	2 R Bernard Palissy	25300	Granges Narboz	46.88805	6.33102	03 81 39 26 20		51496602700039
+finess:250022365	domicile	Service d'Aide & Accompagnement a Domicile Elybert O2 Pontar	Elybert O2 Pontarlier	39 R du Doubs	25300	Pontarlier	46.91389	6.35269	07 71 81 73 72		82225535200020
+finess:250022985	protection	Ahsfc Vpt Haut-Doubs	Ahs Fc	63 R de Besancon	25300	Pontarlier	46.91089	6.34784			
+finess:250023132	domicile	Adad Frasne	Adad du Doubs	1 R du Docteur Hovan	25560	Frasne	46.85506	6.15689	03 81 56 22 44		81760882100093
+finess:250023157	domicile	Adad Grand Pontarlier	Adad du Doubs	12 R Jean Mermoz	25300	Pontarlier	46.91143	6.34490	03 81 46 65 14		81760882100085
+finess:250023199	domicile	Ages et Vie Service Besançon - Doubs	SAS Avs Besancon (Ages & Vie)	2 R des Freres Bonnet	25300	Doubs	46.92437	6.34527	09 85 60 28 41		75051007500062
+finess:250023223	domicile	Ages et Vie Service Besançon - la Riviere Drugeon	SAS Avs Besancon (Ages & Vie)	7 Clos du Terreau	25560	La Riviere Drugeon	46.86633	6.22451	09 85 60 68 21		75051007500062
+finess:250023306	domicile	Ages et Vie Service Besançon - Metabief	SAS Avs Besancon (Ages & Vie)	2 Av du Bois du Roi	25370	Metabief	46.77063	6.35295	09 85 80 91 03		75051007500062
+finess:390000057	hopital	CH Leon Berard Morez	CH Leon Berard Morez	1 R des Essarts	39403	Morez Cedex	46.53084	6.02038	03 84 34 24 34		26390006000017
+finess:390001790	domicile	Ser. Portage Repas a Domicile	C.C.a.S Morez	Pl Jean Jaures	39400	Hauts de Bienne	46.52092	6.02250	03 84 33 10 11		26390368400045
+finess:390002079	hopital	Cmp Adultes Morez	Chs Saint Ylie Jura	18 Qu Jobez	39401	Morez Cedex	46.52021	6.02212	03 84 33 60 99		26390014400779
+finess:390005080	domicile	Service d'Aide & Accompagnement a Domicile ADMR Nozeroy	Assoc. Locale ADMR Nozeroy	2 All des Bannerettes	39250	Nozeroy	46.77814	6.04727	03 84 51 17 94		77836623700056
+finess:390005742	hopital	Antenne Smur Morez - Siege CH Jura Sud	Centre Hospitalier Jura Sud	R des Essarts	39403	Morez Cedex	46.53061	6.01943			26390005200071
+finess:390005999	ehpad	EHPAD Bois d Amont Cantou du Risoux	Syndicat Mixte Accompnt Aines Ht Jura	50 Imp de la Roche	39220	Bois d Amont	46.53877	6.13484	03 84 42 60 48		25390190400149
+finess:390006146	handicap_adultes	MAS la Maison du Bois Joli	Adef Residences	1 Av Louis Paget	39400	Hauts de Bienne	46.52245	6.02665	03 84 41 53 10		32364952500538
+finess:390006153	handicap_adultes	EAM la Maison du Bois Joli	Adef Residences	1 Av Louis Paget	39400	Hauts de Bienne	46.52245	6.02665	03 84 41 53 10		32364952500538
+finess:390006617	domicile	Saas des Plateaux	Federation Departementale ADMR Jura	2 All des Bannerettes	39250	Nozeroy	46.77814	6.04727	03 84 51 17 80		33840025200049
+finess:390007201	handicap_adultes	Foyer Accueil Specialise Nozeroy	Chi Haute Comte	4 All des Bannerettes	39250	Nozeroy	46.77803	6.04760	03 70 96 10 40		26250462400244
+finess:390008282	domicile	Service d'Aide & Accompagnement a Domicile Reseau Alois Serv	Reseau Alois Service 69	16 R de la Promenade Morez	39400	Hauts de Bienne	46.51910	6.02366	03 84 60 33 61		80978973800147
+finess:390781144	residence	Fl Residence Mandrillon les Rousses	Centre Com Action Sociale les Rousses	164 R Pasteur	39220	Les Rousses	46.48607	6.06005	03 84 60 39 15		26390470800025
+finess:390782241	ehpad	EHPAD Lamartine	CH Leon Berard Morez	1 R des Essarts	39403	Morez Cedex	46.53084	6.02038	03 84 34 24 34		26390006000025
+finess:390784478	ehpad	EHPAD Chemin de Yoline Nozeroy	Chi Haute Comte	4 All des Bannerettes	39250	Nozeroy	46.77803	6.04760	03 70 96 10 40		26250462400277
+finess:390786119	hopital	Hj Cmp Enfants Morez	Chs Saint Ylie Jura	7 Pl Jules Girod	39400	Hauts de Bienne	46.52997	6.01993	03 84 82 83 51		26390014400688
+finess:390787489	domicile	Service Tele-Alarme Morez	C.C.a.S Morez	Pl Jean Jaures	39400	Hauts de Bienne	46.52092	6.02250	03 84 33 10 11		
+finess:740000062	hopital	Ctre Medical Martel de Janville	Fondation Alia	300 R du Manet	74136	Bonneville Cedex	46.08243	6.40661	04 50 07 30 00		
+finess:740000278	hopital	Centre Hospitalier Andrevetan	CH Andrevetan	459 R de la Patience	74805	La Roche sur Foron Cedex	46.06315	6.32212	04 50 50 00 87		26740008300064
+finess:740000286	hopital	Centre Hospitalier Dufresne Sommeiller	CH Dufresne Sommeiller	498 Rte Dufresne Sommeiller	74250	La Tour	46.13274	6.41030	04 50 35 30 30		26740017400012
+finess:740000302	hopital	CH Annecy-Genevois Site St Julien en Genevois	CH Annecy Genevois	1 R Amedee Viii de Savoie	74164	St Julien en Genevois Cede	46.14587	6.08132	04 50 49 65 00		26740002600428
+finess:740000328	hopital	Hopitaux du Leman	Chi les Hopitaux du Leman	3 Av de la Dame	74203	Thonon les Bains Cedex	46.36071	6.47804	04 50 83 20 00		26741103100011
+finess:740000401	hopital	Centre de Long Sejour de Reignier	CH de Reignier	61 R des Vents Blancs	74930	Reignier Esery	46.12999	6.27036	04 50 43 80 00		26740018200049
+finess:740000583	hopital	Epsm 74	Epsm 74	530 R de la Patience	74800	La Roche sur Foron	46.06165	6.32419	04 50 25 43 00		26740016600018
+finess:740001771	handicap_adultes	Foyer d'Accueil Medicalise les Quatre Vents	CH Dufresne Sommeiller	502 Rte Dufresne Sommeiller	74250	La Tour	46.13533	6.41315	04 50 35 30 70		26740017400053
+finess:740002829	domicile	Sadva - Saas de la Vallee de l'Arve - Saas du Foron	Services a Domicile Vallee de l'Arve	2 Pl du Foron	74950	Scionzier	46.05662	6.54996	04 50 89 72 98		44248692400032
+finess:740003058	handicap_enfants	SESSAD les Petits Princes	Croix Rouge Francaise	401 Rte des Begues	74250	Fillinges	46.15160	6.31776	04 50 84 05 24		77567227221138
+finess:740003868	ehpad	EHPAD KORIAN l'Esconda	KORIAN l'Esconda	8 Av de Thuyset	74200	Thonon les Bains	46.38294	6.49638	04 50 74 29 29		
+finess:740003959	handicap_adultes	Foyer de Vie la Licorne	Aller Plus Haut	368 R des Centaures	74800	La Roche sur Foron	46.07212	6.30893	04 50 03 05 44		
+finess:740008024	residence	Maison d'Accueil Rurale pour Personnes Agees la Clairiere	Association la Clairiere	656 Rte Vieille	74420	Habere Lullin	46.23688	6.45650	04 50 39 56 89		39145663900015
+finess:740008032	ehpad	EHPAD Verger des Coudry	Association Odelia	253 R de la Colline	74550	Cervens	46.28516	6.44072	04 50 72 41 37		48393544100020
+finess:740008214	handicap_adultes	Service d'Accueil de Jour	APEI de Thonon et du Chablais	Rte du Ranch	74200	Thonon les Bains	46.38170	6.50562	04 50 71 05 27		77565569900228
+finess:740008222	handicap_enfants	CAMSP 74 Annemasse	Federation des APAJH	3 Passage Jean Moulin	74100	Annemasse	46.19257	6.23362	04 50 87 29 00		78457968202472
+finess:740008396	domicile	SAD Alia Coeur de Vallees	Fondation Alia	15 R du Docteur Gallet	74300	Cluses	46.07686	6.56819	04 50 96 69 66		77567239700178
+finess:740008610	domicile	SAD CCAS Evian	CCAS d'Evian les Bains	2 R du Nant d'Enfer	74500	Evian les Bains	46.40091	6.59175	04 50 74 32 60		26741008200080
+finess:740008693	domicile	SAAD Familles Services	Familles Services	30 Bd Carnot	74200	Thonon les Bains	46.37164	6.47690	04 50 70 81 65		38945912400027
+finess:740008743	domicile	Service a Domicile du CIAS Thonon Aggl	Ccias Thonon Agglomeration	Chateau de Thenieres	74140	Ballaison	46.30046	6.32731	04 50 85 17 57		26741105600018
+finess:740008750	handicap_adultes	Residence pour Adultes Handicapes Vieillissants	Fondation de l'Armee du Salut	50 Che Saint- Georges	74560	Monnetier Mornex	46.16296	6.23086	04 50 31 23 12		
+finess:740008792	handicap_enfants	Centre d'Action Medico-Sociale Precoce	Federation des APAJH	5 Av du General de Gaulle	74200	Thonon les Bains	46.36988	6.47729	04 50 83 05 60		78457968202480
+finess:740008875	domicile	SSIAD des Dranses	Federation ADMR de Haute-Savoie	1495 Rte du Chef Lieu	74430	Le Biot	46.26244	6.63252	04 50 72 13 40		35246826800029
+finess:740009113	ehpad	EHPAD les Erables	Et. Public Intercommunal Bas Chablais	120 Che Triche Lebeau	74140	Veigy Foncenex	46.27118	6.25556	04 50 85 00 00		20000723500027
+finess:740009121	ehpad	EHPAD du Haut Chablais - St Jean d'Aulps	EHPAD du Haut Chablais	32 Imp Alexis Leaud	74430	St Jean d Aulps	46.23018	6.65892	04 50 74 41 45		20003498100023
+finess:740009246	handicap_adultes	Section Accueil Transit pour Adultes Handicap Vieillissants	Aller Plus Haut	170 R des Chavannes (170 220)	74800	La Roche sur Foron	46.05590	6.31392	04 50 03 48 41		
+finess:740009311	ehpad	EHPAD du Haut Chablais Vacheresse	EHPAD du Haut Chablais	109 Rte de Bise-Ubine	74360	Vacheresse	46.32281	6.67610	04 50 73 05 24		20003498100015
+finess:740009360	ehpad	EHPAD Beatrix de Faucigny	Et Public Communal Beatrix de Faucigny	375 Av Georges Clemenceau	74304	Cluses Cedex	46.06615	6.57362	04 50 18 34 00		20009607100028
+finess:740009402	domicile	SAD Assad 74  - Saas Parcours S et Assad	Association d'Aide a Domicile	47 R de la Liberation	74240	Gaillard	46.18668	6.20809	04 50 92 32 56		77654023900048
+finess:740010558	domicile	SSIAD de Douvaine  Umfmb - Saas Mbdom	Union des Mutuelles de France Mt-Blanc	1 R du Champ de Place	74140	Douvaine	46.30752	6.31041	04 50 94 00 43		77565447800509
+finess:740010590	protection	Maison Saint Benoît - Amasya	Fondation Apprentis d'Auteuil	1 R de la Bennaz	74500	Publier	46.37834	6.54616	04 50 73 36 98		77568879901951
+finess:740010624	handicap_adultes	EAM Cognacq-Jay	Fondation Cognacq-Jay	75 Imp du Pas de l'Echelle	74560	Monnetier Mornex	46.16125	6.20544	04 50 39 66 00		77565761200088
+finess:740010715	hopital	Hdj Adultes Vetraz Monthoux	Epsm 74	Imp Henri Becquerel	74100	Vetraz Monthoux	46.18082	6.24747	04 50 04 61 80		26740016600125
+finess:740010772	handicap_adultes	Foyer d'Accueil Medicalise les Voirons	Croix Rouge Francaise	109 R de la Charriere	74140	St Cergues	46.22865	6.31781	04 50 82 10 50		77567227220692
+finess:740010822	handicap_enfants	SESSAD Nous Aussi Cluses	Aller Plus Haut	264 R de la Boquette	74301	Cluses Cedex	46.06220	6.58654	04 50 98 77 29		
+finess:740010954	ehpad	EHPAD Kamouraska	CIAS Annemasse Agglo	4 R Vernaz	74240	Gaillard	46.18603	6.20221	04 50 31 93 00		26740078600039
+finess:740010962	domicile	SAAD Service Repas Domicile EHPAD Grange	Maison de Retraite Taninges	Bp 20	74440	Taninges	46.10680	6.59126	04 50 34 20 29		26740012500022
+finess:740010996	ehpad	EHPAD les Jardins du Mont-Blanc	Ville-la-Grand Mont-Blanc	4 Che des Cotes	74100	Ville la Grand	46.20540	6.26579	04 50 84 51 00		47852656900023
+finess:740011085	domicile	Portage Repas a Domicile	E.H.P.a.d. du Val d'Abondance		74360	Vacheresse	46.32365	6.67403			26741106400020
+finess:740011093	domicile	Portage de  Repas a Domicile	Epa Vivre Ensemble	100 R de l'Esperance	74800	St Pierre en Faucigny	46.06125	6.36654			26741112200026
+finess:740011283	ehpad	EHPAD le Clos Casai	SAS le Clos Casai	191 R du Quai	74970	Marignier	46.08930	6.51154	04 50 91 69 10		50353578300032
+finess:740011317	handicap_enfants	Service d'Education Speciale et de Soins a Domicile Genevois	Association Championnet	2 R de la Paix	74100	Annemasse	46.19012	6.23232	04 50 04 64 55		77569336900339
+finess:740011408	ehpad	EHPAD Maisonnee le Val Fleuri	SAS les Maisonnees de Thonon	15 Pl de la Crete	74200	Thonon les Bains	46.36718	6.48351	04 50 84 88 00		
+finess:740011465	handicap_enfants	Ditep du Chablais	Fondation Ove	38 Che de Froid-Lieu	74200	Thonon les Bains	46.36839	6.46628	04 50 83 09 00		80125271900571
+finess:740011531	hopital	Hopital de Jour la Roche-sur-Foron	Epsm 74	219 Rte des Bois des Fornets	74800	La Roche sur Foron	46.06072	6.32227	04 50 03 75 31		26740016600380
+finess:740011564	jour	Accueil de Jour le Jardin d'Hiver	Spad	245 R Marie Curie	74130	Vougy	46.06738	6.47450	04 50 21 04 78		44258896800028
+finess:740011671	ehpad	EHPAD les Verdannes	Chi les Hopitaux du Leman	R des Verdannes	74500	Evian les Bains	46.39133	6.58424	04 50 74 29 00		26741103100243
+finess:740011754	residence	Le Domaine des Edelweiss	Les Sereniales	Zac des Cliaoues	74950	Scionzier	46.05657	6.55072			
+finess:740011812	protection	Mdef-Accueil d'Urgence	Maison Depart. Enfance & Famille	100 R des Chenes	74300	Thyez	46.07942	6.51914	04 50 89 30 83		26740023200067
+finess:740011945	protection	Service Accueil Familial l'Ancre	Association Retis	16 R Ferdinand Dubouloz	74205	Thonon les Bains Cedex	46.37261	6.47841	04 50 72 26 20		50356018700034
+finess:740012117	handicap_adultes	Etablissement d'Accueil Medicalise l'Arbre de Vie	Association Espoir Haute Savoie	222 Rte des Framboises	74140	Machilly	46.24934	6.32846	04 50 43 50 61		43447748500099
+finess:740012125	ehpad	EHPAD la Lumiere du Lac	Chi les Hopitaux du Leman	18 Bd du Bel Air	74200	Thonon les Bains	46.36865	6.46757	04 50 83 22 30		26741103100250
+finess:740012224	handicap_adultes	Etablissement d'Accueil Medicalise du Moulin	APEI de Thonon et du Chablais	300 Rte de Marclaz	74200	Allinges	46.34269	6.46081	04 50 81 27 10		77565569900194
+finess:740012299	ehpad	Maison de Famille du Genevois	SAS Maison de Famille du Genevois	200 Rte de Rozon	74160	Collonges sous Saleve	46.14376	6.14019	04 50 82 15 20		49350100100025
+finess:740012349	handicap_adultes	Foyer de Vie de la Residence Villa Magna	APF France Handicap	6 R Leon Bourgeois	74100	Ville la Grand	46.20240	6.25093	04 50 35 54 30		
+finess:740013032	handicap_adultes	Foyer de Vie les Marmottes	Assoc Maison d'Accueil Marcel Boussac	6 Imp des Narcisses	74200	Thonon les Bains	46.36405	6.48626	04 50 71 24 72		
+finess:740013164	handicap_adultes	Foyer d'Hebergement Charles Verthier	Aller Plus Haut	170 R des Chavannes	74800	La Roche sur Foron	46.05590	6.31392	04 50 03 05 44		
+finess:740013354	ehpad	EHPAD Residence des Sources	Residence des Sources	8 Rte de l'Horloge	74500	Evian les Bains	46.39416	6.57686	04 50 84 67 50		50870730400020
+finess:740013453	protection	Accueil Mére-Enfant Foyer du Leman Auralys	Auralys	7 Che des Afforets - Aubonne	74140	Douvaine	46.30043	6.28693	04 50 94 01 26		
+finess:740013479	protection	Foyer la Passerelle	Association la Passerelle	14 Che du Martinet	74204	Thonon les Bains Cedex	46.36585	6.47699	04 50 70 00 08		32871228600025
+finess:740014311	hopital	Centre Medical du Chablais	Scanner du Chablais	106 Che de Morcy	74200	Thonon les Bains	46.35723	6.45352			49171070300027
+finess:740014345	hopital	Hopital Prive Pays de Savoie	Hopital Prive Pays de Savoie	19 Av Pierre Mendes France	74100	Annemasse	46.18655	6.22384			32938174300031
+finess:740014444	handicap_enfants	Centre d'Accueil et de Repit Marie Bochet	Fondation Ove	320 Av des Voirons	74800	La Roche sur Foron	46.07340	6.29888	04 56 81 50 13		80125271900597
+finess:740014519	hopital	Clinique Pierre de Soleil	SAS Emeis Cliniques	Ld aux Trois Noyers	74100	Vetraz Monthoux	46.17934	6.24447	08 99 86 45 76		30116075001154
+finess:740014527	handicap_adultes	Foyer d'Hebergement de la Residence Villa Magna	APF France Handicap	6 R Leon Bourgeois	74100	Ville la Grand	46.20240	6.25093	04 50 35 54 30		77568873211761
+finess:740014725	protection	Maison d'Enfants Cognacq-Jay	Fondation Cognacq-Jay	1 R du Mont Blanc	74100	Annemasse	46.19537	6.23538	04 50 83 05 15		77565761200104
+finess:740014733	protection	Maison d'Enfants Cognacq-Jay - Ajj	Fondation Cognacq-Jay	7 R du Beulet	74100	Annemasse	46.19141	6.23998	04 50 31 46 87		77565761200104
+finess:740014741	protection	Maison d'Enfants Cognacq-Jay - Aja	Fondation Cognacq-Jay	1 R du Mont Blanc	74100	Annemasse	46.19537	6.23538	04 50 37 78 89		77565761200104
+finess:740014766	protection	Maison d'Enfants Cognacq Jay Pôle Ados	Fondation Cognacq-Jay	16 R de l'Industrie	74100	Annemasse	46.19814	6.26229	04 50 06 29 65		77565761200104
+finess:740014774	protection	Maison Enfants Cognacq-Jay Alternativ	Fondation Cognacq-Jay	2108 Rte des Allobroges	74140	St Cergues	46.22745	6.31486	04 50 39 66 04		77565761200104
+finess:740014782	protection	Maison Departementale de l'Enfance et de la Famille	Maison Depart. Enfance & Famille	22 R du Bois de la Rose	74100	Ville la Grand	46.20552	6.27830	04 50 31 73 68		26740023200075
+finess:740014808	protection	Mdef- Services Exterieurs de Cluses	Maison Depart. Enfance & Famille	100 R des Chenes	74300	Thyez	46.07942	6.51914	04 50 89 30 83		26740023200067
+finess:740014857	protection	Mdef - Services Exterieurs de Thonon	Maison Depart. Enfance & Famille	28 Av d'Evian	74200	Thonon les Bains	46.37705	6.48743	04 50 49 52 30		26740023200034
+finess:740015292	handicap_adultes	ESAT les Hermones Bons en Chablais	APEI de Thonon et du Chablais	Zi des Bracots	74890	Bons en Chablais	46.27527	6.35015	04 50 71 02 02		77565569900186
+finess:740015318	handicap_adultes	Foyer d'Hebergement les Hauts de Chosal	Aapei Epanou	75 Che des Fourches	74350	Cruseilles	46.02565	6.10970	04 50 44 12 82		77565453600264
+finess:740015466	residence	EHPA Maisonnee le Val Fleuri	SAS les Maisonnees de Thonon	15 Pl de la Crete	74200	Thonon les Bains	46.36718	6.48351	04 50 84 88 00		50207856100011
+finess:740015821	domicile	SAD Emma.Dom Service	Emma.Dom Service	19 Av de la Gare	74100	Annemasse	46.19527	6.23411	04 50 49 84 51		50822080300029
+finess:740015938	handicap_enfants	SESSAD Autisme St Francois Site Bons en Chablais	Oeuvres Hosp de l'Ordre de Malte	515 Av du Leman	74890	Bons en Chablais	46.26706	6.37666	04 50 08 63 85		
+finess:740015995	protection	Service d'Accueil d'Urgence Reliances	Sauvegarde de l'Enfance Adolescence	148 Bd de la Corniche	74200	Thonon les Bains	46.36040	6.45070	04 50 81 86 95		
+finess:740016621	handicap_adultes	Appartements de Soutien pour Phv les Hauts de Chosal	Aapei Epanou	75 Che des Fourches	74350	Cruseilles	46.02565	6.10970			77565453600132
+finess:740016894	domicile	Domo 74	SAS Domo 74	23 R de la Liberation	74240	Gaillard	46.18916	6.21026			82993318300016
+finess:740017025	domicile	Azae Annemasse	Camaju	19 R Pasteur	74100	Annemasse	46.19314	6.23701	09 81 33 26 00		52322338600047
+finess:740017082	handicap_adultes	ESAT Messidor Haute-Savoie Site de Ville-la-Grand	Association Messidor	16 R du Bois de la Rose	74100	Ville la Grand	46.20585	6.27790	04 50 49 05 95		30593300400320
+finess:740017090	handicap_adultes	ESAT Messidor Haute-Savoie Site d'Ayse	Association Messidor	235 Rte des Iles	74130	Ayse	46.07802	6.42779	04 50 97 65 91		
+finess:740017140	handicap_adultes	EAM la Tournelle + Dispositif Mobile pour Handicap Psychique	Association Espoir Haute Savoie		74930	Pers Jussy	46.10963	6.26443			
+finess:740017231	hopital	Hdj Cdrps des Glieres	Epsm 74	219 Rte des Bois des Fornets	74800	La Roche sur Foron	46.06072	6.32227	04 50 03 73 28		26740016600398
+finess:740017249	hopital	Usmp Cagt Maison d'Arret Bonneville	Epsm 74	171 Av Mozart	74130	Bonneville	46.08059	6.40164	04 50 97 29 03		26740016600273
+finess:740017322	hopital	Psychiatrie de Liaison CH Alpes Leman	Epsm 74	558 Rte de Findrol	74130	Contamine sur Arve	46.14718	6.32005	04 50 82 22 97		26740016600331
+finess:740017330	hopital	Pedopsychiatrie de Liaison CH Alpes Leman	Epsm 74	558 Rte de Findrol	74130	Contamine sur Arve	46.14718	6.32005	04 50 82 22 97		26740016600232
+finess:740017363	hopital	Hospitalisation Complete Psy Chablais	Epsm 74	45 Che des Harpes	74200	Thonon les Bains	46.35837	6.48238	04 50 83 24 30		26740016600521
+finess:740017371	hopital	Hdj Thonon-les-Bains	Epsm 74	45 Che des Harpes	74200	Thonon les Bains	46.35837	6.48238	04 50 83 24 30		26740016600539
+finess:740017389	hopital	Psychiatrie de Liaison Hdl	Epsm 74	3 Av de la Dame	74200	Thonon les Bains	46.36071	6.47804	04 50 83 24 40		26740016600604
+finess:740017397	hopital	Pedopsychiatrie de Liaison Hdl	Epsm 74	3 Av de la Dame	74200	Thonon les Bains	46.36071	6.47804	04 50 83 22 00		26740016600505
+finess:740017405	hopital	Hdj Pedopsy Thonon-les-Bains - Morcy	Epsm 74	17 Che de Morcy	74200	Thonon les Bains	46.36105	6.46151	04 50 70 32 64		26740016600455
+finess:740017413	hopital	Hdj Pedopsy Thonon-les-Bains - Bleu Soleil	Epsm 74	R de la Lumiere du Lac	74200	Thonon les Bains	46.36895	6.46692	04 50 83 22 82		26740016600547
+finess:740017421	hopital	Empp du Chablais	Epsm 74	19 Av Senevulaz	74200	Thonon les Bains	46.35911	6.47536	09 61 40 26 34		26740016600463
+finess:740017496	protection	MECS de Chatillon	Fondation Alia	980 Rte de Taninges	74300	Chatillon sur Cluses	46.09365	6.59171	04 50 54 37 87		77567239700129
+finess:740017512	residence	Residence Autonomie le Vallon des Vouas	Association Odelia	67 All du Vallon	74200	Lyaud	46.34045	6.52202	04 50 72 41 37		48393544100079
+finess:740017553	protection	Reliances Trajets	Sauvegarde de l'Enfance Adolescence	5 R des Arts	74200	Thonon les Bains	46.37111	6.47987	04 50 81 86 95		
+finess:740017561	protection	Reliances Agir - Placement	Sauvegarde de l'Enfance Adolescence	5 R des Arts	74200	Thonon les Bains	46.37111	6.47987	04 50 81 86 95		
+finess:740017579	protection	Reliances Reso - Placement	Sauvegarde de l'Enfance Adolescence	4 Bd Georges Andrier	74200	Thonon les Bains	46.37096	6.48224	04 50 81 74 65		77565337100184
+finess:740017611	protection	Championnet - Ajj Tremplin	Association Championnet	10 Lot le Chesnay	74160	St Julien en Genevois	46.13446	6.08126	04 26 78 68 37		77569336900123
+finess:740017694	handicap_adultes	Satthav Nous Aussi Vetraz	Association Nous Aussi	43 Rte de Collonges	74100	Vetraz Monthoux	46.17762	6.24864	04 50 37 32 28		
+finess:740017843	protection	Maison Saint Benoît - Aja St Julien	Fondation Apprentis d'Auteuil	1 R du Leman	74160	St Julien en Genevois	46.14484	6.08659	04 50 38 00 40		
+finess:740017900	protection	L'Escale 74	Assoc. du Centre Saint-Exupery	111 Imp des Artisans	74460	Marnaz	46.06990	6.52781	06 11 68 28 60		77564667200110
+finess:740017942	handicap_adultes	EAM Psychique	Association Espoir Haute Savoie		74930	Pers Jussy	46.10963	6.26443			
+finess:740018080	protection	Maison Saint Benoît - Ajj Bonneville	Fondation Apprentis d'Auteuil	160 R des Bois des Tours	74130	Bonneville	46.07977	6.41245			77568879901241
+finess:740018114	hopital	Hdj Adolescents Etap'Adoc	Epsm 74	22 R du Bois de la Rose	74100	Ville la Grand	46.20552	6.27830			26740016600638
+finess:740018171	protection	Service Tiers Digne de Confiance	Association Retis	15 R Vallon	74200	Thonon les Bains	46.37176	6.47788	04 50 81 57 05		50356018700034
+finess:740018189	protection	Accueil de Jour Multifamilial	Association Retis	15 R Vallon	74200	Thonon les Bains	46.37176	6.47788	04 50 81 57 05		50356018700034
+finess:740018304	domicile	O2 Bonneville	O2 Bonneville	74 Pl de l'Hotel de Ville	74130	Bonneville	46.07788	6.40818	04 50 07 17 85		83326075500016
+finess:740018395	domicile	Ovelia les Terrasses du Saleve	Ovelia 74	265 R du Dr Goy	74930	Reignier Esery	46.13545	6.27255	04 28 38 21 21		81476263900031
+finess:740018411	residence	Residence Autonomie les Amarenthes	Association de Gestion les Amarenthes	20 Imp des Amarenthes	74800	Amancy	46.07525	6.32721			88023788800016
+finess:740018429	domicile	SAD Residence Services Domitys l'Horologia Cluses	SARL Domitys Sud-Est	4 Av Charles Poncet	74300	Cluses	46.06292	6.58017	04 85 99 01 00		53770502200334
+finess:740018486	hopital	Antenne Mda Chablais	Epsm 74	15 R Forchart	74200	Thonon les Bains	46.37330	6.47771	04 50 95 09 51		26740016600661
+finess:740018551	domicile	Chablais Home Service	SAD O2 Thonon	64 Av Charles de Gaulle	74200	Thonon les Bains	46.36534	6.46662	02 43 72 02 02		82170971400033
+finess:740018577	domicile	Eliken Services	Eliken Services	3 Av Pasteur	74100	Annemasse	46.19364	6.23539	04 58 02 01 95		84827581400020
+finess:740018601	domicile	Viva Services Thonon	Chablais Leman Services	2 Av de la Gare	74200	Thonon les Bains	46.36998	6.48127	04 58 10 19 94		89898978500016
+finess:740018627	domicile	Generation Services - Junior Senior	Generation Services	4 R Francois Morel	74200	Thonon les Bains	46.36916	6.47794	09 83 41 89 43		78917539500019
+finess:740018668	domicile	SAS Tb	SAS Tb	2 R de l'Artisanat	74140	Douvaine	46.29945	6.30931	09 87 38 28 85		88246060300013
+finess:740018809	domicile	Saa Amelis Domicile Services Gaillard	SAS Amelis Domicile Services	119bis Rue de Geneve	74240	Gaillard	46.19154	6.21175	04 58 02 03 89		48120950000901
+finess:740018858	domicile	SAD Residence Services les Jardins d'Arcadie Annemasse	SAS les Jardins d Arcadie Exploitation	8 R Fernand David	74100	Annemasse	46.19241	6.23418	08 00 00 59 30		42813070200676
+finess:740018932	domicile	ADMR Val d'Abondance	Federation ADMR de Haute-Savoie	Chef Lieu	74360	Abondance	46.28081	6.72033			35246615500038
+finess:740018981	domicile	ADMR la Vallee Verte	Federation ADMR de Haute-Savoie	131 R de la Valle Verte	74420	Boege	46.20792	6.40355			35246628800029
+finess:740019054	domicile	ADMR Collonges sous Saleve	Federation ADMR de Haute-Savoie	Rte de Bossey	74160	Collonges sous Saleve	46.14326	6.14768			35246703900033
+finess:740019062	domicile	ADMR Cruseilles	Federation ADMR de Haute-Savoie	16 Av des Ebeaux	74350	Cruseilles	46.03294	6.10647			35246632000038
+finess:740019104	domicile	ADMR Rive Est du Leman	Federation ADMR de Haute-Savoie	Pl de la Mairie	74500	Lugrin	46.40259	6.66619			35246790600017
+finess:740019112	domicile	ADMR les Voirons	Federation ADMR de Haute-Savoie	65 R de la Chappelle	74140	St Cergues	46.23437	6.32147			35246650200031
+finess:740019120	domicile	ADMR Marignier	Federation ADMR de Haute-Savoie	286 Av de la Plaine	74970	Marignier	46.08886	6.49697			35246653600039
+finess:740019153	domicile	ADMR Vallee d'Aulps	Federation ADMR de Haute-Savoie	58 Imp Alexis Leaud	74110	Morzine	46.17919	6.70888			35246670000031
+finess:740019179	domicile	ADMR les Moulins	Federation ADMR de Haute-Savoie	3 R du Cret Baron	74200	Allinges	46.33811	6.46284			35330218500049
+finess:740019187	domicile	ADMR les Soldanelles	Federation ADMR de Haute-Savoie	1120 All de la Rive	74500	Publier	46.39499	6.54149			42146836400037
+finess:740019195	domicile	ADMR les Tourelles	Federation ADMR de Haute-Savoie	147 R Grande Rue	74930	Reignier Esery	46.13737	6.27029			35246687400026
+finess:740019203	domicile	ADMR Pays Rochois	Federation ADMR de Haute-Savoie	169 Av Charles de Gaulle	74800	La Roche sur Foron	46.06837	6.31089			35246640300032
+finess:740019237	domicile	ADMR Samoens	Federation ADMR de Haute-Savoie	35 Pl des Dents Blanches	74340	Samoens	46.08348	6.72806			35246709600025
+finess:740019245	domicile	ADMR Scionzier	Federation ADMR de Haute-Savoie	2 Pl du Foron	74950	Scionzier	46.05662	6.54996			33880995700024
+finess:740019260	domicile	ADMR Marcelly	Federation ADMR de Haute-Savoie	4 Av de la Gliere	74440	Taninges	46.10701	6.59035			35246729400026
+finess:740019286	domicile	ADMR Vallee du Brevon	Federation ADMR de Haute-Savoie	44 All de la Fruitiere	74470	Vailly	46.30170	6.53681			35246749200026
+finess:740019302	domicile	ADMR Pays de Gavot	Federation ADMR de Haute-Savoie	17 Pl du Village	74500	Larringes	46.36933	6.57305			41270740800024
+finess:740019310	domicile	ADMR Viry Vuache	Federation ADMR de Haute-Savoie	1 R Francois Buloz	74580	Viry	46.11547	6.03756			35246759100058
+finess:740019328	domicile	ADMR le Mole	Federation ADMR de Haute-Savoie	45 Pl Germain Sommeiller	74490	St Jeoire en Faucigny	46.13916	6.45859			35246693200030
+finess:740019344	domicile	Cap Vie Annemasse	Groupe Capvie	16 R du Clos Fleury	74100	Annemasse	46.19243	6.23238			53523329000092
+finess:740019377	domicile	Effik'Ass Thonon-les-Bains	Effik'Ass	3 Pl de l'Hotel de Ville	74200	Thonon les Bains	46.37306	6.47758			41000577100077
+finess:740019385	domicile	Effik'Ass Bonneville	Effik'Ass	50 Pl de l'Hotel de Ville	74130	Bonneville	46.07785	6.40833			41000577100093
+finess:740019872	domicile	Aide a Dom 74 Thonon	Aide a Dom 74	26 Av des Vallees	74200	Thonon les Bains	46.37060	6.48813	04 50 71 34 82		81508796000051
+finess:740019880	domicile	Aide a Dom 74 Annemasse	Aide a Dom 74	21 Av Jules Ferry	74100	Annemasse	46.19464	6.23826			81508796000069
+finess:740019898	domicile	Aide a Dom 74 Bonneville	Aide a Dom 74	25 Pl Emile Favre	74130	Bonneville	46.07800	6.40907			81508796000044
+finess:740019989	handicap_adultes	Foyer d'Hebergement Louis Rouge	Aller Plus Haut	7 Av de Chatillon	74300	Cluses	46.06796	6.58102			
+finess:740019997	handicap_adultes	EANM Louis Rouge (Foyer de Vie)	Aller Plus Haut	7 Av de Chatillon	74300	Cluses	46.06796	6.58102			
+finess:740020003	handicap_adultes	Appartements de Soutien les Centaures	Aller Plus Haut	370 R des Centaures	74800	La Roche sur Foron	46.07236	6.30867			
+finess:740020011	handicap_adultes	Appartements de Soutien les Marmottes	Aller Plus Haut	370 R des Centaures	74800	La Roche sur Foron	46.07236	6.30867			
+finess:740020029	handicap_adultes	Appartements de Soutien les Hauts de Chosal	Aapei Epanou	75 Che des Fourches	74350	Cruseilles	46.02565	6.10970			
+finess:740020037	handicap_adultes	EANM Villa Arpin (Foyer de Vie)	APEI de Thonon et du Chablais	5 Che de Senevullaz	74200	Thonon les Bains	46.35980	6.47528			
+finess:740020078	handicap_adultes	Appartements de Soutien Nous Aussi	Association Nous Aussi	43 Rte de Collonges	74100	Vetraz Monthoux	46.17762	6.24864			
+finess:740020086	handicap_adultes	Appartements de Soutien pour Phv Nous Aussi	Association Nous Aussi	43 Rte de Collonges	74100	Vetraz Monthoux	46.17762	6.24864			
+finess:740020102	protection	Maison d'Enfants Deat 74	Fondation Ove	320 Av des Voirons	74800	La Roche sur Foron	46.07340	6.29888			80125271900597
+finess:740020284	hopital	Antenne Equipe Mobile d’Accompag. a la Sortie du Chablais	Epsm 74	3 Av de la Dame	74200	Thonon les Bains	46.36071	6.47804			26740016600679
+finess:740020433	handicap_adultes	EANM Pers Jussy (Foyer de Vie)	Alpysia	17 Imp des Contamines	74930	Pers Jussy	46.12178	6.26798			
+finess:740020466	handicap_adultes	Appartements de Soutien	APEI de Thonon et du Chablais	Rte du Ranch	74200	Thonon les Bains	46.38170	6.50562			
+finess:740020474	handicap_adultes	Saj Itinerant Apffh Haute-Savoie	APF France Handicap	6 R Leon Bourgeois	74100	Ville la Grand	46.20240	6.25093			
+finess:740020557	handicap_enfants	Delta 74	Fondation Ove	195 Av des Jourdies	74800	St Pierre en Faucigny	46.07390	6.37740			
+finess:740020771	protection	Mdef-Accueil de Jour Vallee de l'Arve	Maison Depart. Enfance & Famille	100 All des Chenes	74300	Thyez	46.07942	6.51914	04 50 89 30 83		
+finess:740020789	protection	Mdef-Accueil de Jour Thonon les Bains	Maison Depart. Enfance & Famille	28 Av d'Evian	74200	Thonon les Bains	46.37705	6.48743	04 50 92 23 21		26740023200034
+finess:740020797	protection	Mdef - Accueil Urgence Thonon	Maison Depart. Enfance & Famille	28 Av des Chenes	74200	Thonon les Bains	46.36132	6.48931	04 50 92 23 21		26740023200034
+finess:740020862	handicap_enfants	CAMSP 74 la Roche sur Foron	Federation des APAJH	20 R de l'Egalite	74800	La Roche sur Foron	46.06780	6.31361			
+finess:740020896	handicap_adultes	ESAT Champ Dunand	APEI de Thonon et du Chablais	3 R du Champ Dunand	74200	Thonon les Bains	46.38728	6.50330			
+finess:740020953	domicile	SAAD Vitalliance Thonon-les-Bains	SAS Vitalliance	10 R de l'Europe	74200	Thonon les Bains	46.34985	6.44440			45105338303120
+finess:740020961	domicile	SAAD Vitalliance Cluses	SAS Vitalliance	10 R du Pre Benevix	74300	Cluses	46.05823	6.58159			45105338303179
+finess:740020979	domicile	Leman Care Services	SAD O2 Thonon	16 Rte des Esserts	74140	Douvaine	46.29852	6.30870			82170971400058
+finess:740780135	hopital	Clinique Medicale et de Readaptation du Noiret-Sancellemoz	SA Sancellemoz	703 R de la Tete du Colonney	74300	Cluses	46.07085	6.58017	04 50 78 72 00		60572093700057
+finess:740780143	hopital	Etab. de Soins Medicaux et de Readaptation d'Evian	Vyv3 Auvergne-Rhone-Alpes	59 Bd Jean Jaures	74500	Evian les Bains	46.39937	6.59619	04 57 26 36 00		
+finess:740780176	hopital	Clinique les Deux Lys	Centre Medical le Mont Blanc	R des Champs de Gond	74300	Thyez	46.07721	6.55269	04 50 91 01 23		35054743600054
+finess:740781026	hopital	Clinique des Vallees	Clinique Nouvelle des Vallees	2 R Claude Debussy	74100	Ville la Grand	46.20275	6.25948	04 50 95 48 48		80857528600014
+finess:740781042	handicap_enfants	Dime les Cygnes	Fondation Ove	45 Av Fontaine Couverte	74200	Thonon les Bains	46.36585	6.50375	04 50 83 09 00		80125271900530
+finess:740781083	handicap_enfants	Institut Medico Educatif l'Espoir	Aller Plus Haut	82 R des Pecheurs	74130	Bonneville	46.07688	6.39987	04 50 03 26 58		39458224100185
+finess:740781141	hopital	Centre Hospitalier Alpes Leman	CH Alpes Leman	558 Rte de Findrol	74130	Contamine sur Arve	46.14718	6.32005	04 50 82 20 00		26740084400085
+finess:740781307	handicap_enfants	Institut Medico Educatif Nous Aussi Vetraz	Association Nous Aussi	43 Rte de Collonges	74106	Annemasse Cedex	46.17912	6.24128	04 50 37 32 28		77565574900015
+finess:740781349	handicap_enfants	Dime de Tully	APEI de Thonon et du Chablais	Che du Clos Brule	74200	Thonon les Bains	46.37333	6.49357	04 50 26 27 12		77565569900038
+finess:740781364	handicap_enfants	Ditep le Home Fleuri	Association Championnet	115 Rte du Quart Dernier	74130	Mont Saxonnex	46.05035	6.47357	04 50 96 90 55		77569336900107
+finess:740781513	ehpad	EHPAD Grange	Maison de Retraite Taninges	2173 Rte de Samoens	74440	Taninges	46.10602	6.62106	04 50 34 20 29		26740012500014
+finess:740784376	handicap_enfants	Service d'Education Speciale et de Soins a Domicile l'Espoir	Aller Plus Haut	82 R des Pecheurs	74133	Bonneville Cedex	46.07688	6.39987	04 50 03 26 58		
+finess:740784384	residence	Residence Autonomie les Rocailles du Verger	CCAS la Roche sur Foron	44 R Soeur Jeanne Antide Thouret	74800	La Roche sur Foron	46.06670	6.30694	04 50 03 24 87		26741011600037
+finess:740784400	residence	Residence Autonomie Clair Horizon	CCAS d'Evian les Bains	30 Bd Jean Jaures	74500	Evian les Bains	46.39921	6.58948	04 50 75 00 71		26741008200023
+finess:740784426	residence	Residence Autonomie Sans Souci	Fondation Alia	2 R Edouard Herriot	74300	Cluses	46.06891	6.57094	04 50 98 16 81		
+finess:740784459	residence	Residence Autonomie les Ursules	CCAS Thonon les Bains	3 R des Potiers	74200	Thonon les Bains	46.37383	6.48269	04 50 71 51 42		26741020700034
+finess:740784475	residence	Residence Autonomie l'Eau Vive	CCAS Annemasse	2 Pl du Jumelage	74100	Annemasse	46.18495	6.24398	04 50 37 16 73		26741003300034
+finess:740784822	protection	Maison Departementale de l'Enfance et de la Famille	Maison Depart. Enfance & Famille	1 Chartreuse de Melan	74440	Taninges	46.10235	6.59630	04 50 98 84 00		26740023200018
+finess:740784863	handicap_adultes	ESAT le Monthoux	Association Nous Aussi	Che de Loex	74106	Annemasse Cedex	46.17885	6.24730	04 50 95 20 80		77565574900031
+finess:740784871	handicap_adultes	ESAT les Hermones Thonon les Bains	APEI de Thonon et du Chablais	Rte du Ranch	74200	Thonon les Bains	46.38170	6.50562	04 50 71 02 02		77565569900210
+finess:740784889	handicap_adultes	Foyer d'Hebergement Vongy	APEI de Thonon et du Chablais	Rte du Ranch	74200	Thonon les Bains	46.38170	6.50562	04 50 71 55 33		77565569900111
+finess:740784947	handicap_adultes	ESAT le Foron	Adtp	34 R du Bois de la Rose	74100	Ville la Grand	46.20745	6.28104	04 50 95 91 60		77565451000178
+finess:740784962	handicap_adultes	Etablissement d'Accueil Medicalise les Narcisses	APEI de Thonon et du Chablais	1136 Rte des Alpes du Leman	74420	Villard	46.21287	6.43469	04 50 39 10 55		77565569900152
+finess:740785118	ehpad	EHPAD Baudelaire - Change	CH Annecy Genevois	1 R Amedee Viii de Savoie	74164	St Julien en Genevois Cede	46.14587	6.08132	04 50 49 66 13		26740002600436
+finess:740785134	ehpad	EHPAD Peterschmitt	CH Alpes Leman	113 Av de Geneve	74130	Bonneville	46.07999	6.40567	04 50 07 64 93		26740084400051
+finess:740785142	handicap_adultes	ESAT de Faucigny	Aller Plus Haut	255 Av Roche Parnale	74130	Bonneville	46.06780	6.41577	04 50 25 79 29		39458224100284
+finess:740785225	ehpad	EHPAD du Saleve	EHPAD Saleve - Glieres	62 R des Freres	74350	Cruseilles	46.03398	6.10581	04 50 44 12 80		26740030700018
+finess:740785274	handicap_enfants	Dime Crf 74	Croix Rouge Francaise	129 R de la Charriere	74140	St Cergues	46.22825	6.31858	04 50 43 50 08		77567227202229
+finess:740785316	protection	Le Clair Logis	Maison Depart. Enfance & Famille	32 Av d'Evian	74200	Thonon les Bains	46.37736	6.48758	04 50 92 23 21		26740023200034
+finess:740785399	domicile	SSIAD Asdaa Ambilly - Saas Parcours S et Assad	Groupement Parcourss	35 R Jean Jaures	74100	Ambilly	46.19617	6.22389	04 50 84 36 36		40532074800024
+finess:740785415	ehpad	EHPAD Residence du Leman	Omeris Reseau France	5 R des Musiciens	74200	Thonon les Bains	46.36411	6.46055	04 50 71 03 93		
+finess:740785449	handicap_adultes	ESAT de l'Arve	Adtp	87 Av Louis Armand	74300	Cluses	46.07681	6.56497	04 50 98 77 64		77565451000152
+finess:740785928	domicile	SSIAD Andrevetan - Saas du Foron	CH Andrevetan	459 R de la Patience	74805	La Roche sur Foron Cedex	46.06315	6.32212	04 50 87 40 68		26740008300080
+finess:740785936	domicile	SSIAD du Faucigny - Saas de la Vallee de l'Arve	Spad	2 Pl du Foron	74950	Scionzier	46.05662	6.54996	04 50 98 94 11		44258896800028
+finess:740785944	handicap_adultes	Appartements de Soutien Louis Rouge	Aller Plus Haut	7 Av de Chatillon	74300	Cluses	46.06796	6.58102	04 50 96 08 13		
+finess:740785969	handicap_adultes	Foyer d'Herbergement Nous Aussi	Association Nous Aussi	43 Rte de Collonges	74100	Vetraz Monthoux	46.17762	6.24864	04 50 37 32 28		
+finess:740786371	protection	Maison d'Enfants Cognacq-Jay	Fondation Cognacq-Jay	75 Imp du Pas de l'Echelle	74560	Monnetier Mornex	46.16125	6.20544	04 50 39 66 01		77565761200104
+finess:740786496	residence	Residence Autonomie le Foyer du Leman	Auralys	5 Che des Afforets	74140	Douvaine	46.30090	6.28689	04 50 94 22 41		
+finess:740787056	domicile	Saas Asd de Thonon-les-Bains	Assoc.de Soins a Domicile de Thonon	26 R du Commerce	74200	Thonon les Bains	46.37120	6.48837	04 50 71 41 43		33493511100024
+finess:740787536	ehpad	EHPAD Hopital Andrevetan	CH Andrevetan	459 R de la Patience	74805	La Roche sur Foron Cedex	46.06315	6.32212	04 50 87 40 70		26740008300072
+finess:740788039	ehpad	EHPAD les Edelweiss	CH Alpes Leman	8 R Ravier	74100	Ambilly	46.19954	6.22715	04 50 84 52 30		26740084400036
+finess:740788070	hopital	USLD la Lumiere du Lac Thonon	Chi les Hopitaux du Leman	18 Bd du Bel Air	74200	Thonon les Bains	46.36865	6.46757	04 50 83 22 30		26741103100227
+finess:740788088	hopital	USLD Baudelaire - Change	CH Annecy Genevois	R Amedee Viii de Savoie	74160	St Julien en Genevois	46.14587	6.08132	04 50 49 66 10		26740002600444
+finess:740788104	ehpad	EHPAD CH Dufresne Sommeiller la Tour	CH Dufresne Sommeiller	498 Rte Dufresne Sommeiller	74250	La Tour	46.13274	6.41030	04 50 35 30 30		26740017400038
+finess:740788732	hopital	USLD CH Dufresne Sommeiller la Tour	CH Dufresne Sommeiller	498 Rte Dufresne Sommeiller	74250	La Tour	46.13274	6.41030	04 50 35 30 30		26740017400046
+finess:740788757	ehpad	EHPAD Residence la Rose des Vents	CH Alpes Leman	104 R Simone Veil	74460	Marnaz	46.06378	6.52363	04 50 96 10 22		26740084400127
+finess:740789045	handicap_adultes	Foyer de Vie des Grands Champs	APEI de Thonon et du Chablais	Che de Leyriat	74200	Allinges	46.33727	6.48312	04 50 71 55 33		77565569900160
+finess:740789060	ehpad	EHPAD Balcons du Lac	Association Habitat et Humanisme Soin	2 Che de la Flechere	74200	Thonon les Bains	46.37997	6.48408	04 50 71 01 95		
+finess:740789128	domicile	Federation Departementale des Associations d'Aide a Domicile	Federation ADMR de Haute-Savoie	8 Rte de l'Eglise	74500	Bernex	46.36053	6.67484	04 50 73 11 79		43512055500048
+finess:740789193	hopital	Centre de Planification	Chi les Hopitaux du Leman	3 Av de la Dame	74200	Thonon les Bains	46.36071	6.47804	04 50 83 20 00		26741103100128
+finess:740789201	hopital	Centre de Planification	CH Alpes Leman	558 Rte de Findrol	74130	Contamine sur Arve	46.14718	6.32005	04 50 87 40 25		26740084400101
+finess:740789375	ehpad	EHPAD Reignier	CH de Reignier	61 R des Vents Blancs	74930	Reignier Esery	46.12999	6.27036	04 50 43 80 00		26740018200056
+finess:740789409	ehpad	EHPAD la Roseliere	Et. Public Intercommunal Bas Chablais	50 R de l'Avenir	74890	Bons en Chablais	46.26706	6.36668	04 50 39 43 72		20000723500035
+finess:740789417	ehpad	EHPAD Vivre Ensemble	Epa Vivre Ensemble	100 R de l'Esperance	74800	St Pierre en Faucigny	46.06125	6.36654	04 50 25 34 00		26741112200018
+finess:740789433	handicap_adultes	ESAT la Ferme de Chosal	Aapei Epanou	Ld Ferme de Chosal	74350	Copponex	46.03168	6.07058	04 50 44 12 82		77565453600140
+finess:740789656	ehpad	EHPAD la Prairie Thonon	Chi les Hopitaux du Leman	3 Av de la Dame	74200	Thonon les Bains	46.36071	6.47804	04 50 83 24 00		26741103100060
+finess:740789672	handicap_enfants	Institut Medico Educatif Nous Aussi Cluses	Aller Plus Haut	264 R de la Boquette	74301	Cluses Cedex	46.06220	6.58654	04 50 98 77 29		
+finess:740789698	domicile	Ssadpa le Giffre - Saas Parcours S et Assad	Groupement Parcourss	805 R de l'Industrie	74250	Viuz en Sallaz	46.13998	6.39067	04 50 84 36 36		38172393100022
+finess:740789789	ehpad	EHPAD l'Ermitage	Association des Foyers de Province	26 Che de la Ratte	74200	Thonon les Bains	46.36886	6.48437	04 50 70 25 25		77555968500661
+finess:740789888	handicap_adultes	Foyer de Vie les Oliviers	Association Nous Aussi	43 Rte de Collonges	74100	Vetraz Monthoux	46.17762	6.24864	04 50 37 00 20		
+finess:740790092	ehpad	EHPAD les Gentianes	CIAS Annemasse Agglo	30 Che de la Servette	74100	Vetraz Monthoux	46.18287	6.25056	04 50 95 22 00		26740078600021
+finess:740790118	ehpad	EHPAD Cyclamens	Fondation Alia	7 Imp des Houches	74300	Magland	46.02215	6.61911	04 50 89 01 10		77567239700137
+finess:740790191	ehpad	EHPAD des Glieres	EHPAD Saleve - Glieres	200 Rte du Chateau	74570	Groisy	46.00766	6.17130	04 50 77 34 00		26740030700026
+finess:740790209	handicap_adultes	Foyer de Vie Magland	Aller Plus Haut	241 Rte Nationale de Bellegarde	74300	Magland	46.00972	6.62837	04 27 86 59 80		39458224100144
+finess:740790225	ehpad	EHPAD les Ombelles	CCAS Viry	125 R des Pres Bois	74580	Viry	46.11487	6.03926	04 50 04 79 04		26741029800025
+mairie:008da96e-908b-403f-8450-dfad31cb2f3c	mairie	Mairie de Vougy		1 route de Genève	74130	Vougy	46.06706	6.49127	04 50 34 59 56	accueil@mairie-vougy.fr	21740312000017
+mairie:02f38f75-af30-4532-a575-13f705036558	mairie	Mairie de Samoëns		33 place des Dents-Blanches	74340	Samoëns	46.08400	6.72884	04 50 34 42 38	contact@mairiedesamoens.fr	21740258500012
+mairie:05377fed-8521-412d-a3c6-0d99a92f9141	mairie	Mairie des Gets		61 route du Front-de-Neige	74260	Les Gets	46.15880	6.66967	04 50 74 74 65	mairie@lesgets-mairie.fr	21740134800016
+mairie:0675bc50-a071-475b-a86b-ffee00e103a1	mairie	Mairie de La Baume		41 place du Village	74430	La Baume	46.28270	6.61400	04 50 72 10 06	mairie@la-baume.fr	21740030800011
+mairie:0717ea9e-8d0b-42a5-8573-de4e9b64c813	mairie	Mairie de Bois-d'Amont		90 rue de Nostang	39220	Bois-d'Amont	46.53536	6.13954	03 84 60 90 18	contact@boisdamont.fr	21390059000018
+mairie:07517137-a087-4bbe-970c-3199296eb23c	mairie	Mairie de Neuvecelle		42 avenue de Verlagny	74500	Neuvecelle	46.39260	6.61297	04 50 75 03 45	mairie-neuvecelle@wanadoo.fr	21740200700017
+mairie:0811f4de-357f-4c5a-a703-4e6bdcce8989	mairie	Mairie de Plénisette		9 rue de la Mairie	39250	Plénisette	46.79969	6.02110	03 84 51 15 88	mairie@plenisette.fr	21390428700017
+mairie:088bb025-0dc7-4de3-86d8-ae5c9b62f7f0	mairie	Mairie de Mignovillard		4 rue de Champagnole	39250	Mignovillard	46.79157	6.12650	03 84 51 31 02	mairie@mignovillard.fr	20005711500012
+mairie:08bfcd94-44b0-4573-8fc4-12333ee9fef0	mairie	Mairie de Nozeroy		3 place de la Mairie	39250	Nozeroy	46.77491	6.03822	03 84 51 10 54	mairie.nozeroy@wanadoo.fr	21390391700077
+mairie:0c182bb2-2899-4643-8043-f2737832f14d	mairie	Mairie de La Chapelle-Rambaud		177 route du Chef-lieu	74800	La Chapelle-Rambaud	46.07093	6.23922	04 50 94 57 28	mairie@la-chapelle-rambaud.fr	21740059700019
+mairie:0d1b6dc0-2d23-4ca1-a236-e2547a97a5ad	mairie	Mairie de Saint-Jean-de-Tholome		22 impasse de l'Alpestre	74250	Saint-Jean-de-Tholome	46.11118	6.39836	04 50 95 10 38	mairie@tholome.fr	21740240300018
+mairie:0e4d8c0b-e200-46b1-8cf9-9237b5212193	mairie	Mairie de Gillois		3 rue des Écoles	39250	Gillois	46.73427	6.01895	03 84 51 83 12	mairie@gillois.fr	21390254700016
+mairie:1244ce4c-df8c-45ad-a646-7d6b60f2a789	mairie	Mairie de Allinges		53 rue du Crêt-Baron	74200	Allinges	46.33590	6.46420	04 50 71 21 18	accueil@allinges.fr	21740005000019
+mairie:16d3b80d-b29e-4203-97ec-d03b5c2b9e9c	mairie	Mairie de Copponex		70 place de l'Église	74350	Copponex	46.05060	6.07474	04 50 44 22 82		21740088600016
+mairie:182cdd44-abaa-4f97-b3ef-61b9706c3b0e	mairie	Mairie de Cluses		1 place Charles-de-Gaulle	74300	Cluses	46.06010	6.58032	04 50 96 69 00	mairie@cluses.fr	21740081100014
+mairie:18f312e7-138a-4c49-bbdc-658839ab17f9	mairie	Mairie de Villard		1420 route des Alpes-du-Léman	74420	Villard	46.21559	6.43772	04 50 39 12 40	mairie@villard74.fr	21740301300014
+mairie:191e1af0-f2ac-4203-8743-e86833554c96	mairie	Mairie de Faucigny		44 place du Village	74130	Faucigny	46.11845	6.35855	04 50 03 61 93	accueil@faucigny.fr	21740122300011
+mairie:19b4faa5-c9de-4665-ba22-f36700d06397	mairie	Mairie de Larceveau-Arros-Cibits		325 route du Col-d'Osquich	64120	Larceveau-Arros-Cibits	46.79969	6.02110	05 59 37 81 92	mairie@larceveau.fr	21640314700012
+mairie:1a1e462e-3b62-4260-a89a-95ab321c828d	mairie	Mairie de Vacheresse		1071 route du Chef-lieu	74360	Vacheresse	46.32403	6.67363	04 50 73 10 18	mairie@vacheresse.fr	21740286600016
+mairie:1ab7dec9-f05f-453f-9e92-e6228da705ef	mairie	Mairie de Maisons-du-Bois-Lièvremont		10 Grande rue	25650	Maisons-du-Bois-Lièvremont	46.96651	6.42033	03 81 38 14 43	mairie@mdbl.fr	21250357700018
+mairie:1be4a081-aa21-471a-a45e-7bc7e96e243f	mairie	Mairie de Esserval-Tartre		13 Grande-Rue	39250	Esserval-Tartre	46.80890	6.04496	03 84 51 32 62	mairie.esservaltartre@wanadoo.fr	21390214100018
+mairie:1c731b6b-8f0a-4be7-a6df-7e6335cddfc1	mairie	Mairie de Touillon-et-Loutelet		1 rue Sous-les-Clos	25370	Touillon-et-Loutelet	46.79118	6.35098	03 81 49 11 33	commune-touillon-loutel@orange.fr	21250565500069
+mairie:1c8b03e2-7c45-477b-9703-778e167011d0	mairie	Mairie de Taninges		75 avenue des Thézières	74440	Taninges	46.10680	6.59113	04 50 34 20 22	accueil@taninges.fr	21740276700016
+mairie:1e5567d9-3273-4762-9637-a258c56cc33e	mairie	Mairie des Hôpitaux-Neufs		1 place de la Mairie	25370	Les Hôpitaux-Neufs	46.77724	6.37338	03 81 49 13 34	secretariat@mairiehopitauxneufs.fr	21250307200010
+mairie:207c20a4-5300-4880-8219-5d9877fe370d	mairie	Mairie des Granges-Narboz		14 rue de l'École	25300	Granges-Narboz	46.87889	6.31027	03 81 39 04 99	mairie@granges-narboz.fr	21250293400012
+mairie:210f76de-9d77-4550-949f-8ec6c8af8137	mairie	Mairie de Montperreux		1 rue du Comice	25160	Montperreux	46.82527	6.34145	03 81 89 40 04	secretariat.mairie@mairie-montperreux.com	21250405400017
+mairie:2139a93f-1b93-46c6-a594-8dc1917eb052	mairie	Mairie du Biot		18 route de l'Église	74430	Le Biot	46.26329	6.63139	04 50 72 12 06	mairie.lebiot@wanadoo.fr	21740034000014
+mairie:22387db0-1b98-43a6-954e-a5cbf65382da	mairie	Mairie de Vovray-en-Bornes		330 route du Chef-Lieu	74350	Vovray-en-Bornes	46.06385	6.14265	04 50 44 24 88	mairie@vovray-en-bornes.fr	21740313800019
+mairie:22857701-2feb-4cca-a97a-57895b985fbb	mairie	Mairie de Fraroz		6 rue de l'Église	39250	Fraroz	46.73513	6.08913	03 84 51 15 36	mairie.fraroz@wanadoo.fr	21390237200019
+mairie:22f3643d-8a50-4bf4-9d3b-c65ab33442c3	mairie	Mairie des Planches-en-Montagne		17 Grande rue	39150	Les Planches-en-Montagne	46.65433	6.00890	03 84 51 50 38	mairie@lesplanchesenmontagne.fr	21390424600054
+mairie:2332b024-e670-43f6-b090-0f75c7571974	mairie	Mairie de Rondefontaine		4 Grande-Rue	25240	Rondefontaine	46.71048	6.19241	07 49 75 36 85	mairie.rondefontaine@gmail.com	21250501000018
+mairie:2337cc16-cd22-4492-8390-82b554366b40	mairie	Mairie de Gaillard		Cours de la République	74240	Gaillard	46.18450	6.20851	04 50 39 76 30	mairie@gaillard.fr	21740133000014
+mairie:24699b3e-0db0-47aa-97fe-384c5552b2b4	mairie	Mairie de La Forclaz		115 chemin des Écoliers	74200	La Forclaz	46.32134	6.61471	04 50 71 76 44	mairielaforclaz@orange.fr	21740129800013
+mairie:24be177d-d1f3-4e61-9155-0f8c40a5c576	mairie	Mairie de Conte		13 Grande-Rue	39300	Conte	46.74861	6.00110	03 84 51 84 51	mairie@conte39.fr	21390165500018
+mairie:253cfb53-5f77-4f16-82ab-0ea1717cb335	mairie	Mairie de Jougne		1 place de la Mairie	25370	Jougne	46.76056	6.38938	03 81 49 11 75	accueil@mairiedejougne.fr	21250318900012
+mairie:27594215-83c1-43f6-a67d-74d6b62bfa71	mairie	Mairie de Saint-Julien-en-Genevois		1 place du Général-de-Gaulle	74164	Saint-Julien-en-Genevois Cedex	46.14380	6.08049	04 50 35 14 14	mairie@stju.fr	21740243700016
+mairie:2951a0ff-e443-4131-babe-e587928a4f01	mairie	Mairie de Machilly		290 route des Voirons	74140	Machilly	46.25162	6.33176	04 50 43 51 94	mairie@machilly.fr	21740158700019
+mairie:2a24f10b-bbac-4a08-b53b-c568a6b29330	mairie	Mairie du Crouzet		2 route des Champs-Cloisiers	25240	Le Crouzet	46.70396	6.13678	03 81 69 53 52	mairielecrouzet@orange.fr	21250179500018
+mairie:2b6a61c3-556d-48c6-9aac-b4de4d916884	mairie	Mairie de Neydens		60 chemin Neuf	74160	Neydens	46.11970	6.10699	04 50 35 05 50	mairie@neydens.com	21740201500010
+mairie:2c8e8db5-73d5-47e0-b5ae-da7023ecd711	mairie	Mairie de Chevenoz		60 route d'Abondance	74500	Chevenoz	46.33972	6.63863	04 50 72 20 79	mairie@chevenoz.fr	21740073800019
+mairie:2cee136d-6d18-43bc-abf0-4b0c6c841ce6	mairie	Mairie de Rochejean		18 rue Saint-Jean	25370	Rochejean	46.74570	6.29449	03 81 49 90 82	rochejean.mairie@wanadoo.fr	21250494800010
+mairie:2dbea4ee-d74a-45a4-938b-6df8011fdff6	mairie	Mairie du Sappey		2 route du Salève	74350	Le Sappey	46.09769	6.17225	04 50 44 02 31	mairie@lesappey.com	21740259300016
+mairie:2e5ac779-d2a5-446b-a505-f999b79e6c31	mairie	Mairie de Bernex		81 route de la Mairie	74500	Bernex	46.36030	6.67547	04 50 73 60 40	contact@mairie-bernex.net	21740033200011
+mairie:2eb34418-572b-4acf-9de6-e1f04502e7e3	mairie	Mairie de Chaux-Neuve		16 Grande-Rue	25240	Chaux-Neuve	46.67969	6.13285	03 81 69 23 06	mairie.chauxneuve@wanadoo.fr	21250142300017
+mairie:2f6b8141-d5a0-47ad-adbc-48b3cafae31d	mairie	Mairie de Longcochon		14 rue Sainte-Anne	39250	Longcochon	46.77562	6.06985	03 84 51 11 77	mairie.longcochon@wanadoo.fr	21390298400011
+mairie:2fcde2c6-4046-49a3-9410-e62430218247	mairie	Mairie de La Muraz		1 place de la Mairie	74560	La Muraz	46.12352	6.20544	04 50 94 51 86	secretariat@lamuraz.fr	21740193400013
+mairie:3206d5c7-6978-42eb-a6a0-1e3aada6d094	mairie	Mairie de Armoy		230 route du Bois-de-la-Cour	74200	Armoy	46.34805	6.51708	04 50 73 95 74	mairie@armoy.fr	21740020900011
+mairie:3250d07a-a503-49dd-8afd-a53e6878a491	mairie	Mairie de Marnaz		44 rue de la Mairie	74460	Marnaz	46.06025	6.52619	04 50 98 35 05	contact@marnaz.fr	21740169400013
+mairie:329c1a68-8d59-4858-9225-4b6ef891b073	mairie	Mairie de La Rivière-Drugeon		8 rue Charles-le-Téméraire	25560	La Rivière-Drugeon	46.86706	6.21520	03 81 89 70 50	mairie@la-riviere-drugeon.fr	21250493000117
+mairie:32cfa7af-0a03-4a12-b3d1-237cea6d4e8d	mairie	Mairie de Sciez		614 avenue de Sciez	74140	Sciez	46.33204	6.37445	04 50 72 60 09	contact@ville-sciez.fr	21740263500015
+mairie:33501f18-48b6-40bb-8db1-4952d23182da	mairie	Mairie de Fourcatier-et-Maison-Neuve		23 rue du Village	25370	Fourcatier-et-Maison-Neuve	46.86706	6.21520	03 81 49 94 65	mairie.fourcatiermaisonneuve@orange.fr	21250252000019
+mairie:36392e4f-42ad-477b-ba0f-e5264c90716d	mairie	Mairie de Viry		92 rue Villa-Mary	74580	Viry	46.11388	6.03718	04 50 04 70 26	mairie@viry74.fr	21740309600019
+mairie:36b1352b-d400-4dfe-9b64-ac4a985c0dca	mairie	Mairie de Margencel		4 place de la Mairie	74200	Margencel	46.33800	6.43295	04 50 70 44 52	accueil@mairie-margencel.fr	21740163700012
+mairie:3757fdfb-115f-4b5e-9dc3-ba54963c0d93	mairie	Mairie de Crozet		Place de la Mairie	01170	Crozet	46.31660	6.06981	04 50 41 02 46	accueil@crozet.fr	21010135800013
+mairie:3985c35d-8cde-4248-be6c-1c9a1a970419	mairie	Mairie de Nancy-sur-Cluses		99 rue de la Mairie	74300	Nancy-sur-Cluses	46.04316	6.57908	04 50 90 94 90	mairie.nancysurcluses@orange.fr	21740196700013
+mairie:3b66826a-ee47-4721-bc26-966b47b3d0ba	mairie	Mairie de Draillant		1305 route du Prieuré	74550	Draillant	46.30482	6.45837	04 50 72 40 91	mairie.draillant@orange.fr	21740106600014
+mairie:3b759e1a-f3a2-4de1-8e7a-ef4e2f8b4a3e	mairie	Mairie de Étrembières		59 place Marc-Lecourtier	74100	Étrembières	46.17621	6.22405	04 50 92 04 01	mairie@etrembieres.fr	21740118100011
+mairie:3c5bcdcf-f570-4fe9-ba3e-0a5533c95cba	mairie	Mairie de Saint-Laurent		1 place de la Mairie	74800	Saint-Laurent	46.04713	6.35791	04 50 03 87 67	accueil@saintlaurent74.fr	21740244500019
+mairie:3db6a515-fccb-49d2-9b70-836d1b575b88	mairie	Mairie de Cercier		Chemin des Écoliers	74350	Cercier	46.00090	6.11790	04 50 77 45 20	mairie@cercier.fr	21740051400014
+mairie:3e490216-faad-4592-8358-ab36b0840f73	mairie	Mairie de Seytroux		2 route de la Tassonnière	74430	Seytroux	46.24628	6.61019	04 50 74 80 80	mairie@seytroux.fr	21740271800019
+mairie:3f1cd008-a55e-4f4c-8469-a70cd17918d2	mairie	Mairie de Billecul		10 Grande-Rue	39250	Billecul	46.75507	6.05180	03 84 51 10 89	mairie.billecul@wanadoo.fr	21390055800015
+mairie:3f923fc1-7cfe-46b9-b9bf-7a49dc7f8a8d	mairie	Mairie de Vaux-et-Chantegrue		4 la Pyramide	25160	Vaux-et-Chantegrue	46.81252	6.24980	03 81 69 61 25	mairie@vauxchantegrue.fr	21250592900019
+mairie:4020a877-2340-4c08-9a96-0c30ab789e1c	mairie	Mairie de Sixt-Fer-à-Cheval		55 route de la Cascade-du-Rouget	74740	Sixt-Fer-à-Cheval	46.03662	6.77362	04 50 34 44 25	contact@mairie-sixtferacheval.fr	21740273400016
+mairie:40311f80-2328-4f29-b98f-d9e74344d30e	mairie	Mairie de Morez		2 place Jean-Jaurès	39400	Haut-de-Bienne	46.52090	6.02242	03 84 33 10 11	secretariat@mairie-morez.fr	20006005100014
+mairie:413aa3b7-daac-459a-bbd6-d32d3ed04d08	mairie	Mairie de Pays-de-Montbenoît		Place de l'Abbaye	25650	Pays-de-Montbenoît	46.99270	6.46194	03 81 38 12 94	secretariat@pays-Montbenoit.fr	93424323900019
+mairie:41b9277b-09da-488c-9ddd-590b81c5bf65	mairie	Mairie de Évian-les-Bains		Rue de Clermont	74500	Évian-les-Bains Cedex	46.40070	6.59106	04 50 83 10 00	courrier@ville-evian.fr	21740119900013
+mairie:42a43cb0-c9a9-490b-a653-7083c3c5f4b3	mairie	Mairie de Doubs		6 Grande-Rue	25300	Doubs	46.92747	6.34963	03 81 46 51 40	mairiedoubs@wanadoo.fr	21250204100016
+mairie:42cd83da-3e06-4a8d-8d0e-06eee278e2fe	mairie	Mairie de Lullin		15 place des Remparts	74470	Lullin	46.28375	6.52252	04 50 73 81 13	info@lullin.fr	21740155300011
+mairie:4321f430-4e05-46b3-8643-2b7f4827dd12	mairie	Mairie de Essert-Romand		65 route de Thonon	74110	Essert-Romand	46.20024	6.67198	04 50 06 30 28	essertromand@wanadoo.fr	21740114000017
+mairie:434c3c56-f5e2-4c65-bc32-95c1b51fd57c	mairie	Mairie de Bannans		19 rue Laurent-Troutet	25560	Bannans	46.88744	6.23454	03 81 49 85 81	mairie@bannans.fr	21250041700010
+mairie:4356d823-1b67-4e70-b9af-23642d179073	mairie	Mairie de Doye		275 rue Sainte-Claire	39250	Doye	46.76671	6.01613	03 84 51 16 67	mairie-doye@wanadoo.fr	21390203400015
+mairie:44b20c2d-7ed1-4e74-95ce-4cabaf917f45	mairie	Mairie de Cessy		350 rue de la Mairie	01170	Cessy	46.31660	6.06983	04 50 41 56 46	mairie-cessy@mairie-cessy.fr	21010071500015
+mairie:45cbddf9-9f50-46d7-abb7-c240e4364d93	mairie	Mairie de Scionzier		2 place du Foron	74950	Scionzier	46.05680	6.55008	04 50 98 03 53	mairie@scionzier.fr	21740264300019
+mairie:464469a2-294a-4078-9cc3-23f9704ddef1	mairie	Mairie de Nernier		14 rue de la Mairie	74140	Nernier	46.36060	6.30078	04 50 72 82 26	mairie@nernier.fr	21740199100013
+mairie:465d7ee5-e26b-4f74-9cac-e8282c1f79b2	mairie	Mairie de Larringes		1 place du Village	74500	Larringes	46.36854	6.57236	04 50 73 46 90	mairie@larringes.fr	21740146200015
+mairie:472c3cfd-8e34-40cf-ad37-1bb23e7dd31b	mairie	Mairie de Onnion		207 route de Châteaublanc	74490	Onnion	46.17138	6.47957	04 50 35 70 43	mairie@onnion.fr	21740205600014
+mairie:477d4d10-58b8-4b00-a6b9-7df936da8d14	mairie	Mairie de Dommartin		6 rue de l'École	25300	Dommartin	46.92336	6.30773	03 81 46 69 84	mairie@dommartin25.fr	21250201700016
+mairie:47e6200e-c5ae-48fb-8f8c-026e25a27bde	mairie	Mairie de Scientrier		19 rue de la Mairie	74930	Scientrier	46.11985	6.31976	04 50 25 51 11	contact@scientrier.fr	21740262700046
+mairie:487ce687-35bd-4c89-858c-c8ada7d6cb7e	mairie	Mairie de Vailly		3 route de Thonon	74470	Vailly	46.30187	6.53727	04 50 73 80 07	secretariat@vailly74.fr	21740287400010
+mairie:4a05201e-21f6-474e-99ae-6f38cf56022d	mairie	Mairie de La Cluse-et-Mijoux		15 le Frambourg	25300	La Cluse-et-Mijoux	46.87084	6.38363	03 81 69 41 12	mairie@clusemijoux.fr	21250157100013
+mairie:4a259a3b-dc20-4ccc-8c9a-088ba0adecc2	mairie	Mairie de Prévessin-Moëns		27 chemin de l'Église	01280	Prévessin-Moëns	46.25390	6.07949	04 50 40 51 09	mairie@prevessin-moens.fr	21010313100012
+mairie:4a4519ec-720f-48b1-a511-4ccd74d611b4	mairie	Mairie de La Vernaz		40 place de la Mairie	74200	La Vernaz	46.31546	6.59533	04 50 72 10 40	mairie-lavernaz@orange.fr	21740295700013
+mairie:4a6e20f7-6c7f-43f4-860c-a726f78d195b	mairie	Mairie de La Tour		66 route de la Plaine	74250	La Tour	46.13331	6.42960	04 50 35 81 05	accueil@latour74250.fr	21740284100019
+mairie:4a8b8b3d-0cb1-42b8-ac19-c151812583c3	mairie	Mairie de Lully		215 route du Petit-Lac	74890	Lully	46.28812	6.41545	04 50 36 32 49	contact@mairie-lully.fr	21740156100014
+mairie:4ae1d310-7700-49b9-8ccc-9681cb2affe9	mairie	Mairie de Lugrin		3 place de la Mairie	74500	Lugrin	46.40267	6.66558	04 50 76 00 38	accueil@mairie-lugrin.fr	21740154600015
+mairie:4bda46b9-2826-48a9-a6a7-b195d6f66e28	mairie	Mairie de Bons-en-Chablais		15 place Henri-Boucher	74890	Bons-en-Chablais	46.26526	6.37134	04 50 36 10 30	mairie@bons-en-chablais.fr	21740043100011
+mairie:4c248f8d-80ed-4eda-9106-07f7748c8874	mairie	Mairie de Feigères		152 chemin des Poses-du-Bois	74166	Feigères Cedex	46.10963	6.07732	04 50 49 24 60	mairie@feigeres74.fr	21740124900016
+mairie:4d3cfee6-9298-49fc-bcbc-07bb277b7168	mairie	Mairie de Segny		103 rue du Vieux-Bourg	01170	Segny	46.29660	6.07340	04 50 41 60 68	mairie@segny.fr	21010399000011
+mairie:4d3dd6a2-d17c-42cc-87a3-46d862ac690e	mairie	Mairie de Villers-sous-Chalamont		18 Grande-Rue	25270	Villers-sous-Chalamont	46.90376	6.04218	03 81 49 37 57	mairie@villerssouschalamont.fr	21250627300011
+mairie:4ef894d2-db95-452e-838d-0f6b68ffcb5d	mairie	Mairie de Champanges		1 place Anselme-Boujon	74500	Champanges	46.36963	6.55296	04 50 73 45 67	accueil@champanges.fr	21740057100014
+mairie:4f7c687e-a76d-44f5-9543-5ee33f5852c5	mairie	Mairie de Saxel		1360 route du Col	74420	Saxel	46.24292	6.39539	04 50 39 14 06	mairie@mairie-saxel.fr	21740261900019
+mairie:501a04aa-04b1-4bb5-8b8a-cef31c75e797	mairie	Mairie de Levier		7 bis place Bugnet	25270	Levier	46.95412	6.11686	03 81 89 53 22	secretariatmairie@levier.fr	20006840100013
+mairie:5085ef0d-24da-4abf-9bc0-358f8f8caed5	mairie	Mairie de Chapelle-des-Bois		2 route Principale	25240	Chapelle-des-Bois	46.59621	6.11053	03 81 69 27 24	mairie.chapelledesbois@wanadoo.fr	21250121700013
+mairie:5199fcf0-31a3-4362-82e5-9deaba24e62a	mairie	Mairie de Saint-Jeoire		156 rue du Faucigny	74490	Saint-Jeoire	46.17120	6.49918	04 50 35 80 05	mairie@saint-jeoire.fr	21740241100011
+mairie:52c3a40c-7464-46ca-9a27-9cb101aa0726	mairie	Mairie de Excenevex		81 rue des Écoles	74140	Excenevex	46.35260	6.35419	04 50 72 81 27	accueil@excenevex.fr	21740121500017
+mairie:52e26a7b-60cf-4df4-a900-6ba1d78f5ab4	mairie	Mairie de Ville-la-Grand		12 rue Léary	74100	Ville-la-Grand	46.20209	6.24971	04 50 84 24 24	secretariat.maire@vlg.fr	21740305400018
+mairie:54393679-d1eb-4d6f-804c-d71380627b5f	mairie	Mairie de Vinzier		1 place de la Mairie	74500	Vinzier	46.34937	6.61985	04 50 73 61 19	mairie@vinzier.com	21740308800016
+mairie:54ab9921-f351-4e92-ac79-20ea4b285bb3	mairie	Mairie de Burdignin		43 route de la Nativité	74420	Burdignin	46.22068	6.42303	04 50 39 11 86	infos@burdignin.fr	21740050600010
+mairie:5547db49-997a-43ff-8952-83afd9f8a326	mairie	Mairie de Cernex		77 place de la Mairie	74350	Cernex	46.02660	6.01426	04 50 44 16 15	mairiecernex@wanadoo.fr	21740052200017
+mairie:55e85fd5-ec06-492a-92a3-22486e7ba435	mairie	Mairie de Ornex		45 rue de Béjoud	01210	Ornex	46.27660	6.09438	04 50 40 59 40		21010281000012
+mairie:561cd5e0-6b52-4184-bcc5-8654fd8cee84	mairie	Mairie de Saint-Antoine		2 place de la Mairie	25370	Saint-Antoine	46.77703	6.33786	03 81 49 11 15	secretariat@mairiesaintantoine.fr	21250514300017
+mairie:566186d7-070c-4fd5-b0a2-b647e1555194	mairie	Mairie du Reposoir		37 route de Prariand	74950	Le Reposoir	46.01102	6.53483	04 50 98 17 12	accueil@lereposoir.fr	21740221300011
+mairie:56950082-596b-4c2f-b833-a4bfa1f22d87	mairie	Mairie de Amancy		2 route de la Chapelle	74800	Amancy	46.07385	6.32900	04 50 03 03 13	mairie@amancy.fr	21740007600014
+mairie:57780c84-508b-4791-b0eb-e85af88eb9a8	mairie	Mairie de Châtelblanc		19 Grande rue	25240	Châtelblanc	46.67239	6.11509	03 81 69 28 25	mairie.chatelblanc@wanadoo.fr	21250131600013
+mairie:5795473f-a985-4412-ac56-423373ef4fa4	mairie	Mairie de Arâches-la-Frasse		64 route de Frévuard	74300	Arâches-la-Frasse	46.04176	6.63435	04 50 90 03 40	accueil@aracheslafrasse.fr	21740014200014
+mairie:57f34e31-5472-43e7-9637-132e238f8f16	mairie	Mairie des Grangettes		7 rue de l'Église	25160	Les Grangettes	46.82757	6.31088	03 81 69 63 01	mairie.lesgrangettes@orange.fr	21250295900019
+mairie:59451bfe-46e0-4102-956c-a59650036ae6	mairie	Mairie de Veigy-Foncenex		26 route du Chablais	74140	Veigy-Foncenex	46.27650	6.25854	04 50 94 90 11	mairie@veigy-foncenex.fr	21740293200016
+mairie:59eb0754-82a9-4f8f-9953-ba2170500c7f	mairie	Mairie de Saint-Cergues		963 rue des Allobroges	74140	Saint-Cergues	46.23664	6.32237	04 50 43 50 24	mairie@saint-cergues.fr	21740229600016
+mairie:5a27df8e-11fa-4e09-9d9f-1984c2cc44e5	mairie	Mairie de Andilly		36 chemin du Champ-de-Foire	74350	Andilly	46.05588	6.06390	04 50 44 21 43	mairie@andilly74.fr	21740009200011
+mairie:5b679f88-706a-4219-8b3b-55e54dc1ede6	mairie	Mairie de Vers		31 route de Valleiry	74160	Vers	46.09204	6.02110	04 50 35 20 33	mairie@vers74.fr	21740296500016
+mairie:5d8f00a5-eb28-4d73-9e2b-a909dfb95150	mairie	Mairie de Thonon-les-Bains		1 place de l'Hôtel-de-Ville	74200	Thonon-les-Bains	46.37320	6.47824	04 50 70 69 68	mairie@ville-thonon.fr	21740281700019
+mairie:5e7fc598-0638-4ac4-815c-85369ef1fb2e	mairie	Mairie de Beaumont		1 parc de la Mairie	74160	Beaumont	46.09580	6.11147	04 50 04 40 58	accueil.mairie@beaumont74.fr	21740031600014
+mairie:5e904f95-7934-4e0c-b282-449d0829261e	mairie	Mairie de Métabief		16 rue du Village	25370	Métabief	46.77340	6.35047	03 81 49 13 22	mairie@metabief.fr	21250380900015
+mairie:5e98ceb0-633a-4edc-8296-787563e19ddb	mairie	Mairie de Houtaud		30 ter Grande-Rue	25300	Houtaud	46.91593	6.31115	03 81 46 48 54	mairie@houtaud.fr	21250309800015
+mairie:6030567b-0670-45e4-81d1-ae870be302b4	mairie	Mairie de Remoray-Boujeons		9 place de la Mairie	25160	Remoray-Boujeons	46.76855	6.23957	03 81 69 37 77	mairie.remorayboujeons@wanadoo.fr	21250486400019
+mairie:642bd8a0-132b-40ec-a65c-19ab6e416b8d	mairie	Mairie de Saint-Sigismond		Place de la Lyre	74300	Saint-Sigismond	46.07179	6.61616	04 50 34 27 49	accueil@saint-sigismond.fr	21740252800012
+mairie:648ec699-2956-42cd-9095-93e2c1141301	mairie	Mairie de Douvaine		Place de l'Hôtel-de-Ville	74140	Douvaine	46.30604	6.30252	04 50 94 00 37	mairie@ville-douvaine.fr	21740105800011
+mairie:64e42931-20ce-4995-9e04-572036ea0578	mairie	Mairie de Villy-le-Pelloux		64 impasse de la Mairie	74350	Villy-le-Pelloux	46.00056	6.13316	04 50 46 86 42	mairie@villylepelloux.fr	21740307000014
+mairie:650ec834-140f-4c9b-ac78-2f369d7f6e8c	mairie	Mairie de Bellefontaine		4301 route des Fontaines	39400	Bellefontaine	46.55808	6.06853	03 84 33 08 61	mairie@bellefontainejura.fr	21390047500012
+mairie:655fa93e-05ed-4276-972a-8b8bdc208a30	mairie	Mairie des Fourgs		40 Grande-Rue	25300	Les Fourgs	46.83560	6.40044	03 81 69 42 26	mairie.lesfourgs@orange.fr	21250254600014
+mairie:65dee5f9-0367-41f4-bc26-af4de96a6476	mairie	Mairie de Frasne		2 rue de la Gare	25560	Frasne	46.85716	6.16159	03 81 49 83 17	mairie@frasne.fr	21250259500011
+mairie:697b3475-666f-4b83-acd5-ae29ac97b50e	mairie	Mairie de Bouverans		1 Grande rue	25560	Bouverans	46.85520	6.20916	03 81 89 71 77	bouverans@wanadoo.fr	21250085400014
+mairie:6c1b22ef-60d3-4d80-8717-2cea8f0cc1da	mairie	Mairie de Chapelle-d'Huin		4 rue de la Mairie	25270	Chapelle-d'Huin	46.93200	6.16638	03 81 89 53 48	mairie@chapelledhuin.fr	21250122500016
+mairie:6d433562-2019-4a11-b391-dac9b1610773	mairie	Mairie de Malpas		36 rue des Charrières	25160	Malpas	46.82843	6.28959	03 81 69 63 46	mairie.malpas@wanadoo.fr	21250362700011
+mairie:6d6d4638-514b-4203-86eb-8bad64475659	mairie	Mairie de Prémanon		95 rue Abbé-Barthelet	39220	Prémanon	46.46290	6.03119	03 84 60 77 09	accueil@premanon.com	21390441000015
+mairie:6e17627a-eaa4-46b3-ade8-6bbb0d1ef643	mairie	Mairie des Alliés		6 rue Isabelle-de-Neuchâtel	25300	Les Alliés	46.94832	6.44674	03 81 46 21 86	mairie.lesallies@outlook.fr	21250012800013
+mairie:6e7ec906-c381-4637-afac-6fa0333aa367	mairie	Mairie des Gras		2 place de la Libération	25790	Les Gras	46.99474	6.54434	03 81 68 80 23	contact@mairielesgras.fr	21250296700012
+mairie:6ee129a2-f6f5-492c-8dd5-91e347d3d4f7	mairie	Mairie de Ayse		3 route de Marignier	74130	Ayse	46.08262	6.43759	04 50 97 04 21	info@ayze.fr	21740024100014
+mairie:6f19b341-c1e1-4c22-b349-510d3a17166e	mairie	Mairie de Présilly		97 route du Bé-d'Lè	74160	Présilly	46.09360	6.07692	04 50 04 42 50	mairie@presilly.fr	21740216300018
+mairie:6f650d94-9447-4259-8076-2f4b0671c51f	mairie	Mairie de Rix-Trebief		10 route de Nozeroy	39250	Rix-Trebief	46.76969	6.04685	03 84 51 17 72	mairie.rix-trebief@wanadoo.fr	21390461800013
+mairie:6fa1814f-96aa-44f4-abad-22f85d15b598	mairie	Mairie des Rousses		281 rue Pasteur	39220	Les Rousses	46.48493	6.06030	03 84 60 01 52	contact@mairielesrousses.fr	21390470900010
+mairie:70fa8d5a-7c25-4827-a104-d9fee6e2ff39	mairie	Mairie de Échenevex		267 rue François-Estier	01170	Échenevex	46.30862	6.03659	04 50 41 56 56	mairie@echenevex.fr	21010153100015
+mairie:710463b8-fc34-44ea-80dd-49289d78645e	mairie	Mairie de Onglières		1 rue de Charbonny	39250	Onglières	46.79396	6.00967	03 84 51 19 37	mairie.onglieres@wanadoo.fr	21390393300017
+mairie:715c167f-176f-45b9-9417-b8c1cb6019c2	mairie	Mairie de Dompierre-les-Tilleuls		31 Grande-Rue	25560	Dompierre-les-Tilleuls	46.87257	6.18583	03 81 49 87 78	dompierrelestilleulsmairie25@wanadoo.fr	21250202500019
+mairie:7214e3f1-1e1a-493a-8dda-69bebb8ea079	mairie	Mairie de Bonneville		2 place de l'Hôtel-de-Ville	74136	Bonneville Cedex	46.07770	6.40773	04 50 25 22 00	courrier@ville-bonneville.fr	21740042300018
+mairie:7285c660-9f85-44e0-b12d-2c1bf3719dc4	mairie	Mairie de La Planée		2 route de Vaux	25160	La Planée	46.83997	6.28135	03 81 69 63 24	mairie.laplanee@wanadoo.fr	21250459100018
+mairie:73bada53-b65d-41e1-8450-681697dc9744	mairie	Mairie de La Rivière-Enverse		31 place de la Mairie	74440	La Rivière-Enverse	46.09231	6.63718	04 50 34 23 75	mairie.riviere.enverse@wanadoo.fr	21740223900016
+mairie:7429ee98-f0ec-4031-812f-ec4aa4d2b24c	mairie	Mairie de Arbusigny		83 impasse de l'Église	74930	Arbusigny	46.09199	6.21815	04 50 94 50 01	mairie@arbusigny.fr	21740015900018
+mairie:769d0809-ea50-4630-8240-0d22e43bff6f	mairie	Mairie de La Roche-sur-Foron		1 place de l'Hôtel-de-Ville	74800	La Roche-sur-Foron	46.06688	6.31202	04 50 25 90 00	mairie@larochesurforon.fr	21740224700019
+mairie:77e29e01-b799-4431-b46a-3d1b52a51475	mairie	Mairie de Thyez		300 rue de la Mairie	74300	Thyez	46.08260	6.54185	04 50 98 60 92	accueil.sg@mairie-thyez.fr	21740278300013
+mairie:78869c21-653d-4103-8caa-48cd1af2c4a9	mairie	Mairie de Pontarlier		56 rue de la République	25300	Pontarlier	46.90410	6.35420	03 81 38 81 38	mairie.pontarlier@ville-pontarlier.com	21250462500014
+mairie:7a3d9c24-db5b-4cde-9df1-cb856e156984	mairie	Mairie de Cuvier		6 rue de l'École	39250	Cuvier	46.82664	6.06757	03 84 51 34 40	mairie.cuvier@wanadoo.fr	21390187900014
+mairie:7a8f4a60-a33b-4111-9d61-6d8da21dcead	mairie	Mairie des Hôpitaux-Vieux		8 place de la Mairie	25370	Les Hôpitaux-Vieux	46.79030	6.37029	03 81 49 12 75	secretariat@mairiehopitauxvieux.fr	21250308000013
+mairie:7e7281f0-aba8-4284-b76b-7839c4acfcd7	mairie	Mairie de Mournans-Charbonny		2 rue de la Mairie	39250	Mournans-Charbonny	46.78122	6.00254	03 84 51 10 21	mairie.mournans-charbonny@wanadoo.fr	21390372700013
+mairie:80093178-986c-488b-8b76-59b995747e75	mairie	Mairie de Val-d'Usiers		9 rue des Écoles	25520	Val-d'Usiers	46.97141	6.27742	03 81 38 20 70	mairie@valdusiers.fr	20010225900013
+mairie:812e4233-abd2-4bce-86ab-bc84196cb579	mairie	Mairie de Gevresin		3 rue du Centre	25270	Gevresin	46.96761	6.04112	03 81 49 50 83	mairie.gevresin@wanadoo.fr	21250270200013
+mairie:843a1839-d0d1-44ac-8271-1c562b39f135	mairie	Mairie de Mégevette		88 route de la Vallée-du-Risse	74490	Mégevette	46.25290	6.54001	04 50 35 74 32	accueil@megevette.fr	21740174400016
+mairie:8453d73f-43b6-407f-8870-f8fa3556acf8	mairie	Mairie de Châtillon-sur-Cluses		15 place de la Mairie	74300	Châtillon-sur-Cluses	46.08800	6.58336	04 50 34 26 42	mairie@chatillonsurcluses.fr	21740064700012
+mairie:84e6ae41-25b1-4861-ab18-a97dfc199f50	mairie	Mairie des Chalesmes		7 rue de la Communale	39150	Les Chalesmes	46.68810	6.03451	03 84 51 58 36	mairie.leschalesmes@wanadoo.fr	21390091300012
+mairie:87f2049d-b52d-40c6-ac35-1aafdc38c4b2	mairie	Mairie de Bellevaux		26 route de Thonon	74470	Bellevaux	46.25593	6.52959	04 50 73 70 12	secretariat@bellevaux.fr	21740032400018
+mairie:8bd451a8-3448-46b3-b4c1-db857b5c6cad	mairie	Mairie de Morzine		1 place de l'Église	74110	Morzine	46.17880	6.70897	04 50 79 04 33	mairie.morzine@morzine.fr	21740191800016
+mairie:8c097d69-da76-461d-a7c0-8c416836f897	mairie	Mairie de Marignier		43 avenue de la Mairie	74970	Marignier	46.09048	6.50071	04 50 34 60 22	population@marignier.fr	21740164500015
+mairie:8c159c4c-4565-4b28-adbb-b6ca1c78d67c	mairie	Mairie de Habère-Poche		1 place de l'Église	74420	Habère-Poche	46.24862	6.47143	04 50 39 52 64	mairie@habere-poche.fr	21740140500014
+mairie:8d6b2fa5-dcaa-41da-8a50-b270363fc21a	mairie	Mairie de Bonne		479 vi de Chenaz	74380	Bonne	46.17117	6.32512	04 50 39 21 51	accueil@mairie-bonne.fr	21740040700078
+mairie:8fafa79b-0adb-4e13-a579-b5b778670a18	mairie	Mairie de Mont-Saxonnex		Route de l'Église	74130	Mont-Saxonnex	46.05432	6.48473	04 50 96 90 56	mairie@mont-saxonnex.fr	21740189200013
+mairie:9119e67e-e097-4c8c-8b6e-4a74ef480667	mairie	Mairie de Yvoire		3 place de la Mairie	74140	Yvoire	46.36947	6.32725	04 50 72 80 36	mairie@yvoire.fr	21740315300018
+mairie:9194711b-b806-4773-a9ff-fdee93ba6ac7	mairie	Mairie de Vesancy		Place du Château	01170	Vesancy	46.34783	6.08924	04 50 41 53 55	mairie@vesancy.fr	21010436000016
+mairie:9301dee3-4bc6-494b-b1b6-0c64da9e16ae	mairie	Mairie de Gellin		3 chemin Louis-Pergaud	25240	Gellin	46.73400	6.23927	03 81 69 28 92	mairie.gellin@wanadoo.fr	21250263700011
+mairie:95829b97-0c62-4c0f-9da4-373941d25453	mairie	Mairie de Perrignier		165 rue de la Mairie	74550	Perrignier	46.30521	6.43946	04 50 72 40 24	contact@perrignier.fr	21740210600017
+mairie:961ff63e-9bb7-4be9-bf29-479641ded036	mairie	Mairie de Groisy		312 route du Chef-lieu	74570	Groisy	46.01650	6.17079	04 50 68 00 01	mairie@groisy.org	21740137100018
+mairie:963cb243-3bb9-422d-b884-becca1c9c8f2	mairie	Mairie de Brey-et-Maison-du-Bois		26 rue Principale	25240	Brey-et-Maison-du-Bois	46.74443	6.25145	03 81 69 16 05	mairie.brey.maisondubois@orange.fr	21250096100017
+mairie:9835774f-59b0-4ecf-be04-afe32b904a9c	mairie	Mairie de Bugny		1 place de l'Église	25520	Bugny	46.99514	6.35367	03 81 46 69 88	mairie.bugny@wanadoo.fr	21250099500015
+mairie:986db72c-6b1c-4ceb-b7f6-e79e7a534c92	mairie	Mairie de Brizon		67 allée de la Mairie	74130	Brizon	46.04926	6.44515	04 50 96 91 61	mairie-brison@orange.fr	21740049800010
+mairie:99e7c6f5-ab6d-46a4-933f-5f63adbd2084	mairie	Mairie de Arsure-Arsurette		15 rue d'Arsurette	39250	Arsure-Arsurette	46.72210	6.08113	03 84 51 11 09	mairie.arsurearsurette@wanadoo.fr	21390020200010
+mairie:9a5e8ad1-755c-4028-bfef-653a5f6121d4	mairie	Mairie de Brenthonne		21 route de Thonon-les-Bains	74890	Brenthonne	46.27312	6.39235	04 50 36 12 38	mairiebrenthonne@wanadoo.fr	21740048000018
+mairie:9a78f310-c316-4588-88e3-7a857dae168b	mairie	Mairie de Bonnevaux		2 route de la Solitude	74360	Bonnevaux	46.29754	6.66984	04 50 73 13 41	bonnevaux.commune-de@wanadoo.fr	21740041500014
+mairie:9d7de0fe-bcf8-480f-824b-765cb1915225	mairie	Mairie de Novel		288 route de l'Église	74500	Novel	46.36921	6.78917	04 50 76 75 18	mairie@commune-novel.com	21740203100017
+mairie:9eb1c23f-3590-4f84-855a-d9fc66c55ae3	mairie	Mairie de Fillinges		858 route du Chef-Lieu	74250	Fillinges	46.15866	6.34329	04 50 36 42 65	commune@fillinges.fr	21740128000011
+mairie:9f58d59b-bc29-4ecb-8f82-c172dbb63328	mairie	Mairie de Ville-en-Sallaz		10 chemin du Pré-Communal	74250	Ville-en-Sallaz	46.18252	6.38982	04 50 36 94 23	secretariat@ville-en-sallaz.fr	21740304700012
+mairie:a0bf9f90-2289-4a2d-b699-cf99ec59e253	mairie	Mairie de Orcier		Place de la Mairie	74550	Orcier	46.31309	6.49100	04 50 73 92 01	mairie@orcier.fr	21740206400018
+mairie:a0d32ba7-e889-472c-8c56-815f1932a3f7	mairie	Mairie de Villy-le-Bouveret		1 place Villy-Gutenberg	74350	Villy-le-Bouveret	46.04232	6.16231	04 50 68 08 09	mairie@villy-le-bouveret.fr	21740306200011
+mairie:a0ef3efb-2d8e-4934-9520-4fc87d3bb5a2	mairie	Mairie de Vuillecin		13 rue Principale	25300	Vuillecin	46.93975	6.32266	03 81 39 41 13	mairie@vuillecin.fr	21250634900019
+mairie:a240bcde-a588-472f-b04f-2d022a7e183e	mairie	Mairie de Juvigny		305 route du Sorbier	74100	Juvigny	46.21764	6.28330	04 50 37 30 67	mairie@juvigny74.fr	21740145400012
+mairie:a3744c14-0922-4061-a1d6-64017b0e8aaa	mairie	Mairie de Sainte-Colombe		Place de la mairie	25300	Sainte-Colombe	46.87798	6.26611	03 81 46 86 22	mairie.saintecolombe25@gmail.com	21250515000012
+mairie:a387ba94-4b7e-46c5-b4e5-25f931a7f4d3	mairie	Mairie de La Favière		7 rue Principale	39250	La Favière	46.75251	6.03408	03 84 51 16 94	mairie.lafaviere@wanadoo.fr	21390221600018
+mairie:a393cff4-5692-4361-8421-60414b35716c	mairie	Mairie de La Chapelle-d'Abondance		51 route de Chevenne	74360	La Chapelle-d'Abondance	46.29583	6.78858	04 50 73 50 08	accueil@mairielachapelledabondance.fr	21740058900016
+mairie:a3c7821a-60f7-4734-849e-4544dc6d67e4	mairie	Mairie de Massongy		35 chemin de brue	74140	Massongy	46.31632	6.33428	04 50 94 11 86	mairie@massongy.fr	21740171000017
+mairie:a4cc96d7-c843-4353-a4fe-2c2c8c19db88	mairie	Mairie de Plénise		2 place de l'Église	39250	Plénise	46.80627	6.02980	03 84 51 37 01	mairie.plenise@wanadoo.fr	21390427900014
+mairie:a4f240fd-3d5f-4881-b140-722c4b69d3b0	mairie	Mairie de Cervens		1 place Rouge	74550	Cervens	46.28504	6.44081	04 50 72 41 27	accueil@mairiedecervens.fr	21740053000010
+mairie:a5157435-aa95-4e39-b834-ebb93a04b50e	mairie	Mairie de Saint-Pierre-en-Faucigny		1 place de la Mairie	74800	Saint-Pierre-en-Faucigny	46.06584	6.29386	04 50 03 70 23	contact@saintpierreenfaucigny.fr	21740250200017
+mairie:a6c7b3a5-89e1-47eb-8c2b-5256f285756b	mairie	Mairie de Cranves-Sales		139 rue de la Mairie	74380	Cranves-Sales	46.18730	6.29226	04 50 39 39 42	mairie@mairie.cranves-sales.fr	21740094400013
+mairie:a7c9b534-f5dc-42da-a63e-e693fbe2cc22	mairie	Mairie de Pers-Jussy		1825 route de Reignier	74930	Pers-Jussy	46.09322	6.28448	04 50 94 40 79	accueil@mairie-pers-jussy.fr	21740211400011
+mairie:a9e7b2f4-d09a-4f6f-a0bb-09a02831cf7b	mairie	Mairie de Montmahoux		Chemin de la Mairie	25270	Montmahoux	46.98367	6.03394	03 81 49 54 32	paulinemarguet@orange.fr	21250404700011
+mairie:aa459cd2-a6f7-47d8-a2d1-ae65e7442c87	mairie	Mairie de Sarrageois		15 Grande rue	25240	Sarrageois	46.72564	6.21650	03 81 69 10 64	sarrageois.mairie@orange.fr	21250534100017
+mairie:aafb7822-99dd-4523-a55a-aa8c9bd0705b	mairie	Mairie de Petite-Chaux		10 bis avenue des Turquoises	25240	Petite-Chaux	46.69302	6.16457	03 81 69 29 19	mairie.petitechaux@orange.fr	21250451800011
+mairie:ac4974f0-78f7-42c6-9fba-8aa47f885992	mairie	Mairie de Labergement-Sainte-Marie		7 Grande rue	25160	Labergement-Sainte-Marie	46.77440	6.28263	03 81 69 32 05	mairie.labergement@gmail.com	21250320500016
+mairie:ae8c9e15-a4f6-45c9-9035-53d43582b8f4	mairie	Mairie de Montriond		15 Vieille-Route	74110	Montriond	46.19674	6.69410	04 50 79 14 14	mairie@montriond.fr	21740188400010
+mairie:af2d5ea9-2220-4271-94cc-aff453274990	mairie	Mairie de Courvières		2 rue des Écoles	25560	Courvières	46.86920	6.10930	03 81 49 38 70	mairie@courvieres.fr	21250176100010
+mairie:b2e8d4be-afcb-4aef-bae9-8557d949c7ae	mairie	Mairie de Saint-Blaise		277 rue Principale	74350	Saint-Blaise	46.06506	6.08864	04 50 44 10 02	mairie.stblaise@wanadoo.fr	21740228800013
+mairie:b36da7c7-8a9c-4370-a090-34550af5e3f1	mairie	Mairie de Morbier		53 route Blanche	39400	Morbier	46.53640	6.01587	03 84 33 02 39	contact@mairie-morbier.fr	20000707800013
+mairie:b4710219-1a8e-466b-a39f-36652c16ee4e	mairie	Mairie de Mieussy		1 place de la Mairie	74440	Mieussy	46.13362	6.52314	04 50 43 01 67	accueil@mairie-mieussy.com	21740183500012
+mairie:b5733587-f81c-4b32-8dd5-9e6dfe2e11da	mairie	Mairie de Bief-du-Fourg		17 Grande-Rue	39250	Bief-du-Fourg	46.80949	6.10942	03 84 51 35 77	mairie.biefdufourg@wanadoo.fr	21390053300018
+mairie:b688d4ff-1e7e-408b-9ea7-5b328efa0e13	mairie	Mairie de Cornier		1 place du Tilleul	74800	Cornier	46.09290	6.30022	04 50 25 55 49	mairie@cornier.fr	21740090200011
+mairie:b7430288-6c7d-45ce-8dcc-a4dbf3ae0e79	mairie	Mairie de Loisin		1 Grande rue	74140	Loisin	46.29366	6.33642	04 50 94 16 74	mairie@loisin.fr	21740150400014
+mairie:b7c5e822-181c-4c07-a6e6-5682a02b1e37	mairie	Mairie de Saint-André-de-Boëge		60 place de la Mairie	74420	Saint-André-de-Boëge	46.19001	6.39331	04 50 39 18 56	mairie@saintandredeboege.fr	21740226200018
+mairie:b87ebf10-46d5-4c78-9ede-3bb76a825222	mairie	Mairie de Versonnex		21 chemin Levé	01210	Versonnex	46.30740	6.09556	04 50 41 15 59	mairie@versonnex.fr	21010435200013
+mairie:b8a0ec04-36f6-47d5-bb45-73d50466c055	mairie	Mairie de Peillonnex		961 route de Bonneville	74250	Peillonnex	46.13185	6.37528	04 50 03 61 64	accueil@peillonnex.fr	21740209800016
+mairie:b8b7aa3b-733d-4ef8-be56-9e7ba01a03f8	mairie	Mairie de Magland		1021 rue Nationale	74308	Magland	46.02111	6.62123	04 50 89 48 10	mairie@magland.fr	21740159500012
+mairie:b9490c18-7d7a-4b51-8497-bf002b2a8e00	mairie	Mairie de Grilly		34 chemin Jacques-Belay	01220	Grilly	46.33190	6.11462	04 50 20 71 79	info@mairie-grilly.fr	21010180400016
+mairie:b9fff9fd-4232-4388-a024-7c60acc39112	mairie	Mairie de Lyaud		68 rue de la Mairie	74200	Lyaud	46.33710	6.52083	04 50 73 90 51	mairie@lyaud.fr	21740157900016
+mairie:bb83ef72-7b0b-476f-af89-1d3ecf3c1e10	mairie	Mairie de Divonne-les-Bains		73 avenue des Thermes	01220	Divonne-les-Bains	46.35759	6.13641	04 50 20 03 49	contact@divonne.fr	21010143200016
+mairie:bc5f80b7-e339-45a3-96bd-a6d5b4922cc5	mairie	Mairie de Chens-sur-Léman		1127 rue du Léman	74140	Chens-sur-Léman	46.32602	6.26760	04 50 94 04 23	accueil@chenssurleman.fr	21740070400011
+mairie:bd3b8f26-db63-4aa4-8e07-cb5188a87f16	mairie	Mairie de Eteaux		28 place de la Mairie	74800	Eteaux	46.06585	6.29401	04 50 03 02 44	commune@eteaux.fr	21740116500014
+mairie:be38bc74-bc10-49d6-aef1-e6d45092e185	mairie	Mairie de Abondance		20 montée du Cloître	74360	Abondance	46.28048	6.71981	04 50 73 00 16	accueil@mairieabondance.fr	21740001900014
+mairie:be790ba6-032d-4d25-ab4d-f5779d5ca2b4	mairie	Mairie de Censeau		4 rue du Magasin	39250	Censeau	46.81432	6.06712	03 84 51 31 14	mairie@censeau.fr	21390083000018
+mairie:c082066c-b434-4585-a7e0-23123db861cd	mairie	Mairie de Vétraz-Monthoux		2 chemin des Érables	74100	Vétraz-Monthoux	46.18238	6.27187	04 50 37 32 09	accueil@vetrazmonthoux.fr	21740298100096
+mairie:c1340a1c-1ced-49de-90a2-44ebebfe2033	mairie	Mairie de Malbuisson		52 Grande-Rue	25160	Malbuisson	46.79935	6.30472	03 81 69 31 76	mairie@malbuisson.fr	21250361900018
+mairie:c1b53c7e-fbe2-4ca2-9ea2-76f99896c173	mairie	Mairie de Arenthon		22 route de Reignier	74800	Arenthon	46.10615	6.33310	04 50 25 51 87	mairie@arenthon.fr	21740018300018
+mairie:c1bcf7de-6c3a-4703-a340-1fb0d427c5c5	mairie	Mairie de Cruseilles		35 place de la Mairie	74350	Cruseilles	46.03364	6.10676	04 50 32 10 33	mairie@cruseilles.fr	21740096900010
+mairie:c43f3349-3350-47d0-9591-4ee0e9a1f021	mairie	Mairie de Morillon		5 place de la Mairie	74440	Morillon	46.06623	6.67148	04 50 90 11 22	accueil@mairie-morillon.fr	21740190000014
+mairie:c553a834-e7c7-4bf2-a07b-ba7dc58043a2	mairie	Mairie de Maxilly-sur-Léman		76 route de la Grandvin	74500	Maxilly-sur-Léman	46.40240	6.63113	04 50 75 04 38	accueil@maxilly-sur-leman.fr	21740172800019
+mairie:c5dff18a-8c2e-42f5-96ed-4461e92470ae	mairie	Mairie de Bonnevaux		4 rue de l'Église	25560	Bonnevaux	46.80810	6.18508	03 81 89 73 27	mairie.bonnevaux25@wanadoo.fr	21250075500013
+mairie:c889c166-5de4-4348-b3b1-2e9727b7d807	mairie	Mairie de Bogève		32 route de Viuz-en-Sallaz	74250	Bogève	46.19314	6.42912	04 50 36 62 08	mairie@bogeve.fr	21740038100018
+mairie:c89f8e91-2650-4420-a09a-28e31ea01d8a	mairie	Mairie de Sauverny		555 route de la Mairie	01220	Sauverny	46.31569	6.11517	04 50 41 18 15	sauverny@mairie-sauverny.fr	21010397400015
+mairie:ca5b22ab-a8a3-46f8-b818-7a9549d69803	mairie	Mairie de Châtel		109 route du Centre	74390	Châtel	46.26731	6.84131	04 50 73 23 98	mairie@mairiedechatel.fr	21740063900019
+mairie:cb40c282-f131-4fd0-9028-a0270bf2efd9	mairie	Mairie de Annemasse		Place de l'Hôtel-de-Ville	74107	Annemasse Cedex	46.19290	6.23409	04 50 95 07 00	accueil@annemasse.fr	21740012600017
+mairie:cd1e1b75-5117-4c69-b649-8988fde7d696	mairie	Mairie de Mouthe		3 Grande-Rue	25240	Mouthe	46.71025	6.19248	03 81 69 27 45	commune@mouthe.fr	21250413800018
+mairie:cf3adf1a-fd88-48ec-8d72-4fa2c504fa6b	mairie	Mairie de Verchaix		1 place de la Mairie	74440	Verchaix	46.09620	6.67527	04 50 90 11 24	accueil@mairie-verchaix.fr	21740294000019
+mairie:cf573003-5828-4cf1-8658-4d36240774a8	mairie	Mairie de Reculfoz		7 route des Combes-Derniers	25240	Reculfoz	46.70807	6.15141	03 81 69 13 81	mairie.reculfoz@orange.fr	21250483100018
+mairie:cfa0f99d-554f-4300-97fe-a04765f63f03	mairie	Mairie de Bulle		20 Grande rue	25560	Bulle	46.89360	6.22256	09 63 24 54 43	mairie.bulle@orange.fr	21250100100011
+mairie:cfdd3451-419d-4881-b712-cedc563970a7	mairie	Mairie de Ballaison		79 route des Fées	74140	Ballaison	46.29983	6.32841	04 50 94 18 71	accueil@ballaison.fr	21740025800018
+mairie:cff942a1-20d5-4745-9270-200f35c09650	mairie	Mairie des Villedieu		36 rue Principale	25240	Les Villedieu	46.72926	6.24886	03 81 69 53 50	mairie-de-villedieu@orange.fr	21250619000017
+mairie:d0aad464-1287-4fd5-b656-74d63978884d	mairie	Mairie de Habère-Lullin		280 route Vieille	74420	Habère-Lullin	46.23563	6.45338	04 50 39 50 85	accueil@habere-lullin.fr	21740139700013
+mairie:d0cb6a49-0c8b-4b0b-9b2d-41a8c8542ff8	mairie	Mairie de Saint-Gingolph		3 rue de la Puyaz	74500	Saint-Gingolph	46.39377	6.80220	04 50 76 72 28	mairie@st-gingolph.fr	21740237900069
+mairie:d19c4131-79a3-4eee-8a8f-e1d44e8cfc5c	mairie	Mairie de Cerniébaud		7 Grande rue	39250	Cerniébaud	46.73265	6.10333	03 84 51 14 22	mairie.cerniebaud@wanadoo.fr	21390085500015
+mairie:d25c8daa-ac68-4ad7-ba9e-7f6d2f46cf4f	mairie	Mairie de Saint-Genis-Pouilly		94 avenue de la République	01630	Saint-Genis-Pouilly	46.24320	6.02478	04 50 20 52 50	mairie@saint-genis-pouilly.fr	21010354500013
+mairie:d371c277-fcfe-42e7-ab85-a6439a0c66d9	mairie	Mairie de Boëge		50 rue du Bourno	74420	Boëge	46.20897	6.40565	04 50 39 10 01	mairie@boege.fr	21740037300015
+mairie:d3d605f4-5fe9-40ca-969a-e0aa22397c4b	mairie	Mairie de Foncine-le-Haut		58 Grande-Rue	39460	Foncine-le-Haut	46.65879	6.07248	03 84 51 90 77	mairie@jura-foncine.com	21390228100012
+mairie:d64aa2f6-3e1c-411a-bc5f-74cc4f3623da	mairie	Mairie de Thollon-les-Mémises		872 route des Mémises	74500	Thollon-les-Mémises	46.39075	6.69800	04 50 75 09 88	mairie.thollon@wanadoo.fr	21740279100016
+mairie:d6d5ebf2-b7f2-40b5-9967-2e42de8d0b65	mairie	Mairie de Mièges		24 rue Saint-Germain	39250	Mièges	46.78298	6.03792	03 84 51 15 07	mairie.mieges@wanadoo.fr	20005406200019
+mairie:d7506e6c-2caf-4d20-88cf-5151a01c0839	mairie	Mairie de Archamps		1 place de la Mairie	74160	Archamps	46.13552	6.13327	04 50 43 62 18	accueil@mairie-archamps.fr	21740016700011
+mairie:d77e49f6-e67a-4d1b-a542-571429af04b6	mairie	Mairie de Marin		32 rue de la Mairie	74200	Marin	46.37561	6.52903	04 50 71 47 05	accueil@mairie-marin.fr	21740166000063
+mairie:d95171f4-c742-4d1e-8821-224c5297ea43	mairie	Mairie de Nangy		6 route de Bailly	74380	Nangy	46.15452	6.30567	04 50 36 26 22	mairienangy@mairienangy.fr	21740197500016
+mairie:dab8b95d-f95b-4096-ab1f-4941d2a93467	mairie	Mairie de Marcellaz		3 place de la Mairie	74250	Marcellaz	46.14460	6.35469	04 50 36 47 11	accueil@mairie-marcellaz.fr	21740162900019
+mairie:db95f221-e3cb-40f2-8aa3-726abf598a5c	mairie	Mairie de Fessy		1 place de la Mairie	74890	Fessy	46.27633	6.41295	04 50 36 31 77	mairie.fessy@orange.fr	21740126400015
+mairie:dbb26825-5db8-4623-ade4-48208a74c91d	mairie	Mairie de Meillerie		20 rue Nationale	74500	Meillerie	46.40734	6.71867	04 50 76 04 30	accueil@mairiedemeillerie.fr	21740175100011
+mairie:dc3093c9-98ae-4279-839b-362c136e8fe5	mairie	Mairie de Villeneuve-d'Amont		1 place de la Mairie	25270	Villeneuve-d'Amont	46.93920	6.03218	03 81 89 51 51	mairie@villeneuve25270.fr	21250621600010
+mairie:df91bbb9-0406-47f1-aa34-1a833eb4a0d1	mairie	Mairie de Ouhans		4 Grande rue	25520	Ouhans	46.99873	6.29326	03 81 69 90 89	mairie@ouhans.fr	21250440100010
+mairie:e312416f-4403-4533-9bd1-4de96e145c63	mairie	Mairie de Messery		Place de la Mairie	74140	Messery	46.35107	6.29247	04 50 94 71 57	accueil.mairie@messery.fr	21740180100014
+mairie:e3c658aa-e944-469b-9d7d-862fe6ecf9a6	mairie	Mairie de Bief-des-Maisons		1 route d'Arsure	39150	Bief-des-Maisons	46.70627	6.03954	03 84 51 54 27	mairie.biefdesmaisons@wanadoo.fr	21390052500014
+mairie:e4489189-7686-4318-914e-becef3e55ea7	mairie	Mairie de Vallorcine		8 route des Confins-du-Valais	74660	Vallorcine	46.04157	6.93822	04 50 54 60 22	secretaire.mairie@vallorcine.fr	21740290800016
+mairie:e45bc1cf-92ce-46dd-971c-8524bdeb8ff7	mairie	Mairie de Publier		1 place du 8-Mai-1945	74500	Publier	46.38789	6.54302	04 50 70 82 14	mairie@ville-publier.fr	21740218900013
+mairie:e59bbbe5-c9bc-4504-ab81-d3bfa8972033	mairie	Mairie de Lucinges		90 place de l'Église	74380	Lucinges	46.19037	6.31879	04 50 43 30 93	accueil@lucinges.fr	21740153800012
+mairie:e6717826-a8a2-4bec-a421-6a298ff421f5	mairie	Mairie de Chavannaz		250 route du Chef-lieu	74270	Chavannaz	46.05071	6.01599	04 50 60 43 60	mairie@chavannaz.fr	21740066200011
+mairie:e6cadf87-011b-4186-a4e4-d035dda1b6e0	mairie	Mairie de Contamine-sur-Arve		11 impasse des Croses	74130	Contamine-sur-Arve	46.12810	6.34138	04 50 03 60 17	accueil@contamine-sur-arve.fr	21740087800013
+mairie:e819477a-f84a-4700-9a03-c54b05d6e323	mairie	Mairie de Arthaz-Pont-Notre-Dame		94 route de Pont-Notre-Dame	74380	Arthaz-Pont-Notre-Dame	46.15890	6.27060	04 50 36 01 78	mairie@arthazpnd.fr	21740021700014
+mairie:e8d9b578-4563-4ee7-928b-2799ba26c99b	mairie	Mairie de Féternes		1 place du 20-Février-1944	74500	Féternes	46.35321	6.56375	04 50 73 41 79	accueil@feternes.fr	21740127200018
+mairie:e9b30d61-237b-4681-a20a-dd3bd391be30	mairie	Mairie de Ambilly		2 rue de la Paix	74111	Ambilly Cedex	46.19560	6.22207	04 50 38 05 26	mairie@ambilly.fr	21740008400018
+mairie:ea60bf53-7248-42a1-8230-d3019540cb31	mairie	Mairie de Ferney-Voltaire		1 avenue Voltaire	01210	Ferney-Voltaire	46.25688	6.11006	04 50 40 71 21	service.courrier@ferney-voltaire.fr	21010160600015
+mairie:eb05141d-089d-4320-aa82-b6099769b2d2	mairie	Mairie des Pontets		1 rue du Château	25240	Les Pontets	46.76160	6.38987	03 81 69 21 48	mairie.lespontets@gmail.com	21250464100011
+mairie:ec91e11e-9cdf-49c6-bcf1-6e10c345ffe3	mairie	Mairie de Chaffois		15 rue de l'Église	25300	Chaffois	46.91527	6.26933	03 81 39 24 36	mairie@chaffois.fr	21250110000011
+mairie:eca51127-d9ad-4a90-938d-71c0df79d73a	mairie	Mairie de Chevry		230 route Prost	01170	Chevry	46.27994	6.03678	04 50 41 02 35	mairie@ville-chevry.fr	21010103600056
+mairie:ed9c2fb7-b672-4d71-a1cc-7ebd933544bd	mairie	Mairie de Oye-et-Pallet		21 rue des Écoles	25160	Oye-et-Pallet	46.85480	6.33043	03 81 89 42 18	mairie-oye.et.pallet@orange.fr	21250442700015
+mairie:ee9e60ff-4079-4f6a-a832-e6b4aebca73e	mairie	Mairie de Saint-Point-Lac		2 rue de la Rochette	25160	Saint-Point-Lac	46.81355	6.30320	03 81 69 62 08	mairie@saintpointlac.fr	21250525900011
+mairie:ef58c94a-0ad7-4713-90cb-0fab11863e5a	mairie	Mairie de Verrières-de-Joux		17 rue de Franche-Comté	25300	Verrières-de-Joux	46.89710	6.44996	03 81 69 52 62	mairie@verrieresdejoux.fr	21250609100017
+mairie:f218d46d-f484-4790-9f88-9c58fc274e41	mairie	Mairie de Bossey		120 rue de la Mairie	74160	Bossey	46.15110	6.15771	04 50 43 64 77	info@bossey74.fr	21740044900013
+mairie:f22565ec-06f0-45d3-a8b7-ad98027305f0	mairie	Mairie de Saint-Paul-en-Chablais		2 rue de Blonay	74500	Saint-Paul-en-Chablais	46.37910	6.62918	04 50 75 28 17	info@saintpaulenchablais.fr	21740249400017
+mairie:f2953fa2-a1a5-4bf6-9ed5-80811eaf804f	mairie	Mairie de La Latette		1 rue de la Source	39250	La Latette	46.75036	6.09059	03 84 51 13 79	mairie.lalatette@wanadoo.fr	21390282800010
+mairie:f3b2b488-db9c-44a2-9036-a3ff134f9480	mairie	Mairie de Arçon		4 rue des Tilleuls	25300	Arçon	46.94752	6.37762	03 81 46 27 21	mairie.arcon@gmail.com	21250024300119
+mairie:f3d67053-8198-46eb-bb60-69a926a3722c	mairie	Mairie de Collonges-sous-Salève		226 rue Verdi	74160	Collonges-sous-Salève	46.14101	6.14579	04 50 43 60 75	mairie@collonges-sous-saleve.fr	21740082900016
+mairie:f4924a4c-425e-4587-a0db-84735e9e775f	mairie	Mairie de Longevilles-Mont-d'Or		4 rue du Crêt	25370	Longevilles-Mont-d'Or	46.75420	6.31697	03 81 49 90 08	mairie.longevillesmontdor@wanadoo.fr	21250348600012
+mairie:f688fa4a-2019-46a0-baec-be8100ba4b20	mairie	Mairie de Anthy-sur-Léman		41 rue de la Mairie	74200	Anthy-sur-Léman	46.35490	6.42663	04 50 70 35 01	accueil@anthy-sur-leman.fr	21740013400011
+mairie:f6fe1e2a-cfcb-42bc-baad-378ef590fa46	mairie	Mairie de Reignier-Ésery		197 Grande rue	74930	Reignier-Ésery	46.13490	6.26867	04 50 43 40 03	secretariat@reignier-esery.com	21740220500017
+mairie:f737252f-f642-413d-a282-a59e6da418df	mairie	Mairie de Reyvroz		1155 route de Thonon	74200	Reyvroz	46.32790	6.55982	04 50 73 80 54	mairiereyvroz@wanadoo.fr	21740222100014
+mairie:f7a5d755-65b9-4715-bf27-150369e151da	mairie	Mairie de La Côte-d'Arbroz		88 place de l'Église	74110	La Côte-d'Arbroz	46.18767	6.66721	04 50 75 71 09	mairie@lacotedarbroz.fr	21740091000014
+mairie:f801b419-596f-4a52-8cba-dace51ee44bc	mairie	Mairie de Viuz-en-Sallaz		1040 avenue de Savoie	74250	Viuz-en-Sallaz	46.14730	6.41051	04 50 36 80 39	accueil.population@viuz-en-sallaz.fr	21740311200014
+mairie:f89c61f5-30cd-43dd-95e1-a58785a7d9ac	mairie	Mairie de Foncine-le-Bas		1 place du Chalet	39520	Foncine-le-Bas	46.63910	6.03513	03 84 51 54 12	mairie@foncinelebas.fr	21390227300043
+mairie:f94754f1-e39a-4cd1-824d-c2569d7391bd	mairie	Mairie de Marlioz		1 place de la Mairie	74270	Marlioz	46.03148	6.00867	04 50 77 84 22	mairie@marlioz.fr	21740168600019
+mairie:f9ba10a1-3275-4d47-9fcf-8c272450b1aa	mairie	Mairie de Menthonnex-en-Bornes		21 place de la Mairie	74350	Menthonnex-en-Bornes	46.05304	6.17239	04 50 68 41 68	accueil@menthonnex-en-bornes.fr	21740177700016
+mairie:fa436ebe-1ead-4f54-8e08-ef9d19a73fe8	mairie	Mairie de Saint-Sixt		1 route du Village	74800	Saint-Sixt	46.05302	6.32930	04 50 03 17 12	accueil@saint-sixt.fr	21740253600015
+mairie:fac7da46-5c69-4f92-9978-7c6c74fdf236	mairie	Mairie de Boujailles		Place de la Mairie	25560	Boujailles	46.88842	6.07969	03 81 49 38 50	mairie@boujailles.fr	21250079700015
+mairie:fafc1ec9-cb95-4cdf-8ba3-3104dde4c528	mairie	Mairie de Septfontaines		2 rue de l'Église	25270	Septfontaines	46.98193	6.18330	03 81 89 50 00	mairie.septfontaine@orange.fr	21250541600017
+mairie:fb4b9d36-919a-4fa6-80a8-f5e63846483b	mairie	Mairie de Monnetier-Mornex		1722 route du Salève	74560	Monnetier-Mornex	46.16132	6.22790	04 50 39 60 12	accueil@monnetier-mornex.fr	21740185000011
+mairie:fd8346ae-ff9b-465f-ac9a-ade23d36d873	mairie	Mairie de Crouzet-Migette		Place du Niaud	25270	Crouzet-Migette	46.95670	6.01128	03 81 49 61 14	mairiecrouzetmigette@orange.fr	21250180300010
+mairie:ff1615a4-9366-445d-80de-982c7d9bd269	mairie	Mairie de Gex		77 rue de l'Horloge	01170	Gex	46.33397	6.05825	04 50 42 63 00	mairie@ville-gex.fr	21010173900014
+mairie:ff4b7eac-13fd-4f64-a768-f51c2ea8160a	mairie	Mairie de Saint-Jean-d'Aulps		1748 route des Grandes-Alpes	74430	Saint-Jean-d'Aulps	46.23280	6.65164	04 50 79 60 70	mairie@saintjeandaulps.fr	21740238700013
+uai:0010107L	ecole	ECOLE LE PETIT PRINCE		Rue de la Velle	01170	Ségny	46.29600	6.07358	04 50 41 64 63	ce.0010107L@ac-lyon.fr	
+uai:0010108M	ecole	Ecole primaire		Rue du Château	01170	Vesancy	46.34810	6.08925	04 50 42 32 13	ce.0010108M@ac-lyon.fr	
+uai:0010109N	ecole	Ecole primaire Jean Calas		Place de la Mairie	01210	Ferney-Voltaire	46.25668	6.10701	04 50 42 80 35	ce.0010109N@ac-lyon.fr	
+uai:0010110P	ecole	Ecole primaire Florian		1 avenue des Alpes	01210	Ferney-Voltaire	46.25772	6.11667	04 50 40 68 79	ce.0010110P@ac-lyon.fr	
+uai:0010112S	ecole	Ecole primaire		Chemin de Bejou	01210	Ornex	46.27621	6.09603	04 50 40 92 24	ce.0010112S@ac-lyon.fr	
+uai:0010116W	ecole	Ecole primaire Prégnin		61 rue du Fierney	01630	Saint-Genis-Pouilly	46.26696	6.03685	04 50 42 11 51	ce.0010116W@ac-lyon.fr	
+uai:0010117X	ecole	Ecole primaire Jacques Janier		Avenue des Genévriers	01220	Sauverny	46.30784	6.10472	04 50 41 10 75	ce.0010117X@ac-lyon.fr	
+uai:0010122C	ecole	Ecole primaire Yves de Tonnac		145 rue Saint Martin	01210	Versonnex	46.29629	6.10175	04 50 41 11 49	ce.0010122C@ac-lyon.fr	
+uai:0010130L	ecole	Ecole primaire Françoise Dolto		253 rue Saint Maurice	01170	Chevry	46.28124	6.03989	04 50 42 42 42	ce.0010130L@ac-lyon.fr	
+uai:0010131M	ecole	Ecole primaire Les Chardons Bleus		Chemin du Croux	01170	Crozet	46.27687	6.01760	04 50 41 02 71	ce.0010131M@ac-lyon.fr	
+uai:0010134R	ecole	Ecole maternelle Centre		138 rue du Mont Blanc	01220	Divonne-les-Bains	46.35590	6.14226	04 50 99 17 40	ce.0010134R@ac-lyon.fr	
+uai:0010137U	ecole	Ecole primaire Clément Chazalet		60 rue des Maures	01170	Echenevex	46.30827	6.03492	04 50 41 88 93	ce.0010137U@ac-lyon.fr	
+uai:0010297T	ecole	Ecole primaire privée Sainte Marie		Route de Saint Maurice	01170	Chevry	46.28205	6.04371	04 50 41 05 29	ce.0010297t@ac-lyon.fr	
+uai:0010381J	ecole	Ecole primaire privée Saint Vincent		20 rue de Gex	01210	Ferney-Voltaire	46.25943	6.10656	04 50 40 72 79	ce.0010381j@ac-lyon.fr	
+uai:0010830X	ecole	Ecole primaire privée Jeanne d'Arc		273 rue de Genève	01170	Gex	46.32971	6.05918	04 50 28 44 10	ce.0010830x@ac-lyon.fr	
+uai:0010931G	ecole	Ecole maternelle Le Jura		200 rue Jules Ferry	01630	Saint-Genis-Pouilly	46.24340	6.02343	04 50 42 03 74	ce.0010931G@ac-lyon.fr	
+uai:0010982M	ecole	Ecole élémentaire Le Lion		2 rue des Ecoles	01630	Saint-Genis-Pouilly	46.24460	6.02918	04 50 42 14 26	ce.0010982M@ac-lyon.fr	
+uai:0010983N	ecole	Ecole maternelle Le Lion		2 rue des écoles	01630	Saint-Genis-Pouilly	46.24460	6.02918	04 50 42 03 21	ce.0010983N@ac-lyon.fr	
+uai:0010992Y	ecole	Ecole primaire		64 avenue Perdtemps	01170	Gex	46.33606	6.05829	04 50 41 57 84	ce.0010992Y@ac-lyon.fr	
+uai:0010993Z	ecole	Ecole élémentaire Les Vertes Campagnes		143 rue des Vertes Campagnes	01170	Gex	46.32508	6.05235	04 50 41 77 67	ce.0010993Z@ac-lyon.fr	
+uai:0011017A	ecole	Ecole primaire intercommunale Jean de la Fontaine		Chemin de la planche brulée	01210	Ferney-Voltaire	46.25475	6.09537	04 50 40 61 91	ce.0011017A@ac-lyon.fr	
+uai:0011038Y	ecole	Ecole maternelle Parozet		Rue de l'Oudar	01170	Gex	46.33863	6.06730	04 50 41 94 02	ce.0011038Y@ac-lyon.fr	
+uai:0011045F	ecole	Ecole primaire Les Grands Chênes		36 impasse Gaston Laverrière	01280	Prévessin-Moëns	46.26623	6.07729	04 50 40 70 53	ce.0011045F@ac-lyon.fr	
+uai:0011107Y	ecole	Ecole élémentaire Centre		133 rue du Mont Blanc	01220	Divonne-les-Bains	46.35561	6.14288	04 50 20 02 65	ce.0011107Y@ac-lyon.fr	
+uai:0011131Z	ecole	Ecole élementaire Le Jura		200 rue Jules Ferry	01630	Saint-Genis-Pouilly	46.24340	6.02343	04 50 42 00 96	ce.0011131Z@ac-lyon.fr	
+uai:0011218U	ecole	Ecole primaire Arbère		805 rue d'Arbère	01220	Divonne-les-Bains	46.34812	6.12866	04 50 20 29 57	ce.0011218U@ac-lyon.fr	
+uai:0011262S	ecole	Ecole élémentaire Parozet		Rue de l'Oudar	01170	Gex	46.33844	6.06684	04 50 42 32 40	ce.0011262S@ac-lyon.fr	
+uai:0011339A	ecole	ECOLE DU VERGER		302 rue Joseph LEGER	01170	Cessy	46.31739	6.06946	04 50 41 98 06	ce.0011339A@ac-lyon.fr	
+uai:0011340B	ecole	Ecole élémentaire		215 rue Joseph Léger	01170	Cessy	46.31793	6.06852	04 50 41 57 32	ce.0011340B@ac-lyon.fr	
+uai:0011390F	ecole	Ecole primaire publique La Bretonniere		650 route de Mategnin	01280	Prévessin-Moëns	46.25126	6.07390	04 50 42 71 65	ce.0011390F@ac-lyon.fr	
+uai:0011393J	ecole	Ecole élémentaire privée Saint-Joseph		345 chemin de la Toupe	01220	Divonne-les-Bains	46.36358	6.10776	04 50 28 96 13	ce.0011393j@ac-lyon.fr	
+uai:0011397N	ecole	ECOLE PRIMAIRE  PRIVEE LES PETITS POLYGLOTTES		15 chemin de Vireloup	01210	Ferney-Voltaire	46.25863	6.12000	04 50 42 49 57	ce.0011397n@ac-lyon.fr	
+uai:0011404W	ecole	Ecole primaire publique Boby Lapointe		110 rue Boby Lapointe	01630	Saint-Genis-Pouilly	46.24972	6.02850	04 50 99 91 90	ce.0011404W@ac-lyon.fr	
+uai:0011406Y	ecole	Ecole primaire Guy de Maupassant		240 rue Guy De Maupassant	01220	Divonne-les-Bains	46.36206	6.13988	04 50 28 73 84	ce.0011406Y@ac-lyon.fr	
+uai:0011412E	ecole	L'ECOLE ARC-EN-CIEL		137 rue de Villard	01210	Ornex	46.28285	6.08500		ce.0011412E@ac-lyon.fr	
+uai:0011419M	ecole	ECOLE PRIMAIRE PUBLIQUE ALICE		Rue Atlas	01280	Prévessin-Moëns	46.25723	6.07171	04 50 40 98 99	ce.0011419M@ac-lyon.fr	
+uai:0011423S	ecole	Ecole Montessori Les Tournesols		87 avenue Marcel Anthonioz	01220	Divonne-les-Bains	46.35460	6.14021		ce.0011423s@ac-lyon.fr	
+uai:0011432B	ecole	Ecole primaire publique la Diamanterie		431 rue Simone Veil	01630	Saint-Genis-Pouilly	46.23956	6.02615	04 50 59 32 81	ce.0011432B@ac-lyon.fr	
+uai:0011440K	ecole	Ecole maternelle privée bilingue Montessori Les Tournesols		617 rue Saint Maurice	01170	Chevry	46.28258	6.04332		ce.0011440k@ac-lyon.fr	
+uai:0011451X	ecole	ECOLE ALTERNATIVE DU PAYS DE GEX		289 route de Ségny	01280	Prévessin-Moëns	46.28175	6.06823	06 29 34 10 63	ce.0011451x@ac-lyon.fr	
+uai:0011471U	ecole	Ecole ouVerte		115 rue de Pouilly	01630	Saint-Genis-Pouilly	46.25299	6.03144			
+uai:0011494U	ecole	Ecole maternelle de Vaise		410 route Blanche	01170	Ségny	46.29625	6.07517		ce.0011494U@ac-lyon.fr	
+uai:0250158L	ecole	Ecole maternelle intercommunale Vallée du Drugeon		2 rue Augustin Fauconnet	25560	Bannans	46.88560	6.23747	03 81 49 85 56	ce.0250158L@ac-besancon.fr	
+uai:0250313E	ecole	Ecole primaire		2 route du Crêt	25160	Remoray-Boujeons	46.75058	6.20470	03 81 69 28 26	ce.0250313E@ac-besancon.fr	
+uai:0250329X	ecole	Ecole élémentaire		1  PLACE DE L'EGLISE	25520	Bugny	46.99512	6.35353	03 81 39 63 06	ce.0250329X@ac-besancon.fr	
+uai:0250338G	ecole	Ecole primaire		Place Don Lessus	25300	Chaffois	46.91120	6.27285	03 81 39 36 55	ce.0250338G@ac-besancon.fr	
+uai:0250348T	ecole	Ecole primaire		2 route des Paturages	25240	Chapelle-des-Bois	46.59882	6.11549	03 81 69 12 31	ce.0250348T@ac-besancon.fr	
+uai:0250349U	ecole	Ecole primaire		1 place DE L'ECOLE	25270	Chapelle-d'Huin	46.93215	6.16755	03 81 49 53 29	ce.0250349U@ac-besancon.fr	
+uai:0250368P	ecole	Pôle scolaire Louise et René ROBBE		1 rue des Prés Parrets	25240	Chaux-Neuve	46.67756	6.13483	03 81 49 17 22	ce.0250368P@ac-besancon.fr	
+uai:0250429F	ecole	Ecole élémentaire		6 rue de l'Ecole	25300	Dommartin	46.92344	6.30793	03 81 46 66 85	ce.0250429F@ac-besancon.fr	
+uai:0250504M	ecole	Ecole maternelle les Myrtillons		15 rue de la Gare	25560	Frasne	46.85703	6.15971	03 81 89 72 77	ce.0250504M@ac-besancon.fr	
+uai:0250548K	ecole	Ecole primaire les Gras		5 rue de l'Abbé Monnin	25790	Les Gras	46.99569	6.54369	03 81 68 84 83	ce.0250548K@ac-besancon.fr	
+uai:0250569H	ecole	Ecole primaire Les Champs Jolis		Place de l'Ecole	25300	Houtaud	46.91430	6.31453	03 81 39 67 31	ce.0250569H@ac-besancon.fr	
+uai:0250580V	ecole	Groupe Scolaire		4 rue des Ecoles	25370	Jougne	46.74438	6.37809	03 81 49 00 86	ce.0250580V@ac-besancon.fr	
+uai:0250585A	ecole	Ecole primaire intercommunale des Deux Lacs		8 rue du Lac	25160	Labergement-Sainte-Marie	46.77131	6.27859	03 81 69 37 11	ce.0250585A@ac-besancon.fr	
+uai:0250636F	ecole	Ecole primaire		20 rue Guimard	25650	Maisons-du-Bois-Lièvremont	46.97185	6.42211	03 81 38 15 20	ce.0250636F@ac-besancon.fr	
+uai:0250640K	ecole	Ecole primaire intercommunale Louis Thibert		52 GRANDE RUE	25160	Malbuisson	46.79909	6.30456	03 81 69 37 37	ce.0250640K@ac-besancon.fr	
+uai:0250662J	ecole	Ecole élémentaire intercommunale du Mont d'Or		16 rue du Village	25370	Métabief	46.77394	6.35009	03 81 49 15 82	ce.0250662J@ac-besancon.fr	
+uai:0250727E	ecole	Ecole primaire le Bois Joli		1 CHEMIN DU PRE LORRAIN	25240	Mouthe	46.70720	6.18710	03 81 69 24 34	ce.0250727E@ac-besancon.fr	
+uai:0250759P	ecole	Ecole primaire intercommunale		11 rue Polluot	25520	Ouhans	46.99600	6.28803	03 81 69 93 94	ce.0250759P@ac-besancon.fr	
+uai:0250760R	ecole	Ecole primaire intercommunale		17 rue des Ecoles	25160	Oye-et-Pallet	46.85427	6.33237	03 81 89 46 27	ce.0250760R@ac-besancon.fr	
+uai:0250779L	ecole	Ecole élémentaire Cyril Clerc		14 rue de la Gare	25300	Pontarlier	46.90231	6.35388	03 81 39 53 03	ce.0250779L@ac-besancon.fr	
+uai:0250783R	ecole	Ecole primaire Joliot Curie		11 rue de la Libération	25300	Pontarlier	46.91570	6.34309	03 81 39 52 91	ce.0250783R@ac-besancon.fr	
+uai:0250789X	ecole	Ecole maternelle Henri Cordier		6 rue du Commandant Valentin	25300	Pontarlier	46.90312	6.36086	03 81 39 28 95	ce.0250789X@ac-besancon.fr	
+uai:0250792A	ecole	Ecole maternelle Pareuses		15 rue des Pareuses	25300	Pontarlier	46.90643	6.36201	03 81 39 08 82	ce.0250792A@ac-besancon.fr	
+uai:0250795D	ecole	Ecole maternelle Vauthier		3 rue Victor Hugo	25300	Pontarlier	46.90839	6.34724	03 81 46 54 30	ce.0250795D@ac-besancon.fr	
+uai:0250829R	ecole	Ecole primaire		16 rue Saint Jean	25370	Rochejean	46.74565	6.29371	03 81 49 93 66	ce.0250829R@ac-besancon.fr	
+uai:0250849M	ecole	Ecole primaire		8 rue du Stade	25300	Granges-Narboz	46.87927	6.30599	03 81 39 67 41	ce.0250849M@ac-besancon.fr	
+uai:0250892J	ecole	Ecole primaire		950 route du Val	25520	Val-d'Usiers	46.95691	6.26423	03 81 46 80 01	ce.0250892J@ac-besancon.fr	
+uai:0250937H	ecole	Ecole primaire intercommunale de la Haute-Joux		4 lieu-dit Pyramide	25160	Vaux-et-Chantegrue	46.81076	6.25076	03 81 69 64 29	ce.0250937H@ac-besancon.fr	
+uai:0250955C	ecole	Ecole primaire Varisienne		16 rue de Franche-Comté	25300	Verrières-de-Joux	46.89661	6.44986	03 81 69 49 55	ce.0250955C@ac-besancon.fr	
+uai:0250970U	ecole	Ecole primaire		2 place de la Mairie	25270	Villeneuve-d'Amont	46.93922	6.03217	03 81 49 54 78	ce.0250970U@ac-besancon.fr	
+uai:0250984J	ecole	Ecole primaire		10 BIS RUE DE PONTARLIER	25300	Vuillecin	46.93738	6.32569	03 81 46 61 27	ce.0250984J@ac-besancon.fr	
+uai:0251098H	ecole	Ecole maternelle Raymond Faivre		33 rue Jean Monnet	25300	Pontarlier	46.89941	6.35411	03 81 39 35 70	ce.0251098H@ac-besancon.fr	
+uai:0251225W	ecole	Ecole primaire Louis Pergaud		35 rue de Doubs	25300	Pontarlier	46.91172	6.35294	03 81 46 72 34	ce.0251225W@ac-besancon.fr	
+uai:0251226X	ecole	Ecole élémentaire intercommunale Vallée du Drugeon		7 route de Creuse	25560	La Rivière-Drugeon	46.86631	6.21166	03 81 89 87 71	ce.0251226X@ac-besancon.fr	
+uai:0251251Z	ecole	Ecole primaire privée Sainte Jeanne Antide		5  GRANDE RUE	25160	Labergement-Sainte-Marie	46.77435	6.28155	03 81 69 36 36	ce.0251251z@ac-besancon.fr	
+uai:0251252A	ecole	Ecole primaire privée Sainte Jeanne d'Arc		17 rue de Pontarlier	25270	Levier	46.95407	6.12051	03 81 49 52 27	ce.0251252a@ac-besancon.fr	
+uai:0251260J	ecole	Ecole primaire privée du Sacré-Coeur		19 rue Cart Broumet	25240	Mouthe	46.71017	6.19103	03 81 69 28 13	ce.0251260j@ac-besancon.fr	
+uai:0251306J	ecole	Ecole élémentaire Vauthier		6 rue Antoine Patel	25300	Pontarlier	46.90745	6.34705	03 81 46 73 67	ce.0251306J@ac-besancon.fr	
+uai:0251333N	ecole	Ecole élémentaire Xavier Marmier		16 rue de la Gare	25560	Frasne	46.85770	6.15922	03 81 49 83 74	ce.0251333N@ac-besancon.fr	
+uai:0251360T	ecole	Ecole primaire Du Jura Vert		1 place de la Mairie	25560	Boujailles	46.88865	6.07880	03 81 49 38 07	ce.0251360T@ac-besancon.fr	
+uai:0251443H	ecole	Ecole maternelle Gaston Dubiez		2 rue de l'Eglise	25300	Doubs	46.92719	6.34864	03 81 39 23 02	ce.0251443H@ac-besancon.fr	
+uai:0251444J	ecole	Ecole élémentaire		2B rue de l'Eglise	25300	Doubs	46.92672	6.34870	03 81 46 68 31	ce.0251444J@ac-besancon.fr	
+uai:0251448N	ecole	Ecole primaire Louis Pergaud		Rue de Salins	25270	Levier	46.95313	6.11683	03 81 89 53 33	ce.0251448N@ac-besancon.fr	
+uai:0251509E	ecole	Ecole maternelle René-Claude Robbe		40 route de Lausanne	25370	Les Hôpitaux-Neufs	46.77352	6.37723	03 81 49 02 10	ce.0251509E@ac-besancon.fr	
+uai:0251518P	ecole	Ecole primaire privée Saint Joseph		3 place Roger Salengro	25300	Pontarlier	46.90317	6.35233	03 81 39 13 72	ce.0251518p@ac-besancon.fr	
+uai:0251546V	ecole	Ecole primaire Charles Péguy		3 rue Pascal	25300	Pontarlier	46.91484	6.35746	03 81 39 45 24	ce.0251546V@ac-besancon.fr	
+uai:0251561L	ecole	Ecole élémentaire Henri Cordier		6 rue du Commandant Valentin	25300	Pontarlier	46.90339	6.36073	03 81 39 19 12	ce.0251561L@ac-besancon.fr	
+uai:0251618Y	ecole	Ecole primaire		19 rue Le Frambourg	25300	La Cluse-et-Mijoux	46.87247	6.38235	09 83 79 99 13	ce.0251618Y@ac-besancon.fr	
+uai:0251698K	ecole	Ecole primaire		3 rue des Tilleuls	25300	Arçon	46.94720	6.37733	03 81 39 60 71	ce.0251698K@ac-besancon.fr	
+uai:0251699L	ecole	Ecole primaire		36 GRANDE RUE	25300	Les Fourgs	46.83509	6.39970	03 81 69 52 74	ce.0251699L@ac-besancon.fr	
+uai:0390410J	ecole	Ecole primaire		Route d'Arsurette	39250	Arsure-Arsurette	46.72081	6.08006	03 84 51 10 67	ce.0390410J@ac-besancon.fr	
+uai:0390413M	ecole	Ecole primaire		10 A rue du Magasin	39250	Censeau	46.81520	6.06411	03 84 51 31 31	ce.0390413M@ac-besancon.fr	
+uai:0390424Z	ecole	Ecole primaire		4 rue de Champagnole	39250	Mignovillard	46.79169	6.12683	03 84 51 35 89	ce.0390424Z@ac-besancon.fr	
+uai:0390427C	ecole	Ecole primaire		Rue Gilbert Cousin	39250	Nozeroy	46.77884	6.04567	03 84 51 16 35	ce.0390427C@ac-besancon.fr	
+uai:0390441T	ecole	Ecole primaire		46 GRANDE RUE	39460	Foncine-le-Haut	46.65785	6.07091	03 84 51 96 31	ce.0390441T@ac-besancon.fr	
+uai:0390697W	ecole	Ecole primaire		4301 route Fontaines	39400	Bellefontaine	46.55794	6.06575	03 84 33 57 46	ce.0390697W@ac-besancon.fr	
+uai:0390698X	ecole	Ecole primaire		259 rue des Couenneaux	39220	Bois-d'Amont	46.53644	6.13862	03 84 60 90 32	ce.0390698X@ac-besancon.fr	
+uai:0390703C	ecole	Ecole primaire		46 route Blanche	39400	Morbier	46.53584	6.01480	03 84 33 06 82	ce.0390703C@ac-besancon.fr	
+uai:0390708H	ecole	Ecole maternelle Centre		5 quai des Ecoles	39400	Hauts de Bienne	46.52116	6.02201	03 84 33 39 97	ce.0390708H@ac-besancon.fr	
+uai:0390712M	ecole	Ecole primaire		211 rue du Moine Manon	39220	Prémanon	46.46233	6.03150	03 84 60 76 19	ce.0390712M@ac-besancon.fr	
+uai:0390715R	ecole	Ecole élémentaire		165 rue des Ecoles	39220	Les Rousses	46.48339	6.05763	03 84 60 01 15	ce.0390715R@ac-besancon.fr	
+uai:0390864C	ecole	Ecole primaire privée Notre-Dame		1  PLACE NOTRE DAME	39400	Hauts de Bienne	46.52053	6.02411	03 84 33 14 93	notredameec.morez@scolafc.org	
+uai:0390871K	ecole	Ecole primaire privée Notre-Dame des Neiges		64 rue du Couvent	39220	Les Rousses	46.48564	6.05926	03 84 60 04 55	ecolenotredamedesneiges@scolafc.org	
+uai:0390891G	ecole	Ecole maternelle		141 rue des Ecoles	39220	Les Rousses	46.48332	6.05756	03 84 60 03 96	ce.0390891G@ac-besancon.fr	
+uai:0390989N	ecole	Ecole maternelle Sur Le Puits		10 avenue LOUIS PAGET	39400	Hauts de Bienne	46.52179	6.02948	03 84 33 33 66	ce.0390989N@ac-besancon.fr	
+uai:0390991R	ecole	Ecole élémentaire Sur le Puits		10 avenue LOUIS PAGET	39400	Hauts de Bienne	46.52195	6.02924	03 84 33 26 74	ce.0390991R@ac-besancon.fr	
+uai:0391059P	ecole	Ecole élémentaire Centre		110 rue de la République	39400	Hauts de Bienne	46.52174	6.02230	03 84 33 39 84	ce.0391059P@ac-besancon.fr	
+uai:0740167E	ecole	Ecole primaire publique Pralong LE REPOSOIR		48 chemin de Fréchet	74950	Le Reposoir	46.01105	6.53440	04 50 98 64 40	ce.0740167E@ac-grenoble.fr	
+uai:0740170H	ecole	Ecole élémentaire publique Tom Morel ST SIGISMOND		Sous la Pallaz	74300	Saint-Sigismond	46.07555	6.61179	04 50 34 34 69	ce.0740170H@ac-grenoble.fr	
+uai:0740172K	ecole	Ecole maternelle publique Du Cretet SCIONZIER		2 rue du Crétet	74950	Scionzier	46.05671	6.55241	04 50 96 11 70	ce.0740172K@ac-grenoble.fr	
+uai:0740174M	ecole	Ecole primaire publique LA VERNAZ		Chef Lieu	74200	La Vernaz	46.31670	6.59503	04 50 72 14 30	ce.0740174M@ac-grenoble.fr	
+uai:0740175N	ecole	Ecole élémentaire publique des Champs Marmo SEYTROUX		289 route des Champs Marmo	74430	Seytroux	46.24921	6.62141	04 50 74 80 34	ce.0740175N@ac-grenoble.fr	
+uai:0740176P	ecole	Ecole primaire publique BOGEVE		7 place de la Mairie	74250	Bogève	46.19345	6.42918	04 50 36 63 66	ce.0740176P@ac-grenoble.fr	
+uai:0740177R	ecole	Ecole élémentaire publique BOEGE		46 rue de la Menoge	74420	Boëge	46.20757	6.40589	04 50 39 12 66	ce.0740177R@ac-grenoble.fr	
+uai:0740178S	ecole	Ecole élémentaire publique BURDIGNIN		43 rue de la Nativité	74420	Burdignin	46.22075	6.42293	04 50 39 03 66	ce.0740178S@ac-grenoble.fr	
+uai:0740179T	ecole	Ecole primaire publique HABERE-LULLIN		392 route du Pont Neuf	74420	Habère-Lullin	46.23387	6.45056	04 50 31 01 35	ce.0740179T@ac-grenoble.fr	
+uai:0740180U	ecole	Ecole primaire publique HABERE-POCHE		60 rue Vion-net des Ecules	74420	Habère-Poche	46.24980	6.47189	04 50 82 36 56	ce.0740180U@ac-grenoble.fr	
+uai:0740182W	ecole	Ecole élémentaire publique SAINT ANDRE DE BOEGE		Chef Lieu	74420	Saint-André-de-Boëge	46.19062	6.39564	04 50 39 02 80	ce.0740182W@ac-grenoble.fr	
+uai:0740190E	ecole	Ecole élémentaire publique Bois Jolivet BONNEVILLE		342 rue d'Andey	74130	Bonneville	46.07725	6.40378	04 50 97 02 08	ce.0740190E@ac-grenoble.fr	
+uai:0740192G	ecole	Ecole primaire publique CRUSEILLES		Rue des Prés Longs	74350	Cruseilles	46.03025	6.10309	04 50 44 10 09	ce.0740192G@ac-grenoble.fr	
+uai:0740194J	ecole	Ecole élémentaire publique ALLONZIER-LA-CAILLE		141 route Sous le Mont	74350	Allonzier-la-Caille	46.00225	6.11627	04 50 46 82 67	ce.0740194J@ac-grenoble.fr	
+uai:0740196L	ecole	Ecole primaire publique ANDILLY		992 route du Mont Sion	74350	Andilly	46.06875	6.07410	04 50 44 12 85	ce.0740196L@ac-grenoble.fr	
+uai:0740198N	ecole	Ecole primaire publique CERCIER		Chef Lieu	74350	Cercier	46.02638	6.05018	04 50 77 45 16	ce.0740198N@ac-grenoble.fr	
+uai:0740199P	ecole	Ecole primaire publique CERNEX		38 route du château	74350	Cernex	46.07189	6.04118	04 50 44 20 37	ce.0740199P@ac-grenoble.fr	
+uai:0740201S	ecole	Ecole primaire publique COPPONEX		34 passage de l'Ecole	74350	Copponex	46.05136	6.07208	04 50 44 04 79	ce.0740201S@ac-grenoble.fr	
+uai:0740202T	ecole	Ecole primaire publique MENTHONNEX EN BORNES		Chef Lieu	74350	Menthonnex-en-Bornes	46.05195	6.17248	04 50 68 05 62	ce.0740202T@ac-grenoble.fr	
+uai:0740206X	ecole	Ecole élémentaire publique VILLY-LE-BOUVERET		Chef Lieu	74350	Villy-le-Bouveret	46.04236	6.16129	04 50 68 08 91	ce.0740206X@ac-grenoble.fr	
+uai:0740207Y	ecole	Ecole primaire publique LE SAPPEY   VOVRAY EN BORNES		350 rue du Chef Lieu	74350	Vovray-en-Bornes	46.06416	6.14258	04 50 44 02 61	ce.0740207Y@ac-grenoble.fr	
+uai:0740210B	ecole	Ecole primaire publique De La Colline BALLAISON		85 impasse du pré Bellet	74140	Ballaison	46.29868	6.32760	09 67 29 11 64	ce.0740210B@ac-grenoble.fr	
+uai:0740213E	ecole	Ecole primaire publique BONS EN CHABLAIS		Rue de l'Avenir	74890	Bons-en-Chablais	46.26595	6.36608	04 50 39 40 94	ce.0740213E@ac-grenoble.fr	
+uai:0740217J	ecole	Ecole primaire publique BRENTHONNE		141 route de Morzier	74890	Brenthonne	46.27279	6.39626	04 50 36 36 06	ce.0740217J@ac-grenoble.fr	
+uai:0740220M	ecole	Ecole primaire publiqe Excenevex-Yvoire EXCENEVEX		119 chemin des Prillets	74140	Excenevex	46.35396	6.35035	04 50 72 89 16	ce.0740220M@ac-grenoble.fr	
+uai:0740221N	ecole	Ecole élémentaire publique Bernard Lacroix FESSY		236 rue de l'Eglise	74890	Fessy	46.27641	6.41387	04 50 36 19 00	ce.0740221N@ac-grenoble.fr	
+uai:0740222P	ecole	Ecole primaire publique LOISIN		548 rue de Vidonne	74140	Loisin	46.28160	6.31342	04 50 94 18 40	ce.0740222P@ac-grenoble.fr	
+uai:0740224S	ecole	Ecole primaire publique LULLY		205 route du Petit Lac	74890	Lully	46.28695	6.41581	04 50 39 42 22	ce.0740224S@ac-grenoble.fr	
+uai:0740225T	ecole	Ecole primaire publique MASSONGY		11 chemin de Brue	74140	Massongy	46.31690	6.33784	04 50 35 45 75	ce.0740225T@ac-grenoble.fr	
+uai:0740227V	ecole	Ecole primaire publique MESSERY		7 rue Des Moley	74140	Messery	46.34992	6.29434	04 50 94 72 62	ce.0740227V@ac-grenoble.fr	
+uai:0740233B	ecole	Ecole primaire publique Mur Blanc EVIAN LES BAINS		Avenue des Grottes	74500	Evian-les-Bains	46.40085	6.60631	04 50 75 00 41	ce.0740233B@ac-grenoble.fr	
+uai:0740235D	ecole	Ecole maternelle publique Le Centre EVIAN LES BAINS		22 avenue des Sources	74500	Evian-les-Bains	46.39996	6.59147	04 50 75 25 54	ce.0740235D@ac-grenoble.fr	
+uai:0740239H	ecole	Ecole primaire publique BERNEX		688 route du Télésiège	74500	Bernex	46.35707	6.68368	04 50 73 60 57	ce.0740239H@ac-grenoble.fr	
+uai:0740241K	ecole	Ecole primaire publique Les Sources CHAMPANGES		121 route du Stade	74500	Champanges	46.36967	6.55029	04 50 73 48 65	ce.0740241K@ac-grenoble.fr	
+uai:0740244N	ecole	Ecole élémentaire publique FETERNES		22 chemin du Biollet	74500	Féternes	46.35176	6.56452	04 50 73 46 26	ce.0740244N@ac-grenoble.fr	
+uai:0740246R	ecole	Ecole primaire publique LARRINGES		160 chemin du Jardy	74500	Larringes	46.37007	6.57230	04 50 73 49 85	ce.0740246R@ac-grenoble.fr	
+uai:0740301A	ecole	Ecole primaire publique MAXILLY SUR LEMAN		Rue du Miroir	74500	Maxilly-sur-Léman	46.39893	6.63114	04 50 75 03 50	ce.0740301A@ac-grenoble.fr	
+uai:0740303C	ecole	Ecole primaire publique Robert Magnin NEUVECELLE		Chemin de Chez Duret	74500	Neuvecelle	46.39434	6.60564	04 50 75 16 01	ce.0740303C@ac-grenoble.fr	
+uai:0740305E	ecole	Ecole élémentaire publique Simone Veil PUBLIER		281 rue du Belvédère	74500	Publier	46.38946	6.54523	04 50 70 82 84	ce.0740305E@ac-grenoble.fr	
+uai:0740306F	ecole	Ecole primaire publique Saint-Exupéry PUBLIER		787 avenue de la Rive	74500	Publier	46.39402	6.53707	04 50 70 04 12	ce.0740306F@ac-grenoble.fr	
+uai:0740308H	ecole	Ecole primaire publique André Zénoni ST GINGOLPH		2 rue du 23 Juillet 1944	74500	Saint-Gingolph	46.39289	6.80144	04 50 76 72 79	ce.0740308H@ac-grenoble.fr	
+uai:0740310K	ecole	Ecole primaire publique Chef Lieu ST PAUL-EN-CHABLAIS		59 rue de Blonay	74500	Saint-Paul-en-Chablais	46.37963	6.63035	04 50 75 18 66	ce.0740310K@ac-grenoble.fr	
+uai:0740313N	ecole	Ecole primaire publique THOLLON-LES-MEMISES		139 rue Saint-Roch	74500	Thollon-les-Mémises	46.38991	6.69857	04 50 83 11 99	ce.0740313N@ac-grenoble.fr	
+uai:0740314P	ecole	Ecole primaire publique VINZIER		21 place de la mairie	74500	Vinzier	46.34992	6.61860	04 50 73 69 60	ce.0740314P@ac-grenoble.fr	
+uai:0740337P	ecole	Ecole élémentaire publique Robert Chamel VALLORCINE		132 route des Confins du Valais	74660	Vallorcine	46.03440	6.93282	04 50 54 62 84	ce.0740337P@ac-grenoble.fr	
+uai:0740342V	ecole	Ecole maternelle publique Laurent Molliex CLUSES		73 avenue de la Gare	74300	Cluses	46.06148	6.58084	04 50 96 69 84	ce.0740342V@ac-grenoble.fr	
+uai:0740354H	ecole	Ecole primaire publique Serveray ARACHES LA FRASSE		151 route Mont Favy	74300	Arâches-la-Frasse	46.02687	6.63346	04 50 90 01 45	ce.0740354H@ac-grenoble.fr	
+uai:0740355J	ecole	Ecole primaire publique CHATILLON SUR CLUSES		Chef Lieu	74300	Châtillon-sur-Cluses	46.08768	6.58326	04 50 34 25 90	ce.0740355J@ac-grenoble.fr	
+uai:0740357L	ecole	Ecole élémentaire publique MAGLAND		80 place de l'Eglise	74300	Magland	46.02072	6.61979	04 50 34 70 01	ce.0740357L@ac-grenoble.fr	
+uai:0740360P	ecole	Ecole élémentaire publique Gravin MAGLAND		1560 route de Vely	74300	Magland	46.00353	6.61978	04 50 34 70 82	ce.0740360P@ac-grenoble.fr	
+uai:0740365V	ecole	Ecole maternelle publique MARNAZ		13 avenue de la Libération	74460	Marnaz	46.06096	6.52666	04 50 96 41 36	ce.0740365V@ac-grenoble.fr	
+uai:0740366W	ecole	Ecole élémentaire publique NANCY SUR CLUSES		219 rue de la Mairie	74300	Nancy-sur-Cluses	46.04247	6.58069	04 50 90 94 55	ce.0740366W@ac-grenoble.fr	
+uai:0740397E	ecole	Ecole primaire publique MARLIOZ		40 chemin de la Perouse	74270	Marlioz	46.03231	6.01034	04 50 77 87 81	ce.0740397E@ac-grenoble.fr	
+uai:0740402K	ecole	Ecole primaire publique Le Molan-Joran REIGNIER ESERY		480 rue des Ecoles	74930	Reignier-Esery	46.13538	6.26708	04 50 43 87 16	ce.0740402K@ac-grenoble.fr	
+uai:0740459X	ecole	Ecole primaire publique VILLY-LE-PELLOUX		42 impasse de la Mairie	74350	Villy-le-Pelloux	46.00028	6.13306	04 50 46 85 96	ce.0740459X@ac-grenoble.fr	
+uai:0740522R	ecole	Ecole élémentaire publique Marianne Cohn ANNEMASSE		14 rue Aristide Briand	74100	Annemasse	46.19197	6.23913	04 50 37 25 70	ce.0740522R@ac-grenoble.fr	
+uai:0740523S	ecole	Ecole maternelle publique Marianne Cohn ANNEMASSE		2 rue Léon Guersillon	74100	Annemasse	46.19081	6.23788	04 50 92 11 04	ce.0740523S@ac-grenoble.fr	
+uai:0740524T	ecole	Ecole élémentaire publique Les Hutins ANNEMASSE		12 rue de l'Annexion	74100	Annemasse	46.18587	6.23932	04 50 06 99 30	ce.0740524T@ac-grenoble.fr	
+uai:0740526V	ecole	Ecole maternelle publique Les Hutins ANNEMASSE		20 rue de l'Annexion	74100	Annemasse	46.18556	6.24087	04 50 06 99 31	ce.0740526V@ac-grenoble.fr	
+uai:0740529Y	ecole	Ecole maternelle publique Jean Mermoz ANNEMASSE		14 rue du18 août	74100	Annemasse	46.19433	6.25044	04 50 95 82 67	ce.0740529y@ac-grenoble.fr	
+uai:0740530Z	ecole	Ecole primaire publique La Fraternité AMBILLY		4 rue Marguerite Yourcenar	74100	Ambilly	46.19677	6.22850	04 50 38 57 97	ce.0740530Z@ac-grenoble.fr	
+uai:0740531A	ecole	Ecole primaire publique La Paix AMBILLY		Rue de la Paix	74100	Ambilly	46.19607	6.22094	04 50 38 31 31	ce.0740531A@ac-grenoble.fr	
+uai:0740532B	ecole	Ecole primaire publique ARTHAZ PONT NOTRE DAME		118 route du Pont Notre Dame	74380	Arthaz-Pont-Notre-Dame	46.15911	6.26969	04 50 36 01 32	ce.0740532B@ac-grenoble.fr	
+uai:0740534D	ecole	Ecole primaire publique BONNE		121 route des Alluaz	74380	Bonne	46.16809	6.32145	04 50 39 20 84	ce.0740534D@ac-grenoble.fr	
+uai:0740543N	ecole	Ecole primaire publique Du Salève GAILLARD		11 rue du Martinet	74240	Gaillard	46.18220	6.20219	04 50 39 73 00	ce.0740543N@ac-grenoble.fr	
+uai:0740544P	ecole	Ecole élémentaire publique Des Voirons GAILLARD		6 cours de la République	74240	Gaillard	46.18487	6.20774	04 50 39 71 10	ce.0740544P@ac-grenoble.fr	
+uai:0740545R	ecole	Ecole maternelle publique Bossonnets GAILLARD		20 bis rue du 18 Août	74240	Gaillard	46.18645	6.21040	04 50 38 15 16	ce.0740545R@ac-grenoble.fr	
+uai:0740546S	ecole	Ecole primaire publique JUVIGNY		Route de l'Epine	74100	Juvigny	46.21826	6.28303	04 50 37 09 88	ce.0740546S@ac-grenoble.fr	
+uai:0740548U	ecole	Ecole primaire publique LUCINGES		116 place de l'église	74380	Lucinges	46.18977	6.31674	04 50 43 32 07	ce.0740548U@ac-grenoble.fr	
+uai:0740549V	ecole	Ecole primaire publique MACHILLY		45 route des Acacias	74140	Machilly	46.25102	6.33267	04 50 94 65 55	ce.0740549V@ac-grenoble.fr	
+uai:0740550W	ecole	Ecole élémentaire publique ST CERGUES		1011 rue des Allobroges	74140	Saint-Cergues	46.23603	6.32166	04 50 43 56 71	ce.0740550W@ac-grenoble.fr	
+uai:0740552Y	ecole	Ecole primaire publique René Cassin VETRAZ-MONTHOUX		2-4 chemin de l'église	74100	Vétraz-Monthoux	46.17375	6.26022	04 57 43 87 29	ce.0740552Y@ac-grenoble.fr	
+uai:0740554A	ecole	Ecole primaire publique Françoise Dolto VETRAZ MONTHOUX		110C route de Taninges	74100	Vétraz-Monthoux	46.18789	6.26976	04 50 37 65 57	ce.0740554A@ac-grenoble.fr	
+uai:0740555B	ecole	Ecole élémentaire publique Centre VILLE-LA-GRAND		9 place des Enfants du Monde	74100	Ville-la-Grand	46.20229	6.24806	04 50 37 16 10	ce.0740555B@ac-grenoble.fr	
+uai:0740557D	ecole	Ecole maternelle publique Les Pottières VILLE-LA-GRAND		3 rue de la Pottière	74100	Ville-la-Grand	46.19910	6.25751	04 50 37 39 19	ce.0740557D@ac-grenoble.fr	
+uai:0740560G	ecole	Ecole primaire publique François Hugo LE BIOT		1706 route du Chef Lieu	74430	Le Biot	46.26411	6.63127	04 50 72 13 84	ce.0740560G@ac-grenoble.fr	
+uai:0740562J	ecole	Ecole élémentaire publique ESSERT ROMAND		Les Combes Bâtiment Blanche Neige	74110	Essert-Romand	46.19991	6.67607	04 50 75 07 12	ce.0740562J@ac-grenoble.fr	
+uai:0740563K	ecole	Ecole élémentaire publique LA FORCLAZ		Chef Lieu	74200	La Forclaz	46.32211	6.61385	04 50 26 63 63	ce.0740563K@ac-grenoble.fr	
+uai:0740566N	ecole	Ecole primaire publique Le Bourg MORZINE		93 route des Bois Venants	74110	Morzine	46.18172	6.70735	04 50 79 03 95	ce.0740566N@ac-grenoble.fr	
+uai:0740570T	ecole	Ecole primaire publique ST JEAN D AULPS		408 route du Collège	74430	Saint-Jean-d'Aulps	46.23367	6.65508	04 50 79 64 97	ce.0740570T@ac-grenoble.fr	
+uai:0740573W	ecole	Ecole maternelle publique Bois Jolivet BONNEVILLE		469 rue d'Andey	74130	Bonneville	46.07831	6.40307	04 50 97 11 43	ce.0740573W@ac-grenoble.fr	
+uai:0740574X	ecole	Ecole primaire publique Le Bouchet BONNEVILLE		98 rue du Comté Vert	74130	Bonneville	46.07654	6.41933	04 50 97 24 69	ce.0740574X@ac-grenoble.fr	
+uai:0740577A	ecole	Ecole primaire publique Pontchy Dessy BONNEVILLE		515 avenue de Pontchy	74130	Bonneville	46.06791	6.40625	04 50 97 02 50	ce.0740577A@ac-grenoble.fr	
+uai:0740579C	ecole	Ecole primaire publique Thuet BONNEVILLE		1919 route Bouverat	74130	Bonneville	46.06394	6.44027	04 50 97 25 82	ce.0740579C@ac-grenoble.fr	
+uai:0740580D	ecole	Ecole élémentaire publique Lucie Aubrac AYSE		169 route de Bonneville	74130	Ayse	46.08067	6.44049	04 50 97 36 61	ce.0740580D@ac-grenoble.fr	
+uai:0740581E	ecole	Ecole primaire publique Eugènje Bourgeau BRIZON		67 allée de la Mairie	74130	Brizon	46.04926	6.44515	09 75 24 95 65	ce.0740581E@ac-grenoble.fr	
+uai:0740585J	ecole	Ecole élémentaire publique FAUCIGNY		Le Village	74130	Faucigny	46.11801	6.35796	04 50 03 90 07	ce.0740585J@ac-grenoble.fr	
+uai:0740586K	ecole	Ecole élémentaire publique MARCELLAZ		5 place de la Mairie	74250	Marcellaz	46.14492	6.35478	04 50 36 57 99	ce.0740586K@ac-grenoble.fr	
+uai:0740591R	ecole	Ecole élémentaire publique Le Giffre MARIGNIER		3711 route du Giffre	74970	Marignier	46.12067	6.49478	04 57 44 82 00	ce.0740591R@ac-grenoble.fr	
+uai:0740594U	ecole	Ecole primaire publique Roger Guillermin MONT SAXONNEX		600 rue de la gorge du Cé	74130	Mont-Saxonnex	46.05075	6.47892	04 50 96 96 41	ce.0740594U@ac-grenoble.fr	
+uai:0740595V	ecole	Ecole primaire publique Les Crys PEILLONNEX		126 chemin de l'Ecole	74250	Peillonnex	46.13304	6.37510	04 50 03 67 79	ce.0740595V@ac-grenoble.fr	
+uai:0740596W	ecole	Ecole primaire publique G. Fichet Le Petit Bornand Les Glières GLIERES VAL DE BORNES		Chef Lieu	74130	Glières-Val-de-Borne	46.00067	6.39700	04 50 03 51 36	ce.0740596W@ac-grenoble.fr	
+uai:0740602C	ecole	Ecole primaire publique VOUGY		17 rue Jules Ferry	74130	Vougy	46.06698	6.47499	04 50 34 58 74	ce.0740602C@ac-grenoble.fr	
+uai:0740637R	ecole	Ecole primaire publique Eugène Long ST JEOIRE EN FAUCIGNY		118 rue des Ecoles	74490	Saint-Jeoire	46.13664	6.46315	04 50 35 80 51	ce.0740637R@ac-grenoble.fr	
+uai:0740640U	ecole	ECOLE PRIMAIRE PUBLIQUE JOSEPH DURET		110 route de la Vallée du Risse	74490	Mégevette	46.19882	6.49749	04 50 35 09 63	ce.0740640U@ac-grenoble.fr	
+uai:0740642W	ecole	Ecole primaire publique ONNION		Sous Baz	74490	Onnion	46.17279	6.48251	04 50 35 73 87	ce.0740642W@ac-grenoble.fr	
+uai:0740644Y	ecole	Ecole primaire publique ST JEAN DE THOLOME		48 impasse de l'Alpestre	74250	Saint-Jean-de-Tholome	46.11186	6.39863	04 50 95 10 81	ce.0740644Y@ac-grenoble.fr	
+uai:0740647B	ecole	Ecole primaire publique LA TOUR		120 route de la Plaine	74250	La Tour	46.13328	6.42890	04 50 35 94 65	ce.0740647B@ac-grenoble.fr	
+uai:0740648C	ecole	Ecole primaire publique VILLE-EN-SALLAZ		15 rue de Collonges	74250	Ville-en-Sallaz	46.14702	6.42178	04 50 36 97 13	ce.0740648C@ac-grenoble.fr	
+uai:0740651F	ecole	Ecole élémentaire publique Boisinges VIUZ-EN-SALLAZ		20 allée des Ecoliers	74250	Viuz-en-Sallaz	46.15137	6.38228	04 50 36 85 76	ce.0740651F@ac-grenoble.fr	
+uai:0740654J	ecole	Ecole primaire publique NANGY		20 route des Aiguillons	74380	Nangy	46.15322	6.30706	04 50 36 27 49	ce.0740654J@ac-grenoble.fr	
+uai:0740656L	ecole	Ecole primaire publique Emile Rosset PERS JUSSY		185 chemin des écoles	74930	Pers-Jussy	46.11067	6.26599	04 50 36 42 57	ce.0740656L@ac-grenoble.fr	
+uai:0740658N	ecole	Ecole élémentaire publique Les Roguets PERS JUSSY		2715 route de la Chapelle Rambaud	74930	Pers-Jussy	46.09082	6.24916	04 50 94 43 07	ce.0740658N@ac-grenoble.fr	
+uai:0740659P	ecole	Ecole primaire publique SCIENTRIER		62 rue des Ecoles	74930	Scientrier	46.11860	6.31576	04 50 25 54 85	ce.0740659P@ac-grenoble.fr	
+uai:0740661S	ecole	Ecole élémentaire publique Mallinjoud LA ROCHE SUR FORON		49 rue de la Gare	74800	La Roche-sur-Foron	46.06618	6.30672	04 50 03 11 52	ce.0740661S@ac-grenoble.fr	
+uai:0740662T	ecole	Ecole maternelle publique Vaulet LA ROCHE SUR FORON		123 rue Bernard Vaulet	74800	La Roche-sur-Foron	46.06499	6.30654	04 50 03 26 60	ce.0740662T@ac-grenoble.fr	
+uai:0740666X	ecole	Ecole élémentaire publique AMANCY		25 rue de Cornier	74800	Amancy	46.07428	6.32851	04 50 03 29 14	ce.0740666X@ac-grenoble.fr	
+uai:0740667Y	ecole	Ecole élémentaire publique Benoit Chamoux ARENTHON		25 route de Bonneville	74800	Arenthon	46.10579	6.33368	04 50 25 56 55	ce.0740667Y@ac-grenoble.fr	
+uai:0740669A	ecole	Ecole élémentaire publique LA CHAPELLE RAMBAUD		124 route du Chef Lieu	74800	La Chapelle-Rambaud	46.07175	6.24016	04 50 94 58 58	ce.0740669A@ac-grenoble.fr	
+uai:0740670B	ecole	Ecole maternelle publique L'Epinette CORNIER		Route De Chevrier	74800	Cornier	46.09536	6.29569	04 50 25 83 20	ce.0740670B@ac-grenoble.fr	
+uai:0740671C	ecole	Ecole élémentaire publique ETEAUX		54 place de la Mairie	74800	Eteaux	46.06537	6.29449	04 50 03 31 97	ce.0740671C@ac-grenoble.fr	
+uai:0740672D	ecole	Ecole élémentaire publique Les Crues ETEAUX		137 route de Chez Mugnier	74800	Eteaux	46.05733	6.25392	04 50 03 24 09	ce.0740672D@ac-grenoble.fr	
+uai:0740673E	ecole	Ecole élémentaire publique de Cornillon Saint-Laurent		Place de la Mairie	74800	Saint-Laurent	46.04687	6.35829	04 50 03 87 09	ce.0740673E@ac-grenoble.fr	
+uai:0740683R	ecole	Ecole élémentaire publique ST SIXT		49 route du Village	74800	Saint-Sixt	46.05271	6.32883	04 50 03 30 29	ce.0740683R@ac-grenoble.fr	
+uai:0740703M	ecole	Ecole élémentaire publique Sevraz VIUZ-EN-SALLAZ		200 route des Crêts	74250	Viuz-en-Sallaz	46.15961	6.39235	04 50 39 79 76		
+uai:0740704N	ecole	Ecole élémentaire publique Nelson Mandela ST JULIEN EN GENEVOIS		60 rue Nelson Mandela	74160	Saint-Julien-en-Genevois	46.14292	6.07234	04 50 35 17 97	ce.0740704N@ac-grenoble.fr	
+uai:0740705P	ecole	Ecole primaire publique Les Prés de La Fontaine ST JULIEN EN GENEVOIS		3 rue du Docteur Palluel	74160	Saint-Julien-en-Genevois	46.14568	6.07952	04 50 35 18 61	ce.0740705P@ac-grenoble.fr	
+uai:0740706R	ecole	Ecole élémentaire publique Thairy ST JULIEN EN GENEVOIS		33 rue Louis Martel	74160	Saint-Julien-en-Genevois	46.14318	6.06293	04 50 35 19 18	ce.0740706R@ac-grenoble.fr	
+uai:0740714Z	ecole	Ecole primaire publique BOSSEY		21 rue de l'Ecole	74160	Bossey	46.15167	6.15815	04 50 95 30 46	ce.0740714Z@ac-grenoble.fr	
+uai:0740717C	ecole	Ecole primaire publique Charles Perrault COLLONGES SOUS SALEVE		Route de Bossey	74160	Collonges-sous-Salève	46.14169	6.14661	04 50 43 70 92	ce.0740717C@ac-grenoble.fr	
+uai:0740722H	ecole	Ecole primaire publique Edouard Vuagnat FEIGERES		250 chemin de l'Ecole	74160	Feigères	46.11012	6.07757	04 50 49 00 36	ce.0740722H@ac-grenoble.fr	
+uai:0740724K	ecole	Ecole primaire publique NEYDENS		45 impasse de champ Lachat	74160	Neydens	46.11913	6.10397	04 50 49 00 12	ce.0740724K@ac-grenoble.fr	
+uai:0740730S	ecole	Ecole primaire publique VERS		18 place des 4 Jeudi	74160	Vers	46.09175	6.02271	04 50 35 20 97	ce.0740730S@ac-grenoble.fr	
+uai:0740731T	ecole	Ecole élémentaire publique Marianne Cohn VIRY		23 rue Villa Mary	74580	Viry	46.11568	6.03845	04 50 04 72 27	ce.0740731T@ac-grenoble.fr	
+uai:0740733V	ecole	Ecole élémentaire publique Malagny VIRY		122 chemin des Ecoles	74580	Viry	46.13647	6.01095	04 50 04 75 75	ce.0740733V@ac-grenoble.fr	
+uai:0740759Y	ecole	Ecole primaire publique Annie Bettex MORILLON		5 place de la mairie	74440	Morillon	46.08344	6.67644	04 50 90 12 90	ce.0740759Y@ac-grenoble.fr	
+uai:0740763C	ecole	Ecole primaire publique Le Cadelet VERCHAIX		40 rue de l'Ecole	74440	Verchaix	46.09630	6.67564	04 50 90 14 00	ce.0740763C@ac-grenoble.fr	
+uai:0740779V	ecole	Ecole primaire publique De Melan TANINGES		381 avenue de Melan	74440	Taninges	46.10327	6.59515	04 50 34 21 50	ce.0740779V@ac-grenoble.fr	
+uai:0740783Z	ecole	Ecoler primaire publique LES GETS		777 route du Lac	74260	Les Gets	46.15340	6.67110	04 50 79 81 06	ce.0740783Z@ac-grenoble.fr	
+uai:0740785B	ecole	Ecole primaire publique Justinien Raymond MIEUSSY		200 rue des Ecoles	74440	Mieussy	46.13249	6.52449	04 50 43 01 55	ce.0740785B@ac-grenoble.fr	
+uai:0740790G	ecole	Ecole élémentaire publique Riparia Inversa LA RIVIERE ENVERSE		26 route de l'Ecole	74440	La Rivière-Enverse	46.09234	6.63711	04 50 54 61 98	ce.0740790G@ac-grenoble.fr	
+uai:0740791H	ecole	Ecole primaire publique La Dranse ABONDANCE		102 rue de l'école	74360	Abondance	46.28065	6.71174	04 50 73 03 60	ce.0740791H@ac-grenoble.fr	
+uai:0740797P	ecole	Ecole primaire publique LA CHAPELLE D ABONDANCE		101 chemin des Plans	74360	La Chapelle-d'Abondance	46.29427	6.78845	04 50 73 53 39	ce.0740797P@ac-grenoble.fr	
+uai:0740798R	ecole	Ecole primaire publique CHATEL		58 route de Bechigne	74390	Châtel	46.26905	6.83995	04 50 73 22 05	ce.0740798R@ac-grenoble.fr	
+uai:0740800T	ecole	Ecole primaire publique CHEVENOZ		62 route du Sablon	74500	Chevenoz	46.33830	6.64091	04 50 71 90 44	ce.0740800T@ac-grenoble.fr	
+uai:0740802V	ecole	Ecole primaire publique Roger Petit-Jean VACHERESSE		Chef Lieu	74360	Vacheresse	46.32330	6.67418	04 50 73 14 62	ce.0740802V@ac-grenoble.fr	
+uai:0740804X	ecole	Ecole maternelle publique La Grangette THONON-LES-BAINS		13 avenue de la Grangette	74200	Thonon-les-Bains	46.36225	6.46570	04 50 26 23 75	ce.0740804X@ac-grenoble.fr	
+uai:0740806Z	ecole	Ecole maternelle publique La Source THONON-LES-BAINS		Avenue de Senevulaz	74200	Thonon-les-Bains	46.35779	6.47040	04 50 71 22 44	ce.0740806Z@ac-grenoble.fr	
+uai:0740814H	ecole	Ecole primaire publique BELLEVAUX		Chef Lieu	74470	Bellevaux	46.25281	6.53999	06 79 86 56 05	ce.0740814H@ac-grenoble.fr	
+uai:0740819N	ecole	Ecole primaire publique ARBUSIGNY		100 impasse de la Salle	74930	Arbusigny	46.09161	6.21824	04 50 94 56 82	ce.0740819N@ac-grenoble.fr	
+uai:0740822S	ecole	Ecole primaire publique Esery REIGNIER ESERY		380 route des Greffions	74930	Reignier-Esery	46.14736	6.23712	04 50 36 50 14	ce.0740822S@ac-grenoble.fr	
+uai:0740824U	ecole	Ecole primaire publique Adrien Bonnefoy FILLINGES		1020 route du Chef Lieu	74250	Fillinges	46.15853	6.34111	04 50 36 41 37	ce.0740824U@ac-grenoble.fr	
+uai:0740827X	ecole	Ecole primaire publique Monnetier Eglise MONNETIER MORNEX		Route des 3 Lacs	74560	Monnetier-Mornex	46.15679	6.20688	04 50 39 62 52	ce.0740827X@ac-grenoble.fr	
+uai:0740828Y	ecole	Ecole primaire publique Pont Du Loup MONNETIER MORNEX		174 chemin du Pont du Loup	74560	Monnetier-Mornex	46.15275	6.22401	04 50 43 33 21	ce.0740828Y@ac-grenoble.fr	
+uai:0740829Z	ecole	Ecole primaire publique LA MURAZ		Chef Lieu	74560	La Muraz	46.12382	6.20537	04 50 94 54 17	ce.0740829Z@ac-grenoble.fr	
+uai:0740850X	ecole	Ecole maternelle publique Les Charmilles THONON-LES-BAINS		9 place de Crête	74200	Thonon-les-Bains	46.36657	6.48230	04 50 71 08 19	ce.0740850X@ac-grenoble.fr	
+uai:0740853A	ecole	Ecole primaire publique Letroz THONON-LES-BAINS		Boulevard de la Corniche	74200	Thonon-les-Bains	46.35906	6.45180	04 50 70 49 30	ce.0740853A@ac-grenoble.fr	
+uai:0740857E	ecole	Ecole élémentaire publique La Grangette THONON-LES-BAINS		4 chemin de Morcy	74200	Thonon-les-Bains	46.35746	6.45627	04 50 71 19 02	ce.0740857E@ac-grenoble.fr	
+uai:0740862K	ecole	Ecole primaire publique Joseph Dessaix ALLINGES		80 rue des Marmousets	74200	Allinges	46.34078	6.48012	04 50 70 51 76	ce.0740862K@ac-grenoble.fr	
+uai:0740863L	ecole	Ecole primaire publique Flora Saulnier ANTHY SUR LEMAN		144 rue de l'Oratoire	74200	Anthy-sur-Léman	46.35582	6.42680	04 50 70 30 90	ce.0740863L@ac-grenoble.fr	
+uai:0740868S	ecole	Ecole élémentaire publique Albert Boccagny CERVENS		Chef Lieu	74550	Cervens	46.28475	6.43857	04 50 72 26 26	ce.0740868S@ac-grenoble.fr	
+uai:0740870U	ecole	Ecole élémentaire publique LULLIN		Chef Lieu	74470	Lullin	46.28447	6.52216	04 50 73 85 53	ce.0740870U@ac-grenoble.fr	
+uai:0740872W	ecole	Ecole primaire publique LYAUD		68 route des Voigères	74200	Lyaud	46.33951	6.52149	04 50 70 54 52	ce.0740872W@ac-grenoble.fr	
+uai:0740873X	ecole	Ecole primaire publique MARGENCEL		108 route de Jouvernex	74200	Margencel	46.33741	6.43235	04 50 70 41 91	ce.0740873X@ac-grenoble.fr	
+uai:0740875Z	ecole	Ecole primaire publique MARIN		256 chemin du Stade	74200	Marin	46.37818	6.52905	04 50 70 82 43	ce.0740875Z@ac-grenoble.fr	
+uai:0740876A	ecole	Ecole primaire publique ORCIER		Chef Lieu	74550	Orcier	46.31129	6.49668	04 50 73 92 59	ce.0740876A@ac-grenoble.fr	
+uai:0740878C	ecole	Ecole élémentaire publique PERRIGNIER		400 impasse Kohler	74550	Perrignier	46.30237	6.43694	04 50 72 47 43	ce.0740878C@ac-grenoble.fr	
+uai:0740880E	ecole	Ecole élémentaire publique REYVROZ		510 route des 2 sapins	74200	Reyvroz	46.32449	6.56519	04 50 73 82 09	ce.0740880E@ac-grenoble.fr	
+uai:0740883H	ecole	Ecole primaire publique Les Petits Crets SCIEZ		Les Petits Crets	74140	Sciez	46.33403	6.37544	04 50 72 61 58	ce.0740883H@ac-grenoble.fr	
+uai:0740888N	ecole	Ecole élémentaire publique VAILLY		3 route de Thonon	74470	Vailly	46.30451	6.54394	04 50 73 86 76	ce.0740888N@ac-grenoble.fr	
+uai:0740896X	ecole	Ecole primaire publique Evires FILLIERE		134 route de la Côte	74570	Fillière	46.03627	6.22302	04 50 62 07 72	ce.0740896X@ac-grenoble.fr	
+uai:0740899A	ecole	Ecole primaire publique Le Chamois  GROISY		233 chemin de Belle-Vue	74570	Groisy	46.01851	6.16974	04 50 77 30 45	ce.0740899A@ac-grenoble.fr	
+uai:0740934N	ecole	Ecole maternelle publique Crozet SCIONZIER		257 rue du Collège	74950	Scionzier	46.06643	6.54341	04 50 98 44 14	ce.0740934N@ac-grenoble.fr	
+uai:0740938T	ecole	Ecole élémentaire publique Laurent Molliex CLUSES		21 avenue de la Gare	74300	Cluses	46.06162	6.58045	04 50 96 69 94	ce.0740938T@ac-grenoble.fr	
+uai:0740939U	ecole	Ecole élémentaire publique DOUVAINE		Chemin de Voinier	74140	Douvaine	46.30418	6.30400	04 50 94 00 05	ce.0740939U@ac-grenoble.fr	
+uai:0740942X	ecole	Ecole primaire publique Adelin Malgrand SAMOENS		184 route de Taninges	74340	Samoëns	46.08539	6.72116	04 50 34 42 74	ce.0740942X@ac-grenoble.fr	
+uai:0740943Y	ecole	Ecole primaire publique Jules Ferry THONON-LES-BAINS		20 boulevard Jules Ferry	74200	Thonon-les-Bains	46.37323	6.48437	04 50 71 30 70	ce.0740943Y@ac-grenoble.fr	
+uai:0740947C	ecole	Ecole primaire privée Saint François ANNEMASSE		11 rue de Malbrande	74100	Annemasse	46.19247	6.24272	04 50 37 23 22	ce.0740947c@ac-grenoble.fr	
+uai:0741007T	ecole	Ecole primaire privée La Chamarette ANNEMASSE		1 impasse de la Chamarette	74100	Annemasse	46.18912	6.23254	04 50 92 04 24	ce.0741007t@ac-grenoble.fr	
+uai:0741008U	ecole	Ecole primaire privée Notre Dame BELLEVAUX		CHEF LIEU	74470	Bellevaux	46.25281	6.53999	04 50 73 70 24	ce.0741008u@ac-grenoble.fr	
+uai:0741009V	ecole	Ecole élémentaire privée Saint Ours BERNEX		CHEF LIEU	74500	Bernex	46.36077	6.67525	04 50 73 62 26	ce.0741009v@ac-grenoble.fr	
+uai:0741010W	ecole	Ecole primaire privée Le Château BOEGE		108 rue de la Vallée Verte	74420	Boëge	46.20881	6.40425	04 50 39 11 84	ce.0741010w@ac-grenoble.fr	
+uai:0741011X	ecole	Ecole primaire privée Saint Joseph BONS-EN-CHABLAIS		112 rue de Bellossy	74890	Bons-en-Chablais	46.26294	6.36977	04 50 36 16 19	ce.0741011x@ac-grenoble.fr	
+uai:0741013Z	ecole	Ecole primaire privée Saint Maurice ABONDANCE		32 route de Charmy l'Adroit	74360	Abondance	46.27838	6.72260	04 50 73 51 83	ce.0741013Z@ac-grenoble.fr	
+uai:0741017D	ecole	Ecole primaire privée Sainte Bernadette CLUSES		11 rue Marcellin Berthelot	74303	Cluses	46.05939	6.57824	04 50 98 33 06	ce.0741017d@ac-grenoble.fr	
+uai:0741018E	ecole	Ecole primaire privée Saint Vincent de Paul COLLONGES		55 route de Bossey	74160	Collonges-sous-Salève	46.14154	6.14566	04 50 43 60 23	ce.0741018e@ac-grenoble.fr	
+uai:0741021H	ecole	Ecole primaire privée Saint Maurice CRUSEILLES		246 rue des Frères	74350	Cruseilles	46.03421	6.10325	09 64 22 47 41	ce.0741021h@ac-grenoble.fr	
+uai:0741023K	ecole	Ecole primaire privée Saint François DOUVAINE		8 route Nationale	74140	Douvaine	46.30102	6.28565	04 50 94 18 92	ce.0741023k@ac-grenoble.fr	
+uai:0741024L	ecole	Ecole primaire privée Saint Bruno EVIAN		6 avenue des Vallées	74500	Evian-les-Bains	46.39935	6.58541	04 50 75 14 60	ce.0741024l@ac-grenoble.fr	
+uai:0741026N	ecole	Ecole primaire privéé Notre Dame LES GETS		777 route du Lac	74260	Les Gets	46.15273	6.67066	04 50 79 70 84	ce.0741026n@ac-grenoble.fr	
+uai:0741040D	ecole	Ecole primaire privée Sainte Marie Madeleine MORZINE		71 route de la Manche	74110	Morzine	46.17801	6.70953	04 50 79 12 35	ce.0741040d@ac-grenoble.fr	
+uai:0741042F	ecole	Ecole primaire privée Catholique du Foron LA ROCHE SUR FORON		352 avenue Jean Jaurès	74800	La Roche-sur-Foron	46.06806	6.30790	04 50 03 57 57	ce.0741042f@ac-grenoble.fr	
+uai:0741052S	ecole	Ecole primaire privée La Présentation de Marie ST JULIEN EN GENEVOIS		10 rue MGR Paget	74163	Saint-Julien-en-Genevois	46.14339	6.07987	04 50 49 21 35	ce.0741052s@ac-grenoble.fr	
+uai:0741056W	ecole	Ecole primaire privée de l'Assomption SAMOENS		27 chemin de la Cour	74340	Samoëns	46.08274	6.72590	04 50 34 99 63	ce.0741056w@ac-grenoble.fr	
+uai:0741058Y	ecole	Ecole primaire privée Saint François THONON		16 avenue d'Evian	74200	Thonon-les-Bains	46.37729	6.48359	04 50 26 03 28	ce.0741058y@ac-grenoble.fr	
+uai:0741059Z	ecole	Ecole primaire privée Jeanne d'Arc THONON		3 rue Amédée VIII	74200	Thonon-les-Bains	46.37343	6.48302	04 50 71 90 48	ce.0741059z@ac-grenoble.fr	
+uai:0741060A	ecole	Ecole primaire privée Institution du Sacré Coeur THONON		1 place de Crete	74200	Thonon-les-Bains	46.36684	6.48032	04 50 26 45 83	ce.0741060a@ac-grenoble.fr	
+uai:0741064E	ecole	Ecole élémentaire privée Saint François VILLE LA GRAND		19 rue Fernand David	74100	Ville-la-Grand	46.20480	6.24951	04 50 37 76 01	ce.0741064e@ac-grenoble.fr	
+uai:0741066G	ecole	Ecole primaire privée Sainte Thérèse Saint Joseph VIUZ EN SALLAZ		878 avenue de Savoie	74250	Viuz-en-Sallaz	46.14632	6.40983	04 50 36 96 51	ce.0741066g@ac-grenoble.fr	
+uai:0741074R	ecole	Ecole primaire publique Les Ewues 1 CLUSES		1 allée des Ecoliers	74300	Cluses	46.06867	6.57228	04 50 96 43 09	ce.0741074R@ac-grenoble.fr	
+uai:0741076T	ecole	Ecole primaire publique La Détanche EVIAN LES BAINS		Boulevard de la Détanche	74500	Evian-les-Bains	46.39693	6.58123	04 85 73 00 23	ce.0741076T@ac-grenoble.fr	
+uai:0741077U	ecole	Ecole élémentaire publique Centre EVIAN LES BAINS		Rue Commandant Madelaine	74500	Evian-les-Bains	46.39992	6.58971	04 50 75 07 19	ce.0741077U@ac-grenoble.fr	
+uai:0741080X	ecole	Ecole élémentaire publique Centre MARIGNIER		63 avenue de la Mairie	74970	Marignier	46.09115	6.50186	04 50 34 62 62	ce.0741080X@ac-grenoble.fr	
+uai:0741081Y	ecole	Ecole maternelle publique Centre MARIGNIER		44 rue des Ecoliers	74970	Marignier	46.09150	6.50147	04 50 34 62 53	ce.0741081Y@ac-grenoble.fr	
+uai:0741082Z	ecole	Ecole élémentaire publique Les Sages MARNAZ		210 rue Pierre Rosset	74460	Marnaz	46.06192	6.52665	04 50 98 23 30	ce.0741082Z@ac-grenoble.fr	
+uai:0741084B	ecole	Ecole maternelle publique Le Chatelard THONON-LES-BAINS		Avenue Du Chatelard	74200	Thonon-les-Bains	46.37095	6.49159	04 50 26 12 63	ce.0741084b@ac-grenoble.fr	
+uai:0741088F	ecole	Ecole élémentaire publique Flaine ARACHES LA FRASSE		Immeuble Batiments administratifs	74300	Arâches-la-Frasse	46.01594	6.64063	06 07 88 63 26	ce.0741088F@ac-grenoble.fr	
+uai:0741089G	ecole	Ecole primaire privée Saint François ST JEOIRE		Rue du Faucigny	74490	Saint-Jeoire	46.13800	6.45894	04 50 82 58 77	ce.0741089g@ac-grenoble.fr	
+uai:0741102W	ecole	Ecole primaire publique Les Ewues 2 CLUSES		3 rue de l'Avenir	74300	Cluses	46.07151	6.56712	04 50 98 96 14	ce.0741102W@ac-grenoble.fr	
+uai:0741103X	ecole	Ecole maternelle publique DOUVAINE		3 chemin de Voinier	74140	Douvaine	46.30556	6.30301	04 50 94 03 71	ce.0741103X@ac-grenoble.fr	
+uai:0741105Z	ecole	Ecole primaire publique LUGRIN		1 chemin du Grand Tronc	74500	Lugrin	46.40210	6.66624	04 50 76 04 35	ce.0741105Z@ac-grenoble.fr	
+uai:0741111F	ecole	Ecole primaire publique Vongy THONON-LES-BAINS		Avenue de Thuyset	74200	Thonon-les-Bains	46.38112	6.50098	04 50 26 16 19	ce.0741111F@ac-grenoble.fr	
+uai:0741113H	ecole	Ecole primaire publique F. Perillat VEIGY-FONCENEX		78 route du Chablais	74140	Veigy-Foncenex	46.27013	6.25726	04 50 94 93 72	ce.0741113H@ac-grenoble.fr	
+uai:0741135G	ecole	Ecole primaire publique La Rose des Vents REIGNIER		213 rue des Perce Neige	74930	Reignier-Esery	46.13794	6.27682	04 50 43 41 58	ce.0741135G@ac-grenoble.fr	
+uai:0741136H	ecole	Ecole élémentaire publique La Crete THYEZ		310 rue de la Mairie	74300	Thyez	46.08474	6.54118	04 50 98 42 25	ce.0741136H@ac-grenoble.fr	
+uai:0741142P	ecole	Ecole primaire publique ARCHAMPS		73 route de la Place	74160	Archamps	46.13341	6.13114	04 50 43 68 58	ce.0741142P@ac-grenoble.fr	
+uai:0741148W	ecole	Ecole maternelle publique ST CERGUES		200 rue des Ecoles	74140	Saint-Cergues	46.23538	6.32274	04 50 94 61 35	ce.0741148W@ac-grenoble.fr	
+uai:0741153B	ecole	Ecole élémentaire publique Cornières VILLE-LA-GRAND		Rue Albert Hénon	74100	Ville-la-Grand	46.20137	6.23470	04 50 38 13 17	ce.0741153B@ac-grenoble.fr	
+uai:0741154C	ecole	Ecole élémentaire publique F. Levret VIUZ-EN-SALLAZ		35 rue des Ecoles	74250	Viuz-en-Sallaz	46.14661	6.41038	04 50 36 82 06	ce.0741154C@ac-grenoble.fr	
+uai:0741155D	ecole	Ecole maternelle publique VIUZ-EN-SALLAZ		Pré de la Cure	74250	Viuz-en-Sallaz	46.14638	6.41170	04 50 36 92 26	ce.0741155D@ac-grenoble.fr	
+uai:0741156E	ecole	Ecole primaire publique Les Arts THONON-LES-BAINS		Square Jean Monnet	74200	Thonon-les-Bains	46.36977	6.48011	04 50 71 05 80	ce.0741156E@ac-grenoble.fr	
+uai:0741159H	ecole	Ecole maternelle publique Nelson Mandela ST JULIEN EN GENEVOIS		62 rue Nelson Mandela	74160	Saint-Julien-en-Genevois	46.14116	6.07305		ce.0741159H@ac-grenoble.fr	
+uai:0741162L	ecole	Ecole primaire publique Jean-Jacques Rousseau ETREMBIERES		197 rue des Chamois	74100	Etrembières	46.16368	6.18768	04 50 39 81 81	ce.0741162L@ac-grenoble.fr	
+uai:0741177C	ecole	Ecole élémentaire publique Avoriaz MORZINE		231 route des Rennes	74110	Morzine	46.19055	6.77541	04 50 74 11 53	ce.0741177C@ac-grenoble.fr	
+uai:0741182H	ecole	Ecole primaire publique La Sardagne CLUSES		15 rue de Trossingen	74300	Cluses	46.06852	6.56284	04 50 96 43 07	ce.0741182H@ac-grenoble.fr	
+uai:0741183J	ecole	Ecole primaire publique Messy CLUSES		1 rue des Artisans	74300	Cluses	46.06402	6.56439	04 50 96 47 07	ce.0741183J@ac-grenoble.fr	
+uai:0741190S	ecole	Ecole élémentaire publique Le Chatelard THONON-LES-BAINS		Avenue du Chatelard	74200	Thonon-les-Bains	46.37267	6.49499	04 50 71 19 00	ce.0741190S@ac-grenoble.fr	
+uai:0741191T	ecole	Ecole primaire publique Le Chatelet GAILLARD		7 rue du Châtelet	74240	Gaillard	46.18994	6.21277	04 50 38 62 95	ce.0741191T@ac-grenoble.fr	
+uai:0741244A	ecole	Ecole primaire publique Les Iles BONNEVILLE		291 rue Antoine de Saint-Exupéry	74130	Bonneville	46.08393	6.39916	04 50 97 07 88	ce.0741244A@ac-grenoble.fr	
+uai:0741247D	ecole	Ecole primaire publique MONTRIOND		93 route de l'Ecole	74110	Montriond	46.19866	6.69289	04 50 79 09 52	ce.0741247D@ac-grenoble.fr	
+uai:0741248E	ecole	Ecole maternelle publique Les Gommettes VIRY		110 rue Villa Mary	74580	Viry	46.11524	6.03630	04 50 04 80 80	ce.0741248E@ac-grenoble.fr	
+uai:0741249F	ecole	Ecole primaire publique Morillon THONON-LES-BAINS		20 chemin de Saint Hélène	74200	Thonon-les-Bains	46.35535	6.47913	04 50 26 23 66	ce.0741249F@ac-grenoble.fr	
+uai:0741250G	ecole	Ecole primaire publique Toisinges ST-PIERRE-EN-FAUCIGNY		462 rue de Toisinges	74800	Saint-Pierre-en-Faucigny	46.07164	6.38673	04 50 97 09 68	ce.0741250G@ac-grenoble.fr	
+uai:0741256N	ecole	Ecole primaire publique Roger Frison Roche CRANVES SALES		42 route des Fontaines	74380	Cranves-Sales	46.18672	6.29038	04 50 39 34 40	ce.0741256N@ac-grenoble.fr	
+uai:0741257P	ecole	Ecole primaire publique Les Charmilles THYEZ		63 rue des Saules	74300	Thyez	46.07807	6.53094	04 50 98 46 41	ce.0741257P@ac-grenoble.fr	
+uai:0741258R	ecole	Ecole primaire publique Thomas Pesquet PUBLIER		200 rue des Genevrilles	74500	Publier	46.39378	6.52483	04 50 70 05 49	ce.0741258R@ac-grenoble.fr	
+uai:0741262V	ecole	Ecole maternelle publique Du Val d'Arve MAGLAND		55 allée des Saules	74300	Magland	46.01303	6.62004	04 50 34 74 68	ce.0741262V@ac-grenoble.fr	
+uai:0741265Y	ecole	Ecole primaire publique Bois Livron ANNEMASSE		2 rue Albert Curioz	74100	Annemasse	46.18560	6.24662	04 50 37 71 04	ce.0741265Y@ac-grenoble.fr	
+uai:0741267A	ecole	Ecole maternelle publique BOEGE		330 rue du Collège	74420	Boëge	46.20719	6.40517	04 50 39 10 64	ce.0741267A@ac-grenoble.fr	
+uai:0741270D	ecole	Ecole maternelle publique Les Chainettes PERRIGNIER		181 impasse Emile Kohler	74550	Perrignier	46.30194	6.43786	04 50 72 45 43	ce.0741270D@ac-grenoble.fr	
+uai:0741302N	ecole	Ecole maternelle publique Aux Chamboux LA ROCHE SUR FORON		473 rue de la Bénite Fontaine	74800	La Roche-sur-Foron	46.06331	6.31690	04 50 03 15 30	ce.0741302N@ac-grenoble.fr	
+uai:0741303P	ecole	Ecole primaire publique du Centre ST-PIERRE-EN-FAUCIGNY		55 rue de l'Espérance	74800	Saint-Pierre-en-Faucigny	46.06071	6.36788	04 50 03 73 21	ce.0741303P@ac-grenoble.fr	
+uai:0741337B	ecole	Ecole maternelle publique ALLONZIER-LA-CAILLE		17 route Sous le Mont	74350	Allonzier-la-Caille	46.00320	6.11598	04 50 46 84 40	ce.0741337B@ac-grenoble.fr	
+uai:0741359A	ecole	Ecole élémentaire publique SCIONZIER		4 rue des Ecoles	74950	Scionzier	46.06153	6.55090	04 50 98 28 09	ce.0741359A@ac-grenoble.fr	
+uai:0741367J	ecole	Ecole primaire publique Le Vernet CHENS SUR LEMAN		1033 rue du Léman	74140	Chens-sur-Léman	46.32512	6.26780	04 50 35 43 47	ce.0741367J@ac-grenoble.fr	
+uai:0741372P	ecole	Ecole maternelle publique Clos Chaboud AYSE		129 route de Chez Jeandet	74130	Ayse	46.08285	6.44324	04 50 97 02 21	ce.0741372P@ac-grenoble.fr	
+uai:0741373R	ecole	Ecole maternelle publique FETERNES		473 route du stade	74500	Féternes	46.35302	6.56416	04 50 76 20 97	ce.0741373R@ac-grenoble.fr	
+uai:0741398T	ecole	Ecole primaire privée Adventiste Maurice Tièche COLLONGES		545 chemin de Bottecreux	74160	Collonges-sous-Salève	46.13573	6.15783	04 50 87 68 27	ce.0741398t@ac-grenoble.fr	
+uai:0741459J	ecole	Ecole primaire publique Puy St Martin ST JULIEN EN GENEVOIS		14 avenue Napoléon III	74160	Saint-Julien-en-Genevois	46.14729	6.09077	04 50 35 07 74	ce.0741459J@ac-grenoble.fr	
+uai:0741463N	ecole	Ecole maternelle publique Simone Veil PUBLIER		281 rue du Belvédère	74500	Publier	46.38986	6.54471	04 50 70 84 75	ce.0741463N@ac-grenoble.fr	
+uai:0741464P	ecole	Ecole maternelle publique Du Val d'Hermone VAILLY		893 route Du Val d'Hermone	74470	Vailly	46.29751	6.53179	04 50 81 56 38	ce.0741464P@ac-grenoble.fr	
+uai:0741477D	ecole	Ecole maternelle publique Les 3 lutins AMANCY		169 rue des Lutins	74800	Amancy	46.07647	6.32903	04 50 25 82 98	ce.0741477D@ac-grenoble.fr	
+uai:0741478E	ecole	Ecole primaire publique Le Noiret CLUSES		205 rue de la Pointe de Cupoire	74300	Cluses	46.07074	6.57452	04 50 98 97 12	ce.0741478E@ac-grenoble.fr	
+uai:0741481H	ecole	Ecole élémentaire publique La Fontaine ANNEMASSE		1 rue du Rhône	74100	Annemasse	46.18294	6.24359	04 50 37 52 11	ce.0741481H@ac-grenoble.fr	
+uai:0741483K	ecole	Ecole primaire publique Luc Fortin VILLARD		1420 route des Alpes du Léman	74420	Villard	46.21541	6.43799	04 50 39 06 89	ce.0741483K@ac-grenoble.fr	
+uai:0741491U	ecole	Ecole élémentaire publique Jean Mermoz ANNEMASSE		1 rue Jean Mermoz	74100	Annemasse	46.19433	6.25044	04 50 74 10 05	ce.0741491U@ac-grenoble.fr	
+uai:0741493W	ecole	Ecole maternelle publique Marc Cadoret LA ROCHE SUR FORON		90 avenue de l'Europe	74800	La Roche-sur-Foron	46.05678	6.30816	04 50 03 04 10	ce.0741493W@ac-grenoble.fr	
+uai:0741506K	ecole	Ecole primaire publique Les Hauts d'Evian EVIAN LES BAINS		Route de l'X	74500	Evian-les-Bains	46.38969	6.57794	04 57 43 86 24	ce.0741506K@ac-grenoble.fr	
+uai:0741512S	ecole	Ecole primaire publique SIXT-FER-A-CHEVAL		72 route de la Glière	74740	Sixt-Fer-à-Cheval	46.05261	6.76911	04 50 34 93 80	ce.0741512S@ac-grenoble.fr	
+uai:0741533P	ecole	Ecole primaire publique Chateau de Villy CONTAMINE SUR ARVE		234 route du Château de Villy	74130	Contamine-sur-Arve	46.13693	6.34012	04 50 03 61 55	ce.0741533P@ac-grenoble.fr	
+uai:0741534R	ecole	Ecole maternelle publique La Fontaine  ANNEMASSE		5 avenue du Léman	74100	Annemasse	46.18266	6.24232	04 50 37 71 79	ce.0741534R@ac-grenoble.fr	
+uai:0741554M	ecole	Ecole maternelle publique LA COTE D ARBROZ		2 place de l'Eglise	74110	La Côte-d'Arbroz	46.18794	6.66807	04 50 75 74 27	ce.0741554M@ac-grenoble.fr	
+uai:0741563X	ecole	Ecole maternelle publique Beaupre BEAUMONT		135 rue de Beaupré	74160	Beaumont	46.09667	6.10027	04 50 04 47 43	ce.0741563X@ac-grenoble.fr	
+uai:0741573H	ecole	Ecole primaire publique Pierre Gripari MARIGNIER		63 rue des Glières	74970	Marignier	46.08662	6.50253	04 50 89 90 00	ce.0741573H@ac-grenoble.fr	
+uai:0741587Y	ecole	Ecole élémentaire publique Beaupre BEAUMONT		135 rue de Beaupré	74160	Beaumont	46.09687	6.10030	04 56 66 06 54	ce.0741587Y@ac-grenoble.fr	
+uai:0741592D	ecole	Ecole primaire privée Croque la Vie ARCHAMPS		35 chemin de la Charriere Blecheins	74160	Archamps	46.12040	6.12509	04 50 43 70 85	contact@ecolecroquelavie.com	
+uai:0741597J	ecole	Ecole primaire publique Georges Lacrose ST-PIERRE-EN-FAUCIGNY		45 rue des Grands Champs	74800	Saint-Pierre-en-Faucigny	46.06543	6.36386	04 50 25 96 00	ce.0741597J@ac-grenoble.fr	
+uai:0741601N	ecole	Ecole primaire publique Des Sources DRAILLANT		Route des Grands Bois	74550	Draillant	46.29693	6.46187	04 50 72 46 94	ce.0741601N@ac-grenoble.fr	
+uai:0741638D	ecole	Ecole maternelle publique La Bergerie VILLE-LA-GRAND		8 place Porte Bonheur	74100	Ville-la-Grand	46.20170	6.24991	04 50 37 51 63	ce.0741638D@ac-grenoble.fr	
+uai:0741684D	ecole	Ecole primaire publique Des Buclines SCIEZ		677 route d'Excuvilly	74140	Sciez	46.33092	6.38930	04 50 72 30 22	ce.0741684D@ac-grenoble.fr	
+uai:0741685E	ecole	Ecole primaire publique Petit Prince VETRAZ-MONTHOUX		94 A route de Collonges	74100	Vétraz-Monthoux	46.17633	6.25249	04 50 04 27 37	ce.0741685E@ac-grenoble.fr	
+uai:0741695R	ecole	Ecole élémentaire publique Bois des Chères LA ROCHE SUR FORON		451 avenue de la Libération	74800	La Roche-sur-Foron	46.07015	6.30366	04 50 03 04 11	ce.0741695R@ac-grenoble.fr	
+uai:0741697T	ecole	Ecole primaire publique St Exupery ANNEMASSE		Rue Naly	74100	Annemasse	46.19466	6.23009	04 50 74 52 62	ce.0741697T@ac-grenoble.fr	
+uai:0741704A	ecole	Ecole primaire privée Les Mésanges VEIGY FONCENEX		1520 route des Mermes	74140	Veigy-Foncenex	46.26451	6.25233	09 53 89 75 36	direction@ecolemesanges.com	
+uai:0741718R	ecole	Ecole primaire publique Camille Claudel ANNEMASSE		55 rue de Romagny	74100	Annemasse	46.19711	6.24608	04 50 74 98 98	ce.0741718R@ac-grenoble.fr	
+uai:0741731E	ecole	Ecole primaire publique Les Vents Blancs REIGNIER ESERY		209 rue des Vents Blancs	74930	Reignier-Esery	46.12905	6.26854	04 50 82 12 11	ce.0741731E@ac-grenoble.fr	
+uai:0741740P	ecole	Ecole primaire privée Montessori du Pays Rochois ETAUX		3 route de Faverges	74800	Eteaux	46.05486	6.28388	06 38 04 82 13	ecolemontessoripaysrochois@gmail.com	
+uai:0741743T	ecole	Ecole primaire privée bilingue Montessori ECLI THONON		33 route de la Visitation	74200	Thonon-les-Bains	46.35182	6.45010	04 56 35 91 75	info@eclimontessori.org	
+uai:0741748Y	ecole	Ecole élémentaire publique CORNIER		8 route de Chevrier	74800	Cornier	46.09536	6.29569	04 50 25 56 06	ce.0741748Y@ac-grenoble.fr	
+uai:0741749Z	ecole	Ecole primaire publique Les Sources CRANVES SALES		751 route des Picolettes	74380	Cranves-Sales	46.19064	6.28893	04 50 87 60 91	ce.0741749Z@ac-grenoble.fr	
+uai:0741754E	ecole	Ecole primaire privée Montessori de l'agglomération Annemassienne EMAA CRANVES SALES		112 chemin de la Noue	74380	Cranves-Sales	46.18150	6.28265	07 69 91 18 03	info.emaa74@gmail.com	
+uai:0741755F	ecole	Ecole primaire privée bilingue Les Petits Kids CONTAMINE SUR ARVE		191 chemin des Samsons	74130	Contamine-sur-Arve	46.14505	6.32758	09 54 02 03 44	news@ecoledespetitskids.com	
+uai:0741762N	ecole	Ecole primaire publique Angèle et Jules Nicollet BONNEVILLE		7 rue des Champeys	74130	Bonneville	46.08158	6.41011	04 50 25 76 98	ce.0741762N@ac-grenoble.fr	
+uai:0741763P	ecole	Ecole élémentaire publique Marcel Forax EXCENEVEX		104 rue des Ecoles	74140	Excenevex	46.35443	6.35273	09 79 57 24 36	ce.0741763P@ac-grenoble.fr	
+uai:0741768V	ecole	Ecole primaire privée Brightside Academy PERRIGNIER		Chemin des Mouilles	74550	Perrignier	46.30011	6.41365	04 50 73 20 44	management@brightsideacademy.fr	
+uai:0741773A	ecole	Ecole élémentaire privée The international school of Haute-Savoie		40 bis avenue des Vallées	74200	Thonon-les-Bains	46.37085	6.48787	07 66 24 06 05	ce.0741773A@ac-grenoble.fr	
+uai:0741778F	ecole	Ecole maternelle privée Montessori l'Améthyste GAILLARD		113 rue de Genève	74240	Gaillard	46.19179	6.20460	07 86 10 93 08	ecole.lamethyste@gmail.com	
+uai:0741782K	ecole	Ecole primaire publique L'Etoile filante ST JULIEN EN GENEVOIS		400 route de Cervonnex	74160	Saint-Julien-en-Genevois	46.14111	6.07011	04 50 35 18 26	ce.0741782K@ac-grenoble.fr	
+uai:0741808N	ecole	Ecole primaire publique Aérospatiale ALLINGES		Route de Commelinges	74200	Allinges	46.33344	6.45908	04 85 58 08 81	ce.0741808N@ac-grenoble.fr	
+uai:0741831N	ecole	Ecole primaire privée hors contrat des petits kids (EBPK)		135 chemin du mont Sion	74160	Neydens	46.12128	6.08982	04 50 95 91 40	news@ecoledespetitskids.com	
+uai:0741832P	ecole	Ecole maternelle privée hors contrat Happy Ness		80 route de la vallée verte	74250	Fillinges	46.16297	6.35110	06 81 06 87 33	ness13f@hotmail.fr	
+uai:0741837V	ecole	Ecole primaire publique Louise Michel ANNEMASSE		7 clos Jules Ferry	74100	Annemasse	46.18953	6.23589	04 50 84 23 23	ce.0741837V@ac-grenoble.fr	
+uai:0741843B	ecole	Ecole maternelle publique La Goutette ETEAUX		520 route du chef-lieu	74800	Eteaux	46.06623	6.28855		ce.0741843B@ac-grenoble.fr	

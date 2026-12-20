@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr" data-portail="portail.html?">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://data.geopf.fr; font-src 'self'; connect-src 'self' https://data.geopf.fr https://recherche-entreprises.api.gouv.fr https://overpass-api.de; form-action 'self'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prostage</title>
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="vendor/police/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="demo/demo.css">
+</head>
+<body>
+<div id="app"><p class="attente">Préparation de la démonstration…</p></div>
+<div id="avis" popover="manual"></div>
+<div id="papier"></div>
+<noscript>Ce site a besoin de JavaScript pour fonctionner.</noscript>
+<script src="vendor/sqljs/sql-wasm-browser.js"></script>
+<script type="module" src="demo/navigateur.js"></script>
+</body>
+</html>
