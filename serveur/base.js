@@ -59,6 +59,8 @@ CREATE INDEX commentaires_entite ON commentaires(entite, entite_id);
 `,
   // Numéros saisis par l'équipe pour un lieu de l'annuaire, qu'il soit ou non dans le carnet.
   'CREATE TABLE numeros (ref TEXT PRIMARY KEY, tel TEXT NOT NULL, user_id INTEGER, le TEXT NOT NULL)',
+  // Après un refus : peut-on recontacter la structure pour une autre période, une autre année ?
+  'ALTER TABLE structures ADD COLUMN autre_periode INTEGER NOT NULL DEFAULT 0; ALTER TABLE structures ADD COLUMN autre_annee INTEGER NOT NULL DEFAULT 0',
 ];
 
 

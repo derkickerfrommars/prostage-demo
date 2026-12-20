@@ -67,7 +67,7 @@ export async function rechercher(magasin, { lat, lon, rayon, types, q, tc, tout 
     l = l.map((x) => { const r = transports.vers(x); return r ? { ...x, tc: r.minutes, lignes: r.lignes } : x; });
     if (tc) l = l.filter((x) => x.tc <= tc).sort((x, y) => x.tc - y.tc || x.km - y.km);
   }
-  return { total: l.length, lieux: tout ? l : l.slice(0, 600), avis, transports: transports && { jour: transports.jour } };
+  return { total: l.length, lieux: tout ? l : l.slice(0, 8000), avis, transports: transports && { jour: transports.jour } };
 }
 
 // Dans certaines régions, l'annuaire embarqué contient déjà les crèches et les centres de loisirs (scripts/region.js).

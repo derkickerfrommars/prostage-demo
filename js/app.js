@@ -77,7 +77,7 @@ const ACTIONS = {
   },
   decocher: () => { choisies.clear(); rendre(); },
   plus: () => { ui.limite = (ui.limite || 100) + 200; rendre(); },
-  demarche: (b) => F.noterDemarche(st(b)), trajet: (b) => F.trajet(st(b)), 'mail-structure': (b) => F.mailStructure(st(b)), 'editer-structure': (b) => F.editerStructure(st(b)), 'nouvelle-structure': () => F.editerStructure(null),
+  demarche: (b) => F.noterDemarche(st(b)), 'noter-lieu': (b) => F.noterDemarche({ nom: b.dataset.nom, ref: b.dataset.ref, tel: b.dataset.tel || null }), trajet: (b) => F.trajet(st(b)), 'mail-structure': (b) => F.mailStructure(st(b)), 'editer-structure': (b) => F.editerStructure(st(b)), 'nouvelle-structure': () => F.editerStructure(null),
   'ajouter-places': (b) => F.editerPlaces(null, Number(b.dataset.id)), 'editer-places': (b) => F.editerPlaces(I.berceaux.get(Number(b.dataset.id))),
   eleve: () => F.editerEleve(null), 'editer-eleve': (b) => F.editerEleve(el(b)),
   'lien-eleve': (b) => copier(lienPortail(el(b).jeton), "Lien copié. Il est personnel : envoyez-le seulement à cet élève."),

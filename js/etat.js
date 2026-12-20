@@ -1,6 +1,6 @@
 // Données du lycée et tout ce qu'on en déduit (avancement, alertes, textes).
 import { api, de } from './lib.js';
-import { ETAPES_AVANT, ETAPES, FILIERES, aujourdhui, plusJours, ecartJours, semaines, phase, parcours, joursOuvres, distance, remplir } from './regles.js';
+import { ETAPES_AVANT, ETAPES, FILIERES, STATUTS, anneeScolaire, aujourdhui, plusJours, ecartJours, semaines, phase, parcours, joursOuvres, distance, remplir } from './regles.js';
 
 export let E = null;
 export let I = {};
@@ -81,6 +81,21 @@ export function numero(x) {
   if (x.s?.tel) return { tel: x.s.tel, saisi: n?.tel === x.s.tel ? n : null };
   return n ? { tel: n.tel, saisi: n } : { tel: x.tel, origine: x.origine };
 }
+// Après un refus : faut-il la rappeler maintenant ? Pour une autre période que celle du refus, ou une autre année scolaire.
+export const dernierRefus = (s) => (I.demStructure.get(s.id) || []).findLast((d) => d.resultat === 'non');
+export function aRecontacter(s) {
+  if (s.statut !== 'pause') return false;
+  const d = dernierRefus(s), p = periode();
+  if (!d) return true;
+  return Boolean((s.autre_periode && p && d.periode_id !== p.id) || (s.autre_annee && anneeScolaire(d.le.slice(0, 10)) < anneeScolaire(aujourdhui())));
+}
+export function etatContact(s) {
+  if (s.statut !== 'pause') return STATUTS[s.statut];
+  const d = dernierRefus(s), p = d && I.periodes.get(d.periode_id);
+  const quand = [s.autre_periode && 'pour une autre période', s.autre_annee && "l'année suivante"].filter(Boolean).join(' ou ');
+  return `${aRecontacter(s) ? 'À recontacter maintenant' : 'A refusé'}${p ? ` (refus pour ${p.nom})` : ''}${quand && !aRecontacter(s) ? `, à recontacter ${quand}` : ''}`;
+}
+export const classeContact = (s) => (s.statut === 'partenaire' ? 'oui' : aRecontacter(s) ? 'attente' : ['pause', 'refus'].includes(s.statut) ? 'non' : '');
 export const kmLycee = (s) => distance(E.lycee, s);
 export function places(s, periodeId) {
   const l = (I.berStructure.get(s.id) || []).filter((b) => b.periode_id === periodeId);

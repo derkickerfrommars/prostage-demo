@@ -11,10 +11,10 @@ const MODES = {
   voiture: { nom: 'Voiture', court: 'en voiture', durees: [10, 15, 20, 30, 45, 60], max: 30 },
   velo: { nom: 'Vélo', court: 'à vélo', durees: [10, 15, 20, 30, 45, 60], max: 30 },
 };
-const PAS = 20, SUR_CARTE = 600, COULEURS = ['#1fa35c', '#f5a300', '#f2492a'];
+const PAS = 20, SUR_CARTE = 8000, COULEURS = ['#1fa35c', '#f5a300', '#f2492a'];
 const t = { de: null, mode: 'tc', max: Object.fromEntries(Object.entries(MODES).map(([k, m]) => [k, m.max])), quoi: 'ASSP', q: '', lieux: null, total: 0, jour: null, horsZone: false, avis: [], exacts: new Map(), limite: PAS, attente: false, calcul: false, trajet: null, n: 0 };
 
-const typesDe = () => (t.quoi === 'carnet' ? Object.keys(TYPES) : Object.hasOwn(FILIERES, t.quoi) ? Object.keys(TYPES).filter((k) => !['autre', 'ecole', 'mairie'].includes(k) && TYPES[k].filieres.includes(t.quoi)) : [t.quoi]);
+const typesDe = () => (t.quoi === 'carnet' ? Object.keys(TYPES) : Object.hasOwn(FILIERES, t.quoi) ? Object.keys(TYPES).filter((k) => k !== 'autre' && TYPES[k].filieres.includes(t.quoi)) : [t.quoi]);
 // Le carnet a pu changer depuis le calcul.
 const frais = (l) => l.map((x) => ({ ...x, s: x.ref ? I.refs.get(x.ref) : I.structures.get(x.s?.id) })).filter((x) => x.s || x.cle === x.ref);
 const point = (x) => ({ lat: x.lat, lon: x.lon });

@@ -1,7 +1,7 @@
 import {
   ORIGINES,
   FILIERES, NIVEAUX, PUBLICS, TYPES, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, CRITERES, NOTES,
-  REGLES_DEFAUT, MODELES_DEFAUT, TRAJET_MAX, aujourdhui, plusJours, semaines,
+  QUAND, anneeScolaire, REGLES_DEFAUT, MODELES_DEFAUT, TRAJET_MAX, aujourdhui, plusJours, semaines,
 } from '../js/regles.js';
 import { hacher, verifier, jeton, empreinte } from './secrets.js';
 import { ouvrirSession, limiteur } from './auth.js';
@@ -60,7 +60,7 @@ const COLS = {
   structures: {
     nom: V.texte(160), type: V.choix(TYPES), publics: V.liste(PUBLICS), siret: V.texte(20), ref: V.texte(80), adresse: V.texte(), cp: V.texte(10),
     ville: V.texte(80), lat: V.reel(-90, 90), lon: V.reel(-180, 180), tel: V.tel, email: V.mail, contact_nom: V.texte(120),
-    contact_fonction: V.texte(120), statut: V.choix(STATUTS), notes: V.texte(4000),
+    contact_fonction: V.texte(120), statut: V.choix(STATUTS), notes: V.texte(4000), autre_periode: V.bool, autre_annee: V.bool,
   },
   berceaux: { structure_id: id, periode_id: id, places: V.entier(0, 50), service: V.texte(120), filieres: V.liste(FILIERES), note: V.texte(500) },
   affectations: {
@@ -295,19 +295,36 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     return db.inserer('users', { nom, prenom, email, hash, role, cree_le: maintenant() });
   }
 
+  // Un lieu de l'annuaire devient une structure du carnet (sans doublon).
+  function depuisAnnuaire(ref, u) {
+    const deja = ouvrirJson(db.un('SELECT * FROM structures WHERE ref = ? AND supprime_le IS NULL', ref));
+    if (deja) return deja;
+    const l = annuaire.parRef(ref) || non(404, "Ce lieu n'est plus dans l'annuaire");
+    const tel = db.un('SELECT tel FROM numeros WHERE ref = ?', ref)?.tel;
+    const { gestionnaire, origine, ...o } = l;
+    const s = creer('structures', { ...o, tel: tel || o.tel, type: Object.hasOwn(TYPES, o.type) ? o.type : 'autre', email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(o.email || '') ? o.email : null, notes: [gestionnaire && gestionnaire !== o.nom && `Gestionnaire : ${gestionnaire}`, !tel && ORIGINES[origine] && `Numéro : ${ORIGINES[origine]}`].filter(Boolean).join('\n') || null }, u, { silencieux: true });
+    journal(u, 'import', 'structures', s.id, `a ajouté ${s.nom} au carnet`);
+    return s;
+  }
+
   function noterDemarche(c, u) {
-    const s = exiger('structures', id(c.structure_id));
-    const p = c.periode_id ? exiger('periodes', id(c.periode_id)) : null;
+    const s = c.structure_id ? exiger('structures', id(c.structure_id)) : depuisAnnuaire(V.texte(80)(c.ref) || non(400, 'Structure manquante'), u);
+    // Un contact noté après coup : daté du jour, ou de la fin de l'année scolaire précédente.
+    const quand = V.choixOuNul(QUAND)(c.quand, 'date') || 'jour';
+    const le = quand === 'avant' ? `${anneeScolaire(aujourdhui())}-07-01T12:00:00.000Z` : maintenant();
+    const p = c.periode_id && c.quand !== 'avant' ? exiger('periodes', id(c.periode_id)) : null;
     const resultat = V.choix(RESULTATS)(c.resultat, 'résultat');
     const relance = ['attente', 'rappeler'].includes(resultat) ? V.jour(c.relance_le, 'relance') : null;
     db.inserer('demarches', {
       structure_id: s.id, user_id: u.id, periode_id: p?.id ?? null, canal: V.choix(CANAUX)(c.canal, 'canal'), resultat,
-      note: V.texte(4000)(c.note), relance_le: relance, le: maintenant(),
+      note: V.texte(4000)(c.note), relance_le: quand === 'jour' ? relance : null, le,
     });
-    const places = resultat === 'oui' && p ? V.entier(0, 50)(c.places, 'places') : 0;
+    const places = resultat === 'oui' && p && quand !== 'avant' ? V.entier(0, 50)(c.places, 'places') : 0;
     if (places) creer('berceaux', { structure_id: s.id, periode_id: p.id, places, service: c.service, filieres: c.filieres || [] }, u);
     const maj = { rev: s.rev + 1 };
-    if (resultat === 'oui' && s.statut === 'prospect') maj.statut = 'partenaire';
+    if (resultat === 'oui') Object.assign(maj, { statut: 'partenaire', autre_periode: 0, autre_annee: 0 });
+    const ap = V.bool(c.autre_periode), aa = V.bool(c.autre_annee);
+    if (resultat === 'non') Object.assign(maj, { statut: ap || aa ? 'pause' : 'refus', autre_periode: ap, autre_annee: aa });
     // Une réponse nette libère la structure ; une attente la garde au nom de l'enseignant.
     if (['oui', 'non'].includes(resultat)) Object.assign(maj, { pris_par: null, pris_le: null });
     else Object.assign(maj, { pris_par: u.id, pris_le: maintenant() });
@@ -316,7 +333,9 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     if (V.texte()(c.email)) maj.email = V.mail(c.email);
     db.modifier('structures', s.id, maj);
     if (s.ref && maj.tel && maj.tel !== s.tel) retenirNumero(s.ref, maj.tel, u);
-    journal(u, 'demarche', 'structures', s.id, `a contacté ${s.nom} : ${RESULTATS[resultat].toLowerCase()}${places ? `, ${places} place${places > 1 ? 's' : ''}` : ''}`);
+    const suite = resultat === 'non' ? (ap || aa ? `, à recontacter ${[ap && 'pour une autre période', aa && 'une autre année'].filter(Boolean).join(' ou ')}` : ', ne plus solliciter') : '';
+    journal(u, 'demarche', 'structures', s.id, `${quand === 'jour' ? 'a contacté' : `a noté un contact ${quand === 'avant' ? "d'une année précédente" : 'plus ancien'} avec`} ${s.nom} : ${RESULTATS[resultat].toLowerCase()}${places ? `, ${places} place${places > 1 ? 's' : ''}` : ''}${suite}`);
+    return { structure_id: s.id };
   }
 
   const reservee = (s) => s.pris_par && Date.now() - Date.parse(s.pris_le) < DUREE_PRISE * 864e5;

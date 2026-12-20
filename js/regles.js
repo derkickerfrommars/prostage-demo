@@ -32,9 +32,9 @@ export const ORIGINES = { groupe: 'standard du gestionnaire', mairie: 'standard 
 
 export const STATUTS = {
   prospect: 'À contacter',
-  partenaire: 'Partenaire',
-  pause: 'En pause cette année',
-  refus: 'Ne plus solliciter',
+  partenaire: 'A déjà accueilli nos élèves',
+  pause: 'A refusé, à recontacter',
+  refus: 'A refusé, ne plus solliciter',
 };
 
 export const CANAUX = { tel: 'Téléphone', mail: 'E-mail', visite: 'Sur place', courrier: 'Courrier' };
@@ -42,8 +42,13 @@ export const RESULTATS = {
   attente: 'En attente de réponse',
   rappeler: 'À rappeler',
   oui: 'Accord',
-  non: 'Refus',
+  non: 'Refus ou impossible',
 };
+
+// Quand a eu lieu un contact noté après coup.
+export const QUAND = { jour: "Aujourd'hui", annee: 'Plus tôt cette année scolaire', avant: 'Une année précédente' };
+// L'année scolaire commence fin août : 2026 pour 2026-2027.
+export const anneeScolaire = (jour) => Number(jour.slice(0, 4)) - (jour.slice(5) < '08-20' ? 1 : 0);
 
 export const ETAPES = {
   accord: 'Accord de la structure',

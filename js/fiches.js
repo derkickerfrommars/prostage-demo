@@ -1,7 +1,7 @@
 // Panneaux latéraux (structure, élève, stage) et fenêtres de saisie associées.
 import { html, de, poster, api, ErreurApi, avis, essayer, formulaire, confirmer, copier, remplacer, court, num, quand, pl, km, duree } from './lib.js';
-import { E, I, ui, charger, nomU, courtU, nomE, nomClasse, actifs, periode, elevesDe, stage, adresse, jalon, etatStage, ETATS, jAbsence, presence, bilanEleve, reservee, derniere, places, kmLycee, numero, variables, texteModele } from './etat.js';
-import { ORIGINES, TYPES, PUBLICS, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, FILIERES, CRITERES, NOTES, aujourdhui, plusJours, distance, phase } from './regles.js';
+import { E, I, ui, charger, nomU, courtU, nomE, nomClasse, actifs, periode, elevesDe, stage, adresse, jalon, etatStage, ETATS, jAbsence, presence, bilanEleve, reservee, derniere, places, kmLycee, numero, etatContact, variables, texteModele } from './etat.js';
+import { QUAND, ORIGINES, TYPES, PUBLICS, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, FILIERES, CRITERES, NOTES, aujourdhui, plusJours, distance, phase } from './regles.js';
 import { avatar } from './icones.js';
 
 const opt = (o) => Object.entries(o);
@@ -76,7 +76,7 @@ function ficheStructure(s) {
   const dem = [...(I.demStructure.get(s.id) || [])].reverse(), qui = reservee(s), d = kmLycee(s);
   const stages = (I.affStructure.get(s.id) || []).map((a) => ({ a, e: I.eleves.get(a.eleve_id), p: I.periodes.get(a.periode_id) })).filter((x) => x.e && x.p).sort((x, y) => y.p.debut.localeCompare(x.p.debut));
   const bers = (I.berStructure.get(s.id) || []).map((b) => ({ b, p: I.periodes.get(b.periode_id) })).filter((x) => x.p).sort((x, y) => y.p.debut.localeCompare(x.p.debut));
-  return html`<header><p class="sur">${TYPES[s.type].nom} - ${STATUTS[s.statut]}</p><h2>${s.nom}</h2>
+  return html`<header><p class="sur">${TYPES[s.type].nom} - ${etatContact(s)}</p><h2>${s.nom}</h2>
       <p>${adresse(s)}${d != null && html` <span class="doux">(${km(d)} du lycée)</span>`}</p></header>
     <div class="boutons"><button class="fort" data-a="demarche" data-id="${s.id}">Noter un contact</button>
       ${qui === E.moi.id ? html`<button data-a="liberer" data-id="${s.id}">Je ne m'en occupe plus</button>` : html`<button data-a="prendre" data-id="${s.id}">Je m'en occupe</button>`}
@@ -93,7 +93,7 @@ function ficheStructure(s) {
 export function editerStructure(s, defauts = {}) {
   const v = s || { type: 'autre', statut: 'prospect', publics: [], ...defauts };
   const champs = [
-    { n: 'nom', l: 'Nom', requis: true, v: v.nom, large: true }, { n: 'type', l: 'Type', t: 'liste', o: optTypes, v: v.type }, { n: 'statut', l: 'Situation', t: 'liste', o: opt(STATUTS), v: v.statut },
+    { n: 'nom', l: 'Nom', requis: true, v: v.nom, large: true }, { n: 'type', l: 'Type', t: 'liste', o: optTypes, v: v.type }, { n: 'statut', l: 'Situation', t: 'liste', o: opt(STATUTS), v: v.statut }, { n: 'autre_periode', l: 'Après un refus : la recontacter pour une autre période', t: 'case', v: v.autre_periode }, { n: 'autre_annee', l: 'Après un refus : la recontacter une autre année', t: 'case', v: v.autre_annee },
     { n: 'adresse', l: 'Adresse', v: v.adresse, large: true }, { n: 'cp', l: 'Code postal', v: v.cp }, { n: 'ville', l: 'Commune', v: v.ville, a: 'Nécessaire pour la carte' },
     { n: 'tel', l: 'Téléphone', t: 'tel', v: v.tel }, { n: 'email', l: 'E-mail', t: 'email', v: v.email }, { n: 'contact_nom', l: 'Personne à contacter', v: v.contact_nom }, { n: 'contact_fonction', l: 'Fonction', v: v.contact_fonction },
     { n: 'publics', l: 'Publics accueillis', t: 'cases', o: opt(PUBLICS), v: v.publics, a: 'Sans choix, ceux du type sont repris.' }, { n: 'siret', l: 'SIRET', v: v.siret }, { n: 'notes', l: 'Notes', t: 'zone', v: v.notes, p: 'Parking, tenue, dates de réponse…' },
@@ -128,21 +128,24 @@ export async function supprimer(table, id, nom) {
 export function noterDemarche(s, canal = 'tel') {
   const p = periode();
   formulaire({
-    titre: `Contact avec ${s.nom}`, ok: 'Enregistrer',
+    titre: s.id ? `Contact avec ${s.nom}` : `Déjà contactée ? ${s.nom}`, ok: 'Enregistrer',
     intro: html`${s.tel && html`<p class="gros-tel">${telLien(s.tel)}</p>`}${s.contact_nom && html`<p>Demander ${s.contact_nom}${s.contact_fonction && `, ${s.contact_fonction}`}</p>`}`,
     champs: [
-      { n: 'resultat', l: 'Réponse', t: 'boutons', o: opt(RESULTATS), requis: true }, { n: 'canal', l: 'Moyen', t: 'liste', o: opt(CANAUX), v: canal }, { n: 'periode_id', l: 'Période', t: 'liste', vide: 'Aucune en particulier', o: optPeriodes(), v: p?.id, nombre: true },
+      { n: 'resultat', l: 'Réponse', t: 'boutons', o: opt(RESULTATS), requis: true }, { n: 'quand', l: 'Quand', t: 'boutons', o: opt(QUAND), v: 'jour' },
+      { n: 'autre_periode', l: 'On peut la recontacter pour une autre période', t: 'case' }, { n: 'autre_annee', l: 'On peut la recontacter une autre année', t: 'case' },
+      { n: 'canal', l: 'Moyen', t: 'liste', o: opt(CANAUX), v: canal }, { n: 'periode_id', l: 'Période', t: 'liste', vide: 'Aucune en particulier', o: optPeriodes(), v: p?.id, nombre: true },
       { n: 'places', l: 'Nombre de places', t: 'number', min: 0, max: 50, v: 1 }, { n: 'service', l: 'Service', p: 'Unité protégée, petite section…' }, { n: 'filieres', l: 'Places réservées à', t: 'cases', o: opt(FILIERES), v: [], a: 'Sans choix, toutes les filières.' },
       { n: 'relance_le', l: 'Relancer le', t: 'date', v: plusJours(aujourdhui(), 7) },
       { n: 'contact_nom', l: 'Interlocuteur', v: s.contact_nom }, { n: 'tel', l: 'Téléphone direct', t: 'tel', v: s.tel }, { n: 'note', l: 'Notes', t: 'zone', lignes: 3 },
     ],
-    async valider(o) { await poster('demarches', { ...o, structure_id: s.id }); await charger(); avis('Contact enregistré'); },
+    async valider(o) { await poster('demarches', { ...o, structure_id: s.id, ref: s.ref }); await charger(); avis(s.id ? 'Contact enregistré' : `${s.nom} est ajoutée au carnet avec ce contact`); },
     apres(f) {
       const voir = () => {
-        const r = f.resultat.value;
-        for (const n of ['places', 'service']) f.elements[n].closest('div').hidden = r !== 'oui';
-        f.querySelector('[name=filieres]').closest('fieldset').hidden = r !== 'oui';
-        f.elements.relance_le.closest('div').hidden = !['attente', 'rappeler'].includes(r);
+        const r = f.resultat.value, jour = f.quand.value === 'jour';
+        for (const n of ['places', 'service']) f.elements[n].closest('div').hidden = r !== 'oui' || f.quand.value === 'avant';
+        f.querySelector('[name=filieres]').closest('fieldset').hidden = r !== 'oui' || f.quand.value === 'avant';
+        f.elements.relance_le.closest('div').hidden = !jour || !['attente', 'rappeler'].includes(r);
+        for (const n of ['autre_periode', 'autre_annee']) f.elements[n].closest('label').hidden = r !== 'non';
       };
       f.addEventListener('change', voir);
       voir();

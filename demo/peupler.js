@@ -108,7 +108,11 @@ export async function peupler({ db, annuaire, session, portail, code: codeInstal
   await dem(c, de('handicap_adultes')[0], 'oui', { places: 2, filieres: ['ASSP'] });
   await dem(b, pa[3], 'attente', { relance_le: plusJours(J, -1), note: 'La cadre de santé revient lundi.' });
   await dem(a, pa[4], 'rappeler', { relance_le: J, note: 'Rappeler avant 11 h.' });
-  await dem(c, pa[5], 'non', { note: "Déjà complet, retenter à l'automne." });
+  await dem(c, pa[5], 'non', { note: "Déjà complet cette année, retenter l'an prochain.", autre_annee: true });
+  await dem(b, de('hopital')[1], 'non', { periode_id: passee.id, autre_periode: true, note: 'Pas de stagiaire en automne, possible au printemps.' });
+  // Des lieux réels de l'annuaire, notés après coup : ceux qui ont accueilli nos élèves les années passées, ceux qui ont refusé.
+  const connus = (await a('annuaire', { lat: centre.lat, lon: centre.lon, rayon: 6, types: ['ehpad', 'creche', 'handicap_adultes'] })).lieux.filter((_, i) => i % 4 === 1).slice(0, 5);
+  for (const [i, l] of connus.entries()) await [a, b, c][i % 3]('demarches', { ref: l.ref, canal: 'tel', quand: 'avant', ...[{ resultat: 'oui', note: 'A accueilli deux élèves en 2024-2025.' }, { resultat: 'non', autre_annee: true, note: 'Travaux en cours, rappeler à la rentrée prochaine.' }, { resultat: 'oui', note: 'Tutrice très investie.' }, { resultat: 'non', note: 'Ne prend plus de stagiaires de lycée.' }, { resultat: 'oui' }][i] });
   await a('prises', { structures: S.filter((s) => !dejaVues(s, pa, de)).slice(-4, -1).map((s) => s.id), pour_id: 1 });
   const { berceaux } = await a('etat', null, 'GET');
   // Quelques premières déjà placées pour la PFMP 4, à différents stades.
