@@ -19,10 +19,10 @@ finess:380797878	domicile	Sce Travailleuses Familiales (ADMR) le Bourg d'Oisans	
 finess:380800839	ehpad	Residence la Ramee Allevard	Fondation Partage et Vie	2 Av de Savoie	38580	Allevard	45.39441	6.07695	04 76 45 06 24		43997564000418
 finess:380802652	residence	Residence Autonomie les Charmilles	CCAS le Bourg d'Oisans	Le MAS du Plan	38520	Le Bourg d Oisans	45.05210	6.02986	04 76 80 12 81		
 finess:380804104	domicile	SSIAD du Haut Oisans	Federation Departementale ADMR	105 R de l'Europe	38142	Le Freney d Oisans	45.04618	6.12651	04 76 80 28 38		39029542600055
-finess:730000049	hopital	CH de Moutiers	CH Albertville Moutiers	43 R de l'Ecole des Mines	73604	Moutiers Tarentaise Cedex	45.48375	6.53418	04 79 09 60 60		26731109000018
-finess:730000080	hopital	Centre Hospitalier de Saint Jean de Maurienne	CH Vallee de la Maurienne	179 R du Docteur Grange	73302	St Jean de Maurienne Cedex	45.27866	6.34192	04 79 20 60 00		26730013500014
-finess:730000247	hopital	Centre Hospitalier de Bourg St Maurice	CH de Bourg Saint Maurice	Av du Nantet	73704	Bourg St Maurice Cedex	45.61676	6.76444	04 79 41 79 79		26730006900015
-finess:730000262	hopital	Centre Hospitalier d'Albertville	CH Albertville Moutiers	253 R Pierre de Coubertin	73208	Albertville Cedex	45.66896	6.36912	04 79 89 55 55		26731109000059
+finess:730000049	hopital	CH de Moutiers	CH Albertville Moutiers	43 R de l'Ecole des Mines	73604	Moutiers Tarentaise	45.48375	6.53418	04 79 09 60 60		26731109000018
+finess:730000080	hopital	Centre Hospitalier de Saint Jean de Maurienne	CH Vallee de la Maurienne	179 R du Docteur Grange	73302	St Jean de Maurienne	45.27866	6.34192	04 79 20 60 00		26730013500014
+finess:730000247	hopital	Centre Hospitalier de Bourg St Maurice	CH de Bourg Saint Maurice	Av du Nantet	73704	Bourg St Maurice	45.61676	6.76444	04 79 41 79 79		26730006900015
+finess:730000262	hopital	Centre Hospitalier d'Albertville	CH Albertville Moutiers	253 R Pierre de Coubertin	73208	Albertville	45.66896	6.36912	04 79 89 55 55		26731109000059
 finess:730000270	hopital	Centre Hospitalier Michel Dubettier	CH Michel Dubettier	79 R Magnolia	73250	St Pierre d Albigny	45.56853	6.15445	04 79 28 50 34		26730014300018
 finess:730000288	hopital	Centre Hospitalier de Modane	CH Vallee de la Maurienne	110 R du Pre de Paques	73500	Modane	45.20261	6.66467	04 79 05 22 33		26730013500097
 finess:730000692	ehpad	EHPAD la Niveole	CIAS Arlysere	80 R Derobert	73400	Ugine	45.74934	6.41543	04 79 89 00 97		26731009200072
@@ -35,7 +35,7 @@ finess:730004389	domicile	Saas ADMR 73 Maurienne Galibier	Federation Departement
 finess:730004538	domicile	Spad	Service Presence Aide a Domicile	88 R de la Republique	73200	Albertville	45.67603	6.38966			39026679900050
 finess:730004678	ehpad	EHPAD Notre Dame des Vignes	Chemins d'Esperance	300 R Edouard Piquant	73200	Albertville	45.67628	6.38004	04 79 39 04 80		80826970800059
 finess:730005089	domicile	Service d'Aide et Accomp. a Domicile	CIAS Coeur de Savoie	1 Pl Albert Rey	73110	Valgelon la Rochette	45.45668	6.11632			
-finess:730005139	domicile	SAD Arlysere	CIAS Arlysere	2 Av des Chasseurs Alpins	73207	Albertville Cedex	45.63369	6.31349	04 79 31 11 52		26731009200080
+finess:730005139	domicile	SAD Arlysere	CIAS Arlysere	2 Av des Chasseurs Alpins	73207	Albertville	45.63369	6.31349	04 79 31 11 52		26731009200080
 finess:730005568	domicile	Saas ADMR 73 Haute Tarentaise	Federation Departementale ADMR	811 Av de Tarentaise	73210	Aime la Plagne	45.55564	6.64834	04 79 24 68 20		49459261100029
 finess:730005659	jour	Saj de Saint Pierre d' Albigny	CH Michel Dubettier	79 R du Magnolia	73250	St Pierre d Albigny	45.56853	6.15446	04 79 28 50 34		26730014300042
 finess:730005758	domicile	SAD des Bauges	Fondation Alia	Che du Pre Rond	73630	Le Chatelard	45.68840	6.13028	04 79 54 99 74		77567239700111
@@ -59,10 +59,10 @@ finess:730010998	handicap_enfants	Ditep Mila Racine	Fondation Ove	1 R des Freres
 finess:730011277	hopital	Hj Enfants Albertville	Chs de la Savoie	2 R Leontine Vibert	73200	Albertville	45.66869	6.39100	04 79 60 52 34		26730004400760
 finess:730011285	hopital	Hj Enfants Moutiers	Chs de la Savoie	61 R Grenette	73600	Moutiers Tarentaise	45.48428	6.53305	04 79 60 52 49		26730004400430
 finess:730011517	protection	Foyer d'Accueil en Urgence	Les Etoiles d'Hestia	157 Che de la Plaine	73220	Aiton	45.56312	6.24313	04 79 65 42 50		77644152900208
-finess:730011541	protection	Hôtel Maternel la Sasson	La Sasson	51 -61 Rue de Narvik	73276	Albertville Cedex	45.65839	6.37939	04 79 37 87 42		39845346400032
+finess:730011541	protection	Hôtel Maternel la Sasson	La Sasson	51 -61 Rue de Narvik	73276	Albertville	45.65839	6.37939	04 79 37 87 42		39845346400032
 finess:730012176	hopital	Antenne Smur Courchevel	CH Albertville Moutiers	Chl SAS	73120	Courchevel	45.43422	6.63726			26731109000117
 finess:730012333	hopital	Hj Adultes Saint-Jean-de-Maurienne	Chs de la Savoie	81 R du Docteur Grange	73300	St Jean de Maurienne	45.27838	6.34318			26730004400703
-finess:730012440	hopital	Antenne Smur Moutiers	CH Albertville Moutiers	43 R des Ecoles des Mines	73604	Moutiers Tarentaise Cedex	45.48378	6.53416	04 79 89 55 01		26731109000125
+finess:730012440	hopital	Antenne Smur Moutiers	CH Albertville Moutiers	43 R des Ecoles des Mines	73604	Moutiers Tarentaise	45.48378	6.53416	04 79 89 55 01		26731109000125
 finess:730012606	domicile	Spasad Region de Frontenex	CIAS Arlysere	5 All Floreal	73460	Frontenex	45.63535	6.30713			
 finess:730012655	hopital	Hj Adultes Albertville	Chs de la Savoie	2 R Leontine Vibert	73200	Albertville	45.66869	6.39100	04 79 60 31 55		26730004400745
 finess:730013000	domicile	Adomicil Seniors 73	Ad Seniors	6 Av Victor Hugo	73200	Albertville	45.67441	6.38706	06 60 83 32 91		80377486800019
@@ -103,24 +103,24 @@ finess:730783941	handicap_adultes	ESAT des 4 Vallees	Deltha Savoie	430 R Ambrois
 finess:730783958	residence	Residence les Quatre Vallees	CIAS Arlysere	221 Che des 3 Poiriers	73200	Albertville	45.66764	6.37671	04 79 32 95 91		
 finess:730783966	hopital	Ajd Smr Tempo Pedia Poly Anae - Chalet la Grande Casse	Aide aux Jeunes Diabetiques		73710	Pralognan la Vanoise	45.38197	6.72135	04 79 08 71 51		77568883100137
 finess:730783974	hopital	Ajd Smr Temporaire Pediatrique Poly Anae - Chalet de l'Ornon	Aide aux Jeunes Diabetiques		73530	St Sorlin d Arves	45.22123	6.23459	04 79 59 70 59		77568883100145
-finess:730783982	ehpad	EHPAD la Bartavelle	CH Vallee de la Maurienne	179 R du Docteur Grange	73302	St Jean de Maurienne Cedex	45.27866	6.34192	04 79 20 60 00		26730013500048
+finess:730783982	ehpad	EHPAD la Bartavelle	CH Vallee de la Maurienne	179 R du Docteur Grange	73302	St Jean de Maurienne	45.27866	6.34192	04 79 20 60 00		26730013500048
 finess:730784014	handicap_adultes	Foyer les  Arves St Jean de Maurienne	Deltha Savoie	609 R Jean Moulin	73300	St Jean de Maurienne	45.27520	6.35768	04 79 64 34 97		77649991500077
 finess:730785276	hopital	USLD Claude Leger	CH Albertville Moutiers	455 Che des Trois Poiriers	73200	Albertville	45.66596	6.37548	04 79 32 49 52		26731109000034
-finess:730785342	hopital	USLD Moutiers	CH Albertville Moutiers	43 R de l'Ecole des Mines	73604	Moutiers Tarentaise Cedex	45.48375	6.53418	04 79 09 60 60		26731109000091
+finess:730785342	hopital	USLD Moutiers	CH Albertville Moutiers	43 R de l'Ecole des Mines	73604	Moutiers Tarentaise	45.48375	6.53418	04 79 09 60 60		26731109000091
 finess:730785391	ehpad	EHPAD les Marmottes	CH Vallee de la Maurienne	110 R du Pre de Paques	73500	Modane	45.20261	6.66467	04 79 05 22 33		26730013500105
 finess:730785417	ehpad	EHPAD Saint Antoine	EHPAD de Montmelian	Av Edouard Herriot	73800	Montmelian	45.50171	6.06351	04 79 75 30 30		26730010100024
-finess:730785425	hopital	Long Sejour CH Saint Jean de Maurienne	CH Vallee de la Maurienne	179 R du Docteur Grange	73302	St Jean de Maurienne Cedex	45.27866	6.34192	04 79 20 60 00		26730013500055
+finess:730785425	hopital	Long Sejour CH Saint Jean de Maurienne	CH Vallee de la Maurienne	179 R du Docteur Grange	73302	St Jean de Maurienne	45.27866	6.34192	04 79 20 60 00		26730013500055
 finess:730785433	ehpad	EHPAD de l'Arclusaz	CH Michel Dubettier	79 R du Magnolia	73250	St Pierre d Albigny	45.56853	6.15446	04 79 28 50 34		26730014300026
 finess:730785771	ehpad	EHPAD les Cordeliers	CH Albertville Moutiers	R du Chemin de Fer	73600	Moutiers Tarentaise	45.48504	6.53491	04 79 09 60 81		26731109000083
 finess:730786084	handicap_adultes	Foyer de Vie le Solaret	Deltha Savoie	50 Pl Pierre Grange	73460	Montailleur	45.61645	6.27953	04 79 31 47 24		77649991500259
-finess:730789690	domicile	SAD Mixte du GCSMS Gias	GCSMS Grpt Intercom d'Action Sociale	159 R de la Chaudanne	73601	Moutiers Tarentaise Cedex	45.47176	6.52872	04 79 24 57 32		20001604600076
+finess:730789690	domicile	SAD Mixte du GCSMS Gias	GCSMS Grpt Intercom d'Action Sociale	159 R de la Chaudanne	73601	Moutiers Tarentaise	45.47176	6.52872	04 79 24 57 32		20001604600076
 finess:730789880	ehpad	EHPAD la Provaliere	CIAS Maurienne Galibier	R de la Provaliere	73140	St Michel de Maurienne	45.21265	6.47885	04 79 59 20 96		20001600400026
 finess:730789906	ehpad	EHPAD Maurice Perrier	Fondation Alia	Che du Pre Rond	73630	Le Chatelard	45.68840	6.13028	04 79 54 80 01		77567239700095
 finess:730789930	ehpad	EHPAD la Maison du Soleil	CIAS Aime	619 Rte de la Fortune	73210	Aime la Plagne	45.55656	6.64845	04 79 24 02 40		20000918100021
 finess:730789989	ehpad	EHPAD Bel Fontaine	CIAS Terres de Maurienne	122 R de l'Eglise	73130	La Chambre	45.35984	6.30295	04 79 59 47 56		20004385900020
 finess:730789997	ehpad	EHPAD le Home du Vernay	Colisee Residences 2	293 Rte de Saint Thomas	73540	Esserts Blay	45.65085	6.43347	04 79 89 65 65		91008221300083
 finess:730790003	ehpad	EHPAD Saint-Sebastien	SA Emeis - Siege Social	873 Route de Tours	73200	Albertville	45.66866	6.40512	04 79 89 21 00		40125156600667
-finess:730790011	domicile	SSIAD CH St Jean de Maurienne - SAD St Jean de Maurienne	CH Vallee de la Maurienne	179 R du Docteur Grange	73302	St Jean de Maurienne Cedex	45.27866	6.34192	04 79 20 60 00		26730013500063
+finess:730790011	domicile	SSIAD CH St Jean de Maurienne - SAD St Jean de Maurienne	CH Vallee de la Maurienne	179 R du Docteur Grange	73302	St Jean de Maurienne	45.27866	6.34192	04 79 20 60 00		26730013500063
 finess:730790268	handicap_enfants	CAMSP d'Albertville	Deltha Savoie	10 Qu des Allobroges	73200	Albertville	45.67784	6.39314	04 79 37 74 34		77649991500267
 finess:730790417	handicap_adultes	Foyer de Vie le Bellachat	Deltha Savoie	31 Rte de Saint Francois	73130	St Martin sur la Chambre	45.36321	6.30550	04 79 20 57 40		77649991500127
 finess:730790623	handicap_adultes	Maison d'Accueil Specialise les Ancolies	Deltha Savoie	94 R du Chemin Vieux	73460	St Vital	45.63386	6.30129	04 79 38 55 00		77649991500234
@@ -148,7 +148,7 @@ finess:740008925	domicile	SSIAD Tournette Aravis	Federation ADMR de Haute-Savoie
 finess:740008933	domicile	SSIAD Tour du Lac d'Annecy	Federation ADMR de Haute-Savoie	46 R Asghil Favre	74210	Faverges Seythenex	45.74599	6.29364	04 50 44 83 25		45096740100024
 finess:740008966	domicile	SSIAD Fier et Cheran	Federation ADMR de Haute-Savoie	118 Rte de Plaimpalais	74540	Alby sur Cheran	45.81786	6.01960	04 50 64 80 23		44215352400024
 finess:740009154	ehpad	EHPAD les Vergers	CIAS du Grand Annecy	4 R Guynemer	74940	Annecy	45.92060	6.14069	04 50 63 48 00		26741107200171
-finess:740009451	domicile	SSIAD de Meythet Umfmb - Saas Mbdom	Union des Mutuelles de France Mt-Blanc	21 Rte de Frangy	74001	Annecy Cedex	45.91550	6.09058	04 50 22 94 79		77565447800343
+finess:740009451	domicile	SSIAD de Meythet Umfmb - Saas Mbdom	Union des Mutuelles de France Mt-Blanc	21 Rte de Frangy	74001	Annecy	45.91550	6.09058	04 50 22 94 79		77565447800343
 finess:740010541	handicap_enfants	Dispositif Injs	Institut Nat de Jeunes Sourds	14 Av de la Maveria	74940	Annecy	45.90538	6.14522	04 79 68 79 14		26731110800034
 finess:740010699	protection	Maison Saint Benoît - Accueil Fratries	Fondation Apprentis d'Auteuil	7 R du Pre de la Fontaine	74600	Annecy	45.89088	6.10860	04 50 05 85 14		77568879901241
 finess:740010780	handicap_enfants	IME Section la Cordee du Clos Fleuri	Aller Plus Haut	47 Av Paul Eluard	74190	Passy	45.91502	6.70319	04 50 78 14 21		
@@ -178,12 +178,12 @@ finess:740013263	handicap_adultes	Accueil de Jour le Parmelan	Aapei Epanou	8 R L
 finess:740013339	ehpad	EHPAD le Bosquet de la Mandallaz	Association Odelia	201 Rte des Ecoles	74330	Sillingy	45.94846	6.03465	04 50 33 25 50		48393544100053
 finess:740013412	hopital	Unite d'Hospit Psychiatrique Adulte	CH Annecy Genevois	149 Rte des Sarves	74370	Epagny Metz Tessy	45.92799	6.11494			26740002600394
 finess:740013461	protection	Foyer la Parent'Elle Acc Mere-Enfant	Gaia	18 R de la Poterie	74960	Annecy	45.90619	6.11345	04 50 46 07 22		51985236200010
-finess:740013685	domicile	Saas du CIAS d'Annecy	CIAS du Grand Annecy	1 R Francois Leveque	74007	Annecy Cedex	45.91113	6.11755	04 50 33 65 33		26741107200247
+finess:740013685	domicile	Saas du CIAS d'Annecy	CIAS du Grand Annecy	1 R Francois Leveque	74007	Annecy	45.91113	6.11755	04 50 33 65 33		26741107200247
 finess:740013727	handicap_enfants	SESSAD Ova France Autisme	Association Ova France	18 R du Val Vert	74600	Annecy	45.89132	6.11123	04 50 57 41 36		
 finess:740013891	handicap_adultes	EAM l'Herydan	Alpysia	300 Rte des Combes	74540	Hery sur Alby	45.79664	6.01554	04 50 23 92 08		77652918200169
 finess:740014113	hopital	Hj Adulte les Regains	CH Annecy Genevois	5 R Blaise Pascal	74600	Annecy	45.88563	6.10413			26740002600410
-finess:740014121	hopital	Hj Enfants le Sextant	CH Annecy Genevois	Imm le Sextant	74013	Annecy Cedex	45.93792	6.09057			26740002600402
-finess:740014717	protection	D.d.a.M.I.E. (Fol)	Fol 74	3 Av de la Plaine	74008	Annecy Cedex	45.90695	6.13108	04 50 52 30 00		77565450200274
+finess:740014121	hopital	Hj Enfants le Sextant	CH Annecy Genevois	Imm le Sextant	74013	Annecy	45.93792	6.09057			26740002600402
+finess:740014717	protection	D.d.a.M.I.E. (Fol)	Fol 74	3 Av de la Plaine	74008	Annecy	45.90695	6.13108	04 50 52 30 00		77565450200274
 finess:740014873	protection	Accueil de Jour Judiciaire Picasso	Capso	18 R du Val Vert	74600	Annecy	45.89132	6.11123	04 50 67 97 36		
 finess:740014881	protection	Service Extérieur Jeunes Majeurs(Sejm)	Capso	6 Pas Saint Bernard de Menthon	74000	Annecy	45.90526	6.13515	04 50 32 61 44		
 finess:740015581	hopital	Antenne Smur Meythet	CH Annecy Genevois	Aerodrome de Meythet Meythet	74960	Annecy	45.92037	6.09388			26740002600451
@@ -212,8 +212,8 @@ finess:740017603	protection	Championnet - Aja - Service Envol	Association Champi
 finess:740017660	protection	MECS au Fil de Soi - Internat	Les Etoiles d'Hestia	116 R de la Fontaine	74210	Faverges Seythenex	45.74424	6.29405	04 50 10 15 75		77644152900174
 finess:740017678	protection	Maison Saint Benoît - la Villa	Fondation Apprentis d'Auteuil	12 R du Champ de la Taillee	74600	Annecy	45.89007	6.10647	04 50 05 85 14		77568879901241
 finess:740017835	protection	Maison Saint Benoît - Aja Seynod	Fondation Apprentis d'Auteuil	18 R du Val Vert	74600	Annecy	45.89132	6.11123	04 50 64 16 42		77568879901241
-finess:740017876	protection	Le Village du Fier (Cd / Etat)	Epda le Village du Fier	Rte de l'Aiglieres	74371	Pringy Cedex	45.89926	6.12937	04 50 27 29 09		26740024000011
-finess:740017892	protection	Centre d'Hébgt & d'Accompagnement Amie	Fol 74	3 Av de la Plaine	74008	Annecy Cedex	45.90695	6.13108	04 50 52 30 00		77565450200100
+finess:740017876	protection	Le Village du Fier (Cd / Etat)	Epda le Village du Fier	Rte de l'Aiglieres	74371	Pringy	45.89926	6.12937	04 50 27 29 09		26740024000011
+finess:740017892	protection	Centre d'Hébgt & d'Accompagnement Amie	Fol 74	3 Av de la Plaine	74008	Annecy	45.90695	6.13108	04 50 52 30 00		77565450200100
 finess:740018122	protection	Championnet - Ajj - Service Envol	Association Championnet	193 Av de Geneve	74700	Sallanches	45.93824	6.63029	09 54 86 54 20		77569336900123
 finess:740018361	domicile	SAAD Seynod Villa Sully	SARL Seynod Villa Sully	10 R du Champ de la Taillee	74600	Annecy	45.89001	6.10636	04 50 09 56 87		53411422800024
 finess:740018387	domicile	Ovelia les Balcons d'Annecy	Ovelia 74	6 Rte des Creuses	74600	Annecy	45.89374	6.10929	04 57 09 08 08		81476263900023
@@ -262,7 +262,7 @@ finess:740781273	handicap_enfants	Dime Guy Yver	Fondation Ove	939 Rte de Tamie	7
 finess:740781323	handicap_enfants	Institut Medico Educatif le Clos Fleuri	Aller Plus Haut	47 Av Paul Eluard	74190	Passy	45.91502	6.70319	04 50 78 14 21		39458224100110
 finess:740781356	handicap_enfants	Dime Chalet Saint Andre	Association Championnet	316 Rte du Villaret	74120	Megeve	45.85521	6.60405	04 50 21 17 45		77569336900040
 finess:740781414	protection	Foyer d Enfants le Bettex	Association le Bettex	804 Rte de la Flatiere	74310	Les Houches	45.90744	6.78807	04 50 54 47 91		77658211600013
-finess:740781448	protection	Etablissement Public Departemental Autonome	Epda le Village du Fier	Rte de l'Aigliere	74371	Pringy Cedex	45.89926	6.12937	04 50 27 29 09		26740024000011
+finess:740781448	protection	Etablissement Public Departemental Autonome	Epda le Village du Fier	Rte de l'Aigliere	74371	Pringy	45.89926	6.12937	04 50 27 29 09		26740024000011
 finess:740781489	ehpad	EHPAD Alfred Blanc	EHPAD les Couleurs du Lac	99 R de la Republique	74210	Faverges Seythenex	45.74650	6.29327	04 50 44 50 04		26740006700018
 finess:740781497	ehpad	EHPAD Monts Argentes	Maison de Retraite Megeve	62 Che du Bacon	74120	Megeve	45.85947	6.61187	04 50 21 38 79		26740007500011
 finess:740783063	residence	Residence Autonomie les Pervenches	CIAS du Grand Annecy	5 R des Pervenches	74960	Annecy	45.90304	6.10073	04 50 57 63 46		26741107200189
@@ -283,8 +283,8 @@ finess:740785381	domicile	SSIAD Mutualite Francaise Rhone Pays de Savoie - Saas 
 finess:740785878	handicap_adultes	ESAT le Mont Joly	Aller Plus Haut	92 R du Colonney	74700	Sallanches	45.94628	6.63478	04 50 93 92 11		39458224100052
 finess:740785894	domicile	Federation ADMR de Haute-Savoie	Federation ADMR de Haute-Savoie	15 Imp de la Lechere	74370	Argonay	45.94372	6.13045	04 50 24 14 14		77653195600030
 finess:740785951	handicap_adultes	Foyer du Mont Joly	Aller Plus Haut	287 R de Vouilloux	74700	Sallanches	45.94058	6.63139	04 27 86 59 80		39458224100078
-finess:740785977	handicap_adultes	EANM - Foyer d'Hebergement	Alpysia	106 Av de France	74016	Annecy Cedex	45.92042	6.13147	04 50 23 04 54		77652918200078
-finess:740786389	ehpad	EHPAD St Francois de Sales (Change)	CH Annecy Genevois	5 Av de la Visitation	74011	Annecy Cedex	45.89364	6.12947	04 50 10 98 99		26740002600048
+finess:740785977	handicap_adultes	EANM - Foyer d'Hebergement	Alpysia	106 Av de France	74016	Annecy	45.92042	6.13147	04 50 23 04 54		77652918200078
+finess:740786389	ehpad	EHPAD St Francois de Sales (Change)	CH Annecy Genevois	5 Av de la Visitation	74011	Annecy	45.89364	6.12947	04 50 10 98 99		26740002600048
 finess:740787478	domicile	Aafp de Haute-Savoie - Saas Mbdom	Aafp de Haute - Savoie	5 R du Chaudairon	74960	Annecy	45.91517	6.10472	04 50 24 32 00		30369749400035
 finess:740787544	ehpad	Maison de Retraite du Centre Hospitalier de Sallanches	Chi des Hopitaux du Pays du Mont Blanc	195 Rte du Verney	74700	Sallanches	45.93413	6.64077	04 50 47 31 41		26741108000059
 finess:740787593	handicap_adultes	Maison d'Accueil Specialisee Arthur Lavy	Centre Arthur Lavy	231 R Saint Francois de Sales	74570	Filliere	45.99661	6.24653	04 50 65 54 00		26740022400056
@@ -292,7 +292,7 @@ finess:740788005	hopital	USLD Esis Seynod	CH Annecy Genevois	R du Bois Gentil	74
 finess:740788013	ehpad	EHPAD Helene Couttet (Hpmb)	Chi des Hopitaux du Pays du Mont Blanc	110 Che Francois Devouassoux	74400	Chamonix Mont Blanc	45.91877	6.87180	04 50 53 89 90		26741108000034
 finess:740788179	residence	Residence Autonomie la Cour	CIAS du Grand Annecy	1 Pas des Pinsons	74940	Annecy	45.92033	6.14227	04 50 66 13 95		26741107200114
 finess:740789003	ehpad	EHPAD KORIAN les Myrtilles	SA Groupe KORIAN	65 Che des Ecureuils	74190	Passy	45.92769	6.71784	04 50 93 64 11		34117411800719
-finess:740789185	hopital	Centre de Planification	CH Annecy Genevois	1 Av de l'Hopital	74374	Pringy Cedex	45.93418	6.11726	04 50 88 33 39		26740002600360
+finess:740789185	hopital	Centre de Planification	CH Annecy Genevois	1 Av de l'Hopital	74374	Pringy	45.93418	6.11726	04 50 88 33 39		26740002600360
 finess:740789425	ehpad	EHPAD Paul Idier	Fondation Alia	22 Rte des Perouzes	74290	Veyrier du Lac	45.88550	6.17800	04 50 60 26 00		
 finess:740789458	domicile	Service de Soins a Domicile	Federation ADMR de Haute-Savoie	424 R de Savoie	74700	Sallanches	45.94201	6.63204	04 50 58 51 15		38041883000051
 finess:740789474	domicile	SSIAD Gros Chene Parmelan Saleve	Federation ADMR de Haute-Savoie	15 Imp de la Lecherte	74370	Argonay	45.94372	6.13045	04 50 44 05 24		38353334600037
@@ -554,7 +554,7 @@ mairie:e4c75137-160f-4e30-92c5-3370a755f25a	mairie	Mairie de Puygros		687 route 
 mairie:e532414e-0549-4655-a610-20174d175cca	mairie	Mairie de Sainte-Marie-de-Cuines		15 place de la Mairie	73130	Sainte-Marie-de-Cuines	45.33897	6.30228	04 79 56 22 35	mairie@stemariedecuines.com	21730255300011
 mairie:e67547a2-ee9d-44f2-bd2d-5ed76cae2447	mairie	Mairie des Chavannes-en-Maurienne		705 route de la Mairie	73660	Les Chavannes-en-Maurienne	45.39168	6.28263	04 79 83 11 50	info@les-chavannes.com	21730083900016
 mairie:e86fb82b-08d0-402f-92f9-592e102eb699	mairie	Mairie de Saint-Léger		690 rue de la Mairie	73220	Saint-Léger	45.43598	6.27690	04 79 36 10 27	mairie@saintleger73.fr	21730252000010
-mairie:ea2a3d0f-a3bc-4606-ab1a-6a3a0694d0b6	mairie	Mairie de Bourg-Saint-Maurice		Place Marcel-Gaimard	73704	Bourg-Saint-Maurice Cedex	45.61866	6.76939	04 79 07 23 33	mairie@bourgsaintmaurice.fr	21730054000010
+mairie:ea2a3d0f-a3bc-4606-ab1a-6a3a0694d0b6	mairie	Mairie de Bourg-Saint-Maurice		Place Marcel-Gaimard	73704	Bourg-Saint-Maurice	45.61866	6.76939	04 79 07 23 33	mairie@bourgsaintmaurice.fr	21730054000010
 mairie:eaabb6f7-e63a-45a6-94b6-c970424f04d7	mairie	Mairie de Megève		1 place de l'Église	74120	Megève	45.85670	6.61799	04 50 93 29 29	mairie.megeve@megeve.fr	21740173600012
 mairie:ebc80898-8c7a-4e1b-8b6e-43a13ad2b1f9	mairie	Mairie de Mûres		200 route du Chef-lieu	74540	Mûres	45.80521	6.03716	04 50 68 22 17	mairie@mures.fr	21740194200016
 mairie:ed04462f-81e1-4824-a688-e76df6f722ba	mairie	Mairie du Bouchet-Mont-Charvin		21 route de Serraval	74230	Le Bouchet-Mont-Charvin	45.79746	6.36360	04 50 27 50 77	accueil@bouchet-mont-charvin.fr	21740045600018

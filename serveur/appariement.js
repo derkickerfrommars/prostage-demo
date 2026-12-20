@@ -1,5 +1,5 @@
 // Propositions automatiques : élèves -> berceaux, puis stages -> enseignants référents.
-import { distance, parcours, semaines, PUBLICS } from '../js/regles.js';
+import { distance, parcours, semaines, PUBLICS, TRAJET_MAX } from '../js/regles.js';
 
 const INTERDIT = 1e6;
 const SANS_PLACE = 1e5;
@@ -37,16 +37,20 @@ export function hongrois(cout) {
 }
 
 // Coût d'un couple élève/berceau, avec les raisons affichées à l'enseignant.
-export function evaluer(eleve, berceau, structure, { passe, classe, periode, regles }) {
+export function evaluer(eleve, berceau, structure, { passe, classe, periode, regles, tc }) {
   const raisons = [], alertes = [];
   if (berceau.filieres.length && !berceau.filieres.includes(classe.filiere)) return { cout: INTERDIT, raisons, alertes };
 
   let cout = 0;
-  const km = distance(eleve, structure);
+  const km = distance(eleve, structure), transports = tc?.vers(structure);
   if (km == null) { cout += 25; alertes.push('distance inconnue'); }
   else {
-    cout += km;
+    // Quand les horaires sont connus, la durée en transports compte plus que la distance : 2 minutes pour 1 km.
+    cout += transports ? transports.minutes / 2 : km;
+    if (transports) raisons.push(`${transports.minutes} min en transports`);
     raisons.push(`${km < 10 ? km.toFixed(1).replace('.', ',') : Math.round(km)} km`);
+    if (tc && !transports) { cout += 60; alertes.push('mal desservi en transports'); }
+    else if (transports?.minutes > TRAJET_MAX) { cout += 30; alertes.push("plus d'1 h 15 de trajet"); }
     if (eleve.rayon && km > eleve.rayon) { cout += 60; alertes.push(`au-delà des ${eleve.rayon} km possibles`); }
   }
   if (passe.some((a) => a.structure_id === structure.id)) { cout += 40; alertes.push('déjà venu dans cette structure'); }
@@ -67,10 +71,10 @@ export function evaluer(eleve, berceau, structure, { passe, classe, periode, reg
   return { cout, raisons, alertes, public: meilleur.public, km };
 }
 
-export function proposerAffectations({ eleves, berceaux, structures, classes, periode, passes, regles }) {
+export function proposerAffectations({ eleves, berceaux, structures, classes, periode, passes, regles, transports = new Map() }) {
   const places = berceaux.flatMap((b) => Array(Math.max(0, b.libres)).fill(b));
   if (!eleves.length) return { propositions: [], sans: [] };
-  const contexte = (e) => ({ passe: passes.get(e.id) || [], classe: classes.get(e.classe_id), periode, regles });
+  const contexte = (e) => ({ passe: passes.get(e.id) || [], classe: classes.get(e.classe_id), periode, regles, tc: transports.get(e.id) });
   const memo = eleves.map((e) => {
     const vus = new Map();
     for (const b of berceaux) vus.set(b.id, evaluer(e, b, structures.get(b.structure_id), contexte(e)));

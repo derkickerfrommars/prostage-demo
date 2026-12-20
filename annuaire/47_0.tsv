@@ -2,22 +2,22 @@ finess:370000093	hopital	SAS Nouvelle Clinique de Tours +	Nct+ St Gatien Allianc
 finess:370000119	hopital	Clinique Vontes	Clinique de Vontes	Vauguinier	37320	Esvres	47.27981	0.80184	02 47 34 15 15		32407644700014
 finess:370000127	hopital	Clinique Ronsard	Clinique Ronsard	3 R Tony Laine	37170	Chambray les Tours	47.33286	0.69143	02 47 26 30 33		34035399400023
 finess:370000143	hopital	Clinique Val de Loire	SAS Clinique Psychosomat. Val de Loire	636 Rte de la Guillonniere	37360	Beaumont Louestault	47.55839	0.66051	02 47 29 74 00		69480025100019
-finess:370000150	hopital	Clinique Velpeau	SA Clinique Velpeau	2 R Croix Pasquier	37081	Tours Cedex 2	47.40657	0.68873	02 47 40 41 42		99792772800011
-finess:370000218	hopital	Centre de Readaptation Fonctionnelle le Clos St Victor	Ugecam Centre	3 R de Chantepie	37304	Joue les Tours Cedex	47.35930	0.66590	02 47 48 70 70		42386494100046
+finess:370000150	hopital	Clinique Velpeau	SA Clinique Velpeau	2 R Croix Pasquier	37081	Tours	47.40657	0.68873	02 47 40 41 42		99792772800011
+finess:370000218	hopital	Centre de Readaptation Fonctionnelle le Clos St Victor	Ugecam Centre	3 R de Chantepie	37304	Joue les Tours	47.35930	0.66590	02 47 48 70 70		42386494100046
 finess:370000242	ehpad	EHPAD KORIAN la Croix Perigourd	Societe Hospitaliere de Touraine	108 R de la Croix de Perigourd	37540	St Cyr sur Loire	47.41750	0.65638	02 47 62 43 89		32822127000015
 finess:370000267	handicap_enfants	Ditep - Site Secondaire	Fondation Saint Jean de Dieu	44 Rte de Loudun	37120	Richelieu	47.01144	0.31283	02 47 58 13 89	vdj.secretariat@atouts-et-perspectives.fr	
 finess:370000309	handicap_enfants	Atouts & Perspectives - a Tout Age	Fondation Saint Jean de Dieu	Les Bourgetteries	37390	Mettray	47.44650	0.65756	02 47 62 42 42	vdj.secretariat@atouts-et-perspectives.fr	
 finess:370000317	handicap_enfants	Dame Saint Martin des Douets	Fondation Saint Jean de Dieu	203 R des Douets	37100	Tours	47.43591	0.68493	02 47 54 24 09	contact@ime-douets.fr	75331332900488
-finess:370000325	handicap_enfants	Ditep Enfance et Pluriel Saint-Antoine	Association Enfance et Pluriel	Qu de l'Ile Sonnante	37502	Chinon Cedex	47.16326	0.23948	02 47 93 66 00	itep-stantoine@enfance-pluriel.fr	77525723100024
+finess:370000325	handicap_enfants	Ditep Enfance et Pluriel Saint-Antoine	Association Enfance et Pluriel	Qu de l'Ile Sonnante	37502	Chinon	47.16326	0.23948	02 47 93 66 00	itep-stantoine@enfance-pluriel.fr	77525723100024
 finess:370000358	handicap_enfants	Ditep Enfance et Pluriel l'Eveil	Association Enfance et Pluriel	18 R Georget	37000	Tours	47.38737	0.67992	02 47 36 26 76	itep-eveil@enfance-pluriel.fr	77525723100149
-finess:370000366	handicap_enfants	Institut de Reed. et d'Educ. pour la Com l'Ouie et la Vue	Adpep 37	31 R de la Loire	37075	Tours Cedex 2	47.40470	0.69888	02 47 54 20 52	secretariat@irecov.fr	33392841400171
+finess:370000366	handicap_enfants	Institut de Reed. et d'Educ. pour la Com l'Ouie et la Vue	Adpep 37	31 R de la Loire	37075	Tours	47.40470	0.69888	02 47 54 20 52	secretariat@irecov.fr	33392841400171
 finess:370000374	hopital	Crf Bel Air	Croix Rouge Francaise	Ld Bel Air	37390	La Membrolle sur Choisille	47.44060	0.64632	02 47 42 43 44		77567227201478
 finess:370000382	handicap_enfants	Dame les Chateaux	Association la Boisniere	La Boisniere a Villedomer	37110	Chateau Renault	47.59187	0.90927	02 47 55 46 55	ime.laboisniere@groupe-sos.org	77535425100016
 finess:370000390	handicap_enfants	Ditep Enfance et Pluriel Saint Jean	Association Enfance et Pluriel	50 R du Mortier	37100	Tours	47.42512	0.68132	02 47 54 23 42	itep-stjean@enfance-pluriel.fr	77525723100164
 finess:370000424	handicap_enfants	Dame la Source	Association la Source	1 Av de la Source	37360	Semblancay	47.50012	0.58385	02 47 29 88 88	lasource@lasource37.fr	77569215500085
-finess:370000499	hopital	Chr Tours Hopital Annexe pour Enfants  Clocheville	CHU de Tours	49 Bd Beranger	37044	Tours Cedex 9	47.38928	0.68072	02 47 47 60 99		26370018900024
+finess:370000499	hopital	Chr Tours Hopital Annexe pour Enfants  Clocheville	CHU de Tours	49 Bd Beranger	37044	Tours	47.38928	0.68072	02 47 47 60 99		26370018900024
 finess:370000507	ehpad	EHPAD Notre Dame des Eaux	EHPAD Intercom Semblancay la Membrolle	R de la Billonniere	37390	La Membrolle sur Choisille	47.43754	0.62950	02 47 49 60 60		26370386000035
-finess:370000515	hopital	Centre de Convalescents et de Chroniques l'Ermitage du CHRU	CHU de Tours	2 All Gaston Pages	37081	Tours Cedex 2	47.40546	0.70436	02 47 47 47 47		26370018900032
+finess:370000515	hopital	Centre de Convalescents et de Chroniques l'Ermitage du CHRU	CHU de Tours	2 All Gaston Pages	37081	Tours	47.40546	0.70436	02 47 47 47 47		26370018900032
 finess:370000523	protection	Institut Depart Enfance et Famille Ctre Parental le Sesame	Département de l'Indre et Loire	2 Imp Rabelais	37000	Tours	47.39166	0.68417	02 47 31 66 55	idef_sesame@departement-touraine.fr	22370001401166
 finess:370000531	hopital	Centre Hospitalier François Rabelais	CH du Chinonais	28 Rte Departementale 751	37500	St Benoit la Foret	47.22084	0.32249	02 47 93 75 82		26370391000046
 finess:370000556	ehpad	Maison de Retraite Plateau des Groussins	CH du Chinonais	Bd des Hucherolles	37500	Chinon	47.17034	0.25210	02 47 93 75 15		26370391000137
@@ -34,9 +34,9 @@ finess:370000705	ehpad	EHPAD Pole Senior  Pole Sante Sud 37 CH  Ste Maure de Tou
 finess:370000721	ehpad	EHPAD Mercat CH Amboise-Chateaurenault	CH Intercom Amboise Chateau Renault	6 R Jules Herve	37110	Auzouer en Touraine	47.58718	0.91893	02 47 23 32 05		26370707700156
 finess:370000739	handicap_enfants	Dame Enfance et Pluriel	Association Enfance et Pluriel	1 Rte du Coudray	37500	Seuilly	47.12559	0.16800	02 47 93 56 56	ime-seuilly@enfance-pluriel.fr	77525723100057
 finess:370000754	ehpad	EHPAD Dr Marcel Fortier	EHPAD Dr Marcel Fortier	12 R du Bois de l'Ajonc	37120	Richelieu	47.01025	0.31394	02 47 58 10 05		26370013000028
-finess:370000861	hopital	Centre Hospitalier Regional Universitaire Bretonneau	CHU de Tours	2 Bd Tonnelle	37044	Tours Cedex 9	47.38782	0.66713	02 47 47 47 47		26370018900016
-finess:370000879	hopital	Centre Hospitalier Inter-Communal Amboise/Château-Renault	CH Intercom Amboise Chateau Renault	R des Ursulines	37403	Amboise Cedex	47.40595	0.98105	02 47 23 33 33		26370707700016
-finess:370000895	hopital	Hopital de Jour Adultes CH Chinon	CH du Chinonais	17 R Saint Jean	37502	Chinon Cedex	47.17227	0.24782	02 47 93 46 06		26370391000103
+finess:370000861	hopital	Centre Hospitalier Regional Universitaire Bretonneau	CHU de Tours	2 Bd Tonnelle	37044	Tours	47.38782	0.66713	02 47 47 47 47		26370018900016
+finess:370000879	hopital	Centre Hospitalier Inter-Communal Amboise/Château-Renault	CH Intercom Amboise Chateau Renault	R des Ursulines	37403	Amboise	47.40595	0.98105	02 47 23 33 33		26370707700016
+finess:370000895	hopital	Hopital de Jour Adultes CH Chinon	CH du Chinonais	17 R Saint Jean	37502	Chinon	47.17227	0.24782	02 47 93 46 06		26370391000103
 finess:370000986	hopital	Centre Hospitalier Louis Sevestre	CH Louis Sevestre - la Membrolle	La Futaie	37390	La Membrolle sur Choisille	47.43932	0.64560	02 47 42 46 46		26370015500017
 finess:370001109	hopital	CH de Luynes - et	CH Jean Pages de Luynes	28 Av du Clos Mignot	37230	Luynes	47.39507	0.55527	02 47 55 30 30		26370011400014
 finess:370001158	hopital	CH Sainte Maure de Touraine	CH Pole Sante Sud 37 St Maure Touraine	90 Av du General de Gaulle	37800	Ste Maure de Touraine	47.10645	0.61322	02 47 72 32 32		26370014800111
@@ -44,7 +44,7 @@ finess:370002065	domicile	SSIAD. Annexe la Sante Chez Soi de Tours	Federation AD
 finess:370002354	handicap_enfants	Dame ADAPEI 37 les Tilleuls	ADAPEI 37	1 R Tony Laine	37170	Chambray les Tours	47.33373	0.69094	02 47 36 05 00	uem-autisme.imetilleuls@adapei37.fr	77559395700357
 finess:370002388	ehpad	EHPAD le Langeois	EHPAD le Langeois	12 R Simone Veil	37130	Langeais	47.33543	0.41715	02 47 96 20 60		26370008000025
 finess:370002396	handicap_enfants	Dame du Mûrier	Association les Elfes	33 R Eugene Chevreul	37540	St Cyr sur Loire	47.42571	0.66341	02 47 55 71 00	secretariat.imeluynes@elfes37.org	77534149800035
-finess:370002412	ehpad	EHPAD l Ermitage du CHRU de Tours	CHU de Tours	2 All Gaston Pages	37081	Tours Cedex 2	47.40546	0.70436	02 47 47 38 43	m.marchenoir@chu-tours.fr	26370018900156
+finess:370002412	ehpad	EHPAD l Ermitage du CHRU de Tours	CHU de Tours	2 All Gaston Pages	37081	Tours	47.40546	0.70436	02 47 47 38 43	m.marchenoir@chu-tours.fr	26370018900156
 finess:370002446	handicap_enfants	Dame la Source	Association la Source	1 Av de la Source	37360	Semblancay	47.50012	0.58385	02 47 29 88 88	lasource@lasource37.fr	77569215500101
 finess:370002453	handicap_enfants	Centre Regional d'Audio-Phonologie Infantile	Federation des APAJH	16 R de la Pierre	37100	Tours	47.40579	0.68420	02 47 51 21 23	poleenfance37@apajh.asso.fr	
 finess:370002461	residence	Maison Accueil Familial pour Personnes Agees	SAS Philogeris Service Public	67 R Aristide Briand	37540	St Cyr sur Loire	47.39666	0.65316	02 47 88 91 92		81131205700086
@@ -73,7 +73,7 @@ finess:370004228	ehpad	EHPAD Grand Mail du CH Amboise Chateaurenault	CH Intercom
 finess:370004285	ehpad	EHPAD Puygibault du CH de Loches	CH de Loches	Rte de Puygibault	37600	Loches	47.12159	0.98017	02 47 91 32 90		26370010600051
 finess:370004301	hopital	Maison de Cure Medicale pour Personnes Agees - Annexe Hopita	CH de Loches	Rte de Puygibault	37600	Loches	47.12159	0.98017	02 47 59 01 57		26370010600044
 finess:370004319	ehpad	EHPAD Sablonnieres du CH de Ste-Maure-de-Touraine	CH Pole Sante Sud 37 St Maure Touraine	R des Merigotteries	37800	Ste Maure de Touraine	47.11404	0.61597	02 47 72 32 32		26370014800020
-finess:370004384	hopital	Lactarium du CHRU Tours Site de Bretonneau	CHU de Tours	2 Bd Tonnelle	37044	Tours Cedex 9	47.38782	0.66713	02 47 47 47 47		26370018900131
+finess:370004384	hopital	Lactarium du CHRU Tours Site de Bretonneau	CHU de Tours	2 Bd Tonnelle	37044	Tours	47.38782	0.66713	02 47 47 47 47		26370018900131
 finess:370004418	hopital	Chr Tours Centre Psychotherapique de Tours Sud	CHU de Tours	Av General de Gaulle	37550	St Avertin	47.35508	0.72432	02 47 47 47 47		26370018900107
 finess:370004467	hopital	Centre Hospitalier Regional Universitaire Trousseau	CHU de Tours	Av de la Republique	37170	Chambray les Tours	47.34440	0.71390	02 47 47 47 47		26370018900222
 finess:370004764	protection	Institut Departemental de l'Enfance et de la Famille	Département de l'Indre et Loire	10 R du Colombeau	37390	La Membrolle sur Choisille	47.43580	0.63434	02 47 49 65 09	idef@departement-touraine.fr	22370001400101
@@ -85,14 +85,14 @@ finess:370004962	handicap_adultes	Fh Residence du Colombier	Association les Elfe
 finess:370004970	handicap_enfants	CAMSP de l'Association du Cmpp d'Indre et Loire	Federation des APAJH	8 R de la Pierre	37100	Tours	47.40584	0.68380	02 47 41 79 24	poleenfance37@apajh.asso.fr	
 finess:370005001	hopital	Pouponniere du Centre de Beau-Site-Chr de Tours	CHU de Tours	46 R St Michel	37550	St Avertin	47.36684	0.73298	02 47 47 47 47		26370018900073
 finess:370005019	handicap_enfants	CAMSP APAJH Ligueil - Site Secondaire	Federation des APAJH	Rte de Descartes	37240	Ligueil	47.03835	0.80883	02 47 92 06 26	poleenfance37@apajh.asso.fr	
-finess:370005050	hopital	Clinique Psychiatrique Universitaire CHRU Tours	CHU de Tours	12 R du Coq	37541	St Cyr sur Loire Cedex	47.39713	0.66050	02 47 47 47 47		26370018900115
+finess:370005050	hopital	Clinique Psychiatrique Universitaire CHRU Tours	CHU de Tours	12 R du Coq	37541	St Cyr sur Loire	47.39713	0.66050	02 47 47 47 47		26370018900115
 finess:370005068	handicap_adultes	Foyer d'Hebergement de Cluny	Association du Foyer de Cluny	15 Av Leon Bion	37240	Ligueil	47.04387	0.82195	02 47 59 64 01	association@foyerdecluny.fr	31301609900035
 finess:370005142	ehpad	EHPAD la Source	Association Isatis	95 R Groison	37100	Tours	47.40867	0.68594	02 47 40 22 00		38324753300078
 finess:370005159	ehpad	EHPAD Prieure de Saint Louans	Assoc  Prieure de St Louans	121 R du Prieure St Louans	37500	Chinon	47.17194	0.21637	02 47 93 09 94		77525724900018
 finess:370005167	ehpad	EHPAD de l Abbatiale	Ass de l Abbatiale de Cormery	35 R Montresor	37320	Cormery	47.26803	0.83851	02 47 43 40 23		52389836900013
 finess:370005175	ehpad	EHPAD Residence les Grands Chenes 37 Joue les Tours	Fondation Partage et Vie	13 R de la Residence	37300	Joue les Tours	47.35697	0.68380	02 47 48 88 88		43997564000038
-finess:370005191	ehpad	EHPAD Residence Courteline	Association  les Bruyeres	10 Bd Preuilly	37042	Tours Cedex 1	47.39422	0.67412	02 47 37 00 00		39830264600268
-finess:370005209	ehpad	EHPAD Leopold Bellan	Fondation  Leopold Bellan	24 R Francois Hardouin	37081	Tours Cedex 2	47.41741	0.68878	02 47 42 37 37		77567216500377
+finess:370005191	ehpad	EHPAD Residence Courteline	Association  les Bruyeres	10 Bd Preuilly	37042	Tours	47.39422	0.67412	02 47 37 00 00		39830264600268
+finess:370005209	ehpad	EHPAD Leopold Bellan	Fondation  Leopold Bellan	24 R Francois Hardouin	37081	Tours	47.41741	0.68878	02 47 42 37 37		77567216500377
 finess:370005217	ehpad	EHPAD Manoir du Verger Veretz	SAS le Manoir du Verger	7 Che Fier de Pied	37270	Veretz	47.35548	0.81406	02 47 50 32 28		72480153500019
 finess:370005241	residence	Residence Autonomie au Fil de la Nievre	VYV 3 Cvl Mutualite Francaise Cvl Ssam	14 R de Joue	37170	Chambray les Tours	47.33896	0.71134	02 47 27 32 21		77534789100217
 finess:370005258	ehpad	EHPAD Bois Soleil	Agevie	All Bois Soleil	37370	Chemille sur Deme	47.66029	0.64471	02 47 52 30 02		39934042100052
@@ -108,7 +108,7 @@ finess:370005407	residence	Residence Autonomie pour Personnes Agees les Albatros
 finess:370005456	residence	Residence Autonomie pour Personnes Agees Marcel du Lorier	CCAS de la Riche	R Leon Bourgeois	37520	La Riche	47.38613	0.65363	02 47 77 50 80		26370024700020
 finess:370005498	ehpad	Relais Sepia du Lathan	Agevie	Ld la Pichonniere	37340	Savigne sur Lathan	47.44801	0.31592	02 47 40 67 67		39934042100045
 finess:370005506	handicap_enfants	Dame Vyv3 Mirabeau	VYV 3 Cvl Mutualite Francaise Cvl Ssam	8 R Jean Goujon Ecole	37000	Tours	47.39309	0.69988	02 47 05 40 28	sessd.mirabeau.cvl@vyv3.fr	77534789100332
-finess:370005548	handicap_enfants	CAMSP Polyvalent du Centre de Pediatrie	CHU de Tours	49 Bd Beranger	37044	Tours Cedex 9	47.38928	0.68072	02 47 47 84 98	secretariat.camsp@chu-tours.fr	26370018900263
+finess:370005548	handicap_enfants	CAMSP Polyvalent du Centre de Pediatrie	CHU de Tours	49 Bd Beranger	37044	Tours	47.38928	0.68072	02 47 47 84 98	secretariat.camsp@chu-tours.fr	26370018900263
 finess:370005563	handicap_adultes	ESAT les Vallees	Association les Elfes	56 R Victor Hugo	37230	Luynes	47.39075	0.53724	02 47 55 63 88	esat-les-vallees@elfes37.org	77534149800027
 finess:370005878	domicile	Service de Soins Infirmiers a Domicile Mutualite Francaise	VYV 3 Cvl Mutualite Francaise Cvl Ssam	30 R du Bois Gibert	37510	Ballan Mire	47.32542	0.61253	02 47 46 39 18		77534789100878
 finess:370006009	jour	Accueil de Jour  les Apres-Midi d'Agevie	Agevie	41 R Georges Courteline	37000	Tours	47.39337	0.67483	02 47 36 96 83		39934042100060
@@ -117,7 +117,7 @@ finess:370006389	handicap_adultes	MAS la Grande Maison	VYV 3 Cvl Mutualite Franc
 finess:370006439	handicap_adultes	FAM la Grande Maison	VYV 3 Cvl Mutualite Francaise Cvl Ssam	30 R de Bois Gibert	37510	Ballan Mire	47.32542	0.61253	02 47 46 39 39	accueil.grandemaison.cvl@vyv3.fr	77534789100290
 finess:370006538	handicap_adultes	Foyer d'Hebergement les Bas Clos	ADAPEI 37	29 Av des Bas Clos	37600	Loches	47.12286	0.99034	02 47 59 20 92	basclos.habitasloches@adapei37.fr	77559395700134
 finess:370006629	handicap_adultes	Foyer d'Hébergement Dunant	ADAPEI 37	10 R Henri Dunant	37600	Loches	47.12523	0.99190	02 47 59 21 51	dunant.habitatsloches@adapei37.fr	77559395700142
-finess:370007569	hopital	Pôle Santé Léonard de Vinci	SA Pôle Santé Léonard de Vinci	1 Av du Prof Alexandre Minkowski	37175	Chambray les Tours Cedex	47.33573	0.68982	02 47 22 21 11		48006490600021
+finess:370007569	hopital	Pôle Santé Léonard de Vinci	SA Pôle Santé Léonard de Vinci	1 Av du Prof Alexandre Minkowski	37175	Chambray les Tours	47.33573	0.68982	02 47 22 21 11		48006490600021
 finess:370008328	domicile	Service Tisf et Avs	Assad Had Tours		37000	Tours	47.39085	0.68948			
 finess:370008369	protection	Service d'Adaptation Progressive en Milieu Naturel	Sauvegarde de l'Enfance	Rpt de l'Auberdiere	37300	Joue les Tours	47.36185	0.68651	02 47 71 15 65	direction.polehebergement@sauvegarde37.fr	77559381700247
 finess:370008419	ehpad	EHPAD Monconseil	Centre Communal Action Sociale	1 R Helene Lazareff	37100	Tours	47.41974	0.69728	02 47 78 41 00		26370028800214
@@ -153,7 +153,7 @@ finess:370010688	handicap_enfants	Ditep Enfance et Pluriel la Hucherolle	Associa
 finess:370010696	domicile	SAD ADMR d'Amboise	Association ADMR d'Amboise	4 R Gregoire de Tours	37400	Amboise	47.40812	0.98840	02 47 57 55 55		33998031000025
 finess:370010712	domicile	Service Aide Domicile	Association ADMR Ambillou	Mairie	37340	Ambillou	47.45130	0.44726	02 47 36 53 53		31533163700019
 finess:370010738	handicap_enfants	Ues le Breuil - Site Secondaire	Association Enfance et Pluriel	36 R du Clos de Belletre	37130	Langeais	47.32719	0.41228	02 47 93 56 56	ime-seuilly@enfance-pluriel.fr	77525723100115
-finess:370010753	domicile	Service Prestataire Aide Domicile	Assad Had Tours	25 R Michel Colombe	37029	Tours Cedex 1	47.38118	0.69065	02 47 38 65 92		77534850100070
+finess:370010753	domicile	Service Prestataire Aide Domicile	Assad Had Tours	25 R Michel Colombe	37029	Tours	47.38118	0.69065	02 47 38 65 92		77534850100070
 finess:370010837	domicile	SAAD ADMR de Blere	ADMR de Blere	20 R du General de Gaulle	37150	Blere	47.32736	0.99100	02 49 49 28 62		44502701400023
 finess:370010878	handicap_adultes	EANM Foyer Gilbert Lelord	Association les Elfes	37 R Victor Hugo	37230	Luynes	47.38884	0.54122	02 47 35 89 60	secretariat.foyerlelord@elfes37.org	77534149800134
 finess:370010902	domicile	Service Prestataire Aide Domicile	Assad	17 R Saint Hilaire	37370	Chemille sur Deme	47.65770	0.64980	02 47 52 30 17		31151002800013
@@ -161,7 +161,7 @@ finess:370011090	handicap_adultes	ESAT Anais de Joue les Tours	Fondation Anais	1
 finess:370011108	handicap_adultes	Foyer Occupationnel	Association ADMR les Maisonnees	Av Ampere	37190	Azay le Rideau	47.27333	0.47982	02 47 45 24 70	secretariat@maisonnees.com	47982476500024
 finess:370011165	handicap_adultes	Maison d'Accueil Specialisee le Solarium	Cesap	Le Chateau de Launay	37380	Reugny	47.48131	0.88363	02 47 29 88 40	chateaudelaunay@cesap.asso.fr	77566205900101
 finess:370011199	handicap_adultes	Centre d'Accueil de Jour pour Adultes Cerebro-Leses	Croix Rouge Francaise	Ld Bel Air	37390	La Membrolle sur Choisille	47.44060	0.64632	02 47 42 43 44	lintervalle.belair@croix-rouge.fr	77567227230295
-finess:370011249	hopital	Creche Familiale	CHU de Tours	2 Bd Tonnelle	37044	Tours Cedex 9	47.38782	0.66713	02 47 47 47 67		26370018900149
+finess:370011249	hopital	Creche Familiale	CHU de Tours	2 Bd Tonnelle	37044	Tours	47.38782	0.66713	02 47 47 47 67		26370018900149
 finess:370011306	handicap_enfants	Dame les Chateaux (Annexe Chateau-Renault)	Association la Boisniere	46 R Gilbert Combettes	37110	Chateau Renault	47.59791	0.91843	02 47 29 66 49	sessadleschateaux.laboisniere@groupe-sos.org	77535425100099
 finess:370011314	handicap_adultes	EAM la Bellangerie - Val de Loire	ADAPEI 37	Ld la Bellangerie	37210	Vouvray	47.43079	0.77655	02 47 52 68 00	polesoin@adapei37.fr	77559395700209
 finess:370011348	ehpad	EHPAD Henry Dunant	Croix Rouge Francaise	1 Imp Ancienne Ecole Normale	37100	Tours	47.40464	0.69754	02 47 42 32 01		77567227232606
@@ -281,7 +281,7 @@ finess:370016701	domicile	SAAD de la Résidence Autonomie l'Arche	Commune	4 R de
 finess:370016768	handicap_enfants	Dar College Lamartine	Association Enfance et Pluriel	Bd Tonnele	37000	Tours	47.38254	0.66815	02 47 37 04 88	dar-lamartine@enfance-pluriel.fr	
 finess:370017105	protection	Institut Departemental Enfance & Famille (Idef)	Département de l'Indre et Loire	10 R du Colombeau	37390	La Membrolle sur Choisille	47.43580	0.63434	02 47 49 65 09	idef@departement-touraine.fr	22370001400101
 finess:370017196	handicap_enfants	Dar Ecole Elementaire Jean de la Fontaine	Association les Elfes	59 R Colombier	37100	Tours	47.41761	0.70252	02 47 59 71 00	secretariat.imeluynes@elfes37.org	
-finess:370017204	hopital	Hopital de Jour Adultes Robert Debre	CH Intercom Amboise Chateau Renault	R des Ursulines	37403	Amboise Cedex	47.40595	0.98105	02 47 23 33 33		26370707700230
+finess:370017204	hopital	Hopital de Jour Adultes Robert Debre	CH Intercom Amboise Chateau Renault	R des Ursulines	37403	Amboise	47.40595	0.98105	02 47 23 33 33		26370707700230
 finess:370017253	hopital	Hopital de Jour Adultes les Closeaux Chinon	CH du Chinonais	84 Rue de la Baisse Oreille	37500	Chinon	47.18246	0.26132	02 47 93 99 99		26370391000210
 finess:370017303	hopital	Hopital de Jour Adultes Chateau Renault	CH Intercom Amboise Chateau Renault	12 R Stephane Pitard	37110	Chateau Renault	47.59122	0.90483	02 47 62 38 50		26370707700222
 finess:370017311	hopital	Centre Medico Psychologiques Adultes Chateau Renault	CH Intercom Amboise Chateau Renault	12 R Stephane Pitard	37110	Chateau Renault	47.59122	0.90483	02 47 62 38 50		26370707700214
@@ -291,33 +291,33 @@ finess:370017386	hopital	Hopital de Jour Adultes la Douzilliere	CHU de Tours	25 
 finess:370017394	hopital	Hopital de Jour Adultes Psy a CHU Tours Trousseau Chambray	CHU de Tours	50 R Leon Boyer	37000	Tours	47.39074	0.67399	02 34 37 89 68		26370018900511
 finess:370017584	handicap_adultes	MAS de Malvau	Fondation l'Elan Retrouve	11 Av Gabrielle d'Estrees	37270	Montlouis sur Loire	47.38602	0.83021	02 47 57 21 92	mas@elan-retrouve.org	
 finess:370017717	handicap_adultes	Foyer de Vie les Acacias	ADAPEI 37	114 R de la Vallee Coquette	37210	Vouvray	47.42010	0.78116			
-finess:370017816	hopital	Hopital Jour Enfants Site Bretonneau	CHU de Tours	2 Bd Tonnele	37044	Tours Cedex 9	47.38782	0.66713			
-finess:370017824	hopital	Hj Adolescents Site Bretonneau	CHU de Tours	2 Bd Tonnele	37044	Tours Cedex 9	47.38782	0.66713			
+finess:370017816	hopital	Hopital Jour Enfants Site Bretonneau	CHU de Tours	2 Bd Tonnele	37044	Tours	47.38782	0.66713			
+finess:370017824	hopital	Hj Adolescents Site Bretonneau	CHU de Tours	2 Bd Tonnele	37044	Tours	47.38782	0.66713			
 finess:370100000	handicap_enfants	Dame Saint Martin des Douets	Fondation Saint Jean de Dieu	116 R Ronsard	37100	Tours	47.42149	0.70578	02 47 37 74 56	sessadgeist21-37@wanadoo.fr	75331332900496
 finess:370100117	domicile	Service de Soins a Domicile pour Personnes Agees	EHPAD Balthazar Besnard	3 Pl Ludovic Veneau	37240	Ligueil	47.04699	0.81732	02 47 91 44 94		26370009800027
-finess:370100158	hopital	CHRU Tours Pmi	CHU de Tours	2 Bd Tonnelle	37044	Tours Cedex 9	47.38782	0.66713	02 47 47 47 47		26370018900206
+finess:370100158	hopital	CHRU Tours Pmi	CHU de Tours	2 Bd Tonnelle	37044	Tours	47.38782	0.66713	02 47 47 47 47		26370018900206
 finess:370100166	ehpad	EHPAD a Pare CH Amboise  Chateau-Renault	CH Intercom Amboise Chateau Renault	15 R Ambroise Pare	37400	Amboise	47.41061	0.97730	02 47 23 30 21		26370707700081
 finess:370100182	domicile	Service de Soins Infirmiers a Domicile Chambray les Tours	VYV 3 Cvl Mutualite Francaise Cvl Ssam	14 R de Joue	37170	Chambray les Tours	47.33896	0.71134	02 47 28 20 46		77534789100068
 finess:370100208	handicap_adultes	EANM la Residence de la Vallee Verte	Association la Boisniere	34 R Martin Gardien	37110	Chateau Renault	47.59090	0.91584	02 47 40 07 96	esat.laboisniere@groupe-sos.org	77535425100115
 finess:370100216	handicap_adultes	ESAT a Vocation Agricole les Ateliers de la Brenne	Association la Boisniere	R Fleteau	37110	Chateau Renault	47.59206	0.89176	02 47 29 50 40	esat.laboisniere@groupe-sos.org	77535425100123
 finess:370100224	handicap_adultes	Foyer de Vie la Boisniere	Association la Boisniere	Ld la Boisniere	37110	Villedomer	47.57937	0.89590	02 47 55 46 56	secretariat.fvhv.laboisniere@groupe-sos.org	77535425100024
-finess:370100232	domicile	SSIAD Indre Touraine St Cyr sur Loire	VYV 3 Cvl Mutualite Francaise Cvl Ssam	23 R du Capitaine Lepage	37542	St Cyr sur Loire Cedex	47.40874	0.66866	02 47 41 86 48		77534789100076
+finess:370100232	domicile	SSIAD Indre Touraine St Cyr sur Loire	VYV 3 Cvl Mutualite Francaise Cvl Ssam	23 R du Capitaine Lepage	37542	St Cyr sur Loire	47.40874	0.66866	02 47 41 86 48		77534789100076
 finess:370100240	domicile	SSIAD ADMR Sante Chez Soi	Federation ADMR Indre-et-Loire	22 R Fernand Leger	37000	Tours	47.37763	0.67570	02 47 77 04 95		
-finess:370100265	domicile	SSIAD Assad-Had Tours	Assad Had Tours	25 R Michel Colombe	37029	Tours Cedex 1	47.38118	0.69065	02 47 36 29 28		77534850100039
+finess:370100265	domicile	SSIAD Assad-Had Tours	Assad Had Tours	25 R Michel Colombe	37029	Tours	47.38118	0.69065	02 47 36 29 28		77534850100039
 finess:370100372	domicile	SAAD Assad-Had Antenne l'Ile Bouchard	Assad Had Antenne de l'Ile Bouchard	1 R des Mesanges	37220	L Ile Bouchard	47.12423	0.42042	02 47 95 25 28		
 finess:370100497	ehpad	Maison de Retraite pour Religieuses la Chesnaye	Association Monsieur Vincent	R de la Chesnaye	37270	Athee sur Cher	47.32527	0.91079	02 47 50 68 20		78566823700130
 finess:370100521	domicile	SSIAD Assad Had Chinon	Assad Had Tours	Rte de Tours	37500	St Benoit la Foret	47.18777	0.29116	02 47 36 99 00		
 finess:370100539	hopital	Maison de Readaptation Fonctionnelle Bois Gibert	VYV 3 Cvl Mutualite Francaise Cvl Ssam	18 R de Bois Gibert	37510	Ballan Mire	47.32825	0.61429	02 47 48 74 92		77534789100092
 finess:370100547	residence	Marpa Residence les Bergers de Seuilly	Centre Intercommunal Action Sociale	15 R de la Piece du Portail	37500	Seuilly	47.13306	0.17142	02 47 95 94 94		26375590200057
 finess:370100653	residence	Residence Autonomie pour Personnes Agees	EHPAD l Auverdiere et la Courtille	22 R Charles Simon	37150	Blere	47.32179	0.99679	02 47 30 85 85		26370002300033
-finess:370101164	handicap_enfants	Groupe de Soins a Domicile	Adpep 37	31 R de la Loire	37075	Tours Cedex 2	47.40470	0.69888	02 47 54 20 52	secretariat@irecov.fr	
+finess:370101164	handicap_enfants	Groupe de Soins a Domicile	Adpep 37	31 R de la Loire	37075	Tours	47.40470	0.69888	02 47 54 20 52	secretariat@irecov.fr	
 finess:370101271	residence	EHPA Automne Paisible	Assad Had Tours	10 R du 8 Mai	37110	Autreche	47.52607	0.99681	02 47 56 22 14		77534850100047
 finess:370101362	ehpad	EHPAD Andre Georges Voisin	EHPAD Andre Georges Voisin	2 Pl de la Guebrie	37220	L Ile Bouchard	47.11824	0.41889	02 47 97 23 23		26370385200016
 finess:370102014	protection	Service Educatif de Jour - Association Montjoie	Association Montjoie	238 Bd Charles de Gaulle	37540	St Cyr sur Loire	47.42162	0.66032	02 43 82 70 98	upase37@montjoie.asso.fr	77565229000799
 finess:370102246	handicap_adultes	Foyer Occupationnel de Semblancay	Association la Source	1 Av de la Source	37360	Semblancay	47.50012	0.58385	02 47 29 88 88	lasource@lasource37.fr	77569215500093
 finess:370102279	domicile	Service de Travailleuses Familiales	Aafp - ADMR	6 R B0ndeniere	37000	Tours	47.39085	0.68948	02 47 46 12 06		77534856800012
 finess:370102378	handicap_adultes	Fh Anais de Tours	Fondation Anais	84 R Jeanne Wedells	37100	Tours	47.41052	0.70639	02 47 54 70 70	tours.fh.savs.secretariat@fondation-anais.org	77562927200490
-finess:370102451	domicile	SAAD du CCAS de St Pierre des Corps	CCAS St Pierre des Corps	34 Av de la Republique	37703	St Pierre des Corps Cedex	47.38969	0.71949	02 47 63 44 44		26370027000014
+finess:370102451	domicile	SAAD du CCAS de St Pierre des Corps	CCAS St Pierre des Corps	34 Av de la Republique	37703	St Pierre des Corps	47.38969	0.71949	02 47 63 44 44		26370027000014
 finess:370102493	ehpad	EHPAD Residence Choiseul	SA Emeis - Siege Social	24 All du Trianon	37100	Tours	47.40647	0.68873	02 47 41 55 55		40125156600683
 finess:370102568	domicile	SAAD de l'Association Montlouisienne Emplois Familiaux	Asso Montlouisienne Emplois Familiaux	21 R Rabelais	37270	Montlouis sur Loire	47.38750	0.83059	02 47 45 05 98		38905060000060
 finess:370102659	hopital	Service USLD Psy Batiment le Cedre	Pole de Sante Mentale la Confluence	118 R de la Croix Perigourd	37540	St Cyr sur Loire	47.41739	0.65630	02 47 62 77 77		79053377200022
@@ -326,7 +326,7 @@ finess:370102816	handicap_adultes	Service d'Hebergement en Appartements	Associat
 finess:370102980	handicap_adultes	MAS les Haies Vives - ADAPEI 37	ADAPEI 37	43 R de l'Epan	37300	Joue les Tours	47.36448	0.64499	02 47 67 44 12	mas.haiesvives@adapei37.fr	77559395700316
 finess:370103004	ehpad	EHPAD KORIAN Chamtou	Chamtou	6 Mail la Papoterie	37170	Chambray les Tours	47.33799	0.73606	02 47 48 12 50		34397701300022
 finess:370103012	ehpad	EHPAD KORIAN le Prunellier	Ste Gerontologique du Centre Ouest	2 All Charles Barrier	37540	St Cyr sur Loire	47.42512	0.67179	02 47 49 56 00		34362094400029
-finess:370103020	domicile	SSIAD d Amboise	CH Intercom Amboise Chateau Renault	R des Ursulines	37403	Amboise Cedex	47.40595	0.98105	02 47 23 33 33		26370707700123
+finess:370103020	domicile	SSIAD d Amboise	CH Intercom Amboise Chateau Renault	R des Ursulines	37403	Amboise	47.40595	0.98105	02 47 23 33 33		26370707700123
 finess:370103129	handicap_adultes	EAM Maison Perce-Neige	Fondation Perce Neige	Rte de Cigogne	37320	Truyes	47.27175	0.85725	02 47 65 72 72	maisontruyes@perce-neige.org	78504100500386
 finess:370103137	handicap_adultes	ESAT Anais de Mettray	Fondation Anais	Le Moulin Maillet	37390	Mettray	47.44770	0.64849	02 47 62 42 20	tours.esat.cds@fondation-anais.org	77562927200482
 finess:370103160	ehpad	EHPAD Residence Choisille	SAS EHPAD Residence Choisille	158 Bd du General de Gaulle	37540	St Cyr sur Loire	47.41478	0.66926	02 47 54 36 37		34104108500018
@@ -335,7 +335,7 @@ finess:370103269	domicile	SAAD ADMR Joue les Tours	Association ADMR de Joue les 
 finess:370103277	domicile	SAAD ADMR l'Ile Bouchard	A.d.M R. Ile Bouchard Service Familles	2 R Carnot	37220	L Ile Bouchard	47.11630	0.42272	02 47 58 60 56		38745687400032
 finess:370103293	domicile	SAAD Assad Automne Paisible du Richelais	Assad Automne Paisible du Richelais	9 Grande Rue	37120	Richelieu	47.01351	0.32398	02 47 58 26 21		31041634200056
 finess:370103350	ehpad	EHPAD la Croix Papillon	EHPAD la Croix Papillon	20 Av Eugene Hilarion	37370	St Christophe sur le Nais	47.61672	0.46956	02 47 62 72 72		26370787900015
-finess:370103368	ehpad	EHPAD Vallee du Cher	Centre Communal Action Sociale	2 Pl Sisley	37206	Tours Cedex 3	47.37043	0.71199	02 47 80 30 00		26370028800172
+finess:370103368	ehpad	EHPAD Vallee du Cher	Centre Communal Action Sociale	2 Pl Sisley	37206	Tours	47.37043	0.71199	02 47 80 30 00		26370028800172
 finess:370103384	ehpad	EHPAD le Clos du Parc	EHPAD le Clos du Parc	9 R du Clos	37210	Vernou sur Brenne	47.41631	0.84933	02 47 62 70 70		26370387800011
 finess:370103400	ehpad	EHPAD Jeanne de Ruze	EHPAD Intercom Semblancay la Membrolle	10 R Foulques Nerra	37360	Semblancay	47.49619	0.57555	02 47 62 74 74		26370386000019
 finess:370103525	domicile	Service de Soins Infirmiers a Domicile Montlouis	EHPAD la Bourdaisiere	111 Av Gabrielle d'Estree	37270	Montlouis sur Loire	47.37598	0.83487	02 47 45 16 71		26370270600023
@@ -350,7 +350,7 @@ finess:370104093	residence	EHPA Residence les Coutures	SARL Residence des Coutur
 finess:370104119	handicap_adultes	ESAT APF Touraine	APF France Handicap	12 R Aristide Briand	37390	Notre Dame d Oe	47.44022	0.69460	02 47 51 04 21	esat.notre-dame-doe@apf.asso.fr	77568873206050
 finess:370104127	handicap_adultes	Fv Anais de la Membrolle sur Choisille	Fondation Anais	10 R des Coutays	37390	La Membrolle sur Choisille	47.44410	0.63873	02 47 85 11 00	tours.fv.secretariat@fondation-anais.org	77562927200987
 finess:370104176	handicap_adultes	Foyer Occupationnel	Association les Elfes	56 R Victor Hugo	37230	Luynes	47.39075	0.53724	02 47 55 63 88	foyerdejour@elfes37.org	77534149800142
-finess:370104234	residence	Residence Autonomie les Charmes	Centre Intercommunal Action Sociale	4 Imp Ronsard	37501	Chinon Cedex	47.16678	0.24861	02 47 93 60 00		26375590200024
+finess:370104234	residence	Residence Autonomie les Charmes	Centre Intercommunal Action Sociale	4 Imp Ronsard	37501	Chinon	47.16678	0.24861	02 47 93 60 00		26375590200024
 finess:370104259	handicap_adultes	Foyer de Vie la Bellangerie -ADAPEI 37	ADAPEI 37	Ld la Bellangerie	37210	Vouvray	47.43079	0.77655	02 47 52 68 00	habitatstours@adapei37.fr	77559395700209
 finess:370104390	handicap_adultes	Foyer d'Animation pour Adultes Handicapes Inaptes au Travail	Association la Source	Ld la Chaussee	37340	Ambillou	47.45394	0.44179	02 47 88 33 00	faa@lasource37.fr	77569215500051
 finess:370104432	residence	Residence Autonomie Jeanne Jugan	Centre Communal Action Sociale	1 R Marie Madeleine Dienesch	37700	La Ville aux Dames	47.38878	0.77420	02 47 44 87 00		26370253200023
@@ -420,12 +420,12 @@ finess:490539046	handicap_adultes	FAM les Logis du Bois	Alahmi	Jalesnes	49390	Ve
 finess:490540481	ehpad	EHPAD Residence des Deux Clochers	Centre Communal Action Sociale	6 R de l'Angleterre	49390	Vernantes	47.39405	0.05585	02 41 51 52 88		26490239600029
 finess:490542644	ehpad	EHPAD Residence Alienor d Aquitaine	Sivu Saumur Sud	19 Pl du Grand Clos	49590	Fontevraud l Abbaye	47.18296	0.04779	02 41 52 02 11		24490044500036
 finess:720000017	ehpad	EHPAD Anais de Loir en Vallee	Fondation Anais	3 R du Tusson	72340	Loir en Vallee	47.79026	0.70273	02 43 35 35 04		77562927200409
-finess:720000041	hopital	Etablissement Public de Sante Mentale de la Sarthe	Epsm de la Sarthe	20 Av du 19 Mars 1962	72703	Allonnes Cedex	47.95972	0.16532	02 43 43 51 51		26720106900015
+finess:720000041	hopital	Etablissement Public de Sante Mentale de la Sarthe	Epsm de la Sarthe	20 Av du 19 Mars 1962	72703	Allonnes	47.95972	0.16532	02 43 43 51 51		26720106900015
 finess:720000116	ehpad	EHPAD les Glycines	EHPAD les Glycines	20 R Principale	72510	Mansigne	47.74659	0.13541	02 43 46 15 69		26720011100016
 finess:720000124	hopital	Centre Hospitalier Montval sur Loir	CH Montval sur Loir	5 All Saint Martin	72500	Montval sur Loir	47.69134	0.42028	02 43 44 77 77		26720105100013
 finess:720000231	hopital	Clinique du Tertre Rouge - Pole Sante Sud	S.a. Clinique du Tertre Rouge	62 R de Guetteloup	72100	Le Mans	47.96617	0.22552	02 43 78 58 58		32173710800035
 finess:720000314	hopital	CH François de Daillon du Lude	CH François de Daillon du Lude	93 R de l'Hopital	72800	Le Lude	47.64955	0.15498	02 43 48 48 48		26720020200013
-finess:720000322	handicap_enfants	Institut Medico Educatif l Hardangere	APAJH Sarthe Mayenne	17 Bd d Anjou	72703	Allonnes Cedex	47.96424	0.16285	02 43 80 51 93		30294931800034
+finess:720000322	handicap_enfants	Institut Medico Educatif l Hardangere	APAJH Sarthe Mayenne	17 Bd d Anjou	72703	Allonnes	47.96424	0.16285	02 43 80 51 93		30294931800034
 finess:720000413	hopital	Centre SSR François Gallouedec Parigne	Sosan (Ex Ahss)	Rte de Change	72250	Parigne l Eveque	47.94552	0.35879	02 43 41 25 25		77565226600054
 finess:720000421	handicap_enfants	Sosan Institut Medico Educatif	Sosan (Ex Ahss)	Rte de Change	72250	Parigne l Eveque	47.94552	0.35879	02 43 50 12 80		77565226600039
 finess:720000496	ehpad	EHPAD Residence Catherine de Courtoux	EHPAD Residence Catherine de Courtoux	2 Rte du Mans	72340	La Chartre sur le Loir	47.73768	0.57783	02 43 38 12 38		26720029300012
@@ -449,12 +449,12 @@ finess:720005909	hopital	Unite de Soins Longue Duree Centre Hospitalier du Mans	
 finess:720005974	handicap_adultes	Foyer de Vie les Sorelles	ADAPEI de la Sarthe	17 R Gabriel Guyon	72500	Thoire sur Dinan	47.75332	0.44662	02 43 44 14 86		77565238100697
 finess:720005990	handicap_adultes	Foyer d'Hebergement le Figuier	Association la Ruisselee	13 R du 8 Mai	72220	St Mars d Outille	47.86844	0.33093	02 43 42 70 96		35008149300057
 finess:720006006	ehpad	EHPAD Maison de Retraite Saint Sebastien	CH de St Calais	11 R Henri Dunant	72120	St Calais	47.91727	0.74306	02 43 63 64 05		26720003800078
-finess:720006121	protection	Foyer Departemental de l'Enfance / Centre Maternel	Departement de la Sarthe	1 Bd Rene Cassin	72005	Le Mans Cedex 1	47.98184	0.19166	02 43 40 64 20		22720002900444
+finess:720006121	protection	Foyer Departemental de l'Enfance / Centre Maternel	Departement de la Sarthe	1 Bd Rene Cassin	72005	Le Mans	47.98184	0.19166	02 43 40 64 20		22720002900444
 finess:720006329	handicap_enfants	SESSAD l'Envol - Ecommoy	Arpep des Pays de Loire	1 All de Fontenailles	72220	Ecommoy	47.82686	0.27545	02 43 53 22 11		43145979100296
 finess:720006733	handicap_adultes	ESAT Kalista Saint Calais	APAJH Sarthe Mayenne	3 R du Champ de la Croix	72120	St Calais	47.91695	0.76309	02 43 63 11 50		30294931800455
 finess:720006758	protection	Centre Educatif Scolaire Montjoie Cesm	Association Montjoie	23 R de la Cornillere	72120	St Calais	47.92499	0.75004	02 43 63 13 13		77565229000211
 finess:720006790	ehpad	EHPAD la Reposance	Asso Sarthoise Alliance Accueil Pa	1 Pl du Cantal	72100	Le Mans	47.99388	0.22146	02 43 84 27 71		78633518200022
-finess:720006915	handicap_enfants	SESSAD Trimaran l Escale	ADAPEI de la Sarthe	11 R du Pied-Sec	72019	Le Mans Cedex 2	47.98418	0.20217	02 43 18 50 30		77565238100929
+finess:720006915	handicap_enfants	SESSAD Trimaran l Escale	ADAPEI de la Sarthe	11 R du Pied-Sec	72019	Le Mans	47.98418	0.20217	02 43 18 50 30		77565238100929
 finess:720007079	handicap_adultes	Foyer d'Accueil pour Adultes Handicapes la Tour aux Fees	ADAPEI de la Sarthe	2 R des Lilas	72700	Allonnes	47.96652	0.16264	02 43 80 50 80		77565238100531
 finess:720007095	handicap_adultes	Etablissement et Service d'Aide par le Travail les Oiseaux	ADAPEI de la Sarthe	Dom de Bannes	72500	Montval sur Loir	47.68089	0.42689	02 43 44 14 86		77565238100127
 finess:720007509	handicap_adultes	Maison d'Accueil Specialisee les Amaryllis	Epsm de la Sarthe	24 Av du 19 Mars 1962	72700	Allonnes	47.95831	0.16564	02 43 39 00 50		26720106900577
@@ -520,12 +520,12 @@ finess:720016872	handicap_adultes	Foyer de Vie Anais de Luche Pringe	Fondation A
 finess:720017177	handicap_adultes	Section Annexe de l'ESAT les Oiseaux	ADAPEI de la Sarthe	Dom de Bannes	72500	Montval sur Loir	47.68089	0.42689	02 43 44 14 86		77565238100499
 finess:720017573	ehpad	EHPAD les Sablonsemeis	SA Emeis - Siege Social	43 R des Sablons	72100	Le Mans	47.98800	0.21212	02 43 18 51 00		40125156600956
 finess:720017664	handicap_adultes	EAM les Cedres	ADAPEI de la Sarthe	1 R St Bartholoma	72700	St Georges du Bois	47.97184	0.09525	02 43 88 33 50		77565238100481
-finess:720017748	hopital	Centre Medico Chirugical du Mans	Centre Medico-Chirurgical du Mans	28 R de Guetteloup	72058	Le Mans Cedex 2	47.96524	0.22269	02 43 78 38 38		35135902100067
+finess:720017748	hopital	Centre Medico Chirugical du Mans	Centre Medico-Chirurgical du Mans	28 R de Guetteloup	72058	Le Mans	47.96524	0.22269	02 43 78 38 38		35135902100067
 finess:720018019	handicap_adultes	Foyer d'Accueil Medicalise Jean de la Fontaine	CH de St Calais	2 R de la Perrine	72120	St Calais	47.91866	0.74288	02 43 63 36 30		26720003800086
 finess:720018027	handicap_adultes	ESAT Kalista le Mans	APAJH Sarthe Mayenne	La Hardangere	72700	Allonnes	47.96852	0.16060	02 43 50 04 75		30294931800406
 finess:720018290	handicap_adultes	Etablissement d'Accueil Non Médicalisé de St Mars d'Outille	Association la Ruisselee	13 R du 8 Mai	72220	St Mars d Outille	47.86844	0.33093	02 43 42 70 96		35008149300040
 finess:720018324	handicap_adultes	Foyer de Vie Personnes Handicapees Vieillissantes de Roeze	APAJH Sarthe Mayenne	7 Che de l Etre	72210	Roeze sur Sarthe	47.89812	0.06993	02 43 21 53 25		30294931800315
-finess:720018332	handicap_adultes	Foyer d Hebergement Semi Autonome le Mans Metropole	ADAPEI de la Sarthe	2 Av Pierre Piffault	72027	Le Mans Cedex 2	47.98399	0.18458	02 43 43 60 80		77565238100531
+finess:720018332	handicap_adultes	Foyer d Hebergement Semi Autonome le Mans Metropole	ADAPEI de la Sarthe	2 Av Pierre Piffault	72027	Le Mans	47.98399	0.18458	02 43 43 60 80		77565238100531
 finess:720018373	ehpad	EHPAD la Rose des Vents	SAS Alph Age Gestion	141 R des Tilleuls	72230	Ruaudin	47.94096	0.26183	02 43 72 29 02		34918573600353
 finess:720018381	handicap_adultes	Etablissement Accueil Médicalisé  Georges Coulon	Fondation Georges Coulon	1 R Georges Coulon	72150	Le Grand Luce	47.86466	0.46583	02 43 61 51 70		
 finess:720018423	ehpad	Etablissement Personnes Agees Dependantes Chm Site Allonnes	CH du Mans	R Francois Cevert	72700	Allonnes	47.96388	0.15905	02 43 80 45 45		26720016000112
@@ -543,7 +543,7 @@ finess:720020809	handicap_enfants	SAS Handicaps Rares	APAJH Sarthe Mayenne	17 Bd
 finess:720020841	handicap_enfants	SESSAD l'Envol le Mans	Arpep des Pays de Loire	11 R du Pied Sec	72000	Le Mans	47.98418	0.20217	02 43 81 14 43		43145979100296
 finess:720020874	domicile	SAAD a a Z Services	A a Z Services	81 R de la Foucaudiere	72000	Le Mans	47.97396	0.19218			45163396000039
 finess:720020999	domicile	Spasad Experimental Integre ADMR - Fondation Georges Coulon	Fondation Georges Coulon	1 R Docteur Georges Coulon	72150	Le Grand Luce	47.86450	0.46529			
-finess:720021021	domicile	SAAD Soutien a Domicile - Familles Rurales	Soutien a Domicile - Familles Rurales	34 R Paul Ligneul	72015	Le Mans Cedex 2	47.99738	0.19113	02 43 39 75 00		82274158300014
+finess:720021021	domicile	SAAD Soutien a Domicile - Familles Rurales	Soutien a Domicile - Familles Rurales	34 R Paul Ligneul	72015	Le Mans	47.99738	0.19113	02 43 39 75 00		82274158300014
 finess:720021070	handicap_adultes	Saesat APAJH 72-53	APAJH Sarthe Mayenne	3 R du Champ de la Croix	72120	St Calais	47.91695	0.76309	02 43 63 11 50		30294931800448
 finess:720021096	handicap_adultes	Saesat ADAPEI 72	ADAPEI de la Sarthe	Rte de Spay	72700	Allonnes	47.94842	0.16201	02 43 39 99 39		77565238100689
 finess:720021286	handicap_enfants	IME Montval sur Loir ADAPEI 72	ADAPEI de la Sarthe	R Mont sur Loir	72500	Montval sur Loir	47.68601	0.42683	02 43 38 83 80		
@@ -553,9 +553,9 @@ finess:720021435	domicile	Saa Apef Services	Fourmiservices	2 R de la Pelouse	720
 finess:720021443	domicile	SAAD Apef Services la Suze	Fourmiservices	14 R Jean Jacques Rousseau	72210	La Suze sur Sarthe	47.88911	0.02710	02 52 36 05 00		53370953100024
 finess:720021526	domicile	SAAD Maintien Adom le Mans	Desmos Services	106 R de Chanzy	72100	Le Mans	47.99748	0.20296	02 43 88 75 56		48165837500052
 finess:720021609	domicile	SAAD Generale des Services	Ads 72	155 Av Jean Jaures	72100	Le Mans	47.98796	0.20829	02 43 78 21 95		51853546300021
-finess:720021807	domicile	SAAD Plus Soutien a Domicile	Soutien a Domicile - Familles Rurales	34 R Paul Ligneul	72015	Le Mans Cedex 2	47.99738	0.19113	02 43 39 75 00		82274158300022
-finess:720021823	domicile	SAAD Adu Services	Adu Services-Familles Rurales	34 R Paul Ligneul	72015	Le Mans Cedex 2	47.99738	0.19113	02 43 39 75 00		82174341600017
-finess:720021849	domicile	SAAD a Domicile Vivre Mieux	A Domicile Vivre Mieux	34 R Paul Ligneul	72015	Le Mans Cedex 2	47.99738	0.19113	02 43 39 75 00		82174155000015
+finess:720021807	domicile	SAAD Plus Soutien a Domicile	Soutien a Domicile - Familles Rurales	34 R Paul Ligneul	72015	Le Mans	47.99738	0.19113	02 43 39 75 00		82274158300022
+finess:720021823	domicile	SAAD Adu Services	Adu Services-Familles Rurales	34 R Paul Ligneul	72015	Le Mans	47.99738	0.19113	02 43 39 75 00		82174341600017
+finess:720021849	domicile	SAAD a Domicile Vivre Mieux	A Domicile Vivre Mieux	34 R Paul Ligneul	72015	Le Mans	47.99738	0.19113	02 43 39 75 00		82174155000015
 finess:720022128	protection	Pead Inalta	Association Inalta	14 R Edgar Brandt	72000	Le Mans	47.99391	0.21373	02 85 29 47 28		52378760400363
 finess:720022151	protection	Mineurs et Jeunes Majeurs Isoles	Ass Gestion Lgmts Acc  Nelson Mandela	60 R de l'Angeviniere	72100	Le Mans	47.98709	0.18305	02 43 86 30 58		32169134700017
 finess:720022326	domicile	Saa Residence Maintien Adom le Washington	Residence le Chanzy	106 R de Chanzy	72100	Le Mans	47.99748	0.20296	02 72 88 40 70		84112954700029
@@ -577,10 +577,10 @@ finess:720024066	protection	MECS la Farandole	Association Acadea	11 Pl Francois 
 finess:720024397	domicile	Saadf Aad France Presence le Mans	Aad France Presence	85 Bd Marie et Alexandre Oyon	72100	Le Mans	47.99412	0.19334			44386706400422
 finess:720024603	hopital	Centre de Consultations - Diagnostic Clinique de l'Autisme	Epsm de la Sarthe	10 Bd Marie et Alexandre Oyon	72000	Le Mans	47.99456	0.18984	02 43 75 66 29		
 finess:720024736	handicap_enfants	Dar College	Arpep des Pays de Loire	9 Rue Jacques Millet	72100	Le Mans	47.97468	0.22217			
-finess:860000033	hopital	CHU de Poitiers - Site de Loudun	Centre Hosp. Universitaire de Poitiers	3 R des Visitandines	86206	Loudun Cedex	47.01108	0.07784	05 49 98 42 42		20005535800234
+finess:860000033	hopital	CHU de Poitiers - Site de Loudun	Centre Hosp. Universitaire de Poitiers	3 R des Visitandines	86206	Loudun	47.01108	0.07784	05 49 98 42 42		20005535800234
 finess:860010008	ehpad	EHPAD les Trois Chemins	Domaine des 3 Chemins	2 R de la Gruche	86120	Les Trois Moutiers	47.06474	0.01781	05 49 22 40 00		48497506500026
 finess:860011121	handicap_enfants	SESSAD Aadh	Aadh	3 R des Meures	86200	Loudun	47.01064	0.08772	05 49 98 32 91		78153438300034
-finess:860011394	domicile	SAAD Emploi Multi Actions Services a la Personne	Association Emploi Multi Actions Sap	21 Av de Ouagadougou	86201	Loudun Cedex	47.01918	0.08895	05 49 98 95 89		50138908400028
+finess:860011394	domicile	SAAD Emploi Multi Actions Services a la Personne	Association Emploi Multi Actions Sap	21 Av de Ouagadougou	86201	Loudun	47.01918	0.08895	05 49 98 95 89		50138908400028
 finess:860013275	handicap_enfants	CAMSP - Aadh	Aadh	3 R des Meures	86200	Loudun	47.01064	0.08772	05 49 98 32 91		78153438300018
 finess:860013713	jour	Accueil de Jour Helianthe	SARL Helianthe	11 Bd Loches et Matras	86200	Loudun	47.01014	0.08734			80792297600012
 finess:860016369	domicile	Saa ADMR Loudun Rural	Ass Loc Aide Domic Com Canton Loudun	1 R de la Mairie	86200	Loudun	47.00981	0.08303	05 49 22 78 50		31413766200032

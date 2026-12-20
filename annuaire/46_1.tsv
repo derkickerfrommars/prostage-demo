@@ -12,7 +12,7 @@ finess:230000473	handicap_adultes	MAS la Rose des Vents	Fondation Partage et Vie
 finess:230000523	ehpad	Etab Hebergeant des Personnes Agees Dependantes	EHPAD la Chapelle Taillefert	1 R Camille Parot	23000	La Chapelle Taillefert	46.09940	1.83528	05 55 52 24 44		26230012200013
 finess:230000531	ehpad	EHPAD les Eaux Vives	CCAS de Marsac	8 R du Peu des Terres	23210	Marsac	46.09909	1.58805	05 55 62 67 79		26231240800020
 finess:230000655	hopital	Centre Soins Psychotherapie Adultes	Centre Hospitalier  Saint Vaury	7 R Claude Monet	23300	La Souterraine	46.23014	1.49064	05 55 63 26 05		26232470000125
-finess:230000820	hopital	Centre Hospitalier de Gueret	Centre Hospitalier de Gueret	39 Av de la Senatorerie	23011	Gueret Cedex	46.16497	1.87113	05 55 51 70 00		26230960200015
+finess:230000820	hopital	Centre Hospitalier de Gueret	Centre Hospitalier de Gueret	39 Av de la Senatorerie	23011	Gueret	46.16497	1.87113	05 55 51 70 00		26230960200015
 finess:230000853	hopital	Centre Hospitalier la Valette	Centre Hospitalier  Saint Vaury	La Valette	23320	St Vaury	46.22093	1.76209	05 55 51 77 00		26232470000018
 finess:230000960	hopital	Centre Hospitalier de Moyen Sejour de la Souterraine	Centre Hospitalier la Souterraine	12 Av Pasteur	23300	La Souterraine	46.23556	1.48086	05 55 89 58 00		26231760500018
 finess:230001356	hopital	Centre Soins Psychotherapie Adultes Belfont	Centre Hospitalier  Saint Vaury	4 R Edmond Audran	23000	Gueret	46.17210	1.88014	05 55 41 17 32		26232470000182
@@ -34,14 +34,14 @@ finess:230004210	handicap_enfants	ITEP Professionnel	Alefpa	1 R des Tanneries	23
 finess:230004681	residence	Maison d'Accueil Familial Personnes Agees et/Ou Handicapees	Centre Hospitalier la Souterraine	17 R des Pradelles	23800	La Celle Dunoise	46.30836	1.77391	05 55 89 58 00		26231760500075
 finess:230004830	handicap_adultes	EANM Foyer de Vie de Jour James Marange	Alefpa	Bd Belmont	23300	La Souterraine	46.24543	1.49169	05 55 63 24 22		77562407501474
 finess:230004848	handicap_adultes	Foyer de Vie des Champs Blancs APAJH 23	Association Departementale APAJH	45 R du Champ de Course	23000	Ste Feyre	46.17485	1.90377	05 55 51 19 00		38379245400183
-finess:230004897	hopital	CHU Limoges - Site CH Gueret	CHU  de  Limoges	39 Av de la Senatorerie	23011	Gueret Cedex	46.16497	1.87113			
+finess:230004897	hopital	CHU Limoges - Site CH Gueret	CHU  de  Limoges	39 Av de la Senatorerie	23011	Gueret	46.16497	1.87113			
 finess:230005258	protection	Ajd Origamie	Fondation Ajd Maurice Gounon	38 Av Gambetta	23000	Gueret	46.17172	1.87652	09 74 13 71 90		52247989800309
 finess:230005423	domicile	Saa O2 Gueret	Sap Pays Creusois	46 R de Stalingrad	23000	Gueret	46.17455	1.87289	07 64 77 47 16		89045106500027
 finess:230005472	domicile	SAAD Ages et Vie le Grand Bourg	SAS Avs Besancon (Ages & Vie)	Av Jules Ferry	23240	Le Grand Bourg	46.16011	1.64641			
 finess:230780025	handicap_enfants	Institut Medico-Professionnel de la Ribe	Association Departementale APAJH	La Ribe	23240	Le Grand Bourg	46.16011	1.64641	05 55 80 41 21		38379245400027
 finess:230780090	handicap_enfants	IME la Roseraie	Alefpa	Bridiers	23300	La Souterraine	46.24063	1.50905	05 55 63 92 12		77562407500179
 finess:230780124	handicap_enfants	Institut Medico-Educatif de Grancher a Gueret	Association Departementale APAJH	R du Professeur Grancher	23000	Gueret	46.16025	1.87038	05 55 52 10 23		38379245400035
-finess:230780157	hopital	Clinique de la Marche	SA Clinique la Marche Gueret	57 Av du Berry	23011	Gueret Cedex	46.17914	1.88005	05 55 51 89 40		99565009000013
+finess:230780157	hopital	Clinique de la Marche	SA Clinique la Marche Gueret	57 Av du Berry	23011	Gueret	46.17914	1.88005	05 55 51 89 40		99565009000013
 finess:230780264	ehpad	EHPAD Pelisson Fontanier	EHPAD Pelisson Fontanier	12 Av du Limousin	23210	Benevent l Abbaye	46.11551	1.62082	05 55 62 60 35		26230210200021
 finess:230780280	ehpad	Residence Pierre Bazenerye	EHPAD  Dun le Palestel	1 Av de Verdun	23800	Dun le Palestel	46.30616	1.66797	05 55 89 03 85		26230750700018
 finess:230780314	ehpad	EHPAD et Unite Protegee la Souterraine	Centre Hospitalier la Souterraine	12 Av Pasteur	23300	La Souterraine	46.23556	1.48086	05 55 89 58 00		26231760500026
@@ -65,9 +65,9 @@ finess:230782732	hopital	Unite de Soins de Longue Duree du CH de la Souterraine	
 finess:230782898	ehpad	EHPAD le Logis de Valric	Centre Hospitalier  Saint Vaury	La Valette	23320	St Vaury	46.22093	1.76209	05 55 51 77 00		26232470000273
 finess:230783383	protection	Centre Départementale de l'Enfance et de la Famille - Cd Creuse	Pole Jeunesse et Solidarites	9 Avenue Pierre Mendès France	23000	Guéret	46.16283	1.87292			22230962700206
 finess:360000012	handicap_enfants	Ditep de Pellevoisin	Association Moissons Nouvelles	24 R Notre Dame	36180	Pellevoisin	46.98124	1.41951	02 54 02 24 00	accueil.pellevoisin@moissonsnouvelles.fr	77567243900137
-finess:360000038	hopital	Centre Hospitalier de la Tour Blanche	CH la Tour Blanche Issoudun	Av Jean Bonnefont	36105	Issoudun Cedex	46.95803	1.99695	02 54 03 54 03		26360009000017
-finess:360000129	hopital	Clinique Saint-Francois	SA Clinique Saint Francois	22 Av Marcel Lemoine	36006	Chateauroux Cedex	46.81542	1.69685	02 54 53 60 14		81672003100011
-finess:360000137	hopital	Centre Hospitalier	CH de Chateauroux  le Blanc	216 Av de Verdun	36019	Chateauroux Cedex	46.79884	1.69791	02 54 29 60 00		26360003300017
+finess:360000038	hopital	Centre Hospitalier de la Tour Blanche	CH la Tour Blanche Issoudun	Av Jean Bonnefont	36105	Issoudun	46.95803	1.99695	02 54 03 54 03		26360009000017
+finess:360000129	hopital	Clinique Saint-Francois	SA Clinique Saint Francois	22 Av Marcel Lemoine	36006	Chateauroux	46.81542	1.69685	02 54 53 60 14		81672003100011
+finess:360000137	hopital	Centre Hospitalier	CH de Chateauroux  le Blanc	216 Av de Verdun	36019	Chateauroux	46.79884	1.69791	02 54 29 60 00		26360003300017
 finess:360000145	hopital	Centre Hospitalier	CH de la Chatre	40 R des Oiseaux	36400	La Chatre	46.56904	1.98511	02 54 06 54 00		26360006600017
 finess:360000160	hopital	Centre Hospitalier du Blanc	CH de Chateauroux  le Blanc	5 R Pierre Milon	36300	Le Blanc	46.63292	1.05819	02 54 28 28 28		26360003300165
 finess:360000202	hopital	CH Chatillon sur Indre	Centre Hospitalier du Val de l'Indre	13 Av de Verdun	36700	Chatillon sur Indre	46.98879	1.16451	02 54 02 33 33		26360005800014
@@ -100,7 +100,7 @@ finess:360003149	hopital	CH Chateauroux SSR Zac des Chevaliers	CH de Chateauroux
 finess:360003271	ehpad	EHPAD la Cubissole	CH de Chateauroux  le Blanc	R Blaise Pascal	36300	Le Blanc	46.62480	1.06113	02 54 37 27 72		26360003300173
 finess:360003313	ehpad	EHPAD Residence l Ozance	EHPAD Residence de l Ozance	12 R du Mail	36700	Clion	46.94302	1.23115	02 54 38 64 02		26360007400011
 finess:360003339	ehpad	EHPAD le Clos du Verger	Etablissement Public Medico Social	R Calmette et Guerin	36200	Argenton sur Creuse	46.59055	1.52802	02 54 24 06 52		26360279900029
-finess:360003362	ehpad	EHPAD George Sand	Centre Deptl Geriatrique d Indre	R du 3 Eme Rac	36006	Chateauroux Cedex	46.81115	1.69138	02 54 53 77 50		26360004100036
+finess:360003362	ehpad	EHPAD George Sand	Centre Deptl Geriatrique d Indre	R du 3 Eme Rac	36006	Chateauroux	46.81115	1.69138	02 54 53 77 50		26360004100036
 finess:360003370	ehpad	EHPAD Bethanie	Association les Amis de Bethanie	3 R des Anciens Combattants Afn	36180	Pellevoisin	46.98335	1.41142	02 54 39 01 07		42512585300019
 finess:360003396	handicap_enfants	Ditep - Site Secondaire	Association Moissons Nouvelles	108 R Combanaire	36000	Chateauroux	46.80462	1.70988	02 54 27 63 87	accueil.pellevoisin@moissonsnouvelles.fr	77567243900186
 finess:360003412	handicap_enfants	Centre d'Action Medico-Sociale Precoce-Chateauroux-Pep	Adpep 36	21 R du 11 Novembre 1918	36000	Chateauroux	46.80605	1.70433	02 54 22 44 14	camsep.secretariat@adpep36.fr	77518926900316
@@ -122,7 +122,7 @@ finess:360004444	handicap_adultes	Maison d'Accueil Specialisee	Acogemas	Les Daup
 finess:360004469	handicap_enfants	Dame Chantemerle - Site Secondaire	Adpep 36	19 R Ste Marguerite	36000	Chateauroux	46.81000	1.67710	02 54 34 25 90	dame.secretariat@adpep36.fr	77518926900027
 finess:360004477	handicap_adultes	EAM Residence Algira	Adpep 36	R Jeanne d'Arc	36190	Orsennes	46.47553	1.68117	02 54 01 61 01	fam@algira.org	
 finess:360004550	handicap_adultes	EANM le Logis de la Briee	ADAPEI l'Espoir	16 Che Puy d'Auzon	36340	Cluis	46.54867	1.74331	02 54 22 99 33	accueil@adapei36.fr	77518603400119
-finess:360004584	ehpad	EHPAD Reflets d Argent  Arcades du CH Issoudun	CH la Tour Blanche Issoudun	Av Jean Bonnefont	36105	Issoudun Cedex	46.95803	1.99695	02 54 03 55 36		26360009000041
+finess:360004584	ehpad	EHPAD Reflets d Argent  Arcades du CH Issoudun	CH la Tour Blanche Issoudun	Av Jean Bonnefont	36105	Issoudun	46.95803	1.99695	02 54 03 55 36		26360009000041
 finess:360004592	hopital	Etablissement de Soins Longue Duree	CH de Chateauroux  le Blanc	5 R Pierre Milon	36300	Le Blanc	46.63292	1.05819	02 54 37 27 72		26360003300181
 finess:360004600	ehpad	EHPAD St Lazare	CH de Chateauroux  le Blanc	33 R Saint Lazare	36300	Le Blanc	46.63455	1.06041	02 54 28 28 20		26360003300199
 finess:360004618	hopital	Etablissement de Soins de Longue Duree	CH la Tour Blanche Issoudun	Fg Chapelle du Pont	36100	Issoudun	46.95900	1.99350	02 54 03 54 53		26360009000033
@@ -147,7 +147,7 @@ finess:360005888	residence	Maison d'Accueil Rurale pour Personnes Agees de Saint
 finess:360005904	ehpad	EHPAD les Jardins d Automne	SAS Jda Badecon le Pin	33 R George Sand	36200	Badecon le Pin	46.53588	1.59113	02 54 47 71 07		82341995700027
 finess:360005920	handicap_adultes	Foyer Occupationnel du Blanc	Association Atout-Brenne	69 R Ruffec	36300	Le Blanc	46.63166	1.07210	02 54 37 19 57	contact@atout-brenne.fr	34891834300024
 finess:360005953	protection	Foyer d'Action Educative - Association Moissons Nvelles	Association Moissons Nouvelles	Les Grands Orangeons	36250	St Maur	46.80535	1.63968	02 54 34 00 67	accueil.chateauroux@moissonsnouvelles.fr	77567243900707
-finess:360006001	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	CH la Tour Blanche Issoudun	Av Jean Bonnefont	36105	Issoudun Cedex	46.95803	1.99695	02 54 03 17 76		26360009000066
+finess:360006001	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	CH la Tour Blanche Issoudun	Av Jean Bonnefont	36105	Issoudun	46.95803	1.99695	02 54 03 17 76		26360009000066
 finess:360006035	handicap_enfants	Dame Chantemerle - Site Secondaire	Adpep 36	19 R Sainte Marguerite	36000	Chateauroux	46.80941	1.67753	02 54 34 25 90	eme.secretariat@adpep36.fr	77518926900332
 finess:360006043	domicile	Service de Soins a Domicile pour Personnes Agees-le Blanc	CH de Chateauroux  le Blanc	5 R Pierre Milon	36300	Le Blanc	46.63292	1.05819	02 54 28 28 28		26360003300215
 finess:360006050	handicap_adultes	ESAT de Valencay	Adpep 36	10 Che des Barres d'Or	36100	Issoudun	46.95146	1.99980	02 54 03 18 95	esat.issoudun@adpep36.fr	77518926900050
@@ -168,7 +168,7 @@ finess:360006449	protection	Foyer Departemental de l'Enfance	Epd Blanche de Font
 finess:360006472	handicap_adultes	ESAT les Marronniers	Association Atout-Brenne	61 Av Langlois Bertrand	36800	St Gaultier	46.63496	1.41140	02 54 47 02 20	cat.stgaultier@wanadoo.fr	34891834300180
 finess:360006480	ehpad	EHPAD les Grands Chenes	Centre Deptl Geriatrique d Indre	Gireugne	36250	St Maur	46.77533	1.67207	02 54 53 77 50		26360004100044
 finess:360006670	domicile	Serv.Soins Infirmiers a Domicile Personnes Agees	CH de Levroux	60 R Nationale	36110	Levroux	46.98162	1.61162	02 54 29 10 00		26360010800041
-finess:360006688	hopital	Ctre Départemental Gériatrique de l'Indre les Grands Chênes	Centre Deptl Geriatrique d Indre	Ld Gireugne	36006	Chateauroux Cedex	46.78227	1.67566	02 54 53 77 50		26360004100051
+finess:360006688	hopital	Ctre Départemental Gériatrique de l'Indre les Grands Chênes	Centre Deptl Geriatrique d Indre	Ld Gireugne	36006	Chateauroux	46.78227	1.67566	02 54 53 77 50		26360004100051
 finess:360006704	handicap_enfants	Dame (Ex-Calme)	Aidaphi	8 R de Vallieres	36120	Ardentes	46.73811	1.82757	02 54 31 09 36	dacadenfants@aidaphi.asso.fr	33756286201072
 finess:360006712	handicap_adultes	ESAT de Valencay	Adpep 36	75 R Jean Pacton	36400	La Chatre	46.58667	1.98856	02 54 62 10 60	esat.lachatre@adpep36.fr	77518926900191
 finess:360006928	domicile	Service Soins a Domicile pour Personnes Agees Mieux Vivre	Ass Maintien Dom Mieux Vivre	1 Av Langlois Bertrand	36800	St Gaultier	46.63426	1.41791	02 54 47 17 98		38306726100032
@@ -191,7 +191,7 @@ finess:360007470	domicile	Service de Soins Infirmiers a Domicile	Centre Hospital
 finess:360007868	handicap_adultes	Foyer d'Hebergement d'Argy	Federation des APAJH	61 R des Hervaux	36500	Argy	46.93924	1.43651	02 54 84 07 98	argy.esat.accueil@apajh.asso.fr	
 finess:360008056	hopital	CH Chateauroux - Antenne du Blanc	CH de Chateauroux  le Blanc	5 R Pierre Milon	36300	Le Blanc	46.63292	1.05819	02 54 28 28 28		26360003300017
 finess:360008064	hopital	CH Chateauroux - Antenne CH Chatillon	CH de Chateauroux  le Blanc	13 Av de Verdun	36700	Chatillon sur Indre	46.98879	1.16451	02 54 02 33 33		26360003300017
-finess:360008072	hopital	CH Chateauroux - Antenne CH Issoudun	CH de Chateauroux  le Blanc	Av Jean Bonnefond	36101	Issoudun Cedex	46.95778	1.99678	02 54 03 54 03		26360003300017
+finess:360008072	hopital	CH Chateauroux - Antenne CH Issoudun	CH de Chateauroux  le Blanc	Av Jean Bonnefond	36101	Issoudun	46.95778	1.99678	02 54 03 54 03		26360003300017
 finess:360008122	ehpad	EHPAD du CH Levroux  Site Secondaire	CH de Levroux	R Sainte Rodene	36110	Levroux	46.98124	1.60855	02 54 29 10 10		26360010800033
 finess:360008130	handicap_enfants	Uema Ecole Maternelle Jean Zay	ADAPEI l'Espoir	R Albert Aurier	36000	Chateauroux	46.81570	1.70685	02 54 34 26 98	uemea@adapei36.fr	
 finess:360008155	residence	Marpa le Grand Pre	Assoc Gest Marpa Canton St Benoit	20 la Ganne	36170	Roussines	46.44720	1.39627	02 54 47 15 86		

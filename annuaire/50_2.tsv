@@ -1,8 +1,8 @@
 finess:590000097	hopital	Centre Hospitalier la Bassee	Eps les Erables (CH la Bassee)	32 R des Fosses	59480	La Bassee	50.53327	2.80799	03 20 29 53 00	direction@ch.labassee.fr	26590691700017
-finess:590000758	hopital	Centre Hospitalier d'Armentieres	CH Armentieres	112 R Sadi Carnot	59421	Armentieres Cedex	50.68364	2.86880	03 20 48 33 33		26590674300017
+finess:590000758	hopital	Centre Hospitalier d'Armentieres	CH Armentieres	112 R Sadi Carnot	59421	Armentieres	50.68364	2.86880	03 20 48 33 33		26590674300017
 finess:590000766	hopital	C.H. de Bailleul	Hopital General. de Bailleul	40 R de Lille	59270	Bailleul	50.73726	2.73812	03 28 43 70 00		26590676800014
-finess:590000774	hopital	Centre Hospitalier d'Hazebrouck	CH d'Hazebrouck	1 R de l'Hopital	59524	Hazebrouck Cedex	50.72856	2.54036	03 28 42 66 00		26590689100014
-finess:590000782	hopital	Etablissement Public de Sante Mentale Lille Metropole	Epsm Lille Metropole	104 R du General Leclerc	59487	Armentieres Cedex	50.68359	2.88859	03 20 10 20 10		26590706300019
+finess:590000774	hopital	Centre Hospitalier d'Hazebrouck	CH d'Hazebrouck	1 R de l'Hopital	59524	Hazebrouck	50.72856	2.54036	03 28 42 66 00		26590689100014
+finess:590000782	hopital	Etablissement Public de Sante Mentale Lille Metropole	Epsm Lille Metropole	104 R du General Leclerc	59487	Armentieres	50.68359	2.88859	03 20 10 20 10		26590706300019
 finess:590000790	hopital	Epsm des Flandres Bailleul	Epsm des Flandres	790 Rte de Locre	59270	Bailleul	50.74401	2.74013	03 28 43 45 46		26590707100012
 finess:590006060	hopital	Hopital de Jour Psy. Adultes a Haubourdin	CHU de Lille	80 R Auguste Potie	59320	Haubourdin	50.60862	2.99178	03 20 44 42 15		26590671900397
 finess:590006110	domicile	SAD Aide et Soins Hazebrouck	Association Bien-Etre	77 R du Rivage	59190	Hazebrouck	50.72031	2.54155	03 21 95 42 52		40384163800022
@@ -18,9 +18,9 @@ finess:590008777	domicile	SAD Aide et Soins Gondecourt	Association Vieillir Chez
 finess:590011508	ehpad	EHPAD Temps de Vie Provin	Temps de Vie	7 R Jean Baptiste Lebas	59185	Provin	50.51435	2.91385	03 20 54 50 37		
 finess:590015608	hopital	Epsm des Flandres Site de Capelle la Grande	Epsm des Flandres	Av Charles de Gaulle	59180	Cappelle la Grande	50.99843	2.37283			26590707100632
 finess:590024709	handicap_enfants	IME Lsdn Lille	La Sauvegarde du Nord (Adnsea)	3 R Theodore Monod	59160	Lille	50.65239	2.97099	03 20 57 29 13		77562467900491
-finess:590025458	hopital	Had du CH Hazebrouck	CH d'Hazebrouck	1 R de l'Hopital	59524	Hazebrouck Cedex	50.72856	2.54036	03 28 42 39 19		26590689100014
+finess:590025458	hopital	Had du CH Hazebrouck	CH d'Hazebrouck	1 R de l'Hopital	59524	Hazebrouck	50.72856	2.54036	03 28 42 39 19		26590689100014
 finess:590025888	domicile	Service d'Aide a Domicile de l'ADMR Renescure	ADMR Fédération du Nord	6 R de Campagne	59173	Renescure	50.72644	2.36508	03 28 43 99 31		78378092700027
-finess:590025938	domicile	Sce d'Aide a Domicile en Milieu Rural Wormhout	ADMR Fédération du Nord	R d'Herzeele	59726	Wormhout Cedex	50.88262	2.47865	03 28 62 94 48		78388869600045
+finess:590025938	domicile	Sce d'Aide a Domicile en Milieu Rural Wormhout	ADMR Fédération du Nord	R d'Herzeele	59726	Wormhout	50.88262	2.47865	03 28 62 94 48		78388869600045
 finess:590025979	domicile	Service d'Aide a Domicile ADMR Bauvin Provin	ADMR Fédération du Nord	6 R Albert Camus	59112	Annoeullin	50.53290	2.93534	03 20 85 71 74		32861975400042
 finess:590026928	domicile	Service d'Aide a Domicile en Milieu Rural de Strazelle	ADMR Fédération du Nord	63 Deuwel Straete	59270	Strazeele	50.72707	2.62943	03 28 43 55 46		31541237900036
 finess:590027009	domicile	SAD Asad la Chapelle d'Armentières	Association Service d'Aide À Domicile	37 R Marle	59930	La Chapelle d Armentieres	50.67809	2.87435	03 20 77 39 78		30638672300028
@@ -34,7 +34,7 @@ finess:590033833	handicap_adultes	Residence-Services	Assoc Action Sociale et Med
 finess:590034526	handicap_adultes	Foyer de Vie Papillons Blancs de Lille	Les Papillons Blancs de Lille	14 R Fidele Lhermitte	59320	Haubourdin	50.60985	2.97552	03 20 38 87 30		77562042000577
 finess:590034542	handicap_adultes	Fdtah Althéa	Autisme & Familles	1 Av Pasteur	59480	La Bassee	50.53753	2.80973	03 20 49 97 04		38134409200048
 finess:590034898	jour	Sce d Accueil de Jour du CH d Haubourdin	Groupe Hospitalier Loos Haubourdin	29 R Henri Barbusse	59320	Haubourdin	50.61292	2.98694	03 20 10 15 15		26590687500066
-finess:590035192	handicap_adultes	Maison d'Accueil Spécialisée de l'Epsm d'Armentieres	Epsm Lille Metropole	Av Gustave Dron	59487	Armentieres Cedex	50.68468	2.89114	03 20 10 20 10		26590706300340
+finess:590035192	handicap_adultes	Maison d'Accueil Spécialisée de l'Epsm d'Armentieres	Epsm Lille Metropole	Av Gustave Dron	59487	Armentieres	50.68468	2.89114	03 20 10 20 10		26590706300340
 finess:590035242	handicap_adultes	Service d'Accueil de Jour de Hazebrouck	Asso les Papillons Blancs d'Hazebrouck	7 R du Fer a Cheval	59190	Hazebrouck	50.72191	2.54846	03 28 50 94 75		33375054500225
 finess:590035697	handicap_adultes	Res-Sces Hand Mentaux de la Chapelle d'Armentieres	Association Vivre Heureux	389 R Nationale	59930	La Chapelle d Armentieres	50.67026	2.90445	03 20 44 18 94		42038956100028
 finess:590035754	handicap_adultes	Sce Accomp Med-Psycho-Soc Traumatises Cran Graves	Fondation Partage et Vie	Pl du General de Gaulle	59480	La Bassee	50.53185	2.80414	03 20 29 53 00		43997564001382
@@ -89,7 +89,7 @@ finess:590060323	domicile	Spasad Annoeullin	Asso Office Intercom Pers Agees	495 
 finess:590060984	domicile	Services a Domicile 59	SAD 59 Services a Domicile	21 R Guesquiere	59221	Bauvin	50.50870	2.90054			
 finess:590061081	domicile	Sous Mon Toit Lille	Sous Mon Toit	3 Prom de l'Abbe Pierre	59160	Capinghem	50.65100	2.97057	03 20 49 84 62		48862425500748
 finess:590061248	domicile	CCAS Gondecourt	CCAS Gondecourt	2 R Saint Germain Delebecque	59147	Gondecourt	50.54317	2.98359	03 66 19 00 55		
-finess:590061347	domicile	Adar Flandre Metropole	Asso a.d.a.R. Flandre Metropole	775 Av de Dunkerque	59461	Lomme Cedex	50.64563	2.98683	03 28 33 11 60		
+finess:590061347	domicile	Adar Flandre Metropole	Asso a.d.a.R. Flandre Metropole	775 Av de Dunkerque	59461	Lomme	50.64563	2.98683	03 28 33 11 60		
 finess:590061479	domicile	Adar Flandre Metropole	Asso a.d.a.R. Flandre Metropole	66 R des Pretres	59660	Merville	50.64596	2.63635	03 28 48 27 04		
 finess:590062113	domicile	SAAD Gondecourt	CCAS Gondecourt	2 R Germain Delebecque	59147	Gondecourt	50.54317	2.98359			
 finess:590063020	domicile	Artois Senior	Artois Senior	240 R d'Armentieres5	59280	Bois Grenier	50.65155	2.87465			83493869800026
@@ -102,7 +102,7 @@ finess:590065280	handicap_adultes	EAM Bailleul Bel’Attitudes	Asso les Papillon
 finess:590065447	domicile	SAAD Hdr Services	Sasu Hdr Services Adenior Gravelines	32 R Leon Blum	59820	Gravelines	50.98765	2.12660			
 finess:590065827	domicile	SAAD Silver Home Services	SARL Silver Home Services	127 R Gambetta	59184	Sainghin en Weppes	50.56344	2.89819	03 20 96 89 22		
 finess:590066213	protection	MECS Accueil Temp. Urgence Epdsae	E.P.d.S.a.E.	92 Rue Sadi Carnot	59280	Armentières	50.68424	2.87159	03 28 44 06 90	flandre.interieure@epdsae.fr	
-finess:590066221	protection	MECS Acc. Temp. Urg. Croix Rouge Franc	Croix Rouge Francaise	63 R du Parc	59524	Hazebrouck Cedex	50.72647	2.54482			
+finess:590066221	protection	MECS Acc. Temp. Urg. Croix Rouge Franc	Croix Rouge Francaise	63 R du Parc	59524	Hazebrouck	50.72647	2.54482			
 finess:590066429	protection	MECS Foyer des Flandres Lsdn Hazebrouck	La Sauvegarde du Nord (Adnsea)	35 Rte de Borre	59190	Hazebrouck	50.72874	2.55040	03 28 50 32 70		77562467900152
 finess:590066858	protection	MECS Internat Maison 60 Maison 32 Moutatchous Haubourdin	Groupement Associations Partenaires	60 R du Marechal Leclerc	59320	Haubourdin	50.60831	2.98882	03 20 44 02 88		43383327400064
 finess:590066866	protection	MECS Internat Aiguade Moutatchous Gap	Groupement Associations Partenaires	85 R du Marechal Leclerc	59320	Haubourdin	50.60772	2.98962	03 20 44 02 88		43383327400064
@@ -111,7 +111,7 @@ finess:590066957	handicap_adultes	MAS Bel'Attitudes Bailleul	Asso les Papillons 
 finess:590067344	protection	Dava Mef Epdsae Flandre Interieure	E.P.d.S.a.E.	49 Bis Rue Denis Papin	59280	Armentières	50.68601	2.87391	03 28 44 06 90	flandre.interieure@epdsae.fr	26590776600819
 finess:590067526	domicile	SAAD Armentieres & Environs	Asso a.d.a.R. Flandre Metropole	3 R des Resistants	59280	Armentieres	50.69000	2.87729			
 finess:590067534	domicile	SAAD Estaires & Environs	Asso a.d.a.R. Flandre Metropole	1 R du President Kennedy	59940	Estaires	50.64497	2.72098	03 28 48 92 86		
-finess:590067567	hopital	Epsm des Flandres Bailleul	Epsm des Flandres	104 R du General Leclerc	59487	Armentieres Cedex	50.68359	2.88859			
+finess:590067567	hopital	Epsm des Flandres Bailleul	Epsm des Flandres	104 R du General Leclerc	59487	Armentieres	50.68359	2.88859			
 finess:590067732	domicile	Senior Compagnie SAS Valard	SAS Valard	4 R Ernest Delzenne	59320	Haubourdin	50.61229	2.99991			
 finess:590067781	domicile	SAAD Automne Home	SAS Automne Home	126 R des Deportes	59280	Armentieres	50.68713	2.89593			
 finess:590068235	domicile	SAAD O2 Flandres	O2 Flandres	55 R du Rivage	59190	Hazebrouck	50.72084	2.54014			
@@ -174,7 +174,7 @@ finess:590784146	handicap_enfants	Institut Medico Educatif de Coppenaxfort Crayw
 finess:590784781	handicap_enfants	Institut Medico Educatif Jean Lombard	Afeji Hauts-de-France	95 R Lutun	59280	Armentieres	50.68668	2.88254	03 20 17 68 17		30457621800214
 finess:590784799	handicap_enfants	Institut d'Education Motrice du Bord de Lys	A.N.a.J.I.	87 R Lutun	59116	Houplines	50.70013	2.91707	03 20 44 04 70		30904696900023
 finess:590786836	protection	MECS du Littoral Accueil de Jour Afeji  Gravelines	Afeji Hauts-de-France	R du Lieutenant Boyau	59820	Gravelines	50.99571	2.14861	03 28 51 84 40		30457621800750
-finess:590786844	protection	MECS du Littoral Afeji Wormhout	Afeji Hauts-de-France	55 R d'Esquelbecq	59726	Wormhout Cedex	50.88096	2.46274	03 28 62 91 45		30457621800057
+finess:590786844	protection	MECS du Littoral Afeji Wormhout	Afeji Hauts-de-France	55 R d'Esquelbecq	59726	Wormhout	50.88096	2.46274	03 28 62 91 45		30457621800057
 finess:590786885	handicap_adultes	ESAT Pont des Meuniers de Hazebrouck	Asso les Papillons Blancs d'Hazebrouck	108 R du Pont des Meuniers	59190	Hazebrouck	50.71471	2.55294	03 28 41 40 58		33375054500027
 finess:590786893	residence	Residence Autonomie Pharaon Dewinter	CCAS de Bailleul	9002 All Roger Vlaemynck	59270	Bailleul	50.73721	2.72800	03 28 50 36 24		26590043100049
 finess:590786901	residence	Logement-Foyer le Beguinage Gravelines-Huttes	C.C.a.S.de Gravelines	R du Beguinage	59820	Gravelines	50.98947	2.13573	03 28 23 14 75		26590273400028
@@ -188,7 +188,7 @@ finess:590787941	residence	Logement-Foyer  la Roseraie  la Bassee	Assoc.Basseenn
 finess:590787966	ehpad	EHPAD les Maisons Bleues d'Haubourdin	Siège Ugecam Hauts de France	40 R Pasteur	59320	Haubourdin	50.61009	2.98885	03 20 07 24 69		77562456200200
 finess:590788055	residence	Résidence Autonomie le Clos Saint Jean	Fondation Schadet Vercoustre	1 Rue du Quai de l'Hospice	59630	Bourbourg	50.94756	2.19576	03 20 31 50 72		
 finess:590788105	handicap_adultes	Groupe Malecot ESAT les Papillons Blancs de Lille	Les Papillons Blancs de Lille	29 R Coli	59280	Armentieres	50.69069	2.88954	03 20 17 68 50		77562042000551
-finess:590788428	ehpad	EHPAD - Maison de Famille Clairefontaine	Association Clairefontaine	48 R du Ml de Lattre de Tassigny	59529	Hazebrouck Cedex	50.72073	2.53971	03 28 41 67 07		30034761400012
+finess:590788428	ehpad	EHPAD - Maison de Famille Clairefontaine	Association Clairefontaine	48 R du Ml de Lattre de Tassigny	59529	Hazebrouck	50.72073	2.53971	03 28 41 67 07		30034761400012
 finess:590788444	ehpad	EHPAD St Hilaire	Assoc les Amis de St Hilaire	6 R de l'Ermitage	59143	Watten	50.83137	2.21156	03 21 88 28 48		78387709500019
 finess:590788535	residence	Logement-Foyer  les Myosotis  Nieppe	C.C.a.S.de Nieppe	384 R du Docteur Henri Vanuxeem	59850	Nieppe	50.70177	2.83452	03 20 48 65 81		26590431800028
 finess:590789848	ehpad	EHPAD Logement-Foyer  Residence Vandevannet Haubourdin	Croix Rouge Francaise	2 All de la Paix	59320	Haubourdin	50.60225	2.99613	03 20 07 20 91		77567227240617
@@ -197,7 +197,7 @@ finess:590789905	ehpad	EHPAD Residence Van Kempen	Fondation Van Kempen	26 R de C
 finess:590789921	ehpad	EHPAD  Fondation Shadet Vercoustre	Fondation Schadet Vercoustre	11 R Schadet Vercoustre	59630	Bourbourg	50.94806	2.19623	03 28 22 09 69		78352990200018
 finess:590790002	ehpad	EHPAD Residence le Bosquet	Omeg'Age Gestion	3 R Aristide Briand	59320	Haubourdin	50.61225	2.99015	03 20 07 63 33		45111438300024
 finess:590790531	residence	Logement-Foyer  les Sapins Bleus  Perenchies	Assoc.Perench.Gestion Equip.Soc	72 R du General Leclerc	59840	Perenchies	50.66397	2.97593	03 20 17 19 30		32095525500015
-finess:590790937	protection	MECS les Moutatchous Gap	Groupement Associations Partenaires	64 R Marechal Leclerc	59482	Haubourdin Cedex	50.60803	2.98915	03 20 44 02 88		43383327400064
+finess:590790937	protection	MECS les Moutatchous Gap	Groupement Associations Partenaires	64 R Marechal Leclerc	59482	Haubourdin	50.60803	2.98915	03 20 44 02 88		43383327400064
 finess:590791026	handicap_enfants	Centre d Action Medico Sociale Precoce Jean Itard Haubourd	Association Jean Itard	236 R Sadi Carnot	59320	Haubourdin	50.61178	2.99888	03 20 44 72 49		33478324800027
 finess:590791315	ehpad	EHPAD Residence Francoise Luxembourg	CH Armentieres	23 R Delattre de Tassigny	59280	Armentieres	50.68814	2.87888	03 20 48 10 30		26590674300165
 finess:590791323	hopital	Centre de Convalescence & SSR pour Pers Agees CH Armentieres	CH Armentieres	18 R du Marechal Foch	59280	Armentieres	50.68690	2.88018	03 20 48 33 90		26590674300025
@@ -206,7 +206,7 @@ finess:590792735	domicile	SSIAD du Nord Fournes-en-Weppes	Croix Rouge Francaise	
 finess:590792941	domicile	Service d'Aide a Domicile CCAS d'Houplines	C.C.a.S.d'Houplines	Pl du General de Gaulle	59116	Houplines	50.68942	2.90695	03 20 77 04 63		26590317900025
 finess:590793170	domicile	Service d'Aide a Domicile du CCAS d'Armentieres	C.C.a.S d'Armentieres	57 R Paul Bert	59280	Armentieres	50.68747	2.88876	03 61 76 21 82		26590017500109
 finess:590793279	domicile	Service d'Aide a Domicile du Cas de Bailleul	CCAS de Bailleul	41 R d'Ypres	59270	Bailleul	50.74046	2.73743	03 28 50 36 20		26590043100072
-finess:590793493	domicile	Service d'Aide a Domicile du CCAS d'Haubourdin	C.C.a.S.d'Haubourdin	11 R Sadi Carnot	59482	Haubourdin Cedex	50.61078	2.98266	03 20 44 01 70		26590286600036
+finess:590793493	domicile	Service d'Aide a Domicile du CCAS d'Haubourdin	C.C.a.S.d'Haubourdin	11 R Sadi Carnot	59482	Haubourdin	50.61078	2.98266	03 20 44 01 70		26590286600036
 finess:590793725	domicile	Service d'Aide a Domicile de Bailleul	Cte Bailleulois Aide Pers Agee	31 Grand Place CH de Gaulle	59270	Bailleul	50.73867	2.73403	03 28 49 02 55		78351648700015
 finess:590793931	domicile	Service d'Aide a Domicile du CCAS de Santes	CCAS de Santes	8 Av Albert Bernard	59211	Santes	50.59008	2.96302	03 20 38 84 88		26590553900036
 finess:590794053	domicile	SAAD Fournes-en-Weppes	Amicial	700 R Faidherbe	59134	Fournes en Weppes	50.58211	2.88308	03 20 50 32 85		82144395900209
@@ -230,7 +230,7 @@ finess:590804431	ehpad	EHPAD la Clairiere des Weppes	Eps les Erables (CH la Bass
 finess:590805677	residence	Residence les Roses	CCAS de Lomme	30 R Anne Delavaux	59160	Lille	50.64504	2.99272	03 20 93 92 93		
 finess:590806360	hopital	Clinique de la Mitterie a Lomme	SAS Clinique de la Mitterie	195 R a Defrenne	59160	Lille	50.65303	2.99254	08 26 30 07 00		34772632500025
 finess:590806584	handicap_adultes	Foyer d'Hebergement Residence de la Lys	Afeji Hauts-de-France	14 Pl Saint-Vaast	59280	Armentieres	50.68647	2.88344	03 20 35 98 99		30457621800198
-finess:590806667	residence	Logement-Foyer Residence des Pres du Hem	Afeji Hauts-de-France	2 R Messines	59426	Armentieres Cedex	50.69268	2.87857	03 20 77 00 81		30457621801303
+finess:590806667	residence	Logement-Foyer Residence des Pres du Hem	Afeji Hauts-de-France	2 R Messines	59426	Armentieres	50.69268	2.87857	03 20 77 00 81		30457621801303
 finess:590808671	residence	Logement-Foyer Residence Joseph Samsoen a Hazebrouck	C.C.a.S.d'Hazebrouck	10 R du Clocher	59190	Hazebrouck	50.71926	2.53410	03 28 48 67 03		26590295700074
 finess:590808879	handicap_enfants	Institut de Reeducation Psychotherapique	La Sauvegarde du Nord (Adnsea)	52 R Jean Jaures	59280	Armentieres	50.68568	2.88763	06 50 38 07 64		77562467900145
 finess:590809349	domicile	SSIAD de Wormhout	ADMR Fédération du Nord	40 R de Ledringhem	59470	Wormhout	50.88106	2.46527	03 28 62 93 25		34875194200023
@@ -255,16 +255,16 @@ finess:590816567	handicap_enfants	Service d'Education Speciale et de Soins a Dom
 finess:590817441	hopital	Etablissement Hopale - Centre Clair Sejour	Fondation Hopale	65 R de Neuve Eglise	59270	Bailleul	50.74259	2.74479	03 28 43 49 00		77563044500093
 finess:590817789	hopital	Hopital de Jour Rural Psy. Adultes G07 Frelinghien	Epsm Lille Metropole	Che de Champreuil	59236	Frelinghien	50.68837	2.97008	03 20 22 27 42		26590706300316
 finess:590818266	domicile	SAD Destia Gravelines	SARL Couleur Opales Services	32 Rue Léon Blum	59820	Gravelines	50.98765	2.12660			80241167800039
-finess:620000034	hopital	Centre Hospitalier d'Arras	Centre Hospitalier d'Arras	57 Av Winston Churchill	62022	Arras Cedex	50.29715	2.75503	03 21 21 10 10		26620925300019
-finess:620000059	hopital	Centre Hospitalier de Bapaume	CH Bapaume	55 R de la Republique	62453	Bapaume Cedex	50.10377	2.85759	03 21 16 06 00		26620926100012
+finess:620000034	hopital	Centre Hospitalier d'Arras	Centre Hospitalier d'Arras	57 Av Winston Churchill	62022	Arras	50.29715	2.75503	03 21 21 10 10		26620925300019
+finess:620000059	hopital	Centre Hospitalier de Bapaume	CH Bapaume	55 R de la Republique	62453	Bapaume	50.10377	2.85759	03 21 16 06 00		26620926100012
 finess:620000067	hopital	Centre Hospitalier du Ternois	Centre Hospitalier du Ternois	R d'Hesdin	62130	Gauchin Verloingt	50.37825	2.32306	03 21 03 20 00		26620928700017
 finess:620000117	hopital	Centre Hospitalier d'Hesdin	CH d'Hesdin	Che Cd 136 le Grand Tour	62140	Hesdin	50.38159	2.02995	03 21 90 16 00		26620938600017
-finess:620000224	hopital	Centre Hospitalier Germon et Gauthier Bethune Beuvry	Centre Hospitalier Bethune Beuvry	27 R Delbecque	62408	Bethune Cedex	50.53071	2.63856	03 21 64 44 44		26620929500010
+finess:620000224	hopital	Centre Hospitalier Germon et Gauthier Bethune Beuvry	Centre Hospitalier Bethune Beuvry	27 R Delbecque	62408	Bethune	50.53071	2.63856	03 21 64 44 44		26620929500010
 finess:620000232	hopital	Centre Hospitalier de Carvin	Groupe Hospitalier Seclin Carvin	76 R Salvador Allende	62220	Carvin	50.49648	2.95932	03 20 62 70 00		26590698200136
-finess:620000240	hopital	Centre Hospitalier d'Henin Beaumont	CH de Henin-Beaumont	585 Av des Deportes	62251	Henin Beaumont Cedex	50.42994	2.94608	03 21 08 15 15		26620933700010
-finess:620000257	hopital	Centre Hospitalier de Lens	CH de Lens	99 Rte de la Bassee	62307	Lens Cedex	50.43948	2.82077	03 21 69 12 34		26620932900017
+finess:620000240	hopital	Centre Hospitalier d'Henin Beaumont	CH de Henin-Beaumont	585 Av des Deportes	62251	Henin Beaumont	50.42994	2.94608	03 21 08 15 15		26620933700010
+finess:620000257	hopital	Centre Hospitalier de Lens	CH de Lens	99 Rte de la Bassee	62307	Lens	50.43948	2.82077	03 21 69 12 34		26620932900017
 finess:620000281	hopital	Epsm Val de Lys Artois	Epsm Val-de-Lys-Artois	20 R de Busnes	62350	St Venant	50.61693	2.53822	03 21 63 66 00		26620930300012
-finess:620000299	hopital	Centre Hospitalier Aire sur la Lys	CH Aire sur la Lys	Quai des Bateliers	62922	Aire sur la Lys Cedex	50.64184	2.40025	03 21 39 00 65		26620943600051
+finess:620000299	hopital	Centre Hospitalier Aire sur la Lys	CH Aire sur la Lys	Quai des Bateliers	62922	Aire sur la Lys	50.64184	2.40025	03 21 39 00 65		26620943600051
 finess:620000349	hopital	Centre Hospitalier de la Region de Saint-Omer	CH Region de Saint-Omer	Rte de Blendecques	62570	Helfaut	50.69996	2.24433	03 21 88 70 00		26620966700085
 finess:620000901	ehpad	EHPAD Allart de Fourment de Frevent	Centre Hospitalier du Ternois	2 R de la Charite	62270	Frevent	50.27672	2.28710	03 21 03 54 00		26620928700090
 finess:620003210	handicap_adultes	Service d'Accueil de Jour	E.P.d.a.H.a.a.	94 R Roger Salengro	62330	Isbergues	50.61961	2.46910	03 21 66 66 21		
@@ -277,10 +277,10 @@ finess:620003400	hopital	Centre Psychotherapeutique du Ternois 62g08 Epsm Val de
 finess:620003434	hopital	Hj Psy Adulte 62 G10 Bethune Epsm Val de Lys Artois	Epsm Val-de-Lys-Artois	195 Bd Basly	62400	Bethune	50.53987	2.62879	03 21 61 90 00		26620930300293
 finess:620003467	hopital	Service de Soins Palliatifs CH Bethune Beuvry	Centre Hospitalier Bethune Beuvry	7 R T et Florent Caudron	62700	Bruay la Buissiere	50.48228	2.54579	03 21 61 54 00		26620929500069
 finess:620003475	hopital	Centre de Traitement des Dependances CH Lens	CH de Lens	R Souvraz	62300	Lens	50.43512	2.82407	03 21 69 14 30		
-finess:620003632	ehpad	EHPAD Raymond Dufay	La Vie Active	Pl de l'Hotel de Ville	62967	Longuenesse Cedex	50.73842	2.24485	03 21 38 90 80		77562993400800
+finess:620003632	ehpad	EHPAD Raymond Dufay	La Vie Active	Pl de l'Hotel de Ville	62967	Longuenesse	50.73842	2.24485	03 21 38 90 80		77562993400800
 finess:620003723	ehpad	EHPAD Soleil d'Automne	Centre Communal d'Action Sociale	2 R Barbusse	62223	St Laurent Blangy	50.30370	2.81138	03 21 22 09 00		26620753900021
 finess:620003731	handicap_adultes	ESAT Avesne-le-Comte	La Vie Active	R de Hauteville	62810	Avesnes le Comte	50.27674	2.53447	03 21 60 43 80		77562993400701
-finess:620003806	domicile	Service de Soins Infirmiers a Domicile Sivom Bethunois	Sivom Communaute du Bethunois	660 R de Lille	62412	Bethune Cedex	50.52523	2.65044	03 21 61 55 43		24620063800079
+finess:620003806	domicile	Service de Soins Infirmiers a Domicile Sivom Bethunois	Sivom Communaute du Bethunois	660 R de Lille	62412	Bethune	50.52523	2.65044	03 21 61 55 43		24620063800079
 finess:620003822	hopital	Etablissement Hopale - Centre Sainte Barbe (Crf Fouquieres)	Fondation Hopale	4 R d'Artois	62740	Fouquieres les Lens	50.42097	2.89121	08 26 20 78 00		77563044500085
 finess:620003871	protection	Opti'Mômes Epdef Bully-les-Mines	Epdef	39 R Francois Brasme	62160	Bully les Mines	50.44300	2.71792	03 21 45 48 00	secretariat.mea.lievin@epdef.fr	26620965900041
 finess:620003905	ehpad	EHPAD du CH d'Arras	Centre Hospitalier d'Arras	79 R l'Abbe Lemire	62000	Arras	50.27459	2.79088	03 21 21 10 02		26620925300191
@@ -294,7 +294,7 @@ finess:620005488	handicap_enfants	Service d'Education Spéciale et de Soins À D
 finess:620006908	handicap_enfants	SESSAD les Cailloux Blancs	Asso APEI de Bethune	R Lucien Trinel	62660	Beuvry	50.53399	2.67685	03 21 57 92 87		78393828500252
 finess:620007039	handicap_enfants	Sessd Rattaché À l'IME de Bruay Labuissiere-Calonne Ricouar	La Vie Active	288 R de Denain	62700	Bruay la Buissiere	50.48458	2.55166	03 21 57 71 50		77562993400891
 finess:620007708	domicile	Service Aide a Domicile Assad de Lens et Lievin	Association Afe'Ctive	16 R du Gard	62300	Lens	50.42100	2.82373	03 21 77 39 00		93132257200039
-finess:620007989	handicap_adultes	Section Occupationnelle Annexe ESAT Ateliers du Ternois	Assoc Action Sociale et Medico-Soc Hdf	75 Rte Nationale	62166	St Pol sur Ternoise Cedex	50.38329	2.33593	03 21 03 39 25		77562406700275
+finess:620007989	handicap_adultes	Section Occupationnelle Annexe ESAT Ateliers du Ternois	Assoc Action Sociale et Medico-Soc Hdf	75 Rte Nationale	62166	St Pol sur Ternoise	50.38329	2.33593	03 21 03 39 25		77562406700275
 finess:620008029	hopital	Cmp de Bully les Mines	CH de Lens	R Francois Brasme	62160	Bully les Mines	50.44321	2.71829			
 finess:620008268	domicile	Ass Domartois Pole Domicile	Domartois Pôle Domicile	114 R Jean Jacques Rousseau	62400	Bethune	50.52598	2.63564	03 21 68 65 10		45097334200014
 finess:620008458	handicap_adultes	E.a.M. la Source	Etablissement Public Communal	206 R de Guarbecque	62350	St Venant	50.62143	2.53877	03 91 82 62 30		26621017800023
@@ -309,7 +309,7 @@ finess:620013268	handicap_enfants	SESSAD Pinocchio d'Arras  pour Enfants Autiste
 finess:620013508	handicap_enfants	SESSAD Pierre Cazin	La Vie Active	23 R du Depot	62000	Arras	50.28224	2.77673	03 21 21 42 70		
 finess:620014118	handicap_enfants	Service d'Education et de Soins À Domicile	La Vie Active	3 Pl du Chateau	62120	Aire sur la Lys	50.63956	2.39126	03 21 11 11 20		77562993400933
 finess:620014639	domicile	SAD Association Adsp	Asso Adsp de la Gohelle	76 R Georges Clemenceau	62143	Angres	50.40524	2.76837	03 21 29 19 00		48339051400022
-finess:620015719	handicap_adultes	EANM l’Archipel	APEI les Papillons Blancs Henin Carvin	243 R Philibert Robiaud	62253	Henin Beaumont Cedex	50.41720	2.96404	03 21 13 95 31		77563159100192
+finess:620015719	handicap_adultes	EANM l’Archipel	APEI les Papillons Blancs Henin Carvin	243 R Philibert Robiaud	62253	Henin Beaumont	50.41720	2.96404	03 21 13 95 31		77563159100192
 finess:620015768	ehpad	EHPAD les Héliantines de Labourse Avec Cantou	Ste Economie Mixte S.P.a.P.a	R Achille Larue	62113	Labourse	50.49800	2.68169	03 21 64 90 09		38473987600116
 finess:620015818	ehpad	EHPAD les Héliantines de Lacouture	Ste Economie Mixte S.P.a.P.a	R Touret de la Clinche	62136	La Couture	50.58194	2.71467	03 21 64 34 11		38473987600124
 finess:620015859	ehpad	EHPAD les Héliantines de Hulluch	Ste Economie Mixte S.P.a.P.a	R du General Leclerc	62410	Hulluch	50.48612	2.81396	03 21 64 34 11		38473987600108
@@ -317,7 +317,7 @@ finess:620015909	ehpad	EHPAD Residence les Lys	SA Emeis - Siege Social	160 R Hen
 finess:620016238	ehpad	Hebergement Medicalise pour Personnes Agees	Les Jardins d'Iroise de Vendin	Rte de Wingles	62880	Vendin le Vieil	50.47750	2.85918	03 21 08 05 06		79911299000012
 finess:620016279	ehpad	EHPAD Residence les Charmilles Barlin	Groupe Ahnac	23 R des Charmilles	62620	Barlin	50.45273	2.62233	03 66 34 80 00		31245483800334
 finess:620016378	ehpad	EHPAD d'Achicourt	Groupe Ahnac	69 R Marcel Delis	62217	Achicourt	50.27071	2.76100	03 21 60 83 00		31245483800342
-finess:620016659	handicap_enfants	Service d'Education Spécialisé et de Soins a Domicile	APF France Handicap	20 R Oscar Ricque	62166	St Pol sur Ternoise Cedex	50.38151	2.33707	03 21 04 39 87		77568873208270
+finess:620016659	handicap_enfants	Service d'Education Spécialisé et de Soins a Domicile	APF France Handicap	20 R Oscar Ricque	62166	St Pol sur Ternoise	50.38151	2.33707	03 21 04 39 87		77568873208270
 finess:620016709	handicap_enfants	SESSAD APF Saint-Omer	APF France Handicap	87 Rte de Clairmarais	62500	St Omer	50.76144	2.28432	03 21 29 19 70		77568873209864
 finess:620016808	ehpad	EHPAD les Jardins de Lievin Lieu Dit (Dessus des 18)  Zonne	SAS  les Jardins de Lievin	15 R Georges Charpack	62800	Lievin	50.40623	2.78691	03 21 45 99 00		48197889800031
 finess:620017699	ehpad	Hebergement pour Personnes Agées Dépendantes	Résidence le Parc du Manoir	480 R Godefroy Bar	62920	Gonnehem	50.55476	2.58504	03 62 53 57 00		51935981400018
@@ -331,7 +331,7 @@ finess:620018762	handicap_adultes	Foyer pour Adultes Handicapees	La Vie Active	1
 finess:620018796	domicile	Coordination Service de Soins Infirmier a Domicile	Canssm Filieris	305 R Philibert Robiaud	62110	Henin Beaumont	50.41727	2.96272			77568531604431
 finess:620018820	ehpad	EHPAD  les Myosotis	Sivom Communaute du Bruaysis	381 R d'Houdain	62620	Maisnil les Ruitz	50.45398	2.58531	03 21 66 67 00		24620068700050
 finess:620018952	protection	Centre Maternel la Marelle Accueil et Relais	Association Accueil et Relais	42 R Roger Salengro	62217	Achicourt	50.27979	2.76609	03 21 71 01 20		41982337200034
-finess:620018978	domicile	Services a Domicile de l'Artois	Domartois	114 R Jean-Jacques Rousseau	62405	Bethune Cedex	50.52598	2.63564	03 21 68 65 10		78393827700028
+finess:620018978	domicile	Services a Domicile de l'Artois	Domartois	114 R Jean-Jacques Rousseau	62405	Bethune	50.52598	2.63564	03 21 68 65 10		78393827700028
 finess:620019208	ehpad	EHPAD Residence Saint Jean	SA Emeis - Siege Social	37 R de Valbelle	62500	St Omer	50.75019	2.25628	06 03 38 71 08		
 finess:620019372	hopital	Unite de Soins en Milieu Penitentiaire - Service Medical	CH Region de Saint-Omer	Che Plateau des Bruyeres	62219	Longuenesse	50.73036	2.23597	03 21 38 83 52		
 finess:620019406	handicap_enfants	Ssesd du Centre pour Déficients Auditifs	La Vie Active	104 R Jules Ferry	62800	Lievin	50.42565	2.75346	03 21 72 09 54		77562993400818
@@ -340,7 +340,7 @@ finess:620019463	handicap_enfants	SESSAD de l'Elan	E.P.d.a.H.a.a.	R Hans Christi
 finess:620019539	domicile	Service d'Aide a Domicile de l'ADMR de Bapaume	Federation Dep des Asso ADMR	42 R d'Arras	62450	Bapaume	50.10484	2.84880	03 21 50 60 61		30890988600035
 finess:620019612	handicap_adultes	FAM APEI la Marelle	Asso APEI  de Lens	R du Docteur Piette	62800	Lievin	50.42838	2.79240	03 21 13 63 70		77563175700165
 finess:620019661	handicap_adultes	Section Occupationnelle du Cat de Dainville	Groupement Coopération Médico-Sociale	2 R Gay Lussac	62000	Dainville	50.27127	2.71850	03 21 58 88 74		50990953700151
-finess:620019828	handicap_adultes	Foyer d'Accueil Médicalisé de Saint-Pol sur Ternoise	Assoc Action Sociale et Medico-Soc Hdf	R Simone Veil	62165	St Pol sur Ternoise Cedex	50.38116	2.33637	03 21 47 76 00		77562406700010
+finess:620019828	handicap_adultes	Foyer d'Accueil Médicalisé de Saint-Pol sur Ternoise	Assoc Action Sociale et Medico-Soc Hdf	R Simone Veil	62165	St Pol sur Ternoise	50.38116	2.33637	03 21 47 76 00		77562406700010
 finess:620019869	handicap_adultes	Dhvst - Canteraine	Assoc Action Sociale et Medico-Soc Hdf	R Simone Veil	62130	St Pol sur Ternoise	50.38099	2.33847	03 21 47 76 00		77562406700432
 finess:620019919	handicap_adultes	Foyer de Vie les Iris	E.P.d.a.H.a.a.	50 R du Prince	62114	Sains en Gohelle	50.44117	2.68499	03 21 45 94 10		20004716500085
 finess:620019968	handicap_adultes	Foyer d'Accueil Médicalisé de Sains-en-Gohelle	E.P.d.a.H.a.a.	50 R du Prince	62114	Sains en Gohelle	50.44117	2.68499	03 21 45 94 10		20004716500085
@@ -348,8 +348,8 @@ finess:620020735	domicile	Assoc. ADMR d'Alquines et Environs	Federation Dep des 
 finess:620020784	domicile	Service d'Aide a Domicile Association Spasad	Association S.P.a.S.a.d. des 3 Cantons	19 Chs Brunehaut	62120	Rely	50.56971	2.35392	03 21 02 33 23		32469848900071
 finess:620020834	domicile	SAD Aide et Soins Osartis-Marquion	Communauté Communes Osartis-Marquion	R Jean Monnet	62490	Vitry en Artois	50.33052	2.99832	03 21 58 74 82		20004404800011
 finess:620021683	domicile	Association a.d.M.R. Vimy et Ste Catherine	Federation Dep des Asso ADMR	76 R d'Henin Beaumont	62580	Bailleul Sir Berthoult	50.33990	2.85080	03 21 60 15 99		31543312800040
-finess:620022228	ehpad	EHPAD du CH de Lens	CH de Lens	41 R Henri Mailly	62307	Lens Cedex	50.42355	2.83702	03 21 69 12 34		
-finess:620022269	ehpad	Etablissement Hébergeant des Personnes Agées Dépendantes	Centre Hospitalier Bethune Beuvry	R Delbecque	62408	Bethune Cedex	50.53071	2.63856	03 21 64 44 44		26620929500028
+finess:620022228	ehpad	EHPAD du CH de Lens	CH de Lens	41 R Henri Mailly	62307	Lens	50.42355	2.83702	03 21 69 12 34		
+finess:620022269	ehpad	Etablissement Hébergeant des Personnes Agées Dépendantes	Centre Hospitalier Bethune Beuvry	R Delbecque	62408	Bethune	50.53071	2.63856	03 21 64 44 44		26620929500028
 finess:620022343	domicile	S.a.a. Artaban Noyelles-sous-Lens	Artaban	151 R Guy Mollet	62221	Noyelles sous Lens	50.43226	2.86348	03 21 61 14 93		92282468500015
 finess:620022749	ehpad	Etablissement pour Personnes Agées Dépendantes	La Vie Active	401 R Sirroco	62540	Marles les Mines	50.50909	2.50006	03 21 61 49 20		77562993401238
 finess:620022756	domicile	Association Aide aux Meres de Famille Lens & Environ	Association a.M.F.	R de Fecamp	62300	Lens	50.44272	2.82902	03 21 28 20 20		78402768200045
@@ -378,33 +378,33 @@ finess:620025403	hopital	Hj Psy Infanto-Juv CH Lens	CH de Lens	R Auguste Lefebvr
 finess:620025429	handicap_adultes	MAS les Berges de la Sensee	Asso Udapei	51 R Francois Mitterrand	62128	Croisilles	50.20121	2.88431	03 21 16 16 80		78393831900044
 finess:620025437	handicap_enfants	Service de Soutien À l'Education Familiale et À l'Intégratio	Association Jules Catoire	10 R des Augustines	62000	Arras	50.29402	2.78077	03 21 22 36 37		
 finess:620025544	handicap_enfants	CAMSP Auchel	Association Pep62	1 R Francoise Dolto	62260	Auchel	50.50487	2.47726	03 91 82 66 80		30157138600277
-finess:620025551	handicap_enfants	Ditep Jean Ferrat	La Vie Active	203 R Emile Zola	62804	Lievin Cedex	50.43119	2.75759	03 21 45 98 45		77562993401188
+finess:620025551	handicap_enfants	Ditep Jean Ferrat	La Vie Active	203 R Emile Zola	62804	Lievin	50.43119	2.75759	03 21 45 98 45		77562993401188
 finess:620025668	ehpad	EHPAD Maison de Famille l'Ave Maria	Maison de Famille de l'Ave Maria	2 R d'Haverskerque	62120	Wardrecques	50.71084	2.34394	03 66 38 85 00		50870283400021
 finess:620025767	handicap_enfants	SESSAD Louise Thuliez	APEI les Papillons Blancs Henin Carvin	327 R de Verdun	62110	Henin Beaumont	50.42263	2.93990	03 21 20 01 49		77563159100200
 finess:620025809	ehpad	Heb Medicalise pour Adultes Handicapes et Autre Heb Med	Groupe Ahnac	R d'Entre Deux Monts	62800	Lievin	50.41931	2.78612	03 21 44 80 80		31245483800359
-finess:620025817	domicile	SSIAD  Aidartois d'Arras	Association Unartois	1 R Abel Bergaigne	62002	Arras Cedex	50.28625	2.77700	03 21 21 50 88		
+finess:620025817	domicile	SSIAD  Aidartois d'Arras	Association Unartois	1 R Abel Bergaigne	62002	Arras	50.28625	2.77700	03 21 21 50 88		
 finess:620025833	domicile	SSIAD ADMR d'Arras et Environs	Federation Dep des Asso ADMR	501 R des Filatiers	62223	Anzin St Aubin	50.31360	2.75557	03 21 15 04 16		
 finess:620026104	ehpad	Heberg Med Adultes Handicapes et Autre Heb Medicalise	EHPAD Château du Bois	145 Imp Eole	62215	Oye Plage	50.98314	2.03206	03 21 17 85 00		52526545000037
 finess:620026112	ehpad	EHPAD Residence le Pain d'Alouette	Fondation Partage et Vie	R Seraphin Cordier	62430	Sallaumines	50.41802	2.85884	03 21 79 40 00		43997564001366
 finess:620026120	ehpad	EHPAD les Orchidees	La Vie Active	57 R Leon Blum	62330	Isbergues	50.61296	2.46916	03 91 82 84 80		77562993401329
 finess:620026138	ehpad	Et de Sante Filieris EHPAD la Manaie Auchel	Canssm Filieris	Av Jules Freville	62260	Auchel	50.51522	2.48255	03 21 64 45 00		77568531602583
-finess:620026146	ehpad	Etablissement pour Personnes Agées Dépendantes	Sivom Communaute du Bruaysis	R Gaston Blot	62702	Bruay la Buissiere Cedex	50.48136	2.52966			24620068700365
+finess:620026146	ehpad	Etablissement pour Personnes Agées Dépendantes	Sivom Communaute du Bruaysis	R Gaston Blot	62702	Bruay la Buissiere	50.48136	2.52966			24620068700365
 finess:620026187	ehpad	EHPAD Residence Pierre Brunet - EHPAD du CH d'Arras	Centre Hospitalier d'Arras	Av de l'Hippodrome	62000	Dainville	50.29221	2.72883	03 21 21 19 19		26620925300233
 finess:620026211	ehpad	Etablissement d'Hébergement pour Personnes Agées Dépendantes	CH d'Hesdin	13 Bd Richelieu	62140	Hesdin	50.37299	2.03487	03 21 86 86 54		26620938600017
-finess:620026229	ehpad	Etablissement pour Personnes Agées Dépendantes	Centre Hospitalier du Ternois	R d'Hesdin	62165	St Pol sur Ternoise Cedex	50.37964	2.32760	03 21 03 20 00		26620928700041
+finess:620026229	ehpad	Etablissement pour Personnes Agées Dépendantes	Centre Hospitalier du Ternois	R d'Hesdin	62165	St Pol sur Ternoise	50.37964	2.32760	03 21 03 20 00		26620928700041
 finess:620026252	hopital	Centre de Sante Mentale Jean-Baptiste Pussin	CH de Lens	R Vincent Auriol	62300	Lens	50.44589	2.82855			
 finess:620026351	domicile	S.a.R.l. Aide et Partage Convivial	S.a.R.l. Aide et Partage Convivial	434 Av de Bruay	62400	Bethune	50.52280	2.62717	03 21 62 14 44		51187329100021
-finess:620026401	hopital	Hopale Reeducation-Centre Arras	Association Hopale Reeducation	Bd Besnier	62022	Arras Cedex	50.29432	2.75724	03 61 33 90 10		51397034300028
+finess:620026401	hopital	Hopale Reeducation-Centre Arras	Association Hopale Reeducation	Bd Besnier	62022	Arras	50.29432	2.75724	03 61 33 90 10		51397034300028
 finess:620026575	domicile	Les Fées Soleil - Domaliance Lens	SARL les Fees Soleil	64 R Carnot	62420	Billy Montigny	50.41976	2.90815	03 21 43 92 73		51391892000036
 finess:620026666	handicap_adultes	FAM les Châtaigniers	Centre Hospitalier du Ternois	R des Longues Haies	62270	Frevent	50.28234	2.29540	03 21 03 92 61		26620928700124
 finess:620026682	ehpad	EHPAD Filieris Avion	Canssm Filieris	24 Av Jules Valles	62210	Avion	50.40360	2.83385			
 finess:620026740	handicap_adultes	E.a.M de Sainte Catherine	Siège Ugecam Hauts de France	85 Rte de Bethune	62223	Ste Catherine	50.31367	2.76170	03 21 60 77 60		42362826200234
-finess:620027029	domicile	SSIAD Domi-Soins Arras	Domi-Soins 62-59	3 R Ernest de Lannoy	62026	Arras Cedex	50.29142	2.77539	03 21 67 97 90		
-finess:620027037	ehpad	EHPAD Requalifié de l'USLD du HL d'Aire/la Lys	CH Aire sur la Lys	Qu des Bateliers	62922	Aire sur la Lys Cedex	50.64184	2.40025	03 21 39 00 65		26620943600077
+finess:620027029	domicile	SSIAD Domi-Soins Arras	Domi-Soins 62-59	3 R Ernest de Lannoy	62026	Arras	50.29142	2.77539	03 21 67 97 90		
+finess:620027037	ehpad	EHPAD Requalifié de l'USLD du HL d'Aire/la Lys	CH Aire sur la Lys	Qu des Bateliers	62922	Aire sur la Lys	50.64184	2.40025	03 21 39 00 65		26620943600077
 finess:620027052	domicile	SAD Aide et Soins Artois Gohelle	Asso SSIAD Artois Gohelle	124 R Jean-Baptiste Defernez	62800	Lievin	50.42161	2.77939	03 21 14 73 62		78964127100018
 finess:620027060	ehpad	EHPAD le Domaine de l'Osmonde Royal	CH Region de Saint-Omer	R du Docteur Schouller	62575	Blendecques	50.70346	2.25243	03 21 88 70 00		26620966700184
 finess:620027086	domicile	SAD Aide et Soins Domi-Soins Lens	Domi-Soins 62-59	27 R de la Gare	62300	Lens	50.42712	2.83035	03 21 67 97 90		
-finess:620027102	domicile	SAD Aide et Soins  de St-Omer	A.S.S.a.d Una Saint Omer	1 R de la Gaiete	62504	St Omer Cedex	50.75578	2.25923	03 21 98 89 82		78407843800057
+finess:620027102	domicile	SAD Aide et Soins  de St-Omer	A.S.S.a.d Una Saint Omer	1 R de la Gaiete	62504	St Omer	50.75578	2.25923	03 21 98 89 82		78407843800057
 finess:620027128	ehpad	Hébergement pour Personnes Agées Dépendantes	Apreva Realisations Medico Sociales	R Albert Saussez	62320	Drocourt	50.38999	2.92489	03 21 20 15 50		41986768400195
 finess:620027243	domicile	SAD Mixte Rely - Saint Venant	Association S.P.a.S.a.d. des 3 Cantons	19 Chs Brunehaut	62120	Rely	50.56971	2.35392	03 21 02 33 23		32469848900071
 finess:620027342	domicile	Lys Artois Flandre Services Norrent Fontes	SARL Lys Artois Flandre Services	96 Rte Nationale	62120	Norrent Fontes	50.59289	2.40360	03 21 26 52 83		52071993100021
@@ -415,7 +415,7 @@ finess:620027573	ehpad	EHPAD Residence de Dainville	Centre Hospitalier d'Arras	A
 finess:620027698	hopital	Hopital de Jour Psy Adultes Bruay	Epsm Val-de-Lys-Artois	522 R Louis Dussart	62700	Bruay la Buissiere	50.47862	2.55644	03 21 01 74 11		26620930300574
 finess:620027706	hopital	Hopital de Jour Carvin	CH de Henin-Beaumont		62220	Carvin	50.49144	2.95821			
 finess:620028084	domicile	SAD Croix Rouge 62	Croix Rouge Francaise	127 R du Faubourg d'Arras	62400	Bethune	50.52702	2.64350	09 81 95 83 38		
-finess:620028274	hopital	Equipe Psychiatrique d'Urgences	CH de Henin-Beaumont	585 Av des Deportes	62251	Henin Beaumont Cedex	50.42994	2.94608			
+finess:620028274	hopital	Equipe Psychiatrique d'Urgences	CH de Henin-Beaumont	585 Av des Deportes	62251	Henin Beaumont	50.42994	2.94608			
 finess:620028977	handicap_adultes	Section Hors les Murs	APF France Handicap	32 R d'Achicourt	62000	Arras	50.28407	2.77165	06 80 58 00 06		
 finess:620028985	handicap_adultes	Antenne ESAT Cédatra	Asso APEI de Bethune		62113	Labourse	50.49896	2.68142			
 finess:620029082	domicile	Fg Services - Domaliance Saint-Omer	SAS Fg Services (Groupe A2micile)	3 Pl du Marechal Foch	62500	St Omer	50.74983	2.25263	03 21 11 22 62		53229980700018
@@ -439,7 +439,7 @@ finess:620030437	domicile	3s Scarpe Sensée Services	Association 3s Scarpe Sens�
 finess:620030478	domicile	Service Aide a Domicile SARL R9	SARL R9 Home Services	550 R Louis Dussart	62700	Bruay la Buissiere	50.47847	2.55679	06 38 37 10 45		79231188800038
 finess:620030551	handicap_adultes	Foyer pour Adultes Handicapés	Groupement Coopération Médico-Sociale	314 Av de l'Hippodrome	62000	Dainville	50.29223	2.72576	03 21 15 28 15		
 finess:620030676	handicap_enfants	Antenne SESSAD l'Elan Hénin-Beaumont	E.P.d.a.H.a.a.	170 R Robert Ayle	62110	Henin Beaumont	50.41745	2.94288	03 21 24 00 30		
-finess:620030734	handicap_enfants	Dispositif Coordonné Enfants/Adolescents Ted (SESSAD-IME)	Gcms Emautis	R Ampere	62968	Longuenesse Cedex	50.74495	2.24362			
+finess:620030734	handicap_enfants	Dispositif Coordonné Enfants/Adolescents Ted (SESSAD-IME)	Gcms Emautis	R Ampere	62968	Longuenesse	50.74495	2.24362			
 finess:620030783	domicile	Association ADMR de Oye Plage et des Communes Environnantes	Federation Dep des Asso ADMR	273 R Carnot	62370	Audruicq	50.87473	2.07922			79917948600011
 finess:620030924	domicile	Service Aide a Domicile Vitalliance	SAS Vitalliance	63 R Faidherbe	62400	Bethune	50.53306	2.63946	03 59 61 42 01		45105338301777
 finess:620031005	domicile	Service Aide a Domicile SARL Aidalavie	SARL Aidalavie	4 Av Henri Barbusse	62440	Harnes	50.44626	2.90485	09 72 47 13 24		80210549400040
@@ -461,7 +461,7 @@ finess:620032615	domicile	Adhap Services	SAS a.J.Y. (Réseau : Adhap Services)	4
 finess:620032623	domicile	Auxiliadom Arras	SAS Auxiliadom	30 R Meaulens	62000	Arras	50.29377	2.77461	09 80 80 86 79		53422467000388
 finess:620032656	domicile	Service d'Aide À Domicile Ohsmose 62	Ohsmose	53 Rte Nationale	62123	Beaumetz les Loges	50.24348	2.66248	03 87 31 72 92		10014826100454
 finess:620032870	handicap_adultes	EHPA-H Patrick Gozet	La Vie Active	1145 Rte Departementale 46	62320	Rouvroy	50.40586	2.91609	03 91 84 24 80		
-finess:620032888	ehpad	EHPAD Aire sur la Lys	CH Aire sur la Lys	R du Fort Gassion	62922	Aire sur la Lys Cedex	50.64315	2.40158	03 91 39 00 65		26620943600051
+finess:620032888	ehpad	EHPAD Aire sur la Lys	CH Aire sur la Lys	R du Fort Gassion	62922	Aire sur la Lys	50.64315	2.40158	03 91 39 00 65		26620943600051
 finess:620032987	domicile	SAD Aide et Soins Adomlys	Association Adomlys	R Jean Monnet	62120	Aire sur la Lys	50.63590	2.41270			
 finess:620032995	domicile	Spasad Integre Experimental	Domi-Soins 62-59		62980	Noyelles les Vermelles	50.48807	2.72539			
 finess:620033175	residence	EHPA/H APEI	Asso APEI de Saint Omer	15 R de Picardie	62500	St Omer	50.75191	2.25360	03 21 88 38 68		
@@ -490,7 +490,7 @@ finess:620034967	hopital	Hopital de Jour de l'Epsm Val de Lys	Epsm Val-de-Lys-Ar
 finess:620034975	ehpad	EHPAD Jean Marie Alexandre	La Vie Active	7 Bd Vauban	62000	Arras	50.28679	2.77001			
 finess:620035006	handicap_enfants	SESSAD Antenne de Lens et Environs	E.P.d.a.H.a.a.	86 Bd Henri Martel	62210	Avion	50.41191	2.81520			
 finess:620035287	handicap_enfants	ITEP	Association Jules Catoire	1 R de l'Eglise	62000	Dainville	50.28129	2.72348			
-finess:620035501	hopital	Clinique Aloïse Corbaz	Centre Hospitalier d'Arras	57 Av Winston Churchill	62022	Arras Cedex	50.29715	2.75503	03 21 21 10 10		
+finess:620035501	hopital	Clinique Aloïse Corbaz	Centre Hospitalier d'Arras	57 Av Winston Churchill	62022	Arras	50.29715	2.75503	03 21 21 10 10		
 finess:620035618	handicap_enfants	Antenne SESSAD Vie Active	La Vie Active	174 Av de l'Hippodrome	62000	Arras	50.29236	2.72906			
 finess:620035626	domicile	Amelis Domicile Services Arras	SAS Amelis Domicile Services	187 All du General Girard	62000	Arras	50.28362	2.75865			48120950000711
 finess:620035642	protection	Samna Habitat Insertion Lillers	Association Habitat Insertion	33 R de Pernes	62190	Lillers	50.56057	2.48019	07 50 72 16 45		38795027200154
@@ -514,7 +514,7 @@ finess:620036202	domicile	SAAD Domitys l'Atlas	SARL Domitys Nord	14 Bd Robert Sc
 finess:620036244	handicap_adultes	MAS APEI  de Lens	Asso APEI  de Lens	R Docteur Piette	62800	Lievin	50.42838	2.79240			
 finess:620036277	handicap_adultes	MAS les Oliviers	Autisme & Familles	33 R d'Avion	62800	Lievin	50.41074	2.79054			
 finess:620036335	protection	MECS le Hameau Audasse Azincourt	Association Audasse	4 Ham de la Gagogne	62310	Azincourt	50.46327	2.14184	06 27 23 19 17		78390550800165
-finess:620036475	handicap_enfants	Safep Arras	Association Jules Catoire	27 R des Augustines	62008	Arras Cedex	50.29403	2.77996			
+finess:620036475	handicap_enfants	Safep Arras	Association Jules Catoire	27 R des Augustines	62008	Arras	50.29403	2.77996			
 finess:620036483	handicap_enfants	Antenne SESSAD Richebourg	Association Pep62	84 R du Moulin l'Avoue	62136	Richebourg	50.57299	2.74441	09 74 13 77 05		
 finess:620036509	protection	Service Accueil de Jour Epdef Arras	Epdef	1 Rond Point Baudimont	62000	Arras	50.29626	2.76285	03 21 71 70 23	saj@epdef.fr	26620965900017
 finess:620036517	protection	Service d'Acces a la Vie d'Adulte Epdef Arras	Epdef	1 Rond Point Baudimont	62000	Arras	50.29626	2.76285	03 21 71 51 32	secretariat.mea.blendecques@epdef.fr	26620965900017
@@ -534,7 +534,7 @@ finess:620037184	domicile	Azae Béthune - Agence Saint Omer	SARL A2micile Audoma
 finess:620037192	domicile	Azae Artois - Agence Arras	SARL A2micile Artois	103 Av Fernand Lobbedez	62000	Arras	50.28013	2.78152			51114647400057
 finess:620037267	domicile	Spasad du Sivom	Sivom Communaute du Bruaysis	9 R du Parc	62470	Calonne Ricouart	50.48743	2.48668			24620068700381
 finess:620037309	domicile	SAAD ADMR d'Heuchin	Federation Dep des Asso ADMR	7 R d'Allongeville	62134	Heuchin	50.47338	2.26734	03 21 41 18 31		30633205700034
-finess:620037408	hopital	Centre Reeducation Hopale Arras	Association Hopale Reeducation	Bd Besnier	62022	Arras Cedex	50.29432	2.75724	03 61 33 90 10		51397034300028
+finess:620037408	hopital	Centre Reeducation Hopale Arras	Association Hopale Reeducation	Bd Besnier	62022	Arras	50.29432	2.75724	03 61 33 90 10		51397034300028
 finess:620037424	protection	MECS Epdef Saint-Nicolas	Epdef		62223	St Nicolas	50.30235	2.77655			
 finess:620037507	handicap_enfants	Antenne SESSAD Arras	Association Jules Catoire	14 R Arthur Lamendin	62300	Lens	50.43114	2.83501			
 finess:620037515	domicile	Adhap Hénin-Beaumont - Cap Domicile	SAS Cap Domicile	474 R Elie Gruyelle	62110	Henin Beaumont	50.42127	2.95402	03 61 68 20 20		48513975200060
@@ -563,8 +563,8 @@ finess:620039479	domicile	Auxi'Life 62 - Liévin	Auxi'Life 62	67 R Francois Furm
 finess:620039495	handicap_enfants	Antenne Ditep Jules Catoire	Association Jules Catoire	31 R des Procureurs	62130	St Pol sur Ternoise	50.38319	2.33503			
 finess:620039610	handicap_adultes	ESAT Vendin-le-Vieil	La Vie Active	164 R du 1er Mai	62880	Vendin le Vieil	50.46746	2.86630			77562993400479
 finess:620100065	ehpad	EHPAD  Didier Lampin	EHPAD Didier Lampin	37 R Ernest Letombe	62210	Avion	50.40760	2.83081	03 21 67 44 26		26620927900014
-finess:620100099	hopital	Hopital Prive Arras les Bonnettes	SAS Clinique Bon Secours	2 R du Docteur Forgeois	62012	Arras Cedex	50.30405	2.73621	03 21 60 20 20		42379263900035
-finess:620100230	handicap_enfants	Centre d'Education pour Jeunes Sourds	Association Jules Catoire	10 R des Augustines	62008	Arras Cedex	50.29402	2.78077	03 21 22 36 37		78391059900019
+finess:620100099	hopital	Hopital Prive Arras les Bonnettes	SAS Clinique Bon Secours	2 R du Docteur Forgeois	62012	Arras	50.30405	2.73621	03 21 60 20 20		42379263900035
+finess:620100230	handicap_enfants	Centre d'Education pour Jeunes Sourds	Association Jules Catoire	10 R des Augustines	62008	Arras	50.29402	2.78077	03 21 22 36 37		78391059900019
 finess:620100347	hopital	Clinique Psychiatrique  le Ryonval	Siège Ugecam Hauts de France	182 Rte de Lens	62223	Ste Catherine	50.31203	2.76712	03 21 50 71 71		42362826200085
 finess:620100354	handicap_adultes	Foyer d'Accueil Specialise la Juvenery	Siège Ugecam Hauts de France	85 Rte de Bethune	62223	Ste Catherine	50.31367	2.76170	03 21 60 77 60		42362826200077
 finess:620100735	hopital	Hôpital Privé de l'Artois	Hôpital Privé de l'Artois	100 R Emile Basly	62400	Bethune	50.54014	2.62953	08 26 20 01 10		32005057800022
@@ -579,14 +579,14 @@ finess:620101170	handicap_enfants	Institut Medico-Educatif Jeannette Prin Calonn
 finess:620101188	handicap_enfants	IME l'Envol	APEI les Papillons Blancs Henin Carvin	940 Bd de la Justice	62220	Carvin	50.49686	2.94083	03 21 08 07 90		77563159100069
 finess:620101196	handicap_enfants	Institut Medico-Educatif Louise Thuliez	APEI les Papillons Blancs Henin Carvin	327 R de Verdun	62110	Henin Beaumont	50.42263	2.93990	03 21 20 01 49		77563159100010
 finess:620101212	handicap_enfants	Institut Medico-Educatif Leonce Malecot	Asso APEI  de Lens	12 R du Pourquoi Pas	62300	Lens	50.43766	2.82579	03 21 28 40 19		77563175700066
-finess:620101220	handicap_enfants	IME la Paserelle	E.P.d.a.H.a.a.	R de l'Ecluse	62304	Lens Cedex	50.42968	2.84039	03 21 28 11 71		
-finess:620101246	handicap_enfants	IME Marc Henri Darras	E.P.d.a.H.a.a.	53 R Jean Cassin	62802	Lievin Cedex	50.43037	2.76251	03 21 29 97 00		
-finess:620101253	handicap_enfants	Institut d'Education Motrice Vent de Bise	APF France Handicap	R Auguste Blanqui	62803	Lievin Cedex	50.41599	2.76287	03 21 72 75 00		77568873201440
+finess:620101220	handicap_enfants	IME la Paserelle	E.P.d.a.H.a.a.	R de l'Ecluse	62304	Lens	50.42968	2.84039	03 21 28 11 71		
+finess:620101246	handicap_enfants	IME Marc Henri Darras	E.P.d.a.H.a.a.	53 R Jean Cassin	62802	Lievin	50.43037	2.76251	03 21 29 97 00		
+finess:620101253	handicap_enfants	Institut d'Education Motrice Vent de Bise	APF France Handicap	R Auguste Blanqui	62803	Lievin	50.41599	2.76287	03 21 72 75 00		77568873201440
 finess:620101378	ehpad	Maison de Retraite des Franciscaines de Fruges	Maison de Retraite de Fruges	49 R du Saint Esprit	62310	Fruges	50.51679	2.13795	03 21 47 17 77		78400221400012
 finess:620101469	handicap_enfants	IME les Longs Champs	E.P.d.a.H.a.a.	85 R de l'Abbe Lemire	62000	Arras	50.27740	2.78556	03 21 51 90 90		20004716500150
 finess:620101501	hopital	Polyclinique de Bois Bernard	Hopital Prive de Bois Bernard	Rte de Neuvireuil	62320	Bois Bernard	50.38085	2.91171	03 74 82 00 00		30077440300020
 finess:620101683	handicap_enfants	Institut Medico-Educatif le Chateau Neuf	Groupement Coopération Médico-Sociale	2 R de Roeux	62118	Monchy le Preux	50.27131	2.89342	03 21 55 80 03		50990953700185
-finess:620101725	protection	MECS Anne Frank Aas St Omer	Assoc Action Sociale et Medico-Soc Hdf	34 R de Therouanne	62505	St Omer Cedex	50.74594	2.26060	03 21 98 50 55		77562406700036
+finess:620101725	protection	MECS Anne Frank Aas St Omer	Assoc Action Sociale et Medico-Soc Hdf	34 R de Therouanne	62505	St Omer	50.74594	2.26060	03 21 98 50 55		77562406700036
 finess:620101865	ehpad	Etablissement pour Personnes Agées Dépendantes	Residence des Fontinettes	15 R Vaillant Couturier	62510	Arques	50.73743	2.30427	03 21 12 27 61		26620955000026
 finess:620101873	ehpad	EHPAD Residence Francois-Xavier de Saulty	Maison de Retraite Aubigny	191 R de Mingoval	62690	Aubigny en Artois	50.35521	2.58883	03 21 73 07 40		26620950100011
 finess:620101881	ehpad	EHPAD  les Varennes d'Auxi le Chateau	Centre Hospitalier du Ternois	Pl de Verdun	62390	Auxi le Chateau	50.22970	2.11129	03 21 04 17 00		26620928700082
@@ -597,29 +597,29 @@ finess:620101964	ehpad	EHPAD de Croisilles	EHPAD l'Orée des Champs Croisilles	1
 finess:620101980	handicap_adultes	ESAT Ateliers Artesiens	Groupement Coopération Médico-Sociale	6 R de l'Abattoir	62310	Fruges	50.51670	2.14509	03 21 04 45 86		50990953700227
 finess:620102061	ehpad	EHPAD Saint Landelin	Association Accueil et Relais	43 R de Bapaume	62159	Vaulx Vraucourt	50.14271	2.90235	03 21 07 02 49		41982337200067
 finess:620102277	ehpad	EHPAD Saint Camille	Fondation Partage et Vie	1 R Desmazieres	62131	Verquin	50.50171	2.63885	03 21 68 75 40		43997564001713
-finess:620102400	handicap_enfants	Institut Medico-Educatif	La Vie Active	R Ampere	62967	Longuenesse Cedex	50.74495	2.24362	03 21 12 51 00		77562993400065
-finess:620102459	handicap_enfants	Institut Medico-Educatif	La Vie Active	17 R des Sablons	62921	Aire sur la Lys Cedex	50.63957	2.39308	03 21 39 05 47		77562993400164
+finess:620102400	handicap_enfants	Institut Medico-Educatif	La Vie Active	R Ampere	62967	Longuenesse	50.74495	2.24362	03 21 12 51 00		77562993400065
+finess:620102459	handicap_enfants	Institut Medico-Educatif	La Vie Active	17 R des Sablons	62921	Aire sur la Lys	50.63957	2.39308	03 21 39 05 47		77562993400164
 finess:620102871	handicap_enfants	Institut Medico-Educatif Leo Lagrange	La Vie Active	R Leon Blum	62232	Annezin	50.53791	2.62260	03 21 61 75 00		77562993400214
 finess:620102897	handicap_enfants	IME Pole Enfance de la Gohelle	La Vie Active	R des Colombes	62710	Courrieres	50.45491	2.95711	03 21 08 71 60		77562993400586
 finess:620102905	handicap_enfants	IME Bois de Malannoy	E.P.d.a.H.a.a.	61 R Ernest Duquesnoy	62172	Bouvigny Boyeffles	50.43484	2.66649	03 21 72 77 44		20004716500283
 finess:620102921	handicap_enfants	IME Pole Enfance de la Gohelle	La Vie Active	R des Vedrines	62110	Henin Beaumont	50.41515	2.95324	03 21 08 10 90		77562993400206
 finess:620102954	hopital	Etablissement de Sante Filieris SSR Bully les Mines	Canssm Filieris	2 Bd de la Cite Deux	62160	Bully les Mines	50.45896	2.71534	03 21 72 03 76		77568531600777
-finess:620103382	protection	Maison de l'Enfance et de l'Adolescence Epdef Arras	Epdef	1 Rond-Point Baudimont	62008	Arras Cedex	50.29626	2.76285	03 21 71 02 01		26620965900066
-finess:620104505	handicap_adultes	ESAT les Pierides - Saint-Martin-les-Tatinghem	Asso APEI de Saint Omer	65 R du Chanoine Deseille	62501	St Omer Cedex	50.74659	2.25231	03 21 88 38 63	esat@apei-saint-omer.fr	31324459200041
+finess:620103382	protection	Maison de l'Enfance et de l'Adolescence Epdef Arras	Epdef	1 Rond-Point Baudimont	62008	Arras	50.29626	2.76285	03 21 71 02 01		26620965900066
+finess:620104505	handicap_adultes	ESAT les Pierides - Saint-Martin-les-Tatinghem	Asso APEI de Saint Omer	65 R du Chanoine Deseille	62501	St Omer	50.74659	2.25231	03 21 88 38 63	esat@apei-saint-omer.fr	31324459200041
 finess:620104513	handicap_adultes	Atelier Occupationnel le Potendal	Asso APEI de Saint Omer	65 R du Chanoine Deseille	62500	St Martin Lez Tatinghem	50.75082	2.23680	03 21 88 38 64		31324459200058
 finess:620104521	handicap_adultes	Résidence Paul Everaere – Foyer d’Hébergement	Asso APEI de Saint Omer	13 R de Picardie	62500	St Martin Lez Tatinghem	50.75110	2.23568	03 21 88 38 65		31324459200033
 finess:620104539	handicap_enfants	Service d'Intervention a Domicile	Asso APEI de Saint Omer	R du Chemin Vert	62500	St Martin Lez Tatinghem	50.74310	2.21103	03 21 98 92 10		31324459200025
 finess:620104547	protection	Maison Del'Enfance Epdef Blendecques	Epdef	5 R Docteur  Schouller	62575	Blendecques	50.70806	2.26330	03 21 38 28 87	secretariat.mea.blendecques@epdef.fr	26620965900140
 finess:620104570	protection	Maison d'Enfants le Regain	Association le Regain	6 Pl de l'Eglise	62380	Dohem	50.63775	2.18708	03 21 12 36 36		77563137700014
 finess:620104588	residence	Logement Foyer Restaurant pour Personnes Agees	CCAS d'Aire sur la Lys	Pl Philippe d'Alsace	62120	Aire sur la Lys	50.63267	2.40542	03 21 39 18 97		26620014600022
-finess:620104604	handicap_enfants	Institut Medico-Educatif de Lens Lievin	La Vie Active	R Mongolfier	62801	Lievin Cedex	50.42954	2.78462	03 21 44 87 10		77562993401311
+finess:620104604	handicap_enfants	Institut Medico-Educatif de Lens Lievin	La Vie Active	R Mongolfier	62801	Lievin	50.42954	2.78462	03 21 44 87 10		77562993401311
 finess:620104620	handicap_enfants	Institut Medico-Educatif	Groupement Coopération Médico-Sociale	51 R de Saint Omer	62310	Fruges	50.51790	2.13412	03 21 03 59 90		50990953700268
 finess:620104653	handicap_adultes	Foyer d'Hebergement la Traxene	Groupement Coopération Médico-Sociale	47 R de Saint Omer	62310	Fruges	50.51733	2.13315	03 21 47 52 95		50990953700250
 finess:620104661	handicap_enfants	Institut Medico-Educatif Andre Bocquet Noeux-les-Mines	La Vie Active	R de Verquigneul	62290	Noeux les Mines	50.48610	2.66131	03 21 61 75 50		77562993400057
 finess:620104679	handicap_adultes	ESAT Saap Hersin-Coupigny	La Vie Active	4 R Marcel Remi	62530	Hersin Coupigny	50.45771	2.66954	03 21 61 74 00		77562993401402
 finess:620104810	handicap_enfants	Institut Medico-Educatif Jean Jaures	La Vie Active	174 Av de l Hippodrome	62000	Arras	50.29236	2.72906	03 21 23 51 42		77562993400271
 finess:620104869	handicap_adultes	Prodiversité	APEI les Papillons Blancs Henin Carvin	181 R de la Liberation	62640	Montigny en Gohelle	50.42650	2.94069	03 21 08 74 10		77563159100028
-finess:620104877	handicap_adultes	ESAT Ernest Schaffner	Asso APEI  de Lens	38 R Emile Zola	62302	Lens Cedex	50.43361	2.83007	03 21 13 48 50		77563175700017
+finess:620104877	handicap_adultes	ESAT Ernest Schaffner	Asso APEI  de Lens	38 R Emile Zola	62302	Lens	50.43361	2.83007	03 21 13 48 50		77563175700017
 finess:620104885	handicap_adultes	Résidence Depoorter	Asso APEI  de Lens	63 R Francois Gauthier	62300	Lens	50.42989	2.82934	03 21 78 13 45		77563175700223
 finess:620104893	handicap_enfants	Service d'Education a Domicile Institut Medico Educatif	Asso APEI  de Lens	1t Rue Prosper Merimee	62300	Lens	50.43778	2.82718	03 91 84 72 46		77563175700074
 finess:620104927	residence	Logement Foyer Restaurant pour Personnes Agees	Assoc. Foyer Logement ADMR la Targette	Res Tripier	62140	Hesdin	50.37565	2.03525	03 21 86 87 67		78401510900027
@@ -660,7 +660,7 @@ finess:620105544	residence	Logement Foyer Restaurant pour Personnes Agees	CCAS d
 finess:620105551	residence	Logement Foyer Restaurant pour Personnes Agees	CCAS de Wingles	R Crenaux	62410	Wingles	50.49642	2.85742	03 21 69 54 25		26620895800022
 finess:620105585	protection	MECS Centre d'Action Educative Asso Audasse	Association Audasse	10 R des Teinturiers	62000	Arras	50.29352	2.77369	03 21 21 33 70		78390550800124
 finess:620105593	residence	Residence Autonomie Filieris Ambroise Croizat Avion	Canssm Filieris	2 R Jules Valles	62210	Avion	50.40370	2.83384	03 21 08 10 70		77568531600967
-finess:620105601	protection	Maison d'Enfants Bapaume	Association Accueil et Relais	7 R de l'Eglise	62452	Bapaume Cedex	50.10122	2.84919	03 21 07 13 21		41982337200083
+finess:620105601	protection	Maison d'Enfants Bapaume	Association Accueil et Relais	7 R de l'Eglise	62452	Bapaume	50.10122	2.84919	03 21 07 13 21		41982337200083
 finess:620105619	residence	Résidence Autonomie les Genets	Apreva Realisations Medico Sociales	R Albert Saussez	62320	Drocourt	50.38999	2.92489	03 21 20 15 50		41986768400187
 finess:620105635	residence	Logement Foyer Restaurant pour Personnes Agees	CCAS de Frevent	R de Gaulle	62270	Frevent	50.27397	2.29877	03 21 03 75 50		26620361100022
 finess:620105676	residence	Logement Foyer Restaurant pour Personnes Agees Rosemont	CCAS St-Pol-sur-Ternoise	1 R Victor Hugo	62130	St Pol sur Ternoise	50.38474	2.33588	03 21 03 24 13		26620767900025
@@ -668,7 +668,7 @@ finess:620105684	residence	Logement Foyer Restaurant pour Personnes Agees	CCAS d
 finess:620105759	protection	Maison d'Enfants la Charmille	Association Accueil et Relais	15 R Corot	62223	Ste Catherine	50.30554	2.76294	03 21 71 01 20		41982337200026
 finess:620105916	ehpad	EHPAD Saint Francois	Asso Alliance	17 R Grassin Baledans	62000	Arras	50.28863	2.79055	03 21 50 42 00		35101191100028
 finess:620105940	hopital	Polyclinique du Ternois	Polyclinique du Ternois	55 R de Rosemont	62130	St Pol sur Ternoise	50.38691	2.33712	03 21 47 40 40		31796196900019
-finess:620105957	hopital	Centre Hospitalier du Ternois  - Service USLD	Centre Hospitalier du Ternois	R d'Hesdin	62165	St Pol sur Ternoise Cedex	50.37964	2.32760	03 21 03 20 00		26620928700025
+finess:620105957	hopital	Centre Hospitalier du Ternois  - Service USLD	Centre Hospitalier du Ternois	R d'Hesdin	62165	St Pol sur Ternoise	50.37964	2.32760	03 21 03 20 00		26620928700025
 finess:620105965	hopital	Unité de Soins de Longue Durée du CH de Bethune	Centre Hospitalier Bethune Beuvry	27 R Delbecque	62660	Beuvry	50.51735	2.67427	03 21 64 42 12		26620929500036
 finess:620105973	hopital	Centre de Psychiatrie Infanto Juvenile de Vendin le Vieil	Siège Ugecam Hauts de France	Rte de la Bassee	62880	Vendin le Vieil	50.45742	2.81597	03 21 79 53 00		42362826200093
 finess:620106062	handicap_adultes	Résidence du Moulin	APEI les Papillons Blancs Henin Carvin	43 R Salvador Allende	62220	Carvin	50.49568	2.95743	03 21 74 23 23		77563159100036
@@ -691,7 +691,7 @@ finess:620107052	domicile	SAD Aide et Soins d'Arras	Croix Rouge Francaise	34 Av 
 finess:620107086	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes	La Vie Active	75 R de Hauteville	62810	Avesnes le Comte	50.27768	2.53380	03 21 60 43 80		77562993400719
 finess:620107110	domicile	SSIAD CCAS Hénin-Beaumont	CCAS d'Hénin-Beaumont	143 Av des Fusilles	62110	Henin Beaumont	50.42138	2.95713	03 21 77 35 54		26620427000083
 finess:620107391	domicile	Service d'Aide a Domicile Del' Asso Assoa	Asso Assoa	Zi Meneboo Bois	62217	Beaurains	50.26337	2.78857	03 21 07 45 22		32191958100041
-finess:620107425	domicile	S.I.V.O.M. de la Communauté du Béthunois	Sivom Communaute du Bethunois	660 R de Lille	62412	Bethune Cedex	50.52523	2.65044	03 21 61 50 05		24620063800129
+finess:620107425	domicile	S.I.V.O.M. de la Communauté du Béthunois	Sivom Communaute du Bethunois	660 R de Lille	62412	Bethune	50.52523	2.65044	03 21 61 50 05		24620063800129
 finess:620107441	domicile	SAD Una Terres d'Artois	Asso Una des 3 Vallées	7 Rue de la Mairie	62175	Boiry-Saint-Martin	50.19947	2.75950	03 21 07 09 01		52824441100013
 finess:620107482	domicile	S.I.V.O.M. de la Communauté du Bruaysis	Sivom Communaute du Bruaysis	9 R du Parc	62470	Calonne Ricouart	50.48743	2.48668	03 21 64 56 33		24620068700381
 finess:620107490	domicile	Association a.d.M.R. Buire / Willeman	Federation Dep des Asso ADMR	31 Pl de l'Hotel de Ville	62390	Auxi le Chateau	50.23125	2.11635	03 21 04 08 68		41538948500020
@@ -709,17 +709,17 @@ finess:620108381	domicile	Service Aide  a Domicile du CCAS de Carvin	CCAS de Car
 finess:620108464	domicile	SAD Aide et Soins A2sp d'Hesdin	A.l.H.S.d	13 Bd Richelieu	62140	Hesdin	50.37299	2.03487	03 21 81 67 39		32666092500057
 finess:620108472	domicile	SSIAD Osartis Vitry-en-Artois	Communauté Communes Osartis-Marquion	R Jean Monnet	62490	Vitry en Artois	50.33052	2.99832	03 21 60 06 01		
 finess:620108563	handicap_adultes	ESAT Lens/Lievin	La Vie Active	R Leibniz	62300	Lens	50.44520	2.82164	03 21 08 70 40		77562993400479
-finess:620108571	handicap_adultes	ESAT de l'Arrageois	La Vie Active	430 All Commios	62052	St Laurent Blangy Cedex	50.29335	2.77880	03 21 60 43 30		77562993401139
+finess:620108571	handicap_adultes	ESAT de l'Arrageois	La Vie Active	430 All Commios	62052	St Laurent Blangy	50.29335	2.77880	03 21 60 43 30		77562993401139
 finess:620108589	domicile	SSIAD-Esad-Esprad de Lestrem	Asso a d M R de Locon	903 R des Mioches	62136	Lestrem	50.61505	2.67454	03 21 64 89 57	ssiad@ssiadlestrem.fr	35048546200039
 finess:620108795	domicile	Service Soins Infirmiers a Domicile CCAS de Lillers	CCAS de Lillers	7 R Ambroise Croizat	62190	Lillers	50.56225	2.48779	03 21 61 36 10		26620516000093
-finess:620108811	domicile	Service Soins a Domicile pour Personnes Agees de Saint Omer	A.S.S.a.d Una Saint Omer	1 R de la Gaiete	62504	St Omer Cedex	50.75578	2.25923	03 27 58 21 35		33051726900024
+finess:620108811	domicile	Service Soins a Domicile pour Personnes Agees de Saint Omer	A.S.S.a.d Una Saint Omer	1 R de la Gaiete	62504	St Omer	50.75578	2.25923	03 27 58 21 35		33051726900024
 finess:620108837	handicap_adultes	Foyer d'Hebergement Val du Chene	Groupement Coopération Médico-Sociale	22 R Bat l'Eau	62310	Fruges	50.52006	2.11728	03 21 47 52 95		50990953700219
 finess:620108845	handicap_adultes	Foyer d'Hebergement la Planquette	Groupement Coopération Médico-Sociale	19 Grande Rue	62140	Fressin	50.44539	2.05734	03 21 47 52 95		50990953700201
 finess:620108852	handicap_adultes	Foyer pour Adultes Handicapes Alouettes I	Asso APEI de Bethune	R Vincent Auriol	62700	Bruay la Buissiere	50.46961	2.53980	03 21 53 36 64		78393828500112
 finess:620109645	domicile	Service Soins Infirmiers a Domicile Sivom du Bruaysis	Sivom Communaute du Bruaysis	9 R du Parc	62470	Calonne Ricouart	50.48743	2.48668	03 21 64 56 44		24620068700381
 finess:620109876	ehpad	EHPAD Filieris  Joseph Porebski Bully les Mines	Canssm Filieris	2 R des Hirondelles	62160	Bully les Mines	50.44573	2.71255	03 21 44 68 69		77568531602062
-finess:620109967	domicile	Service de Soins Infirmiers a Domicile	Association Adomlys	R Jean Monnet	62921	Aire sur la Lys Cedex	50.63590	2.41270	03 21 95 42 52		92376482300012
-finess:620110999	ehpad	EHPAD Maison de Retraite de l'Hopital d'Aire sur la Lys	CH Aire sur la Lys	Bd de Gaulle	62922	Aire sur la Lys Cedex	50.64104	2.40258	03 21 39 00 65		26620943600069
+finess:620109967	domicile	Service de Soins Infirmiers a Domicile	Association Adomlys	R Jean Monnet	62921	Aire sur la Lys	50.63590	2.41270	03 21 95 42 52		92376482300012
+finess:620110999	ehpad	EHPAD Maison de Retraite de l'Hopital d'Aire sur la Lys	CH Aire sur la Lys	Bd de Gaulle	62922	Aire sur la Lys	50.64104	2.40258	03 21 39 00 65		26620943600069
 finess:620111005	hopital	Centre de Long Sejour Hopital	CH Region de Saint-Omer	R du Docteur Schouller	62575	Blendecques	50.70346	2.25243	03 21 88 72 00		26620966700101
 finess:620111013	ehpad	EHPAD les Orchidees	Groupe Hospitalier Seclin Carvin	2 R Stienne	62220	Carvin	50.49514	2.96254	03 21 77 47 41		26590698200151
 finess:620111039	handicap_adultes	Foyer de Vie pour Adultes Handicapes Mentaux	Groupe Hospitalier Seclin Carvin	4 R Leonie Stienne	62220	Carvin	50.49542	2.96296	03 21 77 28 48		26590698200169
@@ -729,7 +729,7 @@ finess:620111161	ehpad	EHPAD Lucien Langlet et Maison d'Augustine	CH Bapaume	55 
 finess:620111195	hopital	Unité de Soins de Longue Durée du CH d'Arras	Centre Hospitalier d'Arras	Av de l Hippodrome	62000	Dainville	50.29221	2.72883	03 21 21 10 10		26620925300118
 finess:620111484	handicap_enfants	IME les Verts Tilleuls	E.P.d.a.H.a.a.	12 R Principale	62450	Riencourt les Bapaume	50.08834	2.88085	03 21 07 11 43		20004716500010
 finess:620111567	handicap_enfants	IME Raymond Dufay	E.P.d.a.H.a.a.	1 Rue Henri Puype	62510	Arques	50.73269	2.29778	03 21 38 28 62		
-finess:620111963	hopital	Centre de Planification et d'Education Familiale	Centre Hospitalier d'Arras	57 Av Winston Churchill	62022	Arras Cedex	50.29715	2.75503	03 21 24 46 88		26620925300134
+finess:620111963	hopital	Centre de Planification et d'Education Familiale	Centre Hospitalier d'Arras	57 Av Winston Churchill	62022	Arras	50.29715	2.75503	03 21 24 46 88		26620925300134
 finess:620112086	protection	Maison de la Petite Enfance Epdef Dainville	Epdef	9 R du 19 Mars 1962	62000	Dainville	50.28992	2.73941	03 21 23 23 22	secretariat.mpe@epdef.fr	26620965900025
 finess:620112094	protection	Maison de l'Enfance et de l'Adolescence Epdef Lievin	Epdef	79 R de Cracovie	62800	Lievin	50.41044	2.78236	03 21 45 66 40	secretariat.mea.lievin@epdef.fr	26620965900082
 finess:620112110	handicap_enfants	Institut Medico-Educatif au Moulin Saint Michel	Assoc Action Sociale et Medico-Soc Hdf	67 Rte Nationale	62130	St Michel sur Ternoise	50.37440	2.36289	03 21 03 53 60		
@@ -774,7 +774,7 @@ finess:620117747	ehpad	EHPAD Denise Delaby	Groupe Ahnac	43 R Victor Hugo	62800	L
 finess:620117754	ehpad	EHPAD la Rive d'Or	La Vie Active	52 R Victor Hugo	62950	Noyelles Godault	50.41746	2.99365	03 21 79 49 50		77562993400636
 finess:620117762	ehpad	Maison d'Acceuil Personnes Agees Dependantes Sailly sur la l	La Vie Active	22 R Jean Monnet	62840	Sailly sur la Lys	50.66145	2.77185	03 21 63 16 90		77562993400545
 finess:620117770	handicap_adultes	Fv Fontinettes Arques	Residence des Fontinettes	15 R P V Couturier	62510	Arques	50.73369	2.29504	03 21 12 27 61		26620955000034
-finess:620117879	handicap_adultes	EANM Philippe Descamps	CH Aire sur la Lys	Qu des Bateliers	62922	Aire sur la Lys Cedex	50.64184	2.40025	03 21 39 00 65		26620943600044
+finess:620117879	handicap_adultes	EANM Philippe Descamps	CH Aire sur la Lys	Qu des Bateliers	62922	Aire sur la Lys	50.64184	2.40025	03 21 39 00 65		26620943600044
 finess:620117887	handicap_adultes	Foyer de Vie pour Adultes Handicapes Hopital de Bapaume	CH Bapaume	55 R de la Republique	62450	Bapaume	50.10377	2.85759	03 21 16 07 54		26620926100079
 finess:620117994	handicap_adultes	MAS MAS René Charles	Croix Rouge Francaise	R des Douves	62190	Lillers	50.56314	2.48368	03 21 61 07 07		77567227215155
 finess:620118018	handicap_adultes	Maison d'Acceuil Specialisee de Servins	Assoc les Champs Dores	R de la Mairie	62530	Servins	50.40687	2.64160	03 21 50 74 50		39809440900016
@@ -812,7 +812,7 @@ finess:620119339	ehpad	EHPAD les Heliantines	Ste Economie Mixte S.P.a.P.a	R de B
 finess:620120014	handicap_adultes	MAS Richard Solibieda	Epsm Val-de-Lys-Artois	922 R de Busnes	62350	St Venant	50.61271	2.53283	03 21 63 15 90		26620930300012
 finess:620120196	domicile	Saadf ADMR Saint-Pol	Federation Dep des Asso ADMR	3 Simone Veil	62130	Saint-Pol-sur-Ternoise	50.38114	2.33694	03 21 41 13 13	stpol@fede62.admr.org	
 finess:800000150	hopital	SSR Pcp Albert-Etablissement du Val d'Ancre	S.a. Polyclinique de Picardie	86 Av de la Republique	80300	Albert	50.00404	2.65634	03 22 74 30 00		39513509800014
-finess:800000184	hopital	CH Albert	Centre Hospitalier d'Albert	10 R de Tien-Tsin	80303	Albert Cedex	50.00166	2.65334	03 22 74 41 35		26800003100016
+finess:800000184	hopital	CH Albert	Centre Hospitalier d'Albert	10 R de Tien-Tsin	80303	Albert	50.00166	2.65334	03 22 74 41 35		26800003100016
 finess:800000226	hopital	CH Doullens	Centre Hospitalier de Doullens	R de Routequeue	80600	Doullens	50.15146	2.35229	03 22 32 33 33		26800010600016
 finess:800000333	handicap_enfants	IME Adapei80 Doullens	ADAPEI 80	R des Fauvettes	80600	Doullens	50.16286	2.34151	03 22 77 76 10		77571066800630
 finess:800002057	handicap_enfants	IME la Clairiere	Adsea 80	32 R du College	80600	Doullens	50.16045	2.33662	03 22 77 08 39		
@@ -820,16 +820,16 @@ finess:800002073	handicap_adultes	ESAT Epsoms Gézaincourt	Epsoms	2 Pl de l'Egli
 finess:800002206	ehpad	EHPAD Seneos Warloy-Baillon	Epsms Seneos	15 R du General Leclerc	80300	Warloy Baillon	50.01161	2.52252	03 22 40 55 08		26800012200096
 finess:800002230	handicap_enfants	IME Ville-le-Marclet	Pep 80	40 R du 8 Mai 1945	80420	Ville le Marclet	50.02089	2.08424	03 22 39 42 60		77571070000359
 finess:800002305	ehpad	EHPAD Domart-en-Ponthieu	Maison de Retraite de Domart	30 R Gaston Morin	80620	Domart en Ponthieu	50.07344	2.12429	03 22 54 01 48		26800009800015
-finess:800002362	handicap_enfants	IME du Bois le Comte	Pep 80	46 R de Becourt	80301	Albert Cedex	50.00189	2.66234	03 22 74 37 50		77571070000136
+finess:800002362	handicap_enfants	IME du Bois le Comte	Pep 80	46 R de Becourt	80301	Albert	50.00189	2.66234	03 22 74 37 50		77571070000136
 finess:800003352	ehpad	EHPAD Acheux-en-Amiénois	Ass.des Aines du Canton d'Acheux	37 R Raymond de Wazieres	80560	Acheux en Amienois	50.07058	2.53860	03 22 76 45 16		
 finess:800003964	handicap_adultes	ESAT Aph Flixecourt	Association Agesm	Rte de Vignacourt	80420	Flixecourt	50.01212	2.08692	03 22 51 61 10		
-finess:800004269	handicap_adultes	MAS CH Albert	Centre Hospitalier d'Albert	R de Tien-Tsin	80303	Albert Cedex	50.00062	2.65331	03 22 74 44 50		26800003100057
+finess:800004269	handicap_adultes	MAS CH Albert	Centre Hospitalier d'Albert	R de Tien-Tsin	80303	Albert	50.00062	2.65331	03 22 74 44 50		26800003100057
 finess:800005837	domicile	SAD Mixte Val de Nièvre	Epsoms	1 Allée des Quarante	80420	Flixecourt	50.02868	2.06544	03 22 52 84 89		
 finess:800005951	handicap_adultes	ESAT Adapei80 Albert	ADAPEI 80		80300	Albert	50.00124	2.65179	03 22 75 28 81		77571066800408
-finess:800006140	domicile	SAD Aide et Soins CCAS Albert	CCAS d'Albert	R de Tien-Tsin	80301	Albert Cedex	50.00062	2.65331	03 22 74 77 77		26800080900023
+finess:800006140	domicile	SAD Aide et Soins CCAS Albert	CCAS d'Albert	R de Tien-Tsin	80301	Albert	50.00062	2.65331	03 22 74 77 77		26800080900023
 finess:800006173	hopital	USLD CH Doullens	Centre Hospitalier de Doullens	R de Routequeue	80600	Doullens	50.15146	2.35229	03 22 32 33 74		26800010600040
 finess:800006314	handicap_adultes	EANM Gézaincourt	Epsoms	2 Pl de l'Eglise	80600	Gezaincourt	50.14300	2.32110	03 22 77 73 30		20001321700092
-finess:800006330	ehpad	EHPAD CH Albert	Centre Hospitalier d'Albert	13 R de Tien Tsin	80303	Albert Cedex	50.00047	2.65304	03 22 74 41 47		26800003100032
+finess:800006330	ehpad	EHPAD CH Albert	Centre Hospitalier d'Albert	13 R de Tien Tsin	80303	Albert	50.00047	2.65304	03 22 74 41 47		26800003100032
 finess:800007528	domicile	SAD Aide et Soins Adaca Acheux-en-Amienois	Ass.des Aines du Canton d'Acheux	37 R Raymond de Wazieres	80560	Acheux en Amienois	50.07058	2.53860	03 22 76 45 16		31514372700040
 finess:800007650	ehpad	EHPAD CH Doullens	Centre Hospitalier de Doullens	R de Routequeue	80600	Doullens	50.15146	2.35229	03 22 32 33 74		26800010600065
 finess:800008559	domicile	Synd.Intercom.Aide Menageres	Synd.Intercom.d'Aide À Domicile		80360	Combles	50.00965	2.86458	03 22 85 08 55		25800358100018
@@ -840,9 +840,9 @@ finess:800009870	handicap_adultes	EANM A3ph	Association Agesm	Rte de Vignacourt	
 finess:800012098	residence	Résidence les Nacres	Ass Gest Marpa Bernavillois	38 R Martin	80370	Bernaville	50.13499	2.15838	03 22 77 36 63		49097281700012
 finess:800013039	handicap_enfants	SESSAD Pep80 Albert	Pep 80	12 Che des Flammes	80300	Albert	50.00440	2.65870	03 22 75 65 10		77571070000284
 finess:800014706	residence	Résidence les Chataigners	A.G.M.a.R.P.a. de Combles	6 R Neuve	80360	Combles	50.00844	2.86138	03 22 85 15 15		42314338700011
-finess:800015117	domicile	Service d'Aide Menageres	CCAS d'Albert	Pl Emile Leturcq	80301	Albert Cedex	50.00217	2.65051	03 22 74 38 40		26800080900031
+finess:800015117	domicile	Service d'Aide Menageres	CCAS d'Albert	Pl Emile Leturcq	80301	Albert	50.00217	2.65051	03 22 74 38 40		26800080900031
 finess:800015463	domicile	Association Locale ADMR de Vignacourt	Site Fédération ADMR Somme	283 R d'Amiens	80650	Vignacourt	50.00810	2.19480	03 22 91 63 41		78067482600067
-finess:800015489	hopital	Had CH Albert	Centre Hospitalier d'Albert	R de Tien-Tsin	80303	Albert Cedex	50.00062	2.65331	03 22 74 44 70		26800003100016
+finess:800015489	hopital	Had CH Albert	Centre Hospitalier d'Albert	R de Tien-Tsin	80303	Albert	50.00062	2.65331	03 22 74 44 70		26800003100016
 finess:800015505	ehpad	EHPAD Pcp Albert	S.a. Polyclinique de Picardie	86 Av de la Republique	80300	Albert	50.00404	2.65634	03 22 74 30 00		
 finess:800015869	handicap_enfants	SESSAD Pep80 Doullens	Pep 80	16 Pl Thelu	80600	Doullens	50.15599	2.34371	03 22 77 36 88		77571070000342
 finess:800017568	handicap_enfants	SESSAD Pep80 Flixecourt Passerelle	Pep 80	All des Quarante	80420	Flixecourt	50.02952	2.06492	03 22 22 36 60		77571070000326
@@ -888,7 +888,7 @@ mairie:05c2e15d-5b3e-4994-ab46-c9db47dccd46	mairie	Mairie de Thérouanne		5 plac
 mairie:05f27f8a-68c1-4661-ad45-31c073658aaa	mairie	Mairie de Tramecourt		7 rue Principale	62310	Tramecourt	50.46372	2.15175	03 21 04 59 67	mairie@tramecourt.fr	21620828000018
 mairie:067fa6ac-6d56-4350-bb35-25bd2aa54dea	mairie	Mairie de Vaulx		9 rue de l'Église	62390	Vaulx	50.23180	2.11839	03 21 03 76 54	vaulx.mairie@wanadoo.fr	21620838900017
 mairie:068386f0-f5a3-4092-a079-36e3bd4144cc	mairie	Mairie de Winnezeele		118 route du Droogland	59670	Winnezeele	50.84116	2.55188	03 28 43 31 71	mairie@winnezeele.fr	21590662900013
-mairie:06a2bb2f-abc8-4f44-9201-2badb865794e	mairie	Mairie de Saint-Pol-sur-Ternoise		Place de l'Hôtel-de-Ville	62166	Saint-Pol-sur-Ternoise Cedex	50.38114	2.33633	03 21 47 00 10	dgs@saintpolsurternoise.fr	21620767000011
+mairie:06a2bb2f-abc8-4f44-9201-2badb865794e	mairie	Mairie de Saint-Pol-sur-Ternoise		Place de l'Hôtel-de-Ville	62166	Saint-Pol-sur-Ternoise	50.38114	2.33633	03 21 47 00 10	dgs@saintpolsurternoise.fr	21620767000011
 mairie:0731be62-4e62-4cc4-9d7b-2ba4d25409da	mairie	Mairie de Candas		6 rue de l'Église	80750	Candas	50.10630	2.25819	03 22 32 03 41	contact@mairie-candas.fr	21800161800014
 mairie:07372da6-554c-4b42-9123-239dc57ecdd3	mairie	Mairie de Strazeele		56 rue de l'Église	59270	Strazeele	50.72702	2.63166	03 28 42 71 76	mairie@communedestrazeele.fr	21590582900010
 mairie:07a51ed1-fc06-440c-8db0-308275d5c52d	mairie	Mairie de Toutencourt		3 rue Longue	80560	Toutencourt	50.03577	2.45879	03 22 76 40 86	mairie.toutencourt@orange.fr	21800718500018
@@ -999,7 +999,7 @@ mairie:25bf5931-31c4-4b9e-810a-e73c919813ff	mairie	Mairie de Rumilly		Rue Vallé
 mairie:25e8fc20-84d5-4841-a0a0-966adf922260	mairie	Mairie de Saint-Nicolas		9 place Jean-Jaurès	62223	Saint-Nicolas	50.30220	2.77685	03 21 21 71 00	contact@ville-saintnicolas.fr	21620764700019
 mairie:26cb1b27-fd83-40d1-9513-a276d6783ee6	mairie	Mairie de Neuve-Chapelle		31 rue du Bois	62840	Neuve-Chapelle	50.58410	2.78118	03 21 26 08 84	mairieneuvechapelle@orange.fr	21620606000016
 mairie:27518964-0330-401c-99c3-37f56a55f75f	mairie	Mairie de Linghem		18 rue de Rely	62120	Linghem	50.59297	2.36844	03 21 02 04 03	mairie@linghem.fr	21620517900015
-mairie:27fdada7-8a00-4728-acf7-283f8299ee72	mairie	Mairie de Bruay-la-Buissière		Place Henri-Cadot	62701	Bruay-la-Buissière Cedex	50.48230	2.54603	03 21 64 56 00	cabinet@bruaylabuissiere.fr	21620178000014
+mairie:27fdada7-8a00-4728-acf7-283f8299ee72	mairie	Mairie de Bruay-la-Buissière		Place Henri-Cadot	62701	Bruay-la-Buissière	50.48230	2.54603	03 21 64 56 00	cabinet@bruaylabuissiere.fr	21620178000014
 mairie:29565d5d-40b4-4aeb-a522-d6c7a8e2b2ea	mairie	Mairie de Wylder		173 route Quaëdypre	59380	Wylder	50.91274	2.49283	03 28 65 71 76	mairie.wylder@orange.fr	21590665200015
 mairie:29766a9e-37ba-45d8-8527-518711744b98	mairie	Mairie de Blingel		6 bis rue de l'Église	62770	Blingel	50.40923	2.14665	03 21 41 87 66	mairie.blingel@wanadoo.fr	21620142600014
 mairie:2998951b-cd6c-4a52-ad50-3a0cde44adda	mairie	Mairie de Tilloy-lès-Mofflaines		46 avenue Charles-de-Gaulle	62217	Tilloy-lès-Mofflaines	50.27600	2.81836	03 21 73 25 75	contact@tilloylesmofflaines.fr	21620817300015
@@ -1021,7 +1021,7 @@ mairie:320921e7-8cdb-42bb-921f-704a5f5f80ab	mairie	Mairie de Boisleux-au-Mont		9
 mairie:32428ce4-23ea-4951-ae60-e2870a96665a	mairie	Mairie de Estevelles		70 rue Blanche-Dupont	62880	Estevelles	50.47460	2.90995	03 21 77 21 00	municipalite@estevelles.org	21620311700017
 mairie:3307995e-dc6b-459c-bb8f-ef6c11b5defe	mairie	Mairie de Izel-lès-Équerchin		1 bis rue de la Mairie	62490	Izel-lès-Équerchin	50.36150	2.95036	03 21 50 13 82	mairie@izellesequerchin.fr	21620476800016
 mairie:3328cf98-baa0-4f29-b5bc-1d9b9b4af1ca	mairie	Mairie de Hautecloque		Rue de la Mairie	62130	Hautecloque	50.33544	2.31488	06 83 68 75 45	contact@hautecloque.fr	21620416400018
-mairie:334c8831-5d06-4b73-b3b7-67e200007f84	mairie	Mairie de Wormhout		47 place du Général-de-Gaulle	59470	Wormhout Cedex	50.88325	2.46767	03 28 65 63 72	accueil@wormhout.fr	21590663700016
+mairie:334c8831-5d06-4b73-b3b7-67e200007f84	mairie	Mairie de Wormhout		47 place du Général-de-Gaulle	59470	Wormhout	50.88325	2.46767	03 28 65 63 72	accueil@wormhout.fr	21590663700016
 mairie:336e50cc-2fb2-4290-9805-d26874091ce4	mairie	Mairie de Hem-Hardinval		210 rue de l'Église	80600	Hem-Hardinval	50.16137	2.30945	09 60 35 90 22	mairie@hem-hardinval.fr	21800409100011
 mairie:337b20dd-09e5-48f3-af28-3082a88763c1	mairie	Mairie de Buneville		39 rue de l'Église	62130	Buneville	50.32453	2.35750	03 21 47 23 37	mairiebuneville@orange.fr	21620187100011
 mairie:33c28cbc-6da4-4941-9221-ca394b874813	mairie	Mairie de Saint-Omer		16 rue du Saint-Sépulcre	62500	Saint-Omer	50.75216	2.25403	03 21 98 40 88	service-administres@ville-saint-omer.fr	21620765400288
@@ -1153,7 +1153,7 @@ mairie:5771c13f-5540-4f2b-88b5-ce75cd982b1b	mairie	Mairie de Ablain-Saint-Nazair
 mairie:57978bff-0069-4594-9ca2-2d7cca3185f0	mairie	Mairie de Flixecourt		35 rue Roger-Godard	80420	Flixecourt	50.01600	2.07993	03 22 51 60 36	mairie@flixecourt.fr	21800305100016
 mairie:57b60aed-a5e4-4f34-a456-7f97d75d6a73	mairie	Mairie de Maison-Ponthieu		1 place Publique	80150	Maison-Ponthieu	50.20890	2.04499	03 22 29 05 66	mairiedemaisonponthieu@nordnet.fr	21800476000011
 mairie:57c59f98-1936-450a-ba32-8f8084c6d993	mairie	Mairie de Villers-au-Flos			62450	Villers-au-Flos	50.08028	2.90324	03 21 07 15 70	mairie.villersauflos@wanadoo.fr	21620855300018
-mairie:592f1187-54a7-4e9f-94fe-97ec64d48046	mairie	Mairie de Wizernes		Place Jean-Jaurès	62503	Saint-Omer cedex	50.70991	2.22899	03 21 12 50 50	commune@wizernes.fr	21620902300011
+mairie:592f1187-54a7-4e9f-94fe-97ec64d48046	mairie	Mairie de Wizernes		Place Jean-Jaurès	62503	Saint-Omer	50.70991	2.22899	03 21 12 50 50	commune@wizernes.fr	21620902300011
 mairie:5958b0c2-359b-417b-a2e2-69d53fc35cb8	mairie	Mairie de Avesnes-lès-Bapaume		21, rue Mairie	62450	Avesnes-lès-Bapaume	50.10513	2.83988	03 21 24 85 23		21620064200017
 mairie:5989c328-e146-4711-8eaa-f5ac2f8019dd	mairie	Mairie de Radinghem		41 rue Principale	62310	Radinghem	50.52230	2.09262	03 21 04 57 85	mairie.radinghem@orange.fr	21620685400012
 mairie:59dc83e1-4eae-4660-8967-fad18a2e620a	mairie	Mairie de Hersin-Coupigny		Place de la Mairie	62530	Hersin-Coupigny	50.44900	2.64980	03 21 63 73 20	secretariat.maire@ville-hersin-coupigny.fr	21620443800016
@@ -1201,7 +1201,7 @@ mairie:66d5b53c-d019-430f-8f81-9a1bb0ae9c09	mairie	Mairie de Béalencourt		Rue d
 mairie:672325cb-8ccb-41a7-ad7c-90314185eb1f	mairie	Mairie de Saint-Jans-Cappel		60 chemin-Haut	59270	Saint-Jans-Cappel	50.76360	2.71846	03 28 50 38 50	mairie@saintjanscappel.fr	21590535700012
 mairie:673272f3-e14f-4348-81e7-15f2e52fbf9b	mairie	Mairie de Domléger-Longvillers		2 rue Dorion	80370	Domléger-Longvillers	50.15615	2.08632	03 22 29 01 09	mairie.domleger-longvillers@laposte.net	21800237600018
 mairie:6783bb1d-7ec5-4a0a-b997-1d1a7e509b52	mairie	Mairie de Troisvaux		55 rue Principale	62130	Troisvaux	50.40188	2.34311	03 21 41 46 14	mairie-troisvaux.belval@nordnet.fr	21620831400015
-mairie:6808e666-9cb9-4ed2-be4f-59c19d03d959	mairie	Mairie de Liévin		45 rue Édouard-Vaillant	62801	Liévin Cedex	50.42159	2.78482	03 21 44 89 89	contact@lievin.fr	21620510400443
+mairie:6808e666-9cb9-4ed2-be4f-59c19d03d959	mairie	Mairie de Liévin		45 rue Édouard-Vaillant	62801	Liévin	50.42159	2.78482	03 21 44 89 89	contact@lievin.fr	21620510400443
 mairie:68296a44-a796-4ae9-a92d-88ad2c2b8dcf	mairie	Mairie de Boiry-Sainte-Rictrude		7 rue de Bucquoy	62175	Boiry-Sainte-Rictrude	50.20248	2.75386	03 21 22 45 45	mairie@boirysr.fr	21620147500011
 mairie:685726ef-9152-46da-a3ef-36dbebee0d7f	mairie	Mairie de Mory		5 rue de l'Abbaye	62159	Mory	50.15761	2.85576	03 21 07 16 21	mairie@commune-mory.fr	21620594800013
 mairie:685d8d5e-fbd2-4dd8-a665-e38b1d729e0c	mairie	Mairie de Épécamps		Rue de l'Église	80370	Épécamps	50.11222	2.15510	03 22 32 74 74	mairie.epecamps@laposte.net	21800259000014
@@ -1327,7 +1327,7 @@ mairie:82814179-1a6c-4033-9bb3-7a715f2d7eab	mairie	Mairie de Authie		10 rue de l
 mairie:836b42c8-6c72-458f-aae3-d77a3c87f0cc	mairie	Mairie de Vieil-Hesdin		Rue de la Mairie	62770	Vieil-Hesdin	50.35733	2.09912	03 21 04 83 21	commune.vieilhesdin@wanadoo.fr	21620850400011
 mairie:83a03db6-6df3-4d52-aa8d-c3683164d64f	mairie	Mairie de Auchy-lès-Hesdin		2 rue de la Besace	62770	Auchy-lès-Hesdin	50.39970	2.10318	03 21 04 82 65	administration@auchyleshesdin.org	21620050100015
 mairie:83e817d7-7dd3-42bb-a6e0-8c4e090635a2	mairie	Mairie de Éclimeux		La Place	62770	Éclimeux	50.39880	2.17796	09 70 02 36 07	eclimeux.mairie@sfr.fr	21620282000017
-mairie:84306b97-e232-4f7c-a5eb-5d9f4d0a3d3e	mairie	Mairie de Albert		Place Émile-Leturcq	80301	Albert Cedex	50.00476	2.64925	03 22 74 38 38	mairie@ville-albert.fr	21800014900011
+mairie:84306b97-e232-4f7c-a5eb-5d9f4d0a3d3e	mairie	Mairie de Albert		Place Émile-Leturcq	80301	Albert	50.00476	2.64925	03 22 74 38 38	mairie@ville-albert.fr	21800014900011
 mairie:84567d74-da13-4e89-b711-a721d526d785	mairie	Mairie de Brias		14 place de la Mairie	62130	Brias	50.40937	2.37908	03 21 03 15 18	mairie.brias@orange.fr	21620180600017
 mairie:84671d65-9bfb-4afe-8f0a-5289fee2f727	mairie	Mairie de Sainte-Catherine		Place de la République	62223	Sainte-Catherine	50.30491	2.76349	03 21 60 64 75	guichet@sainte-catherine.fr	21620744900010
 mairie:84766327-9676-4b16-87ef-a2040fafd33b	mairie	Mairie de Nortkerque		9 la Place	62370	Nortkerque	50.85355	2.06842	03 21 35 31 07	mairiedenortkerque@nortkerque.fr	21620621900018
@@ -1335,7 +1335,7 @@ mairie:8483cc45-e9c9-491a-ad12-5d40fa672d64	mairie	Mairie du Sars		30 route Nati
 mairie:84be6c86-a53a-476f-bf38-39d9cced1f3b	mairie	Mairie de Souastre		2 rue Bienvillers	62111	Souastre	50.15362	2.56740	03 21 48 51 87	mairie.souastre@orange.fr	21620800900011
 mairie:84c7a618-8252-411d-a2ac-9b5ad6e4aeb4	mairie	Mairie de Rollancourt		1 rue Principale	62770	Rollancourt	50.47260	2.17839	03 21 47 91 13	mairie@rollancourt.fr	21620719100018
 mairie:852c5dc4-4607-4386-869f-6cb31a190486	mairie	Mairie de Tangry		17 rue de Saint-Omer	62550	Tangry	50.46625	2.35167	09 63 04 89 37	mairie.tangry@orange.fr	21620805800018
-mairie:855b35ef-3503-432d-a4e0-cc39518e8bed	mairie	Mairie de Saint-Martin-lez-Tatinghem		Place de Cotillon-Belin	62505	Saint-Martin-lez-Tatinghem Cedex	50.75425	2.23721	03 21 98 60 00	contact@ville-smlt.fr	20005960800014
+mairie:855b35ef-3503-432d-a4e0-cc39518e8bed	mairie	Mairie de Saint-Martin-lez-Tatinghem		Place de Cotillon-Belin	62505	Saint-Martin-lez-Tatinghem	50.75425	2.23721	03 21 98 60 00	contact@ville-smlt.fr	20005960800014
 mairie:8567ca57-db21-403a-9b83-01fee53b8b0b	mairie	Mairie de Gouves		20 rue Principale	62123	Gouves	50.29870	2.63580	03 21 48 96 95	gouves.mairie@wanadoo.fr	21620378600019
 mairie:857f828b-d529-4686-9014-b1ec79f3d707	mairie	Mairie de Radinghem-en-Weppes		9 rue de la Fêterie	59320	Radinghem-en-Weppes	50.62100	2.89719	03 20 50 24 18	secretariat2@radinghem-en-weppes.fr	21590487100013
 mairie:85aece07-4f10-4fd2-85f2-c4657ba5d62a	mairie	Mairie de Richebourg		3-5 place du Général-de-Gaulle	62136	Richebourg	50.57860	2.73817	03 21 61 90 30	mairie@richebourg62.fr	21620706800018
@@ -1440,7 +1440,7 @@ mairie:a5b002f8-83c1-4ebe-9c31-b3e4e7b13d53	mairie	Mairie de Drocourt		49 route 
 mairie:a61b6e80-5923-4e5a-bbc7-7c0712cafc07	mairie	Mairie de Vincly		La Place	62310	Vincly	50.56055	2.17039	06 82 88 87 73	mairiedevincly@orange.fr	21620862900016
 mairie:a6406768-ce94-4116-9028-c6c0349e2e13	mairie	Mairie de Estrée-Wamin		11 route d'Arras	62810	Estrée-Wamin	50.26946	2.39449	03 21 55 90 96	estreewamin@gmail.com	21620316600014
 mairie:a67e4ede-7f9d-423a-89de-05edda7ed62a	mairie	Mairie de Maison-Roland		27 rue Principale	80135	Maison-Roland	50.12930	2.02661	03 22 28 86 36	mairie.maisonroland@wanadoo.fr	21800477800013
-mairie:a6bcbff8-5245-4825-95d8-c7baa0f91ccd	mairie	Mairie de Longuenesse		13 rue Joliot-Curie	62968	Longuenesse Cedex	50.73800	2.24498	03 21 12 23 00	mairie@ville-longuenesse.fr	21620525200010
+mairie:a6bcbff8-5245-4825-95d8-c7baa0f91ccd	mairie	Mairie de Longuenesse		13 rue Joliot-Curie	62968	Longuenesse	50.73800	2.24498	03 21 12 23 00	mairie@ville-longuenesse.fr	21620525200010
 mairie:a6c1a164-5d96-491e-9a81-32fbe533f782	mairie	Mairie de Fienvillers		2 rue de Bernaville	80750	Fienvillers	50.11698	2.22861	03 22 32 03 00	mairie.fienvillers@laposte.net	21800296200015
 mairie:a6c2e988-f0c6-4eda-8367-6f293d8a78c5	mairie	Mairie de Haute-Avesnes		2 rue de Frévin	62144	Haute-Avesnes	50.32950	2.63789	03 21 59 05 24	mairie.haute-avesnes@wanadoo.fr	21620415600014
 mairie:a6ec98b6-8c60-46ec-a131-920b22d65761	mairie	Mairie de Roclincourt		2 rue de Thélus	62223	Roclincourt	50.32597	2.78871	03 21 59 11 58	mairie@ville-roclincourt.fr	21620714200011
@@ -1474,7 +1474,7 @@ mairie:ae0083f1-6916-4058-8a38-95cb33661185	mairie	Mairie de Lederzeele		1 rue d
 mairie:ae310eaf-e827-4176-8a4e-65751b4eb1b7	mairie	Mairie de Amettes		Place de la Mairie	62260	Amettes	50.52997	2.39336	03 21 27 06 60	mairie.amettes@orange.fr	21620029500014
 mairie:ae358726-b4c4-43ae-9e40-c67b9544aee6	mairie	Mairie de Enquin-les-Mines		4 rue des Écoles	62145	Enquin-lez-Guinegatte	50.58706	2.29243	03 21 39 31 74	mairie@enquinlezguinegatte.fr	20006300600015
 mairie:ae3aaa73-d176-425d-93be-ffec803f05e3	mairie	Mairie de Wemaers-Cappel		87 rue de Watten	59670	Wemaers-Cappel	50.80670	2.43951	03 28 48 45 99	mairie.wemaerscappel-nord@wanadoo.fr	21590655300015
-mairie:ae55fb3d-acb2-4ff7-9651-87cffb7c751c	mairie	Mairie de Blendecques		22 rue Louis-Blériot	62501	Saint-Omer Cedex	50.71625	2.28466	03 21 38 08 18	accueil@ville-blendecques.fr	21620139200075
+mairie:ae55fb3d-acb2-4ff7-9651-87cffb7c751c	mairie	Mairie de Blendecques		22 rue Louis-Blériot	62501	Saint-Omer	50.71625	2.28466	03 21 38 08 18	accueil@ville-blendecques.fr	21620139200075
 mairie:aebeb142-6818-4a90-a1f0-344df7327439	mairie	Mairie du Parcq		15 route Nationale	62770	Le Parcq	50.37887	2.10059	03 21 04 81 84	commune-le-parcq@wanadoo.fr	21620647400019
 mairie:aed68a11-2942-461c-92dd-287bdadc921a	mairie	Mairie de Noordpeene		230 rue de la Mairie	59670	Noordpeene	50.80682	2.39988	03 28 42 30 12	contact@noordpeene.fr	21590436800010
 mairie:aefcb117-13e4-4b50-b29e-32c98cfb6259	mairie	Mairie de Mouflers		4 rue de la Mairie	80690	Mouflers	50.04677	2.05110	03 22 39 30 15	mairiedemouflers@nordnet.fr	21800541100010
@@ -1696,7 +1696,7 @@ mairie:e7602e85-dd38-47e0-a175-12e0ae0d1b99	mairie	Mairie de Pradelles		730 rout
 mairie:e7de3d96-86bf-4f42-92d7-e17e5e7ffef9	mairie	Mairie de Gondecourt		2 rue Germain-Delebecque	59147	Gondecourt	50.54310	2.98393	03 20 62 95 70	mairie@gondecourt.fr	21590266900013
 mairie:e7fdc05a-18a4-441e-ac23-4e6db79f655a	mairie	Mairie de Sallaumines			62430	Sallaumines	50.42107	2.85963	03 21 13 41 42	contact@ville-sallaumines.fr	21620771200011
 mairie:e83b1138-a1c9-42a2-a551-a1d5ff4fd87b	mairie	Mairie de Guillemont		2 rue de l'Église	80360	Guillemont	50.01356	2.82436	03 22 85 09 80	mairie.guillemont@orange.fr	21800383800016
-mairie:e83b9d3f-b49e-44a6-8509-2d2b4f6d2c9a	mairie	Mairie de La Chapelle-d'Armentières		269 route Nationale	59932	La Chapelle-d'Armentières Cedex	50.67250	2.89674	03 20 17 67 67	mairie@ville-lca.fr	21590143000011
+mairie:e83b9d3f-b49e-44a6-8509-2d2b4f6d2c9a	mairie	Mairie de La Chapelle-d'Armentières		269 route Nationale	59932	La Chapelle-d'Armentières	50.67250	2.89674	03 20 17 67 67	mairie@ville-lca.fr	21590143000011
 mairie:e8fe2a10-5577-4c73-b3cf-196e3cdda7c2	mairie	Mairie de Sars-le-Bois		Rue d'Anbrines	62810	Sars-le-Bois	50.29460	2.42884	03 21 55 39 74	mairiedesarslebois@wanadoo.fr	21620778700013
 mairie:e9111ea2-5983-478b-94cc-5471e1bf9690	mairie	Mairie de Magnicourt-en-Comté		Rue de l'Europe	62127	Magnicourt-en-Comté	50.40460	2.48354	03 21 41 53 04	mairie@magnicourt-en-comte.fr	21620536900012
 mairie:e98c528c-e403-40ca-a3d6-9570ff94d328	mairie	Mairie de Hamblain-les-Prés		5 bis place du Général-de-Gaulle	62118	Hamblain-les-Prés	50.29388	2.96237	03 21 50 07 37	mairie@hamblainlespres.fr	21620405700014
@@ -1761,7 +1761,7 @@ mairie:fa432bab-49d0-4269-b38a-0f452fc939cf	mairie	Mairie de Heuringhem		80 rue 
 mairie:fa7cc3e7-9d91-4810-a49d-c101770876af	mairie	Mairie de Aubrometz		19 rue Principale	62390	Aubrometz	50.30335	2.18090	03 21 47 98 95	commune.aubrometz@outlook.fr	21620047700018
 mairie:faa008e3-8bc6-4ca7-bce6-e30c1b58b296	mairie	Mairie de Adinfer		1 rue de l'Église	62116	Adinfer	50.19443	2.70801	03 21 59 30 79	mairie-adinfer@nordnet.fr	21620009700014
 mairie:fabc3fd5-a91e-4d12-b592-f26b01b5bb80	mairie	Mairie de Berlencourt-le-Cauroy		342 rue de la Mairie	62810	Berlencourt-le-Cauroy	50.28220	2.42623	03 21 48 42 71	mairie-berlencourt@wanadoo.fr	21620111100012
-mairie:faeda6f6-e863-4051-b241-4bc6d47f8108	mairie	Mairie de Aire-sur-la-Lys			62120	Aire-sur-la-Lys Cedex	50.63876	2.39619	03 21 95 40 40	accueil@ville-airesurlalys.fr	21620014700017
+mairie:faeda6f6-e863-4051-b241-4bc6d47f8108	mairie	Mairie de Aire-sur-la-Lys			62120	Aire-sur-la-Lys	50.63876	2.39619	03 21 95 40 40	accueil@ville-airesurlalys.fr	21620014700017
 mairie:fb2e08ac-d92b-4202-8cb7-5c3b2e01f42b	mairie	Mairie de Bienvillers-au-Bois		2 rue Saint-Etton	62111	Bienvillers-au-Bois	50.17500	2.62037	03 21 07 65 53	mairie@bienvillers.org	21620130100019
 mairie:fb340fc2-155f-4832-b410-f64df5de6b79	mairie	Mairie de Boeschepe		97 place de la Mairie	59299	Boeschepe	50.80017	2.69112	03 28 42 50 24	mairie@boeschepe.fr	21590086100018
 mairie:fb6f5899-f910-4e6c-8b51-f5827809ffeb	mairie	Mairie de Servins		2 rue de la Mairie	62530	Servins	50.40976	2.64214	03 21 48 03 78	mairie-servins@wanadoo.fr	21620793600016

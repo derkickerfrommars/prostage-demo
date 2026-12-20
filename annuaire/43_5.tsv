@@ -1,5 +1,5 @@
 finess:040000069	hopital	Chi Manosque Site Forcalquier	Chi de Manosque Louis Raffalli	1 Av du Docteur Eugene Bernard	04300	Forcalquier	43.96013	5.78059	04 92 70 29 00		26040016300101
-finess:040000093	hopital	Centre Hospitalier de Manosque Louis Raffalli	Chi de Manosque Louis Raffalli	R Auguste Girard	04101	Manosque Cedex	43.82720	5.80968	04 92 73 42 10		26040016300077
+finess:040000093	hopital	Centre Hospitalier de Manosque Louis Raffalli	Chi de Manosque Louis Raffalli	R Auguste Girard	04101	Manosque	43.82720	5.80968	04 92 73 42 10		26040016300077
 finess:040001505	handicap_adultes	Foyer de Vie du C.a.S  de Forcalquier	Centre d'Accueil Specialise	1 Che de la Bugade	04300	Forcalquier	43.95468	5.76343	04 92 70 73 00		
 finess:040001869	ehpad	EHPAD Maison de Retraite l' Etoile de Haute Provence	SAS l'Etoile de Haute Provence	Av de la Repasse	04100	Manosque	43.83015	5.77022	04 92 71 75 75		44268226600022
 finess:040002198	handicap_adultes	Foyer d'Accueil Médicalise de Forcalquier	Centre d'Accueil Specialise	1 Che de la Bugade	04300	Forcalquier	43.95468	5.76343	04 92 70 73 00		26040355500030
@@ -59,15 +59,15 @@ finess:040788689	ehpad	EHPAD Maison de Retraite les Cedres	S.a.S. Lea	81 Bd Char
 finess:040788903	ehpad	EHPAD Residence Belles Fontaines (Ex. EHPAD les Opalines)	SAS Sgmr	Rte de Valensole	04700	Oraison	43.89017	5.90806	04 92 78 70 03		
 finess:040789075	ehpad	EHPAD Lou Seren	Association Habitat et Humanisme Soin	R des Trinitaires	04300	Forcalquier	43.96242	5.77588	04 92 70 51 00		42157582000459
 finess:040789232	hopital	Hopital de Jour Villa Verte Forcalquier	Centre Hospitalier de Digne les Bains	1 Av du Docteur Casimir Caire	04300	Forcalquier	43.96082	5.77737	04 92 30 13 86		26040358900013
-finess:130000235	hopital	Chs Edouard Toulouse	Chs Edouard Toulouse	118 Che de Mimet	13326	Marseille Cedex 15	43.38156	5.35844	04 91 96 98 00		26130007300010
-finess:130000409	hopital	Chapp Site d'Aix en Provence	CH Aix-en-Provence Pertuis	Av des Tamaris	13616	Aix en Provence Cedex 1	43.53610	5.44067	04 42 33 50 00		20002932000013
-finess:130000433	hopital	Centre Hospitalier Specialise Montperrin	Chs Montperrin	109 Av du Petit Barthelemy	13617	Aix en Provence Cedex 1	43.52245	5.43821	04 42 16 16 16		26130011500019
-finess:130000516	hopital	Centre Hospitalier Louis Brunet d'Allauch	CH Louis Brunet d'Allauch	Che des Mille Ecus	13718	Allauch Cedex	43.33633	5.47073	04 91 10 46 46		26130001600043
+finess:130000235	hopital	Chs Edouard Toulouse	Chs Edouard Toulouse	118 Che de Mimet	13326	Marseille	43.38156	5.35844	04 91 96 98 00		26130007300010
+finess:130000409	hopital	Chapp Site d'Aix en Provence	CH Aix-en-Provence Pertuis	Av des Tamaris	13616	Aix en Provence	43.53610	5.44067	04 42 33 50 00		20002932000013
+finess:130000433	hopital	Centre Hospitalier Specialise Montperrin	Chs Montperrin	109 Av du Petit Barthelemy	13617	Aix en Provence	43.52245	5.43821	04 42 16 16 16		26130011500019
+finess:130000516	hopital	Centre Hospitalier Louis Brunet d'Allauch	CH Louis Brunet d'Allauch	Che des Mille Ecus	13718	Allauch	43.33633	5.47073	04 91 10 46 46		26130001600043
 finess:130000565	hopital	Centre Hospitalier General d'Aubagne	Centre Hospitalier General d'Aubagne	179 Av des Soeurs Gastine	13400	Aubagne	43.29157	5.56353	04 42 84 70 00		26130002400013
-finess:130001225	hopital	Hopital du Pays Salonais	Hopital du Pays Salonais	207 Av Julien Fabre	13658	Salon de Provence Cedex	43.63890	5.10244	04 90 44 91 44		26130020600016
-finess:130002215	hopital	Centre Hospitalier General la Ciotat	Centre Hospitalier General la Ciotat	Bd Lamartine	13708	La Ciotat Cedex	43.17954	5.60775	04 42 08 76 00		26130004000019
-finess:130002496	hopital	Centre Hospitalier Specialise Valvert Marseille	Chs Valvert Marseille	78 Bd des Liberateurs	13391	Marseille Cedex 11	43.29736	5.46053	04 91 87 67 02		26130006500016
-finess:130002835	hopital	CH de Martigues Hopital des Rayettes	Centre Hospitalier de Martigues	3 Bd des Rayettes	13698	Martigues Cedex	43.41306	5.04077	04 42 43 22 22		26130019800015
+finess:130001225	hopital	Hopital du Pays Salonais	Hopital du Pays Salonais	207 Av Julien Fabre	13658	Salon de Provence	43.63890	5.10244	04 90 44 91 44		26130020600016
+finess:130002215	hopital	Centre Hospitalier General la Ciotat	Centre Hospitalier General la Ciotat	Bd Lamartine	13708	La Ciotat	43.17954	5.60775	04 42 08 76 00		26130004000019
+finess:130002496	hopital	Centre Hospitalier Specialise Valvert Marseille	Chs Valvert Marseille	78 Bd des Liberateurs	13391	Marseille	43.29736	5.46053	04 91 87 67 02		26130006500016
+finess:130002835	hopital	CH de Martigues Hopital des Rayettes	Centre Hospitalier de Martigues	3 Bd des Rayettes	13698	Martigues	43.41306	5.04077	04 42 43 22 22		26130019800015
 finess:130008048	hopital	Clinique Saint Martin Sud Marseille	Clinique Saint Martin Sud Marseille	17 Av Viton	13009	Marseille	43.26003	5.40775	04 13 42 04 00		51810101900025
 finess:130008121	hopital	Hj l'Albatros	Chs Edouard Toulouse	15 Bd Salvator et 18 Rue Laffon	13006	Marseille	43.29147	5.38184	04 95 09 33 60		26130007300010
 finess:130008238	hopital	Clinique la Phoceanne Sud	Clinique la Phoceanne Sud	17 Av Viton	13009	Marseille	43.26003	5.40775	04 91 16 95 00		53872088900020
@@ -133,7 +133,7 @@ finess:130020399	domicile	SSIAD Personnes Handicapees de l'Hopital d'Allauch	CH 
 finess:130020498	handicap_enfants	SESSAD le Pied a l'Etrier	Association Formation et Metier	4 Av de Lattre de Tassigny	13100	Aix en Provence	43.53012	5.43847	04 42 50 65 61		77555830700168
 finess:130020548	handicap_adultes	ESAT les Merisiers	Association Unapei Alpes Provence	50 Av Braye de Cau	13400	Aubagne	43.28391	5.53319	04 42 01 63 85		77555896800563
 finess:130020969	domicile	SSIAD-Ph l'Etoile de l'ADMR	Federation  a.d.M.R. des Bdr	175 Rte du Puy -Sainte-Reparade	13090	Aix en Provence	43.55995	5.43383	04 42 23 83 26		48892137000018
-finess:130021348	domicile	Service de Maintien À Domicile pour Personnes Âgées	C.C.a.S. de la Ciotat	Rpt des Messageries Maritimes	13708	La Ciotat Cedex	43.17354	5.60516	04 42 08 88 39		26130080000032
+finess:130021348	domicile	Service de Maintien À Domicile pour Personnes Âgées	C.C.a.S. de la Ciotat	Rpt des Messageries Maritimes	13708	La Ciotat	43.17354	5.60516	04 42 08 88 39		26130080000032
 finess:130022098	residence	Foyer-Logement Vivre a l'Oustaou	SARL Vivre a l'Oustaou	Carvelan	13190	Allauch	43.33624	5.48173	04 42 70 63 63		
 finess:130022148	handicap_adultes	Etablissement d'Accueil Medicalise la Sauvado	Agapei 13 N-O	Che Sans Souci	13300	Salon de Provence	43.65532	5.07607	04 90 17 06 19		81744736000071
 finess:130022239	handicap_adultes	EAM Perce-Neige de Cuges-les-Pins	Fondation Perce Neige	Che Notre Dame	13780	Cuges les Pins	43.27115	5.69221	04 42 83 79 50		78504100500469
@@ -160,7 +160,7 @@ finess:130026289	handicap_adultes	Foyer de Vie Marignane Verte Colline	SAS Centr
 finess:130026578	handicap_enfants	SESSAD Cote Bleue	Association Regionale pour Integration	8 Imp des Etoiles	13014	Marseille	43.34519	5.39723	04 91 17 02 60		33435347100264
 finess:130026669	ehpad	EHPAD l'Amandiere	SAS l'Amandiere	54 R Victor Grignard	13300	Salon de Provence	43.63904	5.05586	04 42 47 16 00		50489254800026
 finess:130026958	domicile	SSIAD-Ph	Oxance Mutuelles de France	15 Che de Saint Barnabe	13004	Marseille	43.30465	5.40792	04 91 85 15 05		
-finess:130027188	ehpad	EHPAD le Hameau des Accates	A.P.E.P.S	63 Rte des Camoins	13396	Marseille Cedex 11	43.29709	5.49415	04 91 87 78 00		45233933600029
+finess:130027188	ehpad	EHPAD le Hameau des Accates	A.P.E.P.S	63 Rte des Camoins	13396	Marseille	43.29709	5.49415	04 91 87 78 00		45233933600029
 finess:130027378	ehpad	EHPAD la Filosette	Colisee France	485 Av Guillaume Apollinaire	13730	St Victoret	43.41453	5.23580	04 42 10 38 40		
 finess:130027899	ehpad	EHPAD Residence l'Escalette	SARL les Seniors	All Arsene Sari	13790	Chateauneuf le Rouge	43.48829	5.56237	04 42 58 10 10		44508571500024
 finess:130027949	domicile	SSIAD Domusvi Domicile	SAS Domusvi Domicile	509 Av de Mazargues	13008	Marseille	43.25578	5.39404	04 91 25 23 85		40866059500120
@@ -179,7 +179,7 @@ finess:130030679	handicap_enfants	IME Valbrise (Es)	Association Medico-Sociale d
 finess:130030778	domicile	SSIAD de l'Association Aisance a Dom	Association Aisance a Dom	546 Bd Mireille Lauze	13011	Marseille	43.28868	5.43652	04 91 01 71 24		50859716800022
 finess:130030869	domicile	SSIAD-Pa de l'Asso Départ d'Aide Médicale et d'Assistance	Adama	341 Av de Montolivet	13012	Marseille	43.31810	5.42038	04 91 66 91 34		50830664400016
 finess:130030919	domicile	SSIAD Caire Val (Ex. SSIAD-Pa Mgen Institut J. Bouquet)	Mgen Action Sanitaire et Sociale	Cd 66	13840	Rognes	43.67562	5.30508	04 42 50 38 46		44192191300196
-finess:130031008	handicap_adultes	Etablissement d'Accueil Médicalisé les Bories de l'Ari	Association Regionale pour Integration	2 Bd Jean Jaures	13655	Rognac Cedex	43.48767	5.22512	04 42 46 42 80		
+finess:130031008	handicap_adultes	Etablissement d'Accueil Médicalisé les Bories de l'Ari	Association Regionale pour Integration	2 Bd Jean Jaures	13655	Rognac	43.48767	5.22512	04 42 46 42 80		
 finess:130031149	handicap_enfants	SESSAD Nurodys Pco	Association Neurodys Paca Troubles	3 Sq Stalingrad	13001	Marseille	43.29995	5.38471	04 91 52 09 18		44373812500048
 finess:130031198	domicile	SSIAD-Pa Secteur Aubagne de l'Association Oasis	Association Oasis	Res le Chateau	13400	Aubagne	43.29342	5.57038	04 42 72 92 89		43755928900040
 finess:130031339	jour	Centre de Jour Autonome les Pensées	Association Alzheimer Aidants - 13	124 Che de Val Sec	13170	Les Pennes Mirabeau	43.37958	5.34397	06 63 34 67 68		50503827300031
@@ -192,10 +192,10 @@ finess:130032659	ehpad	EHPAD Residence la Cascade	Association les Sources Proven
 finess:130032709	ehpad	EHPAD Residence Fontclair	Association les Sources Provencales	216 Che Departemental 11	13490	Jouques	43.63603	5.64457	04 42 28 60 18		50282731400035
 finess:130032758	hopital	Clinique de la Pointe Rouge USLD	Clinique de la Pointe Rouge	Tra de Regny	13009	Marseille	43.26369	5.42013	04 91 16 33 33		34797966800014
 finess:130032899	ehpad	EHPAD le Garlaban Etb Secondaire EHPAD Saint Maur	Fondation Cos Alexandre Glasberg	129 Av de la Rose	13013	Marseille	43.32802	5.42485	04 91 10 04 04		
-finess:130033129	ehpad	EHPAD la Maison des Collines	CH Louis Brunet d'Allauch	Che des Mille Ecus	13718	Allauch Cedex	43.33633	5.47073	04 91 10 46 46		26130001600076
+finess:130033129	ehpad	EHPAD la Maison des Collines	CH Louis Brunet d'Allauch	Che des Mille Ecus	13718	Allauch	43.33633	5.47073	04 91 10 46 46		26130001600076
 finess:130033178	ehpad	EHPAD du CH Edmond Garcin d'Aubagne	Centre Hospitalier General d'Aubagne	179 Av des Soeurs Gastine	13400	Aubagne	43.29157	5.56353	04 42 84 70 02		26130002400088
 finess:130033228	ehpad	EHPAD du CH de Martigues	Centre Hospitalier de Martigues	Bd du 19 Mars 1962	13500	Martigues	43.42320	5.03895	04 42 43 22 22		26130019800239
-finess:130033269	ehpad	EHPAD Duquesne Site Aix	CH Aix-en-Provence Pertuis	3 Che de la Vierge Noire	13097	Aix en Provence Cedex 2	43.52414	5.42420	04 42 33 50 80		20002932000047
+finess:130033269	ehpad	EHPAD Duquesne Site Aix	CH Aix-en-Provence Pertuis	3 Che de la Vierge Noire	13097	Aix en Provence	43.52414	5.42420	04 42 33 50 80		20002932000047
 finess:130033319	ehpad	Centre Gerontologique Val de Regny (Ex Clinique Pointe Rouge	Clinique de la Pointe Rouge	52 Tra Regny	13009	Marseille	43.26362	5.42029	04 91 09 65 40		34797966800022
 finess:130033418	ehpad	EHPAD Soleil de Provence de l'Agafpa	Agafpa	5 Av du 8 Mai 1945	13850	Greasque	43.43205	5.54592	04 42 12 61 74		
 finess:130033459	ehpad	EHPAD les Jardins de Mirabeau	Association le Foresta	2 Imp Olivier Messiaen	13170	Les Pennes Mirabeau	43.41522	5.27971	04 42 31 48 43		51008482500023
@@ -222,7 +222,7 @@ finess:130035389	handicap_enfants	SESSAD Apar	Assoc Prevention Autisme Recherche
 finess:130035447	residence	EHPA Maison du Soleil	S.a.R.l. la Maison du Soleil	55 Bd Dahdah	13004	Marseille	43.31034	5.39446			
 finess:130035678	handicap_adultes	Foyer de Vie l'Arche de Marseille Site N°1	L'Arche Marseille-Aix	59 Av Saint-Just	13013	Marseille	43.31607	5.40384	04 91 42 07 71		42475671600033
 finess:130035801	handicap_adultes	Maison d'Accueil Specialisee les Chanterelles	Inst Reg Sourds Aveugles de Marseille	5 R Vauvenargues	13007	Marseille	43.28866	5.36873	04 91 39 68 32		77555989100079
-finess:130035850	handicap_adultes	Foyer de Vie de Rognac les Bories	Association Regionale pour Integration	2 Bd Jean Jaures	13655	Rognac Cedex	43.48767	5.22512	04 42 46 42 80		33435347100462
+finess:130035850	handicap_adultes	Foyer de Vie de Rognac les Bories	Association Regionale pour Integration	2 Bd Jean Jaures	13655	Rognac	43.48767	5.22512	04 42 46 42 80		33435347100462
 finess:130035868	residence	Foyer Logement Saint Jean	Pole Gerontologique Intercommunal		13680	Lancon Provence	43.59189	5.12407			
 finess:130035876	handicap_adultes	Foyer de Vie de l'Astree	Association Medico-Sociale de Provence	231 Av Corot	13014	Marseille	43.32588	5.39919	04 96 16 01 80		77556010500089
 finess:130036163	residence	Residence Autonomie Villa Sainte Victoire	Les Jardins de la Sainte Victoire	Qua de la Begude	13710	Fuveau	43.45351	5.54356	04 42 79 54 64		87945206800031
@@ -231,7 +231,7 @@ finess:130036957	domicile	SSIAD Sante et Solidarite des Bouches-du-Rhone	Sante e
 finess:130036965	domicile	SAAD Assistance Familiale	Assistance Familiale	84 R du Rouet	13008	Marseille	43.28166	5.38887	04 91 91 27 27		39408280400037
 finess:130037674	hopital	CH du Vallon Martigues Sld	Centre Hospitalier de Martigues	Bd du 19 Mars 1962	13500	Martigues	43.42320	5.03895	04 42 43 22 22		26130019800221
 finess:130037690	protection	Maison d'Enfants À Caractere Social la Draille	Association Mireille Bernard	13 Mar des Capucins	13001	Marseille	43.29645	5.38066	04 91 54 40 42		34246538200022
-finess:130037807	handicap_adultes	Centre d'Aide par le Travail Elisa 13	Association Ipsis	Imp de la Draille	13793	Aix en Provence Cedex 3	43.49656	5.35189	04 42 90 81 81		33970113800101
+finess:130037807	handicap_adultes	Centre d'Aide par le Travail Elisa 13	Association Ipsis	Imp de la Draille	13793	Aix en Provence	43.49656	5.35189	04 42 90 81 81		33970113800101
 finess:130038029	ehpad	EHPAD l'Escale du Baou	SAS Holdco 3	109 Av de la Jarre	13009	Marseille	43.23502	5.40092	04 91 11 30 00		91008221300034
 finess:130038078	ehpad	EHPAD KORIAN l'Agora	Les Begonias	Rte Departementale 10	13126	Vauvenargues	43.55523	5.58676	04 42 37 85 85		37815842200121
 finess:130038086	domicile	SSIAD ADMR du Roucas (Ex. ADMR du Roucas Vitrolles)	Federation  a.d.M.R. des Bdr	380 Av Archimede	13100	Aix en Provence	43.49016	5.33938	04 42 39 78 51		43420521700020
@@ -258,7 +258,7 @@ finess:130038862	handicap_enfants	SESSAD le Colombier (Es)	Etbsmt Public Communa
 finess:130038870	handicap_enfants	SESSAD les Calanques	Association Regionale pour Integration	300 Bd Sainte Marguerite	13009	Marseille	43.26193	5.41400	04 91 17 02 60		33435347100264
 finess:130038896	handicap_enfants	SESSAD les Bastides	Association Regionale pour Integration	103 Bd de la Valbarelle	13011	Marseille	43.28777	5.44865	04 91 35 15 15		33435347100025
 finess:130038904	handicap_enfants	SESSAD Rattache a l'IME les Cypres	Agapei 13 N-O	Qua la Croix Blanche	13300	Salon de Provence	43.63571	5.11729	04 90 17 03 50		
-finess:130038912	handicap_enfants	SESSAD Rattache a l'IME les Ecureuils	Association Fouque	272 Av de Mazargues	13266	Marseille Cedex 08	43.26208	5.39324	04 91 16 78 98		77556008900028
+finess:130038912	handicap_enfants	SESSAD Rattache a l'IME les Ecureuils	Association Fouque	272 Av de Mazargues	13266	Marseille	43.26208	5.39324	04 91 16 78 98		77556008900028
 finess:130038946	handicap_enfants	SESSAD Cepes Rousset Rattache a l'IME Cepes	Association Edmond Barthelemy	Che Neuf	13790	Rousset	43.48246	5.62232	04 42 29 10 46		77555740800132
 finess:130038961	handicap_enfants	SESSAD les Cadenaux (Ep)	Chs Montperrin	109 Av du Petit Barthelemy	13080	Aix en Provence	43.52146	5.44012	04 91 96 00 48		26130011500498
 finess:130039019	ehpad	EHPAD les Terrasses de Sausset (Ex. EHPAD la Seinche)	Colisee France	7 Av des Trois Communes	13960	Sausset les Pins	43.34010	5.10136	04 42 06 78 25		
@@ -271,7 +271,7 @@ finess:130040819	handicap_adultes	Foyer d'Accueil Medicalise les Capelieres	La B
 finess:130041221	domicile	SSIAD-Pa Arcade	Assoc Arcade Assistances Services	65 Sq Jules Cantini	13006	Marseille	43.28364	5.38829	04 96 11 04 11		44065810200049
 finess:130041635	handicap_adultes	Accueil de Jour Autonome pour Ph les Magnolias	Association Unapei Alpes Provence	26 R Elzeard Rougier	13004	Marseille	43.30935	5.41031	04 91 66 99 92		77555896800365
 finess:130041957	domicile	SSIAD Hopital Saint Joseph pour Personnes Agées	Association Hopital Saint Joseph	29 Bd de Louvain	13008	Marseille	43.27638	5.39320	04 91 80 82 84		
-finess:130041965	domicile	SSIAD Arcole	A.d.a.R. Provence	300 Che de la Croix Verte	13097	Aix en Provence Cedex 2	43.52582	5.40770	04 42 95 28 70		30142373700131
+finess:130041965	domicile	SSIAD Arcole	A.d.a.R. Provence	300 Che de la Croix Verte	13097	Aix en Provence	43.52582	5.40770	04 42 95 28 70		30142373700131
 finess:130042088	domicile	Papi Mami Assistance	Assoc Papi Mami Assistance	68 Av Saint Julien	13012	Marseille	43.30564	5.41812	04 91 93 45 95		40909095800029
 finess:130042146	ehpad	EHPAD les Temps Bleus	SAS les Temps Bleus	19 Bd Pierre Mendes-France	13220	Chateauneuf les Martigues	43.38821	5.17262	04 42 10 25 00		79274277700016
 finess:130042484	ehpad	EHPAD Residence Olympe (Ex.Res. de Trets)	Colisee France	Che de la Seigniere	13530	Trets	43.44866	5.69759	04 13 91 13 60		
@@ -292,7 +292,7 @@ finess:130044001	handicap_enfants	SESSAD Esperanza	Association Medico-Sociale de
 finess:130044027	handicap_enfants	SESSAD Plateforme Autisme Ari Marseille Nord	Association Regionale pour Integration	59 Av de Saint Just	13013	Marseille	43.31607	5.40384	04 91 04 04 21		
 finess:130044324	handicap_adultes	Centre d'Accueil et d'Activite de Jour la Gauthiere	Araimc	140 Che de la Gauthiere	13400	Aubagne	43.32165	5.59355	04 42 32 99 20		77555972700158
 finess:130044340	ehpad	EHPAD KORIAN les Restanques	SAS Medica France	18 Bd Jean Moulin	13920	St Mitre les Remparts	43.45149	5.02102	04 42 06 98 00		34117411801501
-finess:130044662	hopital	Unite Mediterraneenne de Nutrition Site Ccv Valmante	SAS Emeis Cliniques	100 Tra de la Gouffonne	13274	Marseille Cedex 09	43.24709	5.41195	04 94 57 41 86		
+finess:130044662	hopital	Unite Mediterraneenne de Nutrition Site Ccv Valmante	SAS Emeis Cliniques	100 Tra de la Gouffonne	13274	Marseille	43.24709	5.41195	04 94 57 41 86		
 finess:130044670	ehpad	EHPAD les Oliviers de Saint-Jean	Association Habitat et Humanisme Soin	10 R Julien Fabre	13500	Martigues	43.41970	5.00517	04 42 10 68 00		
 finess:130044712	handicap_adultes	EANM les Lilas	Association Unapei Alpes Provence	55 Rte des Camoins	13011	Marseille	43.29695	5.49333	04 91 09 14 17		77555896800605
 finess:130044787	handicap_adultes	Foyer de Vie Cassiopee	Centre Cassiopée	8 Che de Fenestrelle	13400	Aubagne	43.28812	5.56632	04 42 01 64 80		
@@ -305,7 +305,7 @@ finess:130045040	hopital	Aphm Antenne Smur Site du Hia Laveran	Aphm Direction Ge
 finess:130045057	hopital	Hj Psy Secteur 24 CH Martigues	Centre Hospitalier de Martigues	Vla les Pins Anc Rte Marseille	13500	Martigues	43.39765	5.07222	04 42 43 02 88		26130019800288
 finess:130045065	hopital	Hj Psy Secteur 10 CH Martigues	Centre Hospitalier de Martigues	5 R Louison Bobet	13500	Martigues	43.41951	5.03727	04 42 43 28 29		26130019800262
 finess:130045289	handicap_enfants	Plateforme Autisme Ari Marseille Nord	Association Regionale pour Integration	59 Av de Saint-Just	13013	Marseille	43.31607	5.40384	04 91 04 04 21		
-finess:130045321	ehpad	EHPAD Residence Republique Dames	Colisee France	44 Bd des Dames	13202	Marseille Cedex 02	43.30223	5.37142	04 96 17 34 00		
+finess:130045321	ehpad	EHPAD Residence Republique Dames	Colisee France	44 Bd des Dames	13202	Marseille	43.30223	5.37142	04 96 17 34 00		
 finess:130045396	ehpad	EHPAD Joliette (Ex. EHPAD Maison de Fannie Joliette)	Colisee France	4 R d'Urfe	13002	Marseille	43.30846	5.36886	04 91 19 91 00		48008096901035
 finess:130045412	handicap_adultes	Foyer de Vie Ciotel le Cap	Ciotel le Cap	Corniche du Liouquet	13600	La Ciotat	43.18267	5.66607	04 42 01 64 80		
 finess:130045453	domicile	SAAD Mtdg	Mtdg	35 R Roger Renzo	13008	Marseille	43.27788	5.39418	04 91 70 08 00		75267734400026
@@ -318,7 +318,7 @@ finess:130046790	domicile	SAAD Ory Pierre - Age d'Or Services	Ory Pierre - Age d
 finess:130046907	ehpad	EHPAD la Bastide des Mejeans	Association des Foyers de Province	112 Che des Mejeans	13122	Ventabren	43.54830	5.27562	04 65 15 30 10		77555968500687
 finess:130046923	jour	Accueil de Jour de l'EHPAD les Jardins de Mirabeau	Association le Foresta	3 Av des Bastides	13170	Les Pennes Mirabeau	43.40933	5.30756	04 42 31 48 43		51008482500031
 finess:130046956	protection	MECS Acte 13	Acte 13	350 Rte des Milles	13090	Aix en Provence	43.51004	5.43550	04 42 52 54 54		44109269900046
-finess:130046972	protection	MECS la Galipiote	Ass. les Dames de la Providence	34 Av de la Viste	13315	Marseille Cedex 15	43.35522	5.35741	04 91 78 01 58		78281262200499
+finess:130046972	protection	MECS la Galipiote	Ass. les Dames de la Providence	34 Av de la Viste	13315	Marseille	43.35522	5.35741	04 91 78 01 58		78281262200499
 finess:130046980	protection	MECS l'Escale Saint Charles	Assoc  Aide Jeunes Travailleurs	3 R Palestro	13003	Marseille	43.30510	5.38122	04 91 07 80 00		77555974300064
 finess:130046998	protection	Sevice Educatif Adaptation Progressif Seap	Association Fouque	10 Av des Caillols	13012	Marseille	43.30402	5.42330	04 95 08 00 50		77556008900101
 finess:130047004	protection	Dmef Maison les Noisetiers	Direction des Maisons de l'Enfance	10 Bd Polo	13013	Marseille	43.32231	5.41006	04 13 31 02 46		22130001501823
@@ -342,7 +342,7 @@ finess:130048341	hopital	Hj Saint Martin Sport Marseille	Clinique Saint Martin M
 finess:130048374	domicile	SAAD Domidom Services Marseille	SARL Domidom Services	22 R du Commandant Rolland	13008	Marseille	43.27751	5.38266	04 91 79 99 91		44239603200132
 finess:130048390	domicile	SAAD Bonheurs de la Vie	Bonheurs de la Vie	46 Av de Saint Barnabe	13012	Marseille	43.30412	5.41182			50327155300029
 finess:130048432	domicile	SAAD Adhap Services a Fleur d'Age	A Fleur d'Age	59 Av Mal Foch	13004	Marseille	43.29841	5.40311			49791945600036
-finess:130048457	domicile	SAAD Aad France Presence	Aad France Presence	75 R Marcelin Berthelot	13858	Aix en Provence Cedex 3	43.49323	5.36939			44386706400273
+finess:130048457	domicile	SAAD Aad France Presence	Aad France Presence	75 R Marcelin Berthelot	13858	Aix en Provence	43.49323	5.36939			44386706400273
 finess:130048473	domicile	SAAD 13 Handicap et Seniors Services Plus	13 Handicap et Seniors Services Plus	10 R Marechal Foch	13600	La Ciotat	43.17509	5.60745			75322735400010
 finess:130048481	domicile	SAAD Abcd - Saint Joseph	Aide Bien Etre et Confort au Domicile	43 Che de l'Armee d'Afrique	13005	Marseille	43.29032	5.40633	04 91 50 74 18		45241807200040
 finess:130048507	domicile	SAAD Adelaide Services	Adelaide Services	218 R d'Endoume	13007	Marseille	43.28537	5.35999			51238732500024
@@ -372,11 +372,11 @@ finess:130049067	domicile	SAAD C et E Services	C et E Services	1 Av les Arenas	1
 finess:130049083	domicile	SAAD Casap du Canton Vert	Casap du Canton Vert	20 Av Frederic Chevillon	13380	Plan de Cuques	43.34538	5.46130			50472814800025
 finess:130049109	domicile	SAAD Cassis Domicile Services	Cassis Domicile Services	9 Av Victor Hugo	13260	Cassis	43.21432	5.53857			41768836300031
 finess:130049125	domicile	SAAD CCAS Auriol	CCAS Auriol	Pl de la Liberation	13390	Auriol	43.36934	5.63444			26620427000083
-finess:130049133	domicile	SAAD CCAS Marseille	C.C.a.S. de Marseille	50 R de Ruffi	13331	Marseille Cedex 03	43.31179	5.37134			26130236800301
+finess:130049133	domicile	SAAD CCAS Marseille	C.C.a.S. de Marseille	50 R de Ruffi	13331	Marseille	43.31179	5.37134			26130236800301
 finess:130049174	domicile	SAAD CCAS Roquevaire	CCAS Roquevaire	Bd Piot	13360	Roquevaire	43.34886	5.60308			26130179000018
 finess:130049216	domicile	SAAD Dolce Service Cde-Sap	Cde-Sap	7 R Gaston de Flotte	13012	Marseille	43.29591	5.42366			43271957300037
 finess:130049232	domicile	SAAD Viva Services Cenimmasud	Cenimmasud	40 Imp des Cigales	13360	Roquevaire	43.34495	5.60568	04 91 82 16 86		78882674100027
-finess:130049240	domicile	SAAD CIAS Pays de Martigues	CIAS Pays de Martigues	Av Louis Sammut	13692	Martigues Cedex	43.40640	5.04941			26130126100010
+finess:130049240	domicile	SAAD CIAS Pays de Martigues	CIAS Pays de Martigues	Av Louis Sammut	13692	Martigues	43.40640	5.04941			26130126100010
 finess:130049265	domicile	SAAD Melusines Services	SARL Melusine et Max	R Auguste Fabre	13250	St Chamas	43.55027	5.03202	04 90 56 76 97		51535897600022
 finess:130049281	domicile	SAAD Age et Perspectives Marseille	Age et Perspectives Marseille	30 a  Rue de Village	13006	Marseille	43.28831	5.38483	04 78 24 95 95		89986280900014
 finess:130049307	domicile	SAAD Domino Services Mrs	Domino Services Mrs	26 Bd Baille	13006	Marseille	43.28669	5.38719			51752927700041
@@ -424,7 +424,7 @@ finess:130050214	domicile	SAAD Pvsa Domicile	Pvsa Domicile	10 R Trois Freres Car
 finess:130050230	domicile	SAAD Tendre Une Main Marseille 8	Tendre Une Main	155 R du Commandant Rolland	13008	Marseille	43.26799	5.37917			54000887700065
 finess:130050263	domicile	SAAD en Choeur S.a.J	Association Saj	1 Bd de Compostelle	13012	Marseille	43.31883	5.42828	04 91 44 07 73		48004669700052
 finess:130050289	domicile	SAAD Safs SAS	Safs SAS	684 Che du Quitin	13300	Salon de Provence	43.62899	5.08958			78876080900012
-finess:130050305	domicile	SAAD Saga	Saga	100 R des 4 Termes	13685	Aubagne Cedex	43.28830	5.59807			41402590800024
+finess:130050305	domicile	SAAD Saga	Saga	100 R des 4 Termes	13685	Aubagne	43.28830	5.59807			41402590800024
 finess:130050321	domicile	SAAD Services et Vous	Services et Vous	R Paul Langevin	13013	Marseille	43.34149	5.43194			52173903700013
 finess:130050339	domicile	SAAD Soins Assistance	Association Soins Assistance	1 R Albert Cohen	13016	Marseille	43.36221	5.33639			32487164900111
 finess:130050354	domicile	SAAD Solutions Domicile	Solutions Domicile	14 Pont de l'Etoile	13360	Roquevaire	43.33469	5.59113			49809581900013
@@ -433,7 +433,7 @@ finess:130050487	ehpad	EHPAD Residence Sainte Marthe	Chateau Saint Joseph de Fon
 finess:130050701	ehpad	Les Jardins de Saint-Mauront	SARL Sequoia	27 R Collin	13003	Marseille	43.31505	5.37859			
 finess:130050842	hopital	Clinique Saint Michel Centre de Jour	Clinique Saint Michel	314 Av Marcel Pagnol	13400	Aubagne	43.29562	5.57227	04 86 36 14 09		38039337100048
 finess:130050867	domicile	SAAD Majordome Services	Majordome Services	27 Bd Rabatau	13008	Marseille	43.27388	5.39325	04 91 75 73 20		50237874800011
-finess:130051055	residence	Residence Autonomie Foyer des Accates	A.P.E.P.S	63 Rte des Camoins	13396	Marseille Cedex 11	43.29709	5.49415	04 86 01 26 40		45233933600029
+finess:130051055	residence	Residence Autonomie Foyer des Accates	A.P.E.P.S	63 Rte des Camoins	13396	Marseille	43.29709	5.49415	04 86 01 26 40		45233933600029
 finess:130051063	protection	Dispositif d'Insertion Sociale Mna	Croix Rouge Francaise	76 Bd Rabatau	13008	Marseille	43.27511	5.39538	09 70 68 33 20		77567227236383
 finess:130051303	hopital	Sld Centre Cardio Vasculaire Valmante	SAS Emeis Cliniques	100 Tra de la Gouffonne Rte Cassis	13009	Marseille	43.24709	5.41195	04 91 17 18 19		30116075000420
 finess:130051709	residence	Residence Autonomie Reine Jeanne	Association des Foyers de Province	120 Che des Mejeans	13122	Ventabren	43.54830	5.27562	04 65 15 31 10		77555968500695
@@ -597,17 +597,17 @@ finess:130780893	residence	Residence Cantagai	Habitat Pluriel	2 R des Trissonnes
 finess:130780919	residence	Residence l'Oustaou	C.C.a.S. de la Roque-d'Antheron	R du Temple	13640	La Roque d Antheron	43.71518	5.31223	04 42 50 42 61		26130173300034
 finess:130781065	hopital	Clinique Psychiatrique la Jauberte	Clinique Psychiatrique la Jauberte	930 Rte de Berre	13100	Aix en Provence	43.53565	5.40588	04 42 52 50 50		72162085400019
 finess:130781156	residence	Residence Autonomie Lou Paradou	Association Habitat et Humanisme Soin	26 Av de l'Europe	13090	Aix en Provence	43.52391	5.43648	04 42 59 26 37		42157582000715
-finess:130781164	handicap_enfants	Institut Medico-Educatif les Parons	Association des Parons	2270 Rte d'Eguilles	13097	Aix en Provence Cedex 2	43.54292	5.40445	04 42 20 09 81		78268616600011
+finess:130781164	handicap_enfants	Institut Medico-Educatif les Parons	Association des Parons	2270 Rte d'Eguilles	13097	Aix en Provence	43.54292	5.40445	04 42 20 09 81		78268616600011
 finess:130781248	protection	Maison d'Enfants Saint Michel	Association Saint-Michel	19 Av Marcel Pagnol	13090	Aix en Provence	43.52735	5.42422	04 42 20 21 02		78268619000029
 finess:130781263	handicap_enfants	Dispositif ITEP Saint Yves	Association Moissons Nouvelles	1085 Che Fontaine des Tuiles	13100	Aix en Provence	43.55770	5.48036	04 42 23 10 66		77567243900228
 finess:130781297	ehpad	EHPAD Residence les Terrasses de la Pioline (Ex. Opalines)	SAS Sgmr	330 Petite Route des Milles	13090	Aix en Provence	43.51234	5.40419	04 42 20 04 26		
 finess:130781347	ehpad	EHPAD l'Ecrin des Collines (Ex. EHPAD la Provence)	SAS la Provence	308 Che de Barbaraou	13190	Allauch	43.32002	5.49898	04 91 68 21 79		44045145800028
 finess:130781438	hopital	Clinique de Provence Bourbonne	Clinique de Provence Bourbonne	Rte de Toulon	13400	Aubagne	43.28372	5.59455	04 42 84 53 53		06780345200019
-finess:130781453	ehpad	EHPAD Residence la Maison de Fannie	SARL Aubagne	205 Imp Dorian - Route de Toulon	13785	Aubagne Cedex	43.28372	5.59455	04 42 84 54 86		49840668500012
+finess:130781453	ehpad	EHPAD Residence la Maison de Fannie	SARL Aubagne	205 Imp Dorian - Route de Toulon	13785	Aubagne	43.28372	5.59455	04 42 84 54 86		49840668500012
 finess:130781461	ehpad	Residence les Jardins de Beauvallon (Ex EHPAD la Bretagne)	SARL la Bretagne Orpea	105 Che de Morgiou	13009	Marseille	43.24117	5.40692	04 91 16 24 00		30471145000037
-finess:130781479	hopital	Hopital Prive la Casamance	Hopital Prive la Casamance	33 Bd des Farigoules	13675	Aubagne Cedex	43.27636	5.53118	04 91 88 40 00		05680311700011
+finess:130781479	hopital	Hopital Prive la Casamance	Hopital Prive la Casamance	33 Bd des Farigoules	13675	Aubagne	43.27636	5.53118	04 91 88 40 00		05680311700011
 finess:130781487	ehpad	EHPAD Altaïa (Ex. Castel Roseraie)	Castel Roseraie	401 Chemin du Camp de Sarlier	13400	Aubagne	43.29465	5.58711	04 42 03 15 67		30523394200013
-finess:130781503	ehpad	EHPAD Chateau de l'Aumone	SARL le Chateau de l'Aumone	Rte Camp Major Cd 2	13681	Aubagne Cedex	43.29237	5.56949	04 42 03 38 20		32087962000013
+finess:130781503	ehpad	EHPAD Chateau de l'Aumone	SARL le Chateau de l'Aumone	Rte Camp Major Cd 2	13681	Aubagne	43.29237	5.56949	04 42 03 38 20		32087962000013
 finess:130781537	ehpad	EHPAD KORIAN Val Pre (Ex. l'Hermitage)	SAS Medica France	13 Bd Val Pre	13400	Aubagne	43.29907	5.56759	04 42 72 11 40		34117411801188
 finess:130781552	protection	Centre Educatif Scolaire et Technique la Louve	Association Fouque	936 Rte de la Louve	13400	Aubagne	43.30707	5.56033	04 42 18 51 00		77556008900119
 finess:130781594	hopital	Clinique Saint Michel	Clinique Saint Michel	Rte d'Eoures	13400	Aubagne	43.30388	5.54977	04 42 03 39 80		38039337100030
@@ -616,7 +616,7 @@ finess:130781644	ehpad	EHPAD Public Autonome Communal le Chateau	Etablissement P
 finess:130781669	ehpad	EHPAD la Bastide du Grand Vallat (Ex. Chateau de la Malle)	SAS le Chateau de la Malle	33 R Alain Colas	13320	Bouc Bel Air	43.43795	5.41058	04 42 22 00 03		52066422800068
 finess:130781743	ehpad	EHPAD la Soubeyrane	Maison de Retraite Publique de Cassis	10 Av Dr Emmanuel Agostini	13260	Cassis	43.21556	5.53901	04 42 01 97 97		26130003200016
 finess:130781768	hopital	Clinique des Deux Lions	Centre Medical Dietetique les Palmiers	119 Av de l'Europe	13300	Salon de Provence	43.64217	5.10199	04 13 93 18 00		06380403300023
-finess:130781834	hopital	Centre de Reeducation Fonctionnelle Notre Dame du Bon Voyage	Notre Dame du Bon Voyage	8 Av Frederic Mistral	13708	La Ciotat Cedex	43.18159	5.61229	04 42 08 72 72		06580559000018
+finess:130781834	hopital	Centre de Reeducation Fonctionnelle Notre Dame du Bon Voyage	Notre Dame du Bon Voyage	8 Av Frederic Mistral	13708	La Ciotat	43.18159	5.61229	04 42 08 72 72		06580559000018
 finess:130781875	handicap_enfants	Institut Medico-Educatif la Pepiniere	Arpejh	545 Che de la Pepiniere	13600	La Ciotat	43.19164	5.59765	04 42 83 50 22		31268226300016
 finess:130781909	protection	Maison d'Enfants l'Eau Vive	Assoc. les Amis de l'Eau Vive	Mln du Pont	13111	Coudoux	43.54186	5.25959	04 42 28 80 95		78278785700013
 finess:130781917	hopital	Clinique Provence Azur	Fourques Ouest Provence Azur	205 Route de Berre	13510	Éguilles	43.54103	5.36931	04 42 28 28 28		68162104100018
@@ -627,8 +627,8 @@ finess:130782048	ehpad	EHPAD Residence Saint Antoine	SARL Maissena	18 R de l'Ega
 finess:130782097	hopital	Centre de Sibourg	Centre de Sibourg	1330 Che d'Eguilles	13090	Aix en Provence	43.55521	5.40411	04 42 17 50 50		41328289800027
 finess:130782113	ehpad	EHPAD Un Jardin Ensoleille-Lambesc (Ex l'Ensouleiado)	Etb. Pub Intercom Un Jardin Ensoleille	5 Rte de Caireval	13410	Lambesc	43.65763	5.26618	04 42 92 72 14		20007618000039
 finess:130782139	ehpad	EHPAD le Felibrige À Marignane	Maison de Retraite Publique Marignane	9 R de Figueras	13700	Marignane	43.42034	5.20734	04 42 88 48 69		26130018000021
-finess:130782147	hopital	Clinique Generale de Marignane	Clinique Generale de Marignane	Av General Raoul Salan	13721	Marignane Cedex	43.40436	5.21668	04 42 78 45 00		71162102900018
-finess:130782162	hopital	Clinique de Martigues	Clinique de Martigues	9 R Edouard Amavet	13691	Martigues Cedex	43.40133	5.05301	04 42 35 42 35		57162073100018
+finess:130782147	hopital	Clinique Generale de Marignane	Clinique Generale de Marignane	Av General Raoul Salan	13721	Marignane	43.40436	5.21668	04 42 78 45 00		71162102900018
+finess:130782162	hopital	Clinique de Martigues	Clinique de Martigues	9 R Edouard Amavet	13691	Martigues	43.40133	5.05301	04 42 35 42 35		57162073100018
 finess:130782261	handicap_enfants	ITEP les Cadeneaux (Ep)	Chs Montperrin	109 Av du Petit Barthelemy	13100	Aix en Provence	43.52146	5.44012	04 91 96 00 48		26130011500480
 finess:130782303	hopital	Clinique Valdonne	SAS KORIAN Sante	Av Elie Garro	13124	Peypin	43.39185	5.57572	04 42 36 14 00		65552024500177
 finess:130782329	residence	Maison de Retraite l'Elysee	SARL la Rose d'Or	131 Av Frederic Mistral	13380	Plan de Cuques	43.35188	5.47453	04 91 68 06 72		31368155300019
@@ -636,7 +636,7 @@ finess:130782410	ehpad	EHPAD  Caire Val (Ex. EHPAD Mgen Institut Bouquet)	Mgen A
 finess:130782436	handicap_adultes	ESAT la Farigoule	Ass Aide aux Handicapes la Farigoule	2 R du Pigeonnier	13640	La Roque d Antheron	43.71249	5.30836	04 42 50 43 49		78276349400013
 finess:130782444	hopital	Clinique du Chateau de Florans	Clinique du Chateau de Florans	Pl Louis Auguste de Forbin	13640	La Roque d Antheron	43.71648	5.31151	04 42 95 75 00		53883432600018
 finess:130782451	hopital	Le Mediterranee Clinique de Soins de Suite du Castellas	Le Mediterranee le Castellas	Bd Kennedy Quartier le Pijoret	13640	La Roque d Antheron	43.71557	5.30708	04 42 50 78 00		63698064100022
-finess:130782485	ehpad	EHPAD l'Age d'Or (Ex. Mrpi Roquevaire-Auriol)	Mrp Intercommunale Roquevaire- Auriol	36 Av des Allies	13717	Roquevaire Cedex	43.34934	5.60363	04 42 04 25 70		26130289700010
+finess:130782485	ehpad	EHPAD l'Age d'Or (Ex. Mrpi Roquevaire-Auriol)	Mrp Intercommunale Roquevaire- Auriol	36 Av des Allies	13717	Roquevaire	43.34934	5.60363	04 42 04 25 70		26130289700010
 finess:130782493	hopital	SSR Clinique Saint Laurent	Colisee France	316 Qua du Repos	13360	Roquevaire	43.34486	5.60295	04 42 84 50 50		48008096900219
 finess:130782501	handicap_enfants	Institut Medico-Educatif Cepes	Association Edmond Barthelemy	Che Neuf	13790	Rousset	43.48246	5.62232	04 42 29 10 40		
 finess:130782519	ehpad	EHPAD Un Jardin Ensoleille - St Cannat (Ex. Jardin d'Automne	Etb. Pub Intercom Un Jardin Ensoleille	Av Pasteur	13760	St Cannat	43.62160	5.29538	04 42 57 36 60		20007618000021
@@ -661,7 +661,7 @@ finess:130783491	handicap_adultes	ESAT des Catalans	Institut Depart Develop de l
 finess:130783509	handicap_adultes	Foyer les Violettes	Araimc	45 Av du Docteur Franceschi	13012	Marseille	43.30802	5.43962	04 91 88 28 40		
 finess:130783517	protection	MECS Charles et Gabrielle Servel	Assoc la Caravelle	303 Prom Corniche Kennedy	13007	Marseille	43.28246	5.36251	04 91 52 02 86		32140712400031
 finess:130783665	hopital	Clinique de Bonneveine	Association Bonneveine Saint Joseph	89 Bd du Sablier	13008	Marseille	43.25039	5.38216	04 96 14 14 14		
-finess:130783699	handicap_enfants	Institut Medico-Educatif les Ecureuils	Association Fouque	272 Av de Mazargues	13266	Marseille Cedex 08	43.26208	5.39324	04 91 16 78 98		77556008900028
+finess:130783699	handicap_enfants	Institut Medico-Educatif les Ecureuils	Association Fouque	272 Av de Mazargues	13266	Marseille	43.26208	5.39324	04 91 16 78 98		77556008900028
 finess:130783749	ehpad	EHPAD Notre Maison	Croix Rouge Francaise	640 Av de Mazargues	13008	Marseille	43.25007	5.39590	04 91 40 05 39		77567227231962
 finess:130783756	residence	Residence Roy d'Espagne	Entraide	1 All Albeniz	13008	Marseille	43.24063	5.38499	04 91 73 46 44		77555970100021
 finess:130783764	hopital	Clinique Mon Repos	SAS Emeis Cliniques	67 Bd Leau Chateau de Bonneveine	13008	Marseille	43.25434	5.38177	04 91 22 21 20		30116075000537
@@ -669,18 +669,18 @@ finess:130783798	residence	Residence les Oliviers	Comite d'Action Sociale Israel
 finess:130783863	protection	MECS Costebel	Fondation Baccuet	392 R Paradis	13008	Marseille	43.27697	5.38363	04 91 77 23 73		78291140800014
 finess:130783889	handicap_enfants	Institut Medico-Educatif Valbrise	Association Medico-Sociale de Provence	1 Bd de la Pomme	13011	Marseille	43.29257	5.45098	04 91 45 63 40		77556010500097
 finess:130783897	handicap_enfants	ITEP Sanderval Ep	Association Regionale pour Integration	20 Bd des Salyens	13008	Marseille	43.23438	5.36559	04 91 23 05 70		
-finess:130783921	protection	Maison d'Enfants les Saints Anges	Association Fouque	272 Av de Mazargues	13266	Marseille Cedex 08	43.26208	5.39324	04 91 16 02 20		77556008900069
+finess:130783921	protection	Maison d'Enfants les Saints Anges	Association Fouque	272 Av de Mazargues	13266	Marseille	43.26208	5.39324	04 91 16 02 20		77556008900069
 finess:130783947	handicap_enfants	Institut Medico-Educatif les Tamaris	Association Unapei Alpes Provence	62 Av de Hambourg	13008	Marseille	43.25159	5.38725	04 91 73 47 03		77555896800159
 finess:130783954	handicap_adultes	ESAT le Rouet	Association Medico-Sociale de Provence	54 R Gaston de Flotte	13012	Marseille	43.29663	5.42671	04 13 62 01 42		77556010500188
-finess:130784002	ehpad	EHPAD Bon Pasteur	Congregation du Bon Pasteur	23 Che de la Colline Saint-Joseph	13406	Marseille Cedex 09	43.25313	5.41490	04 91 41 39 68		78292353600018
+finess:130784002	ehpad	EHPAD Bon Pasteur	Congregation du Bon Pasteur	23 Che de la Colline Saint-Joseph	13406	Marseille	43.25313	5.41490	04 91 41 39 68		78292353600018
 finess:130784051	hopital	Hopital Prive Clairval	Hopital Prive Clairval	317 Bd du Redon	13009	Marseille	43.24802	5.42392	08 26 66 69 68		42389994700018
 finess:130784085	hopital	Clinique l'Emeuraude	SAS Clinique l'Emeraude	34 Tra de la Seigneurie Mazargues	13009	Marseille	43.24168	5.40861	04 91 40 90 00		06180009000013
 finess:130784168	handicap_enfants	IME le Paradou	Sauvegarde 13	179 Av de la Panouse	13009	Marseille	43.25563	5.43407	04 91 82 09 99		77555971900080
 finess:130784184	handicap_enfants	Etablissement Enfants Ado Polyhandicapes Tamaris-Amandiers	Association Unapei Alpes Provence	62 Av de Hambourg	13008	Marseille	43.25159	5.38725	04 91 73 47 03		77555896800159
 finess:130784218	protection	MECS Rochefonds	Association Fouque	21 Che Colline Saint Joseph	13009	Marseille	43.25313	5.41490	04 91 17 44 50		77556008900127
-finess:130784234	hopital	Aphm Hopitaux Sud Sainte Marguerite	Aphm Direction Generale	270 Bd de Sainte Marguerite	13274	Marseille Cedex 09	43.26252	5.41269	04 91 38 00 00		26130008100138
+finess:130784234	hopital	Aphm Hopitaux Sud Sainte Marguerite	Aphm Direction Generale	270 Bd de Sainte Marguerite	13274	Marseille	43.26252	5.41269	04 91 38 00 00		26130008100138
 finess:130784242	ehpad	EHPAD la Salette Montval	Association Saint Joseph - Seniors	93 Che Joseph Aiguier	13009	Marseille	43.25090	5.41346	04 91 17 00 60		50109469200099
-finess:130784259	hopital	Aphm Hopitaux Sud Salvator	Aphm Direction Generale	249 Bd de Sainte Marguerite	13274	Marseille Cedex 09	43.26337	5.41111	04 91 38 00 00		26130008100120
+finess:130784259	hopital	Aphm Hopitaux Sud Salvator	Aphm Direction Generale	249 Bd de Sainte Marguerite	13274	Marseille	43.26337	5.41111	04 91 38 00 00		26130008100120
 finess:130784267	handicap_enfants	Dispositif ITEP Serena	Serena	35 Av de la Panouse	13009	Marseille	43.25718	5.42232	04 91 17 10 84		77555948700092
 finess:130784291	hopital	Clinique des Trois Cypres	Clinique des Trois Cypres	Bd des Candolles	13821	La Penne sur Huveaune	43.28011	5.50832	08 26 30 16 01		37787010000023
 finess:130784325	handicap_adultes	ESAT Vert Pre	Sauvegarde 13	135 Bd de Sainte-Marguerite	13009	Marseille	43.26706	5.40807	04 91 75 82 60		77555971900114
@@ -695,16 +695,16 @@ finess:130784473	ehpad	EHPAD la Villa des Poetes	SAS la Villa des Poetes	90 R Fr
 finess:130784507	residence	Residence Saint-Tronc	C.C.a.S. de Marseille	273 Bd Paul Claudel	13010	Marseille	43.27008	5.42247	04 91 75 01 64		26130236800160
 finess:130784531	protection	Maison d'Enfants la Reynarde	Association Medico-Sociale de Provence	131 Av de Saint-Menet	13011	Marseille	43.28934	5.49730	04 91 18 81 42		77556010500113
 finess:130784572	handicap_enfants	Dispositif Integre	Inst Reg Sourds Aveugles de Marseille	Tra des Fabres	13011	Marseille	43.30211	5.49986	04 91 18 82 70		77555989100020
-finess:130784598	hopital	Clinique Saint Martin Marseille	Clinique Saint Martin Marseille	183 Rte des Camoins	13396	Marseille Cedex 11	43.29760	5.49566	04 91 27 30 31		06580406400049
-finess:130784606	hopital	Clinique Saint Roch Montfleuri	Saint Roch Montfleuri	160 Rte des Camoins	13396	Marseille Cedex 11	43.30000	5.50244	04 91 43 01 20		05480557700027
+finess:130784598	hopital	Clinique Saint Martin Marseille	Clinique Saint Martin Marseille	183 Rte des Camoins	13396	Marseille	43.29760	5.49566	04 91 27 30 31		06580406400049
+finess:130784606	hopital	Clinique Saint Roch Montfleuri	Saint Roch Montfleuri	160 Rte des Camoins	13396	Marseille	43.30000	5.50244	04 91 43 01 20		05480557700027
 finess:130784689	handicap_enfants	Ditep les Bastides	Association Regionale pour Integration	103 Bd de la Valbarelle	13011	Marseille	43.28777	5.44865	04 91 35 15 15		33435347100744
 finess:130784697	hopital	Clinique des Quatre Saisons	Clinique des Quatre Saisons	165 Rte des Camoins	13011	Marseille	43.30096	5.50349	04 91 43 00 94		63552064600020
 finess:130784713	hopital	Hopital Prive Marseille Beauregard Vert Coteau	Hp Marseille Beauregard Vert Coteau	12 Imp du Lido	13012	Marseille	43.31326	5.41102	04 91 12 13 14		43797085800019
-finess:130784739	ehpad	EHPAD Public le Petit Bosquet	Centre Gerontologique Departemental	176 Av de Montolivet	13375	Marseille Cedex 12	43.31166	5.41046	04 91 12 74 00		26130005700013
+finess:130784739	ehpad	EHPAD Public le Petit Bosquet	Centre Gerontologique Departemental	176 Av de Montolivet	13375	Marseille	43.31166	5.41046	04 91 12 74 00		26130005700013
 finess:130784747	ehpad	EHPAD Residence la Roseraie	SAS Sgmr	283 Av de Montolivet	13012	Marseille	43.31688	5.41598	04 91 06 09 27		
 finess:130784754	ehpad	EHPAD la Bastide Saint Jean	La Bastide Saint Jean	341 Av de Montolivet	13012	Marseille	43.31810	5.42038	04 91 66 25 10		06080096800012
 finess:130784762	residence	Maison de Retraite Asile Marcel la Constance	Association de l'Asile Marcel	16 Bd Henri Fabre	13012	Marseille	43.30608	5.41498	04 91 27 34 00		78294715400012
-finess:130784812	hopital	Clinique Saint Barnabe	Clinique Saint Barnabe	72 Che de Fontainieu Qua St Joseph	13312	Marseille Cedex 14	43.34652	5.38274	08 26 66 69 70		40871196800029
+finess:130784812	hopital	Clinique Saint Barnabe	Clinique Saint Barnabe	72 Che de Fontainieu Qua St Joseph	13312	Marseille	43.34652	5.38274	08 26 66 69 70		40871196800029
 finess:130784820	ehpad	EHPAD les Jardins d'Haiti Maison a Vivre	Association Nos Vieux Jours	7 Sq Hopkinson	13004	Marseille	43.29811	5.40619	04 91 34 62 99		78294723800013
 finess:130784838	ehpad	Residence Saint Barnabe	SAS Alph Age Gestion	32 Bd Garoutte	13012	Marseille	43.30729	5.41345	04 91 23 75 00		34918573600239
 finess:130784903	hopital	Clinique la Phoceanne	Clinique la Phoceanne	143 Rte des Trois Lucs	13012	Marseille	43.30457	5.47387	04 91 18 08 08		39447843200013
@@ -725,7 +725,7 @@ finess:130786015	hopital	Clinique Valfleur	Clinique Valfleur	Rte d'Enco de Botte
 finess:130786023	hopital	Clinique Cap Ferrieres	KORIAN Saint Bruno	Bd du 19 Mars 1962	13500	Martigues	43.42320	5.03895	04 91 43 48 09		75058892300037
 finess:130786247	hopital	Clinique Psychiatrique des Trois Lucs	SAS Emeis Cliniques	28 Tra de la Salette	13012	Marseille	43.31389	5.46884	08 26 10 65 00		30116075000396
 finess:130786296	hopital	Clinique de Soins de Suite et Readaptation la Pagerie	Clin Soins de Suite Readapt la Pagerie	Che des Rascous	13190	Allauch	43.34513	5.47630	04 91 05 52 52		07380146600019
-finess:130786361	hopital	Hopital Prive de Provence	Polyclin Parc Rambot Hop Priv Provence	235 All Nicolas de Stael	13595	Aix en Provence Cedex 3	43.50251	5.43752	04 42 33 88 00		30358905500035
+finess:130786361	hopital	Hopital Prive de Provence	Polyclin Parc Rambot Hop Priv Provence	235 All Nicolas de Stael	13595	Aix en Provence	43.50251	5.43752	04 42 33 88 00		30358905500035
 finess:130786445	hopital	Maternite Catholique de Provence l'Etoile	Maternite Catholique Provence l'Etoile	Rte Departementale 14	13080	Aix en Provence	43.52985	5.44738	04 42 17 07 17		30247736900011
 finess:130786502	residence	Residence l'Eveche	C.C.a.S. de Marseille	60 R de l'Eveche	13002	Marseille	43.29977	5.36660	04 91 91 13 53		26130236800111
 finess:130786569	hopital	Hj Calypso	Association Regionale pour Integration	Av St Jsut Domaine Hippone 59	13013	Marseille	43.34998	5.43385	04 91 02 70 59		33435347100868
@@ -737,7 +737,7 @@ finess:130786825	residence	La Maison du Legionnaire	Assoc la Maison du Legionnai
 finess:130786858	residence	Maison de Retraite la Forezienne	SAS la Souvenance	52 Che de Rousset	13013	Marseille	43.35179	5.42263	04 91 66 02 64		50955467100016
 finess:130786874	handicap_enfants	Ets Enfants/Ado Polyhandicapes Germaine Poinso Chapuis	Association Regionale pour Integration	Pln de Beaumont	13720	Belcodene	43.41872	5.60925	04 42 70 65 65		33435347100108
 finess:130786890	hopital	Hopital de Jour le Relais Serena	Serena	249 Bd Sainte Marguerite	13009	Marseille	43.26337	5.41111	04 91 17 10 61		77555948700142
-finess:130786924	hopital	Institut Universitaire de Readaptation Valmante Sud	Ugecam Paca Corse Siege	42 Bd de la Gaye	13275	Marseille Cedex 09	43.25870	5.41215	08 26 46 46 66		43017105800398
+finess:130786924	hopital	Institut Universitaire de Readaptation Valmante Sud	Ugecam Paca Corse Siege	42 Bd de la Gaye	13275	Marseille	43.25870	5.41215	08 26 46 46 66		43017105800398
 finess:130786932	hopital	Centre de Reeducation Paul Cezanne	Centre de Reeducation Paul Cezanne	929 Rte de Gardanne	13105	Mimet	43.42214	5.51607	04 42 65 61 00		34808659600015
 finess:130786973	hopital	Clinique Psychiatrique Mediazur	Clinique Psychiatrique Mediazur	1100 Av Sainte Baume Qua des Boyers	13720	La Bouilladisse	43.38905	5.65354	04 42 62 97 93		38030055800018
 finess:130787021	handicap_adultes	Foyer de Vie les Genets	Association Unapei Alpes Provence	205 Av de la Panouse	13009	Marseille	43.25582	5.43717	04 91 82 09 29		
@@ -785,9 +785,9 @@ finess:130798119	handicap_adultes	ESAT les Ormeaux	Association Unapei Alpes Prov
 finess:130798150	ehpad	EHPAD Residence Marignane	SAS Marigo	22 Av des Combattants d'Afn	13700	Marignane	43.40904	5.21975	04 42 77 02 20		99060827500022
 finess:130798291	handicap_adultes	Foyer les Acacias du Centre d'Aide par le Travail les Ormeau	Association Unapei Alpes Provence	1 R Bis de Nice	13120	Gardanne	43.45838	5.47335	04 42 22 84 44		77555896800191
 finess:130798309	residence	Residence Frais Vallon	C.C.a.S. de Marseille	52 Av de Frais Vallon	13013	Marseille	43.32477	5.43125	04 91 06 38 12		26130236800202
-finess:130798333	hopital	CH d'Allauch Sld	CH Louis Brunet d'Allauch	Che des Mille Ecus	13718	Allauch Cedex	43.33633	5.47073	04 91 10 46 46		26130001600027
+finess:130798333	hopital	CH d'Allauch Sld	CH Louis Brunet d'Allauch	Che des Mille Ecus	13718	Allauch	43.33633	5.47073	04 91 10 46 46		26130001600027
 finess:130798341	handicap_adultes	ESAT Leon Berenger	Sauvegarde 13	4 R Gabriel Marie	13010	Marseille	43.28417	5.40183	04 91 29 64 30		77555971900106
-finess:130798358	hopital	USLD Duquesne Site Aix	CH Aix-en-Provence Pertuis	3 Che de la Vierge Noire	13091	Aix en Provence Cedex 2	43.52414	5.42420	04 42 33 50 80		20002932000021
+finess:130798358	hopital	USLD Duquesne Site Aix	CH Aix-en-Provence Pertuis	3 Che de la Vierge Noire	13091	Aix en Provence	43.52414	5.42420	04 42 33 50 80		20002932000021
 finess:130798457	hopital	CH d'Aubagne Sld	Centre Hospitalier General d'Aubagne	Av du 21 Aout 44 Mais du Parc	13400	Aubagne	43.28727	5.56111	04 42 84 70 02		26130002400039
 finess:130798473	hopital	Hj Pressense	Chs Edouard Toulouse	39 R Francis de Pressense	13001	Marseille	43.30082	5.37669	04 91 90 05 75		26130007300051
 finess:130798481	hopital	Hj Cpi Vitrolles	Chs Montperrin	Che des Pignes Qua du Griffon	13127	Vitrolles	43.42957	5.27325	04 42 75 02 77		26130011500035
@@ -795,7 +795,7 @@ finess:130798499	handicap_adultes	ESAT les Lierres	Association Unapei Alpes Prov
 finess:130798549	domicile	Saas CCAS Aix-en-Provence	CCAS d'Aix en Provence	Pl Romee de Villeneuve	13090	Aix en Provence	43.52349	5.43330	04 42 17 99 99		26130033900379
 finess:130798564	handicap_enfants	Centre d'Action Medico-Social Precoce Saint-Thys	Araimc	23 R Edouard Alexander	13010	Marseille	43.27905	5.40537	04 91 48 64 46		77555972700224
 finess:130798598	handicap_adultes	Foyer d'Hebergement du C.a.T. le Puy-Sainte-Reparade	Etbsmt Public Autonome Louis Philibert	2991 Rd 561	13610	Le Puy Ste Reparade	43.66311	5.43483	04 42 61 77 00		
-finess:130798606	handicap_adultes	Foyer de Vie Leon Martin	Association des Parons	2620 Rte d'Eguilles	13097	Aix en Provence Cedex 2	43.54447	5.40250	04 42 20 09 81		
+finess:130798606	handicap_adultes	Foyer de Vie Leon Martin	Association des Parons	2620 Rte d'Eguilles	13097	Aix en Provence	43.54447	5.40250	04 42 20 09 81		
 finess:130798754	ehpad	EHPAD Saint Thomas de Villeneuve	Hospitalite Saint Thomas de Villeneuve	16 Av Frederic Mistral	13410	Lambesc	43.65209	5.25833	04 42 33 03 03		77738078300111
 finess:130798762	ehpad	EHPAD Residence le Blanc Galet (Ex. Residence Chevillon)	Sasu Societe Residence Chevillon	205 Rte de Berre	13510	Eguilles	43.54103	5.36931	04 91 68 09 77		34390835600037
 finess:130798804	ehpad	EHPAD KORIAN Perier	Residence Perier	3 R du Rhone	13008	Marseille	43.27945	5.38180	04 96 10 20 30		33519955000021
@@ -817,12 +817,12 @@ finess:130800675	ehpad	EHPAD l'Estelan	S.a. l'Estelan	Qua des Garrigues	13840	Ro
 finess:130800709	handicap_enfants	CAMSP Site Aix	CH Aix-en-Provence Pertuis	5 Che de la Vierge Noire	13090	Aix en Provence	43.52390	5.42546	04 42 33 91 15		
 finess:130800758	domicile	Service de Soins Infirmiers a Domicile de l' O.M.I.a.l.	Association  O.M.I.a.l.	10 R des Heros	13001	Marseille	43.30133	5.38420	04 91 10 70 59		78281552600069
 finess:130800774	domicile	Service de Soins Infirmiers a Domicile la Cle des Ages	Association la Cle des Ages	4 Bd Gambetta	13330	Pelissanne	43.63112	5.15327	04 90 55 47 52		30110098800049
-finess:130800782	domicile	SSIAD la Joie de Vivre	A.d.a.R. Provence	2 R Henri Barbusse	13241	Marseille Cedex 01	43.29840	5.37429	04 42 95 77 43		30142373700149
-finess:130800790	domicile	Service de Soins Infirmiers a Domicile Soins Assistance	Association Soins Assistance	1 R Albert Cohen Bat C	13322	Marseille Cedex 16	43.36535	5.31323	04 96 20 66 85		32487164900111
+finess:130800782	domicile	SSIAD la Joie de Vivre	A.d.a.R. Provence	2 R Henri Barbusse	13241	Marseille	43.29840	5.37429	04 42 95 77 43		30142373700149
+finess:130800790	domicile	Service de Soins Infirmiers a Domicile Soins Assistance	Association Soins Assistance	1 R Albert Cohen Bat C	13322	Marseille	43.36535	5.31323	04 96 20 66 85		32487164900111
 finess:130800816	ehpad	EHPAD Residence du Levant (Ex les Anemones)	SAS Residence du Levant	67 Che des Anemones	13012	Marseille	43.30762	5.44603	04 91 88 88 88		32276833400011
 finess:130800840	ehpad	EHPAD l'Esterel	SA l'Emperi	41 Che de la Lauze	13300	Salon de Provence	43.65281	5.09548	04 90 42 00 96		35110163900026
 finess:130800857	residence	Logement-Foyer M. Lyon	C.C.a.S. de Salon-de-Provence	R Bastonenq	13300	Salon de Provence	43.64002	5.09869	04 90 56 63 20		
-finess:130800915	domicile	SAAD Aide a Domicile en Activites Regroupees	A.d.a.R. Provence	300 Che de la Croix Verte	13097	Aix en Provence Cedex 2	43.52582	5.40770	04 42 21 45 55		
+finess:130800915	domicile	SAAD Aide a Domicile en Activites Regroupees	A.d.a.R. Provence	300 Che de la Croix Verte	13097	Aix en Provence	43.52582	5.40770	04 42 21 45 55		
 finess:130801087	hopital	Hj la Marine Blanche	Chs Edouard Toulouse	3 Che de Ste Marthe	13014	Marseille	43.32749	5.38976	04 91 11 64 72		26130007300028
 finess:130801095	ehpad	EHPAD Residence l'Occitanie(Ex.Paul Cezanne)	SA Emeis - Siege Social	2015 Rte de la Bellandiere	13480	Cabries	43.46009	5.35799	04 42 97 92 00		40125156601921
 finess:130801244	ehpad	Maison de Retraite Medicalisee les Acacias	Les Acacias	16 R de la Clinique	13004	Marseille	43.30841	5.39882	04 91 50 87 37		32762033200012
@@ -830,53 +830,53 @@ finess:130801269	domicile	S.S.I.a.d. Vifaci'l Sud	Association Vifaci'l	18 Bd de 
 finess:130801285	residence	Residence les Pins	Association Habitat et Humanisme Soin	19 Che Colline Saint-Joseph	13009	Marseille	43.25313	5.41490	04 91 41 80 43		42157582000699
 finess:130801301	handicap_adultes	Foyer d'Hebergement pour Handicapes les Fleurs de Matira	Association Regionale pour Integration	470 Av Mediterranee	13600	La Ciotat	43.19023	5.61464	04 42 08 96 96		
 finess:130801319	handicap_adultes	ESAT le Grand Linche	Association Regionale pour Integration	160 Che des Craux	13400	Aubagne	43.29958	5.60481	04 42 82 36 27		33435347100686
-finess:130801327	ehpad	Residence Marylise	Association Habitat et Humanisme Soin	1 R du Docteur Jules Giraud	13396	Marseille Cedex 11	43.28833	5.48367	04 91 44 82 50		
+finess:130801327	ehpad	Residence Marylise	Association Habitat et Humanisme Soin	1 R du Docteur Jules Giraud	13396	Marseille	43.28833	5.48367	04 91 44 82 50		
 finess:130801400	domicile	SSIAD Fougau	Association Fougau	4 Imp Olivier Messiaen	13170	Les Pennes Mirabeau	43.41502	5.27975	04 42 77 00 99		32927798200032
 finess:130801418	domicile	Service Soins Infirmiers a Domicile CCAS Salon-de-Provence	C.C.a.S. de Salon-de-Provence	R Bastonecq	13300	Salon de Provence	43.64002	5.09869	04 90 56 87 94		
-finess:130801426	domicile	SSIAD Pa Ph du CH de la Ciotat	Centre Hospitalier General la Ciotat	Bd Lamartine	13708	La Ciotat Cedex	43.17954	5.60775	04 42 08 75 92		26130004000068
+finess:130801426	domicile	SSIAD Pa Ph du CH de la Ciotat	Centre Hospitalier General la Ciotat	Bd Lamartine	13708	La Ciotat	43.17954	5.60775	04 42 08 75 92		26130004000068
 finess:130801442	handicap_adultes	ESAT les Argonautes	Adihm	17 Bd des Oceans	13009	Marseille	43.24132	5.40217	04 91 73 61 62		32962940600060
 finess:130801582	ehpad	EHPAD Verte Colline	La Source Verte Colline	Che des Sources	13400	Aubagne	43.29216	5.53538	04 42 18 57 58		41963914100011
 finess:130801798	ehpad	EHPAD les Jardins de Sormiou	SAS les Jardins de Sormiou	42 Bd Canlong	13009	Marseille	43.22587	5.40197	04 91 72 70 80		82349144400027
 finess:130801848	ehpad	Maison de Retraite la Loinfontaine	SARL la Loinfontaine	Av Fontaine	13370	Mallemort	43.72686	5.18189	04 90 59 48 89		33061963600013
 finess:130801947	ehpad	EHPAD Residence les Colibris (Ex. Opalines Saint Cannat)	SAS Sgmr	34 Av Victor Hugo	13760	St Cannat	43.61807	5.29831	04 42 57 30 74		
 finess:130802044	ehpad	EHPAD Residence Saint Luc	SAS Residence Saint Luc	47 Av des Trois Lucs	13012	Marseille	43.30974	5.46122	04 91 87 99 07		35098255900014
-finess:130802119	ehpad	EHPAD B Carrara  de l'Hopital d'Allauch	CH Louis Brunet d'Allauch	R des Freres Aillaud	13718	Allauch Cedex	43.33459	5.48377	04 91 10 43 00		26130001600068
+finess:130802119	ehpad	EHPAD B Carrara  de l'Hopital d'Allauch	CH Louis Brunet d'Allauch	R des Freres Aillaud	13718	Allauch	43.33459	5.48377	04 91 10 43 00		26130001600068
 finess:130802150	domicile	SSIAD  Martigues - Port-de-Bouc	Oxance Mutuelles de France	8 Av Calmette et Guerin	13500	Martigues	43.39945	5.04835	04 42 13 12 98		77576184401369
-finess:130802184	handicap_adultes	ESAT les Parons	Association des Parons	2279 Rte d'Eguilles	13097	Aix en Provence Cedex 2	43.54285	5.40418	04 42 20 09 81		78268616600029
+finess:130802184	handicap_adultes	ESAT les Parons	Association des Parons	2279 Rte d'Eguilles	13097	Aix en Provence	43.54285	5.40418	04 42 20 09 81		78268616600029
 finess:130802192	handicap_adultes	ESAT la Valbarelle	Association Formation et Metier	93 Bd de la Valbarelle	13011	Marseille	43.28760	5.44798	04 91 89 83 01		77555830700135
 finess:130802218	handicap_enfants	SESSAD de Saint Mitre APAJH	Federation des APAJH	Bd Jean Rostand	13920	St Mitre les Remparts	43.45896	5.01942	09 52 80 03 03		78457968202266
 finess:130802374	ehpad	EHPAD Sainte Victoire	SAS Sainte Victoire	290 Che d'Eguilles	13090	Aix en Provence	43.55553	5.41512	04 42 17 53 17		34927695600027
 finess:130802499	domicile	SSIAD du CCAS de Marseille	C.C.a.S. de Marseille	104 Bd Longchamp	13001	Marseille	43.30270	5.39135	04 91 64 54 60		
 finess:130802655	ehpad	EHPAD KORIAN la Loubiere	Serena	40 Che de la Baume-Loubiere	13013	Marseille	43.35389	5.43039	04 91 05 41 41		32448874100046
 finess:130803323	domicile	SAAD CCAS Plan de Cuques	C.C.a.S. de Plan-de-Cuques	Av Frederic Chevillon	13380	Plan de Cuques	43.34649	5.46257	04 91 68 07 19		26130158400015
-finess:130804297	hopital	Aphm Hospital la Timone Hopital d'Enfants	Aphm Direction Generale	264 R Saint Pierre	13385	Marseille Cedex 05	43.29158	5.40322	04 91 38 00 00		26130008100336
+finess:130804297	hopital	Aphm Hospital la Timone Hopital d'Enfants	Aphm Direction Generale	264 R Saint Pierre	13385	Marseille	43.29158	5.40322	04 91 38 00 00		26130008100336
 finess:130805187	domicile	Aide Menagere a Domicile la Communaute	Association la Communaute	25 Bd de la Corderie	13007	Marseille	43.29037	5.37017	04 91 54 26 64		78282555800037
-finess:130806219	domicile	SSIAD II III IV Xii Arrdts Marseille	Oxance Mutuelles de France	15 Che de Saint Barnabe	13248	Marseille Cedex 04	43.30465	5.40792	04 91 24 55 24		77576184401385
-finess:130806334	domicile	Service de Soins Infirmiers a Domicile Pa Ph du CH Aubagne	Centre Hospitalier General d'Aubagne	179 Av des Soeurs Gastine	13677	Aubagne Cedex	43.29157	5.56353	04 42 84 70 20		26130002400096
+finess:130806219	domicile	SSIAD II III IV Xii Arrdts Marseille	Oxance Mutuelles de France	15 Che de Saint Barnabe	13248	Marseille	43.30465	5.40792	04 91 24 55 24		77576184401385
+finess:130806334	domicile	Service de Soins Infirmiers a Domicile Pa Ph du CH Aubagne	Centre Hospitalier General d'Aubagne	179 Av des Soeurs Gastine	13677	Aubagne	43.29157	5.56353	04 42 84 70 20		26130002400096
 finess:130806409	hopital	Cmp Cattp Pierre Carabelli Aix	Chs Montperrin	17 Av Louis Coirard	13100	Aix en Provence	43.52068	5.43801	04 42 28 34 51		26130011500233
 finess:130806953	hopital	Cmp Cattp le Tallagard Salon	Chs Montperrin	19 Bd R Schuman	13300	Salon de Provence	43.64801	5.10212	04 90 53 58 30		26130011500019
 finess:130807068	residence	Accueil Pastre	Fondation Salesienne Pastre	Av de la Campagne Berger	13009	Marseille	43.25998	5.42342	04 91 75 13 88		31167622500031
 finess:130807092	domicile	Alarme Medico-Sociale du CCAS d'Aubagne	C.C.a.S. d'Aubagne	Av Antide Boyer	13400	Aubagne	43.29459	5.56470			26130041200010
-finess:130807282	ehpad	EHPAD le Rayon de Soleil	Centre Hospitalier General la Ciotat	Av de la Paix	13708	La Ciotat Cedex	43.18158	5.60939	04 42 08 76 09		26130004000043
+finess:130807282	ehpad	EHPAD le Rayon de Soleil	Centre Hospitalier General la Ciotat	Av de la Paix	13708	La Ciotat	43.18158	5.60939	04 42 08 76 09		26130004000043
 finess:130807340	handicap_adultes	ESAT la Bessonniere	Association Regionale pour Integration	30 Imp des 4 Portails	13014	Marseille	43.34648	5.38923	04 91 21 51 82		33435347100413
 finess:130807365	handicap_adultes	Foyer de Vie Tiarei No Matira	Association Regionale pour Integration	470 Av Mediterranee	13600	La Ciotat	43.19023	5.61464	04 42 08 96 96		
-finess:130807407	hopital	Addictologie Aix	Chs Montperrin	109 Av du Petit Barthelemy	13617	Aix en Provence Cedex 1	43.52245	5.43821	04 42 27 98 27		26130011500225
+finess:130807407	hopital	Addictologie Aix	Chs Montperrin	109 Av du Petit Barthelemy	13617	Aix en Provence	43.52245	5.43821	04 42 27 98 27		26130011500225
 finess:130807415	hopital	Hj Addictologie Aix	Chs Montperrin	Av Louis Coirard	13090	Aix en Provence	43.51888	5.43826	04 42 16 16 16		26130011500019
 finess:130807431	ehpad	EHPAD Residence l'Oustau Mira Beu (Ex . Opalines Pennes Mi)	SAS Sgmr	3229 Av Paul  Brutus	13170	Les Pennes Mirabeau	43.40032	5.33998	04 91 09 42 42		
 finess:130807464	hopital	Hj Villa Melodie Vitrolles	Chs Montperrin	42 Av Camille Pelletan	13127	Vitrolles	43.45783	5.24933	04 42 89 51 53		26130011500266
 finess:130807480	hopital	Hj Acanthe Gardanne	Chs Montperrin	26 R de Francois	13120	Gardanne	43.45678	5.46789	04 42 58 25 70		26130011500282
-finess:130807514	hopital	Hj Cmp Cattp Sainte Victoire Aix	Chs Montperrin	109 Av du Petit Barthelemy	13617	Aix en Provence Cedex 1	43.52245	5.43821	04 42 16 16 36		26130011500019
+finess:130807514	hopital	Hj Cmp Cattp Sainte Victoire Aix	Chs Montperrin	109 Av du Petit Barthelemy	13617	Aix en Provence	43.52245	5.43821	04 42 16 16 36		26130011500019
 finess:130807738	hopital	Hj Villa Blanche Salon	Chs Montperrin	203 Av Gaston Cabrier	13300	Salon de Provence	43.64137	5.10274	04 42 16 17 12		26130011500019
 finess:130807746	hopital	Hj Cmp Cattp la Rose des Sablesvmiramas	Chs Montperrin	R de l'Abbe Couture	13140	Miramas	43.58526	5.00536	04 90 50 00 09		26130011500365
 finess:130807761	hopital	Cmp Cattp de l'Arc Aix	Chs Montperrin	Av Jp Coste Bel Hormeau Bth373	13090	Aix en Provence	43.52985	5.44738	04 42 27 03 85		26130011500019
 finess:130807787	hopital	Centre de Jour Aix	Chs Montperrin	Av du Petit Barthelemy	13100	Aix en Provence	43.52025	5.43706	04 42 16 16 16		26130011500381
 finess:130807845	ehpad	EHPAD Residence le Grand Pre	SCIC les Sinoplies	10 Che de l'Echangeur	13560	Senas	43.74664	5.08053	04 90 59 20 42		39246926800123
-finess:130807860	domicile	SSIAD du CH de Martigues	Centre Hospitalier de Martigues	3 Bd des Rayettes	13698	Martigues Cedex	43.41306	5.04077	04 42 43 22 22		26130019800171
+finess:130807860	domicile	SSIAD du CH de Martigues	Centre Hospitalier de Martigues	3 Bd des Rayettes	13698	Martigues	43.41306	5.04077	04 42 43 22 22		26130019800171
 finess:130807910	hopital	Hj Balthazar Blanc	Chs Edouard Toulouse	4 R Balthazar Blanc	13015	Marseille	43.34551	5.35755	04 91 03 12 82		26130007300234
 finess:130807928	hopital	Hj Henri Collomb	Chs Edouard Toulouse	161 Rte Nationale de la Viste	13015	Marseille	43.36351	5.35704	04 91 65 06 06		26130007300077
 finess:130807977	handicap_adultes	Foyer Hebergement du Cat les Cigales-J.Paour Dit la Sousto	Agapei 13 N-O	48 Av Georges Borel	13300	Salon de Provence	43.64055	5.08246	04 90 56 55 11		
 finess:130807985	handicap_adultes	Foyer de Vie les Alcides	SAS Medica France	Che du Polygone	13250	St Chamas	43.53790	5.03874	04 90 44 50 00		
-finess:130807993	ehpad	EHPAD Saint Thomas de Villeneuve	Hospitalite Saint Thomas de Villeneuve	40 Crs Arts et Metiers	13626	Aix en Provence Cedex 1	43.53201	5.45812	04 42 17 11 11		77738078300103
+finess:130807993	ehpad	EHPAD Saint Thomas de Villeneuve	Hospitalite Saint Thomas de Villeneuve	40 Crs Arts et Metiers	13626	Aix en Provence	43.53201	5.45812	04 42 17 11 11		77738078300103
 finess:130808009	ehpad	EHPAD le Soleil du Roucas Blanc	SAS le Soleil du Roucas Blanc	341 Che du Roucas Blanc	13007	Marseille	43.27617	5.36569	04 91 04 22 22		35087979700016
 finess:130808017	ehpad	EHPAD Residence Verte Prairie	SAS  Residence Verte Prairie	200 R de la Calendro	13300	Salon de Provence	43.64985	5.08898	04 90 56 38 00		35132748100013
 finess:130808066	ehpad	EHPAD la Bosque d'Antonelle	SAS la Bosque d'Antonelle	470 Che d'Antonelle	13090	Aix en Provence	43.56842	5.40806	04 42 23 91 61		34359764700019
@@ -893,15 +893,15 @@ finess:130808496	handicap_adultes	EANM Lou Mistraou	Association Unapei Alpes Pro
 finess:130808629	hopital	Hj Hodos Aubagne Chs Valvert	Chs Valvert Marseille	180 All Robert Govi	13400	Aubagne	43.29655	5.57196	04 42 01 65 40		26130006500099
 finess:130808678	domicile	Aide Menagere a Domicile - Stella	Ass. Stella - Aide aux Familles	93 Av de Montolivet	13004	Marseille	43.30960	5.40611			34381407500010
 finess:130808686	residence	Maison de Retraite Sainte Bernadette	Association Saint Isidore	33 Av Clot Bey	13008	Marseille	43.26124	5.38745	04 91 22 09 90		35044556500012
-finess:130808744	ehpad	EHPAD du CH de Salon-de-Provence	Hopital du Pays Salonais	207 Av Julien Fabre	13653	Salon de Provence Cedex	43.63890	5.10244	04 90 44 91 44		26130020600032
+finess:130808744	ehpad	EHPAD du CH de Salon-de-Provence	Hopital du Pays Salonais	207 Av Julien Fabre	13653	Salon de Provence	43.63890	5.10244	04 90 44 91 44		26130020600032
 finess:130808751	handicap_adultes	Foyer de Vie Lou Calen	Agapei 13 N-O	Rte de Pelissanne	13300	Salon de Provence	43.63603	5.12441	04 90 56 34 43		
 finess:130808785	handicap_enfants	Centre d'Action Medico-Sociale Precoce Rene Bernard	Chs Montperrin	129 Av Julien Fabre	13300	Salon de Provence	43.64004	5.10343	04 90 45 30 80		
 finess:130808801	ehpad	EHPAD KORIAN les Luberons	Les Begonias	260 Che de la Station	13610	Le Puy Ste Reparade	43.66366	5.44174	04 42 33 34 35		37815842200113
 finess:130808819	protection	Mais. d'Enfants a Caractere Social Delta Sud d'Aix-en-Proven	Association Foyers Delta Sud	55 Av Celony	13100	Aix en Provence	43.52939	5.44020	04 42 26 90 68		32936874000091
 finess:130808843	hopital	USLD Marcel Pagnol	SA Emeis - Siege Social	47 Av des Trois Lucs	13012	Marseille	43.30974	5.46122	04 91 87 99 00		40125156602440
-finess:130808850	hopital	Hopital du Pays Salonais Sld	Hopital du Pays Salonais	207 Av Julien Fabre	13658	Salon de Provence Cedex	43.63890	5.10244	04 90 44 91 44		26130020600057
+finess:130808850	hopital	Hopital du Pays Salonais Sld	Hopital du Pays Salonais	207 Av Julien Fabre	13658	Salon de Provence	43.63890	5.10244	04 90 44 91 44		26130020600057
 finess:130808942	protection	Foyer les Romarins	Serena	79 Tra Chateau Vento	13014	Marseille	43.33702	5.40121	04 91 02 80 24		77555948700050
-finess:130809015	hopital	Centre Gerontologique Departemental	Centre Gerontologique Departemental	176 Av de Montolivet	13375	Marseille Cedex 12	43.31166	5.41046	04 91 12 74 00		26130005700021
+finess:130809015	hopital	Centre Gerontologique Departemental	Centre Gerontologique Departemental	176 Av de Montolivet	13375	Marseille	43.31166	5.41046	04 91 12 74 00		26130005700021
 finess:130809031	handicap_enfants	Centre d'Action Medico-Sociale Precoce du C.H. de Martigues	Centre Hospitalier de Martigues	Bd des Esperelles	13500	Martigues	43.39619	5.06304	04 42 43 20 66		26130019800254
 finess:130809049	domicile	SSIAD- Pa Se Remounta de la Mutualite Francaise Paca	Mutualite Francaise Paca Ssam	23 R du Lodi	13006	Marseille	43.29093	5.38588	04 91 55 02 04		35209813100498
 finess:130809114	ehpad	EHPAD Residence les Tuileries (Ex. Opalines Marseille)	SAS Sgmr	12 Tra Favant	13016	Marseille	43.36151	5.32723	04 91 09 61 61		42873621900059
@@ -909,16 +909,16 @@ finess:130809122	ehpad	EHPAD Residence l'Oustaou	SARL Heberg Temp de l'Oustao	Av
 finess:130809361	handicap_adultes	Foyer les Orangers	Association Unapei Alpes Provence	Tra de la Seigneurie	13009	Marseille	43.23968	5.41202	04 91 40 76 00		
 finess:130809379	handicap_adultes	Maison d'Accueil Specialisee les Kiwis	Association Unapei Alpes Provence	Tra de la Seigneurie	13009	Marseille	43.23968	5.41202	04 91 40 76 00		77555896800266
 finess:130809395	ehpad	Residence les Jardins de Valtrede (Ex. Opalines)	SAS Sgmr	2 Tra du Vallon	13220	Chateauneuf les Martigues	43.38705	5.15987	04 42 76 19 00		
-finess:130809445	domicile	SSIAD Personnes Agees CH d'Allauch	CH Louis Brunet d'Allauch	Che des Mille Ecus	13718	Allauch Cedex	43.33633	5.47073	04 91 10 46 46		26130001600050
-finess:130809734	handicap_adultes	ESAT la Manade	A.R.Re.M.Me.	78 Bd des Liberateurs	13391	Marseille Cedex 11	43.29736	5.46053	04 91 87 67 91		38102864600028
+finess:130809445	domicile	SSIAD Personnes Agees CH d'Allauch	CH Louis Brunet d'Allauch	Che des Mille Ecus	13718	Allauch	43.33633	5.47073	04 91 10 46 46		26130001600050
+finess:130809734	handicap_adultes	ESAT la Manade	A.R.Re.M.Me.	78 Bd des Liberateurs	13391	Marseille	43.29736	5.46053	04 91 87 67 91		38102864600028
 finess:130809767	handicap_adultes	ESAT les Citronniers	Association Unapei Alpes Provence	38 R Gaston de Flotte	13012	Marseille	43.29599	5.42700	04 91 93 88 88		77555896800431
 finess:130809817	protection	Mini-Structure d'Accueil Familial la Chamade	Association la Chamade	10 R du Grand Jas	13121	Aurons	43.66494	5.15713	04 90 55 65 49		37762090100019
 finess:130809858	ehpad	EHPAD les Alpilles	Lna Retraite	Zac Ctre Urbain les Pins	13127	Vitrolles	43.44296	5.25343	04 42 89 93 79		52926406100217
 finess:130809866	ehpad	EHPAD Residence Marguerite	La Residence Marguerite	242 Bd de Saint Loup	13010	Marseille	43.28501	5.44075	04 91 87 62 10		38315003400023
-finess:130809908	hopital	Centre Gerontoligue Departemental Hop la Tour Blanche Sld	Centre Gerontologique Departemental	176 Av de Montolivet	13375	Marseille Cedex 12	43.31166	5.41046	04 91 12 74 00		26130005700039
+finess:130809908	hopital	Centre Gerontoligue Departemental Hop la Tour Blanche Sld	Centre Gerontologique Departemental	176 Av de Montolivet	13375	Marseille	43.31166	5.41046	04 91 12 74 00		26130005700039
 finess:130809916	handicap_enfants	Ets pour Enfants et Adolescents Polyhandicapes les Calanques	Association Regionale pour Integration	300 Bd de Sainte Marguerite	13009	Marseille	43.26193	5.41400	04 91 17 02 60		33435347100264
 finess:130809940	ehpad	EHPAD les Terres Rouges	Association Accueil Terre Rouge	1 Pl de l'Eglise	13400	Aubagne	43.29347	5.57054	04 42 18 58 90		39804769600024
-finess:130809981	hopital	Clinique Massilia les Pins	SAS KORIAN Sante	21 All des Pins	13274	Marseille Cedex 09	43.25383	5.41962	04 91 82 56 56		65552024500094
+finess:130809981	hopital	Clinique Massilia les Pins	SAS KORIAN Sante	21 All des Pins	13274	Marseille	43.25383	5.41962	04 91 82 56 56		65552024500094
 finess:130810005	hopital	Csst Espace Puget Bis	Chs Edouard Toulouse	8 Bd Notre Dame	13006	Marseille	43.29022	5.37233	04 96 17 67 75		26130007300010
 finess:130810260	protection	Maison de l'Enfance de la Penne le Redon	Direction des Maisons de l'Enfance	12 Che Raymond Retor	13821	La Penne sur Huveaune	43.27927	5.51598	04 13 31 03 30		22130001501823
 finess:130810278	protection	Maison de l'Enfance de Salon-de-Provence	Direction des Maisons de l'Enfance	1 Bd Denfert Rochereau	13300	Salon de Provence	43.64107	5.08744	04 13 31 03 10		22130001501807
@@ -933,16 +933,16 @@ finess:130810476	domicile	Service de Soins Infirmiers a Domicile du Nord-Est des
 finess:130810518	handicap_adultes	Foyer Hebergement Eclate Adij	Assoc Defense Insertion des Jeunes	2 Che des Granges	13090	Aix en Provence	43.50811	5.43951	04 42 91 27 12		32845804700078
 finess:130810641	ehpad	EHPAD le MAS de la Cote Bleue (Ex. Res. les Joncas)	SAS le MAS de la Cote Bleue	Tra de la Pointe Riche	13500	Martigues	43.33191	5.05380	04 42 49 60 22		48957849200030
 finess:130810716	domicile	SSIAD de l' Association Merentie	Association Merentie	84 R de l'Olivier	13005	Marseille	43.29464	5.39093	04 91 92 68 88		39028225900022
-finess:130810740	hopital	Clinique Axium	Sorevie Gam	21 Av Alfred Capus	13097	Aix en Provence Cedex 2	43.53479	5.43477	04 42 95 72 58		34046010400037
+finess:130810740	hopital	Clinique Axium	Sorevie Gam	21 Av Alfred Capus	13097	Aix en Provence	43.53479	5.43477	04 42 95 72 58		34046010400037
 finess:130810765	ehpad	EHPAD Residence d'Azur (Ex. EHPAD Villa David)	Colisee France	12 All Louis Pasteur	13830	Roquefort la Bedoule	43.25114	5.57982	04 42 08 74 00		48008096901092
-finess:130810773	domicile	SSIAD Centre Gerontologique Departemental	Centre Gerontologique Departemental	176 Av de Montolivet	13375	Marseille Cedex 12	43.31166	5.41046	04 91 12 74 00		26130005700047
+finess:130810773	domicile	SSIAD Centre Gerontologique Departemental	Centre Gerontologique Departemental	176 Av de Montolivet	13375	Marseille	43.31166	5.41046	04 91 12 74 00		26130005700047
 finess:130810781	handicap_adultes	Maison d'Accueil Specialisee les Palmiers	Association Unapei Alpes Provence	Tra de la Seigneurie	13009	Marseille	43.23968	5.41202	04 91 40 76 00		77555896800399
 finess:130810823	protection	Adp MECS les Marcottes	Ass. les Dames de la Providence	1057 Av Clement Ader	13340	Rognac	43.50063	5.22309	04 42 78 64 07		78281262200440
 finess:130810831	handicap_enfants	Centre d'Action Medico-Sociale Precoce de Marignane	Centre Hospitalier de Martigues	30 Av du General Salan	13700	Marignane	43.40567	5.21542	04 42 43 20 55		26130019800205
 finess:130810849	handicap_enfants	Centre Action Medico Sociale Precoce du CH d'Aubagne	Centre Hospitalier General d'Aubagne	6 Bd Lakanal	13400	Aubagne	43.29028	5.56948	04 42 18 02 30		26130002400062
-finess:130810864	protection	MECS Saint Francois de Sales	Fondation Apprentis d'Auteuil	20 Bd Madeleine Remusat	13384	Marseille Cedex 13	43.33637	5.42197	04 91 12 29 32		77568879900607
+finess:130810864	protection	MECS Saint Francois de Sales	Fondation Apprentis d'Auteuil	20 Bd Madeleine Remusat	13384	Marseille	43.33637	5.42197	04 91 12 29 32		77568879900607
 finess:130810989	ehpad	EHPAD Residence Medicis	SAS Baumillons 15	71 Che des Baumillons	13015	Marseille	43.38180	5.37137	04 91 09 51 51		37862303700017
-finess:130811045	handicap_adultes	ESAT les Pierres Fauves	Association les Fauvettes	2 Voi d'Angleterre	13745	Vitrolles Cedex	43.42396	5.25933	04 42 15 93 55		30954101900050
+finess:130811045	handicap_adultes	ESAT les Pierres Fauves	Association les Fauvettes	2 Voi d'Angleterre	13745	Vitrolles	43.42396	5.25933	04 42 15 93 55		30954101900050
 finess:130811086	domicile	SSIAD Aide et Soutien	Association Aide et Soutien	Av Georges Pompidou	13380	Plan de Cuques	43.34141	5.46566	04 96 13 33 44		41892530100016
 finess:130811102	hopital	La Maison	La Maison	1100 Rte Blanche	13120	Gardanne	43.44222	5.47146	04 42 65 73 60		39775450800034
 finess:130811169	handicap_adultes	Maison d'Accueil Specialisee	Association de l'Oeuvre du Calvaire	72 R Chape	13004	Marseille	43.30049	5.39271	04 91 18 91 99		78284677800028
@@ -954,17 +954,17 @@ finess:130811805	handicap_adultes	Foyer de Vie le Puy Sainte-Reparade	Etbsmt Pub
 finess:130811847	handicap_enfants	Uema – Ecole des Dames (Es)	Association Regionale pour Integration	6 Place du Terras	13002	Marseille	43.30154	5.37205			
 finess:130811904	domicile	Pfr Saj	Association Saj	1 Boulevard de Compostelle	13012	Marseille	43.31883	5.42828			
 finess:130811912	handicap_enfants	Dar Chave (Es)	Association Agir et Vivre l Autisme	191 Boulevard Chave	13005	Marseille	43.29593	5.39835			
-finess:830000345	hopital	Chi Toulon la Seyne sur Mer CH Sainte Musse	Chi Toulon la Seyne sur Mer	54 R Henri Sainte Claire Deville	83056	Toulon Cedex	43.12515	5.97538	04 94 14 50 00		26830012600011
+finess:830000345	hopital	Chi Toulon la Seyne sur Mer CH Sainte Musse	Chi Toulon la Seyne sur Mer	54 R Henri Sainte Claire Deville	83056	Toulon	43.12515	5.97538	04 94 14 50 00		26830012600011
 finess:830003778	domicile	Saas Age et Vie	Association Age et Vie	1048 Av du Colonel Picot	83000	Toulon	43.12922	5.96829	04 94 46 34 49		44118165800036
 finess:830003828	handicap_enfants	SESSAD Folke Bernadotte	Croix Rouge Francaise	815 R du Prof Raphael Dubois	83500	La Seyne sur Mer	43.08417	5.89558	04 94 11 20 06		
 finess:830003950	handicap_enfants	Institut Medico Educatif le Clos des Bertrand	A.d.I.R.	50 Che Etienne Massiani	83190	Ollioules	43.14021	5.88465	04 94 93 69 04		
 finess:830003968	ehpad	EHPAD Residence les Pleiades	SAS Residence les Pleiades	192 R Reine Jeanne	83000	Toulon	43.13258	5.92674	04 98 00 59 10		44534892300027
 finess:830004024	protection	Maison d'Enfants a Caractere Social les Romarins	Association Umane	524 R Severin Saurin	83140	Six Fours les Plages	43.08977	5.83839	04 94 98 02 90		30058617900693
 finess:830004388	handicap_enfants	CAMSP du CH George Sand	Chi Toulon la Seyne sur Mer	Av Jules Renard	83500	La Seyne sur Mer	43.11057	5.87067	04 94 11 30 66		26830012600144
-finess:830004529	ehpad	EHPAD les Jardins de Mar Vivo	Lna Es	104 Che de Mar Vivo aux Deux Chenes	83512	La Seyne sur Mer Cedex	43.07686	5.88290	04 94 11 44 00		48443411300052
+finess:830004529	ehpad	EHPAD les Jardins de Mar Vivo	Lna Es	104 Che de Mar Vivo aux Deux Chenes	83512	La Seyne sur Mer	43.07686	5.88290	04 94 11 44 00		48443411300052
 finess:830004628	ehpad	EHPAD KORIAN le Cap Sicie	SAS KORIAN le Cap Sicie	264 Che des Barelles	83500	La Seyne sur Mer	43.08314	5.85323	04 98 03 52 52		47911508100016
 finess:830006078	handicap_enfants	SESSAD Geist 83	Trisomie 21 Côte d'Azur	293 Rte de la Seyne	83190	Ollioules	43.12649	5.84578	04 94 03 16 86		
-finess:830006128	hopital	Les Jardins de Mar Vivo Unite de Long Sejour	Lna Es	104 Che du Mar Vivo aux Deux Chenes	83512	La Seyne sur Mer Cedex	43.07685	5.88263	04 94 11 44 00		48443411300052
+finess:830006128	hopital	Les Jardins de Mar Vivo Unite de Long Sejour	Lna Es	104 Che du Mar Vivo aux Deux Chenes	83512	La Seyne sur Mer	43.07685	5.88263	04 94 11 44 00		48443411300052
 finess:830006888	handicap_adultes	Etablissement d'Accueil Medicalise Siou Blanc	Association Phar83	5350 Rte Forestiere	83210	Sollies Toucas	43.21558	5.98312	04 94 28 96 22		83373669700198
 finess:830007449	ehpad	Etab Herb pour Pers Agees les Tamaris	CCAS de la Valette	436 Av de la Coupiane	83160	La Valette du Var	43.13103	5.99005	04 94 61 20 20		26830067000042
 finess:830007928	ehpad	EHPAD Residence les Oliviers	SA Emeis - Siege Social	255 Imp Pierre Flory	83160	La Valette du Var	43.13499	5.98876	04 94 00 08 08		
@@ -985,7 +985,7 @@ finess:830015608	handicap_adultes	ESAT Avath	Association Avath	175 R d Ollioules
 finess:830015699	hopital	Hj 105 et Hj l'Oasis Saint Maximin la Sainte Baume	Epsyvar	Che de Bonneval	83470	St Maximin la Ste Baume	43.45027	5.87875	04 94 59 98 03		26830008400012
 finess:830015889	handicap_adultes	Etablissement d'Accueil Non Medicalise Foyer de l'Esperance	Association Avens	410 Che de la Barre	83100	Toulon	43.12052	5.95969	04 94 20 75 70		31314094900147
 finess:830016309	ehpad	EHPAD Public aux Trois Tilleuls	C.C.a.S. de Saint Maximin	Che du Prugnon	83470	St Maximin la Ste Baume	43.46421	5.85412	04 98 05 29 30		26830057100018
-finess:830016531	ehpad	EHPAD Toussaint Merle	Chi Toulon la Seyne sur Mer	Av Jules Renard	83507	La Seyne sur Mer Cedex	43.11057	5.87067	04 94 11 30 40		26830012600128
+finess:830016531	ehpad	EHPAD Toussaint Merle	Chi Toulon la Seyne sur Mer	Av Jules Renard	83507	La Seyne sur Mer	43.11057	5.87067	04 94 11 30 40		26830012600128
 finess:830016739	jour	Accueil de Jour les Pensees de Bandol	Ass Alzheimer - Aidants Var	571 Bd du Bois Maurin	83150	Bandol	43.14329	5.75499	04 94 09 09 09		48888248100044
 finess:830016937	handicap_adultes	ESAT Un Temps d’Avens	Association Avens	111 R du Docteur Guerin	83000	Toulon	43.12636	5.92782	04 94 14 78 50		31314094900220
 finess:830017034	ehpad	Etab. Herb. Pers. Agees Depen. les Amandiers de la Ressence	S.a.S. les Amandiers de la Ressence	Che de la Ressence	83000	Toulon	43.12162	5.96979	04 94 27 97 00		42341233700028
@@ -1002,8 +1002,8 @@ finess:830018156	handicap_adultes	Maison d'Accueil Specialisee de la Route de l'
 finess:830018560	ehpad	EHPAD Residence Palmera (Ex.Résidence du Port)	SAS Palmera	67 Av de la Resistance	83110	Sanary sur Mer	43.11796	5.79720	04 94 07 88 88		80215015100016
 finess:830019212	residence	Residence Autonomie le Verger	SAS Alph Age Gestion	68 Av du Nid	83110	Sanary sur Mer	43.12027	5.78500	04 94 88 58 30		34918573600080
 finess:830019998	domicile	SSIAD Santé Solidarité du Var (Ssv)	Sante et Solidarite du Var	R Pele Mele	83500	La Seyne sur Mer	43.11081	5.86016	04 94 97 78 09		32802481500206
-finess:830020012	hopital	Chits USLD CH George Sand la Seyne sur Mer	Chi Toulon la Seyne sur Mer	Av Jules Renard	83507	La Seyne sur Mer Cedex	43.11057	5.87067	04 94 11 30 40		26830012600169
-finess:830020657	domicile	Association Solidom	Solidom	293 Rte de la Seyne	83192	Ollioules Cedex	43.12649	5.84578	04 94 62 07 51		43917097800027
+finess:830020012	hopital	Chits USLD CH George Sand la Seyne sur Mer	Chi Toulon la Seyne sur Mer	Av Jules Renard	83507	La Seyne sur Mer	43.11057	5.87067	04 94 11 30 40		26830012600169
+finess:830020657	domicile	Association Solidom	Solidom	293 Rte de la Seyne	83192	Ollioules	43.12649	5.84578	04 94 62 07 51		43917097800027
 finess:830020731	ehpad	EHPAD Residence Victoria	SA Emeis - Siege Social	189 Che des Deux Freres	83190	Ollioules	43.12591	5.85393	04 94 02 91 00		40125156601947
 finess:830020921	ehpad	EHPAD KORIAN la Pinede (Ex l'Amaryllis)	SAS Medica France	25 R Barbazanges	83110	Sanary sur Mer	43.11965	5.78123	04 94 34 91 91		34117411801782
 finess:830021234	domicile	SAAD Provence Aide Services	Provence Aide Services	25 Imp Miramar	83110	Sanary sur Mer	43.12350	5.79131	04 94 32 81 70		49386147000109
@@ -1023,7 +1023,7 @@ finess:830021945	domicile	SAAD Destia la Seyne  sur Mer	Saisir le Jour	131 Route
 finess:830021978	domicile	SAAD l'Abc des Aines	L'Abc des Aines	66 Av Char de Verdun	83160	La Valette du Var	43.13815	5.98461	06 43 50 38 79		80131383400013
 finess:830022018	domicile	SAAD Adhap Services	SARL Exome	73 R de Saint Mandrier sur Mer	83140	Six Fours les Plages	43.11164	5.83983	07 82 40 46 76		43044010700083
 finess:830022034	domicile	SAAD Ad-Libitum - Senior Compagnie	Eurl Ad-Libitum	56 Av Vincent Picareau	83140	Six Fours les Plages	43.09295	5.84022	04 22 44 06 57		80075053100025
-finess:830022109	domicile	SAAD CCAS de la Valette du Var	CCAS de la Valette	Imp de la Farinette	83040	Toulon Cedex 9	43.13793	5.98407	04 94 20 92 70		26830067000059
+finess:830022109	domicile	SAAD CCAS de la Valette du Var	CCAS de la Valette	Imp de la Farinette	83040	Toulon	43.13793	5.98407	04 94 20 92 70		26830067000059
 finess:830022125	domicile	Aide Individuelle a Domicile	Aide Individuelle a Domicile	334 Bd General Brosset	83000	Toulon	43.12878	5.90314	04 89 29 11 80		51111508100024
 finess:830022190	domicile	Home Services 83	Home Services 83	23 All des Mimosas	83270	St Cyr sur Mer	43.18073	5.68626	04 22 14 50 85		52321086200034
 finess:830022216	domicile	Advh	Advh	23 Av du Char de Verdun	83160	La Valette du Var	43.13750	5.98252	06 77 18 54 11		80204550000021
@@ -1049,7 +1049,7 @@ finess:830023065	domicile	SAAD Association Souffle de Vie	Association Souffle de
 finess:830023081	domicile	SAAD Assistance Service a Domicile	Assistance Service a Domicile	30 R Pons	83150	Bandol	43.13554	5.75288	04 94 07 78 60		50184631500023
 finess:830023107	domicile	SAAD Hand'Free	Hand'Free	2742 Av President John Kennedy	83140	Six Fours les Plages	43.10793	5.84387	06 52 76 32 35		79775346400016
 finess:830023131	domicile	SAAD CCAS de Bandol	CCAS de Bandol	Pl Lucien Artaud	83150	Bandol	43.13730	5.76046	04 94 29 18 60		26830082900051
-finess:830023172	domicile	SAAD CCAS Toulon	CCAS de Toulon Bas	100 R des Remparts	83051	Toulon Cedex	43.12268	5.93622	04 94 24 65 00		26830066200015
+finess:830023172	domicile	SAAD CCAS Toulon	CCAS de Toulon Bas	100 R des Remparts	83051	Toulon	43.12268	5.93622	04 94 24 65 00		26830066200015
 finess:830023214	domicile	SAAD Adom Services 83	Domi Var	17 Bd Jean Jaures	83470	St Maximin la Ste Baume	43.45208	5.86036	04 98 05 32 11		51852589400037
 finess:830023255	domicile	SAAD Sainte Baume Services ADMR	Federation ADMR du Var	12 R Jean Aicard	83860	Nans les Pins	43.37013	5.78198	09 74 76 34 52		49351760100057
 finess:830023602	domicile	SAAD Sap Saint Vincent	Sap Saint Vincent	601 Av Mal de Lattre de Tassigny	83140	Six Fours les Plages	43.09371	5.83894	04 83 42 96 78		75145896900027
@@ -1119,13 +1119,13 @@ finess:830100129	handicap_enfants	ITEP les Moineaux de l'Ermitage (Ep)	Associati
 finess:830100152	handicap_enfants	Dame Institut Medico-Educatif Littoral Jp Didier	Association Phar83	2106 Che de la Seyne a Bastian	83500	La Seyne sur Mer	43.08843	5.86274	04 94 11 56 30		83373669700362
 finess:830100202	handicap_enfants	Institut Medico Educatif Folke Bernadotte	Croix Rouge Francaise	815 Che du Prof Dubois	83500	La Seyne sur Mer	43.08384	5.89540	04 94 11 20 05		77567227204175
 finess:830100251	hopital	Clinique du Cap d'Or	Clinique du Cap d'Or	1361 Av Anc Combattants d'Indochine	83500	La Seyne sur Mer	43.10729	5.86191	08 26 30 62 62		30460168500015
-finess:830100319	hopital	Polyclinique les Fleurs	Polyclinique les Fleurs	332 Av Frederic Mistral	83196	Ollioules Cedex	43.12748	5.87914	04 83 08 62 57		50164279700028
+finess:830100319	hopital	Polyclinique les Fleurs	Polyclinique les Fleurs	332 Av Frederic Mistral	83196	Ollioules	43.12748	5.87914	04 83 08 62 57		50164279700028
 finess:830100434	hopital	Hopital Prive Toulon Hyeres Saint Jean	Hopital Prive Toulon Hyeres St Jean	1 Av Georges Bizet	83000	Toulon	43.12416	5.94734	08 26 00 44 83		55950187900014
 finess:830100442	hopital	Clinique Saint Martin Ollioules	Clinique Saint Martin Ollioules	862 Che de Faveyrolles	83190	Ollioules	43.13629	5.87239	04 94 63 10 43		64950145900014
 finess:830100459	hopital	Clinique Saint Michel	Clinique Saint Michel	Av d'Orient	83100	Toulon	43.12248	5.95459	04 83 08 62 56		56950013500011
 finess:830100475	hopital	Hopital Prive Toulon Hyeres Saint Roch	Hopital Prive Toulon Hyeres St Roch	18 Av de Saint Roch	83000	Toulon	43.12956	5.92076	08 26 46 26 00		55950199400011
 finess:830100509	handicap_enfants	Institut Medico Educatif la Majourane	A.d.I.R.	344 Che de la Majourane	83000	Toulon	43.15185	5.89810	04 94 93 69 00		
-finess:830100608	hopital	Chits CH George Sand	Chi Toulon la Seyne sur Mer	Av Jules Renard	83507	La Seyne sur Mer Cedex	43.11057	5.87067	04 94 11 30 00		26830012600102
+finess:830100608	hopital	Chits CH George Sand	Chi Toulon la Seyne sur Mer	Av Jules Renard	83507	La Seyne sur Mer	43.11057	5.87067	04 94 11 30 00		26830012600102
 finess:830100624	hopital	Centre Medical et de Readaptation des Monts Toulonnais	SA Institut Helio Marin - Cote d'Azur	9 R Henri Matisse Saint Musse	83000	Toulon	43.13293	5.98523	04 94 12 12 12		73950122900077
 finess:830100756	hopital	Centre de Soins les Collines du Revest	SAS Emeis Cliniques	1251 Rte du General de Gaulle	83200	Le Revest les Eaux	43.16812	5.92047	04 94 18 10 00		30116075000354
 finess:830100764	hopital	Institut Medicalise de Mar Vivo	Lna Es	Che du Mar Vivo aux Deux Chenes	83500	La Seyne sur Mer	43.07662	5.88038	04 94 11 12 22		48443411300094
@@ -1208,14 +1208,14 @@ finess:830216412	ehpad	EHPAD les Amis des Aines	SAS Quietude Chartrettes	Che de 
 finess:830216792	domicile	Stella la Seyne sur Mer	Stella la Seyne sur Mer	80 Rue Lucie Cavatorta	83500	La Seyne-sur-Mer	43.09952	5.88687			93832011600016
 finess:830216800	domicile	SAD Age et Vie	Association Age et Vie	1408 Avenue Colonel Picot	83100	Toulon	43.13079	5.97243			44118165800036
 finess:830216867	domicile	SAD Stella Toulon	SAS Stella Toulon	545 Avenue de l'Infanterie de Marine	83000	Toulon	43.11259	5.93478			93827935300016
-finess:840000152	handicap_enfants	Institut Medico Educatif Departemental	Etab Public Saint Antoine	923 R de la Maison des Enfants	84804	L Isle sur la Sorgue Cedex	43.91953	5.05063	04 90 21 27 70		26840336700017
+finess:840000152	handicap_enfants	Institut Medico Educatif Departemental	Etab Public Saint Antoine	923 R de la Maison des Enfants	84804	L Isle sur la Sorgue	43.91953	5.05063	04 90 21 27 70		26840336700017
 finess:840000210	handicap_enfants	Institut Medico Educatif Tourville	Association Coallia	328 Che des Tapets	84400	Saignon	43.88599	5.44302	04 90 74 07 21		77568030905800
 finess:840000236	handicap_enfants	Ditep 84	Association Regionale pour Integration	220 All de Madrid	84300	Cavaillon	43.84124	5.05379	04 65 00 05 10		
-finess:840000343	hopital	Centre Hospitalier du Pays d'Apt	Centre Hospitalier du Pays d'Apt	Rte de Marseille	84405	Apt Cedex	43.86233	5.36252	04 90 04 33 33		26840007400012
-finess:840000418	hopital	Chi de Cavaillon Lauris	Chi Cavaillon Lauris	119 Av Georges Clemenceau	84304	Cavaillon Cedex	43.84032	5.03754	04 90 78 85 00		26840344100010
+finess:840000343	hopital	Centre Hospitalier du Pays d'Apt	Centre Hospitalier du Pays d'Apt	Rte de Marseille	84405	Apt	43.86233	5.36252	04 90 04 33 33		26840007400012
+finess:840000418	hopital	Chi de Cavaillon Lauris	Chi Cavaillon Lauris	119 Av Georges Clemenceau	84304	Cavaillon	43.84032	5.03754	04 90 78 85 00		26840344100010
 finess:840000426	hopital	Centre Hospitalier de Gordes	Centre Hospitalier de Gordes	100 Rte de Murs	84220	Gordes	43.91230	5.20006	04 90 72 72 00		26840015700049
-finess:840000434	hopital	Centre Hospitalier de l'Isle sur la Sorgue	Centre Hospitalier Isle sur la Sorgue	Pl des Freres Brun	84808	L Isle sur la Sorgue Cedex	43.92006	5.04940	04 90 21 34 00		26840011600011
-finess:840000491	hopital	Chapp Site de Pertuis	CH Aix-en-Provence Pertuis	58 R de Croze	84123	Pertuis Cedex	43.69393	5.49996	04 84 90 95 87		20002932000062
+finess:840000434	hopital	Centre Hospitalier de l'Isle sur la Sorgue	Centre Hospitalier Isle sur la Sorgue	Pl des Freres Brun	84808	L Isle sur la Sorgue	43.92006	5.04940	04 90 21 34 00		26840011600011
+finess:840000491	hopital	Chapp Site de Pertuis	CH Aix-en-Provence Pertuis	58 R de Croze	84123	Pertuis	43.69393	5.49996	04 84 90 95 87		20002932000062
 finess:840000558	hopital	Ctre Pneumo et Reeduc Resp Roquefraiche Chi Cavaillon Lauris	Chi Cavaillon Lauris	Rte de Roquefraiche	84360	Lauris	43.75842	5.30391	04 90 08 71 00		26840344100036
 finess:840002042	handicap_enfants	Institut Medico Educatif la Bourguette	La Bourguette	998 Chem de la Bourguette	84240	La Tour d Aigues	43.72444	5.57394	04 90 07 41 77		30305423300042
 finess:840002059	ehpad	EHPAD de Cadenet	Maison de Retraite Publique de Cadenet	9 Crs Voltaire	84160	Cadenet	43.73633	5.37469	04 90 68 00 20		26840012400023
@@ -1229,13 +1229,13 @@ finess:840004527	domicile	Service d'Aide Menagere	C.C.a.S.de Cavaillon		84300	Ca
 finess:840004568	handicap_enfants	Centre d'Action Medico Sociale Precoce Ari	Association Regionale pour Integration	436 R Gustave Lancon	84120	Pertuis	43.69694	5.48942	04 90 79 26 97		33435347100918
 finess:840004865	handicap_adultes	Foyer d'Hebergement Grand  Real	La Bourguette	Che des Gourguettes	84120	La Bastidonne	43.69348	5.57916	04 90 07 55 66		
 finess:840005300	domicile	SAAD CCAS Pernes Fontaines	C.C.a.S.de Pernes les Fontaines	2 Pl de la Mairie	84210	Pernes les Fontaines	43.99748	5.05976	04 90 61 45 05		26840075100015
-finess:840005334	handicap_adultes	Centre d'Aide par le Travail les Ateliers du Luberon	APEI de Cavaillon	868 Av de Cheval-Blanc	84302	Cavaillon Cedex	43.82615	5.05874	04 90 78 65 46		30359966600029
+finess:840005334	handicap_adultes	Centre d'Aide par le Travail les Ateliers du Luberon	APEI de Cavaillon	868 Av de Cheval-Blanc	84302	Cavaillon	43.82615	5.05874	04 90 78 65 46		30359966600029
 finess:840005813	handicap_enfants	Institut Medico Educatif de Pertuis	Association Regionale pour Integration	436 R Gustave Lancon	84120	Pertuis	43.69694	5.48942	04 90 79 04 91		33435347100447
 finess:840006142	handicap_adultes	ESAT Moulin de l'Auro	Communaute de l Arche	930 Che de la Muscadelle	84800	L Isle sur la Sorgue	43.91202	5.06499	04 90 20 61 51		31018835400024
 finess:840006167	handicap_adultes	Foyer d Hebergement Coallia Tourville	Association Coallia	113 Route Departementale 35	84750	Caseneuve	43.88534	5.48699	04 90 22 63 87		77568030905834
 finess:840006381	residence	Residence Autonomie le Clos des Lavandes	Assoc le Clos des Lavandes	Av Jean Bouin	84800	L Isle sur la Sorgue	43.92228	5.04505	04 90 20 61 70		31956939800013
 finess:840006415	handicap_adultes	Foyer d'Hebergement le Moulin de l'Auro	Communaute de l Arche	930 Che de la Muscadelle	84800	L Isle sur la Sorgue	43.91202	5.06499	04 90 20 61 51		31018835400016
-finess:840006423	handicap_adultes	Residence Mario Vischetti	APEI de Cavaillon	24 R Dupuy Montbrun	84302	Cavaillon Cedex	43.83772	5.03656	04 90 78 65 00		30359966600060
+finess:840006423	handicap_adultes	Residence Mario Vischetti	APEI de Cavaillon	24 R Dupuy Montbrun	84302	Cavaillon	43.83772	5.03656	04 90 78 65 00		30359966600060
 finess:840006506	residence	Residence Autonomie Francois Rustin	C.C.a.S.d'Apt	Pl Martyrs Resistance	84400	Apt	43.87595	5.39445	04 90 78 51 00		26840117100023
 finess:840006571	handicap_adultes	ESAT la Roumaniere - Site de Robion	Ass Vaucl Entraide Pers.Hand.	199 Rte de Cavaillon	84440	Robion	43.84576	5.10036	04 90 76 41 40		31742913200093
 finess:840006589	handicap_adultes	Foyer d'Hebergement la Roumaniere	Ass Vaucl Entraide Pers.Hand.	Pl de l Eglise	84440	Robion	43.84406	5.11198	04 90 76 41 87		31742913200028
@@ -1251,7 +1251,7 @@ finess:840007579	hopital	Centre Hospitalier du Pays d'Apt Soins de Longue Duree	
 finess:840007595	hopital	USLD Site Pertuis	CH Aix-en-Provence Pertuis	R de Croze	84120	Pertuis	43.69321	5.49936	04 90 09 42 36		20002932000054
 finess:840007678	ehpad	EHPAD du Centre Hospitalier de Gordes	Centre Hospitalier de Gordes	Rte de Murs	84220	Gordes	43.91695	5.20159	04 90 72 72 00		26840015700031
 finess:840007777	residence	Residence Autonomie Village Luberon Chateau	Ass. Village Luberon le Chateau	526 Av des Cordiers	84400	Gargas	43.90276	5.35774	04 90 74 32 32		37983135700015
-finess:840007827	domicile	Service de Soins a Domicile pour Personnes Agees d'Apt	Croix Rouge Francaise	76 Av Philippe de Girard	84405	Apt Cedex	43.87651	5.39196	04 90 04 78 62		77567227220502
+finess:840007827	domicile	Service de Soins a Domicile pour Personnes Agees d'Apt	Croix Rouge Francaise	76 Av Philippe de Girard	84405	Apt	43.87651	5.39196	04 90 04 78 62		77567227220502
 finess:840011019	ehpad	EHPAD Residence Saint Roch	Residence Saint Roch	333 Av Marechal Leclerc	84120	Pertuis	43.69087	5.50307	04 90 79 32 81		33332225300019
 finess:840011183	hopital	Hj Cmp Cattg Apt	Chs de Montfavet	86 R Philippe de Girard	84400	Apt	43.87646	5.39164	04 90 03 89 01		26840009000976
 finess:840011407	hopital	Chi Cavaillon Lauris Ctre Planif FAM Annexe Cpf Cavaillon	Chi Cavaillon Lauris	Maison Petite Enfance	84800	L Isle sur la Sorgue	43.91953	5.05063	04 90 78 85 00		26840344100044
@@ -1262,17 +1262,17 @@ finess:840011753	ehpad	Maison de Retraite les Sereins	SAS  Pascal Celine	149 R d
 finess:840011936	handicap_adultes	Section Occupationnelle Tourville	Association Coallia	113 Route Departementale	84400	Saignon	43.84443	5.41605	04 90 74 07 21		77568030905792
 finess:840011944	handicap_adultes	Service Accueil de Jour le Luberon	A3 Luberon	2089 Che du Mitan	84300	Cavaillon	43.81325	5.05836	04 90 04 64 82		83277841900016
 finess:840012223	ehpad	EHPAD Residence du Pays d'Aigues	Fondation Partage et Vie	152 Bd de la Republique	84240	La Tour d Aigues	43.72651	5.54915	04 90 07 43 40		43997564000210
-finess:840012678	ehpad	EHPAD du Centre Hospitalier de l'Isle sur la Sorgue	Centre Hospitalier Isle sur la Sorgue	Pl des Freres Brun	84808	L Isle sur la Sorgue Cedex	43.92006	5.04940	04 90 21 34 00		26840011600060
+finess:840012678	ehpad	EHPAD du Centre Hospitalier de l'Isle sur la Sorgue	Centre Hospitalier Isle sur la Sorgue	Pl des Freres Brun	84808	L Isle sur la Sorgue	43.92006	5.04940	04 90 21 34 00		26840011600060
 finess:840012751	ehpad	EHPAD les Amandines a Lauris	Mais. Retraite les Amandines	13 R du Binou	84360	Lauris	43.74639	5.32246	04 90 08 29 29		38066986100029
-finess:840012850	ehpad	EHPAD du Centre Hospitalier de Cavaillon Lauris	Chi Cavaillon Lauris	119 Av Georges Clemenceau	84304	Cavaillon Cedex	43.84032	5.03754	04 90 78 85 00		26840344100069
-finess:840013262	hopital	Chi Cavaillon Lauris Sld	Chi Cavaillon Lauris	119 Av Georges Clemenceau	84304	Cavaillon Cedex	43.84032	5.03754	04 90 78 85 00		26840344100077
-finess:840013528	domicile	SSIAD du Centre Hospitalier de l'Isle sur la Sorgue	Centre Hospitalier Isle sur la Sorgue	Pl des Freres Brun	84808	L Isle sur la Sorgue Cedex	43.92006	5.04940	04 90 21 35 90		26840011600045
+finess:840012850	ehpad	EHPAD du Centre Hospitalier de Cavaillon Lauris	Chi Cavaillon Lauris	119 Av Georges Clemenceau	84304	Cavaillon	43.84032	5.03754	04 90 78 85 00		26840344100069
+finess:840013262	hopital	Chi Cavaillon Lauris Sld	Chi Cavaillon Lauris	119 Av Georges Clemenceau	84304	Cavaillon	43.84032	5.03754	04 90 78 85 00		26840344100077
+finess:840013528	domicile	SSIAD du Centre Hospitalier de l'Isle sur la Sorgue	Centre Hospitalier Isle sur la Sorgue	Pl des Freres Brun	84808	L Isle sur la Sorgue	43.92006	5.04940	04 90 21 35 90		26840011600045
 finess:840015218	domicile	SSIAD Cadenet	Mutuelles de Vaucluse	309 Rte de Marseille	84160	Cadenet	43.72109	5.37293	04 90 68 86 03		78320454800177
 finess:840015358	handicap_adultes	Foyer de Vie A3 Luberon	A3 Luberon	2089 Che du Mitan	84300	Cavaillon	43.81325	5.05836	04 90 04 64 82		
 finess:840015499	handicap_adultes	Foyre de Vie la Maison du Parc aux Cypres	Adef Residences	Route de Pertuis	84530	Villelaure	43.70714	5.44072	04 90 08 34 20		32364952500363
 finess:840016737	handicap_adultes	Maison d'Accueil Specialisee le Pre de la Jument Noire	Association Coallia	34 Che des Tapets	84400	Saignon	43.88381	5.44416	04 90 71 30 91		77568030905818
 finess:840017008	hopital	Hdj Cattg Emppa Isle sur la Sorgue	Chs de Montfavet	79 All des Ormeaux	84800	L Isle sur la Sorgue	43.92284	5.05396	04 90 03 89 03		26840009000711
-finess:840017131	handicap_adultes	EAM Etablissement Public Saint Antoine	Etab Public Saint Antoine	620 Av des Sorgues	84804	L Isle sur la Sorgue Cedex	43.93004	5.05700	04 90 21 44 50		26840336700025
+finess:840017131	handicap_adultes	EAM Etablissement Public Saint Antoine	Etab Public Saint Antoine	620 Av des Sorgues	84804	L Isle sur la Sorgue	43.93004	5.05700	04 90 21 44 50		26840336700025
 finess:840017362	domicile	SSIAD du Centre Hospitalier de Gordes	Centre Hospitalier de Gordes	Rte de Murs	84220	Gordes	43.91695	5.20159	04 90 72 72 00		26840015700064
 finess:840017503	handicap_enfants	SESSAD 84	Association Regionale pour Integration	220 All de Madrid	84300	Cavaillon	43.84124	5.05379	04 65 00 05 10		33435347100876
 finess:840017693	ehpad	EHPAD le Clos des Lavandes	Assoc le Clos des Lavandes	Av Jean Bouin	84800	L Isle sur la Sorgue	43.92228	5.04505	04 90 20 61 70		31956939800013
@@ -1320,7 +1320,7 @@ finess:840023162	domicile	SAAD Amicial Pertuis	Amicial	142 Av Marechal Leclerc	8
 finess:840023188	domicile	SAAD Amicial Apt	Amicial	86 Av Philippe de Girard	84400	Apt	43.87646	5.39164			82144395900084
 finess:840023311	domicile	SAAD Amicial	Amicial	9 Qu Frederic Mistral	84800	L Isle sur la Sorgue	43.92056	5.05414	09 70 82 13 49		
 finess:840023584	domicile	SAAD Agaf Durance Luberon	Association Agaf Durance Luberon	4 R Berthelot	84300	Cavaillon	43.83342	5.03548	04 90 71 14 51		78322201100026
-finess:840023634	handicap_enfants	SESSAD Pro - Dispositif Emploi Jeunes	APEI de Cavaillon	868 Av de Cheval Blanc	84302	Cavaillon Cedex	43.82615	5.05874			30359966600102
+finess:840023634	handicap_enfants	SESSAD Pro - Dispositif Emploi Jeunes	APEI de Cavaillon	868 Av de Cheval Blanc	84302	Cavaillon	43.82615	5.05874			30359966600102
 finess:840023782	hopital	Institut de Readaptation Specialise Chicl - Site de Gordes	Chi Cavaillon Lauris	235 R de Gordes	84300	Cavaillon	43.84515	5.05361			
 finess:840023857	handicap_enfants	Uema la Colline	La Bourguette	331 Av General de Gaulle	84300	Cavaillon	43.84198	5.03944			
 finess:840023899	handicap_adultes	EAM Goult	Association les Maisons de Vincent	201 Che de la Marseillaise	84220	Goult	43.85203	5.24892			84937752800039
@@ -1503,7 +1503,7 @@ mairie:c34f1a97-7341-4f5a-8838-32e0ad1b0710	mairie	Mairie de Charleval		Place de
 mairie:c4485112-ff2a-41d2-ba54-42fddabb3743	mairie	Mairie de Rougiers		15 avenue de Brignoles	83170	Rougiers	43.39269	5.85168	04 98 05 93 30	mairie.de-rougiers@wanadoo.fr	21830110900011
 mairie:c4de7cdb-93f4-4eab-b42d-3b66c1a212f6	mairie	Mairie de Peypin		Rue de la République	13124	Peypin	43.38460	5.57648	04 42 82 55 55	accueil@peypin.fr	21130073600017
 mairie:c58a985b-75d4-49d1-9347-e7e0eb79769a	mairie	Mairie de Signes		5 rue Saint-Jean	83870	Signes	43.29088	5.86349	04 94 25 30 80	mairie@signes.fr	21830127300015
-mairie:c725dd63-a4a4-4b10-b87e-6295f95e123c	mairie	Mairie de Marseille		Quai du Port	13233	Marseille Cedex 20	43.29760	5.36943			21130055300016
+mairie:c725dd63-a4a4-4b10-b87e-6295f95e123c	mairie	Mairie de Marseille		Quai du Port	13233	Marseille	43.29760	5.36943			21130055300016
 mairie:cbde2de5-07c2-4940-9de5-9430153a502d	mairie	Mairie des Taillades		Place de la Mairie	84300	Les Taillades	43.83360	5.09335	04 90 71 09 98	accueil@lestaillades.fr	21840131300018
 mairie:cce73061-f62d-4c1a-9845-deeb42f1e2db	mairie	Mairie de Cadenet		16 cours Voltaire	84160	Cadenet	43.73619	5.37463	04 90 68 13 26	accueil@mairiecadenet.fr	21840026500011
 mairie:cd095c2e-2f97-4bd7-8432-1e46df6282aa	mairie	Mairie de Mimet		Place de la Mairie	13105	Mimet	43.41440	5.50494	04 42 12 62 42	mimet.mairie@gmail.com	21130062900014
@@ -1539,7 +1539,7 @@ mairie:e77e9d85-fbb7-4c8a-9f69-3d605956c514	mairie	Mairie de La Roque-d'Anthéro
 mairie:e84b76af-9314-4627-b9f3-2aae6339f383	mairie	Mairie de Saint-Estève-Janson		86 boulevard des Écoles	13610	Saint-Estève-Janson	43.68534	5.39755	04 42 61 97 03	mairie.sej@saint-esteve-janson.com	21130093400018
 mairie:eb31ecb6-b435-446a-868a-451f0bfff629	mairie	Mairie de Marseille - 2e et 3e arrondissements		2 place de la Major	13002	Marseille	43.29860	5.36494		mairie2-3@marseille.fr	21130055306054
 mairie:eb9c2c79-fadd-4766-bb6a-3d439205cdc9	mairie	Mairie de La Barben		1 place de Forbin	13330	La Barben	43.62997	5.17561	04 90 55 18 89	accueil@labarben.fr	21130009000019
-mairie:ed319700-e95e-4cc6-9ae6-e34aa02fc764	mairie	Mairie de La Valette-du-Var			83167	La Valette-du-Var Cedex	43.13758	5.98505	04 94 61 90 90	cabinet.maire@lavalette83.fr	21830144800013
+mairie:ed319700-e95e-4cc6-9ae6-e34aa02fc764	mairie	Mairie de La Valette-du-Var			83167	La Valette-du-Var	43.13758	5.98505	04 94 61 90 90	cabinet.maire@lavalette83.fr	21830144800013
 mairie:ee02ab29-12d8-4680-b204-c4040b6eb0f0	mairie	Mairie de Saint-Mitre-les-Remparts		9 avenue Charles-de-Gaulle	13920	Saint-Mitre-les-Remparts	43.45160	5.01443	04 42 80 98 55	accueilmairie@saintmitrelesremparts.fr	21130098300015
 mairie:ef02e9d6-8671-42e4-a4cf-b329b570da6b	mairie	Mairie de Eyguières		Rue du Couvent	13430	Eyguières	43.69480	5.03230	04 90 59 88 00	secretariat.general@mairie-eyguieres.fr	21130035500016
 mairie:f142e08a-2ac9-4553-9eca-08f98bdfdad4	mairie	Mairie de Maubec		450 Grande-Rue	84660	Maubec	43.84398	5.14007	04 90 76 92 09	contact@mairiemaubec-luberon.fr	21840071100014

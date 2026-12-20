@@ -7,17 +7,17 @@ finess:540020773	domicile	Service de Soins Infirmiers a Domicile (Asspo)	Asspo	2
 finess:540023660	domicile	SAAD Bien a la Maison - Reseau Onela	SAS Bien a la Maison	148 R de Franchepre	54240	Joeuf	49.22391	6.00775	03 82 22 98 74		48937569100958
 finess:540024510	ehpad	EHPAD les Sentiers de Ravenne (Asspo)	Asspo	1 R du Haut de Villers	54240	Joeuf	49.23207	6.01726	03 82 20 60 60		83427251000050
 finess:570000042	handicap_adultes	Foyer Robert Gautier	APEI de la Vallee de l'Orne	50 R des Romains	57360	Amneville les Thermes	49.25862	6.14241	03 87 72 38 81		77561911700101
-finess:570000059	hopital	Centre Hospitalier Marie-Madeleine a Forbach-Chic Unisante+	Chic Unisante+	2 R Therese	57604	Forbach Cedex	49.18175	6.91188	03 87 88 80 00		20002625000015
-finess:570000083	hopital	Clinique Saint Nabor de Saint Avold	SA Clinique St Nabor	75 R des Generaux Altmayer	57504	St Avold Cedex	49.12197	6.72227	08 25 13 57 57		32343821800022
-finess:570000091	hopital	Hopital Filieris de Freyming-Merlebach	Canssm Filieris	2 R de France	57804	Freyming Merlebach Cedex	49.15529	6.80344	03 87 81 80 00		77568531600553
+finess:570000059	hopital	Centre Hospitalier Marie-Madeleine a Forbach-Chic Unisante+	Chic Unisante+	2 R Therese	57604	Forbach	49.18175	6.91188	03 87 88 80 00		20002625000015
+finess:570000083	hopital	Clinique Saint Nabor de Saint Avold	SA Clinique St Nabor	75 R des Generaux Altmayer	57504	St Avold	49.12197	6.72227	08 25 13 57 57		32343821800022
+finess:570000091	hopital	Hopital Filieris de Freyming-Merlebach	Canssm Filieris	2 R de France	57804	Freyming Merlebach	49.15529	6.80344	03 87 81 80 00		77568531600553
 finess:570000166	hopital	Centre de Geriatrie St François Forbach Groupe Sos Sante	Association Groupe Sos Sante	24 Fg Sainte-Croix	57600	Forbach	49.18462	6.91302	03 87 84 99 70		30289111400357
-finess:570000216	hopital	Groupe Sos Sante - Hopital de Saint Avold	Association Groupe Sos Sante	R Ambroise Pare	57502	St Avold Cedex	49.11148	6.72367	03 87 91 14 44		30289111400381
+finess:570000216	hopital	Groupe Sos Sante - Hopital de Saint Avold	Association Groupe Sos Sante	R Ambroise Pare	57502	St Avold	49.11148	6.72367	03 87 91 14 44		30289111400381
 finess:570000224	handicap_enfants	Institut Medico-Educatif de Guise	APEI Moselle	216 R Nationale	57600	Forbach	49.18001	6.88753	03 87 85 10 25		77561959600361
 finess:570000273	handicap_enfants	Institut Medico-Educatif l'Horizon Site de Guenange	APEI Moselle	44 R de Metzervisse	57310	Guenange	49.29441	6.19808	03 82 82 63 82		77561959600049
-finess:570000281	hopital	Hopital d'Hayange - Chr	Chr Metz-Thionville	51 R de Wendel	57701	Hayange Cedex	49.32608	6.07150	03 82 57 73 73		26570280300528
+finess:570000281	hopital	Hopital d'Hayange - Chr	Chr Metz-Thionville	51 R de Wendel	57701	Hayange	49.32608	6.07150	03 82 57 73 73		26570280300528
 finess:570000299	handicap_enfants	Institut Medico-Educatif les Primeveres	APEI Moselle	1 R des Primeveres	57240	Knutange	49.34165	6.03960	03 82 84 14 69		77561959600031
 finess:570000315	handicap_enfants	Institut Medico Educatif le Rosaire Rettel	Fondation Vincent de Paul	11 R de la Chartreuse	57480	Rettel	49.44325	6.32742	03 82 83 71 16		43842088700293
-finess:570000349	hopital	Chr Metz-Thionville - Hopital Bel Air Thionville	Chr Metz-Thionville	1 R de Friscaty	57126	Thionville Cedex	49.37154	6.15119	03 82 55 82 55		26570280300346
+finess:570000349	hopital	Chr Metz-Thionville - Hopital Bel Air Thionville	Chr Metz-Thionville	1 R de Friscaty	57126	Thionville	49.37154	6.15119	03 82 55 82 55		26570280300346
 finess:570000406	handicap_enfants	Institut Medico-Educatif l'Horizon	APEI Moselle	73 Che du Coteau	57100	Thionville	49.37171	6.15575	03 82 54 22 96		77561959600023
 finess:570000422	handicap_enfants	Institut Educatif et Professionnel Moissons Nouvelles	Association Moissons Nouvelles	20 Che de Velling	57220	Boulay	49.18411	6.50583	03 87 79 15 93		77567243900350
 finess:570000448	hopital	Ctre Moyen Sejour et Conval. Filieris Charleville sous Bois	Canssm Filieris	Rte de Gondreville	57220	Charleville sous Bois	49.19637	6.39515	03 87 79 13 52		77568531600504
@@ -26,8 +26,8 @@ finess:570000471	handicap_enfants	Institut Medico-Educatif les Genets Creutzwald
 finess:570000521	handicap_enfants	Institut Medico-Educatif la Roseraie	A.F.a.E.d.a.M	21 R Bois la Dame	57130	Jussy	49.09796	6.07512	03 87 60 05 90		77561888700035
 finess:570000554	handicap_enfants	Centre d'Observation de Bilan de Diagnostic le Chateau	Cmsea	112 Grande Rue	57050	Lorry les Metz	49.14167	6.11549	03 87 31 89 20		77561868900134
 finess:570000562	hopital	Hopital Saint Francois de Marange Silvange	Pole Sante Moselle	62 R St Francois	57535	Marange Silvange	49.22811	6.13795	03 87 70 90 00		92121205600011
-finess:570000646	hopital	Hopital-Clinique Claude Bernard	SA Hopital Clinique Claude Bernard	97 R Claude Bernard	57072	Metz Cedex 03	49.11496	6.21096	08 26 30 66 66		36680076100012
-finess:570000687	hopital	CH Lemire de Saint-Avold	Chic Unisante+	7 R Lemire	57501	St Avold Cedex	49.09841	6.70577	03 87 29 50 00		20002625000023
+finess:570000646	hopital	Hopital-Clinique Claude Bernard	SA Hopital Clinique Claude Bernard	97 R Claude Bernard	57072	Metz	49.11496	6.21096	08 26 30 66 66		36680076100012
+finess:570000687	hopital	CH Lemire de Saint-Avold	Chic Unisante+	7 R Lemire	57501	St Avold	49.09841	6.70577	03 87 29 50 00		20002625000023
 finess:570000695	protection	Centre Departemental de l'Enfance	Centre Departemental Enfance	137 Rte de Plappeville	57000	Metz	49.12888	6.14121	03 87 34 64 00		26570303300018
 finess:570000711	handicap_enfants	Institut Medico-Pedagogique l'Esperance Metz	Cmsea	6 R de la Croix de Lorraine	57000	Metz	49.11359	6.19847	03 87 74 36 45		77561868900126
 finess:570000737	handicap_enfants	Institut Medico-Professionnel la Horgne	Cmsea	8 R Grange le Mercier	57950	Montigny les Metz	49.09349	6.16995	03 87 65 31 26		77561868900050
@@ -37,7 +37,7 @@ finess:570000828	hopital	Centre de SSR en Addictologie la Fontenelle	Comite Dep.
 finess:570000836	handicap_enfants	Centre Medico-Educatif le Chateau Inglange	APEI Moselle	48 R du Calvaire	57970	Inglange	49.34567	6.29678	03 82 56 86 13		77561959600106
 finess:570000869	handicap_adultes	Maison d'Accueil Specialiseeles Colombes	Epds Odas 57	10 R de la Frontiere	57540	Petite Rosselle	49.21958	6.86215	03 87 84 64 64		26570273800062
 finess:570000968	hopital	Centre Hospitalier de Boulay le Secq de Crepy	CH le Secq de Crepy de Boulay	1 R de l'Hopital	57220	Boulay	49.18359	6.50072	03 87 79 40 00		26570017900012
-finess:570001016	hopital	Etablissement Public de Sante Mentale Metz-Jury	Epsm Metz-Jury	Bp 75088 Jury	57073	Metz Cedex 03	49.06983	6.25350	03 87 56 39 39		26570002100016
+finess:570001016	hopital	Etablissement Public de Sante Mentale Metz-Jury	Epsm Metz-Jury	Bp 75088 Jury	57073	Metz	49.06983	6.25350	03 87 56 39 39		26570002100016
 finess:570001032	ehpad	EHPAD Ste Croix	Association Monsieur Vincent	Cour de l'Abbaye	57320	Bouzonville	49.29299	6.53256	03 87 78 30 17		78566823700098
 finess:570001057	hopital	Hopital Belle-Isle de Metz - Hpm	Groupe Uneos	2 R Belle-Isle	57000	Metz	49.12337	6.17136	03 87 34 10 00		49919805900028
 finess:570001081	residence	Residence pour Personnes Agees	Oeuvre Sociale Protestante	41 R du Canal	57950	Montigny les Metz	49.10626	6.15535	03 87 38 61 61		78000849600017
@@ -65,22 +65,22 @@ finess:570004044	handicap_enfants	Centre d'Action Medico-Sociale Precoce APF de 
 finess:570004176	hopital	Clinique Tivoli de Metz	Epsm Metz-Jury	24 R de Tivoli	57070	Metz	49.10521	6.19057	03 87 52 32 60		26570002100024
 finess:570004218	protection	Maison d'Enfants a Caractere Social Moissons Nouvelles	Association Moissons Nouvelles	7 R Jean Laurain	57140	Woippy	49.15458	6.13966	03 87 32 49 55		77567243900038
 finess:570004226	protection	Maison d'Enfants a Caractere Social l'Ermitage	Fondation Vincent de Paul	7 R des Moulins	57160	Moulins les Metz	49.10593	6.10574	03 87 66 03 39		43842088700319
-finess:570004283	ehpad	EHPAD Residence a l Oree du Bois	Chic Unisante+	66 R Felix Barth	57604	Forbach Cedex	49.18189	6.89712	03 87 88 80 00		20002625000049
+finess:570004283	ehpad	EHPAD Residence a l Oree du Bois	Chic Unisante+	66 R Felix Barth	57604	Forbach	49.18189	6.89712	03 87 88 80 00		20002625000049
 finess:570004317	ehpad	EHPAD le Domaine de Belletanche	Association Monsieur Vincent	21 R de Belletanche	57070	Metz	49.11088	6.21207	03 87 74 78 79		78566823700106
 finess:570004325	protection	Foyer Accueil du Jeune Ouvrier	Association Apsis Emergence	56 R de la Centrale	57290	Fameck	49.31179	6.10956	03 82 59 66 10		30129483100120
 finess:570004333	ehpad	EHPAD Sainte Jeanne	Association Fondation Bompard	2 R Jeanne Jugan	57000	Metz	49.12060	6.20425	03 87 36 03 90		78001412200094
 finess:570004341	ehpad	EHPAD les Cedres	Groupe Sos Seniors	R Maurice Bompard	57000	Metz	49.11052	6.19762	03 87 39 09 09		77561815000103
 finess:570004358	protection	MECS Saint Jean	Fondation Saint Jean	6 R du General Metman	57070	Metz	49.11979	6.20723	03 87 74 06 39		77561871300017
-finess:570004366	ehpad	EHPAD la Sainte Famille	Fondation Vincent de Paul	2 R des Couvents	57958	Montigny les Metz Cedex	49.10165	6.15515	03 87 62 79 40		43842088700038
+finess:570004366	ehpad	EHPAD la Sainte Famille	Fondation Vincent de Paul	2 R des Couvents	57958	Montigny les Metz	49.10165	6.15515	03 87 62 79 40		43842088700038
 finess:570004374	ehpad	EHPAD Home Preville	Association Home de Preville	1 R d'Ars	57160	Moulins les Metz	49.10379	6.10752	03 87 34 70 00		78001145800012
 finess:570004424	ehpad	EHPAD Sainte Madeleine	Fondation Lenternier Thionville	12 Rte de Guentrange	57100	Thionville	49.36016	6.15495	03 82 88 04 64		78004247900011
 finess:570004457	ehpad	EHPAD les Hirondelles	Chic Unisante+	3 Qua Ardant du Pic	57500	St Avold	49.11206	6.71911	03 87 29 50 00		20002625000080
 finess:570004465	handicap_adultes	Etablissement Ou Service d'Aide par le Travail le Village	APEI Moselle	3 Rte de Lachambre	57730	Altviller	49.07769	6.73064	03 87 29 77 77		
 finess:570004507	handicap_adultes	Etablissement Service d'Aide par le Travail	APEI de la Vallee de l'Orne	Che de Silvange	57120	Pierrevillers	49.23057	6.11174	03 87 67 94 70		77561911700044
-finess:570004523	handicap_adultes	Etablissement Ou Service d'Aide par le Travail le Castel	APEI Moselle	29 R du Donjon	57102	Thionville Cedex	49.36280	6.09110	03 82 59 60 70		77561959600080
+finess:570004523	handicap_adultes	Etablissement Ou Service d'Aide par le Travail le Castel	APEI Moselle	29 R du Donjon	57102	Thionville	49.36280	6.09110	03 82 59 60 70		77561959600080
 finess:570004556	handicap_adultes	Foyer d'Hebergement pour Handicapes Adultes la Villa	APEI Moselle	21 Che St Pierre	57180	Terville	49.34798	6.14158	03 82 50 00 99		77561959600122
 finess:570004564	handicap_adultes	Etablissement Ou Service d'Aide par le Travail l'Envol	APEI Moselle	3 Rte de Metz	57310	Bertrange	49.30870	6.18611	03 82 50 92 74		77561959600056
-finess:570004572	handicap_adultes	Etablissement Ou Service d'Aide par le Travail le Corail	APEI Moselle	1 R Thomas Edison	57972	Yutz Cedex	49.35676	6.21945	03 82 56 31 95		77561959600130
+finess:570004572	handicap_adultes	Etablissement Ou Service d'Aide par le Travail le Corail	APEI Moselle	1 R Thomas Edison	57972	Yutz	49.35676	6.21945	03 82 56 31 95		77561959600130
 finess:570004580	handicap_adultes	Foyer d'Hebergment P/ Handicapes le Pavillon	APEI Moselle	87 Che du Coteau	57100	Thionville	49.37208	6.15455	03 82 54 80 31		77561959600114
 finess:570004598	handicap_adultes	Foyer Antoine Moulinier	APEI de la Vallee de l'Orne	14 R Foch	57120	Rombas	49.25439	6.09719	03 87 72 38 81		77561911700051
 finess:570004697	handicap_adultes	Foyer d'Accueil Polyvalent- Hameau le Haut-Soret	Cmsea	Rte de Bouzonville	57070	St Julien les Metz	49.14381	6.22942	03 87 75 21 95		77561868900035
@@ -109,7 +109,7 @@ finess:570005371	residence	Residence Amli Hagondange	Amli	27 R Mozart	57300	Hago
 finess:570005405	residence	Residence Amli Nilvange	Amli	7 R Victor Hugo	57240	Nilvange	49.34111	6.05051	03 82 85 25 89		77561892900126
 finess:570005421	residence	Residence les Roses	Amli	7 R de Bourgogne	57690	Crehange	49.06081	6.58148	03 87 94 20 27		77561892900209
 finess:570005439	residence	Residence la Chapelle	Amli	8 R de la Chapelle	57600	Forbach	49.18748	6.89796	03 87 85 47 16		77561892900175
-finess:570005454	handicap_adultes	Etablissement Ou Service d'Aide par le Travail de Brack	APEI Moselle	R de l'Illinois	57501	St Avold Cedex	49.11670	6.71259	03 87 91 10 64		
+finess:570005454	handicap_adultes	Etablissement Ou Service d'Aide par le Travail de Brack	APEI Moselle	R de l'Illinois	57501	St Avold	49.11670	6.71259	03 87 91 10 64		
 finess:570005462	handicap_adultes	Etablissement Ou Service d'Aide par le Travail les Genets	APEI Moselle	Puits 1  la Houve	57150	Creutzwald	49.20554	6.69477	03 87 29 84 30		77561959600320
 finess:570005504	residence	Residence Erckman Chatrian	Centre Communal d'Action Sociale	2 R du 8 Mai 1945	57180	Terville	49.34443	6.13760	03 82 34 20 73		26570196100020
 finess:570005512	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	A.F.a.E.d.a.M	1 R Moulin du Pont de Pierre	57220	Varize	49.14247	6.44456	03 87 79 35 35		77561888700050
@@ -153,7 +153,7 @@ finess:570012088	domicile	SAD Filieris Metz	Canssm Filieris	1 R du Pont a Seille
 finess:570012153	residence	Residence les Platanes - St Avold	Assoc.Act. Pers.Agees St Avold	8 R du General Mangin	57500	St Avold	49.10609	6.71406	03 87 92 14 02		78002494900031
 finess:570012468	domicile	SSIAD de Crehange	Groupe Sos Seniors	39 Crs du 19 Novembre 1944	57690	Crehange	49.06171	6.58227	03 87 00 31 06		77561815000277
 finess:570012534	domicile	Service de Soins Infirmiers a Domicile Moyeuvre Grande	Asspo	44 R du Marechal Foch	57250	Moyeuvre Grande	49.25094	6.04420	03 87 58 51 55		
-finess:570012575	domicile	SSIAD de Stiring Wendel	Alys	2 Pl de Wendel	57351	Stiring Wendel Cedex	49.20172	6.92973	03 87 88 46 50		78341433700346
+finess:570012575	domicile	SSIAD de Stiring Wendel	Alys	2 Pl de Wendel	57351	Stiring Wendel	49.20172	6.92973	03 87 88 46 50		78341433700346
 finess:570012609	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Maison de Retraite	19 R de la Foret	57150	Creutzwald	49.21109	6.68990	03 87 82 17 35		26570239900022
 finess:570012625	domicile	Service de Soins a Domicile Pers. Agees Boulay - Bouzonville	Alys	1 R du General Newinger	57220	Boulay	49.17999	6.49711	03 87 79 14 96		78341433700239
 finess:570012633	hopital	Centre Medical Dietetique l'Alumnat	Ugecam Nord-Est	7 R de Moulins	57160	Scy Chazelles	49.11274	6.11235	03 87 60 31 11		42427340700041
@@ -223,7 +223,7 @@ finess:570015271	handicap_adultes	Foyer d'Hergement Clairvil - Cat Valmont	APEI 
 finess:570015297	ehpad	EHPAD la Source du Breuil	Groupe Sos Seniors	R du Gatinais	57255	Ste Marie aux Chenes	49.19250	6.00316	03 87 61 99 20		77561815000327
 finess:570015438	ehpad	EHPAD le Pre Vert	Ohsmose	9 R des Pres	57280	Maizieres les Metz	49.21100	6.16396	03 87 51 49 00		10014826100421
 finess:570015453	ehpad	EHPAD les Chataigniers	Groupe Sos Seniors	16 R Mozart	57300	Hagondange	49.25380	6.17256	03 87 70 25 06		77561815000186
-finess:570015461	handicap_enfants	Institut d'Education Motrice de Freyming Merlebach	Association Simone Veil	R de Posnanie	57804	Freyming Merlebach Cedex	49.15702	6.81621	03 87 00 29 80		30595114700068
+finess:570015461	handicap_enfants	Institut d'Education Motrice de Freyming Merlebach	Association Simone Veil	R de Posnanie	57804	Freyming Merlebach	49.15702	6.81621	03 87 00 29 80		30595114700068
 finess:570015529	residence	Residence les Hortensias	C C a S  de Marly	19 Che de la Latte	57155	Marly	49.06088	6.15756	03 72 13 94 88		26570300900026
 finess:570015537	residence	Residence les Bleuets	CCAS   Yutz	7 R Monseigneur Schmitt	57970	Yutz	49.35975	6.19495	03 82 82 56 30		26570197900022
 finess:570015552	residence	Residence l'Orangerie	Ass. Entraide et Action Sociale	1 Pl du Souvenir	57680	Corny sur Moselle	49.03502	6.05777	03 87 52 80 31		37921714400011
@@ -244,7 +244,7 @@ finess:570018879	protection	Maison d'Enfants À Caractere Social les Pres de Bro
 finess:570018929	protection	Maison d'Enfants a Caractere Social Oceanie	Cmsea	7 R Chateau Jeannot	57100	Thionville	49.36679	6.15236	03 82 53 27 19		77561868900183
 finess:570019158	handicap_enfants	Safep-Ssefis de l'Injs	Institut National Jeunes Sourds	49 R Claude Bernard	57000	Metz	49.11098	6.21796	03 87 39 97 00		
 finess:570021642	domicile	Service de Soins Infirmiers a Domicile Filieris de Fontoy	Canssm Filieris	Rte de Knutange	57440	Algrange	49.34765	6.03848	03 82 91 09 23		77568531603797
-finess:570021782	handicap_adultes	Foyer le Verger - Volkrange	APEI Moselle	29 R du Donjon	57105	Thionville Cedex	49.36280	6.09110	03 82 82 87 96		77561959600197
+finess:570021782	handicap_adultes	Foyer le Verger - Volkrange	APEI Moselle	29 R du Donjon	57105	Thionville	49.36280	6.09110	03 82 82 87 96		77561959600197
 finess:570021840	handicap_adultes	Foyer Occupationnel le Haut Soret	Cmsea	1 Rte de Bouzonville	57070	St Julien les Metz	49.13731	6.21597	03 87 75 21 95		77561868900035
 finess:570021865	protection	Maison d'Education Maternelle Mozart	Oeuvre Sociale Protestante	16 R Mozart	57000	Metz	49.10980	6.16789	03 87 66 57 61		77999379900039
 finess:570021964	ehpad	EHPAD la Pepiniere	Ohsmose	9 R du Faubourg	57000	Metz	49.08073	6.18647	03 87 65 12 00		10014826100322
@@ -257,7 +257,7 @@ finess:570022210	handicap_adultes	Annexe Foyer P/Handicapes de Varize	A.F.a.E.d.
 finess:570022335	handicap_adultes	Foyer d'Accueil Medicalise pour Autistes de Crehange	Association Groupe Sos Solidarites	39 Crs du 19 Novembre 1944	57690	Crehange	49.06171	6.58227	03 87 00 31 10		34106240401013
 finess:570022376	hopital	Unite de Soins de Longue Duree de Marange-Silvange	Pole Sante Moselle	62 R Saint-Francois	57535	Marange Silvange	49.22811	6.13795	03 87 70 90 00		92121205600011
 finess:570022517	handicap_adultes	Foyer d'Accuei Polyvalent Marie Louise Laurichesse	APEI de la Vallee de l'Orne	Che de Silvange	57120	Pierrevillers	49.23057	6.11174	03 87 72 38 81		77561911700143
-finess:570022657	handicap_enfants	Centre d'Action Medico-Sociale Precoce de Saint-Avold	Association Groupe Sos Solidarites	42 R de Longchamps	57502	St Avold Cedex	49.10433	6.70592	03 87 91 81 98		34106240401583
+finess:570022657	handicap_enfants	Centre d'Action Medico-Sociale Precoce de Saint-Avold	Association Groupe Sos Solidarites	42 R de Longchamps	57502	St Avold	49.10433	6.70592	03 87 91 81 98		34106240401583
 finess:570022665	handicap_enfants	Centre d'Action Medico-Sociale Precoce de Thionville	Chr Metz-Thionville	2 R Brulee	57100	Thionville	49.35744	6.16548	03 82 53 44 59		26570280300429
 finess:570022673	handicap_adultes	Foyer Occupationnel le Rucher	Association Groupe Sos Solidarites	R du Poitou	57690	Crehange	49.06267	6.58331	03 87 00 44 90		34106240401005
 finess:570022681	ehpad	EHPAD les Sequoias	Groupe Sos Seniors	15 R des Bons Enfants	57190	Florange	49.32283	6.12032	03 82 59 88 70		77561815000418
@@ -272,7 +272,7 @@ finess:570023374	ehpad	EHPAD les Acacias	Ohsmose	7 R Jean Baptiste Charcot	57950
 finess:570023382	ehpad	EHPAD Residence Andre Copin	Ohsmose	27 R du Val de Metz	57640	Vigy	49.20457	6.29394	03 87 53 34 50		10014826100272
 finess:570023416	ehpad	EHPAD les Lauriers	Groupe Sos Seniors	52 R de Boulay	57740	Longeville les St Avold	49.12003	6.64188	03 87 00 40 30		77561815000616
 finess:570023457	domicile	SAAD Servitis	SAS Servitis	43 R Descartes	57600	Forbach	49.16537	6.92680	03 87 00 40 85		48498340800036
-finess:570023465	handicap_adultes	Maison d'Accueil Specialisee les Floralies	Association Simone Veil	Av de l'Europe	57804	Freyming Merlebach Cedex	49.15443	6.81089	03 87 82 83 10		30595114700076
+finess:570023465	handicap_adultes	Maison d'Accueil Specialisee les Floralies	Association Simone Veil	Av de l'Europe	57804	Freyming Merlebach	49.15443	6.81089	03 87 82 83 10		30595114700076
 finess:570023531	ehpad	EHPAD les Faubourgs de l'Orne Asspo	Asspo	65 R Louis Jost	57175	Gandrange	49.27334	6.12781	03 87 70 96 10		83427251000068
 finess:570023564	ehpad	EHPAD les Coquelicots	Groupe Sos Seniors	3 R Simone de Beauvoir	57525	Talange	49.23796	6.16647	03 87 73 57 01		77561815000954
 finess:570023572	ehpad	EHPAD la Kissel	Groupe Sos Seniors	1 R du Pesch	57330	Hettange Grande	49.40217	6.15738	03 82 80 16 00		77561815000723
@@ -294,7 +294,7 @@ finess:570024018	ehpad	EHPAD Sainte Claire Metz	Groupe Uneos	R de la Passotte	57
 finess:570024091	handicap_enfants	SESSAD l'Oiseau Bleu de Saint Avold (Envol Lorraine)	Association Envol Lorraine	55 Av Principale	57500	St Avold	49.12893	6.70387	03 87 82 30 08		47940429500038
 finess:570024109	ehpad	EHPAD Felix Marechal	Chr Metz-Thionville	1 R Xavier Roussel	57000	Metz	49.12986	6.13819	03 87 55 78 00		26570280300460
 finess:570024117	ehpad	EHPAD Filieris les Lupins a Creutzwald	Canssm Filieris	5 R des Lupins	57150	Creutzwald	49.20862	6.68886	03 87 29 46 00		77568531600561
-finess:570024133	ehpad	EHPAD Sainte Elisabeth	Pole Sante Moselle	2 Av Julien Absalon	57974	Yutz Cedex	49.35030	6.19817	03 82 82 45 00		
+finess:570024133	ehpad	EHPAD Sainte Elisabeth	Pole Sante Moselle	2 Av Julien Absalon	57974	Yutz	49.35030	6.19817	03 82 82 45 00		
 finess:570024455	handicap_adultes	Etablissement d'Accueil Non Medicalisé	APEI de la Vallee de l'Orne	Abe de Justemont	57185	Vitry sur Orne	49.27487	6.10377	03 87 67 26 00		77561911700176
 finess:570024521	handicap_adultes	Fas Jean-Paul et Evelyne Pefferkorn	APEI Moselle	95 R Principale Marienau	57600	Forbach	49.18562	6.86731	03 87 13 00 43		77561959600478
 finess:570024547	ehpad	Residence le Prieure de la Fensch	Snc Wideos Ranguevaux	34 R des Carrieres	57700	Ranguevaux	49.29512	6.05690	03 82 59 15 70		53330843300028
@@ -303,12 +303,12 @@ finess:570024620	handicap_adultes	Foyer d'Accueil Medicalise les Sereins APEI Mo
 finess:570024711	ehpad	EHPAD Residence du Plateau	Groupe Sos Seniors	4 R de l'Atelier	57840	Ottange	49.44493	6.02371	03 82 54 54 00		77561815000715
 finess:570024760	domicile	Spasad Theras Sante	Association Theras Sante	20 Bcle des Pres Saint Pierre	57100	Thionville	49.35401	6.14625	03 82 88 47 15		32322291900041
 finess:570024778	handicap_enfants	ITEP St Vincent Paul Moselle Est	Fondation Vincent de Paul	R Michel Debre	57600	Forbach	49.18439	6.89471	03 87 28 60 00		43842088700020
-finess:570024828	domicile	SSIAD Clinique Ste Elisabeth	Pole Sante Moselle	2 Av Julien Absalon	57974	Yutz Cedex	49.35030	6.19817			
+finess:570024828	domicile	SSIAD Clinique Ste Elisabeth	Pole Sante Moselle	2 Av Julien Absalon	57974	Yutz	49.35030	6.19817			
 finess:570024844	ehpad	EHPAD Residence Saint Julien	Colisee France	23 R des Hetres	57070	St Julien les Metz	49.13208	6.20723	03 87 50 18 01		42475056000015
 finess:570024885	domicile	SSIAD de Metz	Alys	6 R Pablo Picasso	57365	Ennery	49.22260	6.21229	03 87 34 43 02		78341433700221
 finess:570024968	handicap_adultes	Foyer d'Accueil Medicalisee les Horizons	Association Fondation Bompard	R du Champs Plaisant	57245	Jury	49.07312	6.25793	03 87 21 86 20		78001412200078
 finess:570024976	ehpad	EHPAD la Villa Amarelli	SAS Medica France	Che Terrasses du Soleil	57360	Amneville les Thermes	49.25340	6.13245	03 87 62 07 00		34117411801394
-finess:570026005	domicile	SAAD Aapa Bhl-Aide Pa Bassin Houiller	Association d'Aide aux Pa du Bhl	14 R Maurice Barres	57803	Freyming Merlebach Cedex	49.14535	6.81590	03 87 90 55 66		77996504500056
+finess:570026005	domicile	SAAD Aapa Bhl-Aide Pa Bassin Houiller	Association d'Aide aux Pa du Bhl	14 R Maurice Barres	57803	Freyming Merlebach	49.14535	6.81590	03 87 90 55 66		77996504500056
 finess:570026021	domicile	Service a Domicile ADMR du Pays Messin	Association Federation ADMR de Moselle	6 Qu Paul Wiltzer	57000	Metz	49.12411	6.16584	03 87 76 21 89		50109615000021
 finess:570026039	domicile	Service a Domicile ADMR du Pays de l'Orne	Association Federation ADMR de Moselle	1 R du Stade	57175	Gandrange	49.27115	6.12636	03 87 67 98 55		50109564000048
 finess:570026047	domicile	Service a Domicile ADMR Portes de France	Association Federation ADMR de Moselle	1 R du Stade	57175	Gandrange	49.27115	6.12636	03 87 67 98 55		52972822200041
@@ -325,13 +325,13 @@ finess:570026518	domicile	SAAD Theras Sante	Association Theras Sante	20 Bcle des
 finess:570026534	domicile	SAAD Adm le Domaine	SARL Adm	11 R Ausone	57000	Metz	49.10866	6.17277	03 87 20 96 08		52392786100022
 finess:570026559	domicile	SAD Servir Votre Quotidien Obe Services	SARL Svq	40 R des Generaux Altmayer	57500	St Avold	49.11151	6.71957	03 55 34 01 30		52209431700024
 finess:570026575	hopital	Hopital de Jour SSR Chr	Chr Metz-Thionville	49 R Claude Bernard	57000	Metz	49.11098	6.21796	03 87 39 97 00		
-finess:570026682	hopital	Chr Metz - Thionville - Hopital de Mercy	Chr Metz-Thionville	1 All du Chateau	57085	Metz Cedex 03	49.08430	6.24244	03 87 55 31 31		26570280300510
+finess:570026682	hopital	Chr Metz - Thionville - Hopital de Mercy	Chr Metz-Thionville	1 All du Chateau	57085	Metz	49.08430	6.24244	03 87 55 31 31		26570280300510
 finess:570026815	domicile	SAAD Service+	SARL Service+	5 R Couturier	57600	Forbach	49.18909	6.90754	03 87 87 31 63		75248689400021
 finess:570026831	protection	Maison d'Enfants À Caractere Social Viotti	Association Moissons Nouvelles	2 R du Lieutenant Nau	57540	Petite Rosselle	49.20634	6.85046	03 87 87 07 52		77567243900368
 finess:570027086	handicap_adultes	ESAT Sainte Agathe Florange	APEI Moselle	3 R Carnot	57190	Florange	49.31063	6.12972	03 82 54 22 98		77561959600296
 finess:570027128	ehpad	EHPAD Villa Beausoleil Boulay (SAS Steva)	SAS Villa Beausoleil Boulay	10 Av du General Newinger	57220	Boulay	49.17784	6.49290	03 72 39 07 07		81159958800027
 finess:570027136	handicap_enfants	SESSAD Ted	Cmsea	13 R de Belletanche	57070	Metz	49.11119	6.21610	03 87 52 57 72		
-finess:570027177	handicap_adultes	Maison d'Accueil Specialises de Hayange	Chr Metz-Thionville	51 R de Wendel	57701	Hayange Cedex	49.32608	6.07150	03 82 57 73 73		26570280300593
+finess:570027177	handicap_adultes	Maison d'Accueil Specialises de Hayange	Chr Metz-Thionville	51 R de Wendel	57701	Hayange	49.32608	6.07150	03 82 57 73 73		26570280300593
 finess:570027193	handicap_adultes	ESAT'Eliers du Golf de Faulquemont	APEI Moselle	Av du District	57380	Faulquemont	49.04842	6.61503	03 87 00 24 30		77561959600338
 finess:570027201	protection	Centre Parental de l'Ermitage	Fondation Vincent de Paul	7 R des Moulins	57160	Moulins les Metz	49.10593	6.10574	03 87 66 03 39		43842088700319
 finess:570027219	domicile	SAAD Bien a la Maison Onela	SAS Bien a la Maison	1 Pl Raymond Mondon	57000	Metz	49.11129	6.17193	03 72 43 00 30		48937569100586
@@ -347,7 +347,7 @@ finess:570027441	hopital	Clinique Centre de Soins du Grand Est	SAS Emeis Cliniqu
 finess:570027540	handicap_enfants	SESSAD Pro la Horgne	Cmsea	10 R Grange le Mercier	57950	Montigny les Metz	49.09277	6.16991	03 87 65 01 64		
 finess:570027631	hopital	Centre Naborien de Psychiatrie Ambulatoire	SAS Cnpa	89 R des Generaux Altmeyer	57500	St Avold	49.12319	6.72374	09 71 16 75 85		82842492900028
 finess:570027755	hopital	Centre de Consultations et de Soins Chs Jury (Cmp-Cattp-Hj)	Epsm Metz-Jury	2 R Paul Langevin	57070	Metz	49.10683	6.20836			
-finess:570027896	handicap_adultes	Maison d'Accueil Specialisee du CH de Jury	Epsm Metz-Jury	Bp 75088 Jury	57073	Metz Cedex 03	49.06983	6.25350	03 87 56 39 39		26570002100016
+finess:570027896	handicap_adultes	Maison d'Accueil Specialisee du CH de Jury	Epsm Metz-Jury	Bp 75088 Jury	57073	Metz	49.06983	6.25350	03 87 56 39 39		26570002100016
 finess:570028084	protection	Foyer d'Accueil du Jeune Ouvrier (Plateau de Jour)	Association Apsis Emergence	3 R du Haut Fourneau	57700	Hayange	49.33037	6.06449	03 82 59 66 10		30129483100120
 finess:570028100	protection	Mousqueton Moselle Est Moissons Nouvelles	Association Moissons Nouvelles	42 Av de Longchamp	57500	St Avold	49.11984	6.71055	03 87 90 08 02		77567243900947
 finess:570028167	handicap_adultes	ESAT l'Atelier des Talents	Cmsea	1 R Teilhard de Chardin	57050	Metz	49.14477	6.17280	03 87 69 69 79		77561868900969
@@ -371,7 +371,7 @@ finess:570028928	domicile	SAAD O2 Metz	SARL O2 Metz	22 R aux Arenes	57000	Metz	4
 finess:570028944	domicile	SAAD Azae Metz	SARL A2micile Metz	R Francois Simon	57070	St Julien les Metz	49.12524	6.19823	03 87 32 61 15		50193224800039
 finess:570028993	domicile	SAD Ad Seniors Coeur Mosellan	SARL Sw Services 57	23b Avenue Albert 1er	57100	Thionville	49.36278	6.16974	03 82 82 10 12	secretariat.coeurmosellan@adseniors.fr	50135353600037
 finess:570029033	domicile	SAD Ad Seniors Coeur de Sarre	Ad Seniors Coeur de Sarre	17 R Wilson	57510	Puttelange aux Lacs	49.05360	6.93000	03 87 09 32 11		79474961400010
-finess:570029041	domicile	SAAD Castel Services - Domidom	SARL Castel Services	3 Av du General de Gaulle	57108	Thionville Cedex	49.36187	6.17387	03 82 82 37 37		52010120500018
+finess:570029041	domicile	SAAD Castel Services - Domidom	SARL Castel Services	3 Av du General de Gaulle	57108	Thionville	49.36187	6.17387	03 82 82 37 37		52010120500018
 finess:570029058	domicile	SAD Castel Services - Domidom	SARL Castel Services	90 Av de Thionville	57050	Metz	49.13788	6.16760	03 87 57 77 77		52010120500042
 finess:570029074	domicile	Service Aide a Domicile Vivre a Dom	Maintien a Dom Oselle	1 R du Champ aux Oeufs	57280	Feves	49.18601	6.14488	03 87 80 69 60		79301324400025
 finess:570029116	domicile	SAAD Asd - Aide et Service a Domicile	SARL Asd - Aide et Service a Domicile	10 R du Lavoir	57460	Etzling	49.17786	6.96152	03 57 31 31 79		52391132900010
@@ -389,10 +389,10 @@ finess:570029363	domicile	SAD Federation ADMR de la Moselle	Association Federati
 finess:570029413	ehpad	Snc EHPAD Manom le Prieure du Thionvillois	Snc EHPAD Manom	10 Maison Rouge	57100	Manom	49.38145	6.16947	09 82 81 29 02		87924156000025
 finess:570029447	domicile	SAAD Villa Beau Soleil Metz	SAS Villa Beausoleil Metz	28 R du Xx Eme Corps Americain	57000	Metz	49.10154	6.16354	03 72 39 07 77		81162956700025
 finess:570029454	handicap_enfants	SESSAD  a Thionville Rattache a l'IME le Rosaire a Rettel	Fondation Vincent de Paul	4 R Abel Gance	57100	Thionville	49.35983	6.13617			43842088700020
-finess:570029470	ehpad	EHPAD Residence de la Salle	Groupe Uneos	71 R Claude Bernard	57063	Metz Cedex 02	49.11332	6.21296	03 87 37 21 99		49919805900119
+finess:570029470	ehpad	EHPAD Residence de la Salle	Groupe Uneos	71 R Claude Bernard	57063	Metz	49.11332	6.21296	03 87 37 21 99		49919805900119
 finess:570029520	ehpad	EHPAD Alfred Neuhauser	Groupe Sos Seniors	55 R Pasteur	57730	Folschviller	49.07909	6.68415			77561815001358
 finess:570029751	domicile	SAD Anges a Dom	SAS Anges a Dom	96 Av des Nations	57970	Yutz	49.36107	6.19513	03 82 88 10 73		83522136700013
-finess:570029801	hopital	Chr Metz-Thionville Site Legouest	Chr Metz-Thionville	27 Av de Plantieres	57077	Metz Cedex 03	49.11182	6.19218	03 87 56 47 41		26570280300536
+finess:570029801	hopital	Chr Metz-Thionville Site Legouest	Chr Metz-Thionville	27 Av de Plantieres	57077	Metz	49.11182	6.19218	03 87 56 47 41		26570280300536
 finess:570030031	domicile	SAAD Maison Ages & Vie de l'Hopital	SAS Avs Besancon (Ages & Vie)	1 R de la Vallee	57490	L Hopital	49.16626	6.72735			
 finess:570030064	domicile	SAAD les Jardins d'Arcadie de Thionville	SAS les Jardins d Arcadie Exploitation	9 R Marechal Joffre	57100	Thionville	49.35450	6.16006			42813070200080
 finess:570030080	domicile	SAAD Amapad	Apamad	46 R Saint Ladre	57950	Montigny les Metz	49.09355	6.15174	03 72 40 30 43		50916848000010
@@ -499,7 +499,7 @@ mairie:3be7b0c0-4e7c-44fb-aafe-4f9f7947013d	mairie	Mairie de Rémilly		22 rue Au
 mairie:3cc722d9-8372-4cd3-b5a2-89010c25222d	mairie	Mairie de Vittoncourt		5 rue Principale	57580	Vittoncourt	49.02113	6.42547	03 87 64 61 60	mairie.vittoncourt@wanadoo.fr	21570726600015
 mairie:3e0895e5-9c6f-4478-aade-7b1c77b524aa	mairie	Mairie de Lelling		1 rue des Jardins	57660	Lelling	49.04096	6.70730	03 87 90 90 09	mairie.lelling@orange.fr	21570389300051
 mairie:3ec07d15-1e59-469d-b3d7-8771462d0b56	mairie	Mairie de Kappelkinger		6 rue de l'Église	57430	Kappelkinger	49.01440	6.91226	03 87 01 27 73	mairiekappelkinger@wanadoo.fr	21570357000014
-mairie:3efb91c1-87ed-402e-918e-795cd05e2155	mairie	Mairie de Montigny-lès-Metz		160 rue de Pont-à-Mousson	57950	Montigny-lès-Metz Cedex	49.09992	6.15272	03 87 55 74 74	mairie@montigny-les-metz.fr	21570480000014
+mairie:3efb91c1-87ed-402e-918e-795cd05e2155	mairie	Mairie de Montigny-lès-Metz		160 rue de Pont-à-Mousson	57950	Montigny-lès-Metz	49.09992	6.15272	03 87 55 74 74	mairie@montigny-les-metz.fr	21570480000014
 mairie:40933b9a-7915-44c7-8bbf-853cae0a6f77	mairie	Mairie de Angevillers		21 rue de Fontoy	57440	Angevillers	49.38687	6.04263	03 82 59 49 00	contact@angevillers.fr	21570022000019
 mairie:40a62d62-721c-4736-80c2-423184dad9ac	mairie	Mairie de Évrange		Place de l'Église	57570	Évrange	49.50279	6.19467	03 82 83 47 28	communedevrange@wanadoo.fr	21570203600017
 mairie:40a685af-5319-4867-ba51-576364baf465	mairie	Mairie de Hunting		62 rue Saint-Fiacre	57480	Hunting	49.41401	6.32769	03 82 50 10 98	commune.hunting@orange.fr	21570341400015
@@ -718,7 +718,7 @@ mairie:cca0ffac-d925-4a17-8c43-9a703f1252cc	mairie	Mairie de Ars-sur-Moselle		1 
 mairie:ccaa4c84-e9c8-45a7-bf7f-e70ba2e8e710	mairie	Mairie de Coin-sur-Seille		6 bis rue Principale	57420	Coin-sur-Seille	49.00870	6.16134	03 87 52 60 55	mairie.coinsurseille@wanadoo.fr	21570147500018
 mairie:cd0d8a65-5761-40de-8626-338072cbf5a3	mairie	Mairie de Carling		199  rue Principale	57490	Carling	49.16870	6.71714	03 87 93 21 11	contact@carling.fr	21570123600014
 mairie:d043f0df-248d-4434-9bfd-e0cc4843bf8b	mairie	Mairie de Kerbach		10 rue de Forbach	57460	Kerbach	49.16660	6.96540	03 87 87 44 64	mairie@kerbach.fr	21570360400011
-mairie:d1993efe-906b-4b42-9b0f-aa45ecd5be5b	mairie	Mairie de Amnéville		36 rue des Romains	57363	Amnéville Cedex	49.25790	6.14268	03 87 71 22 22	mairie@amneville-les-thermes.com	21570019600011
+mairie:d1993efe-906b-4b42-9b0f-aa45ecd5be5b	mairie	Mairie de Amnéville		36 rue des Romains	57363	Amnéville	49.25790	6.14268	03 87 71 22 22	mairie@amneville-les-thermes.com	21570019600011
 mairie:d253f546-93c0-4744-8a87-2ead1cb73f06	mairie	Mairie de Marsilly		15 bis rue Principale	57530	Marsilly	49.09893	6.29777	03 87 64 44 09	mairie.marsilly-57@orange.fr	21570449500013
 mairie:d274bc23-6f3a-4f50-9828-ce13c0743f12	mairie	Mairie de Glatigny		16 rue Principale	57530	Glatigny	49.14529	6.33599	03 87 76 81 29	mairie.glatigny@wanadoo.fr	21570249900017
 mairie:d2a0307d-ebd2-428b-9ed3-76342efb8b5a	mairie	Mairie de Manderen-Ritzing		3 route de Tunting	57480	Manderen-Ritzing	49.45100	6.43795	03 82 83 83 06	mairie@manderen-ritzing.fr	20008485300015

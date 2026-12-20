@@ -6,7 +6,7 @@ finess:070008933	domicile	ADMR Montagne Ardechoise	Federation ADMR de l'Ardeche	
 finess:070786033	ehpad	EHPAD Saint Joseph	CCAS de Coucouron	84 Rte de la Maison de Retraite	07470	Coucouron	44.80480	3.97256	04 66 46 18 19		26070041400022
 finess:120000153	hopital	Centre Hospitalier Maurice Fenaille Severac le Chateau	CH Maurice Fenaille	Engayresques	12520	Verrieres	44.20166	3.05827	05 65 70 22 00		26120013300013
 finess:120001839	hopital	Hj Adult Semard Millau	CH Millau	2 Av Pierre Semard	12100	Millau	44.10268	3.07534	05 65 61 43 21		26120014100107
-finess:120004569	hopital	Centre Hospitalier Communal de Millau	CH Millau	265 Bd Achille Souques	12101	Millau Cedex	44.09295	3.05191	05 65 59 30 00		26120014100016
+finess:120004569	hopital	Centre Hospitalier Communal de Millau	CH Millau	265 Bd Achille Souques	12101	Millau	44.09295	3.05191	05 65 59 30 00		26120014100016
 finess:120004940	domicile	SAAD Al ADMR Campagnac	Federation Departementale ADMR Aveyron	R de la Sagne la Place	12560	Campagnac	44.41815	3.08685	05 65 77 22 22		
 finess:120005137	domicile	SAAD Al ADMR Larzac Dourbie	Federation Departementale ADMR Aveyron	4 Rte de Millau	12230	Nant	44.02406	3.29993	05 65 77 22 22		
 finess:120005400	domicile	SAAD Al ADMR Causses et Vallees	Federation Departementale ADMR Aveyron	10 Av des Causses	12520	Aguessac	44.15384	3.09807	05 65 77 22 22		
@@ -15,7 +15,7 @@ finess:120005509	ehpad	EHPAD les Cheveux d'Ange	Mutualite Francaise Aveyron	26 R
 finess:120005855	domicile	SAAD les Fleurines Millau	Association les Fleurines	18 Av Jean Jaures	12100	Millau	44.10135	3.07931	05 65 59 25 50		40885843900016
 finess:120006416	handicap_adultes	EAM Lucien Robert	Melia12	R 19 Mars 1962	12150	Severac d Aveyron	44.32114	3.06312	05 65 47 89 89		30204902800277
 finess:120007554	hopital	Soins de Suite et Readaptation Site Sainte Anne CH Millau	CH Millau	2 Av Pierre Semard	12100	Millau	44.10268	3.07534	05 65 61 43 21		
-finess:120007778	hopital	Hopital Jour Psy Infanto Juvenile CH Millau	CH Millau	14 R Mathieu Prevot	12101	Millau Cedex	44.10436	3.08178	05 65 60 61 06		26120014100115
+finess:120007778	hopital	Hopital Jour Psy Infanto Juvenile CH Millau	CH Millau	14 R Mathieu Prevot	12101	Millau	44.10436	3.08178	05 65 60 61 06		26120014100115
 finess:120008396	domicile	SAAD Famill'O Services	SSIAD des Causses	12 Bd Emile Lauret	12100	Millau	44.10684	3.08286	06 12 88 18 56		
 finess:120008974	domicile	SAAD Sap 12 - O2 Millau	Sap 12	2 R des Lilas	12100	Millau	44.10440	3.07976	06 69 53 30 75		84999203700010
 finess:120009063	handicap_enfants	Uema Ecole Paul Bert - Jean Mace	Melia12	14 Pl Marechal Foch	12100	Millau	44.09757	3.08112	05 65 73 38 20		30204902800079
@@ -239,7 +239,7 @@ finess:480783695	domicile	SSIAD Pa la Marguerite Mende	ADMR Ssidpa la Marguerite
 finess:480783711	handicap_adultes	Foyer de Vie Saint Helion	Assoc le Clos du Nid	Rte de Nasbinals	48100	Marvejols	44.57290	3.28185	04 66 32 21 21		77560897900305
 finess:480783752	domicile	SSIAD Pa Centre Hospitalier de Florac	CH Florac Trois Rivieres	Qua de l'Oultre	48400	Florac Trois Rivieres	44.32443	3.59769	04 66 49 63 33		26480004600031
 finess:480783786	handicap_adultes	FAM de Bernades	Assoc le Clos du Nid	21 Rte du Cros	48230	Chanac	44.46436	3.33697	04 66 65 64 30		77560897900156
-finess:480783810	hopital	Centre de Long Sejour du Centre Hospitalier de Mende	Hopital Lozere	1 Av du 8 Mai 1945	48001	Mende Cedex	44.52256	3.50061	04 66 49 49 49		26480009500079
+finess:480783810	hopital	Centre de Long Sejour du Centre Hospitalier de Mende	Hopital Lozere	1 Av du 8 Mai 1945	48001	Mende	44.52256	3.50061	04 66 49 49 49		26480009500079
 finess:480783836	handicap_adultes	Maison d'Accueil Specialisee les Bancels	ADAPEI 48	2 Av Michel Gillibert	48400	Florac Trois Rivieres	44.32541	3.58895	04 66 45 24 84		34057327800033
 finess:480783877	hopital	Hj Adulte Ssc le Pre Vival	Chs Francois Tosquelles	15 R du Pre Vival	48000	Mende	44.51957	3.50093	04 66 65 70 50		26480011100215
 finess:480783927	ehpad	EHPAD la Randonneraie Rieutort de Randon	Hopital Lozere		48700	Monts de Randon	44.63340	3.47782	04 66 47 47 47		26480009500087

@@ -3,7 +3,7 @@ finess:2A0000139	hopital	Hopital Prive Sud Corse	SA Cliniques d'Ajaccio	Che d'Er
 finess:2A0000196	handicap_enfants	Institut Medico Educatif les Salines	Arsea	4 Av Marechal Juin	20090	Ajaccio	41.93842	8.75071	04 95 76 74 11		78299184800048
 finess:2A0000253	ehpad	Residence Foyer Medicalisee le Ciste	Association Hd2a	10 Bd Sylvestre Marcaggi	20000	Ajaccio	41.91662	8.72953	04 95 51 88 00		79017725700033
 finess:2A0000261	hopital	Centre de Repos et de Convalescence Ile de Beaute	SARL  Ile de Beaute	Rte de Bastia	20167	Sarrola Carcopino	41.96624	8.81332	04 95 53 85 00		30752439700014
-finess:2A0000287	hopital	Centre Hospitalier Departemental de Castelluccio	Ctre Hosp de Castelluccio	Che de Saint-Antoine	20176	Ajaccio Cedex 1	41.93565	8.72143	04 95 29 36 36		26200008600013
+finess:2A0000287	hopital	Centre Hospitalier Departemental de Castelluccio	Ctre Hosp de Castelluccio	Che de Saint-Antoine	20176	Ajaccio	41.93565	8.72143	04 95 29 36 36		26200008600013
 finess:2A0000360	handicap_enfants	I.M.P.P. les Moulins Blancs.	ADAPEI  Corse du Sud	Route d Alata	20090	Ajaccio	41.94567	8.73412	04 95 22 33 50		30752392800041
 finess:2A0000410	handicap_enfants	Institut d'Education Motrice a Casarella	APF France Handicap	Rte d Alata	20090	Ajaccio	41.94567	8.73412	04 95 23 71 40		77568873200921
 finess:2A0000626	handicap_adultes	Maison d'Accueil Specialisee d'Ajaccio	APF France Handicap	Che de Candia	20090	Ajaccio	41.93651	8.74745	04 95 23 72 80		77568873205458
@@ -12,15 +12,15 @@ finess:2A0001079	handicap_enfants	Dispositif ITEP a Sperenza (Ditep)	Arsea	Av du
 finess:2A0001129	handicap_enfants	SESSAD Dys	Adpep de Corse du Sud	12 Av Noel Franchini	20090	Ajaccio	41.93622	8.75353	04 95 22 29 46		31627883700091
 finess:2A0001269	handicap_adultes	Foyer d'Hebergement Per. Hand. Mentales Casa Toia	ADAPEI  Corse du Sud	25 Av Colonel Colonna d'Ornano	20000	Ajaccio	41.92920	8.73171	04 95 10 58 10		30752392800165
 finess:2A0001798	ehpad	EHPAD l'Olivier Bleu	SAS Budiccioni	R des Magnolias	20000	Ajaccio	41.94489	8.75442	04 95 30 04 30		48348691600040
-finess:2A0001889	protection	Foyer Educatif	Falep	24 Av Noel Franchini	20181	Ajaccio Cedex 1	41.93805	8.75420	04 95 21 41 97		30666371700024
-finess:2A0002051	hopital	Centre Readaptation Fonctionnelle Molini	SA Crf Albitreccia	Bp 916	20700	Ajaccio Cedex 9	41.91935	8.73913	04 95 25 22 00		99803631300018
+finess:2A0001889	protection	Foyer Educatif	Falep	24 Av Noel Franchini	20181	Ajaccio	41.93805	8.75420	04 95 21 41 97		30666371700024
+finess:2A0002051	hopital	Centre Readaptation Fonctionnelle Molini	SA Crf Albitreccia	Bp 916	20700	Ajaccio	41.91935	8.73913	04 95 25 22 00		99803631300018
 finess:2A0002259	handicap_adultes	FAM Petra Di Mare Ajaccio	APF France Handicap	Che de Candia	20000	Ajaccio	41.93651	8.74745	04 95 23 72 80		77568873208536
 finess:2A0002309	domicile	SSIAD (Ph) ADMR	Federation ADMR Corse du Sud	Lot Michel Ange	20167	Afa	41.95953	8.80373	04 95 21 31 78		49981458000019
 finess:2A0002499	jour	Accueil de Jour Personnes Agees Maladie d'Alzheimer	Federation ADMR Corse du Sud	8 R Rossi	20000	Ajaccio	41.91860	8.73005	04 95 21 31 78		51079514900010
 finess:2A0002614	hopital	Centre Hospitalier de Sartene	Centre Hospitalier de Sartene	Rte de Grossa	20100	Sartene	41.61367	8.92631	04 95 77 95 00		26201015000015
 finess:2A0002838	domicile	Service Aide a Domicile Ass. Soutien et Accompagnement Famil	Asaf 2a	41 Av Colonel Colonna d'Ornano	20000	Ajaccio	41.92923	8.73034	04 95 10 24 84		50008252400017
 finess:2A0002978	ehpad	EHPAD Valle Longa Cauro	Union des Mutuelles de Corse Sante	Rte de Bastelica	20117	Cauro	41.91777	8.92406	04 95 20 92 83		82750059600057
-finess:2A0002986	domicile	Service de Soins Infirmiers a Domicile pour Personnes  Agees	Acpa	Dom des Chenes - Bat E5	20189	Ajaccio Cedex 2	41.91935	8.73913	04 95 22 35 22		32614240300061
+finess:2A0002986	domicile	Service de Soins Infirmiers a Domicile pour Personnes  Agees	Acpa	Dom des Chenes - Bat E5	20189	Ajaccio	41.91935	8.73913	04 95 22 35 22		32614240300061
 finess:2A0003018	handicap_enfants	Centre Action Medico Sociale Precoce	Adpep de Corse du Sud	12 Av Noel Franchini	20090	Ajaccio	41.93622	8.75353	04 95 22 46 03		31627883700117
 finess:2A0003026	handicap_adultes	ESAT de l'ADAPEI  de Corse-du-Sud	ADAPEI  Corse du Sud	Rte du Vazzio	20090	Ajaccio	41.93451	8.78953	04 95 23 15 25	esatulicettu@yahoo.fr	30752392800108
 finess:2A0003109	handicap_adultes	MAS Albizzia (2)	APF France Handicap	Rte d'Alata	20090	Ajaccio	41.94567	8.73412	04 95 23 72 80		77568873205458
@@ -36,7 +36,7 @@ finess:2A0004180	domicile	SAAD U Fraiutu	SAS U Fraiutu	Av Kennedy	20090	Ajaccio	
 finess:2A0004222	domicile	Aiutu In Casa	SARL Aiutu In Casa	15 Av Cl Colonna d'Ornano	20000	Ajaccio	41.92856	8.73450	07 89 63 92 78		80375744200014
 finess:2A0004248	domicile	Inde Voi Corse	SAS Inde Voi Corse	10 Che de Suaralta	20129	Bastelicaccia	41.92081	8.82855	04 95 27 32 55		90829258400012
 finess:2A0004255	handicap_adultes	MAS les Magnolias	Societe Anonyme du Finosello	Che du Finosello	20090	Ajaccio	41.93902	8.74579	04 95 29 24 94		31647584700026
-finess:2A0004263	handicap_adultes	MAS Dmtc	Ctre Hosp de Castelluccio	Bp 85	20176	Ajaccio Cedex 1	41.91935	8.73913		secretariat-general@ch-castelluccio.fr	26200008600237
+finess:2A0004263	handicap_adultes	MAS Dmtc	Ctre Hosp de Castelluccio	Bp 85	20176	Ajaccio	41.91935	8.73913		secretariat-general@ch-castelluccio.fr	26200008600237
 finess:2A0004289	domicile	Association Mosellane d'Aide aux Personnes Agees	Association Amapa	8 Cour General Leclerc	20000	Ajaccio	41.91732	8.72861	04 95 20 22 24		79107985800258
 finess:2A0004552	hopital	Hop de Jour Adultes a Leccia	Ctre Hosp de Castelluccio	R Jacques Gavini	20090	Ajaccio	41.93571	8.74861	04 95 10 15 62		26200008600286
 finess:2A0004651	hopital	Hop de Jour Psy Infanto Juvenile	Ctre Hosp de Castelluccio	Les Jardins de Bodiccione Bat C	20090	Ajaccio	41.91935	8.73913	04 95 20 75 73		26200008600385
@@ -53,20 +53,20 @@ finess:2A0005310	domicile	Association Locale ADMR de la Gravona	Federation ADMR 
 finess:2A0005336	domicile	Association Locale ADMR de l'Ornano	Federation ADMR Corse du Sud		20128	Grosseto Prugna	41.86860	8.96426			35179533100013
 finess:2A0005351	domicile	Association Locale ADMR Rive-Sud Prunelli	Federation ADMR Corse du Sud	11 Lot B Michelange	20167	Afa	41.95959	8.80365			35179495300031
 finess:2A0005385	handicap_adultes	EANM / Saj de l'Association Philia	Association Philia	8 Crs Soeur Amelie	20100	Sartene	41.62021	8.97235	04 95 76 72 87	savsphilia.secretariat@yahoo.fr	53373558500028
-finess:2A0005468	hopital	Site Medecine Nucleaire	Centre Hospitalier d'Ajaccio	Che de St Antoine	20176	Ajaccio Cedex 1	41.92973	8.73852			
+finess:2A0005468	hopital	Site Medecine Nucleaire	Centre Hospitalier d'Ajaccio	Che de St Antoine	20176	Ajaccio	41.92973	8.73852			
 finess:2A0005484	hopital	U.S.M.P de la Maison d'Arrêt d'Ajaccio	Centre Hospitalier d'Ajaccio	9 Bd Masseria	20000	Ajaccio	41.92599	8.73686	04 95 23 78 00		
 finess:2A0005708	handicap_enfants	Institut d'Éducation Sensorielle Sensoria	Inst Reg Sourds Aveugles de Marseille	Route de Mezzavia	20090	Ajaccio	41.94984	8.76991			77555989100459
 finess:2A0022554	hopital	Maison de Convalescence et de Regime  Valicelli	SA  Valicelli	Ld Vetricelli	20117	Ocana	41.94151	8.92257	04 95 27 88 10		04662024100011
 finess:2A0022570	ehpad	E.H.P.a.d. Personnes Agees Casa Serena 2a	Ades Case	Av des Lauriers	20110	Propriano	41.67597	8.90354	04 95 76 02 52		39763631700018
 finess:2A0022778	hopital	Annexe du Centre Hospitalier d'Ajaccio	Centre Hospitalier d'Ajaccio	24 Bd Pascal Rossini	20000	Ajaccio	41.91491	8.72974	04 95 29 94 61		26200006000026
-finess:2A0023149	domicile	Service d'Aide a Domicile	Acpa	R du 1er Bataillon de Choc	20189	Ajaccio Cedex 2	41.93227	8.73945	04 95 22 35 22		32614240300020
+finess:2A0023149	domicile	Service d'Aide a Domicile	Acpa	R du 1er Bataillon de Choc	20189	Ajaccio	41.93227	8.73945	04 95 22 35 22		32614240300020
 finess:2A0023156	domicile	Service d'Aide a Domicile I Capi Bianchi	Association I Capi Bianchi	1 R du Purgatoire	20100	Sartene	41.62155	8.97204	04 95 77 17 70		32206476700039
 finess:2A0023271	hopital	USLD d' Ajaccio	Centre Hospitalier d'Ajaccio	24 Bd Pascal Rossini	20000	Ajaccio	41.91491	8.72974	04 95 29 96 18		26200006000083
 finess:2A0023388	handicap_adultes	F.a.M. a Funtanella	Association Hd2a	Route d Alata	20090	Ajaccio	41.94567	8.73412	04 95 23 63 32		79017725700041
 finess:2A0023396	handicap_adultes	Foyer d'Accueil Non Medicalisé a Funtanella	Association Hd2a	Route d'Alata	20090	Ajaccio	41.94567	8.73412	04 95 23 63 32		79017725700058
 finess:2A0023446	ehpad	Maison de Retraite Sainte Marie	SARL Anira	Cantege	20167	Cuttoli Corticchiato	41.98810	8.90637	04 95 25 86 58	direction@anira.fr	44833890500012
 finess:2A0023479	domicile	Service de Travailleuses Familiales Ajaccio	Caisse Allocations Familiales		20000	Ajaccio	41.91935	8.73913	04 95 22 44 00		
-finess:2A0023545	ehpad	Residence Retraite Medicalisee d'Agosta	Semrap Agosta Plage Ex Guglielmi	Bp 916	20700	Ajaccio Cedex 9	41.91935	8.73913	04 95 25 23 00		40305608800012
+finess:2A0023545	ehpad	Residence Retraite Medicalisee d'Agosta	Semrap Agosta Plage Ex Guglielmi	Bp 916	20700	Ajaccio	41.91935	8.73913	04 95 25 23 00		40305608800012
 mairie:030cb5ba-e749-48a6-aa49-db89fd0ef1a4	mairie	Mairie de Arbellara		Village	20110	Arbellara	41.68205	8.99095	04 95 73 43 97	mairie.darbellara@wanadoo.fr	21200018600016
 mairie:0e4d7301-dbf3-4eab-86a3-45346f3f3e89	mairie	Mairie de Alata		Village	20167	Alata	41.97593	8.74211	09 70 71 81 81	contact@alata.corsica	21200006100011
 mairie:0fab71cb-6d19-45b4-86af-d23879563b92	mairie	Mairie de Propriano		6 avenue Napoléon-III	20110	Propriano	41.67511	8.90437	04 95 76 00 44	accueil@mairiepropriano.fr	21200249700015
@@ -77,7 +77,7 @@ mairie:2b28b668-296a-4c1e-817c-5df0895413a8	mairie	Mairie de Santa-Maria-Siché	
 mairie:35cd685e-278a-4db6-9a16-fde25e540194	mairie	Mairie de Cauro		131 route territoriale 40	20117	Cauro	41.91818	8.91600	04 95 28 40 89	mairie-cauro@wanadoo.fr	21200085500016
 mairie:35d2793d-8cea-4120-b3fa-3884538f5125	mairie	Mairie de Afa		785 Strada d'Afà	20167	Afa	41.98589	8.80151	04 95 10 90 00	secretariat-mairie@afa.corsica	21200001200014
 mairie:4546200e-0ce4-4277-b242-9c418d6f1aa4	mairie	Mairie de Casalabriva		8 caliprettu	20140	Casalabriva	41.75222	8.93726	04 95 74 60 41	contact@mairie-casalabriva.com	21200071500012
-mairie:5b723e4d-6243-48f7-8f09-1128f3113083	mairie	Mairie de Ajaccio		Avenue Antoine-Serafini	20304	Ajaccio Cedex 1	41.91865	8.73688	04 95 51 52 53	mairie@ajaccio.fr	21200004600012
+mairie:5b723e4d-6243-48f7-8f09-1128f3113083	mairie	Mairie de Ajaccio		Avenue Antoine-Serafini	20304	Ajaccio	41.91865	8.73688	04 95 51 52 53	mairie@ajaccio.fr	21200004600012
 mairie:67d0c20f-3181-408e-b9bc-1616d76882a4	mairie	Mairie de Petreto-Bicchisano		Quartier Mairie	20140	Petreto-Bicchisano	41.78530	8.98041	04 95 24 30 14	petreto-bicchisano@wanadoo.fr	21200211700019
 mairie:69c5cc0d-cc9e-4fa5-b4eb-ce1253781251	mairie	Mairie de Urbalacone			20128	Urbalacone	41.83570	8.94895	04 95 25 74 32	commune-d-urbalacone@orange.fr	21200331300013
 mairie:8c5aa4ec-830f-4568-98ac-2a59d9f83c08	mairie	Mairie de Grosseto-Prugna		Groupe scolaire	20128	Grosseto-Prugna	41.86861	8.96428	04 95 25 71 16	mairievillage@mairie-gpp.corsica	21200130900013

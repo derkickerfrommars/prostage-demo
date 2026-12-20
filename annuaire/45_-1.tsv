@@ -1,5 +1,5 @@
 finess:160000014	handicap_enfants	IME Fraineau	Fondation Fraineau	62 Av Paul Firino Martell	16100	Cognac	45.68936	-0.33246	05 45 36 63 20		78119933600020
-finess:160000261	hopital	Chi du Pays de Cognac - SSR	Hopitaux de Grand Cognac	71 Av d Angouleme	16112	Cognac Cedex	45.69421	-0.32627	05 45 80 15 15		20001870300013
+finess:160000261	hopital	Chi du Pays de Cognac - SSR	Hopitaux de Grand Cognac	71 Av d Angouleme	16112	Cognac	45.69421	-0.32627	05 45 80 15 15		20001870300013
 finess:160000303	hopital	CH Hopitaux Sud-Charente	CH Hopitaux du Sud Charente	Rte de Saint Bonnet	16300	Barbezieux St Hilaire	45.47715	-0.12655	05 45 78 78 00		26161071100010
 finess:160000360	hopital	CH de Chateauneuf	Hopitaux de Grand Cognac	Pl de l'Eglise	16120	Chateauneuf sur Charente	45.59830	-0.05924	05 45 70 83 70		20001870300120
 finess:160000394	handicap_enfants	IME les Vauzelles	Eirc - Espace d'Insertion Reg Cognac	31 R des Vauzelles	16100	Chateaubernard	45.68829	-0.30307	05 45 35 03 80		31477735000062
@@ -25,9 +25,9 @@ finess:160005435	ehpad	EHPAD Residence les Hyades	SAS les Hyades	105 R du Moulin
 finess:160005468	handicap_adultes	EANM les Myosotis la Treille	Eirc - Espace d'Insertion Reg Cognac	31 R des Vauzelles	16100	Chateaubernard	45.68829	-0.30307	05 45 36 17 40		31477735000096
 finess:160005609	handicap_adultes	Foyer de Vie - Section Accueil de Jour pour Handicapes	ADAPEI de la Charente	Res des Bois	16170	Rouillac	45.78857	-0.06365	05 45 65 94 82		78117295200405
 finess:160006375	hopital	USLD du CH Chateauneuf	Hopitaux de Grand Cognac	Pl de l Eglise	16120	Chateauneuf sur Charente	45.59830	-0.05924	05 45 70 83 70		20001870300138
-finess:160006409	hopital	E.H.P.a.d. Sanitaire	Hopitaux de Grand Cognac	Bd Montesquieu	16108	Cognac Cedex	45.68344	-0.33344	05 45 80 16 30		20001870300062
+finess:160006409	hopital	E.H.P.a.d. Sanitaire	Hopitaux de Grand Cognac	Bd Montesquieu	16108	Cognac	45.68344	-0.33344	05 45 80 16 30		20001870300062
 finess:160007118	residence	Residence Autonomie les Jardins de Louise	Sca Residence Ouest	12 R Louise Michel	16100	Chateaubernard	45.68656	-0.30253	05 45 32 77 00		80967416100025
-finess:160007456	ehpad	EHPAD du Chip - Site Montesquieu	Hopitaux de Grand Cognac	R Montesquieu	16108	Cognac Cedex	45.68303	-0.33366	05 45 80 16 20		20001870300047
+finess:160007456	ehpad	EHPAD du Chip - Site Montesquieu	Hopitaux de Grand Cognac	R Montesquieu	16108	Cognac	45.68303	-0.33366	05 45 80 16 20		20001870300047
 finess:160007472	ehpad	Puv la Roseraie	C. C. a. S.	Ld Chez Brard	16360	Chantillac	45.31830	-0.25850	05 45 98 77 34		26160401100021
 finess:160007563	ehpad	EHPAD Rms Jarnac	Hopitaux de Grand Cognac	Av de l Europe	16200	Jarnac	45.68533	-0.16253	05 45 80 08 88		20001870300070
 finess:160007779	ehpad	EHPAD Domaine de Barqueville	Hopitaux de Grand Cognac	Pl de l Eglise	16120	Chateauneuf sur Charente	45.59830	-0.05924	05 45 70 83 70		20001870300146
@@ -44,7 +44,7 @@ finess:160011755	handicap_adultes	EANM la Faiencerie	Eirc - Espace d'Insertion R
 finess:160011920	handicap_adultes	Foyer d'Accueil Medicalise le Trefle	CH Hopitaux du Sud Charente	R Maurice Guerive	16300	Barbezieux St Hilaire	45.47456	-0.14392	05 45 78 76 53		26161071100085
 finess:160012209	hopital	Clinique le MAS Blanc	SAS KORIAN le MAS Blanc	Rte des Champagneres	16200	Jarnac	45.68717	-0.17832	05 45 36 62 00		40240432100018
 finess:160013231	ehpad	Puv Residence du Parc	SAS Chateau de Cresse	Dom du Logis de Cresse	16200	Bourg Charente	45.67351	-0.19989	05 45 83 77 77		45349863600027
-finess:160013876	hopital	Cdag - Ctre Depist. Anon. & Grat.	Hopitaux de Grand Cognac	65 Av d Angouleme	16112	Cognac Cedex	45.69421	-0.32627			20001870300112
+finess:160013876	hopital	Cdag - Ctre Depist. Anon. & Grat.	Hopitaux de Grand Cognac	65 Av d Angouleme	16112	Cognac	45.69421	-0.32627			20001870300112
 finess:160013926	handicap_enfants	SESSAD Fraineau	Fondation Fraineau	5 Av Claude Boucher	16100	Chateaubernard	45.68159	-0.32725	05 45 83 06 05		78119933600020
 finess:160014304	residence	EHPA les Glycines	CCAS Baignes - Sainte Radegonde	9 Che du Fournil	16360	Baignes Ste Radegonde	45.38289	-0.23506	05 45 78 64 64		26160077900043
 finess:160014437	handicap_enfants	Eeap Polyhandicap les Vauzelles	Eirc - Espace d'Insertion Reg Cognac	31 R des Vauzelles	16100	Chateaubernard	45.68829	-0.30307	05 45 35 03 80		31477735000062
@@ -52,7 +52,7 @@ finess:160014692	handicap_adultes	MAS - CH Cognac	Hopitaux de Grand Cognac	Av de
 finess:160015012	handicap_adultes	Foyer d'Heberg Travailleurs - l'Arche	L'Arche en Charente	7 R de l Anisserie	16100	Chateaubernard	45.68216	-0.31100	05 45 36 15 00		42105846200019
 finess:160015020	handicap_adultes	Foyer de Vie Non Travaill. - l'Arche	L'Arche en Charente	3 R Burgaud des Marets	16200	Jarnac	45.68109	-0.17410	05 45 36 15 00		
 finess:160015038	handicap_adultes	Accueil de Jour - l'Arche en Charente	L'Arche en Charente	7 R de l'Anisserie	16100	Chateaubernard	45.68216	-0.31100	05 45 36 15 00		42105846200019
-finess:160015368	hopital	Hopitaux du Grand Cognac	Hopitaux de Grand Cognac	65 Av d Angouleme	16112	Cognac Cedex	45.69421	-0.32627	05 45 80 15 15		20001870300104
+finess:160015368	hopital	Hopitaux du Grand Cognac	Hopitaux de Grand Cognac	65 Av d Angouleme	16112	Cognac	45.69421	-0.32627	05 45 80 15 15		20001870300104
 finess:160016275	domicile	SAAD Azae Cognac	Vivre a Dom	37 R Turner	16100	Cognac	45.69011	-0.32603	05 45 83 71 80		81436144000021
 finess:160016465	handicap_enfants	ITEP Fraineau	Fondation Fraineau	62 Av Paul Firino Martell	16100	Cognac	45.68936	-0.33246	05 45 36 63 20		78119933600020
 finess:160016770	domicile	SAAD Inter 3b	Inter 3b	12 R Victor Hugo	16300	Barbezieux St Hilaire	45.47149	-0.15441	05 45 78 82 48		35376569600037
@@ -63,7 +63,7 @@ finess:160017604	handicap_enfants	SESSAD l'Azure	Eirc - Espace d'Insertion Reg C
 finess:160017919	domicile	Saa ADMR Barbezieux Baignes	ADMR Barbezieux Baignes	12 Av Felix Gaillard	16300	Barbezieux St Hilaire	45.47508	-0.14999	05 45 78 30 88		78117867800137
 finess:160017935	domicile	Saa ADMR Brossac	ADMR Brossac	24 Pl de l'Eglise	16480	Brossac	45.32985	-0.04321	05 45 98 67 42		78118436100041
 finess:160018008	domicile	Saa ADMR Chateauneuf	ADMR Chateauneuf	8 Bd de la Republique	16120	Chateauneuf sur Charente	45.59935	-0.05278	05 45 97 01 36		31240889100108
-finess:160018016	domicile	Saa ADMR Cherves Richemont	ADMR Cherves Richemont	2 Pl du Champ de Foire	16121	Cognac Cedex	45.74413	-0.35709	05 45 83 29 47		78119480800031
+finess:160018016	domicile	Saa ADMR Cherves Richemont	ADMR Cherves Richemont	2 Pl du Champ de Foire	16121	Cognac	45.74413	-0.35709	05 45 83 29 47		78119480800031
 finess:160018040	domicile	Saa ADMR Jarnac	ADMR Jarnac	27 R Ernest Merlin	16200	Jarnac	45.68252	-0.17609	05 45 35 37 83		78121465500065
 finess:160018115	domicile	Saa ADMR Rouillac	ADMR Rouillac	Pl Thiers	16170	Rouillac	45.77555	-0.06493	05 45 96 82 85		78123680700082
 finess:160018172	domicile	Saa ADMR Segonzac	ADMR Segonzac	13 Pl Pierre Viala	16130	Segonzac	45.61696	-0.21993	05 45 83 39 34		30326498000051
@@ -75,16 +75,16 @@ finess:160018487	domicile	Saadf ADMR Cherves Richemont	ADMR Cherves Richemont	2 
 finess:160018495	domicile	Saadf ADMR Jarnac	ADMR Jarnac	27 R Ernest Merlin	16200	Jarnac	45.68252	-0.17609	05 45 35 37 83		78121465500065
 finess:160018537	domicile	Saadf ADMR Barbezieux Baignes	ADMR Barbezieux Baignes	12 Av Felix Gaillard	16300	Barbezieux St Hilaire	45.47508	-0.14999	05 45 94 36 98		78117867800137
 finess:160018578	domicile	Saadf ADMR Segonzac	ADMR Segonzac	13 Pl Pierre Viala	16130	Segonzac	45.61692	-0.22008	05 45 83 39 34		30326498000051
-finess:170000038	hopital	Centre Hospitalier Jonzac	Centre Hospitalier de Jonzac	Av Winston Churchill	17503	Jonzac Cedex	45.43806	-0.43342	05 46 48 75 75		26170027200014
-finess:170000095	hopital	Centre Hospitalier St Jean d'Angely	Gh Saintes - Saint Jean d'Angely	18 Av du Port	17415	St Jean d Angely Cedex	45.94656	-0.52915	05 46 59 50 50		26170002500487
-finess:170000103	hopital	CH de Saintonge - Saintes	Gh Saintes - Saint Jean d'Angely	11 Bd Ambroise Pare	17108	Saintes Cedex	45.74663	-0.65866	05 46 95 15 15		26170002500339
-finess:170000152	hopital	Centre Hospitalier Rochefort	Centre Hospitalier Rochefort	1 Av Beligon	17301	Rochefort Cedex	45.96675	-0.96276	05 46 88 50 50		26170033000135
+finess:170000038	hopital	Centre Hospitalier Jonzac	Centre Hospitalier de Jonzac	Av Winston Churchill	17503	Jonzac	45.43806	-0.43342	05 46 48 75 75		26170027200014
+finess:170000095	hopital	Centre Hospitalier St Jean d'Angely	Gh Saintes - Saint Jean d'Angely	18 Av du Port	17415	St Jean d Angely	45.94656	-0.52915	05 46 59 50 50		26170002500487
+finess:170000103	hopital	CH de Saintonge - Saintes	Gh Saintes - Saint Jean d'Angely	11 Bd Ambroise Pare	17108	Saintes	45.74663	-0.65866	05 46 95 15 15		26170002500339
+finess:170000152	hopital	Centre Hospitalier Rochefort	Centre Hospitalier Rochefort	1 Av Beligon	17301	Rochefort	45.96675	-0.96276	05 46 88 50 50		26170033000135
 finess:170000178	hopital	Centre Hospitalier Boscamnant	Centre Hospitalier de Boscamnant	Ld les Bruyeres	17360	Boscamnant	45.19849	-0.08547	05 46 86 50 00		26170026400011
 finess:170009229	handicap_enfants	CAMSP du CH de Saintonge - Saintes	Gh Saintes - Saint Jean d'Angely	40 Crs Paul Doumer	17100	Saintes	45.74444	-0.64935	05 46 95 16 52		26170002500271
 finess:170009542	ehpad	EHPAD le Logis de Montignac	S.a.S Logis de Montignac	20 Rte de Montignac	17100	Fontcouverte	45.77148	-0.58742	05 46 92 01 19		41107867800017
 finess:170009583	handicap_adultes	Foyer de Vie - Residence la Guyarderie	Inst Regionale Sourds et Aveugles	All de la Guyarderie	17100	Saintes	45.75518	-0.64824	05 46 74 18 71		78184263800095
 finess:170009773	handicap_adultes	EAM les Residences de Brumenard	Gh Saintes - Saint Jean d'Angely	80 Rte de la Turpaudiere	17100	La Chapelle des Pots	45.75624	-0.52635	05 46 95 16 00		26170002500024
-finess:170009864	handicap_adultes	MAS St Jean de Malte	Oeuvres Hosp de l'Ordre de Malte	R Francois Lhoste	17308	Rochefort Cedex	45.93379	-0.97941	05 46 87 52 38		30980220500232
+finess:170009864	handicap_adultes	MAS St Jean de Malte	Oeuvres Hosp de l'Ordre de Malte	R Francois Lhoste	17308	Rochefort	45.93379	-0.97941	05 46 87 52 38		30980220500232
 finess:170009880	ehpad	EHPAD les Deux Cedres	Centre Communal d'Action Sociale	19 Av de Cognac	17770	St Hilaire de Villefranche	45.85155	-0.52717	05 46 95 34 55		20008519900020
 finess:170009906	handicap_adultes	ESAT Dolus/Royan - S	Apagesms	14 R Arago	17200	Royan	45.63301	-0.99934	05 46 05 09 51		78135594600117
 finess:170010839	protection	MECS Cheval et Insertion	Association Cheval et Insertion	50 Av Paul Roulet	17110	St Georges de Didonne	45.57918	-0.98543	05 46 22 63 40		43456071000015
@@ -101,12 +101,12 @@ finess:170019632	ehpad	EHPAD les Jardins des Hauts de Thenac	Les Jardins des Hau
 finess:170019657	jour	Accueil de Jour Cantou St Louis	CCAS de Saintes	Sq Andre Maudet	17100	Saintes	45.74475	-0.63466	05 46 92 00 17		26170019900183
 finess:170019749	residence	Ra les Jardins de Lucile	Residence les Jardins de Lucile	26 R des Eronnelles	17620	Echillais	45.90036	-0.95978	05 46 84 78 78		83216113700027
 finess:170019905	handicap_adultes	Foyer de Vie Autisme - la Vigerie	Adei 17	Rte de St Jean d Angely	17350	St Savinien	45.88188	-0.67153	05 46 90 20 26		78134357900251
-finess:170019947	hopital	Cdag - Ctre Depist. Anon. & Grat.	Gh Saintes - Saint Jean d'Angely	11 Bd Ambroise Pare	17108	Saintes Cedex	45.74663	-0.65866	05 46 92 77 20		26170002500388
-finess:170019962	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hospitalier Rochefort	1 Av Beligon	17301	Rochefort Cedex	45.96675	-0.96276	05 46 88 56 38		26170033000168
+finess:170019947	hopital	Cdag - Ctre Depist. Anon. & Grat.	Gh Saintes - Saint Jean d'Angely	11 Bd Ambroise Pare	17108	Saintes	45.74663	-0.65866	05 46 92 77 20		26170002500388
+finess:170019962	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hospitalier Rochefort	1 Av Beligon	17301	Rochefort	45.96675	-0.96276	05 46 88 56 38		26170033000168
 finess:170020150	domicile	SSIAD Trema	Association Trema	41 R du Marechal Foch	17260	Gemozac	45.56957	-0.67481	05 46 42 19 19		78134367800467
 finess:170020168	domicile	SAAD Aem	Aem	10 Pl du Souvenir	17150	Mirambeau	45.37293	-0.56984	05 46 49 70 16		31106018000024
 finess:170020218	residence	Residence les Jardins de Mathis	Sca Residence Ouest	R les Perrieres	17400	St Julien de l Escap	45.93143	-0.48617	05 46 59 23 50		80967416100033
-finess:170020424	domicile	Saa ADMR Saintes	Federation ADMR Charente-Maritime	2 Rte des Marsais	17119	Saintes Cedex	45.76478	-0.66008	05 46 93 66 99		78132029600275
+finess:170020424	domicile	Saa ADMR Saintes	Federation ADMR Charente-Maritime	2 Rte des Marsais	17119	Saintes	45.76478	-0.66008	05 46 93 66 99		78132029600275
 finess:170020465	domicile	SAAD CCAS de Saujon	CCAS de Saujon	46 R Pierre de Campet	17600	Saujon	45.67554	-0.92538	05 46 02 66 56		26170443100079
 finess:170020481	domicile	SAAD CCAS de Cercoux	CCAS Cercoux	Le Bourg	17270	Cercoux	45.12858	-0.20542	05 46 04 05 45		26170060300028
 finess:170020499	domicile	SAAD CCAS de Montlieu-la-Garde	CCAS de Montlieu-la-Garde	11 Av de la Republique	17210	Montlieu la Garde	45.24598	-0.25500	05 46 04 53 52		26170067800020
@@ -115,19 +115,19 @@ finess:170020523	residence	EHPA Maison de Retraite Beausse	Apagesms	Ld la Ferme 
 finess:170020531	ehpad	EHPAD Specialise l'Orangerie	Etb Public Depart les Deux Monts	20 R de la Motte a Vaillant	17130	Montendre	45.28641	-0.41315	05 46 04 59 10		26170032200082
 finess:170020739	domicile	SAAD Sipar	Si pour Personnes Agees et Retraitees	23 Av de la Republique	17770	Burie	45.77421	-0.41986	05 46 91 57 11		25170229600053
 finess:170020796	domicile	SAAD Aider 17 Services a Domicile	Aider 17 Service a Domicile	1 Bd de Vladimir	17100	Saintes	45.75646	-0.65417	05 46 32 23 16		78139109900087
-finess:170020804	ehpad	EHPAD la Recouvrance	CCAS de Saintes	86 Crs Genet	17105	Saintes Cedex	45.74876	-0.65319	05 46 93 13 75		26170019900142
+finess:170020804	ehpad	EHPAD la Recouvrance	CCAS de Saintes	86 Crs Genet	17105	Saintes	45.74876	-0.65319	05 46 93 13 75		26170019900142
 finess:170020952	hopital	Hdj - Cmp la Passerelle	Centre Hospitalier de Jonzac	18 R Felix Faure	17500	Jonzac	45.44739	-0.43434	05 46 48 54 79		26170027200246
 finess:170020986	hopital	Hopital de Jour - Cmp Adultes	Gh Saintes - Saint Jean d'Angely	18 Av du Port	17400	St Jean d Angely	45.94656	-0.52915	05 46 95 16 40		26170002500396
 finess:170021190	handicap_adultes	FAM de Matha	M.R. Publique Depart. de Matha	2 R de Saint Herie	17160	Matha	45.86132	-0.32167	05 46 58 50 03		26170031400048
 finess:170021273	residence	Résidence Autonomie KORIAN Marie d'Albret	SAS Medica France	47 R Emile Combes	17800	Pons	45.57740	-0.54923	05 46 96 19 50		34117411800511
-finess:170021323	domicile	SAAD CCAS de Saintes	CCAS de Saintes	Sq Andre Maudet	17107	Saintes Cedex	45.74475	-0.63466	05 46 92 35 91		26170019900167
+finess:170021323	domicile	SAAD CCAS de Saintes	CCAS de Saintes	Sq Andre Maudet	17107	Saintes	45.74475	-0.63466	05 46 92 35 91		26170019900167
 finess:170021331	domicile	SAAD CCAS de Cozes	CCAS de Cozes	Jardin Public	17120	Cozes	45.58434	-0.82978	05 46 90 90 97		26170090000044
 finess:170021364	ehpad	EHPAD le Bourg Nouveau	Colisee France	13 Bd Rene Gautret	17500	Jonzac	45.44770	-0.42986	05 46 86 59 00		48008096900441
 finess:170021398	handicap_adultes	ESAT Saintes	Unapei 17	6 R de la Cote de Beaute	17100	Saintes	45.74694	-0.66915	05 46 94 59 38		77556469300346
 finess:170021620	handicap_adultes	FAM le Moulin de Chollet	Apagesms	Ld Moulin de Chollet	17600	Le Gua	45.72619	-0.93965	05 46 22 85 75		78135594600026
 finess:170021638	ehpad	EHPAD - Specialise	M.R. Publique Depart. de Matha	2 R de Saint Herie	17160	Matha	45.86132	-0.32167	05 46 58 50 03		26170031400055
-finess:170021778	hopital	Hopital de Jour Pedopsychiatrie	Gh Saintes - Saint Jean d'Angely	19 R de l Alma	17108	Saintes Cedex	45.74532	-0.65022	05 46 95 15 28		26170002500115
-finess:170021828	domicile	SAAD CCAS de Rochefort	CCAS de Rochefort	31 R du Docteur Pujos	17305	Rochefort Cedex	45.93677	-0.96249	05 46 82 35 00		26170009000077
+finess:170021778	hopital	Hopital de Jour Pedopsychiatrie	Gh Saintes - Saint Jean d'Angely	19 R de l Alma	17108	Saintes	45.74532	-0.65022	05 46 95 15 28		26170002500115
+finess:170021828	domicile	SAAD CCAS de Rochefort	CCAS de Rochefort	31 R du Docteur Pujos	17305	Rochefort	45.93677	-0.96249	05 46 82 35 00		26170009000077
 finess:170021869	handicap_adultes	Foyer d'Hebergement - ESAT Saintes	Unapei 17	43 R Gautier	17100	Saintes	45.74477	-0.62731	05 46 96 91 66		77556469300338
 finess:170021950	residence	Residence Autonomie de Montils	ADMR de Montils	9 R de la Sevigne	17800	Montils	45.64862	-0.50805			80869276800035
 finess:170021968	ehpad	EHPAD le Moulin du Val du Bruant	Association Laïque le Prado	6 Rte Nationale	17250	St Porchaire	45.82137	-0.78519	05 46 98 70 00		77558666200550
@@ -140,13 +140,13 @@ finess:170022545	protection	Les Passagers du Temps	Ass. les Passagers du Temps	3
 finess:170022602	ehpad	EHPAD Villa Florius	SAS Bgp Alliance Floirac	2 R des Cerisiers	17120	Floirac	45.48905	-0.72655	05 46 96 68 00		51477965100025
 finess:170022842	handicap_adultes	Foyer d'Hebergement - la Metairie	Association Emmanuelle	14 R de l'Argonne	17260	Gemozac	45.57072	-0.67243	05 46 92 52 37		43391243300169
 finess:170022859	jour	Le Temps des Cerises (Ac Jour)	Ass. le Temps des Cerises	9 Av Gambetta	17300	Rochefort	45.93888	-0.96713	05 46 99 92 05		53277858600018
-finess:170022966	ehpad	EHPAD les Collines d'Angely	Gh Saintes - Saint Jean d'Angely	5 R Victor Hugo	17415	St Jean d Angely Cedex	45.94872	-0.50789	05 46 59 50 62		26170002500529
+finess:170022966	ehpad	EHPAD les Collines d'Angely	Gh Saintes - Saint Jean d'Angely	5 R Victor Hugo	17415	St Jean d Angely	45.94872	-0.50789	05 46 59 50 62		26170002500529
 finess:170023196	ehpad	EHPAD les Jardins de Lucile	Residence les Jardins de Lucile	26 R des Eronnelles	17620	Echillais	45.90036	-0.95978	05 46 84 78 78		83216113700027
-finess:170023204	handicap_enfants	SESSAD de Jonzac	Adei 17	6 Imp Gilles Vigneault	17501	Jonzac Cedex	45.45276	-0.44366	05 46 48 41 75		78134357900376
+finess:170023204	handicap_enfants	SESSAD de Jonzac	Adei 17	6 Imp Gilles Vigneault	17501	Jonzac	45.45276	-0.44366	05 46 48 41 75		78134357900376
 finess:170023360	handicap_adultes	ESAT les Chemins de Compostelle	Association Messidor	5 R Pierre Marie Touboulic	17300	Rochefort	45.95676	-0.94893	05 46 82 00 16		30593300400445
 finess:170023535	domicile	SAAD Sourires et Services a Domicile	Sourires et Services a Domicile	1 Rte de Bordeaux	17100	Saintes	45.71688	-0.63466	05 46 74 45 89		52132699100028
 finess:170023774	domicile	SAAD Humadom	SARL Humadom	12 R Carnot	17600	Saujon	45.67530	-0.92468			75328165800025
-finess:170023782	handicap_adultes	FAM Handicap Psychique - CH Jonzac	Centre Hospitalier de Jonzac	Ctre Hospitalier	17503	Jonzac Cedex	45.44580	-0.43116	05 46 48 75 01		26170027200360
+finess:170023782	handicap_adultes	FAM Handicap Psychique - CH Jonzac	Centre Hospitalier de Jonzac	Ctre Hospitalier	17503	Jonzac	45.44580	-0.43116	05 46 48 75 01		26170027200360
 finess:170024038	ehpad	EHPAD - Montguyon - CH Boscamnant	Centre Hospitalier de Boscamnant	19 R des Coteaux	17270	Montguyon	45.21652	-0.18058	05 46 86 50 00		26170026400045
 finess:170024152	handicap_adultes	ESAT les Chemins de Compostelle - Site de Saintes	Association Messidor	24 R des Fougeres	17100	Saintes	45.74137	-0.66388	05 46 25 05 00		30593300400510
 finess:170024178	handicap_enfants	Sessd - APF Saintes	APF France Handicap	16 Av Jourdan	17100	Saintes	45.74521	-0.61328	05 46 45 41 19		77568873209229
@@ -216,9 +216,9 @@ finess:170780068	hopital	Clinique sur Moreau	SAS KORIAN Sante	35 R de Chermignac
 finess:170780282	hopital	Clinique Hippocrate - Saujon	S a R l Hippocrate	31 R Eugene Mousnier	17600	Saujon	45.67327	-0.92435	05 46 23 50 10		30250921100025
 finess:170780290	hopital	Villa du Parc - Saujon	SAS Villa du Parc	18 R de Saintonge	17600	Saujon	45.67532	-0.92153	05 46 23 50 00		52738028100016
 finess:170780621	hopital	Polyclinique Saint Georges	Soc d Expl de Maisons de Sante	3 Bd de Lattre Tassigny	17110	St Georges de Didonne	45.60328	-0.99401	05 46 05 07 94		71685016900013
-finess:170780647	hopital	Clinique Richelieu - Saintes	SAS Clinique Richelieu	22 R Montlouis	17103	Saintes Cedex	45.74979	-0.64358	08 26 30 58 00		52678009300013
+finess:170780647	hopital	Clinique Richelieu - Saintes	SAS Clinique Richelieu	22 R Montlouis	17103	Saintes	45.74979	-0.64358	08 26 30 58 00		52678009300013
 finess:170780704	handicap_enfants	ITEP Trema la Fondation Robert	Association Trema	11 Chs du Calvaire	17400	St Jean d Angely	45.94544	-0.52594	05 46 32 00 11		78134367800376
-finess:170780837	handicap_enfants	IME de Jonzac	Adei 17	6 R de l'Acadie	17501	Jonzac Cedex	45.45155	-0.44254	05 46 48 00 94		78134357900376
+finess:170780837	handicap_enfants	IME de Jonzac	Adei 17	6 R de l'Acadie	17501	Jonzac	45.45155	-0.44254	05 46 48 00 94		78134357900376
 finess:170780860	handicap_enfants	IME les Coteaux	Adei 17	9 Zac la Bobinerie	17810	St Georges des Coteaux	45.75463	-0.66780	05 46 90 53 40		78134357900533
 finess:170780894	handicap_enfants	Institut Medico Educatif la Vigerie	Adei 17	Rte de St Jean d Angely	17350	St Savinien	45.88188	-0.67153	05 46 90 20 26		78134357900046
 finess:170780951	protection	Maison St Louis de Montfort	Association Pere le Bideau	Pl de l Eglise	17350	St Savinien	45.88142	-0.68322	05 46 90 20 51		77556319000070
@@ -236,7 +236,7 @@ finess:170782841	ehpad	EHPAD les Jardins d'Epargnes	Mds les Jardins d'Epargnes	2
 finess:170782932	ehpad	EHPAD le Logis de Cande	Mrc - Maison Retraite Cande	Ld Cande	17430	Cabariot	45.91139	-0.83942	05 46 83 73 03		40120804600011
 finess:170783146	hopital	Services Psychiatriques Jonzac	Centre Hospitalier de Jonzac	Dom des Fosses	17500	Jonzac	45.44580	-0.43116	05 46 48 75 75		26170027200022
 finess:170783526	ehpad	EHPAD les Couleurs du Temps	EHPAD les Couleurs du Temps	Che de la Longee	17350	St Savinien	45.87566	-0.67572	05 46 90 21 13		26170042100058
-finess:170783559	ehpad	EHPAD Saint-Louis	Gh Saintes - Saint Jean d'Angely	18 Av du Port	17415	St Jean d Angely Cedex	45.94656	-0.52915	05 46 59 50 62		26170002500503
+finess:170783559	ehpad	EHPAD Saint-Louis	Gh Saintes - Saint Jean d'Angely	18 Av du Port	17415	St Jean d Angely	45.94656	-0.52915	05 46 59 50 62		26170002500503
 finess:170783567	ehpad	EHPAD Spec.  Brumenard (CH Saintonge)	Gh Saintes - Saint Jean d'Angely	80 R de la Turpaudiere	17100	La Chapelle des Pots	45.75624	-0.52635	05 46 95 16 02		26170002500180
 finess:170783575	ehpad	EHPAD Jean Moulin	Centre Hospitalier de Jonzac	18 Av Jean Moulin	17500	Jonzac	45.44205	-0.42614	05 46 48 75 01		26170027200378
 finess:170783609	residence	Residence Autonomie Foyer Soleil	CCAS de Saintes	1 R Camille Saint-Saens	17100	Saintes	45.73712	-0.64981	05 46 74 17 13		26170019900027
@@ -246,9 +246,9 @@ finess:170784169	ehpad	EHPAD les Jardins des Tilleuls	Colisee France	4 Imp Bouju
 finess:170784201	handicap_adultes	Foyer Hebgt - ESAT la Beausse-Magne	Apagesms	1 Rte de Marennes	17250	Ste Gemme	45.74999	-0.90933	05 46 94 70 33		78135594600059
 finess:170784219	handicap_adultes	Foyer Hebgt ESAT Trois Fontaines	Etb Public Depart les Deux Monts	8 R des Trois Fontaines	17210	Montlieu la Garde	45.24256	-0.25409	05 46 04 59 10		26170032200033
 finess:170784243	handicap_adultes	Foyer d'Hebergement - ESAT Arvert	Fondation Diaconesses de Reuilly	97 R Thiers	17300	Rochefort	45.93755	-0.96313	05 46 87 21 45		52150496900135
-finess:170784326	ehpad	EHPAD - Aquitania (CH Saintonge)	Gh Saintes - Saint Jean d'Angely	11 Bd Ambroise Pare	17108	Saintes Cedex	45.74663	-0.65866	05 46 95 15 35		26170002500123
+finess:170784326	ehpad	EHPAD - Aquitania (CH Saintonge)	Gh Saintes - Saint Jean d'Angely	11 Bd Ambroise Pare	17108	Saintes	45.74663	-0.65866	05 46 95 15 35		26170002500123
 finess:170784334	ehpad	EHPAD Residence l'Ombriere	L'Ombriere	8 R Maurice Ponte	17620	St Jean d Angle	45.82173	-0.94723	05 46 83 34 41		38146554100013
-finess:170784409	handicap_adultes	MAS St Jean de Jerusalem	Oeuvres Hosp de l'Ordre de Malte	R de la Chagrinerie	17308	Rochefort Cedex	45.95187	-0.97431	05 46 87 52 38		30980220500695
+finess:170784409	handicap_adultes	MAS St Jean de Jerusalem	Oeuvres Hosp de l'Ordre de Malte	R de la Chagrinerie	17308	Rochefort	45.95187	-0.97431	05 46 87 52 38		30980220500695
 finess:170784482	domicile	SSIAD Sipar	Si pour Personnes Agees et Retraitees	23 Av de la Republique	17770	Burie	45.77421	-0.41986	05 46 91 57 11		25170229600020
 finess:170784839	hopital	Hdj- Cmpea  Jonzac	Centre Hospitalier de Jonzac	11 Av des Poilus	17500	Jonzac	45.43979	-0.43601	05 46 48 75 08		26170027200048
 finess:170784870	ehpad	Puv Residence la Dechanderie	Animation Sect. Coteaux Gironde	87 R des Ajoncs	17150	St Sorlin de Conac	45.36484	-0.67023	05 46 86 07 93		31716412700027
@@ -257,17 +257,17 @@ finess:170784953	handicap_adultes	ESAT la Vigerie	Adei 17	Rte de St Jean d Angel
 finess:170785158	domicile	Spasad CCAS de Saintes	CCAS de Saintes	86 Crs Genet	17100	Saintes	45.74876	-0.65319	05 46 98 24 07		26170019900191
 finess:170785661	hopital	Hopital de Jour - Campe - Csapa	Gh Saintes - Saint Jean d'Angely	6 R Jelu	17400	St Jean d Angely	45.94266	-0.52014	05 46 95 10 30		26170002500362
 finess:170786388	hopital	Hôpital de Jour Pédopsy/Cmpe Rochefort	Groupe Hospitalier la Rochelle-Re-Auni	1 Pl de Verdun	17300	Rochefort	45.93482	-0.96495	05 46 45 50 50		20004783500307
-finess:170786412	hopital	USLD Aquitania - CH Saintonge	Gh Saintes - Saint Jean d'Angely	21 R de l Alma	17108	Saintes Cedex	45.74528	-0.65155	05 46 95 15 35		26170002500081
+finess:170786412	hopital	USLD Aquitania - CH Saintonge	Gh Saintes - Saint Jean d'Angely	21 R de l Alma	17108	Saintes	45.74528	-0.65155	05 46 95 15 35		26170002500081
 finess:170788848	ehpad	EHPAD Jardins de Jovinius	Centre Hospitalier de Jonzac	9 Zac du Chemin Vert	17500	St Martial de Vitaterne	45.45911	-0.44210	05 46 48 91 43		26170027200279
 finess:170791263	ehpad	EHPAD - les Bruyeres - CH Boscamnant	Centre Hospitalier de Boscamnant	Ld les Bruyeres	17360	Boscamnant	45.19849	-0.08547	05 46 86 50 00		26170026400029
-finess:170791289	ehpad	EHPAD Val de Boutonne	Gh Saintes - Saint Jean d'Angely	40 R Comporte	17415	St Jean d Angely Cedex	45.94697	-0.53114	05 46 59 50 04		26170002500495
-finess:170791297	ehpad	EHPAD - CH Rochefort	Centre Hospitalier Rochefort	1 Av Beligon	17301	Rochefort Cedex	45.96675	-0.96276	05 46 88 50 50		26170033000200
-finess:170791305	hopital	USLD - CH Rochefort	Centre Hospitalier Rochefort	1 Av Beligon	17301	Rochefort Cedex	45.96675	-0.96276	05 46 88 59 20		26170033000192
+finess:170791289	ehpad	EHPAD Val de Boutonne	Gh Saintes - Saint Jean d'Angely	40 R Comporte	17415	St Jean d Angely	45.94697	-0.53114	05 46 59 50 04		26170002500495
+finess:170791297	ehpad	EHPAD - CH Rochefort	Centre Hospitalier Rochefort	1 Av Beligon	17301	Rochefort	45.96675	-0.96276	05 46 88 50 50		26170033000200
+finess:170791305	hopital	USLD - CH Rochefort	Centre Hospitalier Rochefort	1 Av Beligon	17301	Rochefort	45.96675	-0.96276	05 46 88 59 20		26170033000192
 finess:170791347	ehpad	EHPAD Residence le Domaine	S.a.S. Residence Retraite le Domaine	10 R du Port	17260	Cravans	45.59518	-0.71420	05 46 94 29 29		34028200300011
 finess:170791958	domicile	SSIAD Roc Bellevue	EHPAD les Couleurs du Temps	2 Che de la Longee	17350	St Savinien	45.87484	-0.67565	05 46 90 21 13		26170042100033
 finess:170792147	handicap_adultes	EANM Foyer de Vie le Moulin de Chollet	Apagesms	Che de Chollet	17600	Le Gua	45.72749	-0.94042	05 46 94 70 33		78135594600026
 finess:170792154	handicap_adultes	EANM Haute Saintonge	Adei 17	36 Rte de Jonzac	17240	St Genis de Saintonge	45.47729	-0.56415	05 46 49 84 95		78134357900269
-finess:170792220	hopital	CH Saintonge - SSR	Gh Saintes - Saint Jean d'Angely	21 R de l'Alma	17108	Saintes Cedex	45.74528	-0.65155	05 46 95 15 15		26170002500073
+finess:170792220	hopital	CH Saintonge - SSR	Gh Saintes - Saint Jean d'Angely	21 R de l'Alma	17108	Saintes	45.74528	-0.65155	05 46 95 15 15		26170002500073
 finess:170792238	handicap_adultes	EANM - Foh Foj Residence Brumenard	Gh Saintes - Saint Jean d'Angely	80 Rte de la Turpaudiere	17100	La Chapelle des Pots	45.75624	-0.52635	05 46 95 16 00		26170002500099
 finess:170794994	ehpad	EHPAD - Resid. Marie d'Albret	SAS Medica France	47 R Emile Combes	17800	Pons	45.57740	-0.54923	05 46 96 19 50		34117411800511
 finess:170795082	residence	Residence Autonomie les Vacances de la Vie	Etb Public Depart les Deux Monts	22 R de la Motte a Vaillant	17130	Montendre	45.28623	-0.41227	05 46 04 59 10		26170032200041
@@ -310,7 +310,7 @@ finess:170805758	ehpad	EHPAD Residence du Parc	SAS la Residence du Parc	16 Pl de
 finess:170805931	domicile	Saa les Jardins d'Arcadie Rochefort	SAS les Jardins d Arcadie Exploitation	80 Rue Ernest Renan	17300	Rochefort	45.93765	-0.97261			42813070200858
 finess:170806004	protection	La Fregate - Service Pead	Adsea 17 la Protectrice	9 Rue de l'Ormeau de Pied	17100	Saintes	45.74312	-0.66484			42177311000216
 finess:170806012	protection	Service Apmn - Adsea17	Adsea 17 la Protectrice	9 Rue de l'Ormeau de Pied	17100	Saintes	45.74312	-0.66484			42177311000224
-finess:330000571	hopital	Centre Hospitalier de la Haute Gironde	CH de la Haute Gironde	97 R de l'Hopital	33394	Blaye Cedex	45.13466	-0.65899	05 57 33 40 00		26330561700015
+finess:330000571	hopital	Centre Hospitalier de la Haute Gironde	CH de la Haute Gironde	97 R de l'Hopital	33394	Blaye	45.13466	-0.65899	05 57 33 40 00		26330561700015
 finess:330007527	domicile	Service de Soins Infirmiers a Domicile Haute Gironde	Amsad de la Haute Gironde	10 Av Maurice Lacoste	33920	St Savin	45.13556	-0.45053	05 57 58 05 19		78992418000019
 finess:330007980	hopital	EHPAD - Unite de Soins de Longue Duree CH de Blaye	CH de la Haute Gironde	R de l'Hopital	33390	Blaye	45.13536	-0.65775	05 57 33 40 00		26330561700072
 finess:330008004	handicap_enfants	SESSAD Pierre Barrau	Pti Jean Elien Jambon	75 Zi Eygreteau	33230	Coutras	45.03629	-0.10141	05 57 49 84 77		26330586400021
@@ -328,7 +328,7 @@ finess:330054677	domicile	SAAD Amsad de la Haute Gironde	Amsad de la Haute Giron
 finess:330055724	domicile	Saa Apaisad Nord et Est Libournais	Apaisad Nord et Est Libournais	13 R du Docteur Texier	33230	Abzac	45.01682	-0.12709	05 57 69 36 16		38901600700038
 finess:330056045	domicile	Service de Soins Infirmiers a Domicile du Nord Libournais	Apaisad Nord et Est Libournais	1 R du Docteur Texier	33230	Abzac	45.01702	-0.13162	05 57 49 04 13		38901600700038
 finess:330056581	ehpad	EHPA  les Mimosas	Monsieur Eric Mangeolle	7 R de la Taillade	33390	Plassac	45.10556	-0.64819	05 57 42 07 09		39336708100022
-finess:330057126	domicile	SAAD CIAS de Blaye	CIAS de Blaye	32 R des Macons	33393	Blaye Cedex	45.13221	-0.65703	05 57 42 33 33		26330057600042
+finess:330057126	domicile	SAAD CIAS de Blaye	CIAS de Blaye	32 R des Macons	33393	Blaye	45.13221	-0.65703	05 57 42 33 33		26330057600042
 finess:330058041	handicap_enfants	SESSAD Pro du Medoc	ADAPEI	4 R Pierre Casteja	33250	Pauillac	45.19768	-0.74664	05 56 73 18 88		77558500300830
 finess:330063439	protection	Territoire de Portes du Medoc, Medoc et Bassin	Association Institut Don Bosco	1 R Carnot	33480	Castelnau de Medoc	45.02657	-0.80008	05 47 50 02 54		78190352100453
 finess:330064148	domicile	Saa Jeam	Jeam	3 R Jean Jacques Rousseau	33340	Lesparre Medoc	45.30705	-0.94035	05 56 73 60 75		53364995000037
@@ -351,8 +351,8 @@ finess:330782517	ehpad	Les Terrasses de Belleroque - Bourg/Gironde	CH de la Haut
 finess:330782525	ehpad	EHPAD Meduli	Maison de Retraite-Castelnau de Medoc	64 Av Gambetta	33480	Castelnau de Medoc	45.03200	-0.79986	05 56 58 16 33		26330579900011
 finess:330782541	ehpad	EHPAD Primerose	Maison de Retraite	10 R Edouard Vaillant	33230	Coutras	45.04538	-0.12350	05 57 49 11 65		26330578100019
 finess:330782632	ehpad	EHPAD Paul Laverny	Fondation Roux	4 R Armand Roux	33180	Vertheuil	45.24787	-0.85579	05 56 41 98 06		26330574000015
-finess:330782871	ehpad	EHPAD Fondation Saint-Leonard	Fondation  Saint-Leonard	1 R Maurice Rey	33341	Lesparre Medoc Cedex	45.30119	-0.93716	05 56 73 40 34		78192378400024
-finess:330783481	ehpad	EHPAD Foyer de Retraite du Combattant	Foyer de Retraite du Combattant	1 Av de Verdun	33392	Blaye Cedex	45.13411	-0.65154	05 57 42 28 00		78178074700015
+finess:330782871	ehpad	EHPAD Fondation Saint-Leonard	Fondation  Saint-Leonard	1 R Maurice Rey	33341	Lesparre Medoc	45.30119	-0.93716	05 56 73 40 34		78192378400024
+finess:330783481	ehpad	EHPAD Foyer de Retraite du Combattant	Foyer de Retraite du Combattant	1 Av de Verdun	33392	Blaye	45.13411	-0.65154	05 57 42 28 00		78178074700015
 finess:330785338	handicap_enfants	Institut Medico-Educatif du Medoc	ADAPEI	40 R General de Gaulle	33112	St Laurent Medoc	45.15515	-0.82324	05 56 73 18 88		77558500300038
 finess:330785411	handicap_adultes	ESAT les Ateliers du Breuil - Annexe	APEI Papillons Blancs	19 le Breuil	33230	Les Eglisottes et Chalaure	45.09390	-0.04835	05 57 69 51 85		78193151400108
 finess:330785643	residence	Residence Autonomie Aguado	Eneal	Pl Aguado	33460	Margaux Cantenac	45.04254	-0.67967	05 57 81 19 80		46120133700031
@@ -470,7 +470,7 @@ mairie:22d3cbc7-8ada-4cea-abb9-d4d9c70dc4fe	mairie	Mairie de Saint-Sulpice-d'Arn
 mairie:23384226-0492-4851-b176-b05f2a735c0a	mairie	Mairie de Julienne		1 place de la Mairie	16200	Julienne	45.69666	-0.22962	05 45 81 20 24		21160174500014
 mairie:2365d69b-4e25-403b-96dd-a7ec6ed38527	mairie	Mairie de Poullignac		2 route de la Font-Saint-Martin	16190	Poullignac	45.39939	-0.02009	05 45 64 07 56	mairie.poullignac@wanadoo.fr	21160267700018
 mairie:2402175b-8031-48dd-9ec4-a14ea3b3e243	mairie	Mairie de La Vallée		1 rue Paul-Burgaud	17250	La Vallée	45.89042	-0.83899	05 46 95 62 67	mairie@la-vallee17.fr	21170455600011
-mairie:243f06d2-3f0c-425d-9eb4-a3a8f8a04a22	mairie	Mairie de Blaye		7 cours Vauban	33394	Blaye Cedex	45.12698	-0.66321	05 57 42 68 68	mairie@blaye.fr	21330058500014
+mairie:243f06d2-3f0c-425d-9eb4-a3a8f8a04a22	mairie	Mairie de Blaye		7 cours Vauban	33394	Blaye	45.12698	-0.66321	05 57 42 68 68	mairie@blaye.fr	21330058500014
 mairie:24a8790d-d7ed-4600-ac50-8aa05714ff57	mairie	Mairie de Reignac		20 route Louis-de-Barberin	16360	Reignac	45.42300	-0.18295	05 45 78 52 37	mairie@reignac16.fr	21160276800015
 mairie:24fc68a4-4d21-40f4-b513-57d05b00d642	mairie	Mairie de Semillac		Place des Tilleuls	17150	Semillac	45.37414	-0.56939	05 46 49 64 14	mairie@semillac.fr	21170423400015
 mairie:24fd7ad5-886e-4196-adc9-7452518e63cc	mairie	Mairie de Brossac		6 place de la Mairie	16480	Brossac	45.33101	-0.04450	05 45 98 70 14	mairie.brossac@wanadoo.fr	21160066300010
@@ -520,7 +520,7 @@ mairie:428eafb9-3310-46de-b678-66e5cd5ca78f	mairie	Mairie de Pont-l'Abbé-d'Arno
 mairie:43266238-6ffa-4a03-8639-36a1d62e7066	mairie	Mairie de Saint-Ouen-la-Thène		8 rue Principale	17490	Saint-Ouen-la-Thène	45.87068	-0.16369	05 46 26 16 01	secretariat17377@saintouenlathene.fr	21170377200015
 mairie:435b291b-bfe1-45bf-87e9-0cc49780c8a9	mairie	Mairie de Saint-Dizant-du-Bois		1 rue de la Mairie	17150	Saint-Dizant-du-Bois	45.39881	-0.57336	05 46 49 72 11	mairie@saintdizantdubois.fr	21170324400015
 mairie:437563c0-2628-4198-8682-38cdf99a9137	mairie	Mairie de Rioux		10 place de la Mairie	17460	Rioux	45.63615	-0.71089	05 46 91 60 27	secretaire@rioux.fr	21170298000015
-mairie:45242b85-bbe7-4603-ac35-2a427c9d7347	mairie	Mairie de Saint-Jean-d'Angély		Place de l'Hôtel-de-Ville	17415	Saint-Jean-d'Angély Cedex	45.94540	-0.51820	05 46 59 56 56	ville@angely.net	21170347500015
+mairie:45242b85-bbe7-4603-ac35-2a427c9d7347	mairie	Mairie de Saint-Jean-d'Angély		Place de l'Hôtel-de-Ville	17415	Saint-Jean-d'Angély	45.94540	-0.51820	05 46 59 56 56	ville@angely.net	21170347500015
 mairie:45691c44-7f40-4072-9696-1564bea09bab	mairie	Mairie de Arcins		4 route de Pauillac	33460	Arcins	45.07280	-0.72418	05 56 58 93 90	mairie.arcins@orange.fr	21330010600019
 mairie:459055b7-cb0c-404a-b505-b7a28b7d9505	mairie	Mairie de Meschers-sur-Gironde		38 rue Paul-Massy	17132	Meschers-sur-Gironde	45.55920	-0.95346	05 46 39 71 00	mairie@meschers.fr	21170230300010
 mairie:4601609e-8beb-4a62-9800-cacc0162b21f	mairie	Mairie de Chaniers		2 rue Aliénor-d'Aquitaine	17610	Chaniers	45.71740	-0.55792	05 46 91 12 70	contact@chaniers.fr	21170086900012
@@ -685,7 +685,7 @@ mairie:9191d46e-c70b-479a-b75e-df877ac5a61d	mairie	Mairie de Saint-Aulais-la-Cha
 mairie:91c21897-76e1-4827-816a-bb42fd52c764	mairie	Mairie de Chérac		Place de la Mairie	17610	Chérac	45.70410	-0.43865	05 46 96 44 02	mairie@cherac.fr	21170100800016
 mairie:92313487-71bf-426f-b167-fcda4c559aa2	mairie	Mairie de Consac		4 rue de l'École	17150	Consac	45.41725	-0.59472	05 46 70 75 95	mairie@consac.fr	21170116400017
 mairie:92361fe4-a29d-4391-ae59-80401abf77ca	mairie	Mairie de Bercloux		1 rue de la Mairie	17770	Bercloux	45.83518	-0.47095	05 46 95 97 69	mairie@bercloux17770.fr	21170042200010
-mairie:93130056-4884-4b7f-a90b-98bf03581c1f	mairie	Mairie de Rochefort		119 rue Pierre-Loti	17301	Rochefort Cedex	45.93660	-0.96219	05 46 82 65 00	mairie@ville-rochefort.fr	21170299800017
+mairie:93130056-4884-4b7f-a90b-98bf03581c1f	mairie	Mairie de Rochefort		119 rue Pierre-Loti	17301	Rochefort	45.93660	-0.96219	05 46 82 65 00	mairie@ville-rochefort.fr	21170299800017
 mairie:934728ed-a93e-48ff-8ce9-7be486fb2765	mairie	Mairie de Meux		28 avenue de l'Océan	17500	Meux	45.44301	-0.34863	05 46 48 07 75	mairie@meux.fr	21170233700018
 mairie:93fb0b71-b603-4559-8d14-403a0ecc8d0e	mairie	Mairie de Saint-Yzans-de-Médoc		1 place de la Mairie	33340	Saint-Yzans-de-Médoc	45.32211	-0.82079	05 56 09 05 06	mairie.yzans@wanadoo.fr	21330493400010
 mairie:940d4f17-c2e3-477d-a095-8cc47b53c235	mairie	Mairie de Puy-du-Lac			17380	Puy-du-Lac	45.95120	-0.75307	09 77 08 14 57	mairie@puydulac.fr	21170292300015

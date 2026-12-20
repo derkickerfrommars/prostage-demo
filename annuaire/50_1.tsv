@@ -1,6 +1,6 @@
-finess:620000026	hopital	Etablissement Hopale - Centre Calot/Helio	Fondation Hopale	R du Dr Calot	62608	Berck Cedex	50.41862	1.56667	03 21 89 20 20		77563044500101
-finess:620000323	hopital	Centre Hospitalier de Calais	CH de Calais	1601 Bd des Justes	62107	Calais Cedex	50.93934	1.89347	03 21 46 33 44		26620941000197
-finess:620000653	hopital	Centre Hospitalier Duchenne de Boulogne sur Mer	CH de Boulogne-sur-Mer	R Jacques Monod	62321	Boulogne sur Mer Cedex	50.72247	1.63090	03 21 99 33 33		26620940200012
+finess:620000026	hopital	Etablissement Hopale - Centre Calot/Helio	Fondation Hopale	R du Dr Calot	62608	Berck	50.41862	1.56667	03 21 89 20 20		77563044500101
+finess:620000323	hopital	Centre Hospitalier de Calais	CH de Calais	1601 Bd des Justes	62107	Calais	50.93934	1.89347	03 21 46 33 44		26620941000197
+finess:620000653	hopital	Centre Hospitalier Duchenne de Boulogne sur Mer	CH de Boulogne-sur-Mer	R Jacques Monod	62321	Boulogne sur Mer	50.72247	1.63090	03 21 99 33 33		26620940200012
 finess:620002154	hopital	Institut Albert Calmette Camiers	Institut Départemental Albert Calmette	Rte de Widehem	62176	Camiers	50.56408	1.62490	03 21 89 70 00		26620939400011
 finess:620003202	hopital	Centre Hospitalier de l'Arrondissement de Montreuil	Centre Hosp de l'Arr de Montreuil	140 Che Departemental 191	62180	Rang du Fliers	50.41468	1.66392	03 21 89 45 45		26620969100192
 finess:620003335	residence	Maison d'Accueil Rurale pour Personnes Agees	Association Gestionnaire de Preures	Rte d'Hucqueliers	62650	Preures	50.56730	1.88493	03 21 86 16 63		41041122700011
@@ -8,7 +8,7 @@ finess:620003343	residence	Residence les Hortensias les Personnes Agees	Associat
 finess:620004119	hopital	Hj Psy Adultes À Etaples - CH Arrondissement de Montreuil	Centre Hosp de l'Arr de Montreuil	1 R du General Marcilliere	62630	Etaples	50.51314	1.64961	03 21 90 86 17		
 finess:620004820	handicap_enfants	Institut Medico-Educatif	Institut Départemental Albert Calmette	Rte de Widehem	62176	Camiers	50.56408	1.62490	03 21 89 70 00		26620939400102
 finess:620004846	ehpad	EHPAD l'Oceane	CH de Boulogne-sur-Mer	36 R Beaurepaire	62200	Boulogne sur Mer	50.73061	1.61106	03 21 99 38 86		26620940200152
-finess:620005348	handicap_adultes	ESAT Ateliers du Channel	Cap Énergie	595 R Louis Breguet	62104	Calais Cedex	50.95459	1.91745	03 21 19 07 10		
+finess:620005348	handicap_adultes	ESAT Ateliers du Channel	Cap Énergie	595 R Louis Breguet	62104	Calais	50.95459	1.91745	03 21 19 07 10		
 finess:620008128	hopital	Hopital de Jour Psychiatrique CH Boulogne	CH de Boulogne-sur-Mer	87 R de la Paix	62200	Boulogne sur Mer	50.72991	1.61554			26620940200012
 finess:620009068	residence	Résidence Autonomie du Clos St Victor	CCAS  d'Etaples	33 R Gustave Souquet	62630	Etaples	50.52015	1.63012	03 21 09 02 72		26620318100059
 finess:620009118	residence	Unité de Vie pour Personnes Agées Autonomes	CCAS  d'Etaples	12 R de la Pierre Trouee	62630	Etaples	50.51951	1.64028	03 21 94 37 89		26620318100059
@@ -20,7 +20,7 @@ finess:620009969	hopital	Cmp - Etaples	Institut Départemental Albert Calmette	4
 finess:620016618	handicap_enfants	Service d'Education et de Soins a Domicile	Association Jules Catoire	23 Av du Marechal Ney	62630	Etaples	50.51233	1.65426	03 21 94 10 72		78391059900050
 finess:620017418	domicile	Association Aide et Compagnie	Association Aide et Compagnie	92 Av du Docteur Croquelois	62360	St Leonard	50.68571	1.62721	03 21 31 33 67		45119612500038
 finess:620017996	handicap_adultes	EANM Victor Morel	Centre Hosp de l'Arr de Montreuil	R du Dr Lenglet	62870	Campagne les Hesdin	50.40108	1.87867	03 21 90 84 20		26620969100234
-finess:620018085	handicap_adultes	MAS la Clef des Dunes	Fondation Hopale	72 Esp Parmentier	62608	Berck Cedex	50.41188	1.56263	03 21 89 20 20		77563044500069
+finess:620018085	handicap_adultes	MAS la Clef des Dunes	Fondation Hopale	72 Esp Parmentier	62608	Berck	50.41188	1.56263	03 21 89 20 20		77563044500069
 finess:620018119	domicile	Association Aidadom Cote d'Opale	Association Aidadom Cote d'Opale	7 R Rene Cassin	62230	Outreau	50.69484	1.60385	03 21 31 29 52		49386750100063
 finess:620018176	handicap_adultes	Fv CH Calais	CH de Calais	Av Pierre de Coubertin	62100	Calais	50.95384	1.83897	03 62 61 51 07		
 finess:620018614	ehpad	EHPAD Duflos	CH de Boulogne-sur-Mer	87 R de la Paix	62200	Boulogne sur Mer	50.72991	1.61554	03 21 99 30 66		26620940200160
@@ -59,7 +59,7 @@ finess:620026203	domicile	S.a.R.l. Dom'Opale - Aide a Domicile	SAS Octiso	138 R 
 finess:620026245	ehpad	EHPAD les Myosotis - Cham	Centre Hosp de l'Arr de Montreuil	R du Dr Lenglet	62870	Campagne les Hesdin	50.40108	1.87867	03 21 90 19 04		26620969100036
 finess:620026302	domicile	Adopale	SAS Adopale	155 R Auguste Bilblocq	62155	Merlimont	50.45451	1.61378	03 21 09 90 10		51127836800036
 finess:620026591	handicap_adultes	Section Occupationnelle Thérapeutique	Groupement Coopération Médico-Sociale	R du Trou au Loup	62600	Berck	50.40561	1.58682	03 21 09 54 11		
-finess:620026948	ehpad	EHPAD du CH de Boulogne sur Mer	CH de Boulogne-sur-Mer	R Jacques Monod	62321	Boulogne sur Mer Cedex	50.72247	1.63090	03 21 99 30 33		26620940200145
+finess:620026948	ehpad	EHPAD du CH de Boulogne sur Mer	CH de Boulogne-sur-Mer	R Jacques Monod	62321	Boulogne sur Mer	50.72247	1.63090	03 21 99 30 33		26620940200145
 finess:620027078	domicile	SSIAD Adar des Pays du Calaisis	Una des Pays du Calaisis	530 Bd du Parc d'Affaires Eurotunn	62231	Coquelles	50.93646	1.79984	03 21 85 18 18		78398199600037
 finess:620027094	domicile	SAD Aide et Soins du Littoral	Domi-Soins 62-59	14 R Coquelin	62200	Boulogne sur Mer	50.72516	1.60294			
 finess:620027201	handicap_adultes	Foyer d'Accueil Médicalisé	Association a.P.P.S.H.	3 R Chemin Vert	62360	St Leonard	50.69582	1.61509	03 21 31 01 17		77563206000247
@@ -104,7 +104,7 @@ finess:620033712	hopital	Institut d'Addictologie du Littoral	SAS Institut Addict
 finess:620033720	handicap_adultes	Foyer de Vie Jean-Marie Marichez	Association a.P.P.S.H.	246 Imp de la Fontaine du Charme	62126	Conteville les Boulogne	50.73815	1.72691			77563206000262
 finess:620033746	ehpad	EHPAD la Canote Etaples	Centre Hosp de l'Arr de Montreuil	1 R General Marcilliere	62630	Etaples	50.51314	1.64961			26620969100317
 finess:620033753	hopital	Etablissement Site CH Arrondissement de Montreuil	CH de Boulogne-sur-Mer	140 Che Departemental 191	62180	Rang du Fliers	50.41468	1.66392	03 21 99 37 21		
-finess:620033829	hopital	Hemodialyse Site CH Calais	CH de Boulogne-sur-Mer	1601 Bd des Justes	62107	Calais Cedex	50.93934	1.89347	03 21 99 37 21		
+finess:620033829	hopital	Hemodialyse Site CH Calais	CH de Boulogne-sur-Mer	1601 Bd des Justes	62107	Calais	50.93934	1.89347	03 21 99 37 21		
 finess:620035477	handicap_adultes	MAS Domaine Arc-en-Ciel	Asso Afapei  du Calaisis	251 Av des Longues Pieces	62231	Coquelles	50.92156	1.80271			77563119500283
 finess:620035683	handicap_adultes	Unité de Vie Samer	Association Cazin-Perrochaud	120 R Lucie Aubrac	62830	Samer	50.63976	1.74537			
 finess:620035790	protection	MECS Savi Vie Active Boulogne	La Vie Active	2 Av de l'Yser	62360	Condette	50.65583	1.62791	06 37 68 79 56		77562993401683
@@ -120,14 +120,14 @@ finess:620037614	domicile	Service Aide et Intervention a Domicile de la Cote d'O
 finess:620037622	domicile	Saadf Domi-Liane Desvres	Domi-Liane	5 R du Cygne	62240	Desvres	50.66806	1.83550	03 21 92 24 08		82448503100028
 finess:620038240	domicile	Antenne Adopale	SAS Adopale	150 Rte de Desvres	62280	St Martin Boulogne	50.72370	1.63893			51127836800028
 finess:620038315	handicap_enfants	Antenne du SESSAD l’Elan	E.P.d.a.H.a.a.	R de Phalsbourg	62100	Calais	50.95551	1.87543			
-finess:620038372	hopital	Centre Medico Psychologique Adolescents - CH Calais	CH de Calais	11 R de Valmy	62107	Calais Cedex	50.94705	1.86196			26620941000270
+finess:620038372	hopital	Centre Medico Psychologique Adolescents - CH Calais	CH de Calais	11 R de Valmy	62107	Calais	50.94705	1.86196			26620941000270
 finess:620038380	hopital	Hopital de Jour de l'Enfant et de l'Adolescent	CH de Calais	11 R de Valmy	62100	Calais	50.94705	1.86196			26620941000155
 finess:620038562	hopital	Clinique des Acacias	Fondation Hopale	Che Montor	62780	Cucq	50.50615	1.62404	03 21 94 26 66	direction@cliniquedesacacias.fr	77563044500200
 finess:620038653	hopital	Smr CH Boulogne - Fondation Hopale	Fondation Hopale		62200	Boulogne sur Mer	50.72514	1.61335			
 finess:620038968	domicile	Saa Boulogne-sur-Mer	Et Apres Services Nord Pas de Calais	3 Pl Gustave Charpentier	62200	Boulogne sur Mer	50.72509	1.60557			82299528800039
 finess:620038984	domicile	Azae Béthune - Agence Calais	SARL A2micile Audomarois Littoral	85 Bd Lafayette	62100	Calais	50.94655	1.85862			51825495800086
 finess:620039065	domicile	SAD Vitalliance Boulogne-sur-Mer	SAS Vitalliance	9 Imp Wallet	62200	Boulogne sur Mer	50.71617	1.61615	03 52 15 12 94		45105338302759
-finess:620039404	domicile	SAD Soins et Santé	Association Soins et Sante	208 Av Roger Salengro	62103	Calais Cedex	50.94574	1.83493			30544577700058
+finess:620039404	domicile	SAD Soins et Santé	Association Soins et Sante	208 Av Roger Salengro	62103	Calais	50.94574	1.83493			30544577700058
 finess:620039412	domicile	SAD Aide Amb Assad Calais	Asso Bien Etre des Retraites	28 R Descartes	62100	Calais	50.95173	1.86109			34067007400061
 finess:620039420	domicile	SAD Aide Amb Assad - Fiennes	Asso Bien Etre des Retraites	433 R de l'Eglise	62132	Fiennes	50.82603	1.82343			34067007400087
 finess:620039438	handicap_enfants	Antenne SESSAD du Littoral Epdahaa	E.P.d.a.H.a.a.		62230	Outreau	50.70568	1.59276			
@@ -144,7 +144,7 @@ finess:620101840	handicap_enfants	IME Mont Soleil	E.P.d.a.H.a.a.	Bd Raymond Spli
 finess:620101857	ehpad	EHPAD Residence Arnoul	Résidence Arnoul	65 R Montluc	62610	Ardres	50.85507	1.97660	03 21 35 42 33		26620949300029
 finess:620101915	ehpad	Residence de la Haute Porte EHPAD  de Guines	Residence de la Haute Porte	59 R de Guizelin	62340	Guines	50.86641	1.86454	03 21 46 41 41		26620956800010
 finess:620101998	protection	Maison d'Enfants les Peupliers	Association Pep62	R Daniel Ranger	62870	Campagne les Hesdin	50.40000	1.87875	03 21 90 31 62		30157138600038
-finess:620102053	hopital	Service de Moyen Sejour Hopital de Boulogne sur Mer	CH de Boulogne-sur-Mer	87 R de la Paix	62321	Boulogne sur Mer Cedex	50.72991	1.61554	03 21 99 30 66		26620940200046
+finess:620102053	hopital	Service de Moyen Sejour Hopital de Boulogne sur Mer	CH de Boulogne-sur-Mer	87 R de la Paix	62321	Boulogne sur Mer	50.72991	1.61554	03 21 99 30 66		26620940200046
 finess:620102236	handicap_adultes	Foyer pour Adultes Handicapes des Jeunes Pins	Groupement Coopération Médico-Sociale	R des Berceaux	62630	Etaples	50.51482	1.64266	03 21 84 66 45		50990953700060
 finess:620102251	handicap_adultes	ESAT Arche les Trois Fontaines	Association l'Arche des 3 Fontaines	6 R de l Ecluse	62164	Ambleteuse	50.80604	1.61113	03 21 99 92 99		77734938200054
 finess:620102269	ehpad	EHPAD Notre Dame de Boulogne	Association du Centre Feron-Vrau	24 R de la Colonne	62200	Boulogne sur Mer	50.73439	1.61427	03 21 80 48 48		
@@ -187,7 +187,7 @@ finess:620108217	hopital	Centre Planification et d'Education Familiale	CH de Bou
 finess:620108225	handicap_adultes	Fh Gam Berck	Groupement Coopération Médico-Sociale	39 R aux Raisins	62600	Berck	50.40392	1.58186	03 21 09 71 14		50990953700276
 finess:620108357	hopital	Unité Soins Longue Durée les Opalines CH Arrond de Montreuil	Centre Hosp de l'Arr de Montreuil	Pl Sainte-Austreberthe	62170	Montreuil	50.46500	1.76451	03 21 90 84 20		26620969100267
 finess:620108399	domicile	Una des Pays du Calaisis	Una des Pays du Calaisis	530 Bd du Parc	62231	Coquelles	50.92634	1.80793	03 21 85 18 18		78398199600037
-finess:620108506	handicap_enfants	IME Eolia	E.P.d.a.H.a.a.	R de Phalsbourg	62107	Calais Cedex	50.95551	1.87543	03 21 34 24 00		
+finess:620108506	handicap_enfants	IME Eolia	E.P.d.a.H.a.a.	R de Phalsbourg	62107	Calais	50.95551	1.87543	03 21 34 24 00		
 finess:620108605	residence	Logement Foyer Restaurant pour Personnes Agees	CCAS de le Portel	R Livenais	62480	Le Portel	50.71177	1.58115	03 21 92 43 11		26620667100023
 finess:620108613	residence	Résidence Autonomie Quehen	CCAS de Boulogne-sur-Mer	Imp Quehen	62200	Boulogne sur Mer	50.71271	1.61496	03 21 87 96 73		26620160700071
 finess:620109629	ehpad	EHPAD la Catalane	SARL  la Catalane	6 All Mimosas	62360	Hesdin l Abbe	50.66490	1.67474	03 21 83 64 33		32497114200017
@@ -205,8 +205,8 @@ finess:620109892	residence	Logement Foyer Restaurant pour Personnes Agees	CCAS d
 finess:620110254	domicile	SAD Aide et Soins du Littoral	Domi-Soins 62-59	R du Bois	62630	Etaples	50.52206	1.64080	03 21 94 08 16		
 finess:620110262	domicile	SSIAD CCAS Berck	CCAS de Berck	31 R Sainte Marie	62600	Berck	50.40774	1.59025	03 21 09 84 63		26620108600102
 finess:620110270	ehpad	Etablissement Hébergeant des Personnes Agées Dépendantes	SCIC les Sinoplies	100 Av Francois Mitterrand	62930	Wimereux	50.77700	1.61118	03 21 83 17 88		39246926800172
-finess:620110809	hopital	Centre de Planification et d'Education Familiale	CH de Calais	64 R Verte	62107	Calais Cedex	50.94605	1.86268	03 21 46 33 95		26620941000056
-finess:620110973	ehpad	EHPAD  la Roselière de Calais	CH de Calais	Bd des Justes	62107	Calais Cedex	50.94009	1.89363	03 62 61 51 00		26620941000080
+finess:620110809	hopital	Centre de Planification et d'Education Familiale	CH de Calais	64 R Verte	62107	Calais	50.94605	1.86268	03 21 46 33 95		26620941000056
+finess:620110973	ehpad	EHPAD  la Roselière de Calais	CH de Calais	Bd des Justes	62107	Calais	50.94009	1.89363	03 62 61 51 00		26620941000080
 finess:620111112	hopital	Centre de Planification et d'Education Familiale du Cham	Centre Hosp de l'Arr de Montreuil	Imp Carnot	62600	Berck	50.40658	1.56457	03 21 09 62 35		26620969100291
 finess:620111476	handicap_adultes	ESAT la Ferme de Thubeauville	La Vie Active	33 R Chasse Maree	62650	Parenty	50.58880	1.78351	03 21 90 73 88		77562993400347
 finess:620111716	handicap_adultes	MAS Idac Camiers	Institut Départemental Albert Calmette	Rte de Widehem	62176	Camiers	50.56408	1.62490	03 21 89 70 00		26620939400037
@@ -225,13 +225,13 @@ finess:620115535	handicap_adultes	Centre d'Aide par le Travail Outreau	E.P.d.a.H
 finess:620115568	handicap_adultes	EANM Grand Large	E.P.d.a.H.a.a.	1075 Ham de Ledquent	62250	Marquise	50.81644	1.68728	03 21 80 56 51		
 finess:620115618	handicap_adultes	FAM Equinoxe	Association Cazin-Perrochaud	35 Bd de la Manche	62600	Berck	50.41640	1.56771	03 21 89 44 60		78392904500178
 finess:620115642	ehpad	EHPAD  de  Belle et Houllefort	Societe Anonyme	503 Rte de Wierre Effroy	62142	Belle et Houllefort	50.74807	1.75786	03 21 87 31 55		35075167300012
-finess:620116467	hopital	Unité de Soins de Longue Durée du CH de Boulogne sur Mer	CH de Boulogne-sur-Mer	R Jacques  Monod	62321	Boulogne sur Mer Cedex	50.72247	1.63090	03 21 99 30 33		26620940200145
-finess:620116533	domicile	SAD Aide et Soins de Calais	Croix Rouge Francaise	49 R Magenta	62101	Calais Cedex	50.94685	1.85925	03 21 34 33 54		77567227211493
+finess:620116467	hopital	Unité de Soins de Longue Durée du CH de Boulogne sur Mer	CH de Boulogne-sur-Mer	R Jacques  Monod	62321	Boulogne sur Mer	50.72247	1.63090	03 21 99 30 33		26620940200145
+finess:620116533	domicile	SAD Aide et Soins de Calais	Croix Rouge Francaise	49 R Magenta	62101	Calais	50.94685	1.85925	03 21 34 33 54		77567227211493
 finess:620116590	domicile	SAD Aide et Soins de Marquise	Instance Locale de Coordination	11 R Pasteur	62250	Marquise	50.81513	1.70462	03 21 30 25 58		35238797100018
 finess:620117358	domicile	Service de Soins Infirmiers a Domicile de Beaurainville	Federation Dep des Asso ADMR	32 R Jean Mermoz	62990	Beaurainville	50.41891	1.89754	03 21 06 77 75		91895503000013
 finess:620117408	handicap_adultes	EANM Multi-Sites - les Tilleuls	Asso Afapei  du Calaisis	Av des Tilleuls	62610	Ardres	50.85164	1.98194	03 21 85 64 10		77563119500143
 finess:620117465	handicap_enfants	Centre d'Action Medico Sociale Precoce	La Vie Active	23 R Auber	62100	Calais	50.94572	1.85213	03 21 46 48 30		77562993400537
-finess:620117580	handicap_adultes	ESAT Fondation Hopale	Fondation Hopale	Bd de la Manche	62606	Berck Cedex	50.41739	1.56878	03 21 84 46 54		77563044500051
+finess:620117580	handicap_adultes	ESAT Fondation Hopale	Fondation Hopale	Bd de la Manche	62606	Berck	50.41739	1.56878	03 21 84 46 54		77563044500051
 finess:620117663	handicap_adultes	Service Accueil de Jour  du Foyer de Vie la Balouette	Groupement Coopération Médico-Sociale	Bd du Valigot	62630	Etaples	50.51902	1.66316	03 21 94 42 86		
 finess:620117929	handicap_adultes	Section Occupationnelle C.a.T Outreau	E.P.d.a.H.a.a.	Bd Raymond Splingard	62230	Outreau	50.69806	1.58100	03 21 80 90 10		
 finess:620117960	ehpad	EHPAD Residence les Hauts de France	EHPAD les  Hauts de France	70 Rte de Desvres	62280	St Martin Boulogne	50.72424	1.63548	03 21 31 10 51		38376322400029
@@ -259,7 +259,7 @@ finess:760795492	domicile	Service Autonomie a Domicile CCAS Eu	CCAS Eu	R Jean Du
 finess:760799643	domicile	SAAD CCAS le Treport	CCAS le Treport	R Francois Mitterrand	76470	Le Treport	50.05904	1.38316	02 35 50 55 22		26760075700020
 finess:760802892	ehpad	EHPAD CH Eu	CH Eu	2 R de Cleves	76260	Eu	50.05062	1.42151	02 27 28 22 38		26760164900028
 finess:760918979	domicile	Service Autonomie a Domicile Aide et Soins des Villes Soeurs	CH Eu	2 R de Cleves	76260	Eu	50.05062	1.42151	02 27 28 22 22		26760164900051
-finess:800000143	hopital	CH Abbeville	Centre Hospitalier d'Abbeville	43 R de l'Isle	80142	Abbeville Cedex	50.10112	1.83106	03 22 25 52 00		26800001500019
+finess:800000143	hopital	CH Abbeville	Centre Hospitalier d'Abbeville	43 R de l'Isle	80142	Abbeville	50.10112	1.83106	03 22 25 52 00		26800001500019
 finess:800000325	domicile	SAD Aide et Soins Crécy-en-Ponthieu	Entraide Familiale d'Abbeville	Pl Jean de Luxembourg	80150	Crecy en Ponthieu	50.25276	1.88265	03 22 23 95 28		
 finess:800000341	handicap_enfants	IME de la Baie de Somme	Pep 80	R des Jongleurs	80132	Grand Laviers	50.13078	1.78265	03 22 20 12 12		77571070000037
 finess:800000424	handicap_enfants	Ctre de Polyhandicapés pour Enf et Ado	Association  Acvsc	Av Leon Parmentier	80410	Cayeux sur Mer	50.18329	1.49656	03 22 26 03 00		78062418500069
@@ -267,15 +267,15 @@ finess:800000507	hopital	CH Chibs Saint-Valery-sur-Somme	Ctre Hosp Intercom de l
 finess:800000531	handicap_enfants	Ditep Valloires Argoules	Valloires Enfance	Abe de Valloires	80120	Argoules	50.34730	1.81856	03 22 29 62 09		
 finess:800000648	ehpad	EHPAD Cayeux-sur-Mer	Maison de Retraite de Cayeux	137 R du Marechal Foch	80410	Cayeux sur Mer	50.17680	1.49386	03 22 26 02 20		26800032000013
 finess:800000739	ehpad	EHPAD Saint-Riquier	Maison de Retraite de Saint-Riquier	7 R de l'Hopital	80135	St Riquier	50.13521	1.94606	03 22 28 92 92		26800024700018
-finess:800000754	ehpad	EHPAD Csim Friville-Escarbotin	Chambre Synd Industries Metall	7 Pl Adeodat Gilson	80532	Friville Escarbotin Cedex	50.08174	1.54062	03 22 60 35 00		78064020700012
+finess:800000754	ehpad	EHPAD Csim Friville-Escarbotin	Chambre Synd Industries Metall	7 Pl Adeodat Gilson	80532	Friville Escarbotin	50.08174	1.54062	03 22 60 35 00		78064020700012
 finess:800002271	protection	Maison d'Enfants À Caractere  Social de Valloires	Valloires Enfance	Abbaye de Valloires	80120	Argoules	50.34730	1.81856	03 22 29 62 22		92490835300015
 finess:800002297	ehpad	EHPAD Crécy-en-Pontieu	Maison de Retraite de Crecy	2 Av des Fusilles	80150	Crecy en Ponthieu	50.25167	1.88611	03 22 23 71 71		26800008000013
-finess:800002461	handicap_enfants	IME Abbeville	ADAPEI 80	125 Che des Postes	80102	Abbeville Cedex	50.10115	1.85170	03 22 20 70 80		77571066800093
+finess:800002461	handicap_enfants	IME Abbeville	ADAPEI 80	125 Che des Postes	80102	Abbeville	50.10115	1.85170	03 22 20 70 80		77571066800093
 finess:800002503	hopital	SA Sainte-Isabelle	SA Sainte-Isabelle	236 Rte d'Amiens	80100	Abbeville	50.09875	1.86263	03 22 25 33 33		00572016400028
 finess:800003691	residence	Lf CCAS Abbeville	CCAS  Abbeville	8 R Dumont	80100	Abbeville	50.10471	1.83732	03 22 24 52 55		26800066800031
 finess:800003824	protection	MECS Pierre Carpentier Fondation Apprentis d'Auteuil	Fondation Apprentis d'Auteuil	16 Qu de la Pointe	80100	Abbeville	50.10981	1.82560	03 22 20 22 40		77568879901472
-finess:800003949	handicap_adultes	ESAT Adapei80 Abbeville	ADAPEI 80	Av Robert Schuman	80143	Abbeville Cedex	50.10536	1.85823	03 22 20 12 20		77571066800184
-finess:800003998	ehpad	EHPAD Georges Dumont	Centre Hospitalier d'Abbeville	42 Bd Vauban	80142	Abbeville Cedex	50.10536	1.83999	03 22 20 63 00		26800001500159
+finess:800003949	handicap_adultes	ESAT Adapei80 Abbeville	ADAPEI 80	Av Robert Schuman	80143	Abbeville	50.10536	1.85823	03 22 20 12 20		77571066800184
+finess:800003998	ehpad	EHPAD Georges Dumont	Centre Hospitalier d'Abbeville	42 Bd Vauban	80142	Abbeville	50.10536	1.83999	03 22 20 63 00		26800001500159
 finess:800004061	ehpad	EHPAD Chibs Rue	Ctre Hosp Intercom de la Baie de Somme	R du 8 Mai 1945	80120	Rue	50.27245	1.66986	03 22 25 20 00		20004030100059
 finess:800004244	ehpad	EHPAD Notre Dame de France	Acis-France	18 R des Minimes	80100	Abbeville	50.10666	1.83646	03 22 24 27 21		40072026400151
 finess:800005548	handicap_adultes	Fh Acvsc Cayeux-sur-Mer	Association  Acvsc	R de Bapaume	80410	Cayeux sur Mer	50.19609	1.51619	03 22 26 03 40		78062418500036
@@ -284,20 +284,20 @@ finess:800005670	ehpad	EHPAD Ugecam Woincourt	Siège Ugecam Hauts de France	R Cl
 finess:800005852	domicile	SAD Mixte Valloires	Association Valloires Domicile	23 Rte de Rue	80150	Crecy en Ponthieu	50.25663	1.87273	03 22 25 19 77		
 finess:800005936	handicap_adultes	ESAT Aphgs Woincourt	Ass Prom Handicapés et Gest Structures	32 R Pablo Picasso	80520	Woincourt	50.06186	1.54339	03 22 61 29 29		33843948200013
 finess:800006207	ehpad	EHPAD Chibs Saint-Valery-sur-Somme	Ctre Hosp Intercom de la Baie de Somme	33 Qu du Romerel	80230	St Valery sur Somme	50.18772	1.63297	03 22 60 28 00		20004030100083
-finess:800006231	hopital	SSR CH Abbeville	Centre Hospitalier d'Abbeville	80 Rte de Doullens	80142	Abbeville Cedex	50.10781	1.85213	03 22 25 50 06		26800001500027
-finess:800006553	hopital	Hj CH Abbeville	Centre Hospitalier d'Abbeville	25 Av du General Leclerc	80142	Abbeville Cedex	50.10781	1.84087	03 22 24 88 89		26800001500118
+finess:800006231	hopital	SSR CH Abbeville	Centre Hospitalier d'Abbeville	80 Rte de Doullens	80142	Abbeville	50.10781	1.85213	03 22 25 50 06		26800001500027
+finess:800006553	hopital	Hj CH Abbeville	Centre Hospitalier d'Abbeville	25 Av du General Leclerc	80142	Abbeville	50.10781	1.84087	03 22 24 88 89		26800001500118
 finess:800006975	domicile	SAD Aide et Soins Chibs Saint-Valery-sur-Somme	Ctre Hosp Intercom de la Baie de Somme	33 Qu du Romerel	80230	St Valery sur Somme	50.18772	1.63297	03 22 60 28 54		20004030100026
 finess:800007510	domicile	SAD Mixte Abbeville	Entraide Familiale d'Abbeville	30 R du Chevalier de la Barre	80100	Abbeville	50.10493	1.82872	03 22 24 55 01		
 finess:800007601	handicap_adultes	ESAT Adapei80 Crécy-en-Ponthieu	ADAPEI 80	Pl de la Republique	80150	Crecy en Ponthieu	50.25265	1.88282	03 22 23 58 38		
 finess:800007932	domicile	Service d'Aide-Menageres d'Ault	Centre Communal d'Action Sociale	Grande Rue	80460	Ault	50.10138	1.44689	03 22 60 36 48		26800102100024
 finess:800008047	domicile	Service d'Aide-Menageres de Fressenneville	Centre Communal d'Action Sociale	R Jean Jaures	80390	Fressenneville	50.06673	1.57014	03 22 60 39 60		26800412400023
 finess:800008260	domicile	Service d'Aide-Menageres	Entraide Familiale d'Abbeville	30 Chs Marcade	80100	Abbeville	50.10963	1.83056	03 22 24 10 04		78058947900036
-finess:800008328	hopital	Hj CH Abbeville	Centre Hospitalier d'Abbeville	5 R des Lingers	80142	Abbeville Cedex	50.10663	1.83411	03 22 20 15 70		26800001500142
+finess:800008328	hopital	Hj CH Abbeville	Centre Hospitalier d'Abbeville	5 R des Lingers	80142	Abbeville	50.10663	1.83411	03 22 20 15 70		26800001500142
 finess:800008344	domicile	Service d'Aide Ménagère À Domicile de Valloires	Association Valloires Domicile	23 Rte de Rue	80150	Crecy en Ponthieu	50.25663	1.87273	03 22 29 62 62		
 finess:800008393	domicile	SAAD Familles Rurales	Assoc.Familles Rurales de Bourseville	45 Grande Rue	80130	Bourseville	50.10603	1.52732	03 22 30 08 17		78062001900023
 finess:800008971	domicile	SSIAD Ohsmose Chépy	Ohsmose	99 Pl de la Fontaine	80210	Chepy	50.06381	1.64545	03 22 30 53 44		
 finess:800009425	hopital	USLD Chibs Saint-Valery-sur-Somme	Ctre Hosp Intercom de la Baie de Somme	33 Qu du Romerel	80230	St Valery sur Somme	50.18772	1.63297	03 22 60 28 00		20004030100042
-finess:800009508	handicap_enfants	CAMSP CH Abbeville	Centre Hospitalier d'Abbeville	43 R de l'Isle	80142	Abbeville Cedex	50.10112	1.83106	03 22 25 53 01		26800001500126
+finess:800009508	handicap_enfants	CAMSP CH Abbeville	Centre Hospitalier d'Abbeville	43 R de l'Isle	80142	Abbeville	50.10112	1.83106	03 22 25 53 01		26800001500126
 finess:800009599	handicap_adultes	Fv Soeur Rose Cayeux-sur-Mer	Association  Acvsc	788 R du Commandant Masset	80410	Cayeux sur Mer	50.19262	1.50900	03 22 26 03 20		78062418500044
 finess:800009946	handicap_adultes	MAS Adapei80 Abbeville	ADAPEI 80	27 R Victor Hugo	80100	Abbeville	50.10543	1.85407	03 22 24 85 44		77571066800317
 finess:800010050	handicap_adultes	Fh Abbeville	ADAPEI 80	50 R Firmin de Touvoyon	80100	Abbeville	50.10144	1.83864	03 22 20 15 80		77571066800309
@@ -310,11 +310,11 @@ finess:800014359	handicap_adultes	MAS Chibs Saint-Valery-sur-Somme	Ctre Hosp Int
 finess:800014912	handicap_adultes	Fv Adapei80 Abbeville	ADAPEI 80	36 R Sanson	80100	Abbeville	50.10207	1.83577	03 22 24 33 33		77571066800572
 finess:800015059	handicap_adultes	Saj de la Baie de Somme Pende	Cap Énergie	20 R du 11 Novembre	80230	Pende	50.15961	1.58873	03 22 61 00 15		40340360300125
 finess:800015513	residence	Résidence les Tilleuls	Ass Gest Marpa Canton de Nouvion	1 R Neuve	80860	Nouvion	50.21107	1.78434	03 22 23 42 75		44110397500013
-finess:800015539	hopital	Had CH Abbeville	Centre Hospitalier d'Abbeville	43 R de l'Isle	80142	Abbeville Cedex	50.10112	1.83106	03 22 25 57 57		26800001500209
+finess:800015539	hopital	Had CH Abbeville	Centre Hospitalier d'Abbeville	43 R de l'Isle	80142	Abbeville	50.10112	1.83106	03 22 25 57 57		26800001500209
 finess:800015638	jour	Saaj - Entraide Familiale	Entraide Familiale d'Abbeville	30 R du Chevalier de la Barre	80100	Abbeville	50.10493	1.82872	03 22 20 02 08		
 finess:800016099	handicap_adultes	EAM Nouvion-en-Ponthieu	ADAPEI 80	Rte de Sailly Flibeaucourt	80860	Nouvion	50.20800	1.78147	03 22 19 37 90		77571066800580
 finess:800017097	handicap_adultes	Fv les 3 Pavillons Chépy	Ass Prom Handicapés et Gest Structures	114 R Nicolas Antoine de Grouches	80210	Chepy	50.06416	1.64296	03 22 60 08 82		33843948200039
-finess:800017329	ehpad	EHPAD CH Abbeville Doullens	Centre Hospitalier d'Abbeville	80 Rte de Doullens	80142	Abbeville Cedex	50.10781	1.85213	03 22 25 50 06		26800001500217
+finess:800017329	ehpad	EHPAD CH Abbeville Doullens	Centre Hospitalier d'Abbeville	80 Rte de Doullens	80142	Abbeville	50.10781	1.85213	03 22 25 50 06		26800001500217
 finess:800017501	domicile	Dom'Services + 80	Dom'Services+80	20 Pl Jean Jaures	80130	Friville Escarbotin	50.09043	1.54989	03 22 26 87 95		52099569700015
 finess:800017527	handicap_enfants	Ditep Valloires Abbeville	Valloires Enfance	80 Rte de Doullens	80100	Abbeville	50.10781	1.85213	03 22 23 83 62		
 finess:800017550	handicap_enfants	SESSAD Adapei80 Abbeville	ADAPEI 80	25 R Millevoye	80100	Abbeville	50.10584	1.83741	03 22 20 11 80		77571066800663

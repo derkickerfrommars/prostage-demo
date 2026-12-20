@@ -1,9 +1,9 @@
-finess:140000027	hopital	Centre Hospitalier Robert Bisson	CH Lisieux	4 R Roger Aini	14107	Lisieux Cedex	49.14608	0.23183	02 31 61 31 31		26140091500011
-finess:140000241	hopital	Centre Hospitalier de la Côte Fleurie	CH Cote Fleurie	Che de la Plane Equemauville	14601	Honfleur Cedex	49.40689	0.22469	02 31 89 89 89		20001798600015
+finess:140000027	hopital	Centre Hospitalier Robert Bisson	CH Lisieux	4 R Roger Aini	14107	Lisieux	49.14608	0.23183	02 31 61 31 31		26140091500011
+finess:140000241	hopital	Centre Hospitalier de la Côte Fleurie	CH Cote Fleurie	Che de la Plane Equemauville	14601	Honfleur	49.40689	0.22469	02 31 89 89 89		20001798600015
 finess:140000258	hopital	Hopital Prive du Pays d'Auge	SAS Hopital Prive du Pays d'Auge	28 Av Florian de Kergorlay	14800	Deauville	49.35418	0.07036	02 31 14 33 33		37781589900010
 finess:140000571	handicap_enfants	Dispositif d'Accompagnement Médico-Educatif	Apaei des Pays d'Auge et de Falaise	86 Rte d'Orbec	14100	Lisieux	49.13665	0.24018	02 31 48 52 52		77556138400253
 finess:140002072	protection	Ctre Éducatif et de Formation Pro les Caillouets Dases Paris	Ville de Paris	35 Che de Touques	14910	Benerville sur Mer	49.33609	0.05260	02 31 14 37 00		21750001629695
-finess:140002304	protection	MECS le Clos Honfleur Ass Aide aux Petits	Ass Aide aux Petits	Av Charles Houssaye	14602	Honfleur Cedex	49.42024	0.23454	02 31 89 11 08		78072933100014
+finess:140002304	protection	MECS le Clos Honfleur Ass Aide aux Petits	Ass Aide aux Petits	Av Charles Houssaye	14602	Honfleur	49.42024	0.23454	02 31 89 11 08		78072933100014
 finess:140004086	ehpad	EHPAD de la Cote Fleurie  Equemauville	CH Cote Fleurie	Che de la Plane	14600	Equemauville	49.38297	0.20227	02 31 89 89 89		20001798600106
 finess:140004359	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Apaei des Pays d'Auge et de Falaise	161 R des Freres Lumiere	14100	Lisieux	49.14800	0.26328	02 31 48 57 70		77556138400279
 finess:140004375	handicap_adultes	Residence de la Vallee d'Auge-Lisieux	Apaei des Pays d'Auge et de Falaise	5 R Victorine Magne	14100	Lisieux	49.15879	0.22457	02 31 62 07 24		77556138400295
@@ -27,7 +27,7 @@ finess:140006818	domicile	SAD CCAS de Pont-l'Eveque	CCAS Pont l'Eveque	58 R Sain
 finess:140006883	domicile	SAD CCAS Trouville sur Mer	CCAS Trouville sur Mer	17 R Biesta Monrival	14360	Trouville sur Mer	49.36170	0.08711	02 31 14 65 50		26140042800049
 finess:140008012	ehpad	EHPAD Saint Joseph - Livarot	Fondation  Asile Saint Joseph	55 R General Leclerc	14140	Livarot Pays d Auge	49.00068	0.15101	02 31 63 51 80		78074611100027
 finess:140008152	hopital	CH Pont l'Eveque Site du Val d'Auge	CH Pont l'Eveque	All de l Isle	14130	Pont l Eveque	49.28663	0.18163	02 31 65 31 65		26140095600080
-finess:140008293	domicile	SSIAD - Lisieux	CCAS Lisieux	1 R Paul Banaston	14107	Lisieux Cedex	49.14671	0.22393	02 31 48 10 96		26140033700133
+finess:140008293	domicile	SSIAD - Lisieux	CCAS Lisieux	1 R Paul Banaston	14107	Lisieux	49.14671	0.22393	02 31 48 10 96		26140033700133
 finess:140011610	ehpad	EHPAD Sainte Marie	Sasu Maison de Retraite Sainte Marie	65 Che de Saint Martin	14100	Le Mesnil Guillaume	49.10445	0.28795	02 31 62 71 85		41062363100018
 finess:140011750	residence	Résidence les Douets	Commune de Blangy le Chateau	4 Rte de Norolles	14130	Blangy le Chateau	49.24195	0.27143	02 31 64 78 13		21140077500089
 finess:140011891	residence	Residence Ste Anne	CCAS Lisieux	33 Bd Sainte Anne	14100	Lisieux	49.14261	0.22496	02 31 62 27 64		26140033700034
@@ -37,7 +37,7 @@ finess:140011974	residence	Residence la Roseraie	CCAS Trouville sur Mer	44 R Cha
 finess:140013798	hopital	Etablissement de Soins Longue Duree du C.H. de Lisieux	CH Lisieux	4 R Roger Aini	14100	Lisieux	49.14608	0.23183	02 31 61 31 31		26140091500078
 finess:140013806	ehpad	EHPAD les Balcons du Pays d'Auge	CH Lisieux	4 R Roger Aini	14100	Lisieux	49.14608	0.23183	02 31 61 31 31		26140091500086
 finess:140013905	ehpad	EHPAD d'Orbec	Et. Publ. Med.-Social Marie du Merle	R de la Source	14290	Orbec	49.01360	0.41080	02 31 32 83 31		26140098000049
-finess:140013947	hopital	USLD CH Cote Fleurie - Equemauville	CH Cote Fleurie	Che de la Plane Equemauville	14601	Honfleur Cedex	49.40689	0.22469	02 31 89 89 89		20001798600072
+finess:140013947	hopital	USLD CH Cote Fleurie - Equemauville	CH Cote Fleurie	Che de la Plane Equemauville	14601	Honfleur	49.40689	0.22469	02 31 89 89 89		20001798600072
 finess:140014143	domicile	SSIAD-CH Côte Fleurie-Trouville	CH Cote Fleurie	R du Commandant Charcot	14360	Trouville sur Mer	49.35957	0.09509	02 31 81 84 57		20001798600049
 finess:140015447	domicile	Service de Soins Infirmiers a Domicile	Federation ADMR du Calvados	4 R Charles Jobey	14290	Orbec	49.02066	0.40459	02 31 32 73 44		34305735200027
 finess:140015488	ehpad	EHPAD du CH de Pont l'Eveque	CH Pont l'Eveque	23 Av du Rambault	14130	Pont l Eveque	49.27936	0.17446	02 31 65 31 65		26140095600072
@@ -58,7 +58,7 @@ finess:140018789	handicap_adultes	ESAT Anais de Saint-Arnoult	Fondation Anais	Za
 finess:140018946	domicile	SSIAD Vallee d'Auge - St Gatien	Association SSIAD Vallee d'Auge	14 R des Brioleurs	14130	St Gatien des Bois	49.34838	0.18613	02 31 98 77 67		78979232200016
 finess:140019084	protection	Maison d'Enfants À Caractère Social la Roseraie Ond Lisieux	Ass Oeuvre Notre Dame	11 R du Marechal Foch	14100	Lisieux	49.14708	0.22772	02 31 31 66 75		77556142600047
 finess:140022377	domicile	SAD Ass Proxim'Service Cote Fleurie	Ass Proxim'Service Cote Fleurie	11 R Sylvestre Lasserre	14360	Trouville sur Mer	49.36205	0.08817	02 31 14 98 32		39815443500018
-finess:140023748	protection	Maison d'Enfants a Caractere Social Saint Jean Eudes Lisieux	Fondation Apprentis d'Auteuil	19 R Bon Ange	14103	Lisieux Cedex	49.14596	0.21914	02 31 61 64 15		77568879900573
+finess:140023748	protection	Maison d'Enfants a Caractere Social Saint Jean Eudes Lisieux	Fondation Apprentis d'Auteuil	19 R Bon Ange	14103	Lisieux	49.14596	0.21914	02 31 61 64 15		77568879900573
 finess:140024514	ehpad	EHPAD la Barilliere - Saint Desir	SAS la Barilliere	57 R de l'Oppidum	14100	St Desir	49.13669	0.17150	02 31 48 14 50		43991783200016
 finess:140025065	handicap_enfants	Dame de Lisieux	Apaei des Pays d'Auge et de Falaise	7 Qu des Remparts	14100	Lisieux	49.14629	0.22218	02 31 31 60 72		77556138400253
 finess:140025750	handicap_enfants	Dame Lucienne Vasnier Site Secondaire	Apaei de la Cote Fleurie	30 R Georges Clemenceau	14130	Pont l Eveque	49.28979	0.19322	02 31 64 78 22		30005667800059
@@ -92,14 +92,14 @@ finess:140035478	handicap_enfants	ITEP Pays d Auge	Acsea	20 Bd Duchesne Fournet	
 finess:140035486	handicap_enfants	ITEP Pays d Auge	Acsea	20 R de la Chaussee Niveal	14130	Pont l Eveque	49.29059	0.18989			
 finess:140035577	handicap_enfants	SESSAD Acsea	Acsea	52 R Fournet	14100	Lisieux	49.13725	0.22706			
 finess:140036260	domicile	Domaliance Touques	SARL A2micile Region Centre	38 Rue Aristide Briand	14800	Touques	49.34792	0.09964			79148134401093
-finess:270000045	hopital	CH Bernay	CH Bernay	5 R Anne de Ticheville	27303	Bernay Cedex	49.09043	0.58885	02 32 45 63 00		26270278000012
+finess:270000045	hopital	CH Bernay	CH Bernay	5 R Anne de Ticheville	27303	Bernay	49.09043	0.58885	02 32 45 63 00		26270278000012
 finess:270000227	handicap_enfants	Ditep de Serquigny	Fondation les Nids	5 R Jean Brault	27470	Serquigny	49.10744	0.70257	02 32 46 16 21		77570161800362
-finess:270000425	hopital	CH Pont-Audemer	CH  Pont-Audemer	64 Rte de Lisieux	27504	Pont Audemer Cedex	49.34966	0.51529	02 32 41 64 64		26270282200012
+finess:270000425	hopital	CH Pont-Audemer	CH  Pont-Audemer	64 Rte de Lisieux	27504	Pont Audemer	49.34966	0.51529	02 32 41 64 64		26270282200012
 finess:270000482	hopital	Centre Hospitalier  Pierre Hurabielle Bourg-Achard	CH Bourg Achard	165 R Pasteur	27310	Bourg Achard	49.34965	0.81470	02 32 20 20 00		26270286300065
 finess:270000516	hopital	Hopital Local le Neubourg	CH le Neubourg	25 R du General de Gaulle	27110	Le Neubourg	49.14977	0.90534	02 32 35 68 00		26270289700014
 finess:270000649	protection	MECS Thibouville Ass Agir Avec Vincent de Paul	Ass Agir Avec Vincent de Paul	2 R Saint Vincent	27800	Thibouville	49.14873	0.79121	02 32 45 02 19		47753428300015
 finess:270000714	handicap_enfants	Dame Beaumesnil Ass Rp de Maistre	Ass Rp de Maistre	13 R du Chateau	27410	Mesnil en Ouche	49.01273	0.70773	02 32 44 40 06		78078095300011
-finess:270000813	handicap_enfants	Institut Medico-Educatif les Papillons Blancs Pont-Audemer	Ass les Papillons Blancs Cant la Risle	Av de l' Europe	27503	Pont Audemer Cedex	49.35144	0.52733	02 32 20 22 50		77557443700122
+finess:270000813	handicap_enfants	Institut Medico-Educatif les Papillons Blancs Pont-Audemer	Ass les Papillons Blancs Cant la Risle	Av de l' Europe	27503	Pont Audemer	49.35144	0.52733	02 32 20 22 50		77557443700122
 finess:270000821	handicap_enfants	Dame Ouest ADAPEI 27 - Site Principal	ADAPEI 27	1 R Jean de la Fontaine	27110	Le Neubourg	49.13917	0.90900	02 32 45 00 55		82941829200191
 finess:270000920	handicap_enfants	Ditep Jean du Plessis	Association Moissons Nouvelles	43 R Pasteur	27310	Bourg Achard	49.35026	0.81608	02 32 42 42 42		77567243900574
 finess:270000979	ehpad	EHPAD la Maison d'Harcourt	Esms d' Harcourt	4 Pl Francoise de Brancas	27800	Harcourt	49.16709	0.78732	02 32 43 87 00		26270293900014
@@ -120,13 +120,13 @@ finess:270009038	handicap_enfants	Sce Educ Speciale et Soins a Dom pour Enfants 
 finess:270009079	ehpad	EHPAD Centre Hospitalier Pierre Hurabielle Bourg-Achard	CH Bourg Achard	165 R Pasteur	27310	Bourg Achard	49.34965	0.81470	02 32 20 20 00		26270286300024
 finess:270009087	hopital	USLD HL le Neubourg	CH le Neubourg	25 R du General de Gaulle	27110	Le Neubourg	49.14977	0.90534	02 32 35 68 00		26270289700030
 finess:270009095	ehpad	EHPAD du CH du Neubourg	CH le Neubourg	25 R du General de Gaulle	27110	Le Neubourg	49.14977	0.90534	02 32 35 68 00		26270289700022
-finess:270009210	hopital	USLD CH Pont-Audemer	CH  Pont-Audemer	64 Rte de Lisieux	27504	Pont Audemer Cedex	49.34966	0.51529	02 32 41 64 56		26270282200020
-finess:270009228	ehpad	EHPAD les 4 Saisons - CH Pont-Audemer	CH  Pont-Audemer	64 Rte de Lisieux	27504	Pont Audemer Cedex	49.34966	0.51529	02 32 41 64 64		26270282200038
+finess:270009210	hopital	USLD CH Pont-Audemer	CH  Pont-Audemer	64 Rte de Lisieux	27504	Pont Audemer	49.34966	0.51529	02 32 41 64 56		26270282200020
+finess:270009228	ehpad	EHPAD les 4 Saisons - CH Pont-Audemer	CH  Pont-Audemer	64 Rte de Lisieux	27504	Pont Audemer	49.34966	0.51529	02 32 41 64 64		26270282200038
 finess:270009301	hopital	Hopital de Bernay Hopital de Jour Adultes Nh Navarre	Nouvel Hopital de Navarre	26 R Leprevost de Beaumont	27300	Bernay	49.09442	0.60524	02 32 45 69 66		26270304401036
 finess:270009566	residence	Residence CCAS Saint-Ouen Tilleul	CCAS Saint-Ouen-du-Tilleul	R de l'Etoile	27670	St Ouen du Tilleul	49.29266	0.95171	02 35 87 70 25		26270315000025
 finess:270009780	residence	Residence pour Personnes Agees Turmel	CCAS le Neubourg	4 R de la Paix	27110	Le Neubourg	49.15196	0.90538	02 32 35 61 28		26270018000025
 finess:270009806	residence	Residence CCAS Pont-Authou	CCAS Pont-Authou	2 R Saint-Vulfran	27290	Pont Authou	49.24341	0.70182	02 32 42 71 06		26270049500027
-finess:270009939	ehpad	EHPAD Residence Jacques Daviel	CH Bernay	5 R Anne de Ticheville	27303	Bernay Cedex	49.09043	0.58885	02 32 45 63 68		26270278000053
+finess:270009939	ehpad	EHPAD Residence Jacques Daviel	CH Bernay	5 R Anne de Ticheville	27303	Bernay	49.09043	0.58885	02 32 45 63 68		26270278000053
 finess:270010713	ehpad	EHPAD le Bosguerard	SA Emeis - Siege Social	7 R Marie de Vaudemont	27370	St Pierre du Bosguerard	49.25933	0.89486	02 35 78 88 10		40125156600121
 finess:270010853	domicile	SAD CCAS Beuzeville	CCAS Beuzeville	297 R Louis Pasteur	27210	Beuzeville	49.34258	0.34681	02 32 20 35 86		26270040400037
 finess:270010903	domicile	Service Autonomie a Domicile Aide et Soins - Intercom Bernay Terres de Normandie	CIAS Intercom Bernay Terres Normandie	1025 Route de Broglie	27300	Bernay	49.08939	0.59581	02 32 45 78 75		20000377000027
@@ -158,7 +158,7 @@ finess:270018039	handicap_adultes	EAM la Moisson Epaignes	Association Sesame Aut
 finess:270020548	protection	MECS Bernay Ass Agir Avec Vincent de Paul	Ass Agir Avec Vincent de Paul	6 R des Menages	27300	Bernay	49.09603	0.60531	02 32 45 55 83		47753428300023
 finess:270022668	handicap_adultes	Maison d'Accueil Specialisee Epaignes	Association du Grand Lieu	Zac la Bellerie	27260	Epaignes	49.28335	0.42540	02 32 57 02 20		42997235900021
 finess:270023484	domicile	SAD Com de Com Lieuvin Pays d'Auge	Cc Lieuvin Pays d'Auge	21 R de Lisieux	27230	Thiberville	49.13820	0.45459	02 32 46 80 88		20006601700068
-finess:270023492	handicap_adultes	Maison d'Accueil Specialisee de Pont-Audemer	Ass les Papillons Blancs Cant la Risle	R Gandiolais	27503	Pont Audemer Cedex	49.35270	0.52881	02 32 20 27 80		77557443700114
+finess:270023492	handicap_adultes	Maison d'Accueil Specialisee de Pont-Audemer	Ass les Papillons Blancs Cant la Risle	R Gandiolais	27503	Pont Audemer	49.35270	0.52881	02 32 20 27 80		77557443700114
 finess:270023534	residence	Marpa l'Aubertine	CCAS Lieurey	230 Lot de l'Aubertine	27560	Lieurey	49.23154	0.49753	02 32 57 90 38		26270816700024
 finess:270023930	domicile	Service Autonomie a Domicile Aide et Soins Pays Risle - Estuaire Pont Audemer	Federation Departementale ADMR Eure	Rue du Luxembourg	27500	Pont-Audemer	49.34803	0.52685	02 32 39 80 80		30005393100089
 finess:270024763	handicap_adultes	FAM Eugénie Marie de la Neuville du Bosc	Association Jules Ledein	79 Rte du Bec Hellouin	27890	La Neuville du Bosc	49.19634	0.80361	02 32 43 78 40		78079425100055
@@ -169,7 +169,7 @@ finess:270026370	handicap_adultes	Fo Eugenie Marie la Neuville du Bosc	Associati
 finess:270026800	domicile	SAD Oasis 27 -  Bernay	Association Oasis 27	22 R de la Charentonne	27300	Bernay	49.08894	0.60097	02 32 08 10 98		90872113700010
 finess:270027717	handicap_adultes	Centre Activites de Jour pour Travailleurs	Ass les Papillons Blancs Cant la Risle	R Notre Dame du Pre	27500	Pont Audemer	49.35672	0.51263	02 32 41 16 51		77557443700213
 finess:270027956	domicile	SAD Nlh Services Pont-Audemer	SARL Nlh Services	5 R du General Leclerc	27500	Pont Audemer	49.35468	0.51315	02 43 72 02 02		81286902200010
-finess:270028103	hopital	Cegidd Antenne Bernay - Ches	CH Eure Seine	5 R Anne de Ticheville	27303	Bernay Cedex	49.09043	0.58885	02 32 45 63 11		
+finess:270028103	hopital	Cegidd Antenne Bernay - Ches	CH Eure Seine	5 R Anne de Ticheville	27303	Bernay	49.09043	0.58885	02 32 45 63 11		
 finess:270028194	handicap_adultes	Foyer de Vie Phv - Pont Audemer	Ass les Papillons Blancs Cant la Risle	36 R Notre Dame du Pre	27500	Pont Audemer	49.35652	0.51255	02 32 41 16 51		77557443700239
 finess:270028293	domicile	SAD le Grand Lieu	Association du Grand Lieu	R des Papetiers	27500	Pont Audemer	49.35744	0.50853	02 27 36 01 43		42997235900054
 finess:270028996	residence	Residence Autonomie - Epaignes	Association du Grand Lieu	R du Marquis Surcouf	27260	Epaignes	49.28036	0.44368	02 32 57 02 20		
@@ -191,8 +191,8 @@ finess:270031966	handicap_enfants	Ditep Jean Duplessis - Accueil de Nuit Bourg A
 finess:760000026	hopital	CH Saint Valery en Caux	CH Saint Valery en Caux	17 R Jeanne Armand Colin	76460	St Valery en Caux	49.86645	0.70688	02 35 97 00 11		26760162300015
 finess:760000133	hopital	Hopital Local de Barentin	CH Barentin	17 R Pierre et Marie Curie	76360	Barentin	49.54251	0.95434	02 35 92 82 82		26760166400019
 finess:760000174	hopital	CH Yvetot	CH Yvetot	7 R du Champ de Courses	76190	Yvetot	49.61988	0.74520	02 35 95 73 00		26760169800017
-finess:760000356	hopital	Hopital Gustave Flaubert CH le Havre	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76083	Le Havre Cedex	49.49788	0.11118	02 32 73 32 32		26760171400012
-finess:760000364	hopital	Chi du Pays des Hautes Falaises Fecamp	Chi du Pays des Hautes Falaises	Av Pdt Francois Mitterrand	76405	Fecamp Cedex	49.74581	0.38674	02 35 10 62 62		26760172200197
+finess:760000356	hopital	Hopital Gustave Flaubert CH le Havre	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76083	Le Havre	49.49788	0.11118	02 32 73 32 32		26760171400012
+finess:760000364	hopital	Chi du Pays des Hautes Falaises Fecamp	Chi du Pays des Hautes Falaises	Av Pdt Francois Mitterrand	76405	Fecamp	49.74581	0.38674	02 35 10 62 62		26760172200197
 finess:760000372	hopital	CH Lillebonne Chi Caux Vallee de Seine	Chi Caux Vallee de Seine	19 Av du President Rene Coty	76170	Lillebonne	49.51908	0.54427	02 35 39 36 36		26760173000018
 finess:760000380	hopital	Hopital Local de Saint-Romain-de-Colbosc	CH Saint-Romain-de-Colbosc	Av du General de Gaulle	76430	St Romain de Colbosc	49.52716	0.36111	02 32 79 51 51		26760174800010
 finess:760000398	hopital	Hopital Local de Bolbec Chic Caux Vallee Seine	Chi Caux Vallee de Seine	365 R Lechaptois	76210	Bolbec	49.56811	0.46843	02 35 39 69 50		26760173000182
@@ -255,15 +255,15 @@ finess:760027557	ehpad	Les Escales - EHPAD Publics du Havre -	Les Escales - EHPA
 finess:760028118	domicile	SAAD Amondom76 Adhap Services le Havre	SARL Amondom 76	258 R Irene Joliot Curie	76620	Le Havre	49.51812	0.10604	02 35 45 90 31		50379080000018
 finess:760028217	handicap_adultes	FAM Cote d'Albatre de St Valery en Cau	CH Saint Valery en Caux	2 R Eric Tabarly	76460	St Valery en Caux	49.86267	0.70128	02 35 57 21 85		26760162300064
 finess:760028290	ehpad	EHPAD Yvon Lamour - Fecamp	Chi du Pays des Hautes Falaises	Pln de Saint-Jacques	76400	Fecamp	49.75556	0.38080	02 35 10 15 60		26760172200221
-finess:760028308	hopital	Hop Jour Adultes Yvetot Chs Sotteville	Chs du Rouvray	14 Av Marechal Foch	76194	Yvetot Cedex	49.61833	0.74597	02 35 95 73 00		
-finess:760028381	domicile	Sce Soins Infirmiers Dom Centre Geriatrique les Escales	Les Escales - EHPAD Publics du Havre	21 R de la Transat	76056	Le Havre Cedex	49.48427	0.13947	02 35 53 60 40		26760204300072
+finess:760028308	hopital	Hop Jour Adultes Yvetot Chs Sotteville	Chs du Rouvray	14 Av Marechal Foch	76194	Yvetot	49.61833	0.74597	02 35 95 73 00		
+finess:760028381	domicile	Sce Soins Infirmiers Dom Centre Geriatrique les Escales	Les Escales - EHPAD Publics du Havre	21 R de la Transat	76056	Le Havre	49.48427	0.13947	02 35 53 60 40		26760204300072
 finess:760028589	handicap_enfants	SESSAD Logis Saint-Francois	Ass de Thietreville	173 Che du Fay	76190	Baons le Comte	49.63645	0.74972	02 27 30 22 53		77570163400229
 finess:760028894	ehpad	EHPAD l'Archipel de Duclair	Fondation Partage et Vie	89 Che Clarin Mustad	76480	Duclair	49.47959	0.86938	02 32 82 64 00		43997564001341
 finess:760030494	handicap_enfants	Etablissement Aba V/B Bf Skinner	Ass Oeuvre Normande des Meres	431 R des Faubourgs	76760	Yerville	49.67056	0.89577	02 35 36 20 11		
 finess:760030783	domicile	SAAD Cleyade Agence du Havre	SARL Cleyade	40 R des Drapiers	76600	Le Havre	49.48730	0.10918	02 35 45 01 07		51352346400032
 finess:760030817	handicap_adultes	MAS les Constellations	La Ligue Havraise	51 R Rene Duvauchelle	76620	Le Havre	49.53086	0.09885	02 35 47 17 04		77570062800479
 finess:760030858	handicap_enfants	SESSAD IME Yvetot	Etablissement Public Médico-Social d'Y	58 R Joseph Coddeville	76190	Yvetot	49.61073	0.76947	02 35 95 04 57		
-finess:760030866	handicap_enfants	Centre d'Action Medico Sociale Precoce	Epa Helen Keller	49 All Saint Just	76072	Le Havre Cedex	49.51987	0.09129	02 35 48 82 19		26760248000118
+finess:760030866	handicap_enfants	Centre d'Action Medico Sociale Precoce	Epa Helen Keller	49 All Saint Just	76072	Le Havre	49.51987	0.09129	02 35 48 82 19		26760248000118
 finess:760031120	domicile	SAAD A2micile (Azaé) le Havre	SARL A2micile (Azaé)  le Havre	8 Qu Lamblardie	76600	Le Havre	49.48969	0.11153	02 76 25 11 31		50936405500020
 finess:760032102	domicile	SAAD SARL O2 le Havre	SARL O2 le Havre	87 Bd de Strasbourg	76600	Le Havre	49.49334	0.11113	02 35 42 18 49		49815958100038
 finess:760032201	domicile	SAAD Dynamik'76 le Havre	SARL Dynamik'76	171 R de Verdun	76600	Le Havre	49.50239	0.16126	06 88 11 00 46		53746231900048
@@ -276,7 +276,7 @@ finess:760033829	domicile	SAAD Junior Senior'S Services St-Romain	SARL Junior Se
 finess:760033837	domicile	SAAD Juniorsenior'S Services Lillebonne	SARL Junior Senior'S Services	16 Pl Sadi Carnot	76170	Lillebonne	49.51847	0.53435	02 32 65 19 44		41540429200088
 finess:760034058	domicile	SAAD Ass Vivre et Devenir le Havre	Vivre et Devenir Villepinte St Michel	15 Pass Arcade Noury	76600	Le Havre	49.49808	0.10684	02 32 85 03 44		77567245400359
 finess:760034132	domicile	Service de Soins Infirmiers a Domicile Bois de Bleville	Groupe Sos Seniors	89 Av du Blois de Bleville	76620	Le Havre	49.52423	0.12934	02 35 43 80 10		77561815000822
-finess:760034165	hopital	Hosp.Sante Mentale Adultes Flaubert	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76083	Le Havre Cedex	49.49788	0.11118			
+finess:760034165	hopital	Hosp.Sante Mentale Adultes Flaubert	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76083	Le Havre	49.49788	0.11118			
 finess:760034355	domicile	SAAD CCAS Port-Jerome en Seine	CCAS Port-Jerome-sur-Seine	Pl d'Isny	76330	Port Jerome sur Seine	49.48955	0.56781	02 32 84 55 20		20005708100016
 finess:760034454	handicap_adultes	Maison Accueil Specialisee	Fondation John Bost	Che du Bosc Hue	76480	Roumare	49.51325	0.97575	02 32 93 81 10		78166960100119
 finess:760034538	handicap_adultes	FAM Ims Bolbec	Institution Medico Sociale Bolbec	62 Av Louis Debray	76210	Bolbec	49.58079	0.47807	02 35 39 63 63		26760234000114
@@ -290,7 +290,7 @@ finess:760035287	domicile	SAAD Junior & Senior'S Fecamp	SARL Sap Fecamp	10 R de 
 finess:760035337	domicile	SAAD Bien a la Maison (Onela) Yvetot	SAS Bien a la Maison	2 R Pierre Varin	76190	Yvetot	49.61864	0.76402	02 78 94 02 75		48937569101345
 finess:760035485	protection	Village d'Enfants Cote d'Albatre Criquetot l'Esneval Idefhi	Eplsms Idefhi	Imp des Facteurs	76280	Criquetot l Esneval	49.64136	0.26929	02 35 10 64 60		20001189800117
 finess:760035493	domicile	Résidence la Girandière	SAS Reside Etudes Seniors - Res	35 R Dumont d'Urville	76600	Le Havre	49.48438	0.13611	01 58 56 90 00		79748872300116
-finess:760035667	hopital	Cegidd le Havre - Ghh	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76050	Le Havre Cedex	49.49788	0.11118	02 32 73 35 55		
+finess:760035667	hopital	Cegidd le Havre - Ghh	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76050	Le Havre	49.49788	0.11118	02 32 73 35 55		
 finess:760035675	hopital	Cegidd Antenne Fecamp - Ghh	Groupe Hospitalier du Havre	3 R Henri Dunant	76400	Fecamp	49.75796	0.38509	02 35 73 35 55		
 finess:760035733	domicile	SAAD Junior & Seniors'S  Yvetot	SARL Junior Senior'S Services	40 R du Calvaire	76190	Yvetot	49.61805	0.75642	02 35 95 15 59		84006319200032
 finess:760035873	handicap_enfants	La Coralline Section IME Autiste Havre	Association des Fondations Dr Gibert	98 R du 329 Eme Ri	76600	Le Havre	49.50371	0.12611	02 35 41 75 91		78106112200219
@@ -320,7 +320,7 @@ finess:760041681	protection	Saa MECS Ahaps Maeva Hébergement	Ass Havraise Actio
 finess:760041699	protection	Saa Ahaps Maeva Accompagnement	Ass Havraise Action Promotion Sociale	R Fontenoy	76600	Le Havre	49.49911	0.12778			
 finess:760041863	domicile	SAAD Ren Services - O2 Yvetot	SAAD Ren Services	9 le Mail	76190	Yvetot	49.61657	0.75522	06 15 61 65 67		88187372300020
 finess:760041889	handicap_enfants	SESSAD Logis Saint François	Ass de Thietreville	101 Bd de Strasbourg	76600	Le Havre	49.49308	0.11397			
-finess:760042150	protection	Sauh et Accueil Modulable	Eplsms Idefhi	31 R de Tourneville	76050	Le Havre Cedex	49.49978	0.12120	02 35 22 12 80		
+finess:760042150	protection	Sauh et Accueil Modulable	Eplsms Idefhi	31 R de Tourneville	76050	Le Havre	49.49978	0.12120	02 35 22 12 80		
 finess:760042325	handicap_adultes	EANM Edmond Debraize Ligue Havraise	La Ligue Havraise	72 Rue Rene Perrochon	76600	Le Havre	49.50735	0.12999	02 35 48 36 02		77570062800115
 finess:760042648	hopital	Maison des Femmes du Havre	Groupe Hospitalier du Havre	9 R Magellan	76600	Le Havre	49.49326	0.12573	02 32 73 40 85		26760171400012
 finess:760042697	protection	Maeva Clhaj 76	Comite Logement et Habitat Jeunes 76	265 R Aristide Briand	76600	Le Havre	49.50035	0.13544			
@@ -331,7 +331,7 @@ finess:760780130	hopital	SSR du Caux Littoral	Colisee France	23 R de la Poste	76
 finess:760780379	handicap_enfants	Institut Medico-Pedagogique d'Etennemare Limesy	Association d'Etennemare	1144 R du Chateau	76570	Limesy	49.62374	0.90993	02 32 94 92 00		78107058600016
 finess:760780403	handicap_enfants	Dispositif ITEP l'Éclaircie Ad Pep	Pep 76	166 R du Chateau	76360	Barentin	49.55797	0.93679	02 32 94 93 90		31147236900157
 finess:760780437	handicap_enfants	Institut Medico Educatif l'Essor	Association l'Essor	Chemin des Marais	76580	Le Trait	49.49087	0.79787	02 35 37 23 32		78114966100030
-finess:760780460	handicap_enfants	Institut Medico-Educatif Yvetot	Etablissement Public Médico-Social d'Y	58 R Joseph Coddeville	76192	Yvetot Cedex	49.61073	0.76947	02 35 95 04 57		
+finess:760780460	handicap_enfants	Institut Medico-Educatif Yvetot	Etablissement Public Médico-Social d'Y	58 R Joseph Coddeville	76192	Yvetot	49.61073	0.76947	02 35 95 04 57		
 finess:760780791	hopital	Clinique les Ormeaux	SA Clinique les Ormeaux le Havre	36 R Marceau	76600	Le Havre	49.48739	0.13550	02 32 74 32 74		78106102300029
 finess:760780882	hopital	Pedo Psychiatrie Bolbec Ghh	Groupe Hospitalier du Havre	13 R Louise Michel	76210	Bolbec	49.56831	0.48594	02 35 31 05 93		26760171400657
 finess:760780890	handicap_enfants	Dame Helen Keller	Epa Helen Keller	132 R Henri Dunant	76620	Le Havre	49.52645	0.12992	02 35 54 66 80		26760248000126
@@ -366,7 +366,7 @@ finess:760783092	protection	MECS Unite Jardin Foyer Saint Michel CCAS Fecamp	CCA
 finess:760783126	handicap_adultes	EAM Chantecler À Imbleville	Association des Fondations Dr Gibert	330 R de la Croix de Saint Jean	76890	Imbleville	49.70649	0.95783	02 32 80 80 10		78106112200151
 finess:760783381	protection	Service Accompagnement pour Jeunes Majeurs Ass les Algues	Ass les Algues	8 R Auguste Dollfus	76600	Le Havre	49.49756	0.10560	02 35 21 28 33		78106133800013
 finess:760784611	protection	Svce Accompagnement Provisoire Jeunes Majeurs Chateau Joly	Ass des Oeuvres Enfance Chateau Joly	4 R Francois Hanin	76430	St Romain de Colbosc	49.52905	0.35884	02 32 79 24 50		78103242000080
-finess:760784835	protection	Maison d'Enfants a Caractere Social Ass les Nids le Havre	Fondation les Nids	13 R Georges-Robert Vallee	76058	Le Havre Cedex	49.49754	0.10675	02 35 41 73 40		77570161800164
+finess:760784835	protection	Maison d'Enfants a Caractere Social Ass les Nids le Havre	Fondation les Nids	13 R Georges-Robert Vallee	76058	Le Havre	49.49754	0.10675	02 35 41 73 40		77570161800164
 finess:760786004	handicap_adultes	EANM Caj de la Ligue Havraise	La Ligue Havraise	17 R Jean Dausset	76620	Le Havre	49.52823	0.10538	02 35 24 45 07		77570062800131
 finess:760786012	handicap_adultes	EANM Edmond Debraize Ligue Havraise	La Ligue Havraise	6 Rue Lamotte-en-Santerre	76600	Le Havre	49.50735	0.12999	02 35 48 36 02		77570062800115
 finess:760786038	protection	MECS Foyer l'Escale Ahaps le Havre	Ass Havraise Action Promotion Sociale	42 R d'Epremesnil	76600	Le Havre	49.49644	0.10297	02 35 42 28 94		31335126400210
@@ -406,7 +406,7 @@ finess:760792044	ehpad	EHPAD les Paquerettes	Ass les Paquerettes Sassetot	4 R du
 finess:760792069	residence	Residence Rene Biville	CCAS le Trait	441 R Francois Arago	76580	Le Trait	49.48553	0.80250	02 35 37 27 38		26760016100033
 finess:760792077	residence	Residence Pierre Brossolette	CCAS le Trait	440 R Francois Arago	76580	Le Trait	49.48536	0.80306	02 35 37 22 45		26760016100025
 finess:760792085	residence	Residence le Clair Logis	CCAS Val-de-Saane	304 Rte de la Mer	76890	Val de Saane	49.70612	0.96256	02 35 32 32 44		26760073200023
-finess:760792093	residence	Residence Jacques Lefebvre	Etablissement Public Médico-Social d'Y	6 R d'Arques	76195	Yvetot Cedex	49.61420	0.76206	02 35 95 07 26		
+finess:760792093	residence	Residence Jacques Lefebvre	Etablissement Public Médico-Social d'Y	6 R d'Arques	76195	Yvetot	49.61420	0.76206	02 35 95 07 26		
 finess:760792101	residence	Residence les Tilleuls	Seminor Fecamp	R du Docteur Varin	76810	Luneray	49.83136	0.91240	02 35 85 01 30		34605002400329
 finess:760792267	protection	Dispositif Action Socioeducatif Colleu Ass les Nids le Havre	Fondation les Nids	31 R Ventenat	76600	Le Havre	49.50194	0.13810	02 35 24 21 68		77570161800321
 finess:760792333	protection	MECS les Fauvettes Ahaps Sainte-Adresse	Ass Havraise Action Promotion Sociale	70 R d'Ignauval	76310	Ste Adresse	49.51600	0.08000	02 35 46 18 19		31335126400186
@@ -418,7 +418,7 @@ finess:760795484	domicile	SAAD Ass Aide Domicile d'Etretat Aade Service Aide Dom
 finess:760795526	domicile	SAAD CCAS Fecamp	CCAS Fecamp	3 R Henri Dunant	76400	Fecamp	49.75796	0.38509	02 35 28 43 32		26760085600236
 finess:760799031	domicile	SAAD Agcsr Saint-Romain de Colbosc	Ass Agcsr Saint-Romain de Colbosc	Av du General de Gaulle	76430	St Romain de Colbosc	49.52716	0.36111	02 35 30 04 85		30053127400011
 finess:760799627	domicile	SAAD CCAS le Trait	CCAS le Trait	Pl du 11 Novembre	76580	Le Trait	49.48691	0.80416	02 35 37 49 53		26760016100041
-finess:760800631	ehpad	Les Escales - EHPAD Publics du Havre	Les Escales - EHPAD Publics du Havre	46 R Mac Orlan	76086	Le Havre Cedex	49.50239	0.12993	02 35 22 52 23		26760204300015
+finess:760800631	ehpad	Les Escales - EHPAD Publics du Havre	Les Escales - EHPAD Publics du Havre	46 R Mac Orlan	76086	Le Havre	49.50239	0.12993	02 35 22 52 23		26760204300015
 finess:760800912	domicile	Service de Soins Infirmiers a Domicile Crf St Valery/Caux	Croix Rouge Francaise	1 R de Boheme	76460	St Valery en Caux	49.86971	0.71509	02 35 97 10 99		77567227215510
 finess:760800979	domicile	Service de Soins Infirmiers a Domicile Ass Crf Bacqueville	Croix Rouge Francaise		76730	Bacqueville en Caux	49.78606	0.99811	02 35 85 47 57		77567227212442
 finess:760801001	handicap_adultes	EANM Epms Fecamp	CCAS Fecamp	R du 19 Mars 1962	76400	Fecamp	49.75189	0.40079	02 35 10 38 60		26760085600111
@@ -465,11 +465,11 @@ finess:760805903	residence	Residence Guy de Maupassant	Seminor Fecamp	2 R du Doc
 finess:760805937	hopital	Cmp Cattp Enfants Duclair	Chs du Rouvray	394 Av Anatole France	76480	Duclair	49.48264	0.88013	02 35 37 60 60		26760217500221
 finess:760805994	hopital	Cmp Gta Cattp Enfants Elbeuf	Chs du Rouvray	13 R Boucher de Perthes	76500	Elbeuf	49.28974	0.99927	02 35 77 00 59		26760217500064
 finess:760806109	hopital	Centre Medico Psychologique pour Enfants Yvetot	Chs du Rouvray	1 R Haemers	76190	Yvetot	49.61954	0.75329	02 32 70 47 80		26760173000075
-finess:760806224	handicap_adultes	ESAT Helen Keller	Epa Helen Keller	49 R Saint Just	76072	Le Havre Cedex	49.51988	0.09132	02 35 48 82 19		26760248000019
+finess:760806224	handicap_adultes	ESAT Helen Keller	Epa Helen Keller	49 R Saint Just	76072	Le Havre	49.51988	0.09132	02 35 48 82 19		26760248000019
 finess:760806232	handicap_adultes	Atelier de Jour les Ateliers de Bleville	Epa Helen Keller	49 R Saint Just	76600	Le Havre	49.51988	0.09132	02 35 48 82 19		26760248000027
 finess:760806794	protection	Maison d'Enfants Pole Enfance Famille Ass les Nids Yvetot	Fondation les Nids	13 R Gustave Pries	76190	Yvetot	49.61521	0.76552	02 32 70 88 70		77570161800347
 finess:760806950	hopital	Chi Com Pays Hautes Falaises	Chi du Pays des Hautes Falaises	45 R du Professeur Yvon Lamour	76400	Fecamp	49.74471	0.38831	02 35 10 15 60		26760172200213
-finess:760806984	hopital	USLD les Terrasses de Flaubert	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76083	Le Havre Cedex	49.49788	0.11118	02 32 73 32 32		26760171400160
+finess:760806984	hopital	USLD les Terrasses de Flaubert	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76083	Le Havre	49.49788	0.11118	02 32 73 32 32		26760171400160
 finess:760807347	handicap_adultes	ESAT Ligue Havraise - Harfleur	La Ligue Havraise	Chemin des Vallees	76700	Harfleur	49.51783	0.19332	02 35 47 78 58		77570062800198
 finess:760911271	protection	MECS la Cerlangue Ass des Oeuvres Enfance Chateau Joly	Ass des Oeuvres Enfance Chateau Joly	488 Rte de Tancarville	76430	La Cerlangue	49.50195	0.42127	09 64 41 70 63		78103242000031
 finess:760911289	protection	MECS Bolbec Ass des Oeuvres Enfance Chateau Joly	Ass des Oeuvres Enfance Chateau Joly	30 Av Louis Debray	76210	Bolbec	49.57813	0.47120	09 61 51 56 27		78103242000056
@@ -510,7 +510,7 @@ finess:760918615	handicap_adultes	Centre d'Activite de Jour de la Ligue Havraise
 finess:760918987	domicile	Service de Soins Infirmiers a Domicile Crf Yerville	Croix Rouge Francaise	R Bauche	76760	Yerville	49.66990	0.89794	02 35 96 19 61		77567227209786
 finess:760919019	hopital	Unite de Soins de Longue Duree CH Saint-Romain	CH Saint-Romain-de-Colbosc	8 Av du General de Gaulle	76430	St Romain de Colbosc	49.52524	0.36398	02 32 79 51 51		26760174800028
 finess:760919381	residence	Residence Hotel de Ville	CCAS Fecamp	13 R Paul Bert	76400	Fecamp	49.75633	0.38373	06 30 38 51 99		26760085600061
-finess:760919563	handicap_enfants	C.a.M.S.P. Antoine de Saint Exupery	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76083	Le Havre Cedex	49.49788	0.11118	02 32 73 30 84		26760171400699
+finess:760919563	handicap_enfants	C.a.M.S.P. Antoine de Saint Exupery	Groupe Hospitalier du Havre	55 R Gustave Flaubert	76083	Le Havre	49.49788	0.11118	02 32 73 30 84		26760171400699
 finess:760919845	handicap_adultes	FAM les Albatros	Les Papillons Blancs 76	Chemin des Candeux	76580	Le Trait	49.47906	0.80723	02 35 37 98 34		78112429200116
 finess:760919852	handicap_adultes	EAM les Hautes Eaux À Autigny	Association des Fondations Dr Gibert	238 Rte de Veules	76740	Autigny	49.80905	0.85668	02 35 57 85 85		78106112200193
 finess:760920066	ehpad	EHPAD le Val Fleuri	SAS Bridge Social	R du Moulin Traversin	76890	Val de Saane	49.70477	0.96539	02 32 80 92 80		84024119400025
@@ -524,7 +524,7 @@ finess:760921155	protection	MECS Framboisine Ass des Oeuvres Chateau Joly	Ass de
 finess:760921726	ehpad	Les Escales - EHPAD Publics du Havre	Les Escales - EHPAD Publics du Havre	7 R G. le Conquerant	76600	Le Havre	49.49953	0.12068	02 32 19 84 10		26760204300056
 finess:760922021	hopital	Hop Jour Cmp Cattp Adultes Pavilly	Chs du Rouvray	R Jean Dominique Ingres	76570	Pavilly	49.56982	0.93941	02 35 92 78 30		26760217500452
 finess:760922070	ehpad	EHPAD la Source	Chi Elbeuf Louviers Val de Reuil	R Boucher de Perthes	76500	Elbeuf	49.28986	0.99915	02 35 78 20 74		26760176300118
-finess:760922625	ehpad	Chi Com Pays Hautes Falaises	Chi du Pays des Hautes Falaises	181 R Charles Hue	76405	Fecamp Cedex	49.74958	0.40046	02 35 29 43 43		26760172200148
+finess:760922625	ehpad	Chi Com Pays Hautes Falaises	Chi du Pays des Hautes Falaises	181 R Charles Hue	76405	Fecamp	49.74958	0.40046	02 35 29 43 43		26760172200148
 finess:760922658	handicap_enfants	SESSAD de Cany-Barville	Ass Gest et Dim Cany Barville	Rue Jean Maridor	76330	Port-Jérôme-sur-Seine	49.49426	0.57284			
 mairie:002054fa-3fec-4f34-9290-2f3f74d5f9cd	mairie	Mairie de Saint-Pierre-de-Manneville		9 route de Sahurs	76113	Saint-Pierre-de-Manneville	49.39128	0.93148	02 35 32 07 07	mairie-sg.st-pierre-de-manneville@wanadoo.fr	21760634200012
 mairie:002d8700-6b9c-42d0-8c0b-b17af0334f70	mairie	Mairie de Saint-Philbert-sur-Boissey		8 rue de la Mairie	27520	Saint-Philbert-sur-Boissey	49.25644	0.78642	02 32 42 68 83	mairiesaintphilbertsurboissey@orange.fr	21270586700019
@@ -964,7 +964,7 @@ mairie:9cea3a33-94af-4afb-9730-082e27ea08c8	mairie	Mairie de Saint-Gilles-de-Cr�
 mairie:9d32500e-0977-42e9-bbd7-d9f297ef3305	mairie	Mairie de Sandouville		143 rue de l'Église	76430	Sandouville	49.49632	0.32025	02 35 20 02 65	mairie@sandouville.fr	21760660700018
 mairie:9dde1c73-1e85-45a5-a32b-dfc945d50f2d	mairie	Mairie de Colleville		41 rue de l'Église	76400	Colleville	49.74961	0.45407	02 35 28 08 94	mairie@colleville.net	21760183000011
 mairie:9de96fd0-4332-4ce9-8672-b883bfc3d44b	mairie	Mairie des Places		52 le Village	27230	Les Places	49.15249	0.41457	02 32 46 24 24	mairielesplaces@orange.fr	21270459700013
-mairie:9e9e4798-49bb-4f75-8095-256a06cc14fd	mairie	Mairie de Fécamp		1 place du Général-Leclerc	76404	Fécamp Cedex	49.75584	0.38011	02 35 10 60 00	directiongenerale@ville-fecamp.fr	21760259800013
+mairie:9e9e4798-49bb-4f75-8095-256a06cc14fd	mairie	Mairie de Fécamp		1 place du Général-Leclerc	76404	Fécamp	49.75584	0.38011	02 35 10 60 00	directiongenerale@ville-fecamp.fr	21760259800013
 mairie:9f263999-26a4-47e6-872c-55f7b3295c08	mairie	Mairie de Rougemontier		6 rue de la Mairie	27350	Rougemontier	49.35942	0.72057	02 32 57 31 65	secretariat@rougemontier.fr	21270497700017
 mairie:a012fddd-8524-4958-821f-581c7fc8eed6	mairie	Mairie du Tilleul-Lambert		Place de Mairie	27110	Le Tilleul-Lambert	49.08646	0.93962	02 32 35 49 44	mairie.le.tilleul.lambert@wanadoo.fr	21270641000017
 mairie:a026d616-0235-4493-b83f-c84eac985996	mairie	Mairie de Saint-Jean-du-Thenney		5 le Bourg	27270	Saint-Jean-du-Thenney	49.01430	0.46449	02 32 44 48 26	mairie.saint.jean.du.thenney@wanadoo.fr	21270552900015
@@ -1190,7 +1190,7 @@ mairie:f26ed133-ea35-43aa-824c-52cb0d075111	mairie	Mairie de Sainte-Opportune-du
 mairie:f3454d89-049c-4c9b-bb52-84eb39bf554a	mairie	Mairie de Montfort-sur-Risle		3 rue Saint-Pierre	27290	Montfort-sur-Risle	49.30070	0.65829	02 32 56 10 36	mairie.montfortsurrisle@wanadoo.fr	21270413400015
 mairie:f35eccd5-d4df-482f-8581-8cd754bc1175	mairie	Mairie de Canouville		5 rue de l'Église	76450	Canouville	49.80647	0.60069	02 35 97 84 23	mairie.canouville@wanadoo.fr	21760156600011
 mairie:f4060d82-95af-45bd-829c-c7052a1e3746	mairie	Mairie de Manneville-la-Pipard		Rue de la Mairie	14130	Manneville-la-Pipard	49.26238	0.21828	02 31 65 20 60	mairie.mannevillelapipard@wanadoo.fr	21140399300010
-mairie:f42495a7-4bbf-4e22-8358-6fef4e3a25ed	mairie	Mairie de Bernay		Place Gustave-Héon	27307	Bernay Cedex	49.08936	0.59794	02 32 46 63 00	mairie@bernay27.fr	21270056100013
+mairie:f42495a7-4bbf-4e22-8358-6fef4e3a25ed	mairie	Mairie de Bernay		Place Gustave-Héon	27307	Bernay	49.08936	0.59794	02 32 46 63 00	mairie@bernay27.fr	21270056100013
 mairie:f552df34-ced5-463c-a860-e13dfb2d9ce6	mairie	Mairie de Saint-Pierre-le-Viger		191 route de Veules	76740	Saint-Pierre-le-Viger	49.82410	0.84733	02 35 97 45 25	mairie-st-pierre-le-viger@wanadoo.fr	21760642500015
 mairie:f59aa69e-842a-4616-bbb8-1ffe49577983	mairie	Mairie de La Boissière		112 route de la Poterie	14340	La Boissière	49.13461	0.12791	02 31 32 21 99	mlaboissiere@wanadoo.fr	21140082500017
 mairie:f613f88c-daff-468e-a306-7fb22f33dfc5	mairie	Mairie de Colletot		182 rue de la Mairie	27500	Colletot	49.34997	0.61965	02 32 57 04 76	colletot@wanadoo.fr	21270163500014

@@ -3,7 +3,7 @@ finess:110786274	handicap_adultes	EANM Leucate Village	Afdaim ADAPEI 11	1 R de l
 finess:110786621	handicap_adultes	ESAT les Trois Terroirs (Laroque de Fa Leucate)	APAJH 11	R de la Nadiere	11370	Leucate	42.85007	3.03769	04 68 40 99 44		37812847400491
 finess:110786639	handicap_adultes	EANM Leucatevillage	APAJH 11	2035 Av Pierre Racine	11370	Leucate	42.86948	3.04570	04 68 40 88 29		37812847400350
 finess:660006081	handicap_adultes	Maison Accueil Specialisee APF Fil Harmonie Argeles sur	APF France Handicap	2 Imp Edmond Brazes	66700	Argeles sur Mer	42.55496	3.02382	04 68 68 77 30		77568873210334
-finess:660006404	jour	Centre d'Accueil de Jour le Grand Platane Argeles sur Mer	Agp le Grand Platane	17 R des Perdrix	66704	Argeles sur Mer Cedex	42.55253	3.01491	04 68 82 82 82		47791468300024
+finess:660006404	jour	Centre d'Accueil de Jour le Grand Platane Argeles sur Mer	Agp le Grand Platane	17 R des Perdrix	66704	Argeles sur Mer	42.55253	3.01491	04 68 82 82 82		47791468300024
 finess:660010182	handicap_adultes	Unite Horizon	Ussap	Av du Professeur Henri Mary	66290	Cerbere	42.45730	3.16059	04 68 88 75 52		32086181800716
 finess:660010190	handicap_adultes	MAS les Embruns	Ussap	Av du Professeur Henri Mary	66290	Cerbere	42.45730	3.16059	04 68 88 75 52		32086181800716
 finess:660010257	handicap_adultes	Service Accueil de Jour l'Albe	Service Social Enfance Catalane	1 All Ferdinand Buisson	66700	Argeles sur Mer	42.54959	3.02251	04 68 55 30 92		77619061300070
@@ -23,7 +23,7 @@ finess:660785270	domicile	SAAD CCAS Saint Cyprien	CCAS Saint Cyprien	Pl Francois
 finess:660785296	domicile	SAAD CCAS Canet en Roussillon	CCAS Canet en Roussillon	1 Imp Mermoz	66140	Canet en Roussillon	42.69709	3.02769	04 68 86 71 66		26660037800019
 finess:660785437	ehpad	EHPAD Vincent Azema Banyuls sur Mer	Ussap	R Jean Bouin	66650	Banyuls sur Mer	42.47761	3.12143	04 68 88 35 03		32086181800724
 finess:660785460	ehpad	EHPAD la Castellane	Etab Public Autonome la Castellane	Pl Jean Jaures	66660	Port Vendres	42.51957	3.10723	04 68 98 49 49		26660287900014
-finess:660785544	ehpad	EHPAD les Capucines (Mr Privee a But Lucratif Partiel HAS)	SARL les Capucines	Che du Roua	66703	Argeles sur Mer Cedex	42.54281	3.01501	04 68 81 46 51		33326541100012
+finess:660785544	ehpad	EHPAD les Capucines (Mr Privee a But Lucratif Partiel HAS)	SARL les Capucines	Che du Roua	66703	Argeles sur Mer	42.54281	3.01501	04 68 81 46 51		33326541100012
 finess:660785593	ehpad	EHPAD Jeanne Danjou	Assoc le Val de Sournia	3 Av Port Roussillon	66140	Canet en Roussillon	42.70171	3.02745	04 68 73 52 32		32385664100127
 finess:660785627	residence	Logement Foyer Residence Marechal de Castellane	Etab Public Autonome la Castellane	Pl Jean Jaures	66660	Port Vendres	42.51957	3.10723	04 68 98 49 49		26660287900022
 finess:660785775	ehpad	EHPAD la Catalane (Mr Privee a But Lucratif Non HAS)	SARL Residence la Catalane	26 Av Jacques Delcos	66190	Collioure	42.52237	3.07535	04 68 82 35 16		34005961700019
@@ -41,7 +41,7 @@ mairie:25a80d49-02cb-44f9-92d2-f72521aff487	mairie	Mairie du Barcarès		26 boule
 mairie:70c17b0d-1136-4681-a534-e4198ae76ddc	mairie	Mairie de Collioure		3 rue de la République	66190	Collioure	42.52570	3.08296	04 68 82 05 66	contact@collioure.fr	21660053600017
 mairie:7259b27c-47a2-44a7-8e5c-8bc8b50cf5ca	mairie	Mairie de Cerbère		23 avenue du Général-de-Gaulle	66290	Cerbère	42.44210	3.16559	04 68 88 41 85	accueil@mairie-cerbere.fr	21660048600015
 mairie:81062a4d-18c9-42d2-8976-60f7b2c21711	mairie	Mairie de Leucate		34 rue Docteur-Sidras	11370	Leucate	42.90963	3.02792	04 68 40 51 00	accueil@mairie-leucate.fr	21110202500015
-mairie:afeeaca0-85b1-4513-b561-23315e6b55b6	mairie	Mairie de Argelès-sur-Mer		Allée Ferdinand-Buisson	66700	Argelès-sur-Mer Cedex	42.54910	3.02100	04 68 95 34 58	mairie@ville-argelessurmer.fr	21660008000016
+mairie:afeeaca0-85b1-4513-b561-23315e6b55b6	mairie	Mairie de Argelès-sur-Mer		Allée Ferdinand-Buisson	66700	Argelès-sur-Mer	42.54910	3.02100	04 68 95 34 58	mairie@ville-argelessurmer.fr	21660008000016
 mairie:bc9ce2ef-b52f-47a5-a94b-84314e626930	mairie	Mairie de Saint-Cyprien		Place Desnoyer	66750	Saint-Cyprien	42.61770	3.00298	04 68 37 68 00	contact@stcyprien.fr	21660171600014
 mairie:e7e6834d-c8b0-44a3-bfee-b7009ba47786	mairie	Mairie de Port-Vendres		8 rue Jules-Pams	66660	Port-Vendres	42.51962	3.10732	04 68 82 01 03	ag@port-vendres.com	21660148400019
 mairie:fee6644c-7587-4e75-b7fa-c86b3ab4de92	mairie	Mairie de Banyuls-sur-Mer		6 avenue de la République	66650	Banyuls-sur-Mer	42.48290	3.12901	04 68 88 00 62	contact@banyuls-sur-mer.com	21660016300010

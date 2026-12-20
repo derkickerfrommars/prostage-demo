@@ -1,4 +1,4 @@
-finess:270000441	hopital	CH Verneuil-sur-Avre	CH Verneuil-sur-Avre	101 Bd des Poissonniers	27137	Verneuil sur Avre Cedex	48.74173	0.92148	02 32 23 60 00		26270283000080
+finess:270000441	hopital	CH Verneuil-sur-Avre	CH Verneuil-sur-Avre	101 Bd des Poissonniers	27137	Verneuil sur Avre	48.74173	0.92148	02 32 23 60 00		26270283000080
 finess:270000730	handicap_enfants	Institut Psycho-Thérapeutique et Pédagogique	Association Richard Baret	11 R du 11 Novembre 1918	27160	Breteuil	48.83694	0.91408	02 32 35 65 50		78078928500019
 finess:270000938	handicap_adultes	Foyer Occupationnel Jules Ledein	Association Jules Ledein	19 R de Lignerolles le Chesnay	27160	Mesnils sur Iton	48.84601	0.94940	02 32 29 82 09		78079425100014
 finess:270003270	handicap_adultes	FAM Jules Ledein - Conde sur Iton	Association Jules Ledein	19 Rte de Lignolles	27160	Mesnils sur Iton	48.84601	0.94940	02 32 29 82 09		78079425100014
@@ -20,7 +20,7 @@ finess:270011752	domicile	SAD Ass Locale ADMR Verneuil sur Avre	Ass Locale ADMR 
 finess:270012255	ehpad	KORIAN Ville en Vert	SARL le Mail Santé	175 R Neuve de Bemecourt	27160	Breteuil	48.83879	0.90996	02 32 24 83 00		35221306000010
 finess:270012271	handicap_adultes	ESAT	Federation des APAJH	15 R du Joncheray	27160	Verneuil d Avre et d Iton	48.78453	0.84963	02 32 32 71 98		78457968201110
 finess:270012750	ehpad	EHPAD l'Asterina Bemecourt	Sasu l'Asterina-	20 Che du Patrouillet	27160	Bemecourt	48.84547	0.86273	02 32 29 37 00		38375048600011
-finess:270013105	domicile	Service de Soins Infirmiers a Domicile du Sud de l'Eure	CH Verneuil-sur-Avre	101 Bd des Poissonniers	27137	Verneuil sur Avre Cedex	48.74173	0.92148	02 32 23 61 14		26270283000106
+finess:270013105	domicile	Service de Soins Infirmiers a Domicile du Sud de l'Eure	CH Verneuil-sur-Avre	101 Bd des Poissonniers	27137	Verneuil sur Avre	48.74173	0.92148	02 32 23 61 14		26270283000106
 finess:270013691	handicap_enfants	Service Education Speciale et Soins a Domicile Breteuil	Association Richard Baret	11 R du 11 Novembre 1918	27160	Breteuil	48.83694	0.91408	02 32 35 65 50		78078928500019
 finess:270013774	handicap_adultes	Maison d'Accueil Specialisee de Gouville	Association Marie Helene	3 Rte de l'Eglise	27240	Mesnils sur Iton	48.84989	0.99489	02 32 29 85 90		78081635100040
 finess:270014335	handicap_adultes	FAM de l'Arche - Verneuil sur Avre	Association Jules Ledein	91 R du Moulin a Tan	27130	Verneuil d Avre et d Iton	48.73726	0.93635	02 32 32 94 40		
@@ -53,7 +53,7 @@ finess:280011446	handicap_enfants	Dame le Nid des Bois - Site Secondaire	La Mais
 finess:280500463	ehpad	EHPAD Texier Gallas de Thiron Gardais	Fondation Texier Gallas	8 R des Tilleuls	28480	Thiron Gardais	48.31077	0.99495	02 37 49 45 42		77557533500077
 finess:280500471	ehpad	EHPAD Texier Gallas d Authon du Perche	Fondation Texier Gallas	3 Pl de la Mairie	28330	Authon du Perche	48.19532	0.89755	02 37 49 03 87		77557533500085
 finess:280500497	handicap_adultes	Foyer de Vie Retraite	Fondation Texier Gallas	Residence des Tilleuls	28340	La Ferte Vidame	48.61155	0.90089	02 37 37 61 38	directionlaferte@texiergallas.org	77557533500028
-finess:280502998	hopital	CH Nogent le Rotrou - Nouvel Hôpital	CH Nogent le Rotrou	Av de l'Europe	28401	Nogent le Rotrou Cedex	48.31615	0.84230	02 37 53 75 75		26280014700031
+finess:280502998	hopital	CH Nogent le Rotrou - Nouvel Hôpital	CH Nogent le Rotrou	Av de l'Europe	28401	Nogent le Rotrou	48.31615	0.84230	02 37 53 75 75		26280014700031
 finess:280503582	ehpad	EHPAD la Charmeraie du CH Nogent le Rotrou	CH Nogent le Rotrou	Av de l'Europe	28400	Nogent le Rotrou	48.31615	0.84230	02 37 53 74 71		26280014700056
 finess:280504374	domicile	Service de Soins a Domicile pour Personnnes Agees	Centre Communal Action Sociale	1 R des Acacias	28400	Nogent le Rotrou	48.32447	0.80643	02 37 52 43 56		26280032900076
 finess:280504432	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes Mentaux	ADAPEI 28 les Papillons Blancs	26 Av General Leclerc	28340	La Ferte Vidame	48.61138	0.89512	02 37 37 52 51	foyer.fontanges@adapei28.com	77510094400112
@@ -64,9 +64,9 @@ finess:280505611	handicap_enfants	Institut Andre Beule	Adpep 28	1 R Maute Lelass
 finess:280505876	handicap_adultes	Fh Anais de Nogent le Rotrou	Fondation Anais	3 Av du General Leclerc	28400	Nogent le Rotrou	48.32482	0.80764	02 37 52 96 34	nogent.ch.secretariat@fondation-anais.org	77562927201076
 finess:280505918	hopital	Hopital de Jour Adultes Nogent le Rotrou	CH Specialise Henri Ey	6 R Maute Lelasseux	28400	Nogent le Rotrou	48.31669	0.81810			26280001400223
 finess:280506064	ehpad	EHPAD les Jardins d'Iroise de la Bazoche Gouet (Ex Aquarelle	SAS les Jardins d'Iroise de la Bazoche	12 R du Perche	28330	La Bazoche Gouet	48.13631	0.97206			
-finess:610000028	hopital	Centre Psychotherapique de l'Orne - Alencon	Centre Psychotherapique de l'Orne	31 R Anne-Marie Javouhey	61014	Alencon Cedex	48.43281	0.07943	02 33 80 71 00		26610069200018
-finess:610000044	hopital	Centre Hospitalier de l'Aigle	CH l'Aigle	10 R du Docteur Frinault	61305	L Aigle Cedex	48.76632	0.61396	02 33 24 95 95		26610048600015
-finess:610000051	hopital	Centre Hospitalier Intercommunal Alencon-Mamers	Chic Alencon Mamers	25 R de Fresnay	61014	Alencon Cedex	48.42674	0.08413	02 33 32 30 30		26610604600011
+finess:610000028	hopital	Centre Psychotherapique de l'Orne - Alencon	Centre Psychotherapique de l'Orne	31 R Anne-Marie Javouhey	61014	Alencon	48.43281	0.07943	02 33 80 71 00		26610069200018
+finess:610000044	hopital	Centre Hospitalier de l'Aigle	CH l'Aigle	10 R du Docteur Frinault	61305	L Aigle	48.76632	0.61396	02 33 24 95 95		26610048600015
+finess:610000051	hopital	Centre Hospitalier Intercommunal Alencon-Mamers	Chic Alencon Mamers	25 R de Fresnay	61014	Alencon	48.42674	0.08413	02 33 32 30 30		26610604600011
 finess:610000077	hopital	Centre Hospitalier Marguerite de Lorraine-Mortagne	CH Mortagne au Perche	9 R de Longny	61400	Mortagne au Perche	48.52264	0.55050	02 33 83 40 40		26610053600017
 finess:610000085	hopital	CH  Belleme	CH  Belleme	4 R du Mans	61130	Belleme	48.37425	0.56745	02 33 85 33 85		26610054400011
 finess:610000093	hopital	Centre Hospitalier - Sees	CH Sees	79 R de la Republique	61500	Sees	48.60216	0.17164	02 33 31 52 00		26610055100016
@@ -78,7 +78,7 @@ finess:610002586	handicap_adultes	EANM Maison Perce Neige de Rai	Fondation Perce
 finess:610002636	ehpad	EHPAD la Misericorde - Sees	Congregation  Soeurs Misericorde	60 R d'Argentre	61500	Sees	48.60533	0.17760	02 33 27 98 33		48220402100026
 finess:610003048	domicile	Service Autonomie a Domicile Aide et Soins Vimoutiers	CH  Vimoutiers	2 Rue du Docteur Marescot	61120	Vimoutiers	48.92603	0.20244	02 33 12 21 13		26610056900059
 finess:610003618	handicap_enfants	Service d'Aide À l'Acquisition de l'Autonomie et Scolarisati	Association la  Providence	103 Che des Planches	61000	Alencon	48.43704	0.06641	02 33 32 22 22		78093611800030
-finess:610003964	handicap_enfants	CAMSP Polyvalent de l'Orne - Alencon	Fondation Normandie Generations	81 Av du General Leclerc	61004	Alencon Cedex	48.41987	0.09011	02 33 82 71 15		
+finess:610003964	handicap_enfants	CAMSP Polyvalent de l'Orne - Alencon	Fondation Normandie Generations	81 Av du General Leclerc	61004	Alencon	48.41987	0.09011	02 33 82 71 15		
 finess:610004137	residence	Chateau de Chauvigny	SARL le Domaine de Rupierre	1 R du Parc Renard	61000	St Germain du Corbeis	48.41809	0.06154	02 33 26 64 44		33533651700024
 finess:610004251	handicap_adultes	Foyer de Vie Perce Neige	Fondation Perce Neige	Rte de Sainte Gauburge	61380	Moulins la Marche	48.65950	0.46833	02 33 84 18 70		78504100500121
 finess:610004368	ehpad	Unité d'Accueil de Jour l'Intermede	Association  les Bruyeres	72 R du General Leclerc	61000	St Germain du Corbeis	48.42141	0.06965	02 33 31 77 81		39830264600250
@@ -101,14 +101,14 @@ finess:610005449	ehpad	EHPAD KORIAN le Diamant - Alencon	SAS KORIAN le Diamant	3
 finess:610005456	domicile	Service Autonomie a Domicile Aide Federation ADMR de l'Orne	Federation ADMR de l'Orne	Rue de Bel Air	61000	Cerisé	48.44474	0.12266	02 33 81 25 00		41382943300023
 finess:610005498	residence	Residence de la Rue du Ruisseau	CCAS Ceton	R du Pilori	61260	Ceton	48.22613	0.74977	02 37 29 77 97		26610013000027
 finess:610005522	domicile	SAD Alencon Ass Cdafal	Ass Cdafal	52 Bd de Strasbourg	61000	Alencon	48.43568	0.09119	02 33 32 91 85		38030731400035
-finess:610005951	handicap_adultes	MAS les Passereaux - Alencon	Centre Psychotherapique de l'Orne	31 R Am Javouhey	61014	Alencon Cedex	48.43013	0.08206	02 33 80 71 00		26610069200018
+finess:610005951	handicap_adultes	MAS les Passereaux - Alencon	Centre Psychotherapique de l'Orne	31 R Am Javouhey	61014	Alencon	48.43013	0.08206	02 33 80 71 00		26610069200018
 finess:610005969	domicile	SAD Alencon Ass Una Alencon-Perche	Ass Una Pays Alencon-Perche	79 Crs Clemenceau	61000	Alencon	48.43263	0.08574	02 33 80 42 60		78093805600055
 finess:610005993	handicap_enfants	SESSAD de l'Aigle	Fondation Normandie Generations	10 R du Docteur Frinault	61300	L Aigle	48.76632	0.61396	02 33 84 12 70		78095665200140
 finess:610006025	handicap_enfants	SESSAD du Perche Dispositif Medico Educatif	Vivre et Devenir Villepinte St Michel	1 R de Longueil	61400	Mortagne au Perche	48.51215	0.54736	02 33 85 30 10		
 finess:610006033	handicap_enfants	SESSAD Ugecam - Alencon	Ugecam de Normandie le Petit Quevilly	29 Av du President Wilson	61000	Alencon	48.43405	0.09579	02 33 82 22 25		42403791900141
 finess:610006116	domicile	Service Autonomie a Domicile Aide et Soins le Theil sur Huisne	Federation ADMR de l'Orne	8 Rue de l'Arche	61130	Val-au-Perche	48.28825	0.70308	02 37 49 63 39		
 finess:610006264	handicap_adultes	EANM Fv Anais de Sées	Fondation Anais	2 All Saint Martin	61500	Sees	48.60051	0.17522	02 33 82 59 91		77562927200953
-finess:610006280	ehpad	EHPAD les Pastels Alencon	Chic Alencon Mamers	8 R Alfred de Musset	61014	Alencon Cedex	48.41802	0.09052	02 33 32 30 16		26610604600177
+finess:610006280	ehpad	EHPAD les Pastels Alencon	Chic Alencon Mamers	8 R Alfred de Musset	61014	Alencon	48.41802	0.09052	02 33 32 30 16		26610604600177
 finess:610006355	jour	Accueil de Jour Itinérant Alzheimer	Ass Una Pays Alencon-Perche	25 R Ferdinand de Boyeres	61400	Mortagne au Perche	48.52198	0.54080	02 33 85 30 50		
 finess:610006363	ehpad	EHPAD Residence Opale - Aube	SAS Geriance	Rte de Brethel	61270	Aube	48.73769	0.54452	02 61 63 02 00		50171307700060
 finess:610006421	hopital	Clinique d'Alencon	SAS Clinique d'Alencon	62 R Candie	61000	Alencon	48.42901	0.07675	02 33 32 56 00		52429193700026
@@ -116,8 +116,8 @@ finess:610006496	handicap_adultes	EANM le Zephir - Valframbert	Orneode	3 R de Va
 finess:610006975	residence	Marpa du Pays de Mortree	Marpa du Pays Mortree	R de l'Orgueil	61570	Mortree	48.64151	0.07616	02 33 12 97 54		79203705300016
 finess:610007205	handicap_enfants	SESSAD Anais de la Chapelle-Pres-Sees	Fondation Anais	4 R Champ Copin	61500	La Chapelle Pres Sees	48.57417	0.16084	02 33 80 13 40		77562927201118
 finess:610007411	domicile	O2 Alencon (Groupe Oui Care)	O2 Alencon (Groupe Oui Care)	28 R du College	61000	Alencon	48.43182	0.08463	02 33 28 96 05		47761193300037
-finess:610007437	domicile	SAD Federation Dep Ass ADMR de l'Orne	Federation ADMR de l'Orne	R de Bel Air	61004	Alencon Cedex	48.42708	0.07870	02 33 81 25 00		78093810600033
-finess:610007452	domicile	SAD Alencon Ass Dep Emplois Familiaux	Ass Departementale Emplois Familiaux	R de Bel Air	61004	Alencon Cedex	48.42708	0.07870	02 33 81 25 00		39032237800030
+finess:610007437	domicile	SAD Federation Dep Ass ADMR de l'Orne	Federation ADMR de l'Orne	R de Bel Air	61004	Alencon	48.42708	0.07870	02 33 81 25 00		78093810600033
+finess:610007452	domicile	SAD Alencon Ass Dep Emplois Familiaux	Ass Departementale Emplois Familiaux	R de Bel Air	61004	Alencon	48.42708	0.07870	02 33 81 25 00		39032237800030
 finess:610007478	domicile	SAD Ass Locale ADMR d'Alencon	Ass Locale ADMR d'Alencon	4 R Candie	61000	Alencon	48.43103	0.07703	02 33 27 02 09		78093803100041
 finess:610007783	domicile	SAD Alencon SARL Agence d'Aide et d'Assistance a Domicile	SARL Agence Aide Assistance a Domicile	6 R de l'Ecusson	61000	Alencon	48.43306	0.08486	06 05 44 99 34		53375579900012
 finess:610007809	domicile	SAAD Adhap Services Alencon	Adhap Services Alencon	17 R du Jeudi	61000	Alencon	48.43075	0.08840	02 33 81 97 31		51130955100071
@@ -140,7 +140,7 @@ finess:610009607	domicile	SAD Una Secteur de l'Aigle	Una des Vallees	5 Place de 
 finess:610009672	domicile	SAD Rai	SAS Avs Besancon (Ages & Vie)	10 R Pierre Quentin	61270	Rai	48.75338	0.58366	03 81 25 08 23		75051007500062
 finess:610780033	handicap_enfants	Ctre Action Medico Sociale Precoce Defic Audit - Alencon	Association la  Providence	103 Che des Planches	61000	Alencon	48.43704	0.06641	02 33 32 22 22		78093611800030
 finess:610780223	protection	MECS les Petits Chatelets Croix Rouge Francaise Alencon	Croix Rouge Francaise	44 Rue André Ampère	61000	Alençon	48.44224	0.09153	02 33 28 79 79		77567227239668
-finess:610780231	handicap_enfants	Institut d'Education Sensorielle la Providence Alencon	Association la  Providence	103 Che des Planches	61005	Alencon Cedex	48.43704	0.06641	02 33 32 22 22		78093611800030
+finess:610780231	handicap_enfants	Institut d'Education Sensorielle la Providence Alencon	Association la  Providence	103 Che des Planches	61005	Alencon	48.43704	0.06641	02 33 32 22 22		78093611800030
 finess:610780256	handicap_enfants	Institut Medico Educatif Segur - Domaine des Nouettes - Aube	Fondation Normandie Generations	2 Rte de Paris	61270	Aube	48.74246	0.55871	02 33 84 12 00		78095665200132
 finess:610780298	handicap_enfants	IME du Perche - Mortagne au Perche	Vivre et Devenir Villepinte St Michel	1 R de Longueil	61400	Mortagne au Perche	48.51215	0.54736	02 33 85 30 10		77567245400383
 finess:610780314	handicap_enfants	IME les Coteaux - Mortagne au Perche	Association Aspec - Mortagne au Perche	45 R du Val	61400	Mortagne au Perche	48.52665	0.55717	02 33 85 85 85		30032579200046
@@ -160,7 +160,7 @@ finess:610781619	ehpad	EHPAD Sainte Marie - Gace	Association Sainte Marie	41 Rte
 finess:610781635	residence	Residence Jeanne Lacroix	CCAS Vimoutiers	4 R Pernelle	61120	Vimoutiers	48.92403	0.19895	02 33 39 09 41		26610075900023
 finess:610782260	ehpad	EHPAD Glos la Ferriere	CIAS la Ferte-Frenel/Glos la Ferriere	13 R du Calvaire	61550	La Ferte en Ouche	48.85502	0.59974	02 33 34 90 23		20007238700067
 finess:610784035	protection	Foyer de l'Enfance Alencon Cd Orne	Departement de l'Orne	15 R de la Brebiette	61000	Alencon	48.43465	0.07450	02 33 26 47 70		22610001400191
-finess:610784050	hopital	Unité de Long Séjour les Pastels - Alencon	Chic Alencon Mamers	8 R Alfred de Musset	61014	Alencon Cedex	48.41802	0.09052	02 33 32 30 30		26610604600045
+finess:610784050	hopital	Unité de Long Séjour les Pastels - Alencon	Chic Alencon Mamers	8 R Alfred de Musset	61014	Alencon	48.41802	0.09052	02 33 32 30 30		26610604600045
 finess:610784092	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Association Aspec - Mortagne au Perche	10 Che de la Grippe	61400	Mortagne au Perche	48.52736	0.55414	02 33 85 85 85		30032579200038
 finess:610784183	ehpad	EHPAD P. Wadier de Trun	EHPAD P. Wadier de Trun	69 R de la Republique	61160	Trun	48.84426	0.03110	02 33 36 70 26		26610061900011
 finess:610784209	ehpad	EHPAD les Grands Pres -Bretoncelles	EHPAD les Grands Pres - Bretoncelles	40 Res les Grands Pres	61110	Bretoncelles	48.43846	0.88913	02 37 37 20 92		26610063500017
@@ -179,23 +179,23 @@ finess:610785396	domicile	SAAD Una Secteur de Moulins la Marche	Una des Vallees	
 finess:610785537	residence	Residence les Tilleuls	Seminor Fecamp	1 Pl de l'Europe	61300	L Aigle	48.76417	0.62482	02 33 24 10 14		34605002400345
 finess:610785552	residence	Residence Soleil d'Automne	CCAS Alencon	15 R Jullien	61000	Alencon	48.43257	0.08315	02 33 32 41 11		26610001500111
 finess:610785560	residence	Residence le Clair Matin	CCAS Alencon	14 R de Vicques	61000	Alencon	48.43814	0.10487	02 33 29 49 85		26610001500020
-finess:610785701	domicile	Service de Soins a Domicile pour Personnes Agees - Alencon	Vyv3 Normandie	79 Crs Clemenceau	61008	Alencon Cedex	48.43263	0.08574	02 33 26 47 46		79499427702436
+finess:610785701	domicile	Service de Soins a Domicile pour Personnes Agees - Alencon	Vyv3 Normandie	79 Crs Clemenceau	61008	Alencon	48.43263	0.08574	02 33 26 47 46		79499427702436
 finess:610785792	protection	Centre Parental Alencon Cd Orne	Departement de l'Orne	109 Pl du Champ du Roi	61000	Alencon	48.42497	0.08660	02 33 29 66 68		22610001400043
 finess:610785818	protection	Maison d'Enfants a Caractere Social de Glaye	La Maison Maternelle	Cht de Glaye	61260	Ceton	48.20396	0.72221	02 43 93 01 30		77569457300053
 finess:610786972	handicap_adultes	Maison d'Accueil Specialisee la Source - l'Aigle	Orneode	1 R Jean Daigre	61300	L Aigle	48.76669	0.60701	02 33 24 22 68		77562928000030
 finess:610787053	handicap_adultes	EANM Fv Anais de la Chapelle-Près-Sées	Fondation Anais	4 R du Champ Copin	61500	La Chapelle Pres Sees	48.57417	0.16084	02 33 81 84 02		77562927200086
 finess:610787111	residence	Residence les Quatre Vents	CCAS Val au Perche	1 Imp des 4 Vents	61260	Val au Perche	48.26653	0.68437	02 37 49 65 63		20005388200029
 finess:610787137	residence	Residence les Perinettes	CCAS Ste Scolasse/Sarthe	R des 4 Vents	61170	Ste Scolasse sur Sarthe	48.56984	0.38835	02 33 27 46 59		26610071800011
-finess:610787319	hopital	Etablissement de Soins de Longue Duree - l'Aigle	CH l'Aigle	10 R Docteur Frinault	61305	L Aigle Cedex	48.76632	0.61397	02 33 24 95 95		26610048600064
+finess:610787319	hopital	Etablissement de Soins de Longue Duree - l'Aigle	CH l'Aigle	10 R Docteur Frinault	61305	L Aigle	48.76632	0.61397	02 33 24 95 95		26610048600064
 finess:610787350	ehpad	EHPAD - HL Sees	CH Sees	79 R de la Republique	61500	Sees	48.60216	0.17164	02 33 31 52 00		26610055100024
 finess:610787376	ehpad	EHPAD Site CH - CH Mortagne	CH Mortagne au Perche	9 R de Longny	61400	Mortagne au Perche	48.52264	0.55050	02 33 83 40 40		26610053600033
 finess:610787699	handicap_adultes	ESAT du Pays d'Alençon - Site Cerise	Fondation Anais	27 R de l'Industrie	61000	Cerise	48.44650	0.11483	02 33 80 30 60		
 finess:610787749	ehpad	EHPAD - CH Vimoutiers	CH  Vimoutiers	2 R du Docteur Marescot	61120	Vimoutiers	48.92383	0.20321	02 33 12 21 21		26610056900034
-finess:610787814	ehpad	EHPAD Site CH - CH l'Aigle	CH l'Aigle	10 R du Docteur Frinault	61305	L Aigle Cedex	48.76632	0.61396	02 33 24 95 95		26610048600080
-finess:610787822	hopital	Soins de Suite et Réadaptation les Pastels -  Chic Alencon	Chic Alencon Mamers	8 R Alfred de Musset	61014	Alencon Cedex	48.41802	0.09052	02 33 32 30 30		26610604600037
+finess:610787814	ehpad	EHPAD Site CH - CH l'Aigle	CH l'Aigle	10 R du Docteur Frinault	61305	L Aigle	48.76632	0.61396	02 33 24 95 95		26610048600080
+finess:610787822	hopital	Soins de Suite et Réadaptation les Pastels -  Chic Alencon	Chic Alencon Mamers	8 R Alfred de Musset	61014	Alencon	48.41802	0.09052	02 33 32 30 30		26610604600037
 finess:610787897	domicile	Service Autonomie a Domicile Aide et Soins Una des Vallees	Alps Smapad	5 Place de l'Europe	61300	L'Aigle	48.76056	0.61372	02 33 24 32 37		33858851000036
 finess:610787988	handicap_enfants	IME Anais de la Chapelle-Pres-Sees	Fondation Anais	4 R du Champ Copin	61500	La Chapelle Pres Sees	48.57417	0.16084	02 33 81 84 00		77562927200052
-finess:610788655	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Orneode	13 R Marcel Lebourgeois	61304	L Aigle Cedex	48.74527	0.63692	02 33 34 59 40		77562928000246
+finess:610788655	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Orneode	13 R Marcel Lebourgeois	61304	L Aigle	48.74527	0.63692	02 33 34 59 40		77562928000246
 finess:610788663	handicap_adultes	EANM l'Albatros - l'Aigle	Orneode	2 Batiment Descartes	61300	L Aigle	48.76454	0.62886	02 33 84 24 70		77562928000303
 finess:610788721	domicile	Service Autonomie a Domicile Aide et Soins le Mele sur Sarthe	Federation ADMR de l'Orne	93 Grande Rue	61170	Le Mêle-sur-Sarthe	48.51211	0.35296	02 33 28 58 58		
 finess:610789521	handicap_adultes	MAS Anais de la Chapelle-Pres-Sees	Fondation Anais	4 R du Champ Copin	61500	La Chapelle Pres Sees	48.57417	0.16084	02 33 81 84 01		77562927200128
@@ -208,12 +208,12 @@ finess:610789885	handicap_adultes	EAM Résidences des Terres Noires	Association 
 finess:610789927	ehpad	EHPAD Residence Arpege Conde/Sarthe	Association  les Bruyeres	10 R des Artisans	61250	Conde sur Sarthe	48.43074	0.06104	02 33 32 06 32		39830264600243
 finess:610790206	ehpad	EHPAD le Grand Jardin - le Sap	Le Grand Jardin	14 R Eugene Foulon	61470	Sap en Auge	48.89485	0.34595	02 33 36 08 70		
 finess:610790248	ehpad	EHPAD les Laurentides - Tourouvre	Association la Pellonniere	2 R du Portail	61190	Tourouvre au Perche	48.58778	0.65333	02 33 25 91 82		78097127100025
-finess:610790578	handicap_enfants	Ddame Orneode	Orneode	48 R Lazare Carnot	61008	Alencon Cedex	48.44777	0.08864	02 33 32 22 54		77562928000626
+finess:610790578	handicap_enfants	Ddame Orneode	Orneode	48 R Lazare Carnot	61008	Alencon	48.44777	0.08864	02 33 32 22 54		77562928000626
 finess:610790677	ehpad	EHPAD l'Aiglontine - CH l'Aigle	CH l'Aigle	R Souchey	61300	L Aigle	48.76306	0.63350	02 33 34 37 28		26610048600171
 finess:610790685	residence	Residence Marius Leclercq - Damigny	Vyv3 Normandie	R des Lavandieres	61250	Damigny	48.44408	0.07130	02 33 28 86 75		79499427701602
 finess:610790693	ehpad	EHPAD le Moulin a Vent - CH Mortagne	CH Mortagne au Perche	R de Longny	61400	Mortagne au Perche	48.52225	0.55240	02 33 83 40 40		26610053600041
-finess:720000033	hopital	Centre Hospitalier du Mans	CH du Mans	194 Av Rubillard	72037	Le Mans Cedex 9	48.01341	0.17627	02 43 43 43 43		26720016000013
-finess:720000280	handicap_enfants	Institut Medico Educatif le Vaurouze	ADAPEI de la Sarthe	2 R de Ribay	72018	Le Mans Cedex 2	48.01315	0.15601	02 43 47 05 80		77565238100556
+finess:720000033	hopital	Centre Hospitalier du Mans	CH du Mans	194 Av Rubillard	72037	Le Mans	48.01341	0.17627	02 43 43 43 43		26720016000013
+finess:720000280	handicap_enfants	Institut Medico Educatif le Vaurouze	ADAPEI de la Sarthe	2 R de Ribay	72018	Le Mans	48.01315	0.15601	02 43 47 05 80		77565238100556
 finess:720000298	handicap_enfants	Institut Medico-Educatif Malecot Vaurouze	ADAPEI de la Sarthe	71 R de Bonnetable	72000	Le Mans	48.01866	0.22125	02 43 54 11 60		77565238100671
 finess:720000355	handicap_enfants	Dispositif ITEP les Aubrys	Association les Petits Princes	Rte de Reveillon	72470	Champagne	48.03397	0.32617	02 43 54 12 30		44459153100017
 finess:720000371	handicap_enfants	IEM Jean Yves Guitton	Adimc 72	R de la Division Leclerc	72460	Savigne l Eveque	48.07929	0.29624	02 43 23 90 91		32220365400072
@@ -221,7 +221,7 @@ finess:720000470	hopital	Centre Hospitalier Mamers	Chic Alencon Mamers	Rte du Me
 finess:720000744	hopital	SSR Centre de  l'Arche	Pole Regional du Handicap	1 Bd de Maule	72650	St Saturnin	48.05996	0.16503	02 43 51 72 72		30258914800014
 finess:720000801	hopital	Unite Soins Longue Duree Pole Gerontologique Nord Sarthe	Pole Hospit et Geronto Nord Sarthe	97 R de l'Airel	72170	Beaumont sur Sarthe	48.22787	0.12123	02 43 97 03 90		20009047000101
 finess:720000819	hopital	CH Phgns SSR Bonnetable	Pole Hospit et Geronto Nord Sarthe	30 R Horncastle	72110	Bonnetable	48.18398	0.42357	02 43 29 45 00		20009047000036
-finess:720001437	hopital	CH Paul Chapron	CH la Ferte Bernard	56 Av Pierre Brule	72401	La Ferte Bernard Cedex	48.18928	0.66290	02 43 71 61 51		26720104400018
+finess:720001437	hopital	CH Paul Chapron	CH la Ferte Bernard	56 Av Pierre Brule	72401	La Ferte Bernard	48.18928	0.66290	02 43 71 61 51		26720104400018
 finess:720002047	ehpad	EHPAD Maine Coeur de Sarthe - Site Bel Air	Episms EHPAD Maine Coeur de Sarthe	34 R de Moulins	72290	Ballon St Mars	48.17544	0.24071	02 43 27 30 06		20008754200011
 finess:720002088	ehpad	EHPAD Mr les Fresnes - les Chataigniers	EHPAD les Fresnes les Chataigniers	43 R de Spilsby	72130	Fresnay sur Sarthe	48.28730	0.02697	02 43 33 24 40		26720023600011
 finess:720002120	ehpad	EHPAD Arc en Ciel du Perche Saosnois Site les Chanterelles	Arc en Ciel du Perche Saosnois	1 R des Chanterelles	72260	Marolles les Braults	48.25050	0.31171	02 43 97 40 46		20009676600015
@@ -229,7 +229,7 @@ finess:720002146	ehpad	EHPAD l'Arc en Ciel	EHPAD l'Arc en Ciel	5 Pte de l'Oreiau
 finess:720002153	ehpad	EHPAD Arc en Ciel du Perche Saosnois Site Delante	Arc en Ciel du Perche Saosnois	1 R Roland Chartrain	72110	Nogent le Bernard	48.23597	0.49124	02 43 52 12 52		
 finess:720002161	ehpad	EHPAD Residence Amicie	EHPAD Residence Amicie	53 R Honore Broutelle	72450	Montfort le Gesnois	48.04842	0.41168	02 43 54 12 00		26720009500011
 finess:720002252	ehpad	EHPAD Maine Coeur de Sarthe- Site Bertrand de Puisard	Episms EHPAD Maine Coeur de Sarthe	27 R du 11 Novembre	72380	Ste Jamme sur Sarthe	48.14225	0.16589	02 43 27 60 39		20008754200029
-finess:720002344	protection	Etablissement d Action Psycho Educative et Sociale Etapes	Association Montjoie	13 R des Palmiers	72002	Le Mans Cedex 1	48.01732	0.20241	02 43 81 78 80		77565229000013
+finess:720002344	protection	Etablissement d Action Psycho Educative et Sociale Etapes	Association Montjoie	13 R des Palmiers	72002	Le Mans	48.01732	0.20241	02 43 81 78 80		77565229000013
 finess:720003425	handicap_adultes	Foyer d'Hebergement les Feuillantines Adultes Handicapes	APAJH Sarthe Mayenne	1 R des Pommes d'Amour	72260	Marolles les Braults	48.25665	0.31486	02 43 31 11 30		30294931800141
 finess:720004381	domicile	SAAD CCAS la Ferte Bernard	CCAS la Ferte Bernard	13 R Viet	72400	La Ferte Bernard	48.18602	0.65599	02 43 60 72 74		26720055800018
 finess:720004399	domicile	SAAD CCAS Coulaines	CCAS de Coulaines	Sq Wehye	72190	Coulaines	48.02375	0.20286	02 43 74 35 10		26720048300050
@@ -247,13 +247,13 @@ finess:720006840	handicap_adultes	Section Annexe Etabl Service Aide par le Trava
 finess:720007087	ehpad	EHPAD la Petite Bruyere	EHPAD la Petite Bruyere	53 R Xavier Boutet	72320	Vibraye	48.05973	0.73282	02 43 93 60 69		26720040000013
 finess:720007129	handicap_enfants	Institut Medico Educatif Jean Deygout	Arpep des Pays de Loire	1 Rte de Connerre	72160	Thorigne sur Due	48.04008	0.53472	02 43 89 05 07		43145979100171
 finess:720007228	ehpad	EHPAD Albert Trotte	EHPAD Albert  Trotte	9 R Albert Trotte Hatton	72160	Thorigne sur Due	48.03816	0.53615	02 43 89 05 35		26720031900015
-finess:720008093	ehpad	EHPAD Beaulieu	Assoc Beaulieu	15 R du Bon Pasteur	72018	Le Mans Cedex 2	48.01266	0.19583	02 43 24 72 11		34047495600018
+finess:720008093	ehpad	EHPAD Beaulieu	Assoc Beaulieu	15 R du Bon Pasteur	72018	Le Mans	48.01266	0.19583	02 43 24 72 11		34047495600018
 finess:720008135	ehpad	EHPAD Maison de Retraite St Vincent de Paul	Acis-France	20 Av Guy Bouriat	72530	Yvre l Eveque	48.01341	0.27026	02 43 89 99 20		40072026400078
 finess:720008200	residence	Residence Autonomie les Erables	CCAS Fresnay sur Sarthe	31 R de Spilsby	72130	Fresnay sur Sarthe	48.28557	0.02429	02 43 97 34 42		20008567800023
 finess:720008218	residence	Logement Foyer de la Bazoge	CCAS la Bazoge	Imp du Presbytere	72650	La Bazoge	48.09862	0.15567	02 43 25 40 07		26720042600026
 finess:720008291	handicap_adultes	ESAT le Tertre	ADAPEI de la Sarthe	20 R de Louth	72400	La Ferte Bernard	48.19184	0.63183	02 43 71 02 28		77565238100978
 finess:720008333	handicap_adultes	Etabl et Service d'Aide par le Travail Zin le Mans	Adgesti	21 R Albert Einstein	72650	La Chapelle St Aubin	48.02481	0.17641	02 43 24 22 48		32431111700059
-finess:720008358	handicap_enfants	Centre d'Action Medico Social Precoce Departemental	Centre Etude Pediatrie Appliquee	194 Av Rubillard	72037	Le Mans Cedex 9	48.01341	0.17627	02 43 43 43 57		32553884100017
+finess:720008358	handicap_enfants	Centre d'Action Medico Social Precoce Departemental	Centre Etude Pediatrie Appliquee	194 Av Rubillard	72037	Le Mans	48.01341	0.17627	02 43 43 43 57		32553884100017
 finess:720008440	residence	Residence Autonomie le Plessis	CCAS de Coulaines	9 R du Plessis	72190	Coulaines	48.02687	0.20639	02 43 81 44 78		26720048300027
 finess:720008473	handicap_adultes	Maison d Accueil Specialisee Handi Village	Pole Regional du Handicap	7 R Lucien Chaserant	72650	St Saturnin	48.05463	0.16445	02 43 51 13 00		30258914800022
 finess:720008580	ehpad	EHPAD Residence Bonniere Saint Aldric	Association Monsieur Vincent	4 R Maupertuis	72000	Le Mans	48.00336	0.20555	02 43 81 20 91		78566823700296
@@ -263,13 +263,13 @@ finess:720008663	handicap_adultes	Fv Anais de Thorigné-sur-Dué	Fondation Anais
 finess:720008721	residence	Residence la Jeuliniere	CCAS le Luart	30 R des Mardelles	72390	Le Luart	48.07310	0.58507	02 43 71 19 08		26720131700026
 finess:720008739	domicile	Service de Soins Infirmiers a Domicile Fresnay sur Sarthe	EHPAD les Fresnes les Chataigniers	2 R Abbe Lelievre	72130	Fresnay sur Sarthe	48.28448	0.02404	02 43 33 27 44		26720023600037
 finess:720008879	residence	Etablissement d'Hebergement Personnes Agees Saint Joseph	Congregation des Soeurs Franciscaines	71 R des Victimes du Nazisme	72000	Le Mans	48.01198	0.21228	02 43 81 53 47		30907345000012
-finess:720009844	ehpad	EHPAD Joliot Curie	CCAS du Mans	51 R des Maillets	72016	Le Mans Cedex 2	48.01371	0.20778	02 43 81 87 75		26720051700063
-finess:720011154	ehpad	EHPAD Saint Julien du Centre Hospitalier la Ferte Bernard	CH la Ferte Bernard	13 Av de la Republique	72401	La Ferte Bernard Cedex	48.18749	0.64974	02 43 71 39 42		26720104400026
+finess:720009844	ehpad	EHPAD Joliot Curie	CCAS du Mans	51 R des Maillets	72016	Le Mans	48.01371	0.20778	02 43 81 87 75		26720051700063
+finess:720011154	ehpad	EHPAD Saint Julien du Centre Hospitalier la Ferte Bernard	CH la Ferte Bernard	13 Av de la Republique	72401	La Ferte Bernard	48.18749	0.64974	02 43 71 39 42		26720104400026
 finess:720011444	protection	Etablissement Educatif Montjoie Etem	Association Montjoie	74 Av du General de Gaulle	72000	Le Mans	48.00423	0.19813	02 43 24 88 14		77565229000187
 finess:720011899	ehpad	EHPAD la Chanterie	CCAS de Coulans sur Gee	1 All de la Chanterie	72550	Coulans sur Gee	48.02164	0.01178	02 43 88 75 62		26720133300023
 finess:720011915	ehpad	EHPAD Arc en Ciel du Perche Saosnois Site les Hesperides	Arc en Ciel du Perche Saosnois	4 R Marcel Graffin	72600	Neufchatel en Saosnois	48.37354	0.24724	02 43 97 22 50		
 finess:720011949	handicap_adultes	ESAT le Guette Midi	ADAPEI de la Sarthe	R de Guette Midi	72290	Ballon St Mars	48.16844	0.23991	02 43 27 39 91		77565238100119
-finess:720012186	ehpad	EHPAD Paul Chapron du Centre Hospitalier la Ferte Bernard	CH la Ferte Bernard	56 Av Pierre Brule	72401	La Ferte Bernard Cedex	48.18928	0.66290	02 43 71 61 51		26720104400067
+finess:720012186	ehpad	EHPAD Paul Chapron du Centre Hospitalier la Ferte Bernard	CH la Ferte Bernard	56 Av Pierre Brule	72401	La Ferte Bernard	48.18928	0.66290	02 43 71 61 51		26720104400067
 finess:720012293	ehpad	EHPAD Bonnetable	Pole Hospit et Geronto Nord Sarthe	30 Rte de Horncastle	72110	Bonnetable	48.18398	0.42357	02 43 29 45 00		20009047000044
 finess:720012509	hopital	Centre SSR KORIAN  Rougemont	Serience Soins de Suite & Readaptation	41 R Frederic Auguste Bartholdi	72000	Le Mans	48.02007	0.15629	02 43 77 55 00		42085555300087
 finess:720012574	handicap_enfants	Eeap Malecot	ADAPEI de la Sarthe	71 R de Bonnetable	72000	Le Mans	48.01866	0.22125	02 43 54 11 60		77565238100275
@@ -289,7 +289,7 @@ finess:720014299	handicap_adultes	Foyer d'Hebergement la Maisonneraie	ADAPEI de 
 finess:720014307	handicap_adultes	Foyer de Vie Anais de le Luart	Fondation Anais	22 R des Vignes	72390	Le Luart	48.06784	0.58970	02 43 71 16 12		77562927200151
 finess:720014315	handicap_adultes	Foyer de Vie Anais de Beaumont sur Sarthe	Fondation Anais	2 R des Promenades	72170	Beaumont sur Sarthe	48.22561	0.13235	02 43 33 80 92		
 finess:720014414	domicile	SAAD Ai'Dom	Ai'Dom Aide et Intervention a Domicile	19 R des Arenes	72000	Le Mans	48.00702	0.20313	02 43 81 30 62		78633903600042
-finess:720014422	hopital	Unite de Soins de Longue Duree du Centre Hospitalier du Mans	CH du Mans	194 Av Rubillard	72037	Le Mans Cedex 9	48.01341	0.17627	02 43 43 43 43		26720016000062
+finess:720014422	hopital	Unite de Soins de Longue Duree du Centre Hospitalier du Mans	CH du Mans	194 Av Rubillard	72037	Le Mans	48.01341	0.17627	02 43 43 43 43		26720016000062
 finess:720014430	handicap_enfants	Service d'Education Speciale et de Soins a Domicile	Pole Regional du Handicap	1 Bd de Maule	72650	St Saturnin	48.05996	0.16503	02 43 51 72 02		30258914800030
 finess:720014562	handicap_adultes	MAS Heliope	ADAPEI de la Sarthe	150 R des Fontenelles	72000	Le Mans	48.02045	0.22086	02 43 76 81 00		77565238100218
 finess:720014653	handicap_enfants	SESSAD S3as 72	APAJH Sarthe Mayenne	52 R Puits de la Chaine	72000	Le Mans	48.00565	0.18513	02 43 24 05 79		30294931800273
@@ -299,7 +299,7 @@ finess:720014869	domicile	Saadf Ai'Dom	Ai'Dom Aide et Intervention a Domicile	20
 finess:720014877	domicile	Saadf ADMR St Saturnin	Federation ADMR	6 R Victor Duruy	72650	St Saturnin	48.05615	0.16573	02 43 72 05 00		78633924200046
 finess:720014968	hopital	Unite Soins Longue Duree Centre Hospitalier de Mamers	Chic Alencon Mamers	Rte du Mesle sur Sarthe	72600	Mamers	48.34875	0.36849	02 43 31 31 38		26610604600128
 finess:720015452	handicap_adultes	Maison d'Accueil Specialisee Lesiour Soulbieu	CH la Ferte Bernard	R Albert Camus	72400	La Ferte Bernard	48.18182	0.63951	02 43 60 12 70		26720104400091
-finess:720015460	handicap_adultes	Foyer d'Accueil Medicalise Lesiour Soulbieu	CH la Ferte Bernard	R Albert Camus	72401	La Ferte Bernard Cedex	48.18182	0.63951	02 43 60 12 70		26720104400083
+finess:720015460	handicap_adultes	Foyer d'Accueil Medicalise Lesiour Soulbieu	CH la Ferte Bernard	R Albert Camus	72401	La Ferte Bernard	48.18182	0.63951	02 43 60 12 70		26720104400083
 finess:720015759	ehpad	EHPAD Beaumont sur Sarthe	Pole Hospit et Geronto Nord Sarthe	97 R de l'Airel	72170	Beaumont sur Sarthe	48.22787	0.12123	02 43 97 03 90		20009047000028
 finess:720015882	domicile	SAAD ADMR la Bazoge	ADMR de la Bazoge	72 Av Nationale	72650	La Bazoge	48.10029	0.15429	02 43 23 99 66		30116426500011
 finess:720015916	domicile	SAAD ADMR Beaumont sur Sarthe	ADMR de Beaumont sur Sarthe	Pl de la Liberation	72170	Beaumont sur Sarthe	48.22590	0.12835	02 43 33 79 87		31680979700020
@@ -326,7 +326,7 @@ finess:720017706	hopital	Institut Départemental de Thérapie Familiale (Idtf)	E
 finess:720017938	jour	Accueil de Jour la Maison Myosotis	Asso Sarthoise Alliance Accueil Pa	28 R de la Solitude	72000	Le Mans	48.00205	0.21973	02 43 76 85 04		78633518200022
 finess:720018399	handicap_enfants	Ditep Pro le Jallu	Association les Petits Princes	1 R Julien Fortin	72110	St Cosme en Vairais	48.27833	0.45519	02 43 54 12 30		44459153100017
 finess:720018407	handicap_adultes	EAM les Hautes Fontaines	ADAPEI de la Sarthe	34 Av Joel le Theule	72650	La Chapelle St Aubin	48.03633	0.15314	02 43 80 40 29		77565238100606
-finess:720018415	ehpad	EHPAD Centre Hospitalier le Mans	CH du Mans	194 Av Rubillard	72037	Le Mans Cedex 9	48.01341	0.17627	02 43 43 43 43		26720016000120
+finess:720018415	ehpad	EHPAD Centre Hospitalier le Mans	CH du Mans	194 Av Rubillard	72037	Le Mans	48.01341	0.17627	02 43 43 43 43		26720016000120
 finess:720018753	ehpad	EHPAD du CH Mamers	Chic Alencon Mamers	Rte du Mesle	72600	Mamers	48.34875	0.36849	02 43 31 31 37		26610604600136
 finess:720019074	residence	Residence Autonomie les Cythises	CCAS Mamers	21 R du Docteur Godard	72600	Mamers	48.35111	0.36689	02 43 97 86 48		26720049100038
 finess:720019181	hopital	Unite Psychiatrie de Court Sejour	Epsm de la Sarthe	194 Av Rubillard	72000	Le Mans	48.01341	0.17627			26720106900809

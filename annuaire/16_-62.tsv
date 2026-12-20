@@ -7,8 +7,8 @@ finess:970100442	hopital	Centre Hospitalier Universitaire de Pointe-a-Pitre	C.H.
 finess:970100459	hopital	Centre Hospitalier de Capesterre-Belle-Eau Ex Hôpital Local	C.H.  de Capesterre-Belle-Eau, Ex H.l.	Bananier Saint-Sauveur	97130	Capesterre Belle Eau	16.00664	-61.59345	05 90 55 99 00		26971043000076
 finess:970100475	hopital	Etablissement Public de Sante Mentale de la Guadeloupe	Epsm de la Guadeloupe	1er Plateau	97120	St Claude	16.02810	-61.69685	05 90 80 52 52		26971044800011
 finess:970100483	hopital	Centre Hospitalier Maurice Selbonne	C.H. M. Selbonne	Pigeon	97125	Bouillante	16.15016	-61.77412	05 90 80 49 00		26971045500016
-finess:970102406	residence	Logement-Foyer Residence Achille Rene-Boisneuf	C.C.a.S.	R des Cites Unies	97164	Pointe a Pitre Cedex	16.24131	-61.53195	05 90 21 21 11		26971020800043
-finess:970102414	protection	Maison Departementale de l'Enfance	Maison Departementale de l'Enfance	16 R Jeanne Opitz	97181	Les Abymes Cedex	16.27661	-61.50353	05 90 89 63 95		26971038000016
+finess:970102406	residence	Logement-Foyer Residence Achille Rene-Boisneuf	C.C.a.S.	R des Cites Unies	97164	Pointe a Pitre	16.24131	-61.53195	05 90 21 21 11		26971020800043
+finess:970102414	protection	Maison Departementale de l'Enfance	Maison Departementale de l'Enfance	16 R Jeanne Opitz	97181	Les Abymes	16.27661	-61.50353	05 90 89 63 95		26971038000016
 finess:970102430	protection	Maison Notre Dame de Grace	Assoc Protection Enfance	Raizet	97139	Les Abymes	16.25620	-61.52799	05 90 82 06 64		
 finess:970102521	protection	Foyer Feminin d'Accueil et d'Action Educative	Association Action Educative	3 Lot l'Avenir	97139	Les Abymes	16.27113	-61.50536	05 90 82 92 02		41031697000111
 finess:970102661	handicap_enfants	Centre d'Action Medico-Sociale Precoce Rene Haltebourg	Kalitepouviv	Providence	97142	Les Abymes	16.27113	-61.50536	05 90 89 77 78		43993292200024
@@ -33,7 +33,7 @@ finess:970104196	handicap_enfants	Service de Soutien a l'Educat. Famil. et a l'I
 finess:970104204	handicap_enfants	Service d'Adaptation et d'Insertion Sociale	A. E. d. P. S.	Rte de Neuf-Chateau	97130	Capesterre Belle Eau	16.08698	-61.57017	05 90 86 31 42		84348112800034
 finess:970104378	handicap_enfants	Institut Medico Educatif pour Autistes	A. G. S. E. a.	3 Lot Plaisance	97122	Baie Mahault	16.23395	-61.60940	05 90 25 99 33		
 finess:970104444	domicile	La Solidarite Lamentinoise	Mutuelle Solidarite Lamentinoise	Bp 4	97129	Lamentin	16.27150	-61.63328	05 90 25 71 40		33974830300023
-finess:970104527	handicap_enfants	Centre Action Médico-Sociale Précoce	Epsm de la Guadeloupe	CHU de Pointe a Pitre	97004	Pointe a Pitre Cedex	16.24100	-61.53362	05 90 89 17 43		26971044800060
+finess:970104527	handicap_enfants	Centre Action Médico-Sociale Précoce	Epsm de la Guadeloupe	CHU de Pointe a Pitre	97004	Pointe a Pitre	16.24100	-61.53362	05 90 89 17 43		26971044800060
 finess:970104550	hopital	Unite de Soins de Longue Duree du Centre Hospital de C-B-Eau	C.H.  de Capesterre-Belle-Eau, Ex H.l.	Bananier Saint-Sauveur	97130	Capesterre Belle Eau	16.00664	-61.59345	05 90 55 99 00		26971043000019
 finess:970104576	hopital	Unite de Soins de Longue Duree du C. H. l-d. Beauperthuy	Centre Hospitalier l. d. Beauperthuy	Mahault	97116	Pointe Noire	16.23260	-61.79018	05 90 80 59 59		26971039800018
 finess:970104733	handicap_enfants	Service Education Spéciale et Soins À Domicile Lanbeli	Kalitepouviv	Rue de la Poterie	97139	Les Abymes	16.26283	-61.50941	05 90 85 92 26		43993292200040
@@ -69,7 +69,7 @@ finess:970108957	hopital	Kalana	Manbana	Petite Anse	97125	Bouillante	16.13235	-6
 finess:970108973	handicap_adultes	Centre d Aide par le Travail les Mosaiques	U.d.a.F. de la Guadeloupe	Zi Salle d'Asile	97139	Les Abymes	16.25947	-61.50553	05 90 83 11 81		31440815400032
 finess:970108981	handicap_enfants	Etablissement pour Enfants Polyhandicapes les Airelles	A. G. H. I. l.	Belcourt 1	97122	Baie Mahault	16.26777	-61.58699	05 90 26 02 47		39783565300015
 finess:970109070	handicap_adultes	Maison d'Accueil Specialisee Etienne Molia	K. a. H. M. a.	Bp 119	97160	Le Moule	16.33122	-61.34370	05 90 85 02 90		38332168400052
-finess:970109112	hopital	Centre Pluridisciplinaire de Diagnostic Prenatal	C.H.U. de la Guadeloupe	Rte de Chauvel	97004	Pointe a Pitre Cedex	16.24100	-61.53362	05 90 89 10 10		
+finess:970109112	hopital	Centre Pluridisciplinaire de Diagnostic Prenatal	C.H.U. de la Guadeloupe	Rte de Chauvel	97004	Pointe a Pitre	16.24100	-61.53362	05 90 89 10 10		
 finess:970109211	hopital	Service Hospitalisation a Domicile CH de Beauperthuy	Centre Hospitalier l. d. Beauperthuy		97116	Pointe Noire	16.23260	-61.79018			
 finess:970109302	ehpad	EHPAD Soleyanou de Port Louis	S. a. S. Soleyanou de Port-Louis	Zac de Rodrigue	97117	Port Louis	16.42024	-61.52696	05 90 47 27 11		49072621300047
 finess:970109310	ehpad	E.H.P.a.d. Kalana	Yomara	Domaine de Petite  Anse	97125	Bouillante	16.13235	-61.76975	05 90 92 46 70		50255401700017
@@ -107,9 +107,9 @@ finess:970111753	handicap_enfants	Sce d'Accompagnement Comportemental Specialise
 finess:970111779	ehpad	Soleyanou EHPAD du Moule	S.a.S. Soleyanou du Moule	Rte de Ste Marie d'Arles	97160	Le Moule	16.30509	-61.33966	05 90 20 06 06		79774519700021
 finess:970112033	hopital	Centre Hospitalier Gerontologique Jacques Salin	C.H.G. Jacques Salin	Palais-Royal	97139	Les Abymes	16.27113	-61.50536	05 90 21 37 70		26971037200013
 finess:970112108	handicap_enfants	Centre d'Education Specialise pour Deficients Auditifs	A. E. d. P. S.	Rte de Neuf-Chateau	97130	Capesterre Belle Eau	16.08698	-61.57017	05 90 86 31 42		
-finess:970112603	hopital	Centre d'Investigation Clinique Antilles-Guyane Inserm 14-24	C.H.U. de la Guadeloupe	Morne Joliviere	97183	Les Abymes Cedex	16.23400	-61.52874			26971041400013
+finess:970112603	hopital	Centre d'Investigation Clinique Antilles-Guyane Inserm 14-24	C.H.U. de la Guadeloupe	Morne Joliviere	97183	Les Abymes	16.23400	-61.52874			26971041400013
 finess:970112793	hopital	Centre d'Imagerie Moléculaire de la Guadeloupe	C.H.U. de la Guadeloupe	Parc d'Activites  la Providence	97139	Les Abymes	16.26346	-61.50697			
-finess:970112868	hopital	Etablissement Public de Sante Mentale de la Guadeloupe	Epsm de la Guadeloupe	Rte de Chauvel	97158	Pointe a Pitre Cedex	16.24100	-61.53362			
+finess:970112868	hopital	Etablissement Public de Sante Mentale de la Guadeloupe	Epsm de la Guadeloupe	Rte de Chauvel	97158	Pointe a Pitre	16.24100	-61.53362			
 finess:970112884	hopital	Centre Hospitalier Universitaire - SSR	C.H.U. de la Guadeloupe		97139	Les Abymes	16.27113	-61.50536			
 finess:970113049	hopital	Chgr USLD - Site du Raizet	C.H.G. Jacques Salin	Morne Vergain	97139	Les Abymes	16.25520	-61.52451	05 90 21 37 70		
 finess:970113106	ehpad	EHPAD Chg Jacques Salin	C.H.G. Jacques Salin	Morne Vergain	97139	Les Abymes	16.25520	-61.52451	05 90 21 37 70		26971037200021
@@ -144,7 +144,7 @@ finess:970113791	domicile	Ds Gran Moun	Ds Gran Moun	Che Picot	97111	Morne a l Ea
 finess:970113817	domicile	Entraide Sociale et Familiale	Entraide Sociale et Familiale	13 Res Chantilly	97129	Lamentin	16.26539	-61.64296			75013764800028
 finess:970113833	domicile	E.U.R.l. Dervain	E.U.R.l. Dervain	3 R Lucien Dolmar	97170	Petit Bourg	16.19227	-61.59212	05 90 95 70 41		39787778800026
 finess:970113858	domicile	Famille Entraides Tous Types de Courses	F.E.T.T.C.	24 R Gosset	97110	Pointe a Pitre	16.23981	-61.53648	05 90 99 44 67		53859352600014
-finess:970113874	domicile	Gardes et Ménages	Gardes et Ménages	10 R Nassau	97162	Pointe a Pitre Cedex	16.23958	-61.53764	05 90 83 79 48		40260141300014
+finess:970113874	domicile	Gardes et Ménages	Gardes et Ménages	10 R Nassau	97162	Pointe a Pitre	16.23958	-61.53764	05 90 83 79 48		40260141300014
 finess:970113890	domicile	Glory	Glory	19 Fg Alexandre Isaac	97110	Pointe a Pitre	16.23693	-61.53143			75029271600016
 finess:970113957	domicile	Gran Moun An Nou	Gran Moun An Nou	92 R Abel Racon	97125	Bouillante	16.13106	-61.76965	05 90 98 31 67		50749939000015
 finess:970113973	domicile	Gwadakids	Family Spere	Pliane	97190	Le Gosier	16.20586	-61.49206	05 90 22 73 71		53419408900031

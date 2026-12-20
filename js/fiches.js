@@ -188,7 +188,7 @@ export function trajet(s, depuis) {
     },
   });
 }
-export const blocTrajet = (t, de, s) => html`<ul class="trajets"><li><b>${duree(t.voiture.minutes)}</b> en voiture <small>${km(t.voiture.km)}</small></li><li><b>${duree(t.velo.minutes)}</b> à vélo <small>estimation</small></li><li><b>${duree(t.pied.minutes)}</b> à pied <small>${km(t.pied.km)}</small></li></ul>
+export const blocTrajet = (t, de, s) => html`<ul class="trajets">${t.tc && html`<li><b>${duree(t.tc.minutes)}</b> en transports <small>${t.tc.lignes}</small></li>`}<li><b>${duree(t.voiture.minutes)}</b> en voiture <small>${km(t.voiture.km)}</small></li><li><b>${duree(t.velo.minutes)}</b> à vélo <small>estimation</small></li><li><b>${duree(t.pied.minutes)}</b> à pied <small>${km(t.pied.km)}</small></li></ul>
   <p><a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;origin=${de.lat.toFixed(3)},${de.lon.toFixed(3)}&amp;destination=${s.lat},${s.lon}">Voir les transports en commun</a> <small class="doux">(s'ouvre dans Google Maps, départ approximatif)</small></p>`;
 
 /* ---------- Élève ---------- */

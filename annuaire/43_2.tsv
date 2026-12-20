@@ -1,10 +1,10 @@
-finess:110000023	hopital	Centre Hospitalier Carcassonne Antoine Gayraud	CH Carcassonne	1060 Che de la Madeleine	11010	Carcassonne Cedex 9	43.21918	2.39989	04 68 24 20 10		26110002800149
-finess:110000189	hopital	CH Limoux Quillan Site de Limoux (Hop Proximite)	CH Limoux Quillan	17 R Madeleine Bres	11304	Limoux Cedex	43.05560	2.21961	04 68 74 67 04		26110008500016
-finess:110000247	hopital	Centre Hospitalier de Lezignan Corbieres (Hop Proximite)	CH Lezignan Corbieres	Bd Pasteur	11202	Lezignan Corbieres Cedex	43.19492	2.75855	04 68 27 79 20		26110007700013
+finess:110000023	hopital	Centre Hospitalier Carcassonne Antoine Gayraud	CH Carcassonne	1060 Che de la Madeleine	11010	Carcassonne	43.21918	2.39989	04 68 24 20 10		26110002800149
+finess:110000189	hopital	CH Limoux Quillan Site de Limoux (Hop Proximite)	CH Limoux Quillan	17 R Madeleine Bres	11304	Limoux	43.05560	2.21961	04 68 74 67 04		26110008500016
+finess:110000247	hopital	Centre Hospitalier de Lezignan Corbieres (Hop Proximite)	CH Lezignan Corbieres	Bd Pasteur	11202	Lezignan Corbieres	43.19492	2.75855	04 68 27 79 20		26110007700013
 finess:110002540	handicap_adultes	MAS de Malleville Pennautier	Afdaim ADAPEI 11	1 R Luis Ocana	11610	Pennautier	43.24708	2.32455	04 68 11 48 58		77555569100283
 finess:110002599	handicap_adultes	Maison d'Accueil Specialisee du Razes Asm	Ussap	Rte de Villelongue	11240	Alaigne	43.10060	2.09135	04 68 69 66 95		32086181800518
 finess:110002607	ehpad	EHPAD Antinea	SAS Residence Antinea	4 R Gerard Philippe	11200	Lezignan Corbieres	43.25122	2.65013	09 74 30 00 79		37979651900013
-finess:110002623	ehpad	EHPAD Résidence les Berges du Canal	SA Emeis - Siege Social	78 Rte Minervoise	11022	Carcassonne Cedex	43.22002	2.35557	04 68 77 75 00		40125156600857
+finess:110002623	ehpad	EHPAD Résidence les Berges du Canal	SA Emeis - Siege Social	78 Rte Minervoise	11022	Carcassonne	43.22002	2.35557	04 68 77 75 00		40125156600857
 finess:110002706	ehpad	EHPAD Saint Vincent de Paul	EHPAD Autonome St Vincent de Paul	10 Av du 24 Aout 1944	11160	Rieux Minervois	43.28205	2.58779	04 68 78 10 66		26110406100013
 finess:110002722	handicap_enfants	SESSAD de l'Alaric-Site de Trebes	APAJH 11	Rond -Point de l'Europe	11800	Trebes	43.20247	2.44335	04 68 79 33 36		37812847400533
 finess:110002763	ehpad	EHPAD Carmableu	SA Emeis - Siege Social	27 R Barbacane	11000	Carcassonne	43.20570	2.36044	04 68 25 70 70		40125156600865
@@ -34,7 +34,7 @@ finess:110004918	domicile	SAAD CIAS Corbieres Mediterranee de Sigean	CIAS Corbie
 finess:110004942	hopital	SSR les Quatre Fontaines KORIAN SAS la Pinede	SAS la Pinede	20 R Nicolas Leblanc	11100	Narbonne	43.15892	2.96843	04 68 48 23 52		41430920300035
 finess:110004967	ehpad	EHPAD les Romarins	CCAS Pennautier	8 Av Raymond Courriere	11610	Pennautier	43.24379	2.32352	04 68 11 10 30		26110314700029
 finess:110004991	handicap_adultes	Foyer d'Accueil Medicalise les Romarins Pennautier	CCAS Pennautier	8 Av R Courriere	11610	Pennautier	43.24379	2.32352	04 68 11 10 30		26110314700037
-finess:110005006	ehpad	EHPAD Pech Dalcy du CH de Narbonne (Ex USLD)	CH Narbonne	15 R Marcellin Boule	11108	Narbonne Cedex	43.16002	2.96747	04 68 42 66 00		26110010100201
+finess:110005006	ehpad	EHPAD Pech Dalcy du CH de Narbonne (Ex USLD)	CH Narbonne	15 R Marcellin Boule	11108	Narbonne	43.16002	2.96747	04 68 42 66 00		26110010100201
 finess:110005097	domicile	Service Prestataire Aide Domicile CIAS Ccrlcm	CIAS Lezignanaise Corbieres Minervois	48 Av Charles Cros	11200	Lezignan Corbieres	43.18776	2.75834	04 68 27 03 35		20001946100025
 finess:110005113	domicile	SAAD ADMR Carcassonne	Federation ADMR de l'Aude	45 R de Lorraine	11000	Carcassonne	43.21660	2.35713	04 68 10 80 20		37964592200095
 finess:110005238	ehpad	EHPAD Via Minerva Villalier	Assoc Via Senior	1 R Alphonse Daudet	11600	Villalier	43.25537	2.41280	04 68 10 57 00		44999244500030
@@ -50,13 +50,13 @@ finess:110005782	ehpad	EHPAD Chenier CH de Limoux Quillan	CH Limoux Quillan	27 A
 finess:110005824	ehpad	EHPAD l'Oustal de Talairan Asei	Asei	1 Che Saint Vincent	11220	Talairan	43.04734	2.66009	04 68 75 60 60		77558122601177
 finess:110005865	handicap_adultes	Ussap-EANM la Colline de Luguel	Ussap	34 Che de Luguel	11300	Limoux	43.05729	2.23176	04 68 31 95 95		32086181800732
 finess:110005949	handicap_adultes	MAS le Jardin Extraordinaire Handicap Psychique	Ussap	6 R Charles Darwin	11100	Narbonne	43.16051	2.96696	04 68 70 17 00		32086181800575
-finess:110006137	hopital	USLD les Rives d'Ode CH Carcassonne (Ex Pont Vieux)	CH Carcassonne	2 R Joseph Anglade	11010	Carcassonne Cedex 9	43.20212	2.32895	04 68 24 20 09		26110002800131
+finess:110006137	hopital	USLD les Rives d'Ode CH Carcassonne (Ex Pont Vieux)	CH Carcassonne	2 R Joseph Anglade	11010	Carcassonne	43.20212	2.32895	04 68 24 20 09		26110002800131
 finess:110006236	domicile	Saadf Gdaaf Service Tisf -Maesf	Gdaaf	4 Imp des Caroubiers	11000	Carcassonne	43.22290	2.36401	04 68 85 16 59		51368138700033
 finess:110006392	hopital	Hj Psy Gen Lezignan	Ussap	4 R Camille Desmoulins	11200	Lezignan Corbieres	43.20259	2.75971	04 68 45 52 51		32086181800492
 finess:110006996	hopital	Hj Adult-Ssc Alcoologie Narbonne	CH Narbonne	911 R Mascara	11100	Narbonne	43.18604	2.99679	04 68 42 68 35		26110010100250
 finess:110007002	handicap_adultes	MAS Pech de Montredon (Ex la Pinede)	Afdaim ADAPEI 11	520 Av du Col de Chevre	11100	Montredon des Corbieres	43.18167	2.93275	04 68 58 67 07		77555569100341
 finess:110007010	hopital	Hj Ssc Beal Carcassonne	Ussap	1 All des Jardins du Beal	11000	Carcassonne	43.20679	2.35983	04 68 10 24 00		32086181800567
-finess:110007044	domicile	Saas CIAS Carca Agglo Solidarite	CIAS Carcassonne Agglo Solidarite	1 R Pierre Germain	11890	Carcassonne Cedex 9	43.21297	2.35794	04 68 72 77 32		20003692900038
+finess:110007044	domicile	Saas CIAS Carca Agglo Solidarite	CIAS Carcassonne Agglo Solidarite	1 R Pierre Germain	11890	Carcassonne	43.21297	2.35794	04 68 72 77 32		20003692900038
 finess:110007119	ehpad	EHPAD Dominique Ribes	Association N.d de Liesse	23 Mail Dal Bosc	11590	Ouveillan	43.29170	2.96627	04 68 44 06 41		52910871400021
 finess:110007705	handicap_enfants	SESSAD Tsa	GCSMS Coop'a 11	3 R Paul Scaron	11000	Carcassonne	43.21252	2.33408	04 68 71 16 61		82760793800012
 finess:110007929	handicap_enfants	Uema de l'IME la Solo	APAJH 11	La Solo	11170	Cenne Monesties	43.32837	2.12300	04 68 25 17 43		37812847400517
@@ -123,7 +123,7 @@ finess:110780293	handicap_enfants	Institut Medico Educatif Capendu	APAJH 11	7 R 
 finess:110780343	handicap_enfants	Ditep Saint Pierre Millegrand	Association St Pierre Mille Possibles	Rte de Marseillette	11800	Trebes	43.20939	2.44311	04 68 78 77 18		90764600400065
 finess:110780392	handicap_enfants	IME les Hirondelles- Site Limoux	Afdaim ADAPEI 11	30 Che de Luguel	11300	Limoux	43.05579	2.23105	04 68 31 13 96		77555569100093
 finess:110780426	protection	Maison d Enfants Caract. Soc. a.d.P.E.P. Lezignan Corbieres	A.d.P.E.P.	1 R Georges Freche	11200	Lezignan Corbieres	43.18270	2.75827	04 68 27 90 65		77555567500245
-finess:110780483	hopital	Polyclinique Montreal Carcassonne	SAS Polycl Montreal	Rte de Bram	11890	Carcassonne Cedex 9	43.22083	2.30621	04 68 11 53 53		31578452000019
+finess:110780483	hopital	Polyclinique Montreal Carcassonne	SAS Polycl Montreal	Rte de Bram	11890	Carcassonne	43.22083	2.30621	04 68 11 53 53		31578452000019
 finess:110780541	handicap_enfants	IME Hirondelles Carcassonne et Annexe Villeneuve la Comptal	Afdaim ADAPEI 11	Av Maurice Grignon	11610	Pennautier	43.24333	2.32072	04 68 25 33 35		77555569100333
 finess:110780749	ehpad	EHPAD Jean Loubes de Fanjeaux	EHPAD  Pubic Autonome Jean Loubes	12 Che de la Cassaigne	11270	Fanjeaux	43.18877	2.03180	04 68 24 70 37		26110006900010
 finess:110780756	ehpad	Residence de la Malepere	EHPAD Autonome de Montreal d'Aude	2 Av des Tins	11290	Montreal	43.19422	2.13954	04 68 76 20 53		26110009300010
@@ -138,7 +138,7 @@ finess:110781184	handicap_adultes	ESAT Atelier de Lordat Bram	Assoc les Cedres	1
 finess:110781192	handicap_adultes	ESAT l'Envol Rieux Minervois	Afdaim ADAPEI 11	Chemin de la Campagnette	11160	Rieux Minervois	43.28173	2.57957	04 68 78 10 94		77555569100036
 finess:110781200	handicap_adultes	ESAT l'Envol Pennautier	Afdaim ADAPEI 11	Av Maurice Grignon	11610	Pennautier	43.24333	2.32072	04 68 25 60 13		77555569100051
 finess:110781226	ehpad	EHPAD Iena CH Carcassonne	CH Carcassonne	78 All d'Iena	11000	Carcassonne	43.21721	2.34530	04 68 24 34 00		26110002800040
-finess:110781283	hopital	USLD Pech d'Alcy CH Narbonne Pole Gerontologique de la Coupe	CH Narbonne	15 R Marcellin Boule	11108	Narbonne Cedex	43.16002	2.96747	04 68 42 66 00		26110010100193
+finess:110781283	hopital	USLD Pech d'Alcy CH Narbonne Pole Gerontologique de la Coupe	CH Narbonne	15 R Marcellin Boule	11108	Narbonne	43.16002	2.96747	04 68 42 66 00		26110010100193
 finess:110781291	hopital	Clinique Psychiatrique Sainte Therese CH Narbonne	CH Narbonne	R Simon Castan	11100	Narbonne	43.18690	2.99388	04 68 42 62 60		26110010100029
 finess:110782844	ehpad	EHPAD Bethanie Accueil	Assoc Bethanie Accueil	27 R Ernest Renan	11000	Carcassonne	43.21400	2.33738	04 68 25 14 60		38762700300016
 finess:110782851	ehpad	EHPAD Saint Vincent	Itinova	Av de Ramel	11170	Montolieu	43.30505	2.21659	04 68 24 89 93		77564661500655
@@ -165,7 +165,7 @@ finess:110787108	protection	Adaff Centre Maternel Foyer Narbonne la Passerelle	A
 finess:110787124	domicile	Saas Narbonne Rural	CIAS Narbonne Rural	17 Av de Louate	11100	Montredon des Corbieres	43.18474	2.93270	04 68 45 59 33		20002987400076
 finess:110787256	hopital	Hc Hdj Ea Elise Elise Saunier Narbonne	CH Narbonne	10 R Henri Dunant	11100	Narbonne	43.17978	2.99801	04 68 42 62 71		26110010100102
 finess:110787348	ehpad	EHPAD Madeleine Bres (Necker Bichat Ex USLD)	CH Limoux Quillan	17 R Madeleine Bres	11300	Limoux	43.05560	2.21961	04 68 74 67 04		26110008500032
-finess:110787363	hopital	Centre Long Sejour du Centre Hospitalier Lezignan Corbieres	CH Lezignan Corbieres	Bd Pasteur	11202	Lezignan Corbieres Cedex	43.19492	2.75855	04 68 27 79 20		26110007700047
+finess:110787363	hopital	Centre Long Sejour du Centre Hospitalier Lezignan Corbieres	CH Lezignan Corbieres	Bd Pasteur	11202	Lezignan Corbieres	43.19492	2.75855	04 68 27 79 20		26110007700047
 finess:110787397	handicap_enfants	SESSAD les Hirondelles Carcassonne	Afdaim ADAPEI 11	76 All d' Iena	11000	Carcassonne	43.21606	2.34526	04 68 72 45 77		77555569100309
 finess:110787538	ehpad	EHPAD Las Fountetos	EHPAD Las Fountetos	R Bernat Marti	11310	Saissac	43.36344	2.16045	04 68 24 46 06		20005524200016
 finess:110787777	ehpad	EHPAD Lo Portanel	SARL Lo Portanel	R de l'Alicante	11120	St Marcel sur Aude	43.24497	2.92233	04 68 93 41 50		34787681500015
@@ -186,7 +186,7 @@ finess:110791597	ehpad	EHPAD Chateau la Bourgade	SAS le Chateau de la Bourgade	R
 finess:110791910	handicap_enfants	IME les Hirondelles -Aj Ase /Handicap Lva	Afdaim ADAPEI 11	2 Chemin de la Gravette	11290	Lavalette	43.18164	2.26586			
 finess:110791936	handicap_enfants	Dar College Jules Verne	Association St Pierre Mille Possibles	21 Bd I et Frederic Joliot Curie	11000	Carcassonne	43.21500	2.36922			
 finess:120001888	hopital	Hj Adult Fournol St Affrique	CH Millau	265 Av Maurice Fournol	12400	St Affrique	43.95349	2.89532	05 65 49 70 22		26120014100131
-finess:120004668	hopital	Centre Hospitalier Emile Borel Saint Affrique	CH St Affrique	88 Av Dr Lucien Galtier	12402	St Affrique Cedex	43.95814	2.87453	05 65 49 71 52		26120015800010
+finess:120004668	hopital	Centre Hospitalier Emile Borel Saint Affrique	CH St Affrique	88 Av Dr Lucien Galtier	12402	St Affrique	43.95814	2.87453	05 65 49 71 52		26120015800010
 finess:120004916	domicile	Service d'Aide aux Personnes de Belmont/ Rance	Federation Departementale ADMR Aveyron		12370	Belmont sur Rance	43.81696	2.75255	05 65 77 22 22		
 finess:120005020	domicile	SAAD Al ADMR 7 Vallons	Federation Departementale ADMR Aveyron	5 Pl de la Mairie	12550	Coupiac	43.95458	2.58043	05 65 77 22 22		
 finess:120005921	domicile	SAAD CIAS Camares	CIAS Monts Rance et Rougier de Camares	11 Gr Rue	12360	Camares	43.82169	2.87849	05 65 98 15 20		26120667600023
@@ -202,7 +202,7 @@ finess:120782503	ehpad	EHPAD la Misericorde	Ass les Amis de la Misericorde	10 R 
 finess:120783543	residence	Residence Autonomie Foyer Logement de Saint Affrique	Ass Bienfaisance et Gestion	10 Bd de la Capelle	12400	St Affrique	43.95487	2.89031	05 65 99 03 96		31525359100012
 finess:120783725	domicile	SSIAD Mutualite Francaise Aveyron de St Sernin sur Rance	Mutualite Francaise Aveyron	Rte de Sainte Afrique	12380	St Sernin sur Rance	43.88225	2.60238	05 65 99 65 70		44249119700210
 finess:120783741	handicap_adultes	Maison d'Accueil Specialisee de Belmont sur Rance	Abseah	Le Bourg	12370	Belmont sur Rance	43.81696	2.75255	05 65 98 09 25		77669289900052
-finess:120783915	domicile	SSIAD Mutualite Francaise Aveyron de Sainte Afrique	Mutualite Francaise Aveyron	23 Pl de la Liberte	12402	St Affrique Cedex	43.95867	2.88703	05 65 98 14 50		44249119700194
+finess:120783915	domicile	SSIAD Mutualite Francaise Aveyron de Sainte Afrique	Mutualite Francaise Aveyron	23 Pl de la Liberte	12402	St Affrique	43.95867	2.88703	05 65 98 14 50		44249119700194
 finess:120784178	hopital	USLD de Vabres l'Abbaye CH Saint Affrique	CH St Affrique	88 Av du Docteur Lucien Galtier	12400	St Affrique	43.95735	2.87544	05 65 49 70 11		26120015800069
 finess:120784525	handicap_adultes	Foyer d'Hebergement Belmont sur Rance	Abseah	Le Bourg	12370	Belmont sur Rance	43.81696	2.75255	05 65 98 09 25		77669289900045
 finess:120784756	handicap_adultes	EANM de la Plaine -Belmont sur Rance	Abseah	Le Bourg	12370	Belmont sur Rance	43.81696	2.75255	05 65 98 09 25		77669289900060
@@ -248,26 +248,26 @@ finess:810000216	handicap_enfants	Institut Medico Educatif Alain de Chanterac	Ag
 finess:810000224	hopital	Clinique Claude Bernard Ctre Medico Chirurgical Obstetrical	SAS Cmco Claude Bernard	1 R Pere Colombier	81000	Albi	43.93077	2.16423	05 63 77 77 62		08692039400011
 finess:810000232	hopital	Centre Mutualiste de Reeducation Fonctionnelle d'Albi	VYV 3 Terres d'Oc	R Angely Cavaille	81000	Albi	43.92645	2.13322	05 63 45 70 50		77571167400140
 finess:810000307	handicap_enfants	Ditep le Briol	Etablissement Public le Briol	32 Avenue d'Albi	81100	Castres	43.61559	2.23696	05 63 37 60 20		26810007000013
-finess:810000323	handicap_enfants	Institut d'Education Motrice de Lardaille Site de Castres	Asei	Bd Marechal Lyautey	81103	Castres Cedex	43.60656	2.25610	05 63 72 61 40		77558122600203
+finess:810000323	handicap_enfants	Institut d'Education Motrice de Lardaille Site de Castres	Asei	Bd Marechal Lyautey	81103	Castres	43.60656	2.25610	05 63 72 61 40		77558122600203
 finess:810000364	ehpad	EHPAD le Parc Albi	Association Albigeoise d'Assistance	1 R Justin Alibert	81000	Albi	43.92182	2.14294	05 63 54 15 08		77718541400029
 finess:810000414	ehpad	EHPAD Saint Vincent de Paul Lacaune	CIAS C. Commune M. de Lacaune et M. HL	R de la Balme	81230	Lacaune	43.70825	2.69037	05 63 37 05 67		20009658400020
 finess:810000430	handicap_enfants	Institut Medico Educatif l'Echapee Verte	Anras	78 Av de Loirat	81000	Albi	43.93205	2.15603	05 63 48 75 60		30587411700271
 finess:810000463	ehpad	EHPAD les Arcades Dourgne	Association Cantonale de la M.R	1 R des Couteliers	81110	Dourgne	43.48437	2.13983	05 63 50 31 37		77721373700011
-finess:810000505	hopital	Centre Hospitalier Albi	CH Albi	22 Bd Sibille	81013	Albi Cedex 9	43.92600	2.14296	05 63 47 47 47		26810001300013
-finess:810000521	hopital	CH Intercommunal Castres Mazamet Site Pays d'Autan Castres	Chic Castres Mazamet	6 Av de la Montagne Noire	81108	Castres Cedex	43.56659	2.26361	05 63 71 63 71		26810005400181
+finess:810000505	hopital	Centre Hospitalier Albi	CH Albi	22 Bd Sibille	81013	Albi	43.92600	2.14296	05 63 47 47 47		26810001300013
+finess:810000521	hopital	CH Intercommunal Castres Mazamet Site Pays d'Autan Castres	Chic Castres Mazamet	6 Av de la Montagne Noire	81108	Castres	43.56659	2.26361	05 63 71 63 71		26810005400181
 finess:810000547	hopital	CH Intercommunal Castres Mazamet Site Mazamet	Chic Castres Mazamet	10 Bd Raymond d'Hautpoul	81200	Mazamet	43.49506	2.36987	05 63 97 50 50		26810005400116
 finess:810001578	handicap_adultes	Foyer de Vie  les Buissonnets	Association les Buissonnets	Che de la Rougearie	81200	Aussillon	43.50870	2.35516	05 63 61 01 24		30589638300018
 finess:810001800	handicap_adultes	ESAT Valerie Bonafe Montredon Labessonnie	APAJH Tarn	138 Che de Cabrilles	81360	Montredon Labessonnie	43.71751	2.24095	06 58 99 25 28		30169125900156
 finess:810001867	ehpad	EHPAD le Pre Fleuri Servies	Societe Economie Mixte Cariveno	258 Rte de l'Eglise	81220	Servies	43.66167	2.02827	05 63 82 16 00		40284579600026
 finess:810001982	ehpad	EHPAD Residence du Mailhol Lacrouzette	CCAS  Lacrouzette	46 Av de Castres	81210	Lacrouzette	43.65998	2.34539	05 63 70 42 30		41486309200014
 finess:810002014	protection	Complexe Educatif et Professionnel St.Jean du Caussels	Anras	2 R Pere Colombier	81000	Albi	43.93090	2.16443	05 63 77 30 60		30587411700164
-finess:810002022	hopital	Centre Hospitalier Specialise Pierre Jamet Albi	Fondation Bon Sauveur d'Alby	7 R Lavaziere	81025	Albi Cedex 9	43.92007	2.14732	05 63 48 48 48		32066261200037
+finess:810002022	hopital	Centre Hospitalier Specialise Pierre Jamet Albi	Fondation Bon Sauveur d'Alby	7 R Lavaziere	81025	Albi	43.92007	2.14732	05 63 48 48 48		32066261200037
 finess:810002097	ehpad	EHPAD Mr Departementale Saint Pierre de Trivisy	Etablissement Public Departemental	Pl Marie-Elisabeth Cavailhes	81330	St Pierre de Trivisy	43.76115	2.43497	05 63 50 42 19		26810010400010
 finess:810002121	protection	Maison d'Enfants a Caractere Social Foyer Protestant	Association du Foyer Protestant	7 R Pasteur Hubac	81100	Castres	43.60348	2.22889	05 63 62 58 14		77721006300049
 finess:810002170	handicap_adultes	Foyer de Vie Braconnac les Ormes	Federation des APAJH	Che de Braconnac	81440	Jonquieres	43.66378	2.14224	05 63 82 10 70		78457968200492
-finess:810002188	handicap_enfants	Centre Specialise pour Deficients Auditifs Albi	Fondation Bon Sauveur d'Alby	1 R Lavaziere	81025	Albi Cedex 9	43.92007	2.14732	05 63 48 48 11		32066261200060
+finess:810002188	handicap_enfants	Centre Specialise pour Deficients Auditifs Albi	Fondation Bon Sauveur d'Alby	1 R Lavaziere	81025	Albi	43.92007	2.14732	05 63 48 48 11		32066261200060
 finess:810002196	handicap_adultes	Asei - Foyer de Vie la Traverse Site de Serenac	Asei	2 Rte du Stade	81350	Serenac	43.97266	2.33560	05 63 56 43 70		77558122601979
-finess:810002238	handicap_adultes	MAS Marie Alle	Fondation Bon Sauveur d'Alby	7 R de Lavaziere	81025	Albi Cedex 9	43.92007	2.14732	05 63 48 51 40		
+finess:810002238	handicap_adultes	MAS Marie Alle	Fondation Bon Sauveur d'Alby	7 R de Lavaziere	81025	Albi	43.92007	2.14732	05 63 48 51 40		
 finess:810002378	handicap_adultes	Etablissement et Service d'Aide par le Travail Chantecler	Agapei	Rte de Dourgne	81580	Soual	43.54038	2.12064	05 63 82 22 00		52978422500474
 finess:810002469	ehpad	EHPAD les Jardins d'Escudie Albi	SA Emeis - Siege Social	25 R Louis Joly	81000	Albi	43.91389	2.14465	05 67 67 60 00		
 finess:810003418	ehpad	EHPAD la Renaudie CH Albi	CH Albi	147 R Docteur Boussieres	81000	Albi	43.93709	2.17408	05 63 47 47 04		26810001300021
@@ -290,10 +290,10 @@ finess:810003889	ehpad	EHPAD les Quietudes Lautrec	Association les Quietudes	16 
 finess:810003897	ehpad	EHPAD Saint Vincent Sainte Croix Soreze	CCAS Soreze	23 R Balette	81540	Soreze	43.45319	2.06710	05 63 74 42 00		26810117700023
 finess:810003921	ehpad	EHPAD Notre Dame de Touscayrats Verdalle	Association Ages Sans Frontieres	Touscayrats	81110	Verdalle	43.50605	2.18093	05 63 50 36 89		41109795900018
 finess:810003970	handicap_enfants	Institut Medico Educatif Lostanges	APAJH Tarn	1244 Rte de Lostanges	81710	Naves	43.56819	2.24146	05 63 72 68 00		30169125900172
-finess:810004028	hopital	Centre de Planification et d'Education Familiale	CH Albi	Av Boussac	81013	Albi Cedex 9	43.92509	2.14454	05 63 47 42 85		26810001300070
+finess:810004028	hopital	Centre de Planification et d'Education Familiale	CH Albi	Av Boussac	81013	Albi	43.92509	2.14454	05 63 47 42 85		26810001300070
 finess:810004036	hopital	Centre de Planification Familiale Consultations Externes	Chic Castres Mazamet	43 R Victor Hugo	81100	Castres	43.60382	2.23863	05 63 59 24 00		26810005400017
 finess:810004044	ehpad	EHPAD la Meridienne Serenac	Association Bethanie	8 R de la Meridienne	81350	Serenac	43.96419	2.33810	05 63 53 84 00		32572321100034
-finess:810004184	handicap_enfants	Centre d'Action Medico Sociale Precoce Specialise Albi	Fondation Bon Sauveur d'Alby	1 R de Lavaziere	81025	Albi Cedex 9	43.92135	2.14672	05 63 48 48 48		32066261200052
+finess:810004184	handicap_enfants	Centre d'Action Medico Sociale Precoce Specialise Albi	Fondation Bon Sauveur d'Alby	1 R de Lavaziere	81025	Albi	43.92135	2.14672	05 63 48 48 48		32066261200052
 finess:810004200	hopital	Clinique Smr KORIAN le Chateau (Ex Chateau de Cahuzac)	SAS KORIAN Sante	Pl du Bourg	81540	Cahuzac	43.47086	2.07795	05 63 74 10 01		65552024500151
 finess:810004499	handicap_adultes	Maison d'Accueil Specialisee les Genets	Agapei	6 All Georges Raffanel	81130	Cagnac les Mines	43.96807	2.13422	05 63 53 91 11		52978422500300
 finess:810004762	domicile	SSIAD Umt Mutualite Terres d'Oc Louis Foulquie -Albi	VYV 3 Terres d'Oc	202 Av de Pelissier	81000	Albi	43.95022	2.13964	05 63 43 26 26		77571167400918
@@ -319,7 +319,7 @@ finess:810007773	domicile	SAAD - ADMR - Carlus	Association Locale ADMR - Carlus	
 finess:810007823	domicile	SAAD ADMR de Castres-Campans	Ass ADMR de Castres-Campans	Place du 1er Mai	81100	Castres	43.60177	2.24839	06 30 74 74 21		77721127700036
 finess:810007856	domicile	SAAD  ADMR - Cambon-Cunac	Association Locale ADMR - Cambon-Cunac		81990	Cunac	43.92836	2.22178	05 63 47 53 30		32242517400016
 finess:810007906	domicile	SAAD ADMR-Servies Guitalens l'Albarede	Ass ADMR Guitalens l'Albarede	Pl du 19 Mars 1962	81220	Guitalens l Albarede	43.64386	2.04493	05 63 75 39 26		34360440100038
-finess:810007948	ehpad	EHPAD les Monges	Chic Castres Mazamet	12 R des Monges	81108	Castres Cedex	43.60645	2.23230	05 63 71 63 01		26810005400165
+finess:810007948	ehpad	EHPAD les Monges	Chic Castres Mazamet	12 R des Monges	81108	Castres	43.60645	2.23230	05 63 71 63 01		26810005400165
 finess:810007971	domicile	SAAD ADMR - Laboutarie	Association Locale ADMR - Laboutarie		81120	Laboutarie	43.78352	2.12006	05 63 33 49 04		77722682000010
 finess:810008003	domicile	SAAD ADMR Labruguiere	Ass ADMR de Labruguiere	8 R du Quatre Septembre	81290	Labruguiere	43.53970	2.26261	05 63 50 84 63		32242519000046
 finess:810008037	domicile	SAAD ADMR - Lacaune	Association Locale ADMR - Lacaune	21 Av de Nauroy	81230	Lacaune	43.70726	2.69538	05 63 37 01 12		30328443400022
@@ -362,8 +362,8 @@ finess:810009985	handicap_enfants	Service d'Education Speciale et de Soins a Dom
 finess:810009993	handicap_enfants	Service d'Education Speciale et de Soins a Dom le Loirat	Agapei	17 R Berne Lagarde	81000	Albi	43.93098	2.15482	05 63 53 74 40		52978422500375
 finess:810010090	domicile	SSIAD ADMR Montagne et Sidobre	Ass Ssiadpa ADMR Montagne et Sidobre	143 Rte de l'Agout	81260	Le Bez	43.63727	2.48048	05 63 73 45 08		43931720700025
 finess:810010116	handicap_adultes	EANM Réalmontais	APAJH Tarn	13 R Croix d Albi	81120	Realmont	43.78511	2.19021	05 63 45 27 84		30169125900164
-finess:810010132	handicap_enfants	Service de Soutien a l'Educ Familiale et a la Scolarisation	Fondation Bon Sauveur d'Alby	1 R Lavaziere	81025	Albi Cedex 9	43.92007	2.14732	05 63 48 48 11		32066261200060
-finess:810010140	handicap_enfants	Centre d'Action Medico Sociale Precoce de Castres	Asei	Bd Marechal Lyautey	81103	Castres Cedex	43.60656	2.25610	05 63 72 61 40		77558122601045
+finess:810010132	handicap_enfants	Service de Soutien a l'Educ Familiale et a la Scolarisation	Fondation Bon Sauveur d'Alby	1 R Lavaziere	81025	Albi	43.92007	2.14732	05 63 48 48 11		32066261200060
+finess:810010140	handicap_enfants	Centre d'Action Medico Sociale Precoce de Castres	Asei	Bd Marechal Lyautey	81103	Castres	43.60656	2.25610	05 63 72 61 40		77558122601045
 finess:810010157	handicap_enfants	Centre d'Action Medico Sociale Precoce Polyvalent Albi	Fondation Bon Sauveur d'Alby	Av Georges Clemenceau	81000	Albi	43.91692	2.14977	05 63 48 55 40		
 finess:810010173	ehpad	Edenis les Terrasses du Pastel	Association Edenis	13 Ham de la Cayrie	81990	Puygouzon	43.89102	2.16970	05 63 46 30 00		33479505100419
 finess:810010223	ehpad	EHPAD les Jardins de Jouvence Albi	SA Emeis - Siege Social	10 R de Berne Lagarde	81000	Albi	43.93122	2.15425	05 63 48 65 65		40125156600782
@@ -446,14 +446,14 @@ finess:810099416	domicile	SAAD ADMR Federation Departementale 81	Federation ADMR
 finess:810099788	ehpad	EHPAD de la Villegiale Saint Jacques	Chic Castres Mazamet	15 Pl Carnot	81100	Castres	43.60514	2.24495	05 63 71 63 02		26810005400041
 finess:810099796	handicap_adultes	Foyer d'Hebergement pour Handicapes Chantecler	Agapei	Rte de Dourgne	81580	Soual	43.54038	2.12064	05 63 82 22 00		
 finess:810099804	ehpad	EHPAD Louise Anceau Albi	Itinova	7 R de Lavaziere	81000	Albi	43.92007	2.14732	05 81 27 71 82		77564661500879
-finess:810099838	hopital	Centre Hospitalier Intercommunal Site des Monges Castres	Chic Castres Mazamet	12 R des Monges	81108	Castres Cedex	43.60645	2.23230	05 63 71 63 01		26810005400090
+finess:810099838	hopital	Centre Hospitalier Intercommunal Site des Monges Castres	Chic Castres Mazamet	12 R des Monges	81108	Castres	43.60645	2.23230	05 63 71 63 01		26810005400090
 finess:810099853	handicap_adultes	Fh Castres	Federation des APAJH	9 R des Porches	81100	Castres	43.60112	2.24487	05 63 62 02 62		78457968203041
 finess:810099994	handicap_adultes	Foyer d'Hebergement Albi-Jarlard	Agapei	71 R Andre Ampere	81000	Albi	43.92649	2.19253	05 63 46 14 00		52978422500326
 finess:810100024	domicile	Service de Soins Infirmiers a Domicile CH Albi	CH Albi	Av Boussac	81000	Albi	43.92509	2.14454	05 63 47 43 99		26810001300088
 finess:810100206	ehpad	EHPAD la Residence du Midi	Chic Castres Mazamet	Bd Raymond d'Hautpoul	81200	Mazamet	43.49560	2.36975	05 63 97 50 50		26810005400124
 finess:810100214	hopital	Centre de Planification et d'Education Familiale	Chic Castres Mazamet	Bd Raymond d'Hautpoul	81200	Mazamet	43.49560	2.36975	05 63 97 50 50		26810005400132
 finess:810100255	handicap_adultes	EANM Castrais	APAJH Tarn	175 Che de Villegagne	81100	Castres	43.58441	2.23039	05 63 72 68 00		30169125900040
-finess:810100297	hopital	Unite Soins Longue Duree Centre Hospitalier Albi	CH Albi	22 Bd Sibille	81013	Albi Cedex 9	43.92600	2.14296	05 63 47 43 06		26810001300096
+finess:810100297	hopital	Unite Soins Longue Duree Centre Hospitalier Albi	CH Albi	22 Bd Sibille	81013	Albi	43.92600	2.14296	05 63 47 43 06		26810001300096
 finess:810100370	hopital	Unite Soins Longue Duree Site Mazamet Chic Castres Mazamet	Chic Castres Mazamet	R de la Paix	81200	Aussillon	43.50194	2.36086	05 63 97 74 01		26810005400140
 finess:810100396	protection	Maison d'Enfants a Caractere Social Saint Jean	Anras	65 Av de Lattre Tassigny	81000	Albi	43.92731	2.14636	05 63 48 42 80		30587411700156
 finess:810100446	ehpad	EHPAD Cabirac Angles	CCAS  Angles	Che du Cabirac	81260	Angles	43.56711	2.56299	05 63 73 39 00		26810143300020
@@ -464,7 +464,7 @@ finess:810100552	ehpad	EHPAD Residence du Palais  Albi	Fondation Perce Neige	14 
 finess:810100776	ehpad	EHPAD Agir Castres	Ass Gerontologique Inter-Regionale	34 R Camille Rabaud	81100	Castres	43.60676	2.23863	05 63 72 20 40		49222677400015
 finess:810100800	handicap_adultes	ESAT Chantecler Site de Castres	Agapei	8 R Henry le Chatelier	81100	Castres	43.59052	2.19438	05 63 82 22 00		52978422500458
 finess:810100867	ehpad	EHPAD Sainte Agnes Montredon Labessonnie	Association Ages Sans Frontieres	5 Rte de Saint-Pierre	81360	Montredon Labessonnie	43.72027	2.32841	05 63 75 18 31		41109795900042
-finess:810100883	hopital	Unite Soins Longue Duree Site Castres Chic Castres Mazamet	Chic Castres Mazamet	12 R des Monges	81108	Castres Cedex	43.60645	2.23230	05 63 71 63 01		26810005400108
+finess:810100883	hopital	Unite Soins Longue Duree Site Castres Chic Castres Mazamet	Chic Castres Mazamet	12 R des Monges	81108	Castres	43.60645	2.23230	05 63 71 63 01		26810005400108
 finess:810100917	residence	Residence Elie Gasc	Ass Foyers Logements Aines de Soual	4 Che de Soulet	81580	Soual	43.55720	2.11554	05 63 75 51 91		34870776100014
 finess:810100958	ehpad	EHPAD Belcantou Trebas	Asso. Maison de Retraite de Trebas	Imp de la Gare	81340	Trebas	43.94465	2.47899	05 63 55 84 09		34512222000014
 finess:810100974	ehpad	EHPAD KORIAN les Bles d'Or Castelnau de Levis	Les Bles d'Or	La Mouliniere	81150	Castelnau de Levis	43.93810	2.08354	05 63 47 68 00		34739769700017
@@ -473,7 +473,7 @@ finess:810101170	hopital	Clinique Toulouse Lautrec	SAS Cl Toulouse Lautrec	2 R J
 finess:810101204	residence	Maison Accueil Rurale Personnes Agees Lou Castelou	Association de la Marpa	25 R de l'Eglise	81430	Villefranche d Albigeois	43.89630	2.33286	05 63 55 39 79		38122103500011
 finess:810101253	ehpad	EHPAD les Grands Chenes Saix	SAS Themis les Grands Chenes	318 Che des Amoureux	81710	Saix	43.58806	2.16718	05 63 72 11 38		34440055100018
 finess:810101295	hopital	Chs Jamet Hj Ea Adagio Albi	Fondation Bon Sauveur d'Alby	20 R de la Rachoune	81000	Albi	43.91867	2.15416	05 63 48 48 66		32066261200102
-finess:810101329	hopital	Chs Pierre Jamet Psychogeriatrie Albi	Fondation Bon Sauveur d'Alby	7 R Lavaziere	81025	Albi Cedex 9	43.92007	2.14732	05 63 48 48 63		32066261200128
+finess:810101329	hopital	Chs Pierre Jamet Psychogeriatrie Albi	Fondation Bon Sauveur d'Alby	7 R Lavaziere	81025	Albi	43.92007	2.14732	05 63 48 48 63		32066261200128
 finess:810101345	hopital	Hj Cmp Cattg Adultssc Corporal Castres	CH Lavaur	109 Che du Corporal	81100	Castres	43.60099	2.22473	05 63 72 65 30		26810008800171
 finess:810101444	hopital	Polyclinique du Sidobre	SA Polycl du Sidobre	Che de St Hippolyte	81100	Castres	43.59708	2.26977	05 63 71 88 88		32573091900033
 finess:810101469	residence	Residence Olga Ducoudray	Fondation Perce Neige	8 R Toulouse Lautrec	81000	Albi	43.92704	2.14371	05 63 47 17 00		
@@ -674,7 +674,7 @@ mairie:58ff714d-763f-4b90-a830-aede05b669dd	mairie	Mairie de Aigne		8-10 place d
 mairie:59114bc2-a905-4fa1-aba7-fbf90232e25d	mairie	Mairie de Saint-Sernin-sur-Rance		1 place Bourguebus	12380	Saint-Sernin-sur-Rance	43.88526	2.60411	05 65 99 62 84	mairie@st-sernin.fr	21120248600018
 mairie:5a456c72-e9f6-4d2b-84cb-6f44da2b115c	mairie	Mairie de Capendu		16 place de la Mairie	11700	Capendu	43.18440	2.55799	04 68 79 15 16		21110068000019
 mairie:5bbd611f-3afa-489b-9b17-dbbda75ba40d	mairie	Mairie de Routier		12 avenue Madailhan	11240	Routier	43.10720	2.12737	04 68 69 02 73	routier5@wanadoo.fr	21110328800018
-mairie:5bcd6bfa-d222-4e9d-bbc1-a4fcc0cb0d17	mairie	Mairie de Castres		1 rue de l'Hôtel-de-Ville	81100	Castres Cedex	43.60392	2.24136	05 63 71 58 58	mairie@ville-castres.fr	21810065900018
+mairie:5bcd6bfa-d222-4e9d-bbc1-a4fcc0cb0d17	mairie	Mairie de Castres		1 rue de l'Hôtel-de-Ville	81100	Castres	43.60392	2.24136	05 63 71 58 58	mairie@ville-castres.fr	21810065900018
 mairie:5bdf212d-6daf-4aaf-8ceb-8ed53e998b29	mairie	Mairie de Villespy		1 place de la Mairie	11170	Villespy	43.32001	2.09731	04 68 94 21 16	mairie.villespy@wanadoo.fr	21110439300015
 mairie:5c346d4c-ca5f-44f2-b876-8ca2d73bdd7f	mairie	Mairie de Cagnac-les-Mines		Place du 8-Mai-1945	81130	Cagnac-les-Mines	43.98473	2.14066	05 63 53 73 00	mairie.cagnac@wanadoo.fr	21810048500018
 mairie:5d3e5eb8-6156-470d-8ecf-4fe333ace76a	mairie	Mairie de Mazamet		Place Georges-Tournier	81200	Mazamet	43.48980	2.37641	05 63 61 02 55	contact@ville-mazamet.com	21810163200014
@@ -970,7 +970,7 @@ mairie:f899ca41-fca2-4369-8bea-027eb270ebb1	mairie	Mairie de Caunes-Minervois		1
 mairie:fbbd9eeb-1baf-4554-856e-f1ec66a98fee	mairie	Mairie de Senaux		6 route des Montignals	81530	Senaux	43.75846	2.61770	05 63 37 26 25	mairie.senaux@wanadoo.fr	21810282000014
 mairie:fbc980e9-ddf3-4cfb-aec1-c4f76ab3cf0e	mairie	Mairie de Villardonnel		2 place de la Libération	11600	Villardonnel	43.33479	2.31174	04 68 26 52 41	commune-de-villardonnel@wanadoo.fr	21110413800014
 mairie:fc805f97-3ed6-45f2-95be-6351c6246ea8	mairie	Mairie de La Serre			12380	La Serre	43.88478	2.68256	05 65 99 68 88	mairie@laserre12.fr	21120269200011
-mairie:fd11fd83-32e6-43d6-96af-9e407f90de64	mairie	Mairie de Aussillon		Boulevard de la Mairie	81208	Aussillon Cedex	43.49684	2.36562	05 63 97 71 80	contact@ville-aussillon.fr	21810021200016
+mairie:fd11fd83-32e6-43d6-96af-9e407f90de64	mairie	Mairie de Aussillon		Boulevard de la Mairie	81208	Aussillon	43.49684	2.36562	05 63 97 71 80	contact@ville-aussillon.fr	21810021200016
 mairie:fd1431b9-58a7-4f5b-bd8c-9657c38d1534	mairie	Mairie de Courniou		9 Avenue d'Occitanie	34220	Courniou	43.47350	2.71201	04 67 97 03 85	courniou.les.grottes@orange.fr	21340086400012
 mairie:fea4fb50-9039-4a4e-ac5e-41d09a7193a9	mairie	Mairie de Assignan		Rue de la Mairie	34360	Assignan	43.39771	2.89024	04 67 38 04 44	mairie.assignan@wanadoo.fr	21340015300010
 mairie:ff741951-542a-4702-85c7-6f3d8645d5b0	mairie	Mairie de Bram		Rue Chanoine-Andrieu	11150	Bram	43.24420	2.11200	04 68 76 10 75	contact@villedebram.fr	21110049000013

@@ -1,6 +1,6 @@
 // Barre de la démonstration : visite guidée, changement de collègue, recueil des avis.
 import { html, formulaire, confirmer, copier, avis, pl, poster } from '../js/lib.js';
-import { COMPTES } from './peupler.js';
+import { COMPTES, VILLE } from './peupler.js';
 
 const lire = (c, d) => { try { return JSON.parse(localStorage.getItem(`prostage-demo-${c}`)) ?? d; } catch { return d; } };
 const ecrire = (c, v) => { try { localStorage.setItem(`prostage-demo-${c}`, JSON.stringify(v)); } catch { /* sans mémoire */ } };
@@ -9,7 +9,7 @@ const GAIN = { beaucoup: 'Oui, beaucoup', peu: 'Un peu', non: 'Non' };
 
 const VISITE = [
   ['accueil', 'Qui a un stage, qui n’en a pas', 'Chaque case est un élève. En dessous, ce qu’il reste à faire : relances, conventions, visites. Plus bas, ce que les collègues viennent de faire.'],
-  ['trouver', 'Qui appeler ?', 'L’annuaire réunit 125 000 structures réelles, presque toutes avec leur téléphone. Essayez « 20 min en voiture » dans Temps de trajet, ou une adresse précise.'],
+  ['trouver', 'Qui appeler ?', 'L’annuaire réunit 125 000 structures réelles, presque toutes avec leur téléphone. Ici, celles à 1 h 15 au plus en transports, avec les élèves qui habitent le plus près. Choisissez un élève pour partir de sa commune.'],
   ['structures', 'Ne plus appeler deux fois au même endroit', '« Je m’en occupe » prévient les collègues. « Noter un contact » enregistre la réponse et programme la relance. Ici, les structures sont inventées.'],
   ['affecter', 'Placer les élèves', 'Cliquez sur un élève puis sur une place, ou glissez-le. « Proposer une répartition » tient compte de la distance, des publics obligatoires et des vœux.'],
   ['suivre', 'Conventions, appels, visites', 'Un clic coche une étape, avec le nom et la date. Depuis la fiche d’un élève, « Lien du tuteur » ouvre la page que verrait la structure.'],
@@ -107,7 +107,7 @@ export function installerBarre({ ville, changerCompte, recommencer }) {
         titre: 'Placer la démonstration dans votre ville', ok: 'Installer', intro: html`<p>Les données de la démonstration repartent de zéro. Vos avis sont conservés.</p>`,
         champs: [{ n: 'q', l: 'Ville du lycée', requis: true, large: true, p: 'La Rochelle' }],
         async valider(o) { const r = await poster('adresse', { q: o.q }); await recommencer({ nom: r.nom, lat: r.lat, lon: r.lon }); },
-        apres(f, d) { const x = document.createElement('button'); x.type = 'button'; x.textContent = 'Remettre à zéro (Niort)'; x.onclick = () => { d.remove(); confirmer('Tout recommencer', 'Vos essais dans la démonstration seront effacés.', 'Recommencer', () => recommencer()); }; f.querySelector('footer').prepend(x); },
+        apres(f, d) { const x = document.createElement('button'); x.type = 'button'; x.textContent = `Remettre à zéro (${VILLE.nom})`; x.onclick = () => { d.remove(); confirmer('Tout recommencer', 'Vos essais dans la démonstration seront effacés.', 'Recommencer', () => recommencer()); }; f.querySelector('footer').prepend(x); },
       });
     },
   };

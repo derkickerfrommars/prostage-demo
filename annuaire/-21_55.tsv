@@ -1,5 +1,5 @@
 finess:970400016	hopital	Epsmr-Grand Pourpier (St Paul)	Epsmr	42 Che du Grand Pourpier	97411	St Paul	-20.97571	55.29821	02 62 45 35 45		26974214400034
-finess:970400024	hopital	CHU Site Felix Guyon (Saint Denis)	CHU de la Reunion	All des Topazes	97405	St Denis Cedex	-20.89879	55.44408	02 62 90 50 50		20003001300011
+finess:970400024	hopital	CHU Site Felix Guyon (Saint Denis)	CHU de la Reunion	All des Topazes	97405	St Denis	-20.89879	55.44408	02 62 90 50 50		20003001300011
 finess:970400065	hopital	Centre Hospitalier Ouest Reunion	CH Ouest Reunion	5 Imp Plaine Chabrier	97460	St Paul	-20.97678	55.29992	02 62 45 30 30		26974231800034
 finess:970400156	hopital	Gher-SSR (Saint-Andre)	Gh Est Reunion	673 Che Lagourgue	97440	St Andre	-20.94462	55.66654	02 62 46 25 87		26974118700034
 finess:970402707	handicap_adultes	Foyer d'Hebergement Jean Clermont	Alefpa	1213 Che Patelin	97440	St Andre	-20.97186	55.67466	06 92 47 67 62		77562407500609
@@ -14,7 +14,7 @@ finess:970404653	handicap_adultes	Ets. et Service d'Aide par le Travail Tidalons
 finess:970404679	hopital	Centre Horus	SARL Horus	4 Bd de Verdun	97420	Le Port	-20.93921	55.29570	02 62 71 72 70		45153888800020
 finess:970404703	domicile	SAD Mixte Service Autonomie Grand Sud	Pro.Re.Sap	45 Av George Brassens	97490	St Denis	-20.90047	55.47948	02 62 94 01 94		39409413000058
 finess:970404745	handicap_adultes	Maison d'Accueil Specialisee Franche Terre	Asfa	2 R Centre Radio du Bel Air	97441	Ste Suzanne	-20.90699	55.58826	02 62 90 87 60		31596526900097
-finess:970404844	hopital	Clinique Saint Vincent	SAS Clinique St-Vincent	8 R de Paris	97404	St Denis Cedex	-20.88014	55.44895	02 62 40 60 80		42866430400022
+finess:970404844	hopital	Clinique Saint Vincent	SAS Clinique St-Vincent	8 R de Paris	97404	St Denis	-20.88014	55.44895	02 62 40 60 80		42866430400022
 finess:970405114	handicap_enfants	S.E.S.S.a.d. Raymond Allard (St Andre)	Alefpa	407 R de la Communaute	97440	St Andre	-20.96308	55.65598	02 62 58 85 05		77562407500955
 finess:970405155	handicap_enfants	SESSAD Levavasseur	Association Frederic Levavasseur	15 All du Papillon	97490	St Denis	-20.90000	55.50372	02 62 21 88 92		31568267400397
 finess:970405221	handicap_enfants	SESSAD la Ressource	Inst Reg Sourds Aveugles de Marseille	216 Bd Jean Jaures	97490	St Denis	-20.90006	55.48008	02 62 53 50 20		77555989100046
@@ -34,7 +34,7 @@ finess:970407979	residence	Etablissement Hebergement pour Personnes Agées	Assoc
 finess:970408134	ehpad	Etablissement d'Hebergement pour Personnes Agées Dependantes	Fondation Pere Favron	80 Av de la Commune de Paris	97420	Le Port	-20.94481	55.29249	02 62 91 55 20		31826574100534
 finess:970408183	handicap_adultes	Etablissement et Service Aide par le Travail	Association Frederic Levavasseur	3 R Pierre Aubert	97490	St Denis	-20.89468	55.49611	02 62 25 75 40		31568267400249
 finess:970408274	handicap_enfants	Centre d'Action Medico-Sociale Precoce la Possession	Asfa	3 Che Boeuf Mort	97419	La Possession	-20.93731	55.33338	02 62 90 87 87		
-finess:970409470	hopital	Clinique le Vetyver	SAS le Vetyver	R Alsace Lorraine	97829	Le Port Cedex	-20.93691	55.29628	02 62 42 89 89		48097374200020
+finess:970409470	hopital	Clinique le Vetyver	SAS le Vetyver	R Alsace Lorraine	97829	Le Port	-20.93691	55.29628	02 62 42 89 89		48097374200020
 finess:970410072	ehpad	EHPAD Aude	SAS Mediaustral Reunion	16 R Rue General de Gaulle	97400	St Denis	-20.88598	55.44822	02 62 00 11 00		83183962600023
 finess:970410098	jour	Accueil de Jour Est	O. R. I. a. P. a.	60 R Dumesnil d'Engente	97440	St Andre	-20.95352	55.65406	02 62 94 73 20		32444658200052
 finess:970410312	hopital	Epsmr-Rue Duplessis Chaudron (Ste Clotilde)	Epsmr	1 R Duplessis	97490	St Denis	-20.89541	55.48866	02 62 45 35 45		
@@ -44,7 +44,7 @@ finess:970410403	hopital	Epsmr-R Dumesgnil d'Engente (St Andre)	Epsmr	210 R Dume
 finess:970410437	hopital	Epsmr-Rue Louis Aragon (le Port)	Epsmr	49 R Louis Aragon	97420	Le Port	-20.94835	55.30008	02 62 45 35 45		
 finess:970410452	hopital	Epsmr-Smpr Centre Pénitentiaire de St-Denis	Epsmr	17 Che Saint Leonard	97490	St Denis	-20.91860	55.50264	02 62 45 35 45		
 finess:970411054	hopital	Eurl Clinique les Flamboyants Est	SARL Clinique les Flamboyants Est	3 Che C.F.R.	97412	Bras Panon	-20.99749	55.67245	02 62 45 85 08		84303633600025
-finess:970411211	hopital	Epsmr-Smpr Centre de Détention du Port	Epsmr	11 R Faraday	97823	Le Port Cedex	-20.95255	55.31073	02 62 45 35 45		
+finess:970411211	hopital	Epsmr-Smpr Centre de Détention du Port	Epsmr	11 R Faraday	97823	Le Port	-20.95255	55.31073	02 62 45 35 45		
 finess:970411245	hopital	Epsmr-Rue Labourdonnais (St Denis)	Epsmr	95 R Labourdonnais	97400	St Denis	-20.87505	55.45340			
 finess:970411260	hopital	Epsmr-Rue Michel Joseph (le Port)	Epsmr	67 R Michel Joseph	97420	Le Port	-20.94002	55.30843	02 62 45 35 45		
 finess:970411278	hopital	Epsmr-Rue Colbert (St Paul)	Epsmr	25 R Colbert	97460	St Paul	-20.99908	55.28222	02 62 45 35 45		
@@ -78,7 +78,7 @@ finess:970413035	ehpad	EHPAD Bras Panon Oriapa	O. R. I. a. P. a.	Ma Pensee	97412
 finess:970413134	domicile	SAAD Jacarandas Services Reunion	Jacarandas Services Reunion	36 R Raymond Mondon	97419	La Possession	-20.92410	55.34175	06 92 49 46 00		91108535500012
 finess:970413191	domicile	SAAD Run Help - Senior Compagnie	SAS Run Help	38 R de Nice	97400	St Denis	-20.87324	55.45018	02 62 97 79 01		91490874400016
 finess:970413217	domicile	Sos Autonomie a Domicile	SAAD Sos Prestige a Domicile	105 Av Mahatma Gandhi	97441	Ste Suzanne	-20.93023	55.63933	06 93 00 18 01		92176142500013
-finess:970413233	domicile	Oriapa Services	SAAD Oriapa Services	35 R de Bois de Nefles - Bat C	97474	St Denis Cedex	-20.87943	55.44780	02 62 20 90 75		91949329600017
+finess:970413233	domicile	Oriapa Services	SAAD Oriapa Services	35 R de Bois de Nefles - Bat C	97474	St Denis	-20.87943	55.44780	02 62 20 90 75		91949329600017
 finess:970413340	hopital	Epsmr Csm la Mare (Ste Marie)	Epsmr	8 R Andre Lardy	97438	Ste Marie	-20.89410	55.53274	02 62 45 35 45		
 finess:970413498	domicile	SAAD Reuni'Ker	Reuni'Ker	10 R Fanny Mouta	97412	Bras Panon	-20.99155	55.68039	06 92 37 37 36		92205427500016
 finess:970413530	domicile	Cap Avenir	Association Cap Avenir	5 All des Chrysanthemes	97490	St Denis	-20.88693	55.48576	06 93 80 31 33		89758602000017
@@ -90,20 +90,20 @@ finess:970413829	hopital	Epsmr Centre de Sante Mentale la Possession	Epsmr	31 Ch
 finess:970414165	residence	Residence Autonomie Alefpa St Denis	Alefpa	19 R de l'Europe	97400	St Denis	-20.89538	55.46922	02 62 44 56 20		
 finess:970414272	hopital	Epsmr - Mda Kaz'Ado Nord	Epsmr	10 R Champ Fleuri	97400	St Denis	-20.88564	55.46625	02 62 20 65 40		
 finess:970414306	domicile	Service d'Aide et d'Accompagnement a Domicile Ase	Scopad	12 R Evariste Berg	97490	St Denis	-20.89585	55.49353	02 62 21 82 19		52314744500028
-finess:970423000	hopital	Hopital d'Enfants	Asfa	60 R Bertin	97404	St Denis Cedex	-20.88820	55.45048	02 62 90 87 00		31596526900162
+finess:970423000	hopital	Hopital d'Enfants	Asfa	60 R Bertin	97404	St Denis	-20.88820	55.45048	02 62 90 87 00		31596526900162
 finess:970430104	handicap_enfants	Institut Medico-Educatif Raymond Allard (Saint-Andre)	Alefpa	407 R de la Communaute	97440	St Andre	-20.96308	55.65598	02 62 58 85 05		77562407500286
 finess:970430138	protection	Foyer Departemental de l'Enfance Nord-Est	Conseil Départemental	2 R Georges Pompidou	97441	Ste Suzanne	-20.90673	55.60716	02 62 53 40 11		22974001401108
 finess:970430757	handicap_adultes	Foyer d'Accueil Medicalise  Alice Verdin	Association Frederic Levavasseur	57 Che Alfred Mazerieux	97400	St Denis	-20.92153	55.45666	02 62 50 96 38		31568267400173
 finess:970430872	ehpad	E.H.P.a.d. Village 3eme Age	C. C. a. S.  de Saint-Andre	60 R Dumesgnil d'Engente	97440	St Andre	-20.95352	55.65406	02 62 97 51 01		26974009800042
-finess:970430971	ehpad	EHPAD Saint-François	Asfa	60 R Bertin	97404	St Denis Cedex	-20.88820	55.45048	02 62 90 87 69		31596526900014
+finess:970430971	ehpad	EHPAD Saint-François	Asfa	60 R Bertin	97404	St Denis	-20.88820	55.45048	02 62 90 87 69		31596526900014
 finess:970452009	handicap_enfants	IME Henri Vergoz	Asfa	8 R des Forbans	97438	Ste Marie	-20.92088	55.53081	02 62 23 63 64		31596526900204
 finess:970462081	hopital	Clinique les Orchidees	SAS Clinique les Orchidees	30 Av Lenine	97420	Le Port	-20.94279	55.30056	02 62 42 80 00		31086202400034
-finess:970462107	hopital	Clinique Sainte-Clotilde	SAS Clinique Ste-Clotilde	127 Rte du Bois de Nefles	97492	Ste Clotilde Cedex	-20.90244	55.47694	02 62 48 20 20		32376828300018
+finess:970462107	hopital	Clinique Sainte-Clotilde	SAS Clinique Ste-Clotilde	127 Rte du Bois de Nefles	97492	Ste Clotilde	-20.90244	55.47694	02 62 48 20 20		32376828300018
 finess:970462156	domicile	SSIAD St-Andre (CCAS)	C. C. a. S.  de Saint-Andre	60 R Dumesgnil d'Engente	97440	St Andre	-20.95352	55.65406	02 62 97 51 01		26974009800034
 finess:970462180	domicile	SAAD - CCAS St Andre	C. C. a. S.  de Saint-Andre	Pl de la Liberte	97440	St Andre	-20.96039	55.65051	02 62 46 39 94		26974009800075
 finess:970462446	domicile	SAAD - CCAS St Denis	C.C.a.S. de St Denis	81 R Felix Guyon	97400	St Denis	-20.87986	55.45396	02 62 72 38 00		26974011400021
 finess:970462628	domicile	SSIAD St-Denis (Croix Rouge)	Croix Rouge Francaise	40 R Bois de Nefles	97400	St Denis	-20.88852	55.45991	02 62 71 07 33		77567227217151
-finess:970463006	protection	Groupement d'Interventions Educatives Diversifiees F. Potier	Asso Aide Protection Enfance & Jeuness	6 R de Chine	97824	Le Port Cedex	-20.93881	55.29292	02 62 42 17 70		31822647900059
+finess:970463006	protection	Groupement d'Interventions Educatives Diversifiees F. Potier	Asso Aide Protection Enfance & Jeuness	6 R de Chine	97824	Le Port	-20.93881	55.29292	02 62 42 17 70		31822647900059
 finess:970463154	handicap_enfants	Institut d'Education Sensorielle la Ressource	Inst Reg Sourds Aveugles de Marseille	44 R de l'Abbe Pierre	97438	Ste Marie	-20.93346	55.53495	02 62 53 50 20		77555989100046
 finess:970463659	hopital	Gher-Sld (St Andre)	Gh Est Reunion	673 Che Lagourgue	97440	St Andre	-20.94462	55.66654	02 62 46 25 87		26974118700042
 finess:970463667	handicap_enfants	Cem Ste Suzanne - Deficients Moteurs	Asfa	10 R Centre Radio	97441	Ste Suzanne	-20.90556	55.60747	02 62 90 87 60		31596526900238
@@ -112,7 +112,7 @@ finess:970466058	protection	Relais Familial de l'Est	Fondation Pere Favron	468 C
 finess:970466215	handicap_adultes	EANM Notre Dame de Lourdes	Association Frederic Levavasseur	18 R Joseph Carpaye	97490	St Denis	-20.89716	55.48826	02 62 21 11 17		31568267400199
 finess:970466256	ehpad	EHPAD Asteria	O. R. I. a. P. a.	5 All Bonnier	97400	St Denis	-20.88057	55.46017	02 62 94 73 20		32444658200052
 finess:970466272	handicap_adultes	Ets & Service d'Aide par le Travail Jean Clermont (St Andre)	Alefpa	1213 Che Patelin	97440	St Andre	-20.97186	55.67466	06 92 47 67 62		77562407500930
-finess:970466504	hopital	Centre Ylang Ylang Réadaptation Fonctionnelle Jeanne d'Arc	SAS Crf Jeanne d'Arc	R Alsace Lorraine	97828	Le Port Cedex	-20.93691	55.29628	02 62 42 89 89		38996719100013
+finess:970466504	hopital	Centre Ylang Ylang Réadaptation Fonctionnelle Jeanne d'Arc	SAS Crf Jeanne d'Arc	R Alsace Lorraine	97828	Le Port	-20.93691	55.29628	02 62 42 89 89		38996719100013
 finess:970466728	ehpad	Ets Hebergement Pr Personnes Agees Dependantes C. Hoarau	Croix Rouge Francaise	42 R du Bois de Nefles	97400	St Denis	-20.88883	55.46020	02 62 90 42 42		77567227213499
 finess:970466843	protection	Relais Familial Rose des Bois Saint Denis	Fondation Pere Favron	10 R des Ajoncs	97400	St Denis	-20.89891	55.45730	02 62 91 80 90		31826574100518
 finess:970466876	protection	Relais Familial Amare	Association Amare	87 Bd de Saint Francois	97400	St Denis	-20.90052	55.46341	02 62 30 59 63		32887597600032
@@ -122,7 +122,7 @@ finess:970467155	hopital	Clinique les Flamboyants Ouest	SAS Clinique les Flamboy
 mairie:13b13e78-89c5-4aea-b2d6-39e25814f757	mairie	Mairie de Saint-André		Place du 2 Décembre	97440	Saint-André	-20.96373	55.64727	02 62 58 88 88	communication@saint-andre.re	21974009900011
 mairie:28751332-1c28-4853-8d8c-4e8dbb5f4d77	mairie	Mairie de Sainte-Suzanne		3 rue du Général-de-Gaulle	97441	Sainte-Suzanne	-20.90552	55.60748	02 62 52 30 02	communication@ville-saintesuzanne.re	21974020600012
 mairie:62564faf-e545-40b9-b466-21d023a6ad52	mairie	Mairie du Port (La Réunion)		9 rue Renaudière-Devaux	97420	Le Port	-20.93588	55.29011	02 62 42 87 00	internet@ville-port.re	21974007300016
-mairie:bb9adb76-44e7-4ec6-b3c1-9c7134723f3f	mairie	Mairie de Saint-Denis-de-La-Réunion		2 rue de Paris	97717	Saint-Denis Cedex 9	-20.87897	55.44863	02 62 40 04 04		21974011500015
+mairie:bb9adb76-44e7-4ec6-b3c1-9c7134723f3f	mairie	Mairie de Saint-Denis-de-La-Réunion		2 rue de Paris	97717	Saint-Denis	-20.87897	55.44863	02 62 40 04 04		21974011500015
 mairie:c0c8de37-f768-4ab7-87ee-510c3b0896f0	mairie	Mairie de La Possession		3 rue Waldeck-Rochet	97419	La Possession	-20.92651	55.33585	02 62 22 20 02	courrier@lapossession.re	21974008100019
 mairie:cf4f0841-c2d6-4934-8266-53f02663128a	mairie	Mairie de Sainte-Marie		3 rue de la République	97438	Sainte-Marie	-20.89699	55.54934	02 62 53 41 15	infomairie@ville-saintemarie.re	21974018000019
 mairie:ddb044ae-b297-41ee-a265-f1b1663f24c2	mairie	Mairie de Bras-Panon		89 route nationale 2	97412	Bras-Panon	-20.99449	55.67563	02 62 51 50 50	courrier@braspanon.re	21974002400019

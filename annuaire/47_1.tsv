@@ -41,15 +41,15 @@ finess:370100133	domicile	Service de Soins a Domicile pour Personnes Agees	CH de
 finess:370100513	ehpad	EHPAD les Baraquins	EHPAD les Baraquins	36 R des Loges	37460	Villeloin Coulange	47.13818	1.22853	02 47 91 29 29		26370272200012
 finess:370103889	residence	Residence Autonomie Lumieres d'Automne	Association Lumieres d Automne	10 R de la Mairie	37460	Le Liege	47.22904	1.10468	02 47 59 54 41		37838129700019
 finess:370104879	residence	Residence Autonomie la Gabilliere	Association la Gabilliere	1 R du Breuil Dore	37600	Bridore	47.02799	1.08408	02 47 91 17 00		39813280300014
-finess:410000020	hopital	Centre Hospitalier	CH Blois  Simone Veil	Mail Pierre Charlot	41016	Blois Cedex	47.60024	1.34152	02 54 55 66 33		26410003300010
+finess:410000020	hopital	Centre Hospitalier	CH Blois  Simone Veil	Mail Pierre Charlot	41016	Blois	47.60024	1.34152	02 54 55 66 33		26410003300010
 finess:410000038	hopital	Centre Hospitalier Vendome - Montoire	CH Vendome Montoire	98 R Poterie	41100	Vendome	47.79460	1.06417	02 54 23 33 33		26410024900012
-finess:410000046	hopital	CH Romorantin-Lanthenay	CH Romorantin Lanthenay	96 R des Capucins	41206	Romorantin Lanthenay Cedex	47.35900	1.73343	02 54 88 33 00		26410012400017
+finess:410000046	hopital	CH Romorantin-Lanthenay	CH Romorantin Lanthenay	96 R des Capucins	41206	Romorantin Lanthenay	47.35900	1.73343	02 54 88 33 00		26410012400017
 finess:410000053	hopital	CH Saint Aignan	CH de St Aignan	1301 R de la Foret	41110	St Aignan	47.26154	1.34698	02 54 71 20 00		26410013200143
 finess:410000061	protection	Maison d Enfants et d Adolescents la Merisaie	APAJH 41	6 R du Petit Bois	41400	Pontlevoy	47.38925	1.26031	02 54 32 51 54	lamerisaie@apajh41.fr	38336147400232
 finess:410000160	handicap_enfants	Dame Val de Loire - Site Principal	Cdsae du Val de Loire	3 R des Forges	41190	Herbault	47.60408	1.14147	02 54 46 51 00	contact@cdsae.fr	20001181500061
 finess:410000186	handicap_enfants	Dame Val de Loire - Site Secondaire	Cdsae du Val de Loire	1 R les Basses Fontaines	41220	Crouy sur Cosson	47.69187	1.63170	02 54 87 65 65	contact@cdsae.fr	20001181500095
 finess:410000202	hopital	Polyclinique Blois	SAS Polyclinique de Blois	1 R Robert Debre	41260	La Chaussee St Victor	47.61737	1.34373	02 54 90 91 92		59732023300047
-finess:410000210	hopital	CH Montrichard	CH de Montrichard	14 R des Bois	41406	Montrichard Cedex	47.34766	1.17901	02 54 75 70 00		26410010800044
+finess:410000210	hopital	CH Montrichard	CH de Montrichard	14 R des Bois	41406	Montrichard	47.34766	1.17901	02 54 75 70 00		26410010800044
 finess:410000277	hopital	Clinique Psychiatrique du Chateau de la Borde	Clinique de la Borde- Cour Cheverny	120 Rte de la Tour Sologne	41700	Cour Cheverny	47.53385	1.46207	02 54 79 77 77		38831314000013
 finess:410000285	hopital	Clinique Medicale du Centre du Chateau de Saumery	Clinique Medicale du Centre de Saumery	37 R de Saumery	41350	Huisseau sur Cosson	47.60561	1.47094	02 54 51 28 28		59562020400015
 finess:410000293	hopital	Clinique de Chailles	SA Clinique de Chailles	Ld la Chesnaie	41120	Chailles	47.52466	1.31531	02 54 79 48 27		33753660100012
@@ -63,7 +63,7 @@ finess:410000483	protection	Maison d'Enfants a Caractere Social le Foyer Amitie	
 finess:410001085	handicap_adultes	Fv Anais de la Ville aux Clercs	Fondation Anais	4 R des Metairies	41160	La Ville aux Clercs	47.91900	1.08115	02 54 23 18 00	lavilleauxclercs.ehpad.fv.direction@fondation-anais.org	77562927200342
 finess:410001259	protection	Service d'Accompagnement Maternel et Parental	Centre Departemental de l'Enfance	11 R de Flandres	41000	Blois	47.59669	1.33481	02 54 90 20 50	accueil@cdef41.fr	26410068600031
 finess:410002026	ehpad	EHPAD les Tourtraits	EHPAD les Tourtraits	2 R de la Haute Pierre	41100	Selommes	47.75268	1.19521	02 54 23 81 71		26410023100010
-finess:410002059	ehpad	EHPAD Pinconniere 1 et 2 du CH de Blois	CH Blois  Simone Veil	All de Begon	41016	Blois Cedex	47.58414	1.29116	02 54 55 80 10		26410003300176
+finess:410002059	ehpad	EHPAD Pinconniere 1 et 2 du CH de Blois	CH Blois  Simone Veil	All de Begon	41016	Blois	47.58414	1.29116	02 54 55 80 10		26410003300176
 finess:410002109	ehpad	EHPAD Simon Heme	EHPAD Simon Heme	75 R Haute d'Aulnay	41500	Mer	47.71090	1.50108	02 54 81 03 54		26410009000010
 finess:410002125	ehpad	EHPAD la Sagesse	EHPAD la Sagesse	25 R Hilaire Noyer	41160	Moree	47.90339	1.23361	02 54 82 60 69		26410020700010
 finess:410002166	ehpad	EHPAD la Residence du Bourg	EHPAD la Residence du Bourg	2 Pl de l'Eglise	41600	Yvoy le Marron	47.63316	1.85220	02 54 88 50 03		26410007400014
@@ -92,23 +92,23 @@ finess:410004014	ehpad	EHPAD Domaine de Romorantin	SARL le Domaine de Romorantin
 finess:410004063	hopital	Unite de Moyen Sejour - Annexe de l'Hopital	CH Vendome Montoire	Bd Kennedy	41100	Vendome	47.79800	1.05937	02 54 77 25 88		26410024900095
 finess:410004147	protection	Centre Bougainville-Centre d'Orientation et d'Action Educati	Acesm	4 R Bougainville	41000	Blois	47.59498	1.29980	02 54 43 36 90	foyerdebougainville@acesm.fr	34962036900026
 finess:410004162	ehpad	EHPAD Bon Secours	Association Bon Secours de Paris Mr	10 R du Saint Coeur	41100	Vendome	47.79708	1.06743	02 54 73 39 39		77542848500012
-finess:410004196	domicile	SAD Aide et Soins CIAS du Blaisois	Centre Intercom Action Social Blaisois	4 R des Cordeliers	41004	Blois Cedex	47.58861	1.33330	02 54 57 41 20		26415549000123
+finess:410004196	domicile	SAD Aide et Soins CIAS du Blaisois	Centre Intercom Action Social Blaisois	4 R des Cordeliers	41004	Blois	47.58861	1.33330	02 54 57 41 20		26415549000123
 finess:410004238	handicap_adultes	Foyer d'Hebergement-Cat Vineuil-les Sentiers-	ADAPEI Loir et Cher	19 R des Ecoles	41350	Vineuil	47.58701	1.37517	02 54 42 70 04	chas.sentiers@adapei41.org	77536671900042
-finess:410004303	ehpad	EHPAD du CH de Montrichard	CH de Montrichard	14 R des Bois	41406	Montrichard Cedex	47.34766	1.17901	02 54 75 70 00		26410010800028
+finess:410004303	ehpad	EHPAD du CH de Montrichard	CH de Montrichard	14 R des Bois	41406	Montrichard	47.34766	1.17901	02 54 75 70 00		26410010800028
 finess:410004337	ehpad	EHPAD Cher Sologne	Epa Cher Sologne	Av Cher Sologne	41130	Selles sur Cher	47.28362	1.54421	02 54 97 42 35		26410015700066
 finess:410004345	ehpad	EHPAD de la Foret du CH de Saint Aignan	CH de St Aignan	1301 R de la Foret	41110	St Aignan	47.26154	1.34698	02 54 71 20 00		26410013200069
 finess:410004378	ehpad	EHPAD du CH de Vendome Centre de Soins Andre Gibotteau	CH Vendome Montoire	107 Bd Kennedy	41100	Vendome	47.79589	1.06054	02 54 23 33 33		26410024900046
 finess:410004386	hopital	Etablissement de Soins de Longue Duree	CH Romorantin Lanthenay	96 R des Capucins	41200	Romorantin Lanthenay	47.35900	1.73343	02 54 88 33 00		26410012400033
 finess:410004402	ehpad	EHPAD Hess	Et Med Soc Autonome EHPAD Hess	56 R Alphonse Saunier	41370	Marchenoir	47.82467	1.39297	02 54 73 42 20		20003752100016
-finess:410004410	hopital	Centre Hospitalier de Blois Site la Roseliere	CH Blois  Simone Veil	32 Mail Pierre Charlot	41016	Blois Cedex	47.60159	1.34317	02 54 55 60 01		26410003300101
+finess:410004410	hopital	Centre Hospitalier de Blois Site la Roseliere	CH Blois  Simone Veil	32 Mail Pierre Charlot	41016	Blois	47.60159	1.34317	02 54 55 60 01		26410003300101
 finess:410004881	ehpad	EHPAD le Clos d Emise	SAS les Pellois - Groupe Domidep	6 R du Grand Clos	41300	Selles St Denis	47.38906	1.92821	02 54 96 10 17		44909361600026
 finess:410004907	domicile	Service de Soins Infirmiers a Domicile Assad Mer	Assad Secteur Mer Val	32 R Haute d'Aulnay	41500	Mer	47.70761	1.50398	02 54 81 11 42		33835118200021
-finess:410004923	ehpad	EHPAD la Roseliere du CH de Blois	CH Blois  Simone Veil	32 R Mail Pierre Charlot	41016	Blois Cedex	47.60125	1.34346	02 54 78 07 17		26410003300267
+finess:410004923	ehpad	EHPAD la Roseliere du CH de Blois	CH Blois  Simone Veil	32 R Mail Pierre Charlot	41016	Blois	47.60125	1.34346	02 54 78 07 17		26410003300267
 finess:410004931	handicap_adultes	ESAT les Ateliers du Val Blesois	ADAPEI Loir et Cher	Rte Nationale 152	41260	La Chaussee St Victor	47.61128	1.35878	02 54 50 51 05	esat.avb@adapei41.org	77536671900083
 finess:410004998	hopital	Clinique du Saint Coeur - Vendome	Vend'Sante	10 R Honore de Balzac	41100	Vendome	47.79745	1.06503	08 26 39 99 32		93294669200021
 finess:410005045	ehpad	EHPAD la Residence des Tourelles	SARL Res des Tourelles-Groupe Domidep	4 R du Mail	41500	St Dye sur Loire	47.65400	1.49170	02 54 81 66 83		49835277200020
 finess:410005060	domicile	Service de Soins Infirmiers a Domicile ADMR Centre	ADMR Loir et Cher	48 Grande Rue	41150	Veuzain sur Loire	47.50011	1.17709	02 54 33 43 01		44048922700338
-finess:410005078	domicile	Service de Soins Infirmiers a Domicile du CIAS de Vendome	CIAS Territoires Vendomois	37 Av Georges Clemenceau	41106	Vendome Cedex	47.80922	1.06558	02 54 77 99 40		26415547400028
+finess:410005078	domicile	Service de Soins Infirmiers a Domicile du CIAS de Vendome	CIAS Territoires Vendomois	37 Av Georges Clemenceau	41106	Vendome	47.80922	1.06558	02 54 77 99 40		26415547400028
 finess:410005128	ehpad	EHPAD Residence des Cedres	Nouvelle SAS Cedres Investissement	6 R des Amandiers	41400	St Georges sur Cher	47.32206	1.12624	02 54 32 38 00		87968678000021
 finess:410005193	ehpad	EHPAD Claude de France	SAS Mr Claude de France Groupe Domidep	2 Clos des Hirondelles	41120	Chailles	47.53139	1.30858	02 54 79 33 10		34379534000037
 finess:410005227	ehpad	EHPAD les Mesanges	EHPAD les Mesanges	5 R des Mees	41220	St Laurent Nouan	47.71480	1.61081	02 54 87 29 65		26450755900013
@@ -131,7 +131,7 @@ finess:410005797	handicap_adultes	Structure d'Accueil et d'Activites de Jour	ADA
 finess:410005813	ehpad	EHPAD les Epis d Or	EHPAD les Epis d Or	12 R Marin Galliot	41240	Beauce la Romaine	47.91335	1.52456	02 54 82 53 86		26410429000012
 finess:410005854	protection	Saa -Samie - Acesm	Acesm	68 R Bourg Neuf	41000	Blois	47.59132	1.33030	02 54 56 18 81	saa@acesm.fr	34962036900273
 finess:410005896	ehpad	EHPAD Georges Daudu	EHPAD Cantonal	Che des Varennes	41320	Chatres sur Cher	47.26844	1.90599	02 54 98 16 16		26410428200019
-finess:410005912	domicile	SAAD CIAS Vendome	CIAS Territoires Vendomois	37 Av Georges Clemenceau	41106	Vendome Cedex	47.80922	1.06558	02 54 86 47 00		26415547400036
+finess:410005912	domicile	SAAD CIAS Vendome	CIAS Territoires Vendomois	37 Av Georges Clemenceau	41106	Vendome	47.80922	1.06558	02 54 86 47 00		26415547400036
 finess:410005987	ehpad	EHPAD les Jardins d'Iroise de Saint Laurent	SAS les Jardins d Iroise de St Laurent	33 R des Ecoles	41220	St Laurent Nouan	47.71500	1.60418	02 54 81 45 45		39383603600011
 finess:410006001	handicap_adultes	ESAT les Courtis	Vendomois Handicap	8 R Nicephore Niepce	41100	Vendome	47.77943	1.08070	02 54 77 12 80	secretariat@esat41.fr	38243008000020
 finess:410006027	ehpad	EHPAD les Villas d Herve	SAS Philavi	35 Rte de Salbris	41200	Villeherviers	47.36643	1.79964	02 54 76 19 96		40423073200038
@@ -175,7 +175,7 @@ finess:410008825	handicap_adultes	EAM les Reveries - Site Secondaire	Aidaphi	120
 finess:410009047	handicap_enfants	Uema de Blois - Site Secondaire	GCSMS Autisme France	25 R Michel Detroyat	41000	Blois	47.59933	1.31213	02 54 43 00 41	sessad.dialogueautisme.blois@orange.fr	
 finess:410009088	handicap_adultes	EAM de Vendome	Centre Communal Action Sociale Vendome	37 Av Georges Clemenceau	41100	Vendome	47.80922	1.06558	02 54 86 47 00		26410050400093
 finess:410009096	handicap_adultes	Etablissement d'Accueil Medicalise de Veuzain sur Loire	VYV 3 Cvl Mutualite Francaise Cvl Ssam	86 R Gilbert Navard	41150	Veuzain sur Loire	47.50012	1.16768	02 47 31 21 51	les-bois-blancs@mfcvl.fr	
-finess:410009120	hopital	Hdj Site Maison d'Artemis Cl Medical du Centre Saumery	Clinique Medicale du Centre de Saumery	78 R du Foix	41018	Blois Cedex	47.58043	1.32543	02 54 78 44 07		80979515600011
+finess:410009120	hopital	Hdj Site Maison d'Artemis Cl Medical du Centre Saumery	Clinique Medicale du Centre de Saumery	78 R du Foix	41018	Blois	47.58043	1.32543	02 54 78 44 07		80979515600011
 finess:410009146	protection	M.E.C.S. les Pleiades - Cdef41	Centre Departemental de l'Enfance	1 Av Paul Valery	41350	Vineuil	47.58440	1.37514	02 36 23 21 57	accueil@cdef41.fr	26410068600056
 finess:410009179	handicap_adultes	Foyer de Vie	Vendomois Handicap	324 R des Ruelles	41100	Vendome	47.78696	1.06775	02 54 77 12 80	secretariat.courtis@esat41.fr	38243008000012
 finess:410009468	protection	Maison Relais Jeunes	Asld	10 Av de Verdun	41000	Blois	47.59073	1.34305	02 54 57 69 80		77537037200325
@@ -251,18 +251,18 @@ finess:410012397	handicap_enfants	Dame Val de Loire	Cdsae du Val de Loire	1 R du
 finess:410012405	handicap_enfants	Dame Val de Loire	Cdsae du Val de Loire	34-36 Rue de la Goualiere	41000	Blois	47.58862	1.33713			
 finess:410012413	handicap_enfants	Dame Joseph Perrin Site Secondaire	APAJH 41	7 Bd Lyautey	41200	Romorantin Lanthenay	47.36034	1.73958			
 finess:410012496	jour	Accueil de Jour les Haltes Sepia	GCSMS Sepia 41	1 Mail Pierre Charlot	41000	Blois	47.60024	1.34152			
-finess:450000021	hopital	CHRU d'Orleans - Site Porte Madeleine	CHU d'Orleans	1 R Porte-Madeleine	45032	Orleans Cedex 1	47.90167	1.89566	02 38 51 44 44		26450009100014
+finess:450000021	hopital	CHRU d'Orleans - Site Porte Madeleine	CHU d'Orleans	1 R Porte-Madeleine	45032	Orleans	47.90167	1.89566	02 38 51 44 44		26450009100014
 finess:450000039	protection	Maison d'Enfants Institution Anjorrant	Fondation Val de Loire	29 R des Cordiers	45000	Orleans	47.90364	1.92082	02 38 53 96 35		77550817900071
 finess:450000120	hopital	CH Lour Picou - Beaugency	CH Lour Picou	48 Av de Vendome	45190	Beaugency	47.78161	1.62177	02 38 46 99 99		26450001800017
 finess:450000252	hopital	Clinique Belle Allee	SA Clinique Belle Allee	24 Rte d'Orleans	45380	Chaingy	47.87431	1.79597	02 38 46 66 64		08678069900012
 finess:450000286	hopital	Mrc les Buissonnets	SAS Emeis Cliniques	87 R Odette Toupense	45160	Olivet	47.85652	1.90971	02 38 24 98 00		30116075001212
-finess:450000328	handicap_enfants	Ditep	Aidaphi	37 R Bernard Palissy	45803	St Jean de Braye Cedex	47.91351	1.94786	02 38 66 24 76	ditep45stjeandebraye@aidaphi.asso.fr	33756286200777
-finess:450000344	handicap_enfants	Dame les Chatelliers - Site S (Ex-Cfperm la Couronnerie)	Apirjso	3630 R du General de Gaulle	45162	Olivet Cedex	47.86858	1.85430	02 38 76 30 04	accueil.cfperm@thandm.fr	08628031000235
+finess:450000328	handicap_enfants	Ditep	Aidaphi	37 R Bernard Palissy	45803	St Jean de Braye	47.91351	1.94786	02 38 66 24 76	ditep45stjeandebraye@aidaphi.asso.fr	33756286200777
+finess:450000344	handicap_enfants	Dame les Chatelliers - Site S (Ex-Cfperm la Couronnerie)	Apirjso	3630 R du General de Gaulle	45162	Olivet	47.86858	1.85430	02 38 76 30 04	accueil.cfperm@thandm.fr	08628031000235
 finess:450000419	handicap_enfants	Dame Pep Baule - Site Secondaire (Ex-IME le Chateau)	Adpep 45	94 R de l'Abbe Pasty	45130	Baule	47.81072	1.67813	02 38 46 96 96	ime.baule@pep45.asso.fr	77551558800033
 finess:450000443	handicap_enfants	Dame Irjs (Iresda)	Apirjso	73 R de Bagneaux	45140	St Jean de la Ruelle	47.91565	1.87737	02 38 88 42 46	accueil.irjs@thandm.fr	08628031000151
-finess:450000468	handicap_enfants	Dame d'Orleans	ADAPEI 45	63 R du Petit Pont	45028	Orleans Cedex 1	47.91573	1.92795	02 38 84 28 84	sd-coordination@adapei45.asso.fr	77560751800195
-finess:450000476	handicap_enfants	Dme - Site Secondaire (Ex-Imp)	ADAPEI 45	16 R Paul Langevin	45061	Orleans Cedex 2	47.83047	1.93514	02 38 63 32 83	imporleans@adapei45.asso.fr	77560751800062
-finess:450000567	handicap_enfants	Dame Pep Orleans	Adpep 45	Av de l'Hopital	45072	Orleans Cedex 2	47.83743	1.92377	02 38 69 79 19	dame.orleans@pep45.asso.fr	77551558800058
+finess:450000468	handicap_enfants	Dame d'Orleans	ADAPEI 45	63 R du Petit Pont	45028	Orleans	47.91573	1.92795	02 38 84 28 84	sd-coordination@adapei45.asso.fr	77560751800195
+finess:450000476	handicap_enfants	Dme - Site Secondaire (Ex-Imp)	ADAPEI 45	16 R Paul Langevin	45061	Orleans	47.83047	1.93514	02 38 63 32 83	imporleans@adapei45.asso.fr	77560751800062
+finess:450000567	handicap_enfants	Dame Pep Orleans	Adpep 45	Av de l'Hopital	45072	Orleans	47.83743	1.92377	02 38 69 79 19	dame.orleans@pep45.asso.fr	77551558800058
 finess:450000781	ehpad	EHPAD Residence de Fontpertuis	SAS Residence de Fontpertuis	439 R de Moncay	45740	Lailly en Val	47.76555	1.69397	02 38 44 74 03		88249225900024
 finess:450000930	hopital	Etablissement Public de Sante Mentale du Loiret G. Daumezon	CH Departemental Georges Daumezon	1 Rte de Chanteau	45400	Fleury les Aubrais	47.94404	1.94505	02 38 60 59 58		26450004200017
 finess:450001920	handicap_adultes	EANM les Droits de l'Homme	Adpep 45	1 R Arsene Bourgeois	45000	Orleans	47.91624	1.92573	02 38 86 16 03	foyer.orleans@pep45.asso.fr	77551558800165
@@ -271,8 +271,8 @@ finess:450002092	protection	Accueils Educatifs de l'Orleanais - MECS	La Vie au G
 finess:450002233	ehpad	EHPAD Villecante	EHPAD de Villecante	1277 R Roger Ollivier	45370	Dry	47.80339	1.72838	02 38 45 70 85		26450003400014
 finess:450002332	ehpad	EHPAD le Champgarnier	EHPAD le Champgarnier	34 R Maison Neuve	45130	Meung sur Loire	47.83000	1.69075	02 38 46 96 00		26450006700022
 finess:450002456	hopital	Centre de Readaptation Fonctionnelle Appareillage le Coteau	Ugecam Centre	3 R des Hauts	45380	La Chapelle St Mesmin	47.88699	1.83854	02 38 45 55 55		42386494100210
-finess:450002589	ehpad	EHPAD la Mothe	EHPAD Residence de la Mothe	1940 R du General de Gaulle	45161	Olivet Cedex	47.86792	1.87518	02 38 69 01 73		26450008300011
-finess:450002613	hopital	CHRU d'Orleans - Hopital de la Source	CHU d'Orleans	14 Av de l'Hopital	45067	Orleans Cedex 2	47.83478	1.92204	02 38 51 44 44		26450009100030
+finess:450002589	ehpad	EHPAD la Mothe	EHPAD Residence de la Mothe	1940 R du General de Gaulle	45161	Olivet	47.86792	1.87518	02 38 69 01 73		26450008300011
+finess:450002613	hopital	CHRU d'Orleans - Hopital de la Source	CHU d'Orleans	14 Av de l'Hopital	45067	Orleans	47.83478	1.92204	02 38 51 44 44		26450009100030
 finess:450003421	handicap_enfants	Dame Cigale - Site Principal	Association Sesame Autisme Loiret	9 R du Docteur Leo Kanner	45240	La Ferte St Aubin	47.71952	1.95310	02 38 64 84 90	ime@ime-cigale.org	41431291800041
 finess:450003637	protection	Fvl : Fondation Val de Loire	Fondation Val de Loire	20 Bd Lamartine	45000	Orleans	47.91576	1.91275	02 38 98 61 40	secretariat.villemandeur@fvl-loiret.com	77550817900071
 finess:450003934	ehpad	EHPAD KORIAN le Doyenne du Baron	SAS Medica France	61 R du Faubourg Madeleine	45000	Orleans	47.89921	1.88568	02 38 42 52 52		34117411800644
@@ -283,7 +283,7 @@ finess:450005079	handicap_enfants	Dame - Site Secondaire (Ex-SESSAD)	ADAPEI 45	1
 finess:450005368	jour	Centre Accueil Jour Personnes Agees	Ass l'Arche aux Souvenirs	94 R du Marechal Foch	45370	Clery St Andre	47.82112	1.75598	02 38 86 29 94		44866251000024
 finess:450005558	handicap_enfants	Dame - Site Secondaire (Ex-SESSAD)	ADAPEI 45	113 Che des Sablons	45770	Saran	47.94956	1.86810	02 38 66 93 71	sd-coordination@adapei45.asso.fr	77560751800385
 finess:450005988	handicap_adultes	EAM le Chene Maillard	ADAPEI 45	848 R du Chene Maillard	45770	Saran	47.95130	1.90281	02 38 73 32 19		77560751800260
-finess:450006101	hopital	Lactarium	CHU d'Orleans	14 Av de l'Hopital	45032	Orleans Cedex 1	47.83478	1.92204	02 38 53 94 50		26450009100212
+finess:450006101	hopital	Lactarium	CHU d'Orleans	14 Av de l'Hopital	45032	Orleans	47.83478	1.92204	02 38 53 94 50		26450009100212
 finess:450007018	handicap_adultes	EAM  l'Herbaudiere - Site Secondaire (Ex-Jacques Cartier)	APAJH 45	9 R du Clos Sainte Croix	45000	Orleans	47.91724	1.91860	02 38 24 08 08	cartier@apajh45.fr	37825327200165
 finess:450007141	domicile	SAD Asad de Donnery	Association de Soins & Aide a Domicile	30 R Charles Pierre	45240	La Ferte St Aubin	47.71599	1.93674	02 38 76 00 41		30042679800116
 finess:450007158	residence	Residence Autonomie Isabelle Romee	Centre Communal Action Sociale	7 R du Puits de Linieres	45000	Orleans	47.89992	1.91219	02 38 53 10 62		26450035600086
@@ -291,11 +291,11 @@ finess:450007166	residence	Residence Autonomie Ambroise Croizat	Centre Communal 
 finess:450007299	residence	Residence Autonomie Alice Lemesle	Centre Communal Action Sociale	36 R du 11 Novembre	45000	Orleans	47.91720	1.93363	02 38 61 12 49		26450035600094
 finess:450007307	ehpad	EHPAD Raymond Poulin	Association Raymond Poulin	9 R du Vieux Bourg	45140	St Jean de la Ruelle	47.91668	1.87256	02 38 79 84 84		77553059500013
 finess:450007406	ehpad	EHPAD Residence l Aubiniere	Ahsap	2 R de la Tour Saint Aubin	45240	La Ferte St Aubin	47.70475	1.94060	02 38 41 86 20		38017877200022
-finess:450007679	ehpad	EHPAD Ma Maison	Congregat Petites Soeurs des Pauvres	56 R Bellebat	45044	Orleans Cedex 1	47.90564	1.91835	02 38 62 45 49		34019348100017
+finess:450007679	ehpad	EHPAD Ma Maison	Congregat Petites Soeurs des Pauvres	56 R Bellebat	45044	Orleans	47.90564	1.91835	02 38 62 45 49		34019348100017
 finess:450007687	ehpad	EHPAD Nazareth	Association la Sainte Famille	85 R du Fbg Bannier	45000	Orleans	47.91219	1.90003	02 38 53 21 54		77550818700017
 finess:450007703	ehpad	EHPAD KORIAN le Saintier (Ex Lilardiere a Meung/Loire)	Les Begonias	8 Av Pierre et Marie Curie	45800	St Jean de Braye	47.90829	1.97698	02 38 46 93 00		37815842200352
 finess:450008313	handicap_adultes	ESAT la Couronnerie	Apirjso	3 R des Moines	45750	St Pryve St Mesmin	47.88699	1.87564	02 38 56 53 43		08628031000193
-finess:450008511	protection	Fondation Serenne-MECS Institution Serenne	Institution Serenne	21 R Caban	45016	Orleans Cedex 1	47.90971	1.89694	02 38 53 36 17	contact@fondation-serenne.fr	77550837700014
+finess:450008511	protection	Fondation Serenne-MECS Institution Serenne	Institution Serenne	21 R Caban	45016	Orleans	47.90971	1.89694	02 38 53 36 17	contact@fondation-serenne.fr	77550837700014
 finess:450008578	handicap_adultes	EANM Saint Marceau	Aphl	15 R Fosse de Meule	45100	Orleans	47.88939	1.89994	02 38 56 55 38	secretariatmarceau@aphl.fr	32419126100050
 finess:450009089	handicap_adultes	ESAT Paul Lebreton	Aphl	114 Av Denis Papin	45800	St Jean de Braye	47.91786	1.95346	02 38 61 45 77	directionlebreton@aphl.fr	32419126100126
 finess:450009113	handicap_adultes	EANM les Cerisiers	Aphl	3 Imp du Cardinal Morlot	45000	Orleans	47.91677	1.93315	02 38 83 68 11	secretariatcerisiers@aphl.fr	32419126100027
@@ -330,9 +330,9 @@ finess:450012679	ehpad	EHPAD Residence Saint Joseph	SA Emeis - Siege Social	3 R 
 finess:450012810	ehpad	EHPAD Residence Sainte Cecile	Residence Ste Cecile (Domidep)	11 Pl d'Armes	45000	Orleans	47.90859	1.88935	02 38 24 25 26	contact@residence-sainte-cecile.fr	34316223600024
 finess:450012828	ehpad	EHPAD KORIAN Reine Blanche	La Reine Blanche SAS	851 R de la Vallee	45160	Olivet	47.86145	1.88436	02 38 66 40 51		30012542400030
 finess:450013081	hopital	Maison de Repos et de Convalescence	SAS la Cigogne	60 All Charles Nungesser	45770	Saran	47.93811	1.88235	02 38 51 75 00		35388017200021
-finess:450013354	handicap_adultes	ESAT Paul Lebreton	Aphl	4 R Auguste Rodin	45071	Orleans Cedex 2	47.82118	1.94018	02 38 49 30 60	directionlebreton@aphl.fr	32419126100126
+finess:450013354	handicap_adultes	ESAT Paul Lebreton	Aphl	4 R Auguste Rodin	45071	Orleans	47.82118	1.94018	02 38 49 30 60	directionlebreton@aphl.fr	32419126100126
 finess:450013404	handicap_adultes	EAM l'Herbaudiere	APAJH 45	45 R de Chateaudun	45130	Meung sur Loire	47.82959	1.68386	02 38 44 77 77	herbaudiere@apajh45.fr	37825327200033
-finess:450013594	ehpad	EHPAD la Source	VYV 3 Cvl Mutualite Francaise Cvl Ssam	3 Av de Concyr	45071	Orleans Cedex 2	47.82002	1.92904	02 38 22 91 00		77534789101504
+finess:450013594	ehpad	EHPAD la Source	VYV 3 Cvl Mutualite Francaise Cvl Ssam	3 Av de Concyr	45071	Orleans	47.82002	1.92904	02 38 22 91 00		77534789101504
 finess:450013735	handicap_enfants	Dame les Chatelliers	Apirjso	325 Rte d'Olivet	45160	St Hilaire St Mesmin	47.86681	1.83879	02 38 76 37 19	accueil.ime@thandm.fr	08628031000185
 finess:450013859	handicap_adultes	EANM Paul Cadot	Aphl	29 R Pierre Mac Orlan	45100	Orleans	47.88142	1.90535	02 38 51 30 31	secretariatcadot@aphl.fr	32419126100068
 finess:450013891	handicap_adultes	ESAT Restauration - Site Secondaire	ADAPEI 45	7 R des Foulons	45400	Fleury les Aubrais	47.94752	1.92671	02 38 77 00 64	catrestau@adapei45.asso.fr	77560751800443
@@ -379,7 +379,7 @@ finess:450021266	residence	Residence Autonomie Jeanne d'Arc	Congregat Petites So
 finess:450021415	domicile	SAAD Aupres de Vous Domaliance Orleans	Aupres de Vous	119 R du Faubourg Bannier	45000	Orleans	47.91397	1.89949	02 38 88 63 16		50090568200034
 finess:450021456	domicile	SAAD Domitys Centre Ouest (Ex-le Jardin Fleuri)	SARL Domitys Centre Ouest	6 R de la Lisotte	45000	Orleans	47.91991	1.92100	02 38 45 21 00		45241477400045
 finess:450021464	domicile	SAD Amelis - Orleans	SAS Amelis Domicile Services	9 Rue du Colombier	45000	Orléans	47.90355	1.90187	02 38 15 10 24		
-finess:450021530	domicile	SAAD Mediation Services +	Mediation Services +	3 R la Fayette	45063	Orleans Cedex 2	47.83301	1.93170	02 38 64 10 76		49185018600017
+finess:450021530	domicile	SAAD Mediation Services +	Mediation Services +	3 R la Fayette	45063	Orleans	47.83301	1.93170	02 38 64 10 76		49185018600017
 finess:450021605	domicile	SAD Adelyance	SARL Bien Etre Seniors	82 R Bannier	45000	Orleans	47.90529	1.90260	02 38 84 38 60		50398673900038
 finess:450021795	domicile	SAAD Zel'Ap Confiez-Nous	SAS Zel'Ap	56 R du General de Gaulle	45650	St Jean le Blanc	47.89115	1.92052	02 38 22 55 34		80999723200016
 finess:450021811	domicile	SAD Domavi Adhap	SAS Domavi Adhap	404 R du Faubourg Bannier	45400	Fleury les Aubrais	47.93427	1.89508	09 67 02 55 49		53236635800036
@@ -388,7 +388,7 @@ finess:450021845	handicap_enfants	Uema - Site Secondaire	Association Sesame Auti
 finess:450021886	domicile	SAAD Alliance Vie Orleans	SARL Asdif 45	30 R Charles Beauhaire	45140	St Jean de la Ruelle	47.91061	1.88016	06 25 28 31 31		
 finess:450021902	domicile	SAD Destia Orleans Sud	Adheo Services Orleans	2 Rte d'Olivet	45100	Orleans	47.88751	1.90497	06 14 13 92 03		80347031900010
 finess:450021969	domicile	SAAD Intex Services Saran (a Dom'Services)	SARL a Dom'Services	122 R Andre-Charles Boulle	45770	Saran	47.95336	1.86245	02 38 72 03 51		44456129400034
-finess:450021985	domicile	SAAD au Pays des Vermeilles	Au Pays des Vermeilles	111 Bd Duhamel du Monceau	45166	Olivet Cedex	47.84662	1.92576	02 38 25 33 95		52753725200019
+finess:450021985	domicile	SAAD au Pays des Vermeilles	Au Pays des Vermeilles	111 Bd Duhamel du Monceau	45166	Olivet	47.84662	1.92576	02 38 25 33 95		52753725200019
 finess:450022074	domicile	SAAD Familles Rurales Beauce & Mauves	Familles Rurales Sap Beauce et Mauves	1 R d'Aquitaine	45380	La Chapelle St Mesmin	47.90018	1.85346	02 38 65 48 80		79983239900023
 finess:450022132	domicile	SAAD Familles Rurales Ass Orleanaise	Familles Rurales Sap Orleanaise	1 R d'Aquitaine	45380	La Chapelle St Mesmin	47.90018	1.85346	02 38 65 48 80		79983283700022
 finess:450022157	domicile	SAAD Familles Rurales Agglo Nord	Familles Rurales Sap Agglo Nord	414 R du Faubourg Bannier	45400	Fleury les Aubrais	47.93474	1.89499	02 38 65 48 80		79983259700022
@@ -415,7 +415,7 @@ finess:450023361	domicile	SAAD ADMR Orleans Nord (Val de Loire)	ADMR Federation 
 finess:450023379	domicile	SAAD ADMR Orleans Sud	ADMR Federation Departementale Loiret	32 R de Bagneaux	45140	St Jean de la Ruelle	47.91527	1.87952			83067421400010
 finess:450023445	domicile	SAAD ADMR Loire Beauce	ADMR Federation Departementale Loiret	32 R de Bagneaux	45140	St Jean de la Ruelle	47.91527	1.87952			77551834300030
 finess:450023452	domicile	SAAD ADMR Val Sologne	ADMR Federation Departementale Loiret	32 R de Bagneaux	45140	St Jean de la Ruelle	47.91527	1.87952			83083204400010
-finess:450023478	handicap_enfants	Unite d'Enseignement Elementaire Autisme	Adpep 45	7 R Henri Poincare	45900	La Source Cedex 9	47.82934	1.93144	02 38 24 93 24	sessad.dtp@pep45.asso.fr	
+finess:450023478	handicap_enfants	Unite d'Enseignement Elementaire Autisme	Adpep 45	7 R Henri Poincare	45900	La Source	47.82934	1.93144	02 38 24 93 24	sessad.dtp@pep45.asso.fr	
 finess:450023650	ehpad	EHPAD de Fleury les Aubrais	Etablissement Public Autonome Med-Soc		45400	Fleury les Aubrais	47.93125	1.92090			20009579200012
 finess:450023742	handicap_adultes	Maison d'Accueil Specialise	ADAPEI 45	190 R des Coutes	45140	Ingre	47.91848	1.79305	02 38 73 32 19	sd-coordination@adapei45.asso.fr	
 finess:450023817	domicile	SAD la Colombe 45	SAS la Colombe 45	29 R Planche de Pierre	45800	St Jean de Braye	47.91134	1.96920	09 81 30 74 78		53212775000034
@@ -717,7 +717,7 @@ mairie:c214a8b9-e3d9-4393-aff9-c305d2a79636	mairie	Mairie de Saint-Laurent-Nouan
 mairie:c26380a1-0c97-4a4d-b8c4-0d0b7d81344b	mairie	Mairie de Fontguenand		19 rue Principale	36600	Fontguenand	47.21944	1.53708	02 54 00 13 88	mairie.fontguenand@wanadoo.fr	21360077800012
 mairie:c36f7359-f04f-496f-a61a-033c1c73312f	mairie	Mairie de Saint-Jean-de-la-Ruelle		71 rue Charles-Beauhaire	45140	Saint-Jean-de-la-Ruelle	47.91272	1.87415	02 38 79 33 00	cabinet.maire@ville-saintjeandelaruelle.fr	21450285800019
 mairie:c440283f-1e73-4970-b6c3-011e8d56ea20	mairie	Mairie de Jouy-le-Potier		29 place de la Mairie	45370	Jouy-le-Potier	47.74650	1.81033	02 38 45 80 13	accueil@jouy-le-potier.fr	21450175100017
-mairie:c77e4559-2b4d-4601-aeb4-c81211007c16	mairie	Mairie de Saint-Jean-le-Blanc		Place de l'Église	45655	Saint-Jean-le-Blanc Cedex	47.89270	1.91606	02 38 66 39 61	accueilmairie@saintjeanleblanc.com	21450286600012
+mairie:c77e4559-2b4d-4601-aeb4-c81211007c16	mairie	Mairie de Saint-Jean-le-Blanc		Place de l'Église	45655	Saint-Jean-le-Blanc	47.89270	1.91606	02 38 66 39 61	accueilmairie@saintjeanleblanc.com	21450286600012
 mairie:c7be7f02-55a2-4946-a6f5-8f368276ad83	mairie	Mairie de Chailles		78 rue Nationale	41120	Chailles	47.53230	1.30716	02 54 79 72 00	accueil@chailles41.fr	21410032300010
 mairie:c822b139-0e50-4cf6-bfae-3e73b49b9032	mairie	Mairie de Naveil		1 place Louis-Leygue	41100	Naveil	47.79385	1.02967	02 54 73 57 50	contact@naveil.fr	21410158600011
 mairie:c832c600-a6b9-4297-a320-c902530b0194	mairie	Mairie de Chaumont-sur-Loire		81 rue du Maréchal-de-Lattre-de-Tassigny	41150	Chaumont-sur-Loire	47.48001	1.18288	02 54 20 98 41	accueil@chaumontsurloire.fr	21410045500010

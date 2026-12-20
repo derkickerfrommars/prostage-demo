@@ -20,7 +20,7 @@ finess:210007415	handicap_adultes	Foyer d'Accueil Médicalisé d'Agencourt	Enfan
 finess:210007449	domicile	Saas Montigny sur Aube ADMR	ADMR de Côte-d'Or	2 R de la Liberation	21400	Chatillon sur Seine	47.86190	4.57526	03 80 51 47 51		77821418900145
 finess:210007480	domicile	CH Hco SSIAD Alise Sainte Reine	Ctre Hospitalier de la Haute Cote d Or	1 Chemin des Bains	21150	Alise Ste Reine	47.53839	4.48592	03 80 89 77 49		20004781900178
 finess:210007571	hopital	Centre de Jour Arlequin	CH la Chartreuse	2 R Henri Dunant	21200	Beaune	47.02023	4.83488	03 80 25 02 90		
-finess:210007597	domicile	Service de Soins a Domicile de l'Hopital de Nuits-St-Georges	Hospices Civils de Beaune	6 R Henri Challand	21703	Nuits St Georges Cedex	47.13410	4.94949	03 80 62 67 00		20004782700155
+finess:210007597	domicile	Service de Soins a Domicile de l'Hopital de Nuits-St-Georges	Hospices Civils de Beaune	6 R Henri Challand	21703	Nuits St Georges	47.13410	4.94949	03 80 62 67 00		20004782700155
 finess:210007662	handicap_enfants	Centre Médico-Éducatif pour Enfants et Ados. Polyhandicapés	Vyv3 Bourgogne (Mfb-Ssam)	R Eric Tabarly	21500	Montbard	47.63200	4.33586	03 80 89 96 63		77556776100660
 finess:210007936	domicile	Service d'Aide Menagere a Domicile ADMR Ouest Rural	A.d.M.R. de Dijon Ouest Rural		21410	Fleurey sur Ouche	47.31149	4.86015	03 80 33 67 85		33069838200018
 finess:210008116	domicile	Service d'Aide Ménagère À Domiciler ADMR Montigny/Aube	A.d.M.R. de Montigny sur Aube		21520	Veuxhaulles sur Aube	47.94497	4.80232	03 80 93 75 37		31964235100013
@@ -107,7 +107,7 @@ finess:210780920	ehpad	EHPAD Saint Sauveur	Maison de Retraite Saint Sauveur	8 Pl
 finess:210780946	ehpad	Maison de Retraite les Arcades	EHPAD les Arcades	1 R Ponsard	21320	Pouilly en Auxois	47.27076	4.54611	03 80 90 85 29		26210015900033
 finess:210780961	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	EHPAD Auguste Arvier	9 Rte de Dijon	21360	Bligny sur Ouche	47.10892	4.66928	03 80 20 12 36		26210004300013
 finess:210781175	ehpad	EHPAD Saint Vincent de Paul	Itinova	4 All des Oiseaux	21200	Vignoles	47.03256	4.88670	03 80 22 00 36		77564661500580
-finess:210781423	handicap_adultes	Centre d'Aide par le Travail	Agef de Nuits Saint Georges	7 R Philippe Lebon	21703	Nuits St Georges Cedex	47.13029	4.95722	03 80 62 45 00		31184302300020
+finess:210781423	handicap_adultes	Centre d'Aide par le Travail	Agef de Nuits Saint Georges	7 R Philippe Lebon	21703	Nuits St Georges	47.13029	4.95722	03 80 62 45 00		31184302300020
 finess:210781472	ehpad	Etablissement d'Hébergement pour Personnes Agees Dépendantes	Vyv3 Bourgogne (Mfb-Ssam)	1 R de Lauterecken	21540	Sombernon	47.31065	4.70773	03 80 33 41 44		77556776100124
 finess:210781522	ehpad	EHPAD CH Hospices Civils Beaune Hotel Dieu	Hospices Civils de Beaune	2 R de l' Hotel Dieu	21200	Beaune	47.02182	4.83720	03 80 24 44 44		20004782700023
 finess:210781530	ehpad	EHPAD la Charite Annexe EHPAD CH Beaune	Hospices Civils de Beaune	3 R Rousseau Deslandes	21200	Beaune	47.02484	4.83934	03 80 24 44 44		20004782700031
@@ -130,14 +130,14 @@ finess:210983375	ehpad	Etablissement d'Hebergement pour Personnes Agees Depenant
 finess:210983383	domicile	SSIAD Dijon Lac Csi	Cap Sante Interventions	89 Av du Lac	21000	Dijon	47.32211	4.99646	03 80 41 66 66		77821396700137
 finess:210983391	handicap_adultes	Maison d'Accueil Specialisee Maurice Gausset a Agencourt	Enfance et Handicap en Cote-d'Or -Ehco	2 R du Lavoir	21700	Agencourt	47.12799	4.97576	03 80 61 05 47		77556724100036
 finess:210983474	hopital	Unite de Soins de Longue Duree CH Arnay-le-Duc	Hospices Civils de Beaune	3 R des Capucins	21230	Arnay le Duc	47.13206	4.48544	03 80 90 28 00		20004782700098
-finess:210983557	ehpad	CH - Hco EHPAD du Site de Montbard	Ctre Hospitalier de la Haute Cote d Or	24 R Auguste Carre	21506	Montbard Cedex	47.62449	4.34032	03 80 91 21 21		20004781900046
+finess:210983557	ehpad	CH - Hco EHPAD du Site de Montbard	Ctre Hospitalier de la Haute Cote d Or	24 R Auguste Carre	21506	Montbard	47.62449	4.34032	03 80 91 21 21		20004781900046
 finess:210983565	hopital	CH - Hco USLD Montbard	Ctre Hospitalier de la Haute Cote d Or	24 R Auguste Carre	21500	Montbard	47.62449	4.34032	03 80 92 63 00		20004781900202
 finess:210983615	ehpad	EHPAD du Centre Hospitalier des Hospices Civils de Beaune	Hospices Civils de Beaune	R Rene Payot	21200	Beaune	47.03196	4.83254	03 80 24 44 44		20004782700049
 finess:210984183	domicile	Saas VYV Domicile  le Châtillonnais	Vyv3 Bourgogne (Mfb-Ssam)	2 Pl de la Ville du Puye	21400	Chatillon sur Seine	47.85829	4.57265	03 80 81 50 83		77556776102138
 finess:210984407	ehpad	CH Hco EHPAD Saulieu	Ctre Hospitalier de la Haute Cote d Or	2 R Courtepee	21210	Saulieu	47.28194	4.22935	03 80 90 55 05		20004781900137
 finess:210984415	ehpad	Etablissement d'Hebergement pour Personnes Agees Depandantes	Hospices Civils de Beaune	55 R H Challand	21700	Nuits St Georges	47.13289	4.95130	03 80 62 62 00		20004782700163
 finess:210984449	ehpad	EHPAD CH Hosp Civils Beaune Arnay le d	Hospices Civils de Beaune	3 R des Capucins	21230	Arnay le Duc	47.13206	4.48544	03 80 90 28 00		20004782700072
-finess:210984530	handicap_adultes	Foyer Mutualiste de Montbard	Vyv3 Bourgogne (Mfb-Ssam)	207 R Charles de Gaulle	21501	Montbard Cedex	47.63982	4.33541	03 80 89 90 10		77556776100983
+finess:210984530	handicap_adultes	Foyer Mutualiste de Montbard	Vyv3 Bourgogne (Mfb-Ssam)	207 R Charles de Gaulle	21501	Montbard	47.63982	4.33541	03 80 89 90 10		77556776100983
 finess:210984555	protection	Institut Polyvalent Actions Educatives - Ammi	Acodege	33 R Chanoine Bordet	21000	Dijon	47.30446	4.99317	03 80 41 01 99		33369592200711
 finess:210984597	handicap_adultes	Etab. et Serv. d'Aide par le Travail Mutualiste de l'Auxois	Vyv3 Bourgogne (Mfb-Ssam)	Rte de Dijon	21140	Semur en Auxois	47.49336	4.34662	03 80 97 11 36		77556776100140
 finess:210984605	handicap_adultes	Foyer Hebergement le Chatelot	Vyv3 Bourgogne (Mfb-Ssam)	11 R du 8 Mai	21140	Semur en Auxois	47.49483	4.34304	03 80 97 37 92		77556776100132
@@ -172,11 +172,11 @@ finess:210987160	handicap_enfants	Dispositif Accompagnement Medico Educatif Sesa
 finess:210987186	handicap_adultes	Agef Service Residentiel	Agef de Nuits Saint Georges	26 Rte d'Agencourt	21700	Nuits St Georges	47.13464	4.96383	03 80 62 45 00		31184302300079
 finess:210987202	ehpad	EHPAD la Tuilerie - Pierre Virely	Vyv3 Bourgogne (Mfb-Ssam)	3 R de la Sagesse	21460	Epoisses	47.50449	4.17654	03 80 96 49 27		77556776100496
 finess:210987327	handicap_adultes	Foyer  Chantournelle	Acodege	41 R des Noirets	21220	Gevrey Chambertin	47.22576	4.99562	03 80 58 54 54		33369592200331
-finess:210987368	handicap_adultes	Etablissement d'Activites de Jour de Montbard	Vyv3 Bourgogne (Mfb-Ssam)	207 R Charles de Gaulle	21501	Montbard Cedex	47.63982	4.33541	03 80 89 90 10		77556776100975
+finess:210987368	handicap_adultes	Etablissement d'Activites de Jour de Montbard	Vyv3 Bourgogne (Mfb-Ssam)	207 R Charles de Gaulle	21501	Montbard	47.63982	4.33541	03 80 89 90 10		77556776100975
 finess:210987574	hopital	Centre Hospitalier Arnay le Duc	Hospices Civils de Beaune	3 R des Capucins	21230	Arnay le Duc	47.13206	4.48544	03 80 90 28 00		20004782700064
-finess:210987590	hopital	Centre Hospitalier Nuits Saint Georges	Hospices Civils de Beaune	6 R Henri Challand	21703	Nuits St Georges Cedex	47.13410	4.94949	03 80 62 67 00		20004782700148
+finess:210987590	hopital	Centre Hospitalier Nuits Saint Georges	Hospices Civils de Beaune	6 R Henri Challand	21703	Nuits St Georges	47.13410	4.94949	03 80 62 67 00		20004782700148
 finess:210987608	hopital	CH Hco Centre Hospitalier de la Haute Cote d Or	Ctre Hospitalier de la Haute Cote d Or	7 R Gueniot	21350	Vitteaux	47.39640	4.53787	03 80 33 91 91		20004781900012
-finess:210987657	hopital	Hospices Civils de Beaune	Hospices Civils de Beaune	Av Guigone de Salins	21203	Beaune Cedex	47.03177	4.83440	03 80 24 44 44		20004782700015
+finess:210987657	hopital	Hospices Civils de Beaune	Hospices Civils de Beaune	Av Guigone de Salins	21203	Beaune	47.03177	4.83440	03 80 24 44 44		20004782700015
 finess:210987665	hopital	CH Hco Site de Chatillon sur Seine	Ctre Hospitalier de la Haute Cote d Or	2 R Baron Claude Petiet	21400	Chatillon sur Seine	47.86186	4.55960	03 80 91 21 21		20004781900095
 finess:210987673	hopital	CH Hco Site de Montbard	Ctre Hospitalier de la Haute Cote d Or	24 R Auguste Carre	21500	Montbard	47.62449	4.34032	03 80 91 21 21		20004781900152
 finess:210987681	hopital	Centre Hospitalier de la Haute Cote d Or Site de Saulieu	Ctre Hospitalier de la Haute Cote d Or	2 R Courtepee	21210	Saulieu	47.28194	4.22935	03 80 90 55 05		20004781900111

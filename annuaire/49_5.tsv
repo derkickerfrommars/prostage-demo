@@ -7,9 +7,9 @@ finess:080012263	domicile	SAAD ADMR du Pays d'Yvois	Federation Departementale AD
 finess:080012537	domicile	SAAD Amdr de la Chiers	Federation Departementale ADMR	2 Pl du 11 Novembre 1918	08140	Douzy	49.66945	5.04349			92302382400017
 finess:540000775	ehpad	Maison de Retraite les Lilas Groupe Sos Seniors	Groupe Sos Seniors	65 R Emile Zola	54800	Jarny	49.15906	5.86972	03 82 33 06 52		77561815000525
 finess:540000791	ehpad	EHPAD Louis Quinquet a Longuyon	Epc de Longuyon	29 R Louis Quinquet	54260	Longuyon	49.44777	5.59529	03 82 26 51 11		26540024200011
-finess:540000817	handicap_enfants	Institut Medico Educatif les Orchides (Aeim)	Aeim	10 R Albert 1er	54153	Briey Cedex	49.28420	5.89429	03 82 46 31 60		77561559400121
+finess:540000817	handicap_enfants	Institut Medico Educatif les Orchides (Aeim)	Aeim	10 R Albert 1er	54153	Briey	49.28420	5.89429	03 82 46 31 60		77561559400121
 finess:540000833	handicap_enfants	Institut Medico Educatif les 3 Tilleuls (Aeim)	Aeim	1 R des Tilleuls	54720	Chenieres	49.47355	5.76618	03 82 26 05 05		77561559400097
-finess:540001070	hopital	Centre Hospitalier de Briey - Hopital Maillot	Centre Hospitalier de Briey	31 Av Albert de Briey	54151	Briey Cedex	49.25268	5.93695	03 82 47 50 00		26540020000019
+finess:540001070	hopital	Centre Hospitalier de Briey - Hopital Maillot	Centre Hospitalier de Briey	31 Av Albert de Briey	54151	Briey	49.25268	5.93695	03 82 47 50 00		26540020000019
 finess:540001096	hopital	Centre Hospitalier de Mont St Martin ( Groupe Sos Sante )	Association Groupe Sos Sante	4 R Alfred Labbe.	54350	Mont St Martin	49.53805	5.77949	03 82 44 70 00		30289111400266
 finess:540002581	ehpad	EHPAD Jean Francois Fidry a Labry	Epc de Labry	26 R Roland Daret	54800	Labry	49.17217	5.87885	03 82 33 10 15		26540022600014
 finess:540002607	ehpad	EHPAD Saint Louis Longwy	Epc de Longuyon	2 R Saint Louis	54400	Longwy	49.51522	5.77131	03 82 24 35 77		26540024200029
@@ -82,7 +82,7 @@ finess:540026838	handicap_enfants	Ant Longlaville SESSAD Pro St Camille	Institut
 finess:540027851	domicile	Service Aide et Accompagnement a Domicile Familles U2af-54	U2af-54 (Union Ass Aide Famille du 54)	5 R Stanislas	54400	Longwy	49.52322	5.76126	03 82 23 19 22		77561556000064
 finess:540028131	handicap_adultes	Antenne les Charmilles Msm	Association Vivre Avec l'Autisme	19 Bd de Metz	54350	Mont St Martin	49.54253	5.77904			43414401000080
 finess:540028586	handicap_enfants	Dispositif d'Auto Regulation Vaamm	Association Vivre Avec l'Autisme	2 R de Marseille	54350	Mont St Martin	49.54662	5.78966			
-finess:550000012	hopital	Centre Hospitalier Verdun/St Mihiel - Hopital St Nicolas	Centre Hospitalier Verdun/Saint Mihiel	2 R d'Anthouard	55107	Verdun Cedex	49.15648	5.38177	03 29 83 84 85		20003978200012
+finess:550000012	hopital	Centre Hospitalier Verdun/St Mihiel - Hopital St Nicolas	Centre Hospitalier Verdun/Saint Mihiel	2 R d'Anthouard	55107	Verdun	49.15648	5.38177	03 29 83 84 85		20003978200012
 finess:550000079	ehpad	EHPAD d'Argonne - Site de Clermont en Argonne	Etab. Public Interco. EHPAD d'Argonne	10 R Thiers	55120	Clermont en Argonne	49.10622	5.07205	03 29 87 41 44		20005834500048
 finess:550000087	ehpad	Maison de Retraite Jean Guillot de Stenay	Etab Soc Medico-Soc Communal Mr Stenay	3 R Basse des Remparts	55700	Stenay	49.49142	5.18527	03 29 80 32 80		26550021500016
 finess:550000103	handicap_enfants	Institut Therapeutique Educatif Pedagogique Montmedy Seisaam	Seisaam	14 R Maryse Bastie	55600	Montmedy	49.52400	5.37225	03 29 80 10 25		20008438200411
@@ -106,7 +106,7 @@ finess:550003081	domicile	SAAD ADMR Fresnes en Woevre	Federation ADMR de la Meus
 finess:550003115	domicile	SAAD ADMR Varennes	Federation ADMR de la Meuse	20 Rte de Cheppy	55270	Varennes en Argonne	49.22864	5.04086	03 29 80 75 60		38292770500022
 finess:550003206	domicile	SAAD ADMR Montmedy	Federation ADMR de la Meuse	1 R du Luxembourg	55600	Montmedy	49.52035	5.36719	03 29 80 14 34		31110931800049
 finess:550003222	domicile	SAAD ADMR Pays de Spincourt	Federation ADMR de la Meuse	12 R de l'Hotel de Ville	55230	Spincourt	49.32933	5.66722	03 29 85 39 13		39382678900017
-finess:550003362	hopital	CH Verdun/St Mihiel - Hopital Desandrouins	Centre Hospitalier Verdun/Saint Mihiel	Route d'Etain	55107	Verdun Cedex	49.16432	5.41399	03 29 83 84 85	dsecretariat@ch-verdun.fr	
+finess:550003362	hopital	CH Verdun/St Mihiel - Hopital Desandrouins	Centre Hospitalier Verdun/Saint Mihiel	Route d'Etain	55107	Verdun	49.16432	5.41399	03 29 83 84 85	dsecretariat@ch-verdun.fr	
 finess:550003370	hopital	Unite de Soins de Longue Duree du CH  Verdun/St Mihiel	Centre Hospitalier Verdun/Saint Mihiel	56 R Saint Sauveur	55100	Verdun	49.15576	5.38868	03 29 83 64 67		20003978200079
 finess:550003412	domicile	SAAD ADMR Vallee de l'Orne	Federation ADMR de la Meuse	5 R Nouvelle	55400	Etain	49.21203	5.63959	03 29 83 34 86		31775107100042
 finess:550003487	handicap_adultes	Etablissement et Service d'Aide par le Travail de Verdun	ADAPEI de la Meuse	4 R de Cumieres	55100	Verdun	49.16261	5.37668	03 29 86 40 34		77561659200066
@@ -124,7 +124,7 @@ finess:550004576	domicile	Serv. Soins Inf. a Domicile des 3 Cantons Dun sur Meus
 finess:550004584	handicap_enfants	Service Education Spe. Soins a Domic.Deficients Auditifs	Ass Pupilles Enseignement Public	2 Av du 30eme Corps	55100	Verdun	49.16722	5.39872	03 29 79 31 24		31830255100102
 finess:550004600	domicile	SAAD ADMR Vallons Boises	Federation ADMR de la Meuse	14 R Raymond Poincare	55100	Bras sur Meuse	49.21077	5.37528	03 29 83 93 88		32088073500024
 finess:550004774	handicap_enfants	Service Education Speciale et Soins a Domicile de l'Adapeim	ADAPEI de la Meuse	1 R Niel	55840	Thierville sur Meuse	49.16485	5.36518	03 29 86 17 35		77561659200199
-finess:550004808	hopital	CH Verdun/St Mihiel-Sce Psych Infanto-Juv-Cmp/Cattp/Hop Jour	Centre Hospitalier Verdun/Saint Mihiel	72 R St Sauveur	55107	Verdun Cedex	49.15551	5.38900	03 29 83 83 09		
+finess:550004808	hopital	CH Verdun/St Mihiel-Sce Psych Infanto-Juv-Cmp/Cattp/Hop Jour	Centre Hospitalier Verdun/Saint Mihiel	72 R St Sauveur	55107	Verdun	49.15551	5.38900	03 29 83 83 09		
 finess:550004881	domicile	SAAD ADMR Verdunois	Federation ADMR de la Meuse	20 Av de Douaumont	55100	Verdun	49.15993	5.38758	03 29 83 96 73		43803447200029
 finess:550004972	handicap_enfants	Service Educ. Spec.-Soins  Domic. Enfts/ Ados. Hand. Moteurs	APF France Handicap	3 R du Docteur Alexis Carrel	55100	Verdun	49.15089	5.40284	03 29 83 21 59		77568873207322
 finess:550005060	protection	Maison d'Enfants a Caractere Social	Seisaam	Rte de Locheres	55120	Clermont en Argonne	49.12157	5.03816	03 29 88 23 13		20008438200163
@@ -146,7 +146,7 @@ finess:550005946	handicap_enfants	IME Verdun - Seisaam	Seisaam	26 Rue du General
 finess:550005953	handicap_enfants	IME Stenay - Seisaam	Seisaam	R de Munnerstadt	55700	Stenay	49.48765	5.20095	03 29 80 69 47		20008438200379
 finess:550005979	handicap_enfants	SESSAD Stenay - Seisaam	Seisaam	R de Munnerstadt	55700	Stenay	49.48765	5.20095	03 29 80 69 47		20008438200452
 finess:550005987	handicap_enfants	SESSAD Verdun -Seisaam	Seisaam	26 R du General Lemaire	55100	Verdun	49.16595	5.39414	03 29 86 71 03		20008438200478
-finess:550006142	domicile	Service Soins Infirmiers a Domicile de Verdun	Centre Hospitalier Verdun/Saint Mihiel	Prom de la Digue	55107	Verdun Cedex	49.15709	5.38740	03 29 83 83 85		20003978200020
+finess:550006142	domicile	Service Soins Infirmiers a Domicile de Verdun	Centre Hospitalier Verdun/Saint Mihiel	Prom de la Digue	55107	Verdun	49.15709	5.38740	03 29 83 83 85		20003978200020
 finess:550006241	domicile	Service Soins Infirmiers a Domicile Filieris de Spincourt	Canssm Filieris	12 R de l'Hotel de Ville	55230	Spincourt	49.32933	5.66722	03 29 85 93 03		77568531600264
 finess:550006274	domicile	Service Soins Infirmiers a Domicile des Monthairons	Federation ADMR de la Meuse	6 R du Rattentout	55320	Dieue sur Meuse	49.07242	5.42976	03 29 85 72 33		41031085800023
 finess:550006365	ehpad	EHPAD les Eaux Vives de Souilly	Les Nouvelles Eaux Vives	10 Chemin Derriere les Jardins	55220	Souilly	49.03030	5.28920	03 29 83 43 20		92521914900059
@@ -179,7 +179,7 @@ finess:550008551	domicile	Service Autonomie Aide Azae A2micile Verdun	A2micile R
 finess:570000257	handicap_enfants	Institut Medico-Educatif la Sapiniere	APEI Moselle	5 R du Puits	57710	Aumetz	49.42211	5.94724	03 82 91 91 25		77561959600064
 finess:570001867	hopital	Unite de Soins de Longue Duree de Gorze	Et Public Departemental de Sante Gorze	163 R de la Meuse	57680	Gorze	49.05440	5.99490	03 87 38 53 00		26570304100011
 finess:570005397	residence	Residence Amli Audun-le-Tiche	Amli	15 R Pierre Maitre	57390	Audun le Tiche	49.47706	5.95986	03 82 52 21 62		77561892900159
-finess:570012369	hopital	Centre de Moyen Sejour de Gorze	Et Public Departemental de Sante Gorze	163 R de la Meuse	57133	Ars sur Moselle Cedex	49.05440	5.99490	03 87 38 53 00		26570304100029
+finess:570012369	hopital	Centre de Moyen Sejour de Gorze	Et Public Departemental de Sante Gorze	163 R de la Meuse	57133	Ars sur Moselle	49.05440	5.99490	03 87 38 53 00		26570304100029
 finess:570012690	ehpad	EHPAD Angel Filippetti	Association Fondation Bompard	15 R du Marechal Foch	57390	Audun le Tiche	49.47252	5.95702	03 82 82 20 00		
 finess:570024075	ehpad	EHPAD de Gorze	Et Public Departemental de Sante Gorze	163 R de la Meuse	57680	Gorze	49.05440	5.99490	03 87 38 53 00		26570304100037
 mairie:0118e9e5-045f-417d-859a-6830becac068	mairie	Mairie de Murville		1 rue Jeanne-d'Arc	54490	Murville	49.33836	5.82388	03 82 21 78 88	mairie@murville.fr	21540394000012

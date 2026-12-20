@@ -2,14 +2,14 @@ finess:020000089	hopital	Centre Hospitalier de Guise	Centre Hospitalier de Guise
 finess:020000097	hopital	CH la Fère	Centre Hospitalier Gerontologique	2 Av Dupuis	02800	La Fere	49.66341	3.36028	03 23 56 67 00		26020866500018
 finess:020000147	handicap_enfants	IME la Feuillaume	Federation des APAJH	R Charles Linne	02100	St Quentin	49.85063	3.26565	03 23 67 15 13		78457968201938
 finess:020000154	hopital	Hj Saint Quentin Psychiatrie Enfant et Adolescent	Ets Pub Santé Mentale Dép de l'Aisne	222 R du Docteur Cordier	02100	St Quentin	49.84285	3.26504	03 23 60 77 00		26020034000180
-finess:020000162	hopital	CH Saint-Quentin	CH de Saint Quentin	1 R Michel de l'Hospital	02321	St Quentin Cedex	49.86215	3.26978	03 23 06 73 30		26020861600011
+finess:020000162	hopital	CH Saint-Quentin	CH de Saint Quentin	1 R Michel de l'Hospital	02321	St Quentin	49.86215	3.26978	03 23 06 73 30		26020861600011
 finess:020000188	handicap_enfants	IME APEI Saint-Quentin Holnon	Unapei du Nord de l'Aisne	6 R Henri Defrance	02760	Holnon	49.85746	3.21175	03 23 09 61 49		92419356800160
 finess:020000204	handicap_adultes	ESAT APEI Saint-Quentin	Unapei du Nord de l'Aisne	52 R Jean Cocteau	02100	St Quentin	49.83546	3.29592	03 23 67 72 34		92419356800129
 finess:020000212	handicap_enfants	IME Savart Guise	Fondation Savart	561 R des Docteurs Devillers	02120	Guise	49.90204	3.63648	03 23 60 42 33		77554678100086
 finess:020000238	handicap_enfants	IME Aei Tergnier	Aei Tergnier	31 R Edouard Branly	02700	Tergnier	49.66378	3.28212	03 23 57 84 90		78023653500024
 finess:020000246	hopital	CH Vervins	Centre Hospitalier de Vervins	20 Pl de la Liberte	02140	Vervins	49.83240	3.90277	03 23 91 60 60		26020010000014
 finess:020000386	hopital	Clinique de la Roseraie	SAS Clinique de la Roseraie	6 All Olivier Messiaen	02200	Soissons	49.37541	3.31723	03 23 59 83 50		71728025900028
-finess:020000394	hopital	CH Laon	CH de Laon	33 R Marcelin Berthelot	02001	Laon Cedex	49.56221	3.61125	03 23 24 33 33		26020871500011
+finess:020000394	hopital	CH Laon	CH de Laon	33 R Marcelin Berthelot	02001	Laon	49.56221	3.61125	03 23 24 33 33		26020871500011
 finess:020000402	handicap_enfants	IME Ephese Liesse-Notre-Dame	Groupe Ephese	Pl de l'Hotel de Ville	02350	Liesse Notre Dame	49.60965	3.80384	03 23 22 36 36		20003070800016
 finess:020000410	handicap_enfants	IME APEI-Soissons Belleu	APEI de Soissons	37 R du Bal Champetre	02200	Belleu	49.36653	3.33063	03 23 73 84 61		31197534600041
 finess:020000428	handicap_enfants	IME Hovia Blérancourt	Association Hovia	2 R Bernard Potier	02300	Blerancourt	49.51518	3.15209	03 23 39 13 13		77567626500116
@@ -18,9 +18,9 @@ finess:020000469	handicap_enfants	IME Savart la Neuville-Bosmont	Fondation Savar
 finess:020000477	handicap_enfants	IME APEI Laon	Unapei du Nord de l'Aisne	6 R Buffon	02000	Laon	49.57385	3.65440	03 23 23 63 33		92419356800137
 finess:020000485	handicap_enfants	IME APEI-2v Château-Thierry	APEI des 2 Vallées du Sud de l'Aisne	14 R Jules Maciet	02400	Chateau Thierry	49.04572	3.39123	03 23 69 52 60		79402103000034
 finess:020000493	handicap_enfants	IME Aed Sissonne	Accomplir Ensemble Un Devenir - Aed	6 R de la Selve	02150	Sissonne	49.57068	3.90079	03 23 80 41 51		77554717700029
-finess:020000519	hopital	CH Soissons	Centre Hospitalier de Soissons	46 Av du General de Gaulle	02209	Soissons Cedex	49.37091	3.33582	03 23 75 70 70		26020862400015
+finess:020000519	hopital	CH Soissons	Centre Hospitalier de Soissons	46 Av du General de Gaulle	02209	Soissons	49.37091	3.33582	03 23 75 70 70		26020862400015
 finess:020000527	handicap_enfants	Imes Ephese Proisy	Groupe Ephese	8 R Louis Devillers	02120	Proisy	49.89380	3.74393	03 23 60 32 60		20003070800032
-finess:020000535	hopital	CH Chauny	CH de Chauny	94 R des Anciens Combattants Afn	02303	Chauny Cedex	49.61556	3.21948	03 23 38 55 00		26020864000011
+finess:020000535	hopital	CH Chauny	CH de Chauny	94 R des Anciens Combattants Afn	02303	Chauny	49.61556	3.21948	03 23 38 55 00		26020864000011
 finess:020000543	hopital	Etablissement Public de Santé Mentale de l'Aisne	Ets Pub Santé Mentale Dép de l'Aisne	2 Av de l'Hopital	02320	Premontre	49.54572	3.41087	03 23 23 66 66		26020034000016
 finess:020000634	ehpad	EHPAD Crécy-sur-Serre	EHPAD	6 R du General Patton	02270	Crecy sur Serre	49.69766	3.62193	03 23 80 80 03		26020014200016
 finess:020000915	hopital	SSR Jacques Ficheux Saint-Gobain	Crf Jacques Ficheux	Rte de Saint-Nicolas	02410	St Gobain	49.60060	3.41686	03 23 38 78 00		26020035700010
@@ -40,7 +40,7 @@ finess:020002127	ehpad	EHPAD Chevresis-Monceau	Maison de Retraite	3 R de la Plac
 finess:020002135	ehpad	EHPAD la Mèche d'Argent	EHPAD  Coucy-le-Château-Auffrique	32 R Altenkessel	02380	Coucy le Chateau Auffrique	49.51794	3.31811	03 64 79 10 13		26020023300013
 finess:020002143	ehpad	EHPAD Crépy	Maison de Retraite	28 R Malezieux Briquet	02870	Crepy	49.60441	3.51435	03 23 20 90 20		26020015900010
 finess:020002168	ehpad	EHPAD la Ferté-Milon	Maison de Retraite	15 R des Galets	02460	La Ferte Milon	49.18456	3.12366	03 23 96 71 59		26020037300025
-finess:020002176	ehpad	EHPAD Mrda Laon	Maison Retraite Dptale Aisne	Rte de la Fere	02007	Laon Cedex	49.57472	3.59325	03 23 27 30 00		26020870700018
+finess:020002176	ehpad	EHPAD Mrda Laon	Maison Retraite Dptale Aisne	Rte de la Fere	02007	Laon	49.57472	3.59325	03 23 27 30 00		26020870700018
 finess:020002184	ehpad	EHPAD Liesse-Notre-Dame	M Retraite les Jardins du Monde	16 R du Marechal de Tourville	02350	Liesse Notre Dame	49.61344	3.80786	03 23 22 20 63		26020025800036
 finess:020002192	ehpad	EHPAD Marle	Maison de Retraite	14 R Desains	02250	Marle	49.73846	3.77340	03 23 20 01 05		26020020900013
 finess:020002200	ehpad	EHPAD Oulchy-le-Château	Maison de Retraite Hotel Dieu	4 R de l'Hotel Dieu	02210	Oulchy le Chateau	49.20381	3.36888	03 23 55 21 24		26020026600013
@@ -48,7 +48,7 @@ finess:020002218	ehpad	EHPAD Oree des Bois Leclère	Maison de Retraite Leclere	6
 finess:020002226	ehpad	EHPAD Seboncourt	Maison de Retraite	24 R de la Vallee	02110	Seboncourt	49.95442	3.48482	03 23 66 01 46		26020868100023
 finess:020002242	ehpad	EHPAD Bosquet Villers-Cotterêts	Maison de Retraite de Villers	2 R du Grand Bosquet	02600	Villers Cotterets	49.25577	3.09556	03 23 96 15 56		26020030800013
 finess:020002259	ehpad	EHPAD Neuilly-Saint-Front	Maison de Retraite	1 R Joseph Louer	02470	Neuilly St Front	49.16955	3.26413	03 23 71 04 32		26020869900033
-finess:020002341	handicap_adultes	ESAT Edmond Dufour	Aei Tergnier	73 Av Jean Jaures	02303	Chauny Cedex	49.61682	3.22671	03 23 52 10 46		78023653500065
+finess:020002341	handicap_adultes	ESAT Edmond Dufour	Aei Tergnier	73 Av Jean Jaures	02303	Chauny	49.61682	3.22671	03 23 52 10 46		78023653500065
 finess:020002408	handicap_adultes	E.a.N.M l'Oiseau Bleu - la Fere	Aei Tergnier	Imp de l'Etang	02800	La Fere	49.66301	3.37266	03 23 56 47 05		78023653500149
 finess:020002507	handicap_enfants	IME Ephese Saint-Quentin	Groupe Ephese	34 Che de la Tombelle	02100	St Quentin	49.83946	3.26303	03 23 62 68 14		20003070800024
 finess:020002580	handicap_enfants	Ditep Ephese Sissonne	Groupe Ephese	25 R de Reims	02150	Sissonne	49.56397	3.89234	03 23 80 03 50		20003070800065
@@ -78,38 +78,38 @@ finess:020004032	ehpad	EHPAD Jean Moulin Saint-Gobain	Maison de Retraite Leclere
 finess:020004057	ehpad	EHPAD Agmr Braine	Chemins d'Esperance	24 Pl du General de Gaulle	02220	Braine	49.34085	3.53123	03 23 74 11 37		
 finess:020004065	ehpad	EHPAD Bon Repos	Chemins d'Esperance	5 R Montfaucon	02370	Vailly sur Aisne	49.41100	3.51730	03 23 74 11 37		
 finess:020004099	residence	Résidence Autonomie - Castel Repos	Association Accueil et Promotion	58 Av d'Essomes	02400	Chateau Thierry	49.04009	3.38725	03 23 83 03 68		77554716900232
-finess:020004107	ehpad	EHPAD Cas-Paris Villers-Cotterêts	Casvp	6 R de la Pleiade	02604	Villers Cotterets Cedex	49.24905	3.08403	03 23 96 50 70		26750004904496
+finess:020004107	ehpad	EHPAD Cas-Paris Villers-Cotterêts	Casvp	6 R de la Pleiade	02604	Villers Cotterets	49.24905	3.08403	03 23 96 50 70		26750004904496
 finess:020004115	protection	Service d'Accompagnement Vers l'Autonomie	A.J.P.	96 R de Paris	02100	St Quentin	49.83897	3.27310	03 23 06 37 46	pole.enfance@ajp02.asso.fr	77554714400334
 finess:020004123	protection	MECS Ado'Rizon Ajp St Quentin	A.J.P.	37 R Henriette Cabot	02100	St Quentin	49.85805	3.27641	03 23 08 36 39	pole.enfance@ajp02.asso.fr	77554714400318
 finess:020004131	protection	MECS Voltaire Ajp St Quentin	A.J.P.	101 Rue Voltaire	02100	Saint-Quentin	49.84176	3.28944	03 23 06 37 46	pole.enfance@ajp02.asso.fr	77554714400524
 finess:020004156	hopital	Clinique Temps de Vie Saint-Quentin	Temps de Vie	4 R Paul Doumer	02100	St Quentin	49.85008	3.28804	03 23 06 51 00		39434217400288
 finess:020004214	domicile	SAD Aide et Soins Sissad Gauchy	Sissad	1 All Claude Mairesse	02430	Gauchy	49.83005	3.27462	03 23 64 80 40		25020022700024
-finess:020004305	domicile	SAD Aide et Soins Amsam Soissons	Ass Médico-Sociale Anne Morgan	31 R Anne Morgan	02203	Soissons Cedex	49.37278	3.32096	03 23 75 51 00		77554727600144
+finess:020004305	domicile	SAD Aide et Soins Amsam Soissons	Ass Médico-Sociale Anne Morgan	31 R Anne Morgan	02203	Soissons	49.37278	3.32096	03 23 75 51 00		77554727600144
 finess:020004339	handicap_adultes	Fh Aed Saint-Erme-Outre-et-Ramecourt	Accomplir Ensemble Un Devenir - Aed	25 R du Moulin la Hotte	02820	St Erme Outre et Ramecourt	49.51791	3.85092	03 23 22 65 90		77554717700045
 finess:020004347	domicile	SAD Aide et Soins CCAS Laon	Centre Communal d'Action Sociale	19 R du Cloitre	02000	Laon	49.56390	3.62729	03 23 26 33 43		26020398900033
-finess:020004388	hopital	Cpef CH Saint-Quentin	CH de Saint Quentin	1 R Michel de l'Hospital	02321	St Quentin Cedex	49.86215	3.26978	03 23 06 73 80		26020861600029
+finess:020004388	hopital	Cpef CH Saint-Quentin	CH de Saint Quentin	1 R Michel de l'Hospital	02321	St Quentin	49.86215	3.26978	03 23 06 73 80		26020861600029
 finess:020004438	domicile	SAD Aide et Soins Chauny	Croix Rouge Francaise	108 R Pasteur	02300	Chauny	49.61909	3.22279	03 23 52 02 56	crf.lemrabet@wanadoo.fr	77567227219769
 finess:020004487	domicile	SAD Aide et Soins Sivom Vervins	S.I.V.O.M. Canton de Vervins	1 R Baudelot	02140	Vervins	49.83460	3.90964	03 23 98 07 94		24020034500033
 finess:020004503	ehpad	EHPAD Brasles	SA Emeis - Siege Social	30 Rte de Verdilly	02400	Brasles	49.05354	3.41706	03 23 85 36 00		40125156601293
 finess:020004537	handicap_adultes	Fh APEI-2v Château-Thierry Maciet	APEI des 2 Vallées du Sud de l'Aisne	14 R Jules Maciet	02400	Chateau Thierry	49.04572	3.39123	03 23 69 52 62		79402103000059
 finess:020004545	handicap_adultes	ESAT Ephese Fontaine-Lès-Vervins	Groupe Ephese	2 R des Perce-Neige	02140	Fontaine les Vervins	49.84307	3.90732	03 23 98 59 59		20003070800131
-finess:020004586	ehpad	EHPAD CH Saint-Quentin Hugo	CH de Saint Quentin	19 Bd Victor Hugo	02321	St Quentin Cedex	49.84265	3.28236	03 23 06 73 30		26020861600136
+finess:020004586	ehpad	EHPAD CH Saint-Quentin Hugo	CH de Saint Quentin	19 Bd Victor Hugo	02321	St Quentin	49.84265	3.28236	03 23 06 73 30		26020861600136
 finess:020004610	handicap_enfants	Safep-Ssefs APAJH Saint-Quentin	Federation des APAJH	R Charles Linne	02100	St Quentin	49.85063	3.26565	03 23 67 15 13		78457968201946
 finess:020004644	handicap_adultes	ESAT Ephese Liesse-Notre-Dame	Groupe Ephese	57 R Abbe Duploye	02350	Liesse Notre Dame	49.61408	3.81268	03 23 22 35 00		20003070800123
 finess:020004651	handicap_adultes	Fh Ephese Liesse-Notre-Dame	Groupe Ephese	R du Muguet	02350	Liesse Notre Dame	49.60843	3.80738	03 23 22 46 58		20003070800149
 finess:020004669	ehpad	EHPAD CH Soissons	Centre Hospitalier de Soissons	R Oulchy le Chateau	02200	Soissons	49.37212	3.33025	03 23 75 70 70		26020862400049
 finess:020004677	hopital	USLD CH Soissons	Centre Hospitalier de Soissons	R d'Oulchy le Chateau	02200	Belleu	49.36981	3.33280	03 23 75 74 51		26020862400031
 finess:020004685	handicap_adultes	Fh APEI Soissons Molière	APEI de Soissons	26 R Moliere	02200	Soissons	49.37308	3.33709	03 23 53 21 54		31197534600058
-finess:020004693	ehpad	EHPAD CH Château-Thierry	Centre Hospitalier de Château-Thierry	Rte de Verdilly	02405	Chateau Thierry Cedex	49.05074	3.40778	03 23 69 66 00		26020863200034
+finess:020004693	ehpad	EHPAD CH Château-Thierry	Centre Hospitalier de Château-Thierry	Rte de Verdilly	02405	Chateau Thierry	49.05074	3.40778	03 23 69 66 00		26020863200034
 finess:020004701	ehpad	EHPAD CH la Fère	Centre Hospitalier Gerontologique	2 Av Dupuis	02800	La Fere	49.66341	3.36028	03 23 56 67 00		26020866500026
 finess:020004719	ehpad	EHPAD CH Guise	Centre Hospitalier de Guise	858 R des Docteurs Devillers	02120	Guise	49.90287	3.64017	03 23 51 55 20		26020865700023
-finess:020004727	hopital	USLD CH Chauny	CH de Chauny	94 R des Anciens Combattants Afn	02303	Chauny Cedex	49.61556	3.21948	03 23 38 54 02		26020864000037
-finess:020004735	ehpad	EHPAD CH Laon	CH de Laon	R du 13 Octobre	02001	Laon Cedex	49.56471	3.61369	03 23 24 33 33		26020871500029
+finess:020004727	hopital	USLD CH Chauny	CH de Chauny	94 R des Anciens Combattants Afn	02303	Chauny	49.61556	3.21948	03 23 38 54 02		26020864000037
+finess:020004735	ehpad	EHPAD CH Laon	CH de Laon	R du 13 Octobre	02001	Laon	49.56471	3.61369	03 23 24 33 33		26020871500029
 finess:020004750	ehpad	EHPAD CH Vervins	Centre Hospitalier de Vervins	20 Pl de la Liberte	02140	Vervins	49.83240	3.90277	03 23 91 60 60		26020010000022
-finess:020004776	ehpad	EHPAD CH Chauny	CH de Chauny	94 R des Anciens Combattants Afn	02303	Chauny Cedex	49.61556	3.21948	03 23 38 46 49		26020864000060
+finess:020004776	ehpad	EHPAD CH Chauny	CH de Chauny	94 R des Anciens Combattants Afn	02303	Chauny	49.61556	3.21948	03 23 38 46 49		26020864000060
 finess:020004784	handicap_adultes	Foyer Occupationnel Savart la Capelle	Fondation Savart	1 R Edouard Mambourg	02260	La Capelle	49.97696	3.92134	03 23 97 37 29		77554678100201
 finess:020004792	handicap_adultes	ESAT Ajp Origny-Sainte-Benoite	A.J.P.	15 R Pasteur	02390	Origny Ste Benoite	49.83997	3.48220	03 23 09 35 40		77554714400219
-finess:020004933	domicile	Saas du CCAS Saint-Quentin	CCAS de Saint-Quentin	60 R de Guise	02314	St Quentin Cedex	49.84007	3.30414	03 23 08 79 74		26020001900073
+finess:020004933	domicile	Saas du CCAS Saint-Quentin	CCAS de Saint-Quentin	60 R de Guise	02314	St Quentin	49.84007	3.30414	03 23 08 79 74		26020001900073
 finess:020004966	ehpad	EHPAD Msb Bohain-en-Vermandois	Maison de Santé de Bohain	57 R Olivier Deguise	02110	Bohain en Vermandois	49.98370	3.46157	03 23 07 53 00		26020867300020
 finess:020004990	hopital	Hj Chauny Psychiatrie Enfant et Adolescent	Ets Pub Santé Mentale Dép de l'Aisne	3 Che de la Justice	02300	Chauny	49.62151	3.21909	03 23 39 26 11		26020034000149
 finess:020005013	domicile	SAD Aide et Soins Tergnier	Association Nationale Protection Santé	Bd 32e Regiment d'Infanterie	02700	Tergnier	49.64634	3.28957	03 23 57 59 59		31939143900159
@@ -125,7 +125,7 @@ finess:020006169	protection	Fe Edef Laon Debuisson	Conseil Départemental de l'A
 finess:020006532	protection	MECS Maison Harly Ajp	A.J.P.	1551 R de Guise	02100	Harly	49.84108	3.32168	03 23 62 55 52	harly@ajp02.asso.fr	77554714400383
 finess:020006599	protection	Fe Edef Laon Prévert	Conseil Départemental de l'Aisne	2 Rte de Besny	02000	Laon	49.57451	3.59471	03 23 23 92 55	edef.direction@aisne.fr	22020002600569
 finess:020006649	protection	Fe Edef Saint-Quentin la Chaumière	Conseil Départemental de l'Aisne	114 Av de la Republique	02100	St Quentin	49.86117	3.30693	03 23 06 65 00		22020002600486
-finess:020006664	hopital	Centre Psychothérapie CH St Quentin	CH de Saint Quentin	241 R de Fayet	02321	St Quentin Cedex	49.85771	3.26474	03 23 06 71 31		26020861600094
+finess:020006664	hopital	Centre Psychothérapie CH St Quentin	CH de Saint Quentin	241 R de Fayet	02321	St Quentin	49.85771	3.26474	03 23 06 71 31		26020861600094
 finess:020006698	protection	Fe Edef Soissons	Conseil Départemental de l'Aisne	19 Bd Gambetta	02200	Soissons	49.37838	3.33145	03 23 73 41 44		22020002600379
 finess:020006748	protection	Safis Edef Saint-Quentin	Conseil Départemental de l'Aisne	21 R de la Comedie	02100	St Quentin	49.84592	3.28693	03 23 65 05 39		22020002600486
 finess:020006961	domicile	SAAD CCAS Tergnier	Centre Communal Action Sociale	47 R des 4 Fils Paul Doumer	02700	Tergnier	49.65603	3.29121	03 23 57 83 20		26020721200044
@@ -162,7 +162,7 @@ finess:020009379	residence	Lf Aep Guise	Association Accueil et Promotion	89 R Je
 finess:020009395	residence	La Fleurande Saint-Quentin	CCAS de Saint-Quentin	21 R Henri Barbusse	02100	St Quentin	49.86142	3.30311	03 23 65 19 43		26020001900057
 finess:020009403	residence	La Boisselle Saint-Quentin	CCAS de Saint-Quentin	4 R du Commandant Guy Bieler	02100	St Quentin	49.85141	3.30178	03 23 62 79 25		26020001900040
 finess:020009411	residence	Lf Amsam Soissons	Ass Médico-Sociale Anne Morgan	13 R Berthelot	02200	Soissons	49.38447	3.31144	03 23 53 49 16		77554727600086
-finess:020009437	handicap_enfants	CAMSP CH Soissons	Centre Hospitalier de Soissons	46 Av du General de Gaulle	02209	Soissons Cedex	49.37091	3.33582	03 23 75 74 42		26020862400122
+finess:020009437	handicap_enfants	CAMSP CH Soissons	Centre Hospitalier de Soissons	46 Av du General de Gaulle	02209	Soissons	49.37091	3.33582	03 23 75 74 42		26020862400122
 finess:020009452	domicile	SAD Aide et Soins ADMR Villers-Cotterêts	Federation ADMR de l'Aisne	1 R Lavoisier	02600	Villers Cotterets	49.25323	3.09646	03 23 96 10 50		
 finess:020009486	handicap_enfants	CAMSP CH Saint-Quentin	CH de Saint Quentin	237 R de Fayet	02100	St Quentin	49.85671	3.26772	03 23 06 71 04		26020861600102
 finess:020009494	hopital	Unite de Proximite Chauny Psychiatrie Adulte	Ets Pub Santé Mentale Dép de l'Aisne	94 R des Anciens Combattants	02300	Chauny	49.61932	3.20639	03 23 39 54 55		26020034000198
@@ -170,12 +170,12 @@ finess:020009544	domicile	SAD Aide et Soins Carct	Communaute d'Agglomeration	76 
 finess:020009593	ehpad	EHPAD Tergnier	SA Emeis - Siege Social	54 R Jacquard	02700	Tergnier	49.65349	3.29932	03 23 57 78 00		40125156600345
 finess:020009650	handicap_adultes	EANM Henri Lefevre	Unapei du Nord de l'Aisne	9 R des Oeuvres de Chine	02300	Chauny	49.61796	3.22995	03 23 40 25 90		
 finess:020009684	hopital	USLD Msb Bohain-en-Vermandois	Maison de Santé de Bohain	57 R Olivier Deguise	02110	Bohain en Vermandois	49.98370	3.46157	03 23 07 53 00		26020867300046
-finess:020009874	hopital	USLD CH Saint-Quentin	CH de Saint Quentin	1 R Michel de l'Hospital	02321	St Quentin Cedex	49.86215	3.26978	03 23 06 73 99		26020861600110
-finess:020009882	domicile	SAD Aide et Soins Carct	Communaute d'Agglomeration	Rte de Verdilly	02405	Chateau Thierry Cedex	49.05074	3.40778	03 23 69 66 40		
+finess:020009874	hopital	USLD CH Saint-Quentin	CH de Saint Quentin	1 R Michel de l'Hospital	02321	St Quentin	49.86215	3.26978	03 23 06 73 99		26020861600110
+finess:020009882	domicile	SAD Aide et Soins Carct	Communaute d'Agglomeration	Rte de Verdilly	02405	Chateau Thierry	49.05074	3.40778	03 23 69 66 40		
 finess:020009916	handicap_adultes	Caj APEI des 2 Vallées du Sud de l’Aisne	APEI des 2 Vallées du Sud de l'Aisne	1 R de l'Eglise	02400	Chierry	49.03956	3.42607	03 23 69 53 83		79402103000067
 finess:020009924	handicap_adultes	EANM Origny-Sainte-Benoite	A.J.P.	R Gemeau de Courjumelles	02390	Origny Ste Benoite	49.82293	3.55030	03 23 09 88 28		77554714400300
 finess:020009932	handicap_adultes	FAM APEI-Soissons Belleu	APEI de Soissons	26 R du Bal Champetre	02200	Belleu	49.36773	3.33074	03 23 73 97 42		31197534600132
-finess:020010047	hopital	Hopital Prive Saint Claude	Hopital Prive Saint Claude	1 Bd du Docteur Schweitzer	02315	St Quentin Cedex	49.85968	3.30885	03 23 64 50 02		32345727500010
+finess:020010047	hopital	Hopital Prive Saint Claude	Hopital Prive Saint Claude	1 Bd du Docteur Schweitzer	02315	St Quentin	49.85968	3.30885	03 23 64 50 02		32345727500010
 finess:020010112	handicap_adultes	Fv APF Laon	APF France Handicap	3 Res Espace Charles de Gaulle	02000	Laon	49.57050	3.63668	03 23 27 10 60		77568873206753
 finess:020010120	handicap_enfants	SESSAD Savart Guise	Fondation Savart	23 Bd Jean Jaures	02120	Guise	49.89725	3.62801	03 23 60 42 33		77554678100128
 finess:020010252	domicile	SAD Aide et Soins Origny Sainte Benoite	Federation ADMR de l'Aisne	77 R Pasteur	02390	Origny Ste Benoite	49.84019	3.48832	03 23 63 73 13		
@@ -194,7 +194,7 @@ finess:020012258	handicap_enfants	SESSAD la Tombelle	Groupe Ephese	662 R Georges
 finess:020012399	handicap_enfants	SESSAD la Feuillaume	Federation des APAJH	R Charles Linne	02100	St Quentin	49.85063	3.26565	03 23 08 22 73		78457968201912
 finess:020012423	domicile	SAD Mixte CH Guise	Centre Hospitalier de Guise	858 R des Docteurs Devillers	02120	Guise	49.90287	3.64017	03 23 51 55 50		26020865700056
 finess:020012472	domicile	SAD Aide et Soins ADMR Beaurieux	Federation ADMR de l'Aisne	5 R Ernest Rousselot	02160	Beaurieux	49.38821	3.73562	03 23 25 76 88		
-finess:020012480	handicap_enfants	SESSAD APEI-2v Château-Thierry	APEI des 2 Vallées du Sud de l'Aisne	14 R Jules Maciet	02404	Chateau Thierry Cedex	49.04572	3.39123	03 23 69 52 66		79402103000125
+finess:020012480	handicap_enfants	SESSAD APEI-2v Château-Thierry	APEI des 2 Vallées du Sud de l'Aisne	14 R Jules Maciet	02404	Chateau Thierry	49.04572	3.39123	03 23 69 52 66		79402103000125
 finess:020012605	hopital	Unite de Proximite Laon Psychiatrie Adulte	Ets Pub Santé Mentale Dép de l'Aisne	3 R Devismes	02000	Laon	49.56342	3.61309	03 23 26 33 00		26020034000453
 finess:020012639	ehpad	EHPAD les Trois Chenes	Temps de Vie	12 R Camille Desmoulins	02100	St Quentin	49.85511	3.28875	03 23 65 68 00		39434217400387
 finess:020012654	protection	Fe Edef Saint-Quentin la Clairière	Conseil Départemental de l'Aisne	108 Bd Gambetta	02100	St Quentin	49.84982	3.29555	03 23 67 23 73		22020002600486
@@ -297,7 +297,7 @@ finess:020018727	domicile	SAD ADMR de Guise	Federation ADMR de l'Aisne	26 R Alfr
 finess:020018743	domicile	SAD ADMR St Erme et Environs	Federation ADMR de l'Aisne	7 R des Tortues Royes	02820	St Erme Outre et Ramecourt	49.53015	3.85738	03 23 22 20 20		
 finess:020018768	domicile	SAD ADMR Famille Enfance  Parentalite	Federation ADMR de l'Aisne	1 R Nicolas Appert	02000	Laon	49.56788	3.65614	03 23 26 03 03		31014732700046
 finess:020018875	handicap_enfants	Antenne Safep-Ssefs APAJH	Federation des APAJH	9 R Paul Doumer	02140	Vervins	49.83242	3.90087			
-finess:020018883	domicile	SAAD Ages et Vie	SAS Avs Besancon (Ages & Vie)	14 R Charles Andre	02302	Chauny Cedex	49.62210	3.21731			
+finess:020018883	domicile	SAAD Ages et Vie	SAS Avs Besancon (Ages & Vie)	14 R Charles Andre	02302	Chauny	49.62210	3.21731			
 finess:020018966	hopital	Chs Chateau Thierry	Ets Pub Santé Mentale Dép de l'Aisne		02400	Chateau Thierry	49.04611	3.40248			
 finess:020018974	domicile	SAAD Vitalliance	SAS Vitalliance	18 Bd Leon Blum	02100	St Quentin	49.84104	3.29163	03 75 00 40 02		
 finess:020018982	domicile	SAAD Ages et Vie - Pinon	SAS Avs Besancon (Ages & Vie)		02320	Pinon	49.48816	3.44672			
@@ -320,26 +320,26 @@ finess:020019915	handicap_adultes	EANM Résidence du Retz	APEI des 2 Vallées du
 finess:020019931	handicap_adultes	Dispj	Accomplir Ensemble Un Devenir - Aed	9 Rte de Liesse	02820	St Erme Outre et Ramecourt	49.52995	3.85606			
 finess:020020244	domicile	Saaf Almea	APEI des 2 Vallées du Sud de l'Aisne	Rte du Parc	02600	Coyolles	49.23429	3.04815	03 23 96 60 98		
 finess:020020251	domicile	SAD Aide et Soins Jussy	Centre Hospitalier de Ham	58 Avenue de la Victoire	02480	Jussy	49.73015	3.24175			
-finess:510000235	hopital	Centre Hospitalier d'Epernay	Centre Hospitalier d'Epernay	137 R de l Hopital	51205	Epernay Cedex	49.03301	3.95344	03 26 58 70 70		26510002400016
-finess:510000243	hopital	Clinique d'Epernay	Clinique d'Epernay	10 R Cote Legris	51206	Epernay Cedex	49.04862	3.95051	03 26 59 61 61		52411898100017
+finess:510000235	hopital	Centre Hospitalier d'Epernay	Centre Hospitalier d'Epernay	137 R de l Hopital	51205	Epernay	49.03301	3.95344	03 26 58 70 70		26510002400016
+finess:510000243	hopital	Clinique d'Epernay	Clinique d'Epernay	10 R Cote Legris	51206	Epernay	49.04862	3.95051	03 26 59 61 61		52411898100017
 finess:510000292	hopital	Ets Hospitalier de Soins de Suite et de Readapation	Vivre et Devenir Villepinte St Michel	53 R Maurice Cerveaux	51200	Epernay	49.03844	3.96420	03 26 53 31 00		77567245400243
 finess:510000367	handicap_enfants	Institut Medico-Educatif Genevieve Caron	Papillons Blancs en Champagne	10 Av Marechal Foch	51200	Epernay	49.03989	3.94977	03 26 54 08 62		77561271600321
 finess:510000458	handicap_enfants	IME du Gpeajh - le Clos Villers	Gpeajh de la Marne	3 R de la Vierge	51220	Villers Franqueux	49.33046	3.94692	03 26 61 52 39		30171186700038
 finess:510000508	hopital	USLD du CH de Fismes	Centre Hospitalier de Fismes	12 R des Chailleaux	51170	Fismes	49.30610	3.67900	03 26 48 01 32		26510003200019
-finess:510003627	protection	Maison d'Enfants a Caractere Social Foyer Ste Chretienne	Vivre et Devenir Villepinte St Michel	3 Che des Forges	51203	Epernay Cedex	49.03010	3.95309	03 26 54 17 83		77567245400227
+finess:510003627	protection	Maison d'Enfants a Caractere Social Foyer Ste Chretienne	Vivre et Devenir Villepinte St Michel	3 Che des Forges	51203	Epernay	49.03010	3.95309	03 26 54 17 83		77567245400227
 finess:510003882	handicap_adultes	ESAT les Ateliers de la Vallee	Papillons Blancs en Champagne	7 R de la Noue Saint Nicolas	51530	Mardeuil	49.06115	3.93956	03 26 51 88 54		
 finess:510003890	handicap_adultes	ESAT les Ateliers de la Foret	Papillons Blancs en Champagne	Che des Gravettes	51220	Pouillon	49.31507	3.93834	03 26 05 43 80		77561271600107
 finess:510003908	handicap_adultes	Foyer d'Hebergement de l'Horticulture	Papillons Blancs en Champagne	32 R Frederic Plomb	51200	Epernay	49.03289	3.95089	03 26 59 38 71		77561271600297
 finess:510006059	handicap_adultes	ESAT les Ateliers de la Foret Annexe	Papillons Blancs en Champagne	12 R Joseph Cugnot	51430	Tinqueux	49.24009	3.98518	03 26 04 62 27		77561271600115
 finess:510006166	handicap_enfants	Centre d'Action Medico-Sociale Precoce d'Epernay	Ass.  Gestion de l'Inst Michel Fandre	4 R des Forges	51200	Epernay	49.03150	3.95077	03 26 54 99 23		78068209200025
 finess:510006190	protection	Centre Educatif et Scolaire de Bezannes	Asaesm	32 Grande Rue	51430	Bezannes	49.22562	3.98943	03 26 36 21 14		78042954400031
-finess:510006661	ehpad	EHPAD le Hameau Champenois CH Epernay	Centre Hospitalier d'Epernay	137 R de l Hopital	51205	Epernay Cedex	49.03301	3.95344	03 26 58 70 00		26510002400032
+finess:510006661	ehpad	EHPAD le Hameau Champenois CH Epernay	Centre Hospitalier d'Epernay	137 R de l Hopital	51205	Epernay	49.03301	3.95344	03 26 58 70 00		26510002400032
 finess:510007016	hopital	Cmp Cattp Adultes d'Epernay Epsm Marne	Etabt Public Sante Mentale Marne	38 Av Foch	51200	Epernay	49.03835	3.94924	03 26 55 43 55		26510915700247
 finess:510008774	ehpad	EHPAD Residence les Clos de Saint Martin d'Ablois	Colisee France	2 Av de Paris	51530	St Martin d Ablois	49.00800	3.86052	03 26 57 24 24		48008096900433
 finess:510009392	domicile	Service de Soins Infirmiers a Domicile	Croix Rouge Francaise	53 R Maurice Cerveaux	51200	Epernay	49.03844	3.96420	03 26 54 34 34		77567227220718
 finess:510009483	handicap_adultes	Foyer d'Hebergement les Ateliers de la Foret	Papillons Blancs en Champagne		51220	Pouillon	49.31436	3.95007	03 26 05 43 80		77561271600107
 finess:510010127	ehpad	EHPAD de Fismes	Centre Hospitalier de Fismes	12 R des Chailleaux	51170	Fismes	49.30610	3.67900	03 26 48 95 95		26510003200027
-finess:510010176	hopital	Unite de Soins de Longue Duree CH Epernay	Centre Hospitalier d'Epernay	137 R de l Hopital	51205	Epernay Cedex	49.03301	3.95344	03 26 58 70 70		26510002400065
+finess:510010176	hopital	Unite de Soins de Longue Duree CH Epernay	Centre Hospitalier d'Epernay	137 R de l Hopital	51205	Epernay	49.03301	3.95344	03 26 58 70 70		26510002400065
 finess:510010499	residence	Residence Jacques Richard	Association Residences  Foyers (Arfo)	45 All Jacques Richard	51430	Tinqueux	49.24766	3.97975	03 26 04 20 60		78042967600031
 finess:510010507	domicile	SAD CCAS d'Epernay	CCAS d'Epernay	8 Pl Bernard Stasi	51200	Epernay	49.04263	3.95270	03 26 54 79 18		26510194900047
 finess:510010556	handicap_adultes	ESAT la Joncquiere	Le Centre de Jonchery	64 Rte Nationale	51140	Jonchery sur Vesle	49.28652	3.81391	03 26 48 51 27		34162094600010
@@ -359,7 +359,7 @@ finess:510015399	handicap_enfants	SESSAD de l'Ass. Pep	Assoc Depart Pupilles Ens
 finess:510015498	hopital	Cmp-Cattp Adultes Camille Claudel de Fismes Epsm Marne	Etabt Public Sante Mentale Marne	1 R Brule Barbey	51170	Fismes	49.30877	3.68069	03 26 48 80 20		
 finess:510016389	handicap_adultes	FAM Jacques-Paul Bru	Papillons Blancs en Champagne	10 R des Forges	51200	Epernay	49.03069	3.95037	03 26 55 97 70		77561271600271
 finess:510016579	handicap_enfants	Instittut Therapeutique Educatif et Pedagogique de Reims	Alefpa	23 R de Sacy	51430	Bezannes	49.21987	3.98883	03 26 77 42 00		77562407501987
-finess:510017098	hopital	Had Epernay	Centre Hospitalier d'Epernay	137 Av Auban Moet	51205	Epernay Cedex	49.04487	3.95471			26510002400115
+finess:510017098	hopital	Had Epernay	Centre Hospitalier d'Epernay	137 Av Auban Moet	51205	Epernay	49.04487	3.95471			26510002400115
 finess:510017478	residence	Marpa les Sources	Assoc Marpa les Sources	16 R Saint Martin	51390	Pargny les Reims	49.21947	3.92170	03 26 84 21 55		52932660500027
 finess:510019649	handicap_adultes	FAM la Maison des Sequoias	Adef Residences	7 R du General Louis Vallin	51700	Dormans	49.08204	3.65427	03 26 51 38 41		32364952500645
 finess:510021348	handicap_enfants	Institut Therapeutique Educatif et Pedagogique de l'Adpep 51	Assoc Depart Pupilles Ens Publ	11 Che des Forges	51530	Pierry	49.02679	3.94614	03 26 32 38 07		31108757100122
@@ -1327,7 +1327,7 @@ mairie:f8dbc6eb-267b-4e29-8d76-0aad75f43452	mairie	Mairie de Étampes-sur-Marne	
 mairie:f95c4b9a-4bc4-496d-8dce-a896a9695775	mairie	Mairie de Dravegny		6 rue d'Ocroy	02130	Dravegny	49.23045	3.63673	03 23 71 95 14	commune.dravegny@orange.fr	21020255200019
 mairie:f9c1717b-8fdd-4bf6-844f-63663008bb1c	mairie	Mairie de Marfaux		1 rue de l'Église	51170	Marfaux	49.16650	3.89219	03 26 61 82 61	mairiemarfaux@orange.fr	21510324300014
 mairie:f9e5aa4c-37db-412b-a82a-f6e781e864b9	mairie	Mairie de Dhuizel		7 rue de la Mairie	02220	Dhuizel	49.36442	3.61832	03 23 54 02 76	s.m.s.longuevalbarbonval@wanadoo.fr	21020247900015
-mairie:fa540414-5a6a-413c-91f5-d9b816d10669	mairie	Mairie de Soissons		Place de l'Hôtel-de-Ville	02209	Soissons Cedex	49.38357	3.32818	03 23 59 90 57	contact@ville-soissons.fr	21020695900012
+mairie:fa540414-5a6a-413c-91f5-d9b816d10669	mairie	Mairie de Soissons		Place de l'Hôtel-de-Ville	02209	Soissons	49.38357	3.32818	03 23 59 90 57	contact@ville-soissons.fr	21020695900012
 mairie:fa5e52ff-43a2-4942-a8f6-b3ca122b72e8	mairie	Mairie de Brancourt-le-Grand		1 rue du 11-Novembre-1918	02110	Brancourt-le-Grand	49.97702	3.38356	03 23 63 45 13	mairie-brancourt-le-grand@wanadoo.fr	21020109100019
 mairie:fa9134cf-f0ae-4da5-b726-c716e1a75094	mairie	Mairie de Chevregny		40 rue Principale	02000	Chevregny	49.47254	3.59096	03 23 21 63 90	mairie@chevregny.fr	21020170300019
 mairie:fb4b25e6-d7e5-46bf-adf9-f0ddd0cbcc29	mairie	Mairie de Bucy-lès-Cerny		7 rue Coucy	02870	Bucy-lès-Cerny	49.58258	3.51638	03 23 25 78 96	maire.bucylescerny@orange.fr	21020119000019
@@ -1349,6 +1349,8 @@ mairie:fef8965a-24c4-4b39-84d2-befa3e499a79	mairie	Mairie du Sourd		34 rue Princ
 mairie:fef90f2b-6e35-4dde-87f0-9c5263e6ec69	mairie	Mairie de Écueil		13 Grande-Rue	51500	Écueil	49.18711	3.95338	03 26 49 74 00	mairie.ecueil@wanadoo.fr	21510208800014
 mairie:ff04fba4-a762-4e32-93e8-e49db45498fa	mairie	Mairie de Coyolles		1 place de l'Église	02600	Coyolles	49.23420	3.04236	03 23 96 03 97	coyolles@wanadoo.fr	21020217200016
 mairie:ff594529-0b91-40d2-bfa7-a99b30197390	mairie	Mairie de Bourg-et-Comin		20 rue du Commerce	02160	Bourg-et-Comin	49.39528	3.65491	03 23 25 15 00	mairie0121@orange.fr	21020103400019
+sirene:83088594300019	creche	Les Petits Pirates	Les Petits Pirates	3 Residence d'Asnieres	77440	Isles-les-Meldeuses	49.00057	3.00879			83088594300019
+sirene:89512284400015	creche	Pipelette et Polisson		11 Allee du Buisson de Cerfroid	77840	Crouy-sur-Ourcq	49.09302	3.08002			89512284400015
 uai:0020098W	ecole	Ecole élémentaire		Rue du Mont à Berry	02290	Berny-Rivière	49.41097	3.14020	09 77 84 25 54	ce.0020098W@ac-amiens.fr	
 uai:0020100Y	ecole	Ecole primaire		Rue des Ecoles	02190	Berry-au-Bac	49.40395	3.90328	03 23 79 76 77	ce.0020100Y@ac-amiens.fr	
 uai:0020101Z	ecole	Ecole maternelle		26 grand'rue	02800	Bertaucourt-Epourdon	49.62701	3.38871	03 23 56 20 27	ce.0020101Z@ac-amiens.fr	

@@ -1,5 +1,5 @@
 finess:010000024	hopital	Centre Hospitalier de Bourg-en-Bresse Fleyriat	CH Fleyriat	900 Rte de Paris	01440	Viriat	46.22229	5.20918	04 74 45 46 47		26010004500012
-finess:010000495	hopital	Centre Psychotherapique de l'Ain	Orsac	Av de Marboz	01012	Bourg en Bresse Cedex	46.22193	5.22829	04 74 52 29 11		77554456200108
+finess:010000495	hopital	Centre Psychotherapique de l'Ain	Orsac	Av de Marboz	01012	Bourg en Bresse	46.22193	5.22829	04 74 52 29 11		77554456200108
 finess:010001261	handicap_adultes	ESAT les Brosses	ADAPEI de l'Ain	Les Brosses	01560	Vernoux	46.48054	5.10986	04 74 47 04 70		77554408300477
 finess:010001360	residence	Marpa la Valette	Ass Gest de la Marpa - Montracol	227 Rte de Montcet	01310	Montracol	46.19994	5.12248	04 74 24 38 85		40311970400019
 finess:010001741	handicap_adultes	FAM Pre la Tour	ADAPEI de l'Ain	Rte du Bourg	01630	St Jean de Gonville	46.20907	5.95839	04 50 56 49 08		77554408300469
@@ -11,7 +11,7 @@ finess:010003358	residence	Residence Dallex Allombert	Mairie de Bellignat	2 Rte 
 finess:010003689	handicap_enfants	Sce Accompag.FAM.et d'Éduc.Précoce-Sce Aide À l'Acquisition	Adpep de l'Ain Bourg-en-Bresse	7 Av Jean-Marie Verne	01000	Bourg en Bresse	46.19511	5.22535	04 74 22 85 98		31550201300107
 finess:010004158	handicap_adultes	EAM Romans Ferrari	Com Aide Pers Traumatisees Handicapees	408 Rte de Villars	01400	Romans	46.11789	5.02422	04 74 42 23 90		77936703600042
 finess:010005148	handicap_enfants	SESSAD Delta 01	Fondation Ove	43 Pl Jean Saint Cyr	01330	Villars les Dombes	46.00163	5.03250	04 72 07 42 00		80125271901116
-finess:010005239	hopital	Centre Hospitalier du Haut Bugey - Geovreisset	CH du Haut Bugey	1 Rte de Veyziat	01108	Oyonnax Cedex	46.27506	5.62735	04 74 73 10 01		26011021800112
+finess:010005239	hopital	Centre Hospitalier du Haut Bugey - Geovreisset	CH du Haut Bugey	1 Rte de Veyziat	01108	Oyonnax	46.27506	5.62735	04 74 73 10 01		26011021800112
 finess:010005288	handicap_adultes	ESAT Hors les Murs Ladapt - Viriat	Association Ladapt	69 R Gay Lussac	01440	Viriat	46.21961	5.20925	04 74 47 38 86		77569338501754
 finess:010006328	handicap_enfants	SESSAD Georges l'Oiseau	ADAPEI de l'Ain	1650 Rte de Bourg en Bresse	01250	Villereversure	46.19185	5.39609	04 74 30 76 97		77554408300220
 finess:010006500	handicap_enfants	CAMSP APF France Handicap de l'Ain	APF France Handicap	38 R du Point du Jour	01000	St Denis les Bourg	46.20814	5.19833	04 74 22 00 73		
@@ -33,7 +33,7 @@ finess:010007417	handicap_adultes	Foyer de Vie le Val Fleuri	ADAPEI de l'Ain	121
 finess:010007425	domicile	SSIAD EHPAD Saint-Trivier-de-Courtes	EHPAD St Trivier de Courtes	Grange Pourret	01560	St Trivier de Courtes	46.45773	5.07829	04 74 30 70 44		26010024300039
 finess:010007961	domicile	Service de Soins Infirmiers a Domicile Nantua	CH du Haut Bugey	50 R Paul Painleve	01130	Nantua	46.14883	5.60853	04 74 75 48 69		26011021800120
 finess:010008142	handicap_adultes	Foyer Courtes	ADAPEI de l'Ain	224 Che du Curtil Gallet	01560	Vernoux	46.47180	5.10271	04 74 42 10 50		77554408300485
-finess:010008175	handicap_enfants	IME Poly-Handicapes les Muscaris	ADAPEI de l'Ain	R Francoise Dolto	01103	Oyonnax Cedex	46.24687	5.65218	04 74 73 23 04		77554408300394
+finess:010008175	handicap_enfants	IME Poly-Handicapes les Muscaris	ADAPEI de l'Ain	R Francoise Dolto	01103	Oyonnax	46.24687	5.65218	04 74 73 23 04		77554408300394
 finess:010008183	handicap_enfants	Safep-Ssefs	Ass.Accueil Forma Insert Person Sourd	5 Rue du Lycée	01000	Bourg-en-Bresse	46.20099	5.22610	04 74 22 66 85		77930919400024
 finess:010008217	hopital	Hdj Adultes Bourg-en-Bresse	Orsac	4 R d'Allemagne	01000	Bourg en Bresse	46.20751	5.22370	04 74 52 24 97		77554456200900
 finess:010008332	residence	Marpa Plain Champ St-Etienne-du-Bois	Ass de Gestion de la Marpa	707 R Centrale	01370	St Etienne du Bois	46.29001	5.29561	04 74 30 51 08		45264171500027
@@ -47,7 +47,7 @@ finess:010008696	residence	Marpa les Carlines	Association Gestion Marpa les Carl
 finess:010008753	residence	Marpa le Renon	Association Gestion Marpa le Renon	394 Clos des Dombes	01240	Marlieux	46.06702	5.07499	04 74 50 86 57		
 finess:010008779	residence	Marpa Novavilla	Assoc Gestion Marpa Novavilla	275 R des Sablonnieres	01400	Neuville les Dames	46.16038	5.00760	04 74 24 70 56		75136015700026
 finess:010008829	residence	Marpa les Narcisses	Association de Gestion Marpa de Brenod	65 R de Champdor	01110	Brenod	46.05594	5.60346	04 74 38 88 27		48960613700011
-finess:010008852	hopital	Smr Orsac de l'Ain - Site de Marie Gavoty	Orsac	900 Rte de Paris	01012	Bourg en Bresse Cedex	46.20528	5.22470	04 37 62 10 59		
+finess:010008852	hopital	Smr Orsac de l'Ain - Site de Marie Gavoty	Orsac	900 Rte de Paris	01012	Bourg en Bresse	46.20528	5.22470	04 37 62 10 59		
 finess:010008910	handicap_adultes	Foyer et Service d'Accueil de Jour le Villardois	ADAPEI de l'Ain	Chaffaud	01330	Villars les Dombes	46.00140	5.02986	04 78 06 67 54		77554408300584
 finess:010008993	hopital	Hdj Enfants la Passerelle Bourg-en-Bresse	Orsac	7 Av Muscat	01000	Bourg en Bresse	46.20283	5.22003	04 74 52 27 10		77554456201213
 finess:010009025	jour	Accueil de Jour les Jardins d'Alois	Mutuelle Oyonnaxienne	26 Bd Dupuy	01100	Oyonnax	46.25782	5.65012	04 74 75 67 79		77935959500039
@@ -56,7 +56,7 @@ finess:010009223	ehpad	EHPAD les Hellebores Groissiat	Mutualite Francaise Ain Ss
 finess:010009314	hopital	SSR Hotel Dieu de Fleyriat	CH Fleyriat	47 Bd de Brou	01000	Bourg en Bresse	46.20147	5.23240	04 74 45 46 47		
 finess:010009645	protection	Maison d'Enfants	Ass Instituts d'Enfants : Seillon	29 Che du Boudet	01560	St Nizier le Bouchoux	46.46545	5.15547	04 74 52 99 10		77930925100030
 finess:010009678	protection	MECS Seillon Ados +	Ass Instituts d'Enfants : Seillon	865 R de la Chartreuse	01960	Peronnas	46.18234	5.22499	04 74 22 26 72		77930925100071
-finess:010009702	hopital	USLD Emile Pelicand	CH Fleyriat	10 Av Louis Jourdan	01002	Bourg en Bresse Cedex	46.20368	5.21926	04 74 45 46 51		
+finess:010009702	hopital	USLD Emile Pelicand	CH Fleyriat	10 Av Louis Jourdan	01002	Bourg en Bresse	46.20368	5.21926	04 74 45 46 51		
 finess:010010171	hopital	Clinique de Chatillon	SAS Clinique de Chatillon	539 R Sainte Clemence	01200	Valserhone	46.11568	5.80257	04 50 13 20 20		52424699800024
 finess:010010635	residence	Residence la Maison Caline	Mairie de Montreal la Cluse	4 R de Brolliat	01460	Montreal la Cluse	46.18383	5.57898			
 finess:010010650	residence	Marpa les Fritillaires	Ass Marpa Fritillaires St Martin Frene	18 R de l'Ancienne Gare	01430	St Martin du Frene	46.13790	5.55052	04 74 75 70 79		
@@ -112,7 +112,7 @@ finess:010784114	ehpad	EHPAD Residence Ary Geoffray Villereversure	Amav Villerev
 finess:010784130	ehpad	EHPAD la Valserine	Croix Rouge Francaise	40 R des Pesses	01200	Valserhone	46.11027	5.81732	04 50 48 07 30		77567227205081
 finess:010784155	protection	Prado - Foyer de Bourg	Prado Education	5 R des Crets	01000	Bourg en Bresse	46.21440	5.22407	04 37 62 10 80		77564974200530
 finess:010784163	handicap_adultes	ESAT le Pennessuy	ADAPEI de l'Ain	242 R Georges Leclanche	01440	Viriat	46.21527	5.20714	04 74 22 20 19		77554408300527
-finess:010784171	handicap_adultes	ESAT les Ateliers de Nierme	ADAPEI de l'Ain	2 R Francoise Dolto	01105	Oyonnax Cedex	46.24851	5.65322	04 74 73 23 20		77554408300345
+finess:010784171	handicap_adultes	ESAT les Ateliers de Nierme	ADAPEI de l'Ain	2 R Francoise Dolto	01105	Oyonnax	46.24851	5.65322	04 74 73 23 20		77554408300345
 finess:010784189	handicap_adultes	Foyer le sous-Bois	ADAPEI de l'Ain	5 R F Dolto	01100	Oyonnax	46.24674	5.65228	04 74 73 23 02		77554408300279
 finess:010784205	handicap_adultes	Maison d'Accueil Specialisee Montplaisant St-Paul-de-Varax	ADAPEI de l'Ain	Bp 15	01240	St Paul de Varax	46.09942	5.12915	04 74 42 53 67		77554408300154
 finess:010784288	handicap_adultes	ESAT Centre de Vie Rural Treffort Cuisiat	ADAPEI de l'Ain	Che des Grandes Communes	01370	Val Revermont	46.29543	5.34583	04 74 42 10 50		77554408300121
@@ -128,14 +128,14 @@ finess:010784767	handicap_adultes	Foyer Soleil la Croix Blanche - Bourg-en-Bress
 finess:010784775	handicap_adultes	Foyer les Pres de Brou Bourg-en-Bresse	ADAPEI de l'Ain	2 R Auguste Renoir	01000	Bourg en Bresse	46.19725	5.25364	04 74 22 22 66		77554408300170
 finess:010784817	domicile	SSIAD Asdomi Bourg-en-Bresse	Ass Asdomi Bourg-en-Bresse	1653 Rte de  Majornas	01440	Viriat	46.22742	5.22101	04 74 22 68 87		33067468000039
 finess:010785277	domicile	Service Autonomie Aide et Soins	Mutuelle Oyonnaxienne	8 R Laplanche	01100	Oyonnax	46.26133	5.65713	04 74 81 65 20		77935959500021
-finess:010785392	domicile	Service d Aide Menagere a Domicile pour Personnes Agees	Ass Afp Personnes Agees Bourg-en-B	12 R de la Liberte	01003	Bourg en Bresse Cedex	46.19790	5.21831	04 74 32 11 57		30486524900037
+finess:010785392	domicile	Service d Aide Menagere a Domicile pour Personnes Agees	Ass Afp Personnes Agees Bourg-en-B	12 R de la Liberte	01003	Bourg en Bresse	46.19790	5.21831	04 74 32 11 57		30486524900037
 finess:010785400	domicile	SAAD Proximite ADMR Viriat	Proximite ADMR	801 R de la Source	01440	Viriat	46.21833	5.20925	04 74 23 21 35		39492097900025
-finess:010785483	domicile	SAAD Adapa	Ass Adapa	4 R Tony Ferret	01004	Bourg en Bresse Cedex	46.19649	5.23254			
+finess:010785483	domicile	SAAD Adapa	Ass Adapa	4 R Tony Ferret	01004	Bourg en Bresse	46.19649	5.23254			
 finess:010785699	residence	Residence Autonomie l'Arbepin	Mairie de Polliat	367 Rte d'Attignat	01310	Polliat	46.25084	5.13358	04 74 30 45 33		21010301600049
 finess:010785715	protection	Maison d'Enfants a Caractere Social Seillon - Peronnas	Ass Instituts d'Enfants : Seillon	1336 R de la Chartreuse	01960	Peronnas	46.18290	5.22561	04 74 32 19 50	mecs.peronnas@ieseillon.net	77930925100022
 finess:010785863	residence	Residence J.Bollard	Mairie de Bourg en Bresse	10 Pl Alexandre Dumas	01000	Bourg en Bresse	46.21173	5.23090	04 74 42 45 70		
 finess:010786036	ehpad	EHPAD CH du Haut Bugey le Jardin des Saisons	CH du Haut Bugey	50 R Paul Painleve	01130	Nantua	46.14883	5.60853	04 74 75 48 79		26011021800054
-finess:010786077	ehpad	EHPAD CH du  Haut Bugey le Tournant des Saisons	CH du Haut Bugey	1 R Bellevue	01108	Oyonnax Cedex	46.25543	5.65073	04 74 73 10 76		26011021800138
+finess:010786077	ehpad	EHPAD CH du  Haut Bugey le Tournant des Saisons	CH du Haut Bugey	1 R Bellevue	01108	Oyonnax	46.25543	5.65073	04 74 73 10 76		26011021800138
 finess:010786176	ehpad	EHPAD St Joseph Jasseron	Association Maison St Joseph	108 R Thomas Riboud	01250	Jasseron	46.21311	5.32611	04 74 30 01 77		31382265200019
 finess:010786929	handicap_adultes	Maison d'Accueil Specialisee  Saint-Just	Ass FAM Handicapes Physiques	120 Che de la Couvo	01250	St Just	46.19034	5.28066	04 74 50 30 80		33357517300013
 finess:010787752	domicile	Saas Ceyzeriat	Federation ADMR de l Ain	588 Che de la Charbonniere	01250	Ceyzeriat	46.18075	5.31173	04 74 25 05 78		
@@ -160,13 +160,13 @@ finess:010789220	ehpad	EHPAD Residences Camille Cornier Ceyzeriat	Residence Cami
 finess:010789402	ehpad	EHPAD l'Oree de Seillon	Asso le Bon Repos Bourg-en-Bresse	1070 Che des Carronnieres	01960	Peronnas	46.18104	5.22635	04 74 32 88 15		77930921000036
 finess:010789477	handicap_enfants	SESSAD les Sapins	ADAPEI de l'Ain	1 R Francoise Dolto	01100	Oyonnax	46.24621	5.65155	04 74 73 23 00		77554408300048
 finess:010789535	residence	Residence les Pragnieres	Ain Domicile Services	55 R des Ecoles	01580	Izernore	46.21925	5.55305	04 74 76 99 11		
-finess:010789717	hopital	USLD CH d'Oyonnax	CH du Haut Bugey	1 R Bellevue	01108	Oyonnax Cedex	46.25543	5.65073	04 74 73 10 01		26011021800039
+finess:010789717	hopital	USLD CH d'Oyonnax	CH du Haut Bugey	1 R Bellevue	01108	Oyonnax	46.25543	5.65073	04 74 73 10 01		26011021800039
 finess:010789758	ehpad	EHPAD KORIAN les Fauvettes Villars-les-Dombes	SAS Medica France	177 Av Gilbert Sardier	01330	Villars les Dombes	46.00233	5.03352	04 74 98 30 30		34117411800917
 finess:010789899	ehpad	EHPAD Villa Charlotte	Villa Charlotte	1 R du Chemin de Fer	01100	Oyonnax	46.25841	5.65317	04 74 77 42 42		39071919300083
 finess:010789915	ehpad	EHPAD Residence les Peupliers Bourg-en-Bresse	SARL les Peupliers	2 Bd des Belges	01000	Bourg en Bresse	46.20670	5.23090	04 74 23 85 00		39514237500017
 finess:010789949	ehpad	EHPAD KORIAN Home de Cortefredone	SAS Medica France	Le Village	01310	Curtafond	46.27083	5.08997	04 74 25 75 36		34117411800685
 finess:010789956	handicap_adultes	Maison d'Accueil Specialisee - les Montaines - Meillonnas	ADAPEI de l'Ain	23 Che des Montaines	01370	Meillonnas	46.25037	5.35583	04 74 51 30 05		77554408300386
-finess:010789964	ehpad	EHPAD KORIAN Jardin de Brou Bourg en Bresse	SAS Medica France	19 Bd de l'Hippodrome	01009	Bourg en Bresse Cedex	46.19138	5.23806	04 74 22 88 00		34117411800669
+finess:010789964	ehpad	EHPAD KORIAN Jardin de Brou Bourg en Bresse	SAS Medica France	19 Bd de l'Hippodrome	01009	Bourg en Bresse	46.19138	5.23806	04 74 22 88 00		34117411800669
 finess:010790020	handicap_adultes	Etablissement d'Accueil Medicalise Saint Joseph Beaupont	Itinova	1116 Rte de Cormoz	01270	Beaupont	46.43796	5.27318	04 74 51 21 76		77564661500424
 finess:210001384	domicile	Saas Seurre ADMR	ADMR de Côte-d'Or	14 Imp du Faubourg Saint Georges	21250	Seurre	46.99571	5.14757	03 80 51 47 51		77821418900111
 finess:210004578	domicile	Associatio Locale ADMR du Canton de Seurre	ADMR Canton de Seurre		21250	Seurre	46.99923	5.14544			
@@ -178,12 +178,12 @@ finess:210014379	domicile	Domaliance Seurre	123 Services a Dom	32 R de la Republ
 finess:210984399	ehpad	EHPAD de Seurre	Hospices Civils de Beaune	14 R du Faubourg St Georges	21250	Seurre	46.99553	5.14708	03 80 20 39 19		20004782700114
 finess:210986386	hopital	Unite de Soins de Longue Duree Seurre	Hospices Civils de Beaune	14 Fg Saint Georges	21250	Seurre	46.99553	5.14708	03 80 20 39 19		20004782700122
 finess:210987616	hopital	Centre Hospitalier Seurre	Hospices Civils de Beaune	14 Fg St Georges	21250	Seurre	46.99553	5.14708	03 80 20 39 19		20004782700106
-finess:390000040	hopital	CH Lons	Centre Hospitalier Jura Sud	55 R Dr Jean Michel	39016	Lons le Saunier Cedex	46.67700	5.55261	03 84 35 60 00		26390005200014
-finess:390000065	hopital	Centre Hospitalier Louis Jaillon de Saint Claude	CH Louis Jaillon Saint Claude	2 Mte de l'Hopital	39206	St Claude Cedex	46.38548	5.86652	03 84 41 33 33		26390011000010
+finess:390000040	hopital	CH Lons	Centre Hospitalier Jura Sud	55 R Dr Jean Michel	39016	Lons le Saunier	46.67700	5.55261	03 84 35 60 00		26390005200014
+finess:390000065	hopital	Centre Hospitalier Louis Jaillon de Saint Claude	CH Louis Jaillon Saint Claude	2 Mte de l'Hopital	39206	St Claude	46.38548	5.86652	03 84 41 33 33		26390011000010
 finess:390000073	hopital	Chi Pays Revermont Site Salins	CH Intercommunal du Pays du Revermont	R des Barres	39110	Salins les Bains	46.94232	5.87831	03 84 73 66 00		26390012800079
-finess:390000081	hopital	Chi Pays Revermont Site Arbois	CH Intercommunal du Pays du Revermont	23 R de l Hopital	39602	Arbois Cedex	46.89998	5.77557	03 84 66 44 00		26390012800087
+finess:390000081	hopital	Chi Pays Revermont Site Arbois	CH Intercommunal du Pays du Revermont	23 R de l Hopital	39602	Arbois	46.89998	5.77557	03 84 66 44 00		26390012800087
 finess:390000172	hopital	Centre Readaptation Cardio-Pneumo Fc Grange S/  Mont	Fondation  Arc en Ciel	Grange sur le Mont	39110	Pont d Hery	46.88292	5.90885	03 84 53 16 16		32730845800139
-finess:390000214	hopital	CH Jura Sud Site Champagnole	Centre Hospitalier Jura Sud	1 R de Franche Comte	39302	Champagnole Cedex	46.73704	5.91040	03 84 53 02 02		26390005200089
+finess:390000214	hopital	CH Jura Sud Site Champagnole	Centre Hospitalier Jura Sud	1 R de Franche Comte	39302	Champagnole	46.73704	5.91040	03 84 53 02 02		26390005200089
 finess:390001394	domicile	Serv. Repas Domicile	C.C.a.S. Macornay	1 Pl Jean Moulin	39570	Macornay	46.64432	5.54065	03 84 47 00 79		26390306400016
 finess:390001402	domicile	Service Portage Repas a Domicile	C.C.a.S. Montmorot	2 Pl de la Mairie	39570	Montmorot	46.67685	5.53086	03 84 47 02 33		26390362700036
 finess:390001436	domicile	Service Portage Repas a Domicile	CCAS Condamine	R du Centre	39570	Condamine	46.64991	5.43963	03 84 35 32 88		
@@ -199,7 +199,7 @@ finess:390001642	handicap_adultes	Foyer Accueil la Tillette APEI	APEI de Lons le
 finess:390001832	domicile	Serv. Repas a Domicile	CCAS Pannessieres	3 R du Haut	39570	Pannessieres	46.69954	5.59814	03 84 43 18 02		26390404700028
 finess:390001857	domicile	Sicopal - Telealarme Lons	Sicopal Lons	2 Pl de l'Hotel de Ville	39000	Lons le Saunier	46.67569	5.55336			24390032100015
 finess:390001899	domicile	Sce Portage Repas Domicile Vernantois	CCAS Vernantois		39570	Vernantois	46.62844	5.57525			
-finess:390001949	hopital	Centre d'Accueil et de Crise (Cac)  Psy Adultes Lons	Chs Saint Ylie Jura	55 R du Dr Jean Michel	39016	Lons le Saunier Cedex	46.67700	5.55261	03 84 35 60 00		26390014400613
+finess:390001949	hopital	Centre d'Accueil et de Crise (Cac)  Psy Adultes Lons	Chs Saint Ylie Jura	55 R du Dr Jean Michel	39016	Lons le Saunier	46.67700	5.55261	03 84 35 60 00		26390014400613
 finess:390002228	domicile	Sce Portage de Repas a Domicile	CCAS Montain	65 Rte de la Mairie	39210	Montain	46.71985	5.57982	03 84 25 31 31		26390349400023
 finess:390002319	domicile	Service  Portage de Repas a Domicile de Baume les Messieurs	CCAS Baume les Messieurs		39210	Baume les Messieurs	46.70967	5.64639			
 finess:390002418	domicile	Sce Portage Repas a Domicile de Chille	CCAS Chille	Che des Vannodes	39570	Chille	46.69278	5.57328	03 84 43 02 41		26390145600024
@@ -219,7 +219,7 @@ finess:390004513	hopital	Hj Cmp  Empp Adultes Jeunes Adult Lons	Chs Saint Ylie J
 finess:390004695	ehpad	EHPAD Notre Maison	Assoc Notre Maison Aromas	Rte Montdidier	39240	Aromas	46.27618	5.48668	04 74 50 72 21		77836141000039
 finess:390004711	domicile	Serv. Portage  Repas a Domicile	C.C.a.S. Courlaoux		39570	Courlaoux	46.66864	5.46490			26390171200012
 finess:390004745	ehpad	EHPAD Residence du Moulin	CIAS Terre d'Émeraude Communauté	4 R du Moulin	39260	Moirans en Montagne	46.43034	5.73105	03 84 42 65 00		20009080100032
-finess:390005288	handicap_adultes	Foyer d'Accueil Medicalise Agathe Arbois	Association Juralliance	8 R Chauvin	39602	Arbois Cedex	46.90890	5.76766	03 84 37 11 95		81229736400158
+finess:390005288	handicap_adultes	Foyer d'Accueil Medicalise Agathe Arbois	Association Juralliance	8 R Chauvin	39602	Arbois	46.90890	5.76766	03 84 37 11 95		81229736400158
 finess:390005379	handicap_adultes	La Ferme du Sillon	Ages ADAPEI	15 Rte de Cornu	39150	Chaux des Crotenay	46.66745	5.95535	03 84 51 57 57		41203217900084
 finess:390005395	domicile	Sce Portage de Repas a Domicile	CCAS Chateau des Pres	3 R du Jura	39150	Grande Riviere Chateau	46.49911	5.89870	03 84 60 42 09		26390092000020
 finess:390005528	domicile	Service de Repas À Domicile	Sicopal Lons	635 R du Levant	39000	Lons le Saunier	46.68194	5.57911			20001653300016
@@ -228,7 +228,7 @@ finess:390005668	domicile	SAAD Federation Departementale Aide a Domicile Milieu 
 finess:390005684	protection	Foyer Educatif	Association Juralliance	78 R Saint Desire	39000	Lons le Saunier	46.67128	5.54954	03 84 86 14 45		81229736400166
 finess:390005692	domicile	Service Telealarme Champagnole	CCAS Champagnole	98 R Casimir Blondeau	39300	Champagnole	46.74623	5.90924			26390097900042
 finess:390005775	handicap_enfants	Dispositif IEM	APF France Handicap	175 R du Marchet	39570	Perrigny	46.68100	5.58106	03 84 86 12 60		77568873211324
-finess:390005841	hopital	Hj Cmp Enfants St Claude	Chs Saint Ylie Jura	2 Mte de l'Hopital	39206	St Claude Cedex	46.38548	5.86652	03 84 82 83 57		26390014400647
+finess:390005841	hopital	Hj Cmp Enfants St Claude	Chs Saint Ylie Jura	2 Mte de l'Hopital	39206	St Claude	46.38548	5.86652	03 84 82 83 57		26390014400647
 finess:390005874	domicile	Sce Portage Repas a Domicile	Ctre Communal d'Action Sociale		39570	Trenal	46.64471	5.46659			26390537400017
 finess:390005890	domicile	Sce Portage Repas a Domicile	CCAS Nevy sur Seille	829 Rte de la Vallee	39210	Nevy sur Seille	46.74135	5.63062	03 84 44 65 09		26390388200029
 finess:390005924	domicile	Sce Portage de Repas a Domicile	CCAS Lavigny	35 R de la Mairie	39210	Lavigny	46.71661	5.59619	03 84 25 37 20		26390288400026
@@ -298,7 +298,7 @@ finess:390782290	residence	Résidence Autonomie les Pâquerettes	CIAS Bresse-Hau
 finess:390782316	ehpad	EHPAD Chateau de Vannoz	Association Habitat et Humanisme Soin	2 R du Chateau	39300	Vannoz	46.77227	5.91547	03 84 52 10 25		42157582000277
 finess:390782332	handicap_adultes	Etablissement et Service Aide par le Travail de St Claude	Association Juralliance	34 R du Pont Central	39200	St Claude	46.38915	5.86077	03 84 45 04 68		81229736400141
 finess:390782340	handicap_adultes	Etablissement et Service Aide par le Travail les Vignes	Association Juralliance	34 Rte de Villeneuve	39600	Arbois	46.92280	5.76431	03 84 66 13 94		81229736400232
-finess:390782365	handicap_adultes	Foyer les Fougeres	Association Juralliance	34 Rte Villeneuve d Aval	39602	Arbois Cedex	46.92280	5.76431	03 84 37 45 85		81229736400174
+finess:390782365	handicap_adultes	Foyer les Fougeres	Association Juralliance	34 Rte Villeneuve d Aval	39602	Arbois	46.92280	5.76431	03 84 37 45 85		81229736400174
 finess:390782381	ehpad	EHPAD Louise Mignot St Laurent	Comunaute Communes la Grandvalliere	39 R du Coin d'Amont	39150	St Laurent en Grandvaux	46.58053	5.95775	03 84 60 12 03		24390061000037
 finess:390782423	residence	Residence les Tilleuls	C.C.a.S. Saint Amour	6 All des Capucins	39160	St Amour	46.43984	5.34051	03 84 48 75 07		26390475700022
 finess:390782449	ehpad	EHPAD Ste Marthe Voiteur	Fondation  Arc en Ciel	4 Rte de Chateau Chalon	39210	Voiteur	46.75808	5.61587	03 84 35 06 35		32730845800345
@@ -308,21 +308,21 @@ finess:390782480	ehpad	EHPAD les Charmettes	CH Intercommunal du Pays du Revermon
 finess:390782498	residence	EHPA Residence les Magnolias	Damj SAS	1 Av de la Gare	39380	Mont sous Vaudrey	46.98351	5.59796	03 84 81 50 03		80238049300022
 finess:390782621	residence	Résidence Autonomie Cours Colbert	CCAS Lons-le-Saunier	3 Crs Colbert	39000	Lons le Saunier	46.67486	5.54734	03 84 47 15 03		26390300700023
 finess:390782803	protection	MECS le Vieux Chateau	Atpep Jura-Saône	52 R du Quart d'Amont	39210	Lavigny	46.71715	5.59672	03 84 25 32 81		77559750300033
-finess:390782829	protection	Foyer Departemental de l Enfance	Conseil Departemental du Jura	355 Bd Jules Ferry	39015	Lons le Saunier Cedex	46.67159	5.54385	03 84 47 14 26		22390001000396
+finess:390782829	protection	Foyer Departemental de l Enfance	Conseil Departemental du Jura	355 Bd Jules Ferry	39015	Lons le Saunier	46.67159	5.54385	03 84 47 14 26		22390001000396
 finess:390782837	protection	Foyer Saint Joseph	Association Juralliance	46 R des Ecoles	39000	Lons le Saunier	46.67274	5.54554	03 84 47 00 43		81229736400109
 finess:390783090	handicap_enfants	Dame APEI 39 Site Secondaire	APEI de Lons le Saunier	96 Pl de l Eglise	39570	Perrigny	46.66840	5.58476	03 84 24 04 33		77839555800076
 finess:390783371	residence	Residence Autonomie Andre Socie pour Pa	CCAS Champagnole	2 R Jean Emonin	39300	Champagnole	46.74999	5.90180	03 84 52 11 05		26390097900034
 finess:390783744	handicap_adultes	Foyer de Vie le Colibri	Association Juralliance	50 R Victor Lorain	39000	Lons le Saunier	46.67716	5.55852	03 84 24 34 60		81229736400281
-finess:390783959	ehpad	EHPAD CH Jura Sud Champagnole	Centre Hospitalier Jura Sud	1 R de Franche Comte	39302	Champagnole Cedex	46.73704	5.91040	03 84 53 02 02		26390005200097
+finess:390783959	ehpad	EHPAD CH Jura Sud Champagnole	Centre Hospitalier Jura Sud	1 R de Franche Comte	39302	Champagnole	46.73704	5.91040	03 84 53 02 02		26390005200097
 finess:390783967	domicile	Service d'Aide & Accompagnement a Domicile ADMR Lons le Saun	Federation Departementale ADMR Jura	40 R Saint Desire	39000	Lons le Saunier	46.67262	5.55071	03 84 35 89 77		80208071300026
 finess:390784080	ehpad	EHPAD Orgelet du CH Jura Sud	Centre Hospitalier Jura Sud	4 R Pres Millat	39270	Orgelet	46.51524	5.60548	03 84 35 02 02		26390005200105
 finess:390784098	ehpad	EHPAD Lucien Guichard Saint Amour	EHPAD Lucien Guichard	4 All des Capucins	39160	St Amour	46.43972	5.34111	03 84 43 47 00		26390010200017
-finess:390784114	ehpad	EHPAD de Poligny	CH Intercommunal du Pays du Revermont	Av Foch	39801	Poligny Cedex	46.83177	5.70776	03 84 66 46 00		26390012800111
+finess:390784114	ehpad	EHPAD de Poligny	CH Intercommunal du Pays du Revermont	Av Foch	39801	Poligny	46.83177	5.70776	03 84 66 46 00		26390012800111
 finess:390784155	ehpad	EHPAD Clair Jura Montain	Croix Rouge Francaise	Res Clair Jura	39210	Montain	46.71987	5.58067	03 84 35 03 03		77567227201346
 finess:390784445	ehpad	EHPAD Residence Pierre Babet	Smf Amenagement Gestion EHPAD P Babet	1 R Henri Gagneur	39120	Chaussin	46.96995	5.40910	03 84 81 88 32		20003820600021
 finess:390784528	handicap_adultes	ESAT Asmh Salins les Bains	Asmh Association St Michel le Haut	Che des Roussets	39110	Salins les Bains	46.95283	5.87115	03 84 73 77 40		77839830500269
 finess:390784692	protection	Foyer Saint Joseph - Antenne du Haut-Jura Champandré	Association Juralliance	1111 Rte de Champandre	39170	Lavans les St Claude	46.39033	5.77018	03 84 42 10 67		81229736400026
-finess:390784700	handicap_adultes	Maison d'Accueil Spécialisée les Pommiers a Arbois	Association Juralliance	11 R Chauvin	39602	Arbois Cedex	46.90852	5.76720	03 84 37 46 90		81229736400042
+finess:390784700	handicap_adultes	Maison d'Accueil Spécialisée les Pommiers a Arbois	Association Juralliance	11 R Chauvin	39602	Arbois	46.90852	5.76720	03 84 37 46 90		81229736400042
 finess:390784775	handicap_adultes	Foyer Hebergement Asmh Salins	Asmh Association St Michel le Haut	1 Che des Margilliens	39110	Salins les Bains	46.94997	5.87528	03 84 73 77 40		77839830500319
 finess:390784791	residence	Residence Autonomie Residence Bellevue	Mutualite Francaise Jura	33 R du Bourget	39270	Orgelet	46.51768	5.60719	03 84 25 48 27		
 finess:390784981	handicap_enfants	Dame Etapes Champagnole	Etapes Dole	50 Che du Certaud	39300	Champagnole	46.75180	5.90075	03 84 52 66 30		26390024300126
@@ -344,15 +344,15 @@ finess:390785350	domicile	Service d'Aide & Accompagnement ADMR Pont de Poitte	As
 finess:390785376	domicile	Service d'Aide & Accompagnement a Domicile ADMR Salins les B	Association Locale ADMR Salins	68 R de la Republique	39110	Salins les Bains	46.93415	5.87760	03 84 73 02 77		77842678300024
 finess:390785384	domicile	Service d'Aide & Accompagnement a Domicile ADMR St Julien	Assoc. Locale ADMR de Saint Julien	76 R Lezay Marnezia	39320	Val Suran	46.39455	5.45368	03 84 85 41 69		77842393900025
 finess:390785392	domicile	Service d'Aide & Accompagnement a Domicile ADMR Saint Lauren	Asso. Locale ADMR Saint Laurent en Gra	31 R de Paris	39150	St Laurent en Grandvaux	46.57964	5.95293	03 84 60 83 02		77842454900047
-finess:390785418	hopital	EHPAD USLD du CH Saint Claude	CH Louis Jaillon Saint Claude	2 Mte de l'Hopital	39206	St Claude Cedex	46.38548	5.86652	03 84 41 33 33		26390011000036
+finess:390785418	hopital	EHPAD USLD du CH Saint Claude	CH Louis Jaillon Saint Claude	2 Mte de l'Hopital	39206	St Claude	46.38548	5.86652	03 84 41 33 33		26390011000036
 finess:390785434	residence	Residence Autonomie la Residence du Lac	Mutualite Francaise Jura	1 Che de Langard	39130	Clairvaux les Lacs	46.57107	5.75455	03 84 25 26 87		77559748700260
-finess:390785533	hopital	USLD Residence la Valliere CH Jura Sud	Centre Hospitalier Jura Sud	55 R du Dr Jean Michel	39016	Lons le Saunier Cedex	46.67700	5.55261	03 84 35 60 00		26390005200063
+finess:390785533	hopital	USLD Residence la Valliere CH Jura Sud	Centre Hospitalier Jura Sud	55 R du Dr Jean Michel	39016	Lons le Saunier	46.67700	5.55261	03 84 35 60 00		26390005200063
 finess:390785772	domicile	Service de Portage de Repas a Domicile pour Personnes Agees	C.C.a.S. St. Laurent		39150	St Laurent en Grandvaux	46.57520	5.95514	03 84 60 12 03		26390487200011
 finess:390786093	hopital	Hj Cmp Enfants Ados Lons	Chs Saint Ylie Jura	305 R Desire Monnier	39000	Lons le Saunier	46.67941	5.55828	03 84 82 97 67		26390014400654
 finess:390786176	ehpad	EHPAD Parc des Salines	Le Parc des Salines SARL Lons	13 Av du Stade Municipal	39000	Lons le Saunier	46.67026	5.56250	03 84 86 17 00		41939799700018
 finess:390786275	domicile	Service de Portage de Repas	CCAS	32 R du Pre	39200	St Claude	46.38914	5.86444			26390478100014
 finess:390786333	domicile	Portage de Repas Chaussin	Communaute Comm Plaine Jurassienne	R Henri Gagneur	39120	Chaussin	46.96997	5.40815			24390108900025
-finess:390786424	handicap_adultes	Foyer de Vie Horizons	Association Juralliance	11 R Chauvin	39602	Arbois Cedex	46.90852	5.76720	03 84 37 43 88		81229736400216
+finess:390786424	handicap_adultes	Foyer de Vie Horizons	Association Juralliance	11 R Chauvin	39602	Arbois	46.90852	5.76720	03 84 37 43 88		81229736400216
 finess:390786432	domicile	Service de Portage de Repas a Domicile	CIAS Moirans en Montagne	84 Av de Saint Claude	39260	Moirans en Montagne	46.42262	5.72467			26390717200047
 finess:390786465	ehpad	EHPAD l'Eclaircie	SAS Groupe Pavonis Sante	4 R de Fresse	39300	Equevillon	46.76030	5.94429	03 84 53 04 00		45343243700110
 finess:390786523	hopital	Hj Cmp Adulte Champagnole	Chs Saint Ylie Jura	9 Av de la Gare	39300	Champagnole	46.74838	5.90854	03 84 82 83 73		26390014400795
@@ -410,7 +410,7 @@ finess:710972738	handicap_adultes	Foyer de Vie la Source	Ages ADAPEI		71480	Cuis
 finess:710973686	handicap_adultes	Foyer d Hebergement Traditionnel les Tilleuls Montret	Espaces	Le Bourg	71440	Montret	46.67877	5.11024	03 85 76 99 96		26710674800028
 finess:710974262	domicile	SSIAD du CH de la Bresse Louhannaise	Ctre Hospitalier  Bresse Louhannaise	R de la Basse Maconniere	71500	Louhans	46.62839	5.24619	03 85 76 31 00		26710025300058
 finess:710974379	ehpad	Residence les Pomerelles	Residence Saint Jean	1 R de la Sucrerie	71350	Verdun sur le Doubs	46.87963	5.04486	03 85 91 08 08		34795611200036
-finess:710974718	ehpad	EHPAD  Basse Maconnière CH de Louhans	Ctre Hospitalier  Bresse Louhannaise	350 Av Fernand Point	71502	Louhans Cedex	46.62418	5.23020	03 85 76 31 00		26710025300066
+finess:710974718	ehpad	EHPAD  Basse Maconnière CH de Louhans	Ctre Hospitalier  Bresse Louhannaise	350 Av Fernand Point	71502	Louhans	46.62418	5.23020	03 85 76 31 00		26710025300066
 finess:710975087	ehpad	Maison de Retraite la Louhannaise a Louhans	La Louhannaise	Pl Aristide Briand	71500	Louhans	46.62802	5.22202	03 85 75 73 00		41456385800011
 finess:710977000	handicap_adultes	Accueil de Jour du Foyer de Vie Simard	Les Papillons Blancs Bourgogne du Sud	29 Rte de Louhans	71330	Simard	46.71735	5.18115	03 85 72 26 91		
 finess:710977026	handicap_adultes	Foyer d'Accueil a Simard	Les Papillons Blancs Bourgogne du Sud	29 Rte de Louhans	71330	Simard	46.71735	5.18115	03 85 72 26 91		
@@ -765,7 +765,7 @@ mairie:7cea9cb1-d2a7-4975-822b-b86320765cb3	mairie	Mairie de Aranc		50 place de 
 mairie:7d890f10-1b52-4722-844c-3764a38dc27d	mairie	Mairie de Saint-Martin-le-Châtel		52 route de Bourg	01310	Saint-Martin-le-Châtel	46.28177	5.11724	04 74 30 41 22	contact@mairie-saintmartinlechatel.fr	21010375000019
 mairie:7de97c89-8989-4d6d-bc82-291db9ad83f9	mairie	Mairie de Bellecombe			39310	Bellecombe	46.32073	5.91871	03 84 41 60 21	mairie-bellecombe@wanadoo.fr	21390046700019
 mairie:7e078721-c721-41ea-a557-319096847a08	mairie	Mairie de Injoux-Génissiat		6 a rue des Écoles	01200	Injoux-Génissiat	46.05106	5.80296	04 50 59 95 11	mairie@injoux-genissiat.fr	21010189500014
-mairie:7e6260ca-5171-46b2-af20-230d37d86642	mairie	Mairie de Saint-Claude		32 rue du Pré	39206	Saint-Claude Cedex	46.38916	5.86435	03 84 41 42 43	contact@mairie-saint-claude.fr	21390478200017
+mairie:7e6260ca-5171-46b2-af20-230d37d86642	mairie	Mairie de Saint-Claude		32 rue du Pré	39206	Saint-Claude	46.38916	5.86435	03 84 41 42 43	contact@mairie-saint-claude.fr	21390478200017
 mairie:7ed08e5f-99f6-4993-a297-88750ba8102a	mairie	Mairie de Belleydoux		412 route de la Fauconnière	01130	Belleydoux	46.25313	5.77717	04 74 76 49 32	mairie@belleydoux.fr	21010035000011
 mairie:7eedb4aa-c756-4de1-8883-8cf3272423b5	mairie	Mairie de Ménetreuil		360 route de la Mairie	71470	Ménetreuil	46.57480	5.05208	03 85 74 20 06	mairie-menetreuil@wanadoo.fr	21710293800016
 mairie:7f146f5f-0add-43e9-b7b1-e02724c889a2	mairie	Mairie de Gigny-sur-Suran		16 le Chapitre	39320	Gigny-sur-Suran	46.45219	5.46102	03 84 85 41 25	mairie.gigny@wanadoo.fr	21390253900013

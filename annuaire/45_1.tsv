@@ -1,11 +1,11 @@
-finess:190000018	hopital	Centre Hospitalier Dubois  Brive	Centre Hospitalier Dubois Brive	3 Bd Docteur Verlhac	19312	Brive la Gaillarde Cedex	45.16795	1.53385	05 55 92 60 00		26190310800015
-finess:190000026	hopital	Centre Hospitalier Coeur de Correze	Centre Hospitalier Coeur de Correze	3 Pl Docteur Maschat	19012	Tulle Cedex	45.27064	1.76938	05 55 29 79 00		26192720600019
+finess:190000018	hopital	Centre Hospitalier Dubois  Brive	Centre Hospitalier Dubois Brive	3 Bd Docteur Verlhac	19312	Brive la Gaillarde	45.16795	1.53385	05 55 92 60 00		26190310800015
+finess:190000026	hopital	Centre Hospitalier Coeur de Correze	Centre Hospitalier Coeur de Correze	3 Pl Docteur Maschat	19012	Tulle	45.27064	1.76938	05 55 29 79 00		26192720600019
 finess:190000125	hopital	Val Horizon Unite de Rehabilitation Psychosociale	Asso de Gestion du CH Pays Eygurande	49 R Emile Pagnon	19100	Brive la Gaillarde	45.15216	1.55355	05 55 18 05 80		77556684700163
 finess:190000133	handicap_enfants	Institut Medico-Educatif de Meyssac	Adpep de la Correze	Che de la Sagne	19500	Meyssac	45.05486	1.66872	05 55 84 03 90		77796706800050
 finess:190000141	handicap_enfants	Institut Medico-Educatif Georges Pompier	Adpep de la Correze	Lauthonie	19490	Ste Fortunade	45.20742	1.77161	05 55 27 14 28		77796706800076
 finess:190000158	handicap_enfants	Institut Medico Educatif de Puymaret	ADAPEI  Correze	34 R Denis Papin	19360	Malemort	45.17979	1.58361	05 55 92 17 66		77556664900098
-finess:190000224	hopital	Clinique les Cedres Brive	SA Clinique les Cedres	Imp des Cedres	19316	Brive la Gaillarde Cedex	45.16114	1.50146	05 55 88 88 88		67722040200015
-finess:190000257	hopital	Clinique  Saint-Germain  Brive	SA Clinique Saint-Germain Brive	12 Bd Painleve	19316	Brive la Gaillarde Cedex	45.16801	1.53896	05 19 99 24 56		67582018700010
+finess:190000224	hopital	Clinique les Cedres Brive	SA Clinique les Cedres	Imp des Cedres	19316	Brive la Gaillarde	45.16114	1.50146	05 55 88 88 88		67722040200015
+finess:190000257	hopital	Clinique  Saint-Germain  Brive	SA Clinique Saint-Germain Brive	12 Bd Painleve	19316	Brive la Gaillarde	45.16801	1.53896	05 19 99 24 56		67582018700010
 finess:190000299	ehpad	EHPAD Argentat	EHPAD Public d'Argentat	14 Av Raymond Poincare	19400	Argentat sur Dordogne	45.09100	1.94381	05 55 28 18 93		26190100300010
 finess:190001438	ehpad	EHPAD la Chataigneraie de Beynat	EHPAD la Chataigneraie de Beynat	59 R Suzanne Issoulie	19190	Beynat	45.12485	1.72490	05 55 85 50 20		26190232400019
 finess:190001610	handicap_adultes	Foyer Occupationnel la Maison Heureuse du Pays de Brive	Asso P a M H P  de Brive	11 R Dumyrat	19100	Brive la Gaillarde	45.15504	1.52893	05 55 24 37 32		33002284900021
@@ -17,7 +17,7 @@ finess:190002097	ehpad	Etab Hebergeant des Personnes Agees Dependantes	EHPAD d'A
 finess:190002113	ehpad	EHPAD Cornil	CH Jean-Marie Dauzier - Cornil	32 Grand'Rue	19150	Cornil	45.20780	1.69126	05 55 93 69 00		26190610100017
 finess:190002139	ehpad	EHPAD les Mille Sources	EHPAD les Mille Sources	25 Av du 8 Mai 1945	19260	Treignac	45.53229	1.79770	05 55 98 60 00		26192690100016
 finess:190002170	ehpad	EHPAD de Correze	EHPAD de Correze	1 R de Goutteredon	19800	Correze	45.37284	1.86523	05 55 21 13 21		26190621800043
-finess:190002238	protection	Service Exterieur Jeunes	Aseac	7 R Daniel de Cosnac	19101	Brive la Gaillarde Cedex	45.15291	1.55903	05 55 88 91 00		77792715300182
+finess:190002238	protection	Service Exterieur Jeunes	Aseac	7 R Daniel de Cosnac	19101	Brive la Gaillarde	45.15291	1.55903	05 55 88 91 00		77792715300182
 finess:190002469	protection	Centre Departemental de l'Enfance et de la Famille	Departement de la Correze	10 R Souham	19000	Tulle	45.27185	1.76932	05 55 26 42 79		22192720500064
 finess:190002477	protection	MECS la Providence	Asso la Providence Brive la Gaillarde	11 Bd Jules Ferry	19100	Brive la Gaillarde	45.15824	1.53621	05 55 74 37 36		77792342600020
 finess:190002493	hopital	Centre Convalescence Cure et Readaptation C.H. Tulle	Centre Hospitalier Coeur de Correze	Ld le Chandou	19000	Tulle	45.28385	1.76747	05 55 29 79 00		26192720600043
@@ -49,10 +49,10 @@ finess:190003970	domicile	SSIAD CCAS de Brive	CCAS de Brive-la-Gaillarde	R du Ch
 finess:190004044	ehpad	Puv Sainte-Fortunade	Societe les Lauriers	12 R des Lauriers	19490	Ste Fortunade	45.20381	1.77096	05 55 27 39 00		35361899400019
 finess:190004093	residence	Residence Autonomie Odette Neuville	CCAS de Brive-la-Gaillarde	R Jules Romain	19100	Brive la Gaillarde	45.15981	1.49695	05 55 87 29 26		26190312400095
 finess:190004168	handicap_adultes	ESAT ADAPEI Mulatet	ADAPEI  Correze	Zi de Mulatet	19000	Tulle	45.24061	1.73824	05 55 20 47 90		77556664900072
-finess:190004192	jour	Centre Acc Jour EHPAD Brive	Centre Hospitalier Dubois Brive	3 Bd Docteur Verlhac	19312	Brive la Gaillarde Cedex	45.16795	1.53385	05 55 92 64 30		26190310800023
+finess:190004192	jour	Centre Acc Jour EHPAD Brive	Centre Hospitalier Dubois Brive	3 Bd Docteur Verlhac	19312	Brive la Gaillarde	45.16795	1.53385	05 55 92 64 30		26190310800023
 finess:190004234	residence	Residence Autonomie le Chapeau Rouge	CCAS de Brive-la-Gaillarde	R du Chapeau Rouge	19100	Brive la Gaillarde	45.15773	1.53367	05 55 23 68 39		26190312400079
 finess:190004325	handicap_adultes	EANM Tulle-Souilhac	ADAPEI  Correze	8 R d'Arsonval	19000	Tulle	45.26030	1.74981	05 55 26 17 94		77556664900221
-finess:190004366	domicile	SSIAD Ugecam Tulle	Union Gestion Ets Assurance Maladie	6 R Souham	19011	Tulle Cedex	45.27136	1.76923	05 55 21 11 28		42397779200153
+finess:190004366	domicile	SSIAD Ugecam Tulle	Union Gestion Ets Assurance Maladie	6 R Souham	19011	Tulle	45.27136	1.76923	05 55 21 11 28		42397779200153
 finess:190004374	domicile	SSIAD Ugecam Brive	Union Gestion Ets Assurance Maladie	17 Av Alsace Lorraine	19100	Brive la Gaillarde	45.15595	1.53693	05 55 21 11 28		42397779200179
 finess:190004390	domicile	SSIAD Treignac	EHPAD les Mille Sources	25 Av du 8 Mai 1945	19260	Treignac	45.53229	1.79770	05 55 98 60 02		26192690100024
 finess:190004515	domicile	Saa ADMR de Correze	Federation ADMR de Correze	29 Av de la Garenne Verte	19100	Brive la Gaillarde	45.16040	1.55129	05 55 17 63 90		92461240100019
@@ -123,13 +123,13 @@ finess:190013037	domicile	SAAD Domaliance Cornil	SAS Omeidzou	1 R du Barry	19150
 finess:190013052	domicile	SAAD Domapy Brive la Gaillarde	Ftf Services	114 Av Ribot	19100	Brive la Gaillarde	45.16473	1.50777	05 55 74 86 32		80797344100049
 finess:190013060	domicile	SAAD Domapy Tulle	Ftf Services	1 R de la Barriere	19000	Tulle	45.26435	1.76635	05 55 20 42 80		80797344100031
 finess:190013102	domicile	Service d'Aide a Domicile Yakadom	Yakadom	119 R du Puy Lamagne	19140	Uzerche	45.40638	1.57357	05 55 97 22 16		83489172300027
-finess:190013219	hopital	CH Dubois - Site CH Coeur Correze	Centre Hospitalier Dubois Brive	3 Pl Docteur Maschat	19012	Tulle Cedex	45.27064	1.76938			26190310800015
-finess:190013235	hopital	CHU Limoges - Site CH Dubois	CHU  de  Limoges	3 Bd Docteur Verlhac	19312	Brive la Gaillarde Cedex	45.16795	1.53385			
+finess:190013219	hopital	CH Dubois - Site CH Coeur Correze	Centre Hospitalier Dubois Brive	3 Pl Docteur Maschat	19012	Tulle	45.27064	1.76938			26190310800015
+finess:190013235	hopital	CHU Limoges - Site CH Dubois	CHU  de  Limoges	3 Bd Docteur Verlhac	19312	Brive la Gaillarde	45.16795	1.53385			
 finess:190013300	protection	Dispositif d'Accueil pour Mna	Aseac	6 R Ernest Rupin	19100	Brive la Gaillarde	45.16148	1.52773	05 55 17 50 41		77792715300182
 finess:190013318	protection	Dispositif de Mise a l'Abri d'Accueil d'Evaluation Mna	Association Institut Don Bosco	17 R Souham	19000	Tulle	45.27389	1.77028	05 19 65 14 67		78190352100016
 finess:190013482	hopital	CH Brive - Saint Germain	Centre Hospitalier Dubois Brive	12 Bd Painleve	19100	Brive la Gaillarde	45.16802	1.53898	05 55 92 60 00		26190310800239
 finess:190013649	domicile	SAAD Domapy Pompadour	Ftf Services	29 Av du Midi	19230	St Sornin Lavolps	45.39517	1.37930	05 55 73 54 84		80797344100056
-finess:190013656	hopital	Cegidd Tulle	Centre Hospitalier Dubois Brive	3 Pl Docteur Maschat	19012	Tulle Cedex	45.27064	1.76938	05 55 29 86 37		
+finess:190013656	hopital	Cegidd Tulle	Centre Hospitalier Dubois Brive	3 Pl Docteur Maschat	19012	Tulle	45.27064	1.76938	05 55 29 86 37		
 finess:190013904	domicile	SAAD Auxi Life 19 - Naves	Auxi Life 19	7 Pl de l'Eglise	19460	Naves	45.31285	1.76678	04 19 98 03 30		50370680600042
 finess:190013920	domicile	SAD Ohsmose de Brive	Ohsmose	13 Bd Marechal Lyautey	19100	Brive la Gaillarde	45.15666	1.53294	05 19 98 00 15		10014826100538
 finess:190014167	domicile	SSIAD Argentat sur Dordogne	SSIAD de la Xaintrie	Za de l'Hospital	19400	Argentat sur Dordogne	45.07713	1.93830	05 55 19 02 66		44417294400027
@@ -189,7 +189,7 @@ finess:240014902	ehpad	EHPAD les Jardins de Plaisance	EHPAD les Jardins de Plais
 finess:240016725	domicile	Saa ADMR Dhana	Association Dhana 24	19 R du 4 Septembre	24290	Montignac	45.06459	1.16192	05 53 51 07 00		50511587300026
 finess:240016741	domicile	Saa Cap'Services a Domicile	Ass Cap'Services a Domicile	20 Av Jean Jaures	24120	Terrasson Lavilledieu	45.13157	1.30182	05 53 50 21 72		49197043000022
 finess:240018390	domicile	Saa CIAS Ilap	CIAS Isle Loue Auvezere en Perigord	4 R Auguste Grandcoing	24160	Excideuil	45.33557	1.05099	05 53 62 92 66		20009873900036
-finess:870000064	hopital	Centre Hospitalier Universitaire Dupuytren Limoges	CHU  de  Limoges	2 Av Martin Luther King	87042	Limoges Cedex 1	45.81420	1.23231	05 55 05 55 55		26870851800017
+finess:870000064	hopital	Centre Hospitalier Universitaire Dupuytren Limoges	CHU  de  Limoges	2 Av Martin Luther King	87042	Limoges	45.81420	1.23231	05 55 05 55 55		26870851800017
 finess:870000106	handicap_adultes	ESAT la Ribière	Fondation des Amis de l'Atelier	17 R Archimede	87000	Limoges	45.81552	1.26143	05 55 70 79 60		53034274000483
 finess:870000114	handicap_adultes	Etablissement et Service d'Aide par le Travail Eymoutiers	Alefpa	8 Za des Ribieres de Bussy	87120	Eymoutiers	45.73893	1.70006	05 55 69 22 96		77562407501409
 finess:870000130	handicap_adultes	Etablissement Service Aide par le Travail Insertion Delta +	Delta Plus	8 R des Montarauds	87280	Limoges	45.87009	1.29480	05 55 35 49 50		77806895700167
@@ -200,19 +200,19 @@ finess:870000189	handicap_adultes	EANM Alefpa	Alefpa	19 Av de la Paix	87120	Eymo
 finess:870000205	handicap_enfants	Institut Medico-Educatif Rene Bonnefond	Atpep 87-24	111 les Hauts de Gris	87220	Eyjeaux	45.78991	1.40003	05 55 09 70 30		77807356900031
 finess:870000247	domicile	SSIAD Santé Service Limousin	Asso Sante Service Limousin	20 R de la Perdrix	87000	Limoges	45.82914	1.22021	05 55 43 19 80		31833926400042
 finess:870000270	hopital	Centre Hospitalier  Jacques Boutard  St-Yrieix	Ctre Hospitalier J Boutard St Yrieix	Pl du President Paul Magnaud	87500	St Yrieix la Perche	45.51500	1.20404	05 55 75 75 75		26871870700014
-finess:870000288	hopital	Clinique Francois Chenieux	SAS Polyclinique de Limoges	18 R du General Catroux	87039	Limoges Cedex 1	45.81347	1.28346	05 55 45 40 40		45310271700023
+finess:870000288	hopital	Clinique Francois Chenieux	SAS Polyclinique de Limoges	18 R du General Catroux	87039	Limoges	45.81347	1.28346	05 55 45 40 40		45310271700023
 finess:870000296	handicap_adultes	EANM des Amis de l'Atelier	Fondation des Amis de l'Atelier	20 R Encombe Vineuse	87000	Limoges	45.83867	1.25574	05 55 71 53 60		53034274000491
 finess:870000312	handicap_enfants	SESSAD APF Limoges	APF France Handicap	1 R Marcel Deprez	87000	Limoges	45.80252	1.28094	05 55 50 96 78		77568873203495
 finess:870000338	handicap_adultes	EANM Delta Plus Boileau Panazol	Delta Plus	8 R Boileau	87350	Panazol	45.84090	1.29607	05 55 30 70 70		77806895700068
-finess:870000411	hopital	Clinique des Emailleurs-Colombier Limoges	SAS Polyclinique de Limoges	1 R Victor Schoelcher	87038	Limoges Cedex 1	45.81522	1.22467	05 55 43 38 38		45310271700031
+finess:870000411	hopital	Clinique des Emailleurs-Colombier Limoges	SAS Polyclinique de Limoges	1 R Victor Schoelcher	87038	Limoges	45.81522	1.22467	05 55 43 38 38		45310271700031
 finess:870000544	protection	MECS de la Croix Verte	Alsea	50 R de la Croix Verte	87000	Limoges	45.82224	1.25996	05 55 32 21 02		77807327000275
 finess:870000569	protection	Centre d'Accueil Mere-Enfant	Conseil Departemental Haute-Vienne	2 R Robert Theillet	87170	Isle	45.80550	1.22494	05 55 05 18 16		22870851700021
 finess:870000577	protection	Structures d'Accueil d'Urgence Cdef	Conseil Departemental Haute-Vienne	20 R Camille See	87000	Limoges	45.82603	1.23889	05 55 14 00 00		22870851700500
 finess:870000585	protection	Foyer de Suite du Val d'Enraud C E F P	Association de Groupements Éducatifs	Le Val d'Enraud	87170	Isle	45.79044	1.21556	05 55 39 01 70		
 finess:870000601	hopital	Hopital Local  Docteur Rene Barriere  St Leonard	CH Intercommunal Monts et Barrages	Che du Panaud	87400	St Leonard de Noblat	45.84122	1.48517	05 55 56 43 00		26872065300073
 finess:870000627	protection	MECS Pierre Sauvage	Asso Reinsertion Sociale Limousin Arsl	219 Av Marechal Lattre de Tassigny	87000	Limoges	45.82704	1.28317	05 55 39 22 60		77807348600319
-finess:870000726	handicap_enfants	CAMSP de l'Alsea	Alsea	8 Av Dominique Larrey	87042	Limoges Cedex 1	45.81351	1.24099	05 55 05 87 07		77807327000143
-finess:870000783	handicap_adultes	Etablissement et Service d'Aide par le Travail de l'Apsah	Apsah	104 Av des Ruchoux	87060	Limoges Cedex 2	45.83990	1.24471	05 55 77 14 23		77571632700025
+finess:870000726	handicap_enfants	CAMSP de l'Alsea	Alsea	8 Av Dominique Larrey	87042	Limoges	45.81351	1.24099	05 55 05 87 07		77807327000143
+finess:870000783	handicap_adultes	Etablissement et Service d'Aide par le Travail de l'Apsah	Apsah	104 Av des Ruchoux	87060	Limoges	45.83990	1.24471	05 55 77 14 23		77571632700025
 finess:870001740	jour	Accueil de Jour Alzheimer	Vyv3 Coeur d'Aquitaine	19 R Rochechouart	87000	Limoges	45.82833	1.24456	05 55 32 00 09		77571667300246
 finess:870002151	handicap_enfants	Etablissement pour Enfants Polyhandicapes Bertha Roos	Alefpa	8 R du Buisson	87170	Isle	45.81005	1.23374	05 55 01 24 22		77562407501631
 finess:870002201	handicap_adultes	Etablissement et Service d'Aide par le Travail Delta Plus	Delta Plus	10 R Boileau	87350	Panazol	45.84063	1.29636	05 55 30 63 84		77806895700050
@@ -222,7 +222,7 @@ finess:870002300	handicap_enfants	Centre d'Action Medico-Sociale Precoce	Atpep 8
 finess:870002458	handicap_enfants	IEM Gervais de Lafond - Site Beaune	APF France Handicap	R Guy Moquet	87280	Limoges	45.89006	1.29348	05 55 04 45 00		77568873202075
 finess:870003043	handicap_adultes	EANM Neuvic	Faah Neuvic Entier	4 R Georges Magnane	87130	Neuvic Entier	45.72304	1.61492	05 55 69 31 01		26871051400012
 finess:870003480	handicap_adultes	EAM APF France Handicap - Aixe/V	APF France Handicap	9 Av Francois Mitterrand	87700	Aixe sur Vienne	45.79356	1.12966	05 55 70 14 38		77568873209831
-finess:870003514	hopital	Hopital Jean Rebeyrol	CHU  de  Limoges	Av du Buisson	87042	Limoges Cedex 1	45.81125	1.23285	05 55 05 65 00		26870851800058
+finess:870003514	hopital	Hopital Jean Rebeyrol	CHU  de  Limoges	Av du Buisson	87042	Limoges	45.81125	1.23285	05 55 05 65 00		26870851800058
 finess:870003597	handicap_enfants	Institut Medico Educatif	APAJH Limoges	Lascaux	87240	St Laurent les Eglises	45.94902	1.47821	05 55 56 56 01		31670090500052
 finess:870003613	handicap_enfants	Institut Medico Educatif Emesd Isle	Emesd	1 Av de la Republique	87170	Isle	45.81107	1.22640	05 55 01 50 24		26870753600010
 finess:870003621	ehpad	EHPAD Residence Saint-Martial	SA Emeis - Siege Social	All Rameau	87000	Limoges	45.82087	1.24796	05 55 71 99 00		40125156601319
@@ -252,9 +252,9 @@ finess:870005790	hopital	Unite Soins de Longue Duree St Yrieix	Ctre Hospitalier 
 finess:870005832	ehpad	EHPAD St Leonard de Noblat	CH Intercommunal Monts et Barrages	Che du Panaud	87400	St Leonard de Noblat	45.84122	1.48517	05 55 56 43 00		26872065300099
 finess:870005972	ehpad	EHPAD Adeline	EHPAD de Pierre Buffiere	74 Av de la Republique	87260	Pierre Buffiere	45.69330	1.36108	05 55 00 67 44		26871192600017
 finess:870005998	ehpad	EHPAD Marcel Faure	CCAS de Limoges	15 R Jean-Pierre Verspieren	87100	Limoges	45.85545	1.26900	05 55 37 65 15		26870853400279
-finess:870006004	ehpad	EHPAD Pr Joseph de Leobardy	CCAS de Limoges	39 R Emile Montegut	87039	Limoges Cedex 1	45.82446	1.24137	05 55 10 49 10		26870853400113
+finess:870006004	ehpad	EHPAD Pr Joseph de Leobardy	CCAS de Limoges	39 R Emile Montegut	87039	Limoges	45.82446	1.24137	05 55 10 49 10		26870853400113
 finess:870006012	handicap_adultes	Maison d'Accueil Specialisee Delta Plus	Delta Plus	R de Guillot	87570	Rilhac Rancon	45.92230	1.33629	05 55 39 78 06		77806895700027
-finess:870006137	hopital	Centre Hospitalier Esquirol	Centre Hospitalier Esquirol	15 R du Docteur Raymond Marcland	87025	Limoges Cedex 1	45.81546	1.24081	05 55 43 10 10		26870850000015
+finess:870006137	hopital	Centre Hospitalier Esquirol	Centre Hospitalier Esquirol	15 R du Docteur Raymond Marcland	87025	Limoges	45.81546	1.24081	05 55 43 10 10		26870850000015
 finess:870006251	ehpad	EHPAD Residence la Valoine	EHPAD de Feytiat	Pl de Leun	87220	Feytiat	45.81000	1.32694	05 55 48 35 20		26870651200012
 finess:870006277	ehpad	EHPAD Residence du Parc	EHPAD Residence du Parc	5 R des Ecoles	87800	Nexon	45.67785	1.18488	05 55 58 31 22		26871061300012
 finess:870006285	domicile	Service de Soins Infirmiers a Domicile	EHPAD d'Eymoutiers	4 Pl du Champ de Foire	87120	Eymoutiers	45.73772	1.74121	05 55 69 28 76		26870640500027
@@ -267,8 +267,8 @@ finess:870007739	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:870007911	handicap_adultes	Maison d'Accueil Specialisee APAJH	APAJH Limoges	7 Av Francois Mitterand	87700	Aixe sur Vienne	45.79452	1.12918	05 55 70 40 93		31670090500102
 finess:870007929	handicap_adultes	EAM Rene Bossoutrot	APF France Handicap	15 R de Bourgogne	87220	Feytiat	45.81154	1.32989	05 55 00 20 13		77568873204865
 finess:870007937	handicap_adultes	EAM APF France Handicap	APF France Handicap	1 R Jean-Louis Paguenaud	87100	Limoges	45.84870	1.26158	05 55 37 17 09		77568873209500
-finess:870008042	hopital	Unite de Soins de Longue Duree Hopital Chastaingt	CHU  de  Limoges	R Henri Bournazel	87038	Limoges Cedex 1	45.82906	1.28387	05 55 05 69 00		26870851800033
-finess:870008059	hopital	Unite de Soins de Longue Duree Hopital Rebeyrol	CHU  de  Limoges	Av du Buisson	87042	Limoges Cedex 1	45.81125	1.23285	05 55 05 65 00		26870851800207
+finess:870008042	hopital	Unite de Soins de Longue Duree Hopital Chastaingt	CHU  de  Limoges	R Henri Bournazel	87038	Limoges	45.82906	1.28387	05 55 05 69 00		26870851800033
+finess:870008059	hopital	Unite de Soins de Longue Duree Hopital Rebeyrol	CHU  de  Limoges	Av du Buisson	87042	Limoges	45.81125	1.23285	05 55 05 65 00		26870851800207
 finess:870008133	hopital	Unite de Soins de Longue Duree	CH Intercommunal Monts et Barrages	Che du Panaud	87400	St Leonard de Noblat	45.84122	1.48517	05 55 56 43 00		26872065300081
 finess:870008232	handicap_enfants	Section Etablissement Aime Labregere	Inst Regionale Sourds et Aveugles	1 R Henri Barbusse	87000	Limoges	45.82385	1.23358	05 55 01 42 56		78184263800202
 finess:870008364	handicap_adultes	EANM Jeanne Chauveau	Atpep 87-24	4 R de Beynac	87110	Bosmie l Aiguille	45.77960	1.19900	05 55 38 91 60		77807356900106
@@ -318,7 +318,7 @@ finess:870016417	ehpad	EHPAD le MAS Rome	CCAS de Limoges	72 R de Feytiat	87000	L
 finess:870016433	handicap_enfants	SESSAD Suzanne Leger	Institut Suzanne Leger	44 R Rhin et Danube	87000	Limoges	45.88465	1.29360	05 55 42 39 09		26871092800022
 finess:870016516	ehpad	EHPAD d'Isle	Mutuelle du Bien Vieillir	Av du Stade	87170	Isle	45.80668	1.21597	05 55 11 55 00		44456253200242
 finess:870016607	hopital	Centre Proximite Sante Mentale Bassin Aredien - Hopital Jour	Centre Hospitalier Esquirol	Pl du President Magnaud	87500	St Yrieix la Perche	45.51500	1.20404	05 55 75 75 25		26870850000445
-finess:870016623	ehpad	EHPAD CHU de Limoges	CHU  de  Limoges	2 R Henri de Bournazel	87038	Limoges Cedex 1	45.82906	1.28419	05 55 05 69 05		26870851800348
+finess:870016623	ehpad	EHPAD CHU de Limoges	CHU  de  Limoges	2 R Henri de Bournazel	87038	Limoges	45.82906	1.28419	05 55 05 69 05		26870851800348
 finess:870016631	hopital	Ctre Prise en Charge Obesite	Vyv3 Coeur d'Aquitaine	2	87500	St Yrieix la Perche	45.51246	1.20376	05 19 99 26 00		77571667300766
 finess:870016656	hopital	Hopital de Jour - Cmp Sainte Claire	Centre Hospitalier Esquirol	12 Av de Naugeat	87000	Limoges	45.81962	1.24099	05 55 14 56 11		26870850000478
 finess:870017308	handicap_enfants	SESSAD Tsa 87	GCSMS Autisme France	89 R Fustel de Coulanges	87000	Limoges	45.83268	1.23069	05 55 01 72 19		51267423500159
@@ -327,7 +327,7 @@ finess:870017357	jour	Accueil de Jour « Alzheimer »	Ctre Hospitalier J Boutard
 finess:870017399	domicile	Saa VYV Domicile Limoges	Vyv3 Coeur d'Aquitaine	12 R de la Reforme	87000	Limoges	45.83495	1.25987	05 55 32 64 66		77571667301665
 finess:870017639	handicap_adultes	EANM le Jardin des Amis	Fondation des Amis de l'Atelier	276 R Armand Dutreix	87000	Limoges	45.83424	1.22808	05 55 09 22 77		
 finess:870017654	domicile	SAAD Onela Bien a la Maison	SAS Bien a la Maison	19 Bd Louis Blanc	87000	Limoges	45.82868	1.26199	05 55 71 00 02		48937569101337
-finess:870017712	hopital	Unite de Soins Intensifs du Soir (Usis) Esquirol	Centre Hospitalier Esquirol	15 R du Dr Marcland	87025	Limoges Cedex 1	45.82634	1.26053	05 55 43 13 51		26870850000601
+finess:870017712	hopital	Unite de Soins Intensifs du Soir (Usis) Esquirol	Centre Hospitalier Esquirol	15 R du Dr Marcland	87025	Limoges	45.82634	1.26053	05 55 43 13 51		26870850000601
 finess:870017753	handicap_adultes	EAM Anne Dominique	Fondation John Bost	La Petite Boueine	87800	Nexon	45.67368	1.16523	05 55 58 11 60		78166960100069
 finess:870017795	domicile	SAAD Cocon Services	La Qualite a Votre Service	1 Av Jean Pierre Timbaud	87500	St Yrieix la Perche	45.51390	1.20091	05 55 00 38 58		79999362100033
 finess:870017910	handicap_adultes	Foyer de Vie Residence Liberte	APF France Handicap	4 R de la Liberte	87350	Panazol	45.84058	1.31053			

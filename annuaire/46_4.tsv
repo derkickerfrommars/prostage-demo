@@ -40,7 +40,7 @@ finess:210780938	ehpad	EHPAD - Maison de Retraite Jeanne Pierrette Carnot	EHPAD 
 finess:210950051	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Groupe Sos Seniors	30 Av des Sources	21590	Santenay	46.90734	4.68773	03 80 20 60 10		
 finess:210983045	handicap_adultes	Foyer d'Accueil Rochefort Lavirotte	Vyv3 Bourgogne (Mfb-Ssam)	12 Imp Alice Poulleau	21340	Nolay	46.95312	4.62789	03 80 21 71 09		77556776100041
 finess:210986170	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Les Sources du Terron	7 Av des Sources	21590	Santenay	46.90673	4.68613	03 80 20 62 11		37938634500027
-finess:420000010	hopital	Centre Hospitalier de Roanne	CH de Roanne	28 R de Charlieu	42328	Roanne Cedex	46.04306	4.07808	04 77 44 30 00		26420027000017
+finess:420000010	hopital	Centre Hospitalier de Roanne	CH de Roanne	28 R de Charlieu	42328	Roanne	46.04306	4.07808	04 77 44 30 00		26420027000017
 finess:420000036	hopital	Centre Hospitalier de Charlieu	CH de Charlieu	202 R des Ursulines	42190	Charlieu	46.15978	4.16460	04 77 23 84 00		26420008000028
 finess:420004178	handicap_adultes	Maison d'Accueil Specialisee les Jardins d'Asphodeles	ADAPEI de la Loire	R Guy-de-Maupassant	42300	Mably	46.07123	4.05774	04 77 44 94 90		77560248500754
 finess:420004228	handicap_adultes	Foyer Occupationnel les Jardins d'Asphodeles	ADAPEI de la Loire	R Guy de Maupassant	42300	Mably	46.07123	4.05774	04 77 44 94 00		77560248500754
@@ -71,7 +71,7 @@ finess:420016875	domicile	Samad'Av	Vyv3 Ile de France	17 R Raoul Follereau	42300
 finess:420017444	domicile	SAAD Abc Service a la Personne - Riorges	Abc Services a la Personne	7 Pl Centrale	42153	Riorges	46.04328	4.03370	04 77 55 07 34		51239257200065
 finess:420017535	residence	Residence Autonomie de Perreux	Maison de Retraite de Perreux		42120	Perreux	46.03857	4.12107			26420024700023
 finess:420017881	ehpad	EHPAD Temporaire CH Roanne	CH de Roanne	Site de Bonvert	42300	Mably	46.08614	4.06260			
-finess:420018145	hopital	CH Roanne - Hopital de Jour Enfant Petite Maison	CH de Roanne	66 R de Charlieu	42328	Roanne Cedex	46.04434	4.07952			26420027000330
+finess:420018145	hopital	CH Roanne - Hopital de Jour Enfant Petite Maison	CH de Roanne	66 R de Charlieu	42328	Roanne	46.04434	4.07952			26420027000330
 finess:420018152	hopital	CH Roanne - Hopital de Jour Enfant Veranda	CH de Roanne	11 Bd des Cotes	42300	Roanne	46.04421	4.08166			26420027000306
 finess:420018699	handicap_enfants	Safep et Saaais (Crdv) Site Roanne	Itinova	3 Av Gambetta	42300	Roanne	46.03927	4.06910			
 finess:420019051	domicile	ADMR SAD Aide Agglomeration Roannaise	Federation ADMR Loire	128 R Mulsant	42300	Roanne	46.03954	4.05464			52820502400045
@@ -98,7 +98,7 @@ finess:420782310	hopital	Clinique Medico Chirurgicale de Renaison	SA Clinique du
 finess:420783821	handicap_adultes	ESAT de Riorges	ADAPEI de la Loire	187 R Jean Rostand	42153	Riorges	46.04733	4.02836	04 77 44 02 44		77560248500325
 finess:420784027	ehpad	Residence Senior le Rivage	Fondation Partage et Vie	26 Bd Blanqui	42300	Roanne	46.02256	4.06238	04 77 71 88 35		43997564000137
 finess:420784050	ehpad	EHPAD Notre Maison Roanne	Assoc Familiale Protestante	38 R de la Berge	42300	Roanne	46.03229	4.07137	04 77 71 24 93		77560120600052
-finess:420784381	ehpad	Maison de Retraite Privee la Providence le Coteau	Itinova	10 Av de la Republique	42125	Le Coteau Cedex	46.02779	4.08662	04 77 44 49 30		77564661500663
+finess:420784381	ehpad	Maison de Retraite Privee la Providence le Coteau	Itinova	10 Av de la Republique	42125	Le Coteau	46.02779	4.08662	04 77 44 49 30		77564661500663
 finess:420784423	residence	Foyer Residence Personnes Agees la Petite Provence Charlieu	CCAS Charlieu	71 Rte de Fleury	42190	Charlieu	46.16175	4.16968	04 77 60 11 33		26421021200017
 finess:420784449	residence	Foyer Residence Personnes Agees le Parc le Coteau	EHPAD le Parc	61 R Anatole France	42120	Le Coteau	46.02978	4.08876	04 77 68 19 13		
 finess:420784514	residence	Foyer Residence Personnes Agees les Tamaris Pouilly/Charlieu	CCAS Pouilly sous Charlieu	51 R des Tamaris	42720	Pouilly sous Charlieu	46.14382	4.11311	04 77 60 87 30		26421023800046
@@ -111,7 +111,7 @@ finess:420786782	protection	Foyer de l'Association Nationale d'Entraide Feminine
 finess:420787285	domicile	SAAD Pleiades le Coteau	Scop Pleiades	1 Av de la Liberation	42120	Le Coteau	46.03181	4.08258	04 28 21 03 00		78923764100103
 finess:420787319	hopital	Long Sejour - CH de Roanne	CH de Roanne	Site de Bonvert	42300	Mably	46.08614	4.06260	04 77 44 31 43		26420027000165
 finess:420787343	handicap_adultes	Foyer du Centre d'Aide par le Travail de Charlieu	ADAPEI de la Loire	46 Bd Thiers	42190	Charlieu	46.15898	4.16687	04 77 69 04 22		77560248500937
-finess:420787350	domicile	SSIAD du CH de Roanne	CH de Roanne	28 R de Charlieu	42328	Roanne Cedex	46.04306	4.07808	04 77 44 30 60		26420027000173
+finess:420787350	domicile	SSIAD du CH de Roanne	CH de Roanne	28 R de Charlieu	42328	Roanne	46.04306	4.07808	04 77 44 30 60		26420027000173
 finess:420787368	domicile	SSIAD de Belmont-de-la-Loire	EHPAD du Pays de Belmont	45 Pl des Rameaux	42670	Belmont de la Loire	46.16626	4.34581	04 77 63 80 40		20003497300046
 finess:420787806	ehpad	EHPAD du Centre Hospitalier de Charlieu les Cordeliers	CH de Charlieu	202 R des Ursulines	42190	Charlieu	46.15978	4.16460	04 77 23 84 00		26420008000036
 finess:420787814	domicile	Service de Soins Infirmiers a Domicile de Charlieu	CH de Charlieu	202 R des Ursulines	42190	Charlieu	46.15978	4.16460	04 77 23 84 00		26420008000044
@@ -132,7 +132,7 @@ finess:420794505	ehpad	EHPAD Residence Quietude	CCAS Riorges	483 R Jules Faron	4
 finess:420794679	hopital	Maisons de Soins Palliatifs du Roannais	CH de Roanne	26 Rue de Charlieu	42300	Roanne	46.05050	4.08326			
 finess:580972594	ehpad	EHPAD Bernard de Laplanche  Millay	Association Marpa Millay	La Foulquiere	58170	Millay	46.84143	4.00752	03 86 30 48 05		41233506900016
 finess:690000575	hopital	Centre Hospitalier Nord Ouest - Villefranche	CH Nord Ouest Villefranche	Plt d'Ouilly	69400	Gleize	46.00559	4.69082	04 74 09 25 03		26690025700046
-finess:690000583	hopital	Centre Hospitalier de Belleville	CH de Beaujeu-Belleville	R Paulin Bussieres	69824	Belleville Cedex	46.11070	4.74772	04 74 06 52 50		26690005900012
+finess:690000583	hopital	Centre Hospitalier de Belleville	CH de Beaujeu-Belleville	R Paulin Bussieres	69824	Belleville	46.11070	4.74772	04 74 06 52 50		26690005900012
 finess:690000591	hopital	Centre Hospitalier de Beaujeu	CH de Beaujeu-Belleville	263 R du Docteur Giraud	69430	Beaujeu	46.15291	4.58926	04 74 69 56 00		26690005900079
 finess:690000633	hopital	Centre Hospitalier de Thizy	CH du Beaujolais Vert	6 R de l'Hospice	69240	Thizy les Bourgs	46.02900	4.31277	04 74 05 44 44		20007689100031
 finess:690004049	handicap_adultes	Domicile Collectif les Madeleines	ADAPEI 69	1 R des Madeleines	69240	Thizy les Bourgs	46.03350	4.30975	04 74 64 45 98		77564828000516
@@ -203,7 +203,7 @@ finess:710003369	handicap_enfants	Ditep Pierre Chanay Site Secondaire	Fed des Oe
 finess:710005588	protection	Centre Educatif Specialise Bellevue-Montferroux	Association du Prado Bourgogne	2 Rue Louise Cecile	71300	Montceau les Mines	46.67070	4.35949	03 85 67 77 00		38540045200087
 finess:710005638	ehpad	EHPAD la Maison de l Amandier	Adef Residences	5 R Louis Pasteur	71380	St Marcel	46.76615	4.89067	03 85 96 91 40		32364952500405
 finess:710005968	handicap_adultes	Maison d'Accueil Spécialisée	Les Papillons Blancs Bourgogne du Sud	Le Replat	71250	Bergesserin	46.40151	4.56172	03 85 40 40 00		77565085600161
-finess:710006859	hopital	Polyclinique du Val de Saone	S.a.S. Polyclinique du Val de Saone	44 R Ambroise Pare	71031	Macon Cedex	46.31641	4.81212	03 85 23 23 23		37841772900035
+finess:710006859	hopital	Polyclinique du Val de Saone	S.a.S. Polyclinique du Val de Saone	44 R Ambroise Pare	71031	Macon	46.31641	4.81212	03 85 23 23 23		37841772900035
 finess:710006909	ehpad	EHPAD Residence les Charmes	Colisee France	Bd des Combes	71600	Paray le Monial	46.46688	4.10852	03 85 81 77 77		
 finess:710007089	handicap_adultes	Accueil de Jour Chalon Pep 71	Association Departementale les Pep 71	18 R Colonel Denfert	71100	Chalon sur Saone	46.79109	4.84813	03 85 41 06 83		30930547200271
 finess:710007188	ehpad	EHPAD les Jardins  Medicis	SARL Montceau-les-Mines	56 R Rouget de l'Isle	71300	Montceau les Mines	46.67201	4.36244	03 85 69 56 00		44474684600021
@@ -279,7 +279,7 @@ finess:710009911	domicile	Service de Garde et Presence a Dom	Soins Inf Entre Sao
 finess:710009929	hopital	Cmp Hdj Enfants la Romane	Epsm 71	2 R Chanay	71700	Tournus	46.55996	4.90838	03 85 51 36 84		
 finess:710009978	hopital	Atelier Therapeutique Horticole Oasis	Epsm 71	Les Amorands	71240	Varennes le Grand	46.71338	4.87415	03 85 44 13 11		
 finess:710010018	hopital	Cattp Adultes Lirs	Epsm 71	36 R Gloriette	71100	Chalon sur Saone	46.78177	4.84999	03 85 94 13 75		
-finess:710010067	hopital	CH du Pays Charolais Brionnais	CH du Pays Charolais Brionnais	Bd des Charmes	71604	Paray le Monial Cedex	46.46531	4.10404	03 85 81 80 00		26710033700109
+finess:710010067	hopital	CH du Pays Charolais Brionnais	CH du Pays Charolais Brionnais	Bd des Charmes	71604	Paray le Monial	46.46531	4.10404	03 85 81 80 00		26710033700109
 finess:710010083	ehpad	Résidence le Clos des Lys	SAS Sgmr	1 R Parmentier	71600	Paray le Monial	46.45484	4.11677	03 85 81 98 00		
 finess:710010125	ehpad	EHPAD Filieris de Montceau les Mines Res. Germaine Tillion	Canssm Filieris	6 Av St Exupery	71300	Montceau les Mines	46.67869	4.36808	03 85 77 76 00		77568531600587
 finess:710010141	handicap_adultes	Fht la Croix Blanche Autun	Papillons Blancs Autunois	17 R de la Croix Blanche	71400	Autun	46.95729	4.30463	03 85 86 59 40		77854889100135
@@ -295,7 +295,7 @@ finess:710010430	ehpad	Rés pour Patients Atteints d'Alzheimer Ou Troubles Appar
 finess:710010661	handicap_enfants	Service d'Éducation Spéciale et de Soins À Domicile Courte E	Les Pap Blancs Entre Saone et Loire	10 Rte de Survaux	71600	Paray le Monial	46.45025	4.13150	03 85 81 97 30		77861301800226
 finess:710010711	handicap_adultes	Foyer Hebergement Traditionnel la Pergola Tournus	Espaces	La Grande Condemine	71700	Tournus	46.57673	4.90112	03 85 32 29 02		26710674800069
 finess:710010786	hopital	Centre Hospitalier Autun  Site Parpas	Cntre Hospitalier d'Autun	7 R de    Parpas	71400	Autun	46.95189	4.29225	03 85 86 84 84		26710001400062
-finess:710010851	handicap_enfants	Ditep Pierre Chanay	Fed des Oeuvres Laiques Nievre	46 R des Charmilles	71012	Charnay les Macon Cedex	46.30492	4.81601	03 85 20 50 13		77562017200251
+finess:710010851	handicap_enfants	Ditep Pierre Chanay	Fed des Oeuvres Laiques Nievre	46 R des Charmilles	71012	Charnay les Macon	46.30492	4.81601	03 85 20 50 13		77562017200251
 finess:710010950	hopital	Hôpital de Jour Enfants les Cedres Bleus/Cattp la Marcotte	Epsm 71	7 R Claude Bernard	71100	Lux	46.75137	4.85806	03 85 48 65 87		26710044400079
 finess:710010968	handicap_adultes	Service Accueil de Jour APAJH	Federation des APAJH	24 R de Dijon	71100	Chalon sur Saone	46.78687	4.85529	03 85 46 91 80		78457968201565
 finess:710010976	handicap_adultes	Atesia-ESAT Mfsl	Mutualite Francaise Saone et Loire	R Nicephore Niepce	71000	Macon	46.28050	4.80518	03 85 20 95 30		77856436900560
@@ -322,10 +322,10 @@ finess:710013012	handicap_adultes	FAM les Avouards	Association Departementale le
 finess:710013129	handicap_adultes	Petite Unite de Vie les Noisetiers	Les Pap Blancs Entre Saone et Loire	R des Charmes	71600	Paray le Monial	46.46581	4.10588	03 85 81 04 69		77861301800093
 finess:710013228	handicap_enfants	Dame Chanteloup	Papillons Blancs Macon & Region	184 R Saint Martin des Vignes	71850	Charnay les Macon	46.30684	4.81513	03 85 34 22 80		77859922500027
 finess:710013277	handicap_adultes	Accueil de Jour Tournus	Espaces	La Grande Condemine	71700	Tournus	46.57673	4.90112	03 85 32 25 14		26710674800150
-finess:710013509	ehpad	EHPAD Accueil de Jour l'Instant Partage	CH du Pays Charolais Brionnais	Bd des Charmes	71604	Paray le Monial Cedex	46.46880	4.10317	03 85 81 80 00		26710033700208
+finess:710013509	ehpad	EHPAD Accueil de Jour l'Instant Partage	CH du Pays Charolais Brionnais	Bd des Charmes	71604	Paray le Monial	46.46880	4.10317	03 85 81 80 00		26710033700208
 finess:710013699	handicap_adultes	MAS Cassiopee	Epsm 71	55 R a. Champion	71100	Sevrey	46.72565	4.82964	03 85 92 84 30		26710044400095
 finess:710013715	handicap_enfants	SESSAD APF Site le Creusot	APF France Handicap	21 R Edouard Vaillant	71200	Le Creusot	46.80448	4.41911	03 85 97 04 80		77568873210581
-finess:710013988	ehpad	EHPAD du Bois de Menuse	CH William Morey Chalon sur Saone	56 Che de la Coudre	71105	Chalon sur Saone Cedex	46.80257	4.85153	03 85 49 00 00		26710076600125
+finess:710013988	ehpad	EHPAD du Bois de Menuse	CH William Morey Chalon sur Saone	56 Che de la Coudre	71105	Chalon sur Saone	46.80257	4.85153	03 85 49 00 00		26710076600125
 finess:710014275	ehpad	EHPAD Pierre Pfitzenmeyer	CH les Chanaux Macon	48 Bd Louis Escande	71000	Macon	46.31840	4.81590	03 85 20 30 40		26710028700262
 finess:710014309	ehpad	EHPAD Residence les Reflets d Argent	EHPAD Departemental du Creusot	1 Av Saint Sauveur	71200	Le Creusot	46.80337	4.44978	03 85 77 01 15		26710017000054
 finess:710014382	handicap_adultes	Foyer de Vie	Ass des Imc Saone et Loire	286 Av des Saugeraies	71000	Macon	46.33075	4.82596	03 85 20 29 52		
@@ -353,14 +353,14 @@ finess:710016072	handicap_enfants	Dame l'Orbize	Association Departementale les P
 finess:710016221	residence	Residence Autonomie les Primeveres	Association la Compassion	16 R Francois Perraud	71570	La Chapelle de Guinchay	46.21060	4.75336	03 85 32 22 00		38286437900245
 finess:710016262	domicile	SAAD - Ap Services - Agence du Creusot	Ap Services	37 R 37-39 Rue Edith Cavell	71200	Le Creusot	46.79846	4.42252	03 85 78 32 14		45235305500042
 finess:710016270	domicile	SAAD - Ap Services - Agence Montceau	Ap Services	8 R Paul Bert	71300	Montceau les Mines	46.67247	4.36049	03 85 55 29 84		45235305500075
-finess:710016296	domicile	SAAD Amfd Asso Aide aux Meres et aux Familles	Geaid 71	1 R Pierres	71402	Autun Cedex	46.95955	4.30211	03 85 52 21 50		77854972500043
+finess:710016296	domicile	SAAD Amfd Asso Aide aux Meres et aux Familles	Geaid 71	1 R Pierres	71402	Autun	46.95955	4.30211	03 85 52 21 50		77854972500043
 finess:710016304	domicile	Acaid Association Chalonnaise d'Aide & d'Intervention a Domi	Geaid 71	30 R Thiard	71100	Chalon sur Saone	46.78169	4.85126	03 85 48 26 62		77856454200042
 finess:710016312	domicile	Centre Communal d'Action Sociale de Chauffailles	Geaid 71	7 Pl de l'Hotel de Ville	71170	Chauffailles	46.20757	4.33797	03 85 26 55 23		26710054300011
 finess:710016320	domicile	SAAD Afc Association Familiale Creusotine	Geaid 71	1 Pl de l'Etang de la Forge	71200	Le Creusot	46.79889	4.43185	03 85 55 71 05		77857841900021
 finess:710016346	domicile	SAAD Famille Gueugnonnaise	Geaid 71	6 R de l'Abreuvoir	71130	Gueugnon	46.60039	4.06302	03 85 85 14 90		77858813700027
 finess:710016353	domicile	SAAD Mâcon	Geaid 71	21 R Rambuteau	71000	Macon	46.30662	4.82746	03 85 21 90 30		75275264200021
 finess:710016361	domicile	SAAD Aiad Asso Montcellienne	Geaid 71	6 R de Gueugnon	71300	Montceau les Mines	46.66435	4.35788	03 85 57 18 00		77860780400037
-finess:710016379	domicile	Service d'Aide & Accomp. a Domicile Assad de Paray le Monial	Geaid 71	2 Pl de l'Europe	71604	Paray le Monial Cedex	46.45187	4.11787	03 85 81 01 32		77861341400052
+finess:710016379	domicile	Service d'Aide & Accomp. a Domicile Assad de Paray le Monial	Geaid 71	2 Pl de l'Europe	71604	Paray le Monial	46.45187	4.11787	03 85 81 01 32		77861341400052
 finess:710016494	domicile	SAAD Personnes Handicapees Mutualite Francaise Saone et Loir	Mutualite Francaise Saone et Loire	29 Av Boucicaut	71100	Chalon sur Saone	46.78443	4.84487	03 85 43 71 71		77856436900321
 finess:710016510	domicile	Service d'Aide & Accompagnement a Domicile	Sofrasad Vivartis	Immeuble le Saint Amour	71000	Macon	46.30330	4.83260			48083665900023
 finess:710016593	domicile	Service d'Aide & Accompagnement a Domicile Isaflo les Ailes	SARL Isaflo les Ailes d'Argent	8 Pl Mal de Lattre de Tassigny	71320	Toulon sur Arroux	46.69328	4.13946	03 85 94 84 08		51225700700025
@@ -372,7 +372,7 @@ finess:710016718	domicile	Service Aide & Accompagnement Apic Services Agence Cha
 finess:710016726	domicile	Service Aide & Accompagnement a Domicile Agence le Creusot	SARL Apic Services a la Personne	50 R Marechal Foch	71200	Le Creusot	46.80499	4.43779	03 85 77 08 00		51364270200049
 finess:710016734	domicile	Service Aide & Accompagnement a Domicile Agence de Chagny	SARL Apic Services a la Personne	21 R de Beaune	71150	Chagny	46.91159	4.75302	03 73 81 01 40		51364270200064
 finess:710016742	domicile	Service Aide & Accompagnt a Domicile Agence Sennecey le Gd	SARL Apic Services a la Personne	30 R des Muriers	71240	Sennecey le Grand	46.64409	4.86181	03 73 81 01 30		51364270200072
-finess:710016775	hopital	USLD Site EHPAD les Terres de Diane Saint Remy	CH William Morey Chalon sur Saone	2 Av de l'Europe	71109	Chalon sur Saone Cedex	46.76438	4.83155	03 85 49 01 20		
+finess:710016775	hopital	USLD Site EHPAD les Terres de Diane Saint Remy	CH William Morey Chalon sur Saone	2 Av de l'Europe	71109	Chalon sur Saone	46.76438	4.83155	03 85 49 01 20		
 finess:710016791	domicile	Service d'Aide & Accompagnement a Domicile Humane Services	SARL Humane Services	45 Rte de Dole	71380	St Marcel	46.77839	4.89892	03 85 49 94 31		80388006100038
 finess:710016817	domicile	Service d'Aide & Accompagnement a Domicile Souffle d'Or	SARL Souffle d'Or	31 R de Thiard	71100	Chalon sur Saone	46.78180	4.85189	09 86 31 73 22		81449214600018
 finess:710016833	domicile	Service d'Aide & Accompagnement a Domicile Adhap Admvs	Aide Domicile Mâcon Val de Saône Admvs	14 R Gambetta	71000	Macon	46.30249	4.83011	03 85 40 94 97		81437617400029
@@ -432,12 +432,12 @@ finess:710018185	domicile	SAAD Reseau Apa 71 Tournus Centre	Reseau Apa 71 Tournu
 finess:710018201	domicile	SAAD Reseau Apa 71 Tournus Ouest	Reseau Apa 71 Tournus Ouest	Promenade des Freres	71700	Tournus	46.56168	4.91203	03 85 67 78 45		92368984800029
 finess:710018227	domicile	SAAD Reseau Apa 71 Tournus Est	Reseau Apa 71 Tournus Est	Promenade des Freres	71700	Tournus	46.56168	4.91203	03 85 67 78 45		92368982200024
 finess:710018250	domicile	Service d'Aide & Accomp. a Domicile Domaliance le Creusot	SARL A2micile Region Centre	15 R Jean Jaures	71200	Le Creusot	46.80611	4.41969	07 48 79 23 61		79148134400632
-finess:710018276	hopital	USLD CH de Montceau	Centre Hospitalier de Montceau	Bp 189	71307	Montceau les Mines Cedex	46.67412	4.36297			
+finess:710018276	hopital	USLD CH de Montceau	Centre Hospitalier de Montceau	Bp 189	71307	Montceau les Mines	46.67412	4.36297			
 finess:710018284	ehpad	Puv la Residence du Val de Joux	Bien Vieillir en Val de Joux	80 Route de la Chapelle	71220	Saint-Bonnet-de-Joux	46.48082	4.43726	03 85 70 48 10		53100094100017
 finess:710018292	hopital	Smr Marguerite Boucicaut	Croix Rouge Francaise	2 Av Pierre Mendes France	71100	Chalon sur Saone	46.77532	4.84270	03 85 87 52 52		77567227235781
 finess:710018326	domicile	SAAD Chalon Oxygene Home Sces Reseau02	Oxygene Home Services	12 R Alfred Kastler	71530	Fragnes la Loyere	46.81930	4.85255			80518028800070
 finess:710018334	domicile	SAAD Autunois Morvan Fedosad	Fedosad	9 Bd Frederic Latouche	71400	Autun	46.95214	4.30263	03 85 86 91 91		77821402300195
-finess:710018342	domicile	SAAD Amfd Asso Aide aux Meres et aux Familles	Geaid 71	1 R des Pierres	71402	Autun Cedex	46.95945	4.30220	03 85 52 21 50		77854972500043
+finess:710018342	domicile	SAAD Amfd Asso Aide aux Meres et aux Familles	Geaid 71	1 R des Pierres	71402	Autun	46.95945	4.30220	03 85 52 21 50		77854972500043
 finess:710018359	domicile	Acail Association Chalonnaise d'Aide & d'Intervention a Domi	Geaid 71	30 R Thiard	71100	Chalon sur Saone	46.78169	4.85126	03 85 48 26 62		
 finess:710018367	domicile	SAAD Afc Asso Familiale Creusotine	Geaid 71	1 Pl de l'Etang de la Forge	71200	Le Creusot	46.79889	4.43185	03 85 55 71 05		75275264200039
 finess:710018383	domicile	SAAD Famille Gueugnonnaise	Geaid 71	6 R de l'Abreuvoir	71130	Gueugnon	46.60039	4.06302	03 85 85 14 90		77858813700027
@@ -449,7 +449,7 @@ finess:710018490	domicile	SAAD Sis Dans la Maison Age et Vie de Gueugnon	SAS Avs
 finess:710018516	domicile	SAAD Situe Dans la Maison Ages et Vie Saint-Martin-Belle-Roc	SAS Avs Besancon (Ages & Vie)	168 All du 19 Mars 1962	71118	St Martin Belle Roche	46.38180	4.85079			75051007500013
 finess:710018524	residence	Residence Autonomie du Val de Joux	Bien Vieillir en Val de Joux	80 Rte de la Chapelle	71220	St Bonnet de Joux	46.48082	4.43726			53100094100017
 finess:710018557	domicile	SAS Vitalliance	SAS Vitalliance	200 Bd de la Resistance	71000	Macon	46.29349	4.82287			45105338301702
-finess:710018565	domicile	Service d'Aide et d'Accompagnement a Domicile (SAAD) Vyv3 Bo	Vyv3 Bourgogne (Mfb-Ssam)	9 Bd Frederic Latouche	71407	Autun Cedex	46.95214	4.30263			
+finess:710018565	domicile	Service d'Aide et d'Accompagnement a Domicile (SAAD) Vyv3 Bo	Vyv3 Bourgogne (Mfb-Ssam)	9 Bd Frederic Latouche	71407	Autun	46.95214	4.30263			
 finess:710018672	domicile	Domitys le Bouquet	SARL Domitys Est	51 R de Hongrie	71850	Charnay les Macon	46.31173	4.80549			75018463200230
 finess:710018680	domicile	Domaliance Autun	123 Services a Dom	8 R de Paris	71400	Autun	46.95566	4.29934			51369658300105
 finess:710018698	domicile	Domitys les Sequanes	SARL Domitys Est	63 R Garibaldi	71100	Chalon sur Saone	46.78944	4.84394	06 98 75 86 83		75018463200172
@@ -470,7 +470,7 @@ finess:710780164	hopital	Hopital de Jour  Enfants et Adolescents Hurigny Chs Sev
 finess:710780180	residence	Maison de Retraite	Association la Porte Ouverte	20 R de la Cote Chalonnaise	71640	Jambles	46.77079	4.70281	03 85 44 32 70		77859358200019
 finess:710780289	ehpad	EHPAD la Providence	CH les Chanaux Macon	88 R Rambuteau	71000	Macon	46.30727	4.82508	03 85 27 55 65		26710028700049
 finess:710780297	hopital	Soins de Suite et de Readaptation Chailly Gueret	CH les Chanaux Macon	R Chailly Gueret	71000	Macon	46.31390	4.82610	03 85 27 70 00		26710028700031
-finess:710780321	ehpad	Residence Departementale d Accueil et de Soins	Residence Depart d Accueil et de Soins	R Jean Bouvet	71018	Macon Cedex	46.31038	4.83035	03 85 21 60 00		26710027900012
+finess:710780321	ehpad	Residence Departementale d Accueil et de Soins	Residence Depart d Accueil et de Soins	R Jean Bouvet	71018	Macon	46.31038	4.83035	03 85 21 60 00		26710027900012
 finess:710780388	protection	Foyer de l'Enfance	Foyer de l'Enfance	8 R Bel Air	71000	Macon	46.31304	4.82783	03 85 21 97 60		20002916300017
 finess:710780545	ehpad	EHPAD Foyer Sainte-Marie Montceau	Association Sainte-Marie	18 R de l'Hospice	71300	Montceau les Mines	46.66630	4.36093	03 85 67 75 40		77860722600017
 finess:710780586	ehpad	EHPAD Montcenis	EHPAD Montcenis	Pl des Palains	71710	Montcenis	46.78874	4.38590	03 85 73 94 50		26710031100021
@@ -501,7 +501,7 @@ finess:710781766	protection	Institut Educatif Clos Saint  Benoit les Garnauds a 
 finess:710781824	hopital	Centre Orthopedique Medico-Chirurgical	S.a Holding du Centre de Dracy	2 R du Pressoir	71640	Dracy le Fort	46.79808	4.78075	03 85 87 55 00		34182395300011
 finess:710781949	protection	Centre Educatif le Village	Sauvegarde 71	9 R Raymond Balay	71100	Lux	46.75339	4.85428	03 85 94 17 57		77856455900046
 finess:710784000	protection	Foyer Educatif du Val de Saone	Association du Prado Bourgogne	194 R du Concours	71000	Macon	46.30216	4.82620	03 85 39 99 11		38540045200053
-finess:710784018	handicap_enfants	Institut Medico-Educatif	Les Pap Blancs Entre Saone et Loire	15 Av de Charolles	71601	Paray le Monial Cedex	46.44954	4.12933	03 85 81 73 12		77861301800168
+finess:710784018	handicap_enfants	Institut Medico-Educatif	Les Pap Blancs Entre Saone et Loire	15 Av de Charolles	71601	Paray le Monial	46.44954	4.12933	03 85 81 73 12		77861301800168
 finess:710784026	handicap_enfants	Dame G Fauconnet	Ass Medico Educative Chalonnaise	181 R Jean Moulin	71530	Virey le Grand	46.84156	4.86622	03 85 45 91 00		77863924500019
 finess:710784067	protection	Institut Departemental de l'Enfance et de la Famille (Idef)	Institut Departemental Enfance Famille	11 R du Treffort	71880	Chatenoy le Royal	46.79398	4.80766	03 85 98 13 50		26710010500019
 finess:710784083	ehpad	Maison Departementale de Retraite et d'Accueil	EHPAD de Rambuteau et de Rocca	Le Bourg	71800	Bois Ste Marie	46.32986	4.35753	03 85 26 88 70		26710696100035
@@ -513,7 +513,7 @@ finess:710785213	handicap_adultes	Etab et Service d'Aide par le Travail a Autun	
 finess:710785247	handicap_enfants	Institut Medico-Educatif du Breuil	Les Papillons Blancs Bourgogne du Sud	1 R de Charleville	71670	Le Breuil	46.80940	4.47300	03 85 77 40 50		77565085600039
 finess:710785254	protection	Centre Educatif Specialise Salornay	Association du Prado Bourgogne	1154 Rte de Salornay	71870	Hurigny	46.32608	4.78704	03 85 34 48 06		38540045200020
 finess:710785262	handicap_enfants	Dame Chanteloup	Papillons Blancs Macon & Region	252 Rte de Macon	71870	Hurigny	46.32780	4.80436	03 85 34 22 80		77859922500027
-finess:710785270	handicap_enfants	Dame Pierre Chanay	Fed des Oeuvres Laiques Nievre	46 R des Charmilles	71012	Charnay les Macon Cedex	46.30492	4.81601	03 85 20 50 13		77562017200251
+finess:710785270	handicap_enfants	Dame Pierre Chanay	Fed des Oeuvres Laiques Nievre	46 R des Charmilles	71012	Charnay les Macon	46.30492	4.81601	03 85 20 50 13		77562017200251
 finess:710785288	handicap_adultes	Etablissement et Service d'Aide par le Travail de Crissey	Federation des APAJH	R Paul Sabatier	71530	Crissey	46.82558	4.86606	03 85 97 25 70		78457968201052
 finess:710785296	protection	MECS Cité de l'Amitié	Assoc. du Centre Saint-Exupery	24 Rte de Macon	71450	Blanzy	46.69365	4.39125	03 85 68 00 12		77564667200086
 finess:710785304	ehpad	Residence Camille Claudel	Dominex	71 Imp du Couvent	71000	Macon	46.36333	4.83376	03 85 33 09 80		49824104100017
@@ -547,7 +547,7 @@ finess:710970476	handicap_adultes	Foyer d Hebergement Traditionnel les Charmes	L
 finess:710970484	handicap_enfants	CAMSP	Association Departementale les Pep 71	4 R Mal de Lattre de Tassigny	71100	Chalon sur Saone	46.78531	4.84475	03 85 97 12 89		30930547200347
 finess:710970492	handicap_adultes	Maison d'Accueil Specialise du Breuil	Les Papillons Blancs Bourgogne du Sud	3 R de Charleville	71670	Le Breuil	46.80815	4.47330	03 85 55 12 06		77565085600047
 finess:710970708	domicile	SSIAD Buxy Givry	Presence et Vie	11 Rte de Bissey	71390	Buxy	46.71695	4.69645	03 85 92 08 64		34000722800034
-finess:710970716	domicile	Saas Vyvy3 Domicile Autun	Vyv3 Bourgogne (Mfb-Ssam)	9 Bd Frederic Latouche	71407	Autun Cedex	46.95214	4.30263	03 85 86 91 91		
+finess:710970716	domicile	Saas Vyvy3 Domicile Autun	Vyv3 Bourgogne (Mfb-Ssam)	9 Bd Frederic Latouche	71407	Autun	46.95214	4.30263	03 85 86 91 91		
 finess:710970724	domicile	SSIAD Reseau Apa 71	Reseau Apa 71	13 R de Verdun	71300	Montceau les Mines	46.66780	4.36535	03 85 58 82 07		91452558900026
 finess:710970880	domicile	Service d'Aide & Accompagnement a Domicile CCAS Chauffailles	CCAS Chauffailles	7 Pl de l'Hotel de Ville	71170	Chauffailles	46.20757	4.33797	03 85 26 55 23		26710054300052
 finess:710970948	domicile	Service d'Aide Menagere a Domicile	C.C.a.S. de Montcenis	Mairie	71710	Montcenis	46.79043	4.38885	03 85 55 35 01		26710065900023
@@ -584,7 +584,7 @@ finess:710972282	hopital	Unite de Soins de Longue Duree du CH d'Autun	Cntre Hosp
 finess:710972332	ehpad	EHPAD du Pays Charolais Brionnais Charolles	CH du Pays Charolais Brionnais	R du Prieure	71120	Charolles	46.43239	4.27938	03 85 88 20 20		26710033700125
 finess:710972365	hopital	USLD CH du Pays Charolais Brionnais	CH du Pays Charolais Brionnais	6 R du Prieure	71120	Charolles	46.43286	4.27949	03 85 81 80 00		26710033700182
 finess:710972407	residence	Residence Autonomie la Tour du Moulin	CCAS Marcigny	R de la Tour	71110	Marcigny	46.27457	4.04442	03 85 25 38 34		26710110300021
-finess:710972415	ehpad	EHPAD du CH Jean Bouveri Montceau les Mines	Centre Hospitalier de Montceau	Bp 189  Saint Vallier	71307	Montceau les Mines Cedex	46.67412	4.36297	03 85 67 60 60		26710079000042
+finess:710972415	ehpad	EHPAD du CH Jean Bouveri Montceau les Mines	Centre Hospitalier de Montceau	Bp 189  Saint Vallier	71307	Montceau les Mines	46.67412	4.36297	03 85 67 60 60		26710079000042
 finess:710972423	hopital	USLD Hotel Dieu CH les Chanaux Macon	CH les Chanaux Macon	344 R des Epinoches	71000	Macon	46.30853	4.83141	03 85 20 30 40		26710028700171
 finess:710972449	residence	Residence Autonomie l'Eau Vive	Epsms Residence l'Eau Vive	629 Rte du Hameau de l Eau Vive	71960	La Roche Vineuse	46.34667	4.71678	03 85 36 63 40		25710269900010
 finess:710972472	ehpad	EHPAD Résidence Coeur du Brionnais	Résidence Coeur du Brionnais	1 Pl Irene Popard	71110	Marcigny	46.27579	4.03823	03 85 25 53 53		20009703800018
@@ -688,7 +688,7 @@ finess:710977711	handicap_adultes	EAM les Bruyeres	Residence Depart d Accueil et
 finess:710977729	handicap_adultes	ESAT Atelier des Pep Chatenoy le Royal	Association Departementale les Pep 71	R du Pont	71880	Chatenoy le Royal	46.79905	4.82153	03 85 43 64 04		30930547200065
 finess:710977737	handicap_enfants	Ditep Mfsl Site l'Envol	Mutualite Francaise Saone et Loire	4 R Jean Giraudoux	71100	Chalon sur Saone	46.79401	4.84251	03 85 92 13 92		77856436900123
 finess:710977745	handicap_enfants	Centre Medico-Educatif pour Enfants/Adolescents Polyhandicap	Les Pap Blancs Entre Saone et Loire	15 Av de Charolles	71600	Paray le Monial	46.44954	4.12933	03 85 81 73 12		77861301800150
-finess:710977794	domicile	SSIAD Filieris et Equipe Alzheimer	Canssm Filieris	10 Av Saint Exupery	71304	Montceau les Mines Cedex	46.67848	4.36751	03 85 57 83 71		77568531600280
+finess:710977794	domicile	SSIAD Filieris et Equipe Alzheimer	Canssm Filieris	10 Av Saint Exupery	71304	Montceau les Mines	46.67848	4.36751	03 85 57 83 71		77568531600280
 finess:710977844	handicap_adultes	Accueil de Jour Pep 71 Macon	Association Departementale les Pep 71	1204 R du Beaujolais	71000	Macon	46.28545	4.79928	03 85 29 97 13		30930547200230
 finess:710977992	handicap_adultes	Accueil de Jour Caph Bassin Minier	GCSMS Caph du Bassin Minier	Quartier du Rompois	71450	Blanzy	46.69800	4.39061	03 85 68 15 15		
 finess:710978008	handicap_enfants	Service d'Education Specialisees et de Soins a Domicile	APF France Handicap	5 R Pierre Mendes France	71100	St Remy	46.76977	4.82803	03 85 97 04 80		77568873210581
@@ -703,10 +703,10 @@ finess:710978214	hopital	Centre Hospitalier les Marronniers de Toulon sur Arroux
 finess:710978222	ehpad	EHPAD Residence le Canada	EHPAD Departemental du Creusot	8 Rue du Canada	71200	Le Creusot	46.79334	4.41417	03 85 77 04 01		26710017000039
 finess:710978230	hopital	Etablissement Public de Santé Mentale de Saône et Loire	Epsm 71	55 R Auguste Champion	71100	Sevrey	46.72644	4.83078	03 85 92 82 00		26710044400012
 finess:710978248	hopital	CH Autun Site Latouche	Cntre Hospitalier d'Autun	9 Bd Frederic Latouche	71400	Autun	46.95214	4.30263	03 85 86 84 84		26710001400062
-finess:710978263	hopital	CH William Morey Chalon sur Saone	CH William Morey Chalon sur Saone	4 R Capitaine Drillien	71321	Chalon sur Saone Cedex	46.77613	4.84144	03 85 44 66 88		26710076600109
+finess:710978263	hopital	CH William Morey Chalon sur Saone	CH William Morey Chalon sur Saone	4 R Capitaine Drillien	71321	Chalon sur Saone	46.77613	4.84144	03 85 44 66 88		26710076600109
 finess:710978289	hopital	CH les Chanaux Macon	CH les Chanaux Macon	350 Bd Louis Escande	71000	Macon	46.31599	4.81479	03 85 20 30 40		26710028700015
-finess:710978313	hopital	Centre Hospitalier de Montceau	Centre Hospitalier de Montceau	Bp 189	71307	Montceau les Mines Cedex	46.67412	4.36297	03 85 67 60 61		26710079000018
-finess:710978347	hopital	Fondation Hotel Dieu du Creusot	Association Groupe Sos Sante	175 R Marechal Foch	71206	Le Creusot Cedex	46.80293	4.44848	03 85 77 20 00		30289111400506
+finess:710978313	hopital	Centre Hospitalier de Montceau	Centre Hospitalier de Montceau	Bp 189	71307	Montceau les Mines	46.67412	4.36297	03 85 67 60 61		26710079000018
+finess:710978347	hopital	Fondation Hotel Dieu du Creusot	Association Groupe Sos Sante	175 R Marechal Foch	71206	Le Creusot	46.80293	4.44848	03 85 77 20 00		30289111400506
 finess:710978412	handicap_adultes	Accueil de Jour Blanzy	Les Pap Blancs Entre Saone et Loire	3 R de la Prise d Eau	71450	Blanzy	46.70228	4.40376	03 85 68 44 40		77861301800200
 finess:710978420	handicap_adultes	Accueil de Jour	Ass des Imc Saone et Loire	286 Av des Saugeraies	71000	Macon	46.33075	4.82596	03 85 20 29 52		37934130800037
 mairie:00175ddb-02d3-40e3-92e3-f0be5e66aa52	mairie	Mairie de Lurcy		1 lieu dit Le Bourg	01090	Lurcy	46.06357	4.78204	04 74 69 39 64	mairie.lurcy@wanadoo.fr	21010225700016
@@ -836,7 +836,7 @@ mairie:320bd2fb-acb2-4807-8e76-9938c9a65724	mairie	Mairie de Fley		Place de la M
 mairie:325d1051-1089-422d-9153-94fbb3c4e458	mairie	Mairie du Cergne		1 place de Verdun	42460	Le Cergne	46.12104	4.30653	04 74 89 77 54	mairie@lecergne.fr	21420033900015
 mairie:329587e4-09f4-478a-9fd8-9b14ff320d4e	mairie	Mairie du Breuil		1 Place du 19-Mars-1962	71670	Le Breuil	46.76946	4.45076	03 85 55 28 78	mairie@lebreuilbourgogne.fr	21710059300011
 mairie:32c8f2bc-27bc-4580-a7be-672b14bb8911	mairie	Mairie de Vougy		120 rue de Verdun	42720	Vougy	46.10190	4.11758	04 77 65 30 46	mairie@vougy42.fr	21420338200012
-mairie:32f5ee28-7a31-4b3a-856d-34817cb17369	mairie	Mairie de Roanne		Place de l'Hôtel-de-Ville	42328	Roanne Cedex	46.03481	4.07335	04 77 23 20 00	accueil@mairie-roanne.fr	21420187300012
+mairie:32f5ee28-7a31-4b3a-856d-34817cb17369	mairie	Mairie de Roanne		Place de l'Hôtel-de-Ville	42328	Roanne	46.03481	4.07335	04 77 23 20 00	accueil@mairie-roanne.fr	21420187300012
 mairie:332192e0-b653-459d-a0e4-55828fd4e1dc	mairie	Mairie de Fleury-la-Montagne		Le Bourg	71340	Fleury-la-Montagne	46.20461	4.11824	03 85 84 03 85	mairiedefleury@orange.fr	21710200300019
 mairie:3327e264-5ed5-496a-81eb-844a756a1317	mairie	Mairie de Pont-de-Veyle		10 rue de la Poste	01290	Pont-de-Veyle	46.26350	4.88672	03 85 31 53 14	mairie@pont-de-veyle.fr	21010306500087
 mairie:33cfcd97-e47d-4b40-b95a-a53de19caaff	mairie	Mairie de Amanzé		125 route de la mairie	71800	Amanzé	46.33150	4.24050	03 85 70 65 23	contact@mairieamanze.fr	21710006400013

@@ -1,6 +1,6 @@
 finess:160000048	handicap_enfants	ITEP les Legendes	CH Camille Claudel	48 Imp du Lavoir	16290	Douzat	45.71079	0.00249	05 45 96 91 93		26160032400543
 finess:160000188	hopital	CH de la Rochefoucauld	CH de la Rochefoucauld	Pl du Champ de Foire	16110	La Rochefoucauld en Angoum	45.74235	0.38195	05 45 67 54 00		26160026600017
-finess:160000253	hopital	Centre Hospitalier d'Angouleme	Centre Hospitalier d'Angouleme	Rpt de Girac	16959	Angouleme Cedex 9	45.62936	0.11493	05 45 24 40 40		26160034000010
+finess:160000253	hopital	Centre Hospitalier d'Angouleme	Centre Hospitalier d'Angouleme	Rpt de Girac	16959	Angouleme	45.62936	0.11493	05 45 24 40 40		26160034000010
 finess:160000329	protection	MECS Nord Charente Gpa	Association Gpa	4 Sq Jean Bouillon	16230	Mansle	45.87444	0.18279	05 45 21 15 41		50829575500096
 finess:160000345	hopital	CH Camille Claudel	CH Camille Claudel	17 R Camille Claudel	16400	La Couronne	45.62707	0.11954	05 45 67 59 59		26160032400014
 finess:160000410	handicap_enfants	IME Marc Signac - Apec	Agir Protec. Educ. Citoyen. - Apec	Ld le Bois	16190	Montmoreau	45.39923	0.11586	05 45 60 85 26		78122707900022
@@ -38,7 +38,7 @@ finess:160004396	ehpad	EHPAD les Jardins d'Iroise de Mansle	Les Jardins d'Iroise
 finess:160004412	ehpad	EHPAD les Ecureuils	Association Ardevie	24 R Calmette	16340	L Isle d Espagnac	45.66523	0.18493	05 45 69 30 31		38499040400046
 finess:160004446	ehpad	EHPAD Cos Sainte Marthe	Fondation Cos Alexandre Glasberg	11 R du Pont	16460	St Front	45.89285	0.28312	05 45 39 23 44		77565757000310
 finess:160005328	residence	Residence Autonomie Villa Marguerite	Association Logea	28 Bd de Bury	16000	Angouleme	45.64768	0.16380	05 45 37 60 60		50336580100060
-finess:160006359	hopital	CH Angouleme - USLD Font Douce	Centre Hospitalier d'Angouleme	Rpt de Girac	16959	Angouleme Cedex 9	45.62936	0.11493	04 45 24 40 40		26160034000093
+finess:160006359	hopital	CH Angouleme - USLD Font Douce	Centre Hospitalier d'Angouleme	Rpt de Girac	16959	Angouleme	45.62936	0.11493	04 45 24 40 40		26160034000093
 finess:160006383	hopital	USLD - CH la Rochefoucauld	CH de la Rochefoucauld	Pl du Champ de Foire	16110	La Rochefoucauld en Angoum	45.74235	0.38195	05 45 67 54 00		26160026600033
 finess:160006979	handicap_enfants	SESSAD Reve d'Enfants	Adimc 16	27 R du Stade	16400	La Couronne	45.60420	0.09586	05 45 90 80 87		47872070900052
 finess:160006987	ehpad	EHPAD Beaulieu	Centre Hospitalier d'Angouleme	1 R Jean Guerin	16000	Angouleme	45.65135	0.15085	05 49 95 15 15		26160034000119
@@ -90,10 +90,10 @@ finess:160013041	domicile	Saa Aapel	Ass Aide Personne Environnement Loisir	119 A
 finess:160013223	hopital	Hj le Tremplin	CH Camille Claudel	151 R de Paris	16000	Angouleme	45.65480	0.16067	05 45 92 37 82		26160032400048
 finess:160013785	handicap_adultes	Foyer d'Accueil Medicalise Apec	Agir Protec. Educ. Citoyen. - Apec	Ld la Croix Blanche	16190	Montmoreau	45.39641	0.13105	05 45 60 20 64		78122707900147
 finess:160013827	handicap_enfants	SESSAD ADAPEI 16	ADAPEI de la Charente	25 Rue Chabernaud	16340	L'Isle-d'Espagnac	45.65983	0.18456	05 45 60 84 10		78117295200496
-finess:160013835	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hospitalier d'Angouleme	Rpt de Girac	16959	Angouleme Cedex 9	45.62936	0.11493	05 45 24 40 91		26160034000192
+finess:160013835	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hospitalier d'Angouleme	Rpt de Girac	16959	Angouleme	45.62936	0.11493	05 45 24 40 91		26160034000192
 finess:160014338	handicap_enfants	IEM Sem Reve d'Enfants	Adimc 16	27 R du Stade	16400	La Couronne	45.60420	0.09586	05 45 66 21 21		47872070900037
 finess:160014353	handicap_enfants	SESSAD 16 - Gpa	Association Gpa	4 Sq Jean Bouillon	16230	Mansle	45.87444	0.18279	05 45 38 39 48		50829575500013
-finess:160014403	ehpad	EHPAD CH Angouleme Site Fond Douce	Centre Hospitalier d'Angouleme	Rpt de Girac	16959	Angouleme Cedex 9	45.62936	0.11493	05 45 24 63 89		26160034000226
+finess:160014403	ehpad	EHPAD CH Angouleme Site Fond Douce	Centre Hospitalier d'Angouleme	Rpt de Girac	16959	Angouleme	45.62936	0.11493	05 45 24 63 89		26160034000226
 finess:160014429	handicap_enfants	IME Maison Forestiere	Agir Protec. Educ. Citoyen. - Apec	Ld le Marchais	16190	Montmoreau	45.39632	0.11200	05 45 60 85 26		78122707900105
 finess:160014445	handicap_enfants	Eeap les Rochers	ADAPEI de la Charente	Rte de l Isle d'Espagnac	16800	Soyaux	45.64726	0.20475	05 45 37 06 06		78117295200181
 finess:160014460	domicile	SAD Mixte Amicial Charente	Amicial	5 Boulevard Léon Blum	16800	Soyaux	45.64856	0.18245	05 45 25 01 77		82144395900266
@@ -176,7 +176,7 @@ finess:160018644	domicile	Saadf ADMR Grand Angouleme	ADMR du Grand Angouleme	9 R
 finess:160018776	hopital	Hj Camille Claudel - Site de Bretagne	CH Camille Claudel	42 Bd de Bretagne	16000	Angouleme	45.66150	0.14464			26160032400592
 finess:160018792	domicile	Saa ADMR Angouleme Coeur de Ville	ADMR Angouleme Coeur de Ville	32 R de Montmoreau	16000	Angouleme	45.64858	0.16095			93181664900012
 finess:240000091	hopital	CH Dep de Soins de Suite et de Readaptation de Lanmary	Centre Hospitalier Lanmary	2140 Rte de Simone Veil	24420	Antonne et Trigonant	45.24105	0.81477	05 53 03 88 88		26240592100012
-finess:240000190	hopital	Hopital Prive Francheville	SA Hopital Prive Francheville	4 Pl Francheville	24004	Perigueux Cedex	45.18181	0.71755	05 53 02 11 11		33156513500083
+finess:240000190	hopital	Hopital Prive Francheville	SA Hopital Prive Francheville	4 Pl Francheville	24004	Perigueux	45.18181	0.71755	05 53 02 11 11		33156513500083
 finess:240000224	ehpad	EHPAD KORIAN Villa des Cebrades	SAS Medica France	1 R de la Mairie	24660	Sanilhac	45.17587	0.72530	05 53 35 40 47		34117411800958
 finess:240000273	hopital	Maison de Convalescence - Clinique Pierre de Brantome	SAS Emeis Cliniques	Ld les Balans	24310	Brantome en Perigord	45.36064	0.61996	05 53 02 33 31		30116075000412
 finess:240000307	hopital	Centre Medical le Chateau de Bassy	Ugecam Aquitaine	1 R du Bosquet	24400	St Medard de Mussidan	45.01984	0.33620	05 53 80 88 00		42349433500080
@@ -185,7 +185,7 @@ finess:240000364	handicap_enfants	Institut Medico Educatif Bayot Sarrazi	Ugecam 
 finess:240000398	handicap_enfants	Institut Medico Educatif le Chateau	Fondation de l'Isle	Le Chateau	24190	Neuvic	45.09978	0.46956	05 53 80 86 60		32117656200049
 finess:240000463	hopital	Centre Hospitalier Vauclaire a Montpon Menesterol	CH de Vauclaire	1 All Nelson Mandela	24700	Montpon Menesterol	45.03586	0.17745	05 53 82 82 82		26240593900014
 finess:240000471	hopital	Centre Hospitalier de Nontron	Centre Hospitalier de Nontron	1 Pl de l Eglise	24300	Nontron	45.52823	0.66510	05 53 60 88 00		26240587100019
-finess:240000489	hopital	Centre Hospitalier de Perigueux	Centre Hospitalier de Perigueux	80 Av Georges Pompidou	24019	Perigueux Cedex	45.19358	0.72859	05 53 45 25 25		26240580600015
+finess:240000489	hopital	Centre Hospitalier de Perigueux	Centre Hospitalier de Perigueux	80 Av Georges Pompidou	24019	Perigueux	45.19358	0.72859	05 53 45 25 25		26240580600015
 finess:240000505	hopital	Chic Rdd Medecine de Riberac	CH Intercommunal Riberac Dronne Double	R Jean Moulin	24600	Riberac	45.24572	0.34099	05 53 92 55 55		20005293400011
 finess:240000513	hopital	Centre Hospitalier de Saint-Astier	CH de St Astier	Av du Marechal Leclerc	24110	St Astier	45.14710	0.52152	05 53 02 78 00		26240588900011
 finess:240000521	hopital	Chic Rdd Smr de Saint Aulaye	CH Intercommunal Riberac Dronne Double	R Dr P Broquaire	24410	St Aulaye Puymangou	45.20419	0.13810	05 53 92 43 00		20005293400029
@@ -221,7 +221,7 @@ finess:240004051	handicap_enfants	SESSAD Ailhaud Castelet	Centre Ailhaud Castele
 finess:240004101	handicap_adultes	Etab. & Service d'Aide par le Travail Osea	APEI de Perigueux	R de la Riviere Chancel	24750	Trelissac	45.19510	0.78945	05 53 54 46 49		78170365700051
 finess:240004143	handicap_adultes	Les Residences de l'Isle	APEI de Perigueux	11 R des Glycines	24750	Trelissac	45.19778	0.78185	05 53 04 05 38		78170365700044
 finess:240004184	ehpad	EHPAD la Maison de Gout	Fondation Partage et Vie	Le Bourg	24320	Gout Rossignol	45.41327	0.38407	05 53 91 03 76		43997564000665
-finess:240004242	protection	Cdef - Village de l'Enfance	Conseil Departemental de la Dordogne	Imp Louis Braille	24005	Perigueux Cedex	45.19844	0.72969	05 53 35 52 22		22240001200100
+finess:240004242	protection	Cdef - Village de l'Enfance	Conseil Departemental de la Dordogne	Imp Louis Braille	24005	Perigueux	45.19844	0.72969	05 53 35 52 22		22240001200100
 finess:240004390	ehpad	EHPAD Beaufort Magne	Centre Hospitalier de Perigueux	83 Av Georges Pompidou	24000	Perigueux	45.19523	0.73271	05 53 45 27 44		26240580600080
 finess:240004994	hopital	Centre de Planification du Centre Hospitalier de Perigueux	Centre Hospitalier de Perigueux	80 Av Georges Pompidou	24000	Perigueux	45.19358	0.72859			26240580600015
 finess:240005074	residence	Ra Solange Lemaire	CCAS de Mussidan	R des Freres Chaminade	24400	Mussidan	45.03746	0.36498	05 53 81 04 07		26240284500024
@@ -229,8 +229,8 @@ finess:240005108	residence	Ra Lou Cantou Dau Pinier	Commune de Boulazac Isle Man
 finess:240005124	ehpad	EHPAD Villa du Manoire	Logea sur Manoire	93 Rte d'Eyliac	24330	St Pierre de Chignac	45.12444	0.85538	05 53 07 55 42		41024834800014
 finess:240005132	ehpad	EHPAD Residence Sainte-Marthe	Fondation Partage et Vie	3 R Sainte Marthe	24320	La Tour Blanche Cercles	45.36507	0.44472	05 53 92 51 00		43997564000749
 finess:240005280	ehpad	EHPAD de Neuvic	Maison de Retraite	24 R Arnaud Yvan de Laporte	24190	Neuvic	45.09548	0.47019	05 53 81 50 59		26240579800030
-finess:240006254	handicap_enfants	Centre d'Action Medico-Sociale Precoce de la Dordogne	Conseil Departemental de la Dordogne	R du 26 Regiment d'Infanterie	24016	Perigueux Cedex	45.18010	0.71147	05 53 02 03 91		22240001200670
-finess:240006304	hopital	Unite de Long Sejour du Centre Hospitalier de Perigueux	Centre Hospitalier de Perigueux	83 Av G Pompidou	24019	Perigueux Cedex	45.19518	0.73275	05 53 45 27 44		26240580600205
+finess:240006254	handicap_enfants	Centre d'Action Medico-Sociale Precoce de la Dordogne	Conseil Departemental de la Dordogne	R du 26 Regiment d'Infanterie	24016	Perigueux	45.18010	0.71147	05 53 02 03 91		22240001200670
+finess:240006304	hopital	Unite de Long Sejour du Centre Hospitalier de Perigueux	Centre Hospitalier de Perigueux	83 Av G Pompidou	24019	Perigueux	45.19518	0.73275	05 53 45 27 44		26240580600205
 finess:240006502	residence	Residence Autonomie de Brantome	Epac Residence de la Dronne	Lot le Chaboussier	24310	Brantome en Perigord	45.35638	0.65710	05 53 02 36 36		26240565700046
 finess:240006577	residence	Residence Autonomie de Riberac	CIAS du  Val de Dronne	7 Bd Francois Mitterand	24600	Riberac	45.25147	0.33614	05 53 90 28 40		20003967500034
 finess:240006585	residence	Ra les Pavillon des Forets	CCAS de Saint-Astier	R du Marechal Leclerc	24110	St Astier	45.14710	0.52152	05 53 08 54 62		26240647300021
@@ -275,7 +275,7 @@ finess:240009761	ehpad	EHPAD Docteur Jean Gallet	EHPAD Dr Jean Gallet	3 R Richel
 finess:240009852	hopital	Chic Rdd USLD de Riberac	CH Intercommunal Riberac Dronne Double	R Jean Moulin	24600	Riberac	45.24572	0.34099	05 53 92 48 00		20005293400110
 finess:240011049	handicap_enfants	SESSAD Saisp	Asso Oeuvres Laiques Perigueux	79 R Chanzy	24000	Perigueux	45.18558	0.70984	05 53 45 49 30		78012411100136
 finess:240011189	handicap_adultes	EAM la Meynardie	CH Intercommunal Riberac Dronne Double	1480 Rte de la Meynardie	24410	St Privat en Perigord	45.20571	0.21197	05 53 92 48 00		20005293400078
-finess:240011288	domicile	Saa CCAS de Perigueux	CCAS de Perigueux	2 R Charles Mangold	24001	Perigueux Cedex	45.18085	0.72002	05 53 53 11 54		26240306600042
+finess:240011288	domicile	Saa CCAS de Perigueux	CCAS de Perigueux	2 R Charles Mangold	24001	Perigueux	45.18085	0.72002	05 53 53 11 54		26240306600042
 finess:240011379	handicap_enfants	SESSAD Dordogne Ouest	Fondation de l'Isle	Pl Woodbrige	24400	Mussidan	45.03713	0.36480	05 53 80 09 43		32117656200049
 finess:240011809	handicap_adultes	Etab. & Service d'Aide par le Travail Osea - Saint-Astier	APEI de Perigueux	La Borie	24110	St Astier	45.14518	0.52772	05 53 54 46 49		78170365700135
 finess:240011858	handicap_enfants	SESSAD Bayot Sarrazi a Nontron	Ugecam Aquitaine	45 R Andre Picaud	24300	Nontron	45.52869	0.66412	05 53 35 66 66		42349433500106
@@ -299,16 +299,16 @@ finess:240014506	ehpad	EHPAD Residence les Chaminades	Colisee France	R des Chami
 finess:240015131	ehpad	EHPAD la Meynardie	CH Intercommunal Riberac Dronne Double	1480 Rte de la Meynardie	24410	St Privat en Perigord	45.20571	0.21197	05 53 92 48 00		20005293400045
 finess:240015545	handicap_adultes	EANM Lou Prat Dou Solelh	APEI de Perigueux	20 R Andre Cheminade	24600	Riberac	45.25358	0.35123	05 53 91 94 65		78170365700176
 finess:240015669	ehpad	EHPAD les Vignes	SA Emeis - Siege Social	11 R Alexandre Dumas	24700	Moulin Neuf	45.01323	0.06469	05 53 82 30 00		40125156602101
-finess:240015677	hopital	Unite Sevrage Complexe - CH Vauclaire	CH de Vauclaire	79 Av Georges Pompidou	24019	Perigueux Cedex	45.19378	0.72878	05 53 05 66 80		
+finess:240015677	hopital	Unite Sevrage Complexe - CH Vauclaire	CH de Vauclaire	79 Av Georges Pompidou	24019	Perigueux	45.19378	0.72878	05 53 05 66 80		
 finess:240015925	residence	EHPA de Thivers - Unite pour Personnes Agees Handicapees	Maison de Retraite de Thiviers	10 R des Limagnes	24800	Thiviers	45.42054	0.91636	05 53 55 00 71		26240586300032
 finess:240016121	domicile	SAAD Residence Etudes Seniors	SAS Reside Etudes Seniors - Res	2 R du Romarin	24750	Trelissac	45.19442	0.78190	05 35 37 03 00		79748872300074
 finess:240016154	handicap_adultes	EANM Residence Val de Dronne	APEI de Perigueux	19 Av de Royan	24600	Riberac	45.25477	0.33383	05 53 92 52 52		78170365700192
 finess:240016311	residence	EHPA Orpea Residence les Vignes	SA Emeis - Siege Social	11 R Alexandre Dumas	24700	Moulin Neuf	45.01323	0.06469	05 53 82 30 00		40125156602101
 finess:240016410	domicile	Saa CIAS du Grand Perigueux	CIAS du Grand Perigueux	255 R Martha Desrumaux	24000	Perigueux	45.18872	0.70556	05 53 54 76 70		20006653800022
 finess:240016964	domicile	Saa CIAS Val de Dronne	CIAS du  Val de Dronne	7 Bd Francois Mitterrand	24600	Riberac	45.25147	0.33614	05 53 90 28 43		20003967500026
-finess:240017046	hopital	CH Vauclaire - Site CH Perigueux	CH de Vauclaire	79 Av Georges Pompidou	24019	Perigueux Cedex	45.19378	0.72878	05 53 05 66 80		26240593900675
-finess:240017053	hopital	Imagerie Nucl Francheville - Site Polyclinque Francheville	SAS Imagerie Nucl Francheville	34 Bd de Vesone	24004	Perigueux Cedex	45.18122	0.71707	05 53 02 12 92		41285906800014
-finess:240017061	hopital	Imagerie Med - Site Francheville	Selarl Imag. Med. Radiothé. Oncologie	34 Bd de Vesone	24004	Perigueux Cedex	45.18122	0.71707			43810836700014
+finess:240017046	hopital	CH Vauclaire - Site CH Perigueux	CH de Vauclaire	79 Av Georges Pompidou	24019	Perigueux	45.19378	0.72878	05 53 05 66 80		26240593900675
+finess:240017053	hopital	Imagerie Nucl Francheville - Site Polyclinque Francheville	SAS Imagerie Nucl Francheville	34 Bd de Vesone	24004	Perigueux	45.18122	0.71707	05 53 02 12 92		41285906800014
+finess:240017061	hopital	Imagerie Med - Site Francheville	Selarl Imag. Med. Radiothé. Oncologie	34 Bd de Vesone	24004	Perigueux	45.18122	0.71707			43810836700014
 finess:240017491	domicile	Saa Ad Seniors Perigord	Ad Seniors Perigord	53 All du Port	24000	Perigueux	45.18443	0.70778	09 83 09 70 25		81361940000035
 finess:240017509	domicile	Saa Vitadom Perigueux	Vitadom	15 R Ernest Guillier	24000	Perigueux	45.18337	0.71645	05 53 05 52 47		51764349000181
 finess:240017533	domicile	Saa Domaliance Perigueux	SARL A2micile Region Centre	2 Av Daumesnill	24000	Perigueux	45.18392	0.72373	05 53 53 09 18		79148134400285
@@ -331,11 +331,11 @@ finess:240018861	domicile	Saa Adhap Services Perigueux	Sadrd 24	24 Pl Louis Magn
 finess:240019075	domicile	Saa Adhap Services - Riberac	Sadrd 24	6 R Gambetta	24600	Riberac	45.24783	0.33948			78952065700048
 finess:240019083	domicile	Adhap Services - Montpon	Sadrd 24	Rte de Perigueux	24700	Montpon Menesterol	45.00968	0.17740			78952065700055
 finess:240019091	handicap_enfants	SESSAD Croix Marine	Asso Dept Croix Marine	52 R des Jardins	24750	Trelissac	45.18829	0.74545	05 53 35 64 20		43190656900089
-finess:240019265	hopital	Hdj le Verger des Balans	Le Verger des Balans	4 Pl Francheville	24004	Perigueux Cedex	45.18181	0.71755	05 53 02 66 00		
+finess:240019265	hopital	Hdj le Verger des Balans	Le Verger des Balans	4 Pl Francheville	24004	Perigueux	45.18181	0.71755	05 53 02 66 00		
 finess:330015728	ehpad	EHPAD Jacqueline Auriol	CCAS de Saint Seurin sur l'Isle	2 R Rosa Bonheur	33660	St Seurin sur l Isle	45.01694	0.00416	05 57 56 01 70		26330467700044
 finess:330797424	residence	Residence Autonomie Mille Fleurs	CCAS de Saint Seurin sur l'Isle	1 R Rosa Bonheur	33660	St Seurin sur l Isle	45.01660	0.00435	05 33 03 09 23		26330467700036
 finess:330800731	domicile	SAAD CCAS de Saint Seurin sur l'Isle	CCAS de Saint Seurin sur l'Isle	1 R Rosa Bonheur	33660	St Seurin sur l Isle	45.01660	0.00435	05 57 49 81 81		26330467700051
-finess:870000098	hopital	Centre Hospitalier de Saint-Junien	Centre Hospitalier de St-Junien	12 R Chateaubriand	87205	St Junien Cedex	45.88833	0.89713	05 55 43 50 00		26871540600016
+finess:870000098	hopital	Centre Hospitalier de Saint-Junien	Centre Hospitalier de St-Junien	12 R Chateaubriand	87205	St Junien	45.88833	0.89713	05 55 43 50 00		26871540600016
 finess:870000619	protection	MECS la Bergerie	Association la Vie Familiale	4 Rte des Vergnes	87230	Dournazac	45.63058	0.92419	05 55 78 42 82		77804048500014
 finess:870001203	domicile	SAAD Una	Una Aide a la Personne Region de Saint	10 Bd de la Republique	87200	St Junien	45.88625	0.89864	05 55 02 46 01		77809385600012
 finess:870002516	hopital	Centre Hospitalier de Moyen Sejour de St-Junien	Centre Hospitalier de St-Junien	R Chantemerle	87200	St Junien	45.89466	0.91241	05 55 43 50 00		26871540600024
@@ -355,8 +355,8 @@ finess:870010089	ehpad	EHPAD du Chateau	EHPAD du Chateau	8 R de l'Hotel Dieu	876
 finess:870011269	handicap_enfants	Service d'Education et de Soins Specialises - IME St-Junien	I M E  de Saint-Junien	R Francoise Dolto	87200	St Junien	45.89309	0.91095	05 55 02 17 84		26871542200039
 finess:870014487	ehpad	EHPAD Chantemerle	Centre Hospitalier de St-Junien	Av d'Oradour sur Glane	87200	St Junien	45.89731	0.91628	05 55 43 50 03		26871540600073
 finess:870014529	handicap_adultes	Maison Perce-Neige	Fondation Perce Neige	Rte de Bellevue	87310	St Laurent sur Gorre	45.75850	0.94249	05 55 44 43 13		78504100500279
-finess:870016615	hopital	Hopital de Jour - Cmp Saint Junien	Centre Hospitalier Esquirol	8 R du Precoin	87205	St Junien Cedex	45.89138	0.89601	05 55 43 11 20		26870850000452
-finess:870017647	hopital	CHU Limoges - Antenne Smur au CH de Saint-Junien	CHU  de  Limoges	12 R Chateaubriand	87205	St Junien Cedex	45.88833	0.89713	05 55 43 50 00		
+finess:870016615	hopital	Hopital de Jour - Cmp Saint Junien	Centre Hospitalier Esquirol	8 R du Precoin	87205	St Junien	45.89138	0.89601	05 55 43 11 20		26870850000452
+finess:870017647	hopital	CHU Limoges - Antenne Smur au CH de Saint-Junien	CHU  de  Limoges	12 R Chateaubriand	87205	St Junien	45.88833	0.89713	05 55 43 50 00		
 finess:870018405	domicile	SAAD Atout Services 87	Atout Services 87	13 Av du 8 Mai 1945	87310	St Laurent sur Gorre	45.77210	0.95756	05 55 00 58 02		50955567800028
 finess:870018421	domicile	Saa A2micile Limoges	A2micile Limoges	22 Bd Victor Hugo	87200	St Junien	45.88827	0.90021	06 86 70 14 30		50196388800042
 finess:870019015	domicile	SAAD Adn 87 Saint Junien	SARL Adn St Junien	18 Bd Victor Hugo	87200	St Junien	45.88809	0.89990	05 55 32 79 86		89079347400028
@@ -471,7 +471,7 @@ mairie:34e08cf4-5127-40e1-9398-07264e1d2b91	mairie	Mairie de Étagnac		57 Grand'
 mairie:3534177b-aa07-4ea6-afb5-affccfec8651	mairie	Mairie de Puyréaux		27 rue Eugène-de-Thiac	16230	Puyréaux	45.86138	0.21209	05 45 22 26 09	mairie@puyreaux.fr	21160272700011
 mairie:358d1366-e312-4d30-b57d-219641e6a3de	mairie	Mairie de Touvre		1 route des Sources	16600	Touvre	45.67213	0.24985	05 45 65 50 46	mairie@touvre.fr	21160385700015
 mairie:360dd899-d42e-4e62-bcc3-831d5c0969c0	mairie	Mairie de Coutures		2 Place Marcel Mestivier	24320	Coutures	45.33211	0.39354	05 53 91 60 13	mairiedecoutures@wanadoo.fr	21240141800018
-mairie:3629bf23-4a34-4347-bbd0-f60ace5bd4f0	mairie	Mairie de Trélissac		Place Napoléon Magne	24751	Trélissac Cedex	45.19560	0.78038	05 53 02 76 76	accueil-mairie@ville-trelissac.fr	21240557500011
+mairie:3629bf23-4a34-4347-bbd0-f60ace5bd4f0	mairie	Mairie de Trélissac		Place Napoléon Magne	24751	Trélissac	45.19560	0.78038	05 53 02 76 76	accueil-mairie@ville-trelissac.fr	21240557500011
 mairie:3654bbb3-6e20-4270-b0f5-2b0351565519	mairie	Mairie du Lindois		1 route de Roussines	16310	Le Lindois	45.74443	0.59182	05 45 65 05 30	le-lindois.cne@wanadoo.fr	21160188500018
 mairie:368cfe35-aa8b-47dd-9675-4f5a559c4b63	mairie	Mairie de Saint-Christophe-de-Double		11 route du chateau	33230	Saint-Christophe-de-Double	45.08110	0.01480	05 57 69 51 11	communedestchristophededouble@orange.fr	21330385200015
 mairie:36a3dfbe-28ae-4f50-b328-48e5df679512	mairie	Mairie de Ruelle-sur-Touvre		Place Auguste-Rouyer	16600	Ruelle-sur-Touvre	45.67730	0.23191	05 45 65 62 95	mairie@ville-ruellesurtouvre.fr	21160291700018
@@ -787,7 +787,7 @@ mairie:f200e772-df83-47c9-91f9-7cc7bc441e87	mairie	Mairie de Gout-Rossignol		49 
 mairie:f319c95f-7d52-4a49-babe-769da6d1e5de	mairie	Mairie de Roullet-Saint-Estèphe		42 rue Nationale	16440	Roullet-Saint-Estèphe	45.58339	0.04688	05 45 66 30 08	mairie@roulletestephe.fr	21160287500018
 mairie:f4b55475-817c-459b-aabe-12d5fc3792df	mairie	Mairie de Moulin-Neuf		1 rue de la République	24700	Moulin-Neuf	45.01291	0.04579	05 53 81 81 20	mairie@moulinneuf.fr	21240297800010
 mairie:f5151c31-af46-43d2-ab19-8d8a558cce63	mairie	Mairie de Sceau-Saint-Angel		620 route Henri-Gauthier	24300	Sceau-Saint-Angel	45.48552	0.69052	05 53 56 06 33	mairiesceau@orange.fr	21240528600015
-mairie:f520ea75-a336-4892-a19e-d5c2e6ca21b5	mairie	Mairie de Saint-Junien		2 place Auguste-Roche	87200	Saint-Junien Cedex	45.88715	0.90111	05 55 43 06 80	contact@saint-junien.fr	21871540700019
+mairie:f520ea75-a336-4892-a19e-d5c2e6ca21b5	mairie	Mairie de Saint-Junien		2 place Auguste-Roche	87200	Saint-Junien	45.88715	0.90111	05 55 43 06 80	contact@saint-junien.fr	21871540700019
 mairie:f53c8fa4-c7ae-4366-a387-2f4b617b83bd	mairie	Mairie de Villetoureix		126 rue de la Mairie	24600	Villetoureix	45.26306	0.36324	05 53 90 07 21	mairie@villetoureix.fr	21240586400019
 mairie:f57a6aed-892d-4dad-9e7b-260961d69c2f	mairie	Mairie de Chaillac-sur-Vienne		1 rue des Mimosas	87200	Chaillac-sur-Vienne	45.87780	0.87347	05 55 02 13 16	contact@chaillac-sur-vienne.fr	21870300700011
 mairie:f65d0d75-bd5c-45a7-aa52-829722f63d27	mairie	Mairie de Siorac-de-Ribérac		1 Place de la Mairie	24600	Siorac-de-Ribérac	45.19745	0.35738	05 53 91 82 70	mairie.siorac-de-riberac@wanadoo.fr	21240537700012

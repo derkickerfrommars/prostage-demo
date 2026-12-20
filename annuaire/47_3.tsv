@@ -15,7 +15,7 @@ finess:580003861	domicile	Service d'Aide Menagere a Domicile de Nevers	Assoc. In
 finess:580003978	hopital	Cmp Cattg Chatillon	CH Pierre Lôo Epsm de la Nièvre	87 R Champ Lauron	58110	Chatillon en Bazois	47.05631	3.66360	03 86 69 40 40		
 finess:580004059	hopital	Cmp Cattg Adultes Guerigny	CH Pierre Lôo Epsm de la Nièvre	31 Av Arnault de Lange	58130	Guerigny	47.08791	3.19245	03 86 69 40 40		26580003700235
 finess:580004091	domicile	Centre Social du Canton de Lormes	Centre Social Canton Lormes		58140	Lormes	47.28906	3.81867	03 86 22 85 47		
-finess:580004158	handicap_adultes	Maison d'Accueil Specialisee du Chs	CH Pierre Lôo Epsm de la Nièvre	11 Rte de la Grande Joada	58405	La Charite sur Loire Cedex	47.17065	3.03237	03 86 69 40 40		26580003700029
+finess:580004158	handicap_adultes	Maison d'Accueil Specialisee du Chs	CH Pierre Lôo Epsm de la Nièvre	11 Rte de la Grande Joada	58405	La Charite sur Loire	47.17065	3.03237	03 86 69 40 40		26580003700029
 finess:580004174	domicile	Centre Social de Fourchambault	Centre Social Fourchambault	Bp 5	58600	Fourchambault	47.01781	3.08184	03 86 58 81 64		
 finess:580004240	handicap_adultes	Foyer d'Accueil Médicalisé d'Urzy	ADAPEI de la Nievre	145 Imp Pierre Malardier	58130	Urzy	47.06014	3.20890	03 86 38 59 50		77847830500130
 finess:580004273	domicile	Centre Medico-Social du Canton de Brinon-sur-Beuvron	Centre Medico Social Cant.Brinon	Pl de l'Eglise	58420	Brinon sur Beuvron	47.28113	3.49038	03 86 29 60 02		
@@ -47,7 +47,7 @@ finess:580007714	hopital	Centre de Soins Chateau Chinon	CH Pierre Lôo Epsm de l
 finess:580780203	hopital	Centre Medical de la Venerie a Champlemy	SAS Centre Medical de la Venerie		58210	Champlemy	47.28699	3.35342	03 86 69 50 00		63188037400022
 finess:580780237	hopital	Clinique du Chateau du Tremblay	S.a.S. Clinique du Chateau du Tremblay	R Marguerite de la Longuinier	58400	Chaulgnes	47.10136	3.08375	03 86 59 75 75		63188019200010
 finess:580780302	handicap_enfants	Dame Sauvegarde 58	La Sauvegarde 58	1 R Vauban	58420	Guipy	47.23225	3.57971	03 86 29 66 24		77562016400068
-finess:580780310	handicap_enfants	Dame ADAPEI de la Nievre	ADAPEI de la Nievre	51 Che de la Postaillerie	58501	Clamecy Cedex	47.44811	3.51419	03 86 24 00 20		77847830500148
+finess:580780310	handicap_enfants	Dame ADAPEI de la Nievre	ADAPEI de la Nievre	51 Che de la Postaillerie	58501	Clamecy	47.44811	3.51419	03 86 24 00 20		77847830500148
 finess:580780351	handicap_enfants	Disp Accompagnement Medico Educatif les Graviers	Fed des Oeuvres Laiques Nievre	9 R Benoit Frachon	58640	Varennes Vauzelles	47.00754	3.14122	03 86 71 99 10		77562017200103
 finess:580780708	handicap_adultes	Foyer d'Insertion Sociale et Service d'Accompagnement Social	A.P.I.a.S.	5 R Saint Leger	58800	Marigny sur Yonne	47.27806	3.65319	03 86 20 09 45		42218474700026
 finess:580780724	ehpad	EHPAD les Petites Promenades Varzy	EHPAD les Petites Promenades	17 Bd d Auxerre	58210	Varzy	47.36070	3.38853	03 86 29 45 23		26580019300012
@@ -86,7 +86,7 @@ finess:580972529	ehpad	EHPAD Residence Henri Marsaudon Varennes Vauzelles	C.C.a.
 finess:580972610	hopital	Hopital Local les Cygnes Lormes	Centre Hospitalier les Cygnes	8 R du Panorama	58140	Lormes	47.29095	3.81548	03 86 22 30 00		26580011000016
 finess:580972628	hopital	Moyen Sejour Pignelin	Chi Agglomeration de Nevers	5 Rte de la Guesse	58640	Varennes Vauzelles	47.04242	3.14429	03 86 93 80 49		20001120300094
 finess:580972636	hopital	Centre Hospitalier Pierre Lôo  la Charite-sur-Loire	CH Pierre Lôo Epsm de la Nièvre	51 R des Hotelleries	58400	La Charite sur Loire	47.17293	3.01753	03 86 69 40 40		26580003700011
-finess:580972644	hopital	CH Henri Dunant la Charite-sur-Loire	CH Henri Dunant	29 R Henri Dunant	58405	La Charite sur Loire Cedex	47.18623	3.01335	03 86 69 44 69		26580004500014
+finess:580972644	hopital	CH Henri Dunant la Charite-sur-Loire	CH Henri Dunant	29 R Henri Dunant	58405	La Charite sur Loire	47.18623	3.01335	03 86 69 44 69		26580004500014
 finess:580972651	hopital	CH Chateau-Chinon	CH Chateau-Chinon	42 R J M Thevenin	58120	Chateau Chinon	47.06452	3.93233	03 86 79 60 00		26580005200010
 finess:580972669	hopital	Hopital de Clamecy	CH Clamecy	14 R Beaugy	58500	Clamecy	47.45345	3.50887	03 86 27 60 00		26580006000013
 finess:580972743	residence	Residence Autonomie le Lavoir	Groupe Sos Seniors	10 Rue du Docteur Aubert	58330	Saint-Saulge	47.10194	3.51300			77561815001374
@@ -109,7 +109,7 @@ finess:890002223	ehpad	EHPAD Residence Francois Collet	EHPAD Residence François
 finess:890002256	ehpad	²EHPAD de Charny - Residence de la Vallee de l'Ouanne	Mri de Charny	45 R de la Mothe	89120	Charny Oree de Puisaye	47.89291	3.09345	03 86 63 63 88		26890011500018
 finess:890002298	hopital	Clinique de Regennes	Inicea  Regennes	All du Chateau de Regennes	89380	Appoigny	47.87420	3.53500	03 86 53 19 99		30346714600013
 finess:890002330	ehpad	EHPAD les Mignottes	Residence les Mignottes	1 R de la Fraternite	89400	Migennes	47.97460	3.52154	03 86 92 14 40		26890485100030
-finess:890002389	hopital	Polyclinique Sainte Marguerite a Auxerre	SA Polyclinique Ste Marguerite	5 Av Fontaine Ste Marguerite	89003	Auxerre Cedex	47.81236	3.56609	03 86 94 49 49		42552018600023
+finess:890002389	hopital	Polyclinique Sainte Marguerite a Auxerre	SA Polyclinique Ste Marguerite	5 Av Fontaine Ste Marguerite	89003	Auxerre	47.81236	3.56609	03 86 94 49 49		42552018600023
 finess:890002405	protection	Maison d Enfants St Henri a Coulances sur Yonne	Etablissement Public Saint-Henri	Rte de Clamecy	89480	Coulanges sur Yonne	47.52045	3.53813	03 86 81 71 56		26890671600017
 finess:890002421	ehpad	EHPAD Residence Gandrille	Residence Gandrille en Bel Air	18 Rte Ouanne	89520	St Sauveur en Puisaye	47.61880	3.20255	03 86 45 51 32		26890465300014
 finess:890002447	ehpad	Residence des Coteaux - EHPAD	Maison de Retraite Rés les Cotteaux	Rte de Chitry	89530	St Bris le Vineux	47.74367	3.65367	03 86 53 69 15		26890019800014
@@ -126,7 +126,7 @@ finess:890003478	handicap_adultes	EANM de Tonnerre	Etab Public Nat Antoine Koeni
 finess:890003551	handicap_adultes	Ets et Service d'Aide par le Travail de Cheney	Etab Public Nat Antoine Koenigswarter	1 R de la Croix Blanche	89700	Cheney	47.90588	3.94911	03 86 55 59 59		18003606300675
 finess:890003569	protection	Maison d'Enfants de Precy	Enfance et Jeunesse en Avallonnais	27 Grande Rue	89440	Precy le Sec	47.59321	3.83213	03 86 33 62 25		44092976800024
 finess:890003577	protection	Maison d'Enfants la Grande Chaume	Enfance et Jeunesse en Avallonnais	38 All du Bois Dieu	89200	Avallon	47.48488	3.92413	03 86 33 78 98		44092976800081
-finess:890003593	protection	Foyer Departemental de l'Enfance a Auxerre	Conseil Departemental de l Yonne	4 Bd Gouraud	89010	Auxerre Cedex	47.80234	3.55321	03 86 42 02 42		22890001500162
+finess:890003593	protection	Foyer Departemental de l'Enfance a Auxerre	Conseil Departemental de l Yonne	4 Bd Gouraud	89010	Auxerre	47.80234	3.55321	03 86 42 02 42		22890001500162
 finess:890004229	ehpad	EHPAD Residence Memoires de Bourgogne À Perrigny	SARL Memoires de Bourgogne	23 R de la Cour	89000	Perrigny	47.82185	3.53854	03 86 42 96 69		39532914700023
 finess:890004518	handicap_adultes	Structure d'Accueil et d'Adaptation de Jour Pr Adultes Hand.	Etab Public Nat Antoine Koenigswarter	11 Rte de Tonnerre	89130	Mezilles	47.70385	3.16658	03 86 45 47 31		18003606300147
 finess:890005259	handicap_adultes	ESAT Moneteau APF	APF France Handicap	13 R de Madrid	89470	Moneteau	47.85140	3.55410	03 86 42 41 06		77568873208999
@@ -170,14 +170,14 @@ finess:890008410	handicap_enfants	Eeap les Petites Princes	Etab Public Nat Antoi
 finess:890008535	handicap_adultes	Accueil de Jour du Foyer Adultes Handicapes la Joie de Vivre	Association Charles de Foucauld	19 R du Tacot	89440	Massangis	47.62363	3.97299	03 86 33 80 55		38270328800078
 finess:890008816	handicap_adultes	ESAT les Ateliers de la Wivre	Ugecam Bfc	13 R de Rome	89470	Moneteau	47.84952	3.55453	03 86 53 42 83		42416376400451
 finess:890008915	domicile	Saas VYV Domicile Quarré les Tombes	Vyv3 Bourgogne (Mfb-Ssam)	2 R de l'Eglise	89630	Quarre les Tombes	47.36874	3.99758	03 86 32 23 81	atome@vyv3.fr	77556776102278
-finess:890008949	handicap_adultes	EAM les Mimosas Auxerre	Maison Depart de Retraite de l'Yonne	7 Av Mal de Lattre de Tassigny	89011	Auxerre Cedex	47.78872	3.55725	03 86 72 62 62		26890006500056
+finess:890008949	handicap_adultes	EAM les Mimosas Auxerre	Maison Depart de Retraite de l'Yonne	7 Av Mal de Lattre de Tassigny	89011	Auxerre	47.78872	3.55725	03 86 72 62 62		26890006500056
 finess:890009129	ehpad	EHPAD Val de Mercy	Groupe Acppa	Che Pommard	89580	Val de Mercy	47.67335	3.59060	03 86 42 58 00		32735516000711
 finess:890009152	handicap_enfants	Dame Pole Tsa	Ugecam Bfc	2 Che de Halage	89200	Avallon	47.49391	3.91478	03 45 21 42 92		42416376400295
 finess:890009624	protection	Unite d'Accueil Enfants	Enfance et Jeunesse en Avallonnais	13 Che St Nicolas	89200	Avallon	47.49051	3.90197	03 86 34 90 60		44092976800032
 finess:890009772	domicile	Service d'Aide & Accompagnement a Domicile	Vivabene - 02 Franchise Auxerre	16 Bd Davout	89000	Auxerre	47.79199	3.57161	03 45 02 14 46		82935880300015
 finess:890009806	hopital	Maison des Adolescents	Ctre Hospitalier Specialise d'Auxerre	31 R des Migraines	89000	Auxerre	47.80216	3.56255			26890002400335
-finess:890009822	hopital	Unite Hospitalisation Complete Michel Thuillier	Ctre Hospitalier Specialise d'Auxerre	4 Av Pierre Scherrer	89011	Auxerre Cedex	47.80539	3.56999			
-finess:890009830	hopital	Unite Hospitalisation de Jour Valentin  Magnan	Ctre Hospitalier Specialise d'Auxerre	4 Av Pierre Scherrer	89011	Auxerre Cedex	47.80539	3.56999			
+finess:890009822	hopital	Unite Hospitalisation Complete Michel Thuillier	Ctre Hospitalier Specialise d'Auxerre	4 Av Pierre Scherrer	89011	Auxerre	47.80539	3.56999			
+finess:890009830	hopital	Unite Hospitalisation de Jour Valentin  Magnan	Ctre Hospitalier Specialise d'Auxerre	4 Av Pierre Scherrer	89011	Auxerre	47.80539	3.56999			
 finess:890009939	handicap_enfants	CAMSP Avallon Pep Cbfc	Les Pep Cbfc	11 R des Odeberts	89200	Avallon	47.49004	3.90575			
 finess:890010101	domicile	Service Aide et Accompagnement a Domicile Aj Service 89	Aj Services 89	2 Av Pierre Larousse	89000	Auxerre	47.78887	3.56111	03 86 46 03 34		87985937900015
 finess:890010184	domicile	SAAD Adomservices a Brienon sur Armançcon	Association Residence St Loup	19 Av Josephine Normand	89210	Brienon sur Armancon	47.99207	3.62144	03 86 56 13 72		77865435000041
@@ -187,7 +187,7 @@ finess:890010325	domicile	SAAD Adhap	Aidance	15 R Philippe Verger	89130	Toucy	47
 finess:890010366	domicile	SAAD Confiez-Nous	Cjrt	12 Rte de Paris	89380	Appoigny	47.87779	3.53049	03 86 48 09 14		53408047800066
 finess:890010408	domicile	Service Aide & Accomapgnement a Domicile Adequat Auxerre	SARL Adequat	55 Av Jean Mermoz	89000	Auxerre	47.81356	3.58525	03 86 45 79 10		52764651700039
 finess:890010507	domicile	Service d'Aide & Accompagnement a Domicile Ages & Vie	SAS Avs Besancon (Ages & Vie)		89350	Champignelles	47.78000	3.07140	03 81 25 08 23		75051007500013
-finess:890010515	domicile	SSIAD Mdry	Maison Depart de Retraite de l'Yonne	7 Av Mar. de Lattre de Tassigny	89011	Auxerre Cedex	47.78872	3.55725	03 86 72 62 21		26890006500064
+finess:890010515	domicile	SSIAD Mdry	Maison Depart de Retraite de l'Yonne	7 Av Mar. de Lattre de Tassigny	89011	Auxerre	47.78872	3.55725	03 86 72 62 21		26890006500064
 finess:890010549	domicile	Service d'Aide & Accompagnement a Domicile Sadisa Services	Sadisa Services	2 R "a" de la Fosse aux Anglais	89380	Appoigny	47.87969	3.52917	07 71 57 20 06		88922606400018
 finess:890010606	domicile	Service d'Aide & Accompagnement a Domicile Vitalliance	SAS Vitalliance	13 R Jules Ferry	89000	Auxerre	47.79704	3.58388	07 64 26 39 65		45105338301041
 finess:890010721	domicile	Sce Aide & Accomp. a Domicile Terres de Bourgogne Domitys	SARL Domitys Est	R des Montardouins	89000	Auxerre	47.78882	3.57840	03 86 53 53 00		75018463200065
@@ -203,7 +203,7 @@ finess:890970031	ehpad	EHPAD Prieur de la Cote-d'Or	SAS Groupe Pavonis Sante	19 
 finess:890970049	residence	Foyer Logement de Toucy	CCAS Toucy	Av Felix Francois	89130	Toucy	47.73649	3.28865	03 86 44 07 54		26890419000025
 finess:890970270	ehpad	EHPAD Residence la Bretauche	CCAS de Chablis	12 Rue du Foulon	89800	Chablis	47.81708	3.79567	03 86 98 98 00	foyer-bretauche@wanadoo.fr	26890093300022
 finess:890970288	handicap_adultes	Sah Esperance Yonne	Ugecam Bfc	3 Imp Maison-Fort	89000	Auxerre	47.79731	3.57115	03 86 72 32 20		
-finess:890971005	hopital	Psychiatrie Infanto Junenile - Hôpital de Jour	Ctre Hospitalier Specialise d'Auxerre	1 R Girard de Cailleux	89011	Auxerre Cedex	47.80361	3.57167	03 86 94 38 00		26890002400012
+finess:890971005	hopital	Psychiatrie Infanto Junenile - Hôpital de Jour	Ctre Hospitalier Specialise d'Auxerre	1 R Girard de Cailleux	89011	Auxerre	47.80361	3.57167	03 86 94 38 00		26890002400012
 finess:890971062	hopital	Centre Medico-Psychologique Toucy	Ctre Hospitalier Specialise d'Auxerre	14 R Bis des Montagnes	89130	Toucy	47.73984	3.29746	03 86 44 80 00		26890002400103
 finess:890971112	domicile	Service d'Aide & Accompagnement À Domicile ADMR Chevannes	Federation ADMR de l'Yonne	1 R Porte d'en Bas	89240	Chevannes	47.75151	3.49211	03 86 42 97 59		
 finess:890971138	domicile	Service d'Aide & Accompagnement a Domicile ADMR Hery	Federation ADMR de l'Yonne	51 Grande Rue	89550	Hery	47.90008	3.63441	03 86 47 95 33		
@@ -224,7 +224,7 @@ finess:890971773	handicap_enfants	Centre d'Action Medico-Sociale Precoce Auxerre
 finess:890971807	handicap_adultes	EAM-EANM Josephine Normand	Résidence Joséphine Normand	4 R Marie Noel	89210	Brienon sur Armancon	47.99249	3.62404	03 86 56 11 91	contact@residencejn.com	26890486900024
 finess:890971989	domicile	Service Soins Infirmiers a Domicile de Tonnerre	Centre Hospitalier du Tonnerrois	R de l Hopital	89700	Tonnerre	47.85596	3.97419	03 86 54 40 79		26890025500145
 finess:890972037	ehpad	EHPAD Josephine Normand	Résidence Joséphine Normand	4 R Marie Noel	89210	Brienon sur Armancon	47.99249	3.62404	03 86 56 11 91	direction@residencejn.com	26890486900016
-finess:890972227	ehpad	EHPAD - Maison de Retraite Departementale	Maison Depart de Retraite de l'Yonne	7 Av de Lattre de Tassigny	89011	Auxerre Cedex	47.78872	3.55725	03 86 72 62 62		26890006500015
+finess:890972227	ehpad	EHPAD - Maison de Retraite Departementale	Maison Depart de Retraite de l'Yonne	7 Av de Lattre de Tassigny	89011	Auxerre	47.78872	3.55725	03 86 72 62 62		26890006500015
 finess:890972243	handicap_enfants	Centre d'Action Medico-Social Precoce	Les Pep Cbfc	22 Av Jean Jaures	89400	Migennes	47.96435	3.51885	03 86 80 17 36		83301201600550
 finess:890972367	handicap_adultes	EAM les Boisseaux	Ugecam Bfc	7 Route des Conches	89470	Moneteau	47.84412	3.57366	03 86 40 61 55		
 finess:890972375	ehpad	Residence Club Gregoire Direz	Association Gaia	7 Che Devant la Ville	89660	Mailly le Chateau	47.59897	3.63654	03 86 81 40 72		89867929500011
@@ -258,12 +258,12 @@ finess:890974991	domicile	Service de Travailleuses Familiales	Association ADMR -
 finess:890975022	domicile	Service de Travailleuses Familiales	Association ADMR		89110	Le Val d Ocre	47.82117	3.30830	03 86 63 43 68		
 finess:890975105	domicile	Service de Travailleuses Familiales	Association ADMR		89290	Escolives Ste Camille	47.71984	3.60606			
 finess:890975121	domicile	Service de Travailleuses Familiales	Association ADMR		89470	Moneteau	47.85002	3.57931			
-finess:890975220	handicap_adultes	Foyer Occupationnel Auxerre	Maison Depart de Retraite de l'Yonne	7 Av Marechal Delattre Tassigny	89011	Auxerre Cedex	47.79600	3.57049	03 86 72 62 62		26890006500023
+finess:890975220	handicap_adultes	Foyer Occupationnel Auxerre	Maison Depart de Retraite de l'Yonne	7 Av Marechal Delattre Tassigny	89011	Auxerre	47.79600	3.57049	03 86 72 62 62		26890006500023
 finess:890975469	domicile	SSIAD Saint Sauveur en Puisaye	Residence Gandrille en Bel Air		89520	St Sauveur en Puisaye	47.61807	3.19476	03 86 45 51 32		
-finess:890975519	hopital	Ctre Hospitalier Specialise Auxerre	Ctre Hospitalier Specialise d'Auxerre	4 Av Pierre Scherrer	89011	Auxerre Cedex	47.80539	3.56999	03 86 94 38 00		26890002400012
-finess:890975527	hopital	CH Auxerre	CH Auxerre	2 Bd de Verdun	89011	Auxerre Cedex	47.80575	3.55666	03 86 48 48 48		26890005700012
-finess:890975535	hopital	CH Avallon	CH Avallon	1 R de l Hopital	89206	Avallon Cedex	47.48990	3.90524	03 86 34 66 00		26890007300019
-finess:890975543	hopital	CH Joigny	CH Joigny	3 Quai de l Hopital	89306	Joigny Cedex	47.98043	3.39541	03 86 92 33 33		26890015600012
+finess:890975519	hopital	Ctre Hospitalier Specialise Auxerre	Ctre Hospitalier Specialise d'Auxerre	4 Av Pierre Scherrer	89011	Auxerre	47.80539	3.56999	03 86 94 38 00		26890002400012
+finess:890975527	hopital	CH Auxerre	CH Auxerre	2 Bd de Verdun	89011	Auxerre	47.80575	3.55666	03 86 48 48 48		26890005700012
+finess:890975535	hopital	CH Avallon	CH Avallon	1 R de l Hopital	89206	Avallon	47.48990	3.90524	03 86 34 66 00		26890007300019
+finess:890975543	hopital	CH Joigny	CH Joigny	3 Quai de l Hopital	89306	Joigny	47.98043	3.39541	03 86 92 33 33		26890015600012
 finess:890975568	hopital	Centre Hospitalier du Tonnerrois	Centre Hospitalier du Tonnerrois	Che des Jumeriaux	89700	Tonnerre	47.85383	3.98164	03 86 54 33 00		26890025500012
 mairie:006c3199-cea4-4845-bad5-93989274fcc8	mairie	Mairie de Quarré-les-Tombes		1 place de l'Église	89630	Quarré-les-Tombes	47.36890	3.99772	03 86 32 23 38	mairie@quarrelestombes.fr	21890318500013
 mairie:00e1a018-3f36-4599-8506-2ef6f089fc88	mairie	Mairie de Chevannes-Changy		Place de l'Église	58420	Chevannes-Changy	47.28865	3.45072	03 86 29 67 12	mairie.chevannes-changy@laposte.net	21580071500017
@@ -435,7 +435,7 @@ mairie:5a14b265-2f33-4308-8cf0-418baee7224c	mairie	Mairie de Augy		1 rue Pinon	8
 mairie:5a4391ef-5893-4e69-9080-a532f09c567e	mairie	Mairie de Douchy-Montcorbon		42 rue du Gâtinais	45220	Douchy-Montcorbon	47.94410	3.04660	02 38 87 10 29	secretariat@douchy-montcorbon.fr	20005679400015
 mairie:5a718a05-bc2c-40e9-882b-b2bb18180e32	mairie	Mairie de Narcy		17 Grande-Rue	58400	Narcy	47.23451	3.06808	03 86 69 13 24	mairie.narcy@orange.fr	21580189500016
 mairie:5b6f5f0c-9f5e-4491-a38e-795db886cf92	mairie	Mairie de Montapas		Le Bourg	58110	Montapas	47.08170	3.60049	03 86 58 34 32	mairiedemontapas@orange.fr	21580171300011
-mairie:5bb26744-aac6-4a47-a0e8-5b32553712c8	mairie	Mairie de Lucy-sur-Cure		Grande-Rue	89270	Lucy-sur-Cure Cedex	47.66000	3.79828	03 86 81 95 74	mairie.lucy-sur-cure@orange.fr	21890233600013
+mairie:5bb26744-aac6-4a47-a0e8-5b32553712c8	mairie	Mairie de Lucy-sur-Cure		Grande-Rue	89270	Lucy-sur-Cure	47.66000	3.79828	03 86 81 95 74	mairie.lucy-sur-cure@orange.fr	21890233600013
 mairie:5d0a86fe-2459-460f-a77a-3b70d6948e69	mairie	Mairie de Rouvray		6 Grande-Rue	89230	Rouvray	47.89826	3.66833	03 86 47 71 83	mairierouvray.maire@orange.fr	21890328400014
 mairie:5e40e98f-57e9-46c3-a86b-47bb5d0dc7cd	mairie	Mairie de Châtin		10 rue de la Chapelle	58120	Châtin	47.09649	3.87364	03 86 85 23 62	mairiedechatin@orange.fr	21580066500014
 mairie:5f0bbd98-cfb6-4c5b-bd09-bb1a4dc081fc	mairie	Mairie de Bernouil		Place de la Mairie	89360	Bernouil	47.89956	3.89247	03 86 55 57 50	mairiebernouil@orange.fr	21890038900014
@@ -654,7 +654,7 @@ mairie:d84ea019-7f97-4ff7-a618-c4bbe77ce21a	mairie	Mairie de Pousseaux		2 rue de
 mairie:d8e0ec2d-412b-4a92-883b-357819b09ca3	mairie	Mairie de Val-de-Mercy		12 rue de la Mairie	89580	Val-de-Mercy	47.67500	3.58793	03 86 41 62 39	mairie-valdemercy@wanadoo.fr	21890426600010
 mairie:d93094a0-209e-4ee2-bbfa-fc831c3acf80	mairie	Mairie de Crain		3 rue de la Mairie	89480	Crain	47.53030	3.55611	03 86 81 84 20	comcrain.mairie@orange.fr	21890129600010
 mairie:d9f49754-6d6c-4c3f-b21f-fea9dd33d677	mairie	Mairie de La Ferté-Loupière		Place de la Mairie	89110	La Ferté-Loupière	47.89744	3.23469	03 86 73 14 87	mairie-la-ferte-loupiere@orange.fr	21890163500019
-mairie:da7af5a4-30e7-4cd1-a46c-87db5e6cc923	mairie	Mairie de Fourchambault		59 rue Gambetta	58642	Fourchambault Cedex	47.01445	3.08300	03 86 90 99 07	accueil.administration@mairie-fourchambault.fr	21580117600011
+mairie:da7af5a4-30e7-4cd1-a46c-87db5e6cc923	mairie	Mairie de Fourchambault		59 rue Gambetta	58642	Fourchambault	47.01445	3.08300	03 86 90 99 07	accueil.administration@mairie-fourchambault.fr	21580117600011
 mairie:dbcfcb8f-168c-408c-9dac-d04cb135e521	mairie	Mairie de Courson-les-Carrières		17 place du Château	89560	Courson-les-Carrières	47.61425	3.50016	03 86 41 51 69	mairie@coursonlescarrieres.fr	21890125400019
 mairie:dc3c0089-9ea8-47ee-8cb8-f5aa8bbc2adb	mairie	Mairie de Talon		6 rue de la Mairie	58190	Talon	47.33356	3.55955	03 86 29 32 56	mairie.talon@neuf.fr	21580284400013
 mairie:ddcfb92f-afc4-42e1-beca-3ad3a03203ae	mairie	Mairie de Moussy		8 rue de la Mairie	58700	Moussy	47.19192	3.45257	03 86 68 06 36	mairiemoussy@wanadoo.fr	21580184600019
@@ -671,7 +671,7 @@ mairie:e3ff70c5-ad2f-483c-9cf7-f04a59e0c560	mairie	Mairie de Couloutre		6 route 
 mairie:e5c4d0a5-1b64-4ec8-896a-8745659839d3	mairie	Mairie de Pouques-Lormes		49 route du val-Saint-Georges	58140	Pouques-Lormes	47.38120	3.79010	03 86 22 03 04	pouques-lormes@wanadoo.fr	21580216600011
 mairie:e5d63aa9-591a-4f31-a812-1efd65c7bf07	mairie	Mairie de Asquins		17 rue de la Chèvrerie	89450	Asquins	47.48127	3.75362	03 86 33 20 14	mairie.asquins@wanadoo.fr	21890021500011
 mairie:e8187d3b-bf45-4321-a264-35da53710240	mairie	Mairie de Nuars		4 Grande rue	58190	Nuars	47.38488	3.69147	03 86 24 80 90	mairiedenuars@wanadoo.fr	21580197800010
-mairie:e85c23ae-1bb3-4f18-8d31-d62a3aa5f4f6	mairie	Mairie de Carnac		Place christian bonnet	56341	Carnac Cedex	47.58461	3.07824	02 97 52 06 86	accueil@carnac.fr	21560034700011
+mairie:e85c23ae-1bb3-4f18-8d31-d62a3aa5f4f6	mairie	Mairie de Carnac		Place christian bonnet	56341	Carnac	47.58461	3.07824	02 97 52 06 86	accueil@carnac.fr	21560034700011
 mairie:e89c057b-a092-4231-b461-ca0dec582312	mairie	Mairie de Chamvres		2 rue de Champvallon	89300	Chamvres	47.95714	3.35845	03 86 91 02 46	mairie.chamvres0221@orange.fr	21890079300017
 mairie:e8b6806f-31a1-40ea-9c96-086ee5ab916c	mairie	Mairie de Corvol-l'Orgueilleux		6 rue Jules-Bègue	58460	Corvol-l'Orgueilleux	47.43111	3.40470	03 86 29 13 77	mairie.corvol.lorgueilleux@wanadoo.fr	21580085500011
 mairie:e8bf3806-cbdf-4931-afd6-d8a4145b4c8f	mairie	Mairie de Achun		1 route des blés d'Or	58110	Achun	47.12451	3.67978	03 86 78 17 55	mairieachun@wanadoo.fr	21580001200019

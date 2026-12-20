@@ -1,4 +1,4 @@
-finess:490000049	hopital	Centre Hospitalier Universitaire d Angers	CHU Angers	4 R Larrey	49933	Angers Cedex 9	47.48095	-0.55443	02 41 35 36 37		26490003600015
+finess:490000049	hopital	Centre Hospitalier Universitaire d Angers	CHU Angers	4 R Larrey	49933	Angers	47.48095	-0.55443	02 41 35 36 37		26490003600015
 finess:490000064	handicap_enfants	Institut Medico Educatif de Briancon	La Residence Sociale	1869 Rte de Sarrigne	49250	Loire Authion	47.40880	-0.31860	02 41 66 11 88		77572648200059
 finess:490000072	handicap_enfants	IME les Oceanides Site la Beliere	Arpep des Pays de Loire	Bd de la Chanterie	49124	St Barthelemy d Anjou	47.48060	-0.49541	02 41 27 16 32		43145979100270
 finess:490000098	handicap_enfants	Centre Charlotte Blouin	Vyv3 Pays de la Loire	4 R de l'Abbe Fremond	49100	Angers	47.48327	-0.56237	02 41 36 85 85		84487901502128
@@ -14,15 +14,15 @@ finess:490000353	hopital	Centre Hospitalier Saumur Longue Jumelles Site Longue	C
 finess:490000478	handicap_enfants	Institut Medico Educatif Perray Jouannet	Croix Rouge Francaise	Rte de Thouarce	49540	Terranjou	47.24564	-0.44880	02 41 59 42 54		77567227200967
 finess:490000486	handicap_enfants	IME le Coteau	Asea 49	2 R de la Senatorerie	49400	Saumur	47.26459	-0.10319	02 41 83 24 83		77560963900395
 finess:490000494	hopital	CH Layon-Aubance Martigne Briand	CH Layon Aubance	12 R Colonel Panaget	49540	Terranjou	47.23366	-0.43180	02 41 83 55 55		26490046500016
-finess:490000510	handicap_enfants	Institut Medico Pedagogique Chantemerle	ADAPEI 49	2 R Leonce Malecot	49427	Saumur Cedex	47.23423	-0.10165	02 41 50 10 46		77560997700068
+finess:490000510	handicap_enfants	Institut Medico Pedagogique Chantemerle	ADAPEI 49	2 R Leonce Malecot	49427	Saumur	47.23423	-0.10165	02 41 50 10 46		77560997700068
 finess:490000528	handicap_enfants	Institut Medico Educatif Champfleury	ADAPEI 49	2 Che de Rigne	49150	Bauge en Anjou	47.54702	-0.11320	02 41 89 20 49		77560997700589
 finess:490000536	handicap_enfants	Dime Europe	ADAPEI 49	54 Av de l'Europe	49130	Les Ponts de Ce	47.44326	-0.52709	02 41 44 80 08		77560997700092
 finess:490000544	handicap_enfants	Dame le Gracalou	Association Regionale les Chesnaies	2 R des Moulins	49080	Bouchemaine	47.44886	-0.60523	02 41 36 80 00		78611506300079
 finess:490000551	handicap_enfants	Institut d'Education Motrice la Guiberdiere	Handicap Anjou	8 All du Chateau	49800	Trelaze	47.44745	-0.46604	02 41 21 07 21		78610351500031
 finess:490000577	handicap_enfants	ITEP les Chesnaies	Association Regionale les Chesnaies	5 R des Chesnaies	49100	Angers	47.47423	-0.51582	02 41 21 14 80		78611506300012
 finess:490000601	hopital	Smr les Recollets	Fondation Saint Jean de Dieu	3 R du Petits Bois	49700	Doue en Anjou	47.19300	-0.27160	02 41 83 22 22		75331332900348
-finess:490000635	hopital	Centre Hospitalier de Cholet	CH de Cholet	1 R Marengo	49325	Cholet Cedex	47.04242	-0.89911	02 41 49 60 00		26490039000016
-finess:490000643	hopital	Soins de Suite et de Readaptation les Eumenides	Ugecam Bretagne et Pays de la Loire	45 Bd Jean Sauvage	49055	Angers Cedex 02	47.48781	-0.55765	02 52 09 22 04		42869200800181
+finess:490000635	hopital	Centre Hospitalier de Cholet	CH de Cholet	1 R Marengo	49325	Cholet	47.04242	-0.89911	02 41 49 60 00		26490039000016
+finess:490000643	hopital	Soins de Suite et de Readaptation les Eumenides	Ugecam Bretagne et Pays de la Loire	45 Bd Jean Sauvage	49055	Angers	47.48781	-0.55765	02 52 09 22 04		42869200800181
 finess:490000650	hopital	Chi Lys Hyrome-Chemille	Chi Lys Hyrome	6 R Saint-Gilles	49120	Chemille en Anjou	47.20842	-0.72491	02 41 46 24 24		26490667800042
 finess:490000775	handicap_enfants	Institut Medico Educatif Bordage Fontaine	ADAPEI 49	2 R des Ecureuils	49300	Cholet	47.04752	-0.86088	02 41 49 17 17		77560997700324
 finess:490000791	handicap_enfants	Institut Medico Pedagogique la Riviere	ADAPEI 49	18 R du Champ Noir	49300	Cholet	47.07035	-0.89694	02 41 62 02 62		77560997700043
@@ -31,7 +31,7 @@ finess:490000841	ehpad	EHPAD Residences au Fil du Loir	EHPAD Residences au Fil d
 finess:490000858	ehpad	EHPAD Jardin des Magnolias	EHPAD Jardin des Magnolias	4 R Cossin de Belletouche	49360	Maulevrier	47.00876	-0.74628	02 41 55 00 11		26490041600019
 finess:490000866	ehpad	EHPAD les Fontaines	EHPAD les Fontaines	R Cherre	49330	Les Hauts d Anjou	47.68049	-0.49060	02 41 69 85 05		26490010100017
 finess:490000874	ehpad	EHPAD Anne de la Girouardiere	Association Anne de la Girouardiere	5 R de la Girouardiere	49150	Bauge en Anjou	47.54060	-0.10435	02 41 89 12 20		77560971200010
-finess:490001765	hopital	Centre Hospitalier de Saumur	CH de Saumur Longue Jumelles	Rte de Fontevraud	49403	Saumur Cedex	47.24579	-0.06540	02 41 53 31 20		26490052300012
+finess:490001765	hopital	Centre Hospitalier de Saumur	CH de Saumur Longue Jumelles	Rte de Fontevraud	49403	Saumur	47.24579	-0.06540	02 41 53 31 20		26490052300012
 finess:490001831	hopital	Chi Lys Hyrome-Lys Haut Layon	Chi Lys Hyrome	70 R Nationale	49310	Lys Haut Layon	47.14534	-0.54090	02 41 75 80 36		26490667800075
 finess:490002037	hopital	Polyclinique du Parc	Polyclinique du Parc	2 Av des Sables	49300	Cholet	47.03882	-0.90037	02 41 63 42 00		80054343100012
 finess:490002086	ehpad	EHPAD les Residences Bocage d'Anjou	Les Residences Bocage d'Anjou	25 R d'Angers	49370	Becon les Granits	47.50334	-0.79843	02 41 22 10 10		26490014300035
@@ -50,7 +50,7 @@ finess:490002250	ehpad	EHPAD Residence les Coquelicots	Residence les Coquelicots
 finess:490002268	ehpad	EHPAD CHU Angers St Nicolas	CHU Angers	14 R de l Abbaye	49100	Angers	47.47434	-0.57368	02 41 73 41 00		26490003600189
 finess:490002276	ehpad	EHPAD Public la Residence les Bords de Sarthe	Mr Publique de Morannes	12 Che de la Pelouse	49640	Morannes sur Sarthe Daumer	47.74977	-0.41538	02 41 42 21 28		26490009300016
 finess:490002284	ehpad	EHPAD du Centre Hospitalier Doue en Anjou	CH de Doue en Anjou	10 R du Chatellier	49310	Lys Haut Layon	47.12017	-0.36286	02 41 83 46 10		26490048100054
-finess:490002292	ehpad	EHPAD les Cordelieres	EHPAD les Cordelieres	Av de la Boire Salee	49135	Les Ponts de Ce Cedex	47.42469	-0.52596	02 41 79 74 00		26490018400013
+finess:490002292	ehpad	EHPAD les Cordelieres	EHPAD les Cordelieres	Av de la Boire Salee	49135	Les Ponts de Ce	47.42469	-0.52596	02 41 79 74 00		26490018400013
 finess:490002300	ehpad	EHPAD Residences les Ligeriennes	EHPAD Residences les Ligeriennes	21 R Maurice Marcot	49170	La Possonniere	47.37595	-0.68898	02 41 72 20 73		26490025900047
 finess:490002342	ehpad	EHPAD Residence des Sources	Residence des Sources	6 R d'Anjou	49230	Sevremoine	47.12396	-0.99113	02 41 64 61 68		26490042400013
 finess:490002359	ehpad	EHPAD Residence du Val d'Oudon - les Charmes	Les Residences du Val d'Oudon	20 R de l'Hommeau	49500	Segre en Anjou Bleu	47.70572	-0.73950	02 41 61 31 40		26490031700050
@@ -61,9 +61,9 @@ finess:490002417	ehpad	EHPAD les Residences Bocage d'Anjou	Les Residences Bocage
 finess:490002425	ehpad	EHPAD Centre Hospitalier Intercommunal Lys Hyrome - Vihiers	Chi Lys Hyrome	70 R Nationale	49310	Lys Haut Layon	47.14534	-0.54090	02 41 75 80 36		26490667800067
 finess:490002458	ehpad	EHPAD les Plaines	EHPAD les Plaines	228 R Elisee Reclus	49800	Trelaze	47.45181	-0.50610	02 41 96 17 41		26490035800013
 finess:490002490	handicap_enfants	Institut Medico Educatif la Monneraie	Alahmi	Rte de Chalonnes	49120	Chemille en Anjou	47.23166	-0.72315	02 41 30 34 55		30079812100020
-finess:490002524	handicap_enfants	Eeap la Tremblaye	Fondation Saint Jean de Dieu	11 Bd Jean Sauvage	49103	Angers Cedex 02	47.48710	-0.55641	02 41 53 04 04		75331332900389
-finess:490002557	handicap_enfants	Institut Medico Educatif la Chalouere	Handicap Anjou	114 R de la Chalouere	49017	Angers Cedex 02	47.48301	-0.53514	02 41 20 11 00		78610351500015
-finess:490002565	handicap_enfants	Institut Medico Educatif Monplaisir	Handicap Anjou	32 Bd Monplaisir	49017	Angers Cedex 02	47.48980	-0.52306	02 41 43 94 76		78610351500080
+finess:490002524	handicap_enfants	Eeap la Tremblaye	Fondation Saint Jean de Dieu	11 Bd Jean Sauvage	49103	Angers	47.48710	-0.55641	02 41 53 04 04		75331332900389
+finess:490002557	handicap_enfants	Institut Medico Educatif la Chalouere	Handicap Anjou	114 R de la Chalouere	49017	Angers	47.48301	-0.53514	02 41 20 11 00		78610351500015
+finess:490002565	handicap_enfants	Institut Medico Educatif Monplaisir	Handicap Anjou	32 Bd Monplaisir	49017	Angers	47.48980	-0.52306	02 41 43 94 76		78610351500080
 finess:490002599	protection	Foyer la Rive Bleue	Association Arpeje 49	5 R Boileau	49100	Angers	47.48103	-0.56515	02 41 36 33 66		78834992600030
 finess:490002623	protection	Centre Parental l'Ilot Familles	Vyv3 Pays de la Loire	3 R Lebas	49000	Angers	47.46275	-0.53803	02 41 88 78 88		84487901502219
 finess:490002631	handicap_adultes	Fh les Residences ADAPEI 49	ADAPEI 49	1 All des Hirondelles	49300	Cholet	47.04520	-0.89975	02 41 49 45 40		77560997700209
@@ -122,10 +122,10 @@ finess:490004215	ehpad	EHPAD Residence Anne de Melun	Association Anne de Melun	1
 finess:490004249	ehpad	EHPAD le Val d'Evre	CIAS du Choletais	9 R de la Quintaine	49340	Trementines	47.12084	-0.78476	02 41 62 40 52		20003163100084
 finess:490007374	handicap_enfants	Service de Soins et d'Education Specialise IME Baune	La Residence Sociale	1869 Rte de Sarrigne	49250	Loire Authion	47.40880	-0.31860	02 41 66 11 88		77572648200109
 finess:490007424	ehpad	EHPAD Vivre Ensemble Rose Giet	Fondation Saint Jean de Dieu	2 R Rose Giet	49120	Chemille en Anjou	47.15784	-0.63845	02 41 49 12 45		75331332900330
-finess:490007432	ehpad	Ass. Maison des Soeurs Ainees Jeanne Delanoue	Ass. Soeurs Ainees Jeanne Delanoue	6 R Francois Bedouet	49426	Saumur Cedex	47.26371	-0.10086	02 41 50 11 37		50299297700012
+finess:490007432	ehpad	Ass. Maison des Soeurs Ainees Jeanne Delanoue	Ass. Soeurs Ainees Jeanne Delanoue	6 R Francois Bedouet	49426	Saumur	47.26371	-0.10086	02 41 50 11 37		50299297700012
 finess:490007473	ehpad	EHPAD Maison Euphrasie Pelletier	Association Monsieur Vincent	9 R Brault	49000	Angers	47.47221	-0.56995	02 41 19 01 01		78566823700353
 finess:490007481	ehpad	EHPAD Saint Charles	Association Monsieur Vincent	1 R de la Meignanne	49100	Angers	47.47649	-0.56690	02 41 48 00 33		78566823700312
-finess:490007515	ehpad	EHPAD Saint Francois	Fondation Partage et Vie	126 R Chevre	49044	Angers Cedex 01	47.45821	-0.54024	02 41 66 66 42		43997564001309
+finess:490007515	ehpad	EHPAD Saint Francois	Fondation Partage et Vie	126 R Chevre	49044	Angers	47.45821	-0.54024	02 41 66 66 42		43997564001309
 finess:490007549	hopital	Centre Regional Basse Vision et Troubles de l'Audition	Vyv3 Pays de la Loire	4 R de l'Abbe Fremond	49100	Angers	47.48327	-0.56237	02 41 36 80 10		84487901502177
 finess:490007556	ehpad	EHPAD Maison de Retraite Sainte Marie	Fassic	2 R du Margat	49100	Angers	47.48497	-0.55934	02 41 36 80 40		83513636700025
 finess:490007614	handicap_adultes	ESAT ADAPEI Cholet	ADAPEI 49	8 R de Sable	49300	Cholet	47.07492	-0.86922	02 41 58 19 21		77560997700332
@@ -138,8 +138,8 @@ finess:490008398	protection	MECS les Ecureuils	Arpep des Pays de Loire	24 Av de 
 finess:490008430	handicap_enfants	Etablissement Enfants Adolescents Polyhandicapes le Bocage	Handicap Anjou	R Rene Hersen	49240	Avrille	47.50227	-0.58331	02 41 96 91 90		78610351500296
 finess:490008604	hopital	Unite de Soins de Longue Duree CHU Angers St Nicolas	CHU Angers	14 R de l'Abbaye	49000	Angers	47.47434	-0.57368	02 41 73 41 00		26490003600197
 finess:490008752	handicap_adultes	Maison d'Acceuil Spécialisée de l'Oudon	Epms de l'Anjou	R du Rocher	49500	Segre en Anjou Bleu	47.69462	-0.80012	02 41 92 60 28		26490253700044
-finess:490008844	ehpad	EHPAD Residence Chanteriviere Centre Hospitalier de Cholet	CH de Cholet	1 R Marengo	49325	Cholet Cedex	47.04242	-0.89911	02 41 49 62 20		26490039000214
-finess:490008851	handicap_adultes	Foyer le Point du Jour	Fassic	49 R Louise Voisine	49601	Beaupreau Cedex	47.20212	-0.98176	02 41 71 31 00		83513636700041
+finess:490008844	ehpad	EHPAD Residence Chanteriviere Centre Hospitalier de Cholet	CH de Cholet	1 R Marengo	49325	Cholet	47.04242	-0.89911	02 41 49 62 20		26490039000214
+finess:490008851	handicap_adultes	Foyer le Point du Jour	Fassic	49 R Louise Voisine	49601	Beaupreau	47.20212	-0.98176	02 41 71 31 00		83513636700041
 finess:490009248	hopital	Centre de Soins de Suite Saint Claude	Vyv3 Pays de la Loire	45 R de la Foucaudiere	49800	Trelaze	47.45733	-0.51263	02 41 20 55 92		84487901503100
 finess:490009669	hopital	Hdj Departement de Soins aux Ados	Chs Cesame Angevin	25 R Beclard	49100	Angers	47.46652	-0.55117	02 41 80 76 61		26490061400415
 finess:490009958	hopital	Hdj Roi Rene	Chs Cesame Angevin	7 Bd du Roi Rene	49000	Angers	47.46850	-0.55789	02 41 80 79 37		26490061400217
@@ -157,7 +157,7 @@ finess:490011491	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:490011558	hopital	Cesame Hdj Cattp - Musset	Chs Cesame Angevin	72 R Lardin de Musset	49000	Angers	47.47436	-0.53890	02 41 80 76 87		26490061400332
 finess:490011715	domicile	SAAD ADMR Vihiersois	ADMR Vihiersois	13 R du Comte de Champagny	49310	Lys Haut Layon	47.14590	-0.53313	02 41 56 92 66		30223907400073
 finess:490011863	domicile	SAAD ADMR Sud Segreen	ADMR Sud Segreen	1 Pl de l'Union	49370	Erdre en Anjou	47.55268	-0.80924	02 41 93 74 97		78622197800095
-finess:490011897	domicile	SAAD CCAS Angers	CCAS Angers	Bd Resistance et Deportation	49020	Angers Cedex 02	47.47130	-0.54693	02 41 86 10 10		26490115800149
+finess:490011897	domicile	SAAD CCAS Angers	CCAS Angers	Bd Resistance et Deportation	49020	Angers	47.47130	-0.54693	02 41 86 10 10		26490115800149
 finess:490011947	domicile	SAAD Angers Proxim'Services	Angers Proxim'Services	10 Sq Dumont d Urville	49000	Angers	47.44406	-0.55710	02 41 20 77 03		39252576200028
 finess:490011970	domicile	SAAD	Coordination Geronto Pays Baugeois	15 Av Legoulz de la Boulaie	49150	Bauge en Anjou	47.53745	-0.09859	02 41 89 14 54		34903349800032
 finess:490011988	protection	Anjou Insertion Jeunes	Apij Prevention Insertion	12 R Votier	49000	Angers	47.46056	-0.56244	02 41 86 48 00		37973936000079
@@ -193,7 +193,7 @@ finess:490014511	domicile	SAAD ADMR Pays Douessin	ADMR Pays Douessin	30 R St Fra
 finess:490014545	domicile	SAAD ADMR le Lion d Angers	ADMR le Lion d Angers	1 Av Phileas Fogg	49220	Le Lion d Angers	47.62357	-0.71724	02 41 95 70 15		30896303200153
 finess:490014560	domicile	SAAD ADMR Longue	ADMR Longue	13 R du Pont Poiroux	49160	Longue Jumelles	47.37439	-0.10855	02 52 21 02 74		78617166000081
 finess:490014644	domicile	SAAD ADMR Rives du Thouet	ADMR Rives du Thouet	139 R d'Anjou	49260	Montreuil Bellay	47.12786	-0.14375	02 41 52 31 05		78617975400068
-finess:490014909	hopital	Clinique de l'Anjou	S.a.S. Clinique de l'Anjou	9 R de l Hirondelle	49044	Angers Cedex 01	47.44448	-0.53880	02 41 44 71 71		44083859700019
+finess:490014909	hopital	Clinique de l'Anjou	S.a.S. Clinique de l'Anjou	9 R de l Hirondelle	49044	Angers	47.44448	-0.53880	02 41 44 71 71		44083859700019
 finess:490014974	domicile	SAAD ADMR Vallon Chemillois	ADMR Vallon Chemillois	2 All Anthonioz de Gaulle	49120	Chemille en Anjou	47.20974	-0.72610	02 41 30 48 06		30089971300121
 finess:490015013	domicile	SAAD ADMR Durtal	ADMR Durtal	27 R St Pierre	49430	Durtal	47.67146	-0.24560	02 41 76 16 12		78615899800108
 finess:490015104	domicile	SAAD ADMR les Mauges	ADMR les Mauges	3 Pl Andre Brossier	49510	Beaupreau en Mauges	47.19544	-0.86754	02 41 30 34 65		32238689700100
@@ -204,7 +204,7 @@ finess:490015351	handicap_enfants	Ditep les Oliviers	Institut Innovation et Parc
 finess:490015385	handicap_enfants	Institut Medico Educatif Paul Gauguin	Handicap Anjou	80 Rte de l'Hermitage	49130	Ste Gemmes sur Loire	47.42672	-0.59082	02 41 95 67 71		78610351500361
 finess:490015583	domicile	Services Soins Infirmiers a Domicile du Centre Mauges	CCAS	24 R Mont de Vie	49600	Beaupreau en Mauges	47.20500	-0.98758	02 41 71 76 85		20005364300041
 finess:490015625	handicap_adultes	Etablissement d'Accueil Non Médicalisé  Maison Perce Neige	Fondation Perce Neige	105 R de Chantemerle	49400	Saumur	47.23343	-0.09942	02 41 83 11 10		78504100500147
-finess:490015740	handicap_adultes	Etablissement d'Accueil Medicalise le Point du Jour	Fassic	49 R Louise Voisine	49601	Beaupreau Cedex	47.20212	-0.98176	02 41 71 31 00		83513636700041
+finess:490015740	handicap_adultes	Etablissement d'Accueil Medicalise le Point du Jour	Fassic	49 R Louise Voisine	49601	Beaupreau	47.20212	-0.98176	02 41 71 31 00		83513636700041
 finess:490015773	handicap_adultes	ESAT Ipolais Angers	Ipolais Ms	34 R du Haut Chene	49000	Angers	47.46844	-0.59954	02 41 48 49 06		40022883900058
 finess:490015906	hopital	Clinique St Leonard	SA Clinique St Leonard	18 R de Belliniere	49800	Trelaze	47.45611	-0.51180	02 41 41 73 73		06220024100032
 finess:490015963	handicap_adultes	Centre d'Activites de Jour la Haie Vive Apahrc Autonome	Apahrc	8 R Cunault	49300	Cholet	47.04771	-0.89562	02 41 49 46 46		32554495500157
@@ -238,14 +238,14 @@ finess:490017472	handicap_adultes	Foyer d'Accueil Medicalise les 3 Rivieres	Hand
 finess:490017480	ehpad	EHPAD Val de Moine	CIAS du Choletais	80 Av du Parc	49300	Cholet	47.04620	-0.84896	02 49 72 02 00		20003163100167
 finess:490017498	handicap_adultes	Maison d'Accueil Specialisee de Briancon	La Residence Sociale	1869 Rte de Sarrigne	49250	Loire Authion	47.40880	-0.31860	02 41 66 11 88		
 finess:490017514	handicap_enfants	Dispositif le Thouet Unité Ditep	Association Regionale les Chesnaies	6 Pl de la Marechalerie	49400	Saumur	47.26987	-0.10427	02 41 53 37 37		78611506300061
-finess:490017753	handicap_enfants	SESSAD Apic'S 49	ADAPEI 49	126 R St Leonard	49018	Angers Cedex 01	47.46288	-0.53578	02 41 88 63 27		77560997700613
+finess:490017753	handicap_enfants	SESSAD Apic'S 49	ADAPEI 49	126 R St Leonard	49018	Angers	47.46288	-0.53578	02 41 88 63 27		77560997700613
 finess:490018686	handicap_enfants	SESSAD Vents d'Ouest	Arpep des Pays de Loire	2 R Adrien Meslier	49170	St Georges sur Loire	47.39847	-0.75353	02 53 57 10 20		43145979100155
-finess:490018777	hopital	SSR les Eumenides Cholet	Ugecam Bretagne et Pays de la Loire	1 R Marengo	49325	Cholet Cedex	47.04242	-0.89911	07 62 70 24 34		42869200800181
-finess:490018785	hopital	SSR les Eumenides Saumur	Ugecam Bretagne et Pays de la Loire	R de Fontevraud	49403	Saumur Cedex	47.24582	-0.06449	02 41 51 38 48		42869200800181
+finess:490018777	hopital	SSR les Eumenides Cholet	Ugecam Bretagne et Pays de la Loire	1 R Marengo	49325	Cholet	47.04242	-0.89911	07 62 70 24 34		42869200800181
+finess:490018785	hopital	SSR les Eumenides Saumur	Ugecam Bretagne et Pays de la Loire	R de Fontevraud	49403	Saumur	47.24582	-0.06449	02 41 51 38 48		42869200800181
 finess:490019148	hopital	Cesame Roger Mises pour Enfants et Adolescents	Chs Cesame Angevin	33 R de la Charnasserie	49000	Angers	47.49091	-0.55435	02 41 80 77 33		26490061400431
 finess:490019247	handicap_enfants	SESSAD du Saumurois les Chesnaies	Association Regionale les Chesnaies	19 Pl de la Poterne	49400	Saumur	47.26423	-0.09965	02 41 53 37 37		
 finess:490019254	handicap_enfants	SESSAD le Gracalou	Association Regionale les Chesnaies	2 R de Moulins Pruniers	49080	Bouchemaine	47.44484	-0.59746	02 41 48 94 94		
-finess:490019601	hopital	Unite Soins Longue Duree Chanteriviere CH de Cholet	CH de Cholet	1 R Marengo	49325	Cholet Cedex	47.04242	-0.89911	02 41 49 60 29		26490039000115
+finess:490019601	hopital	Unite Soins Longue Duree Chanteriviere CH de Cholet	CH de Cholet	1 R Marengo	49325	Cholet	47.04242	-0.89911	02 41 49 60 29		26490039000115
 finess:490019635	ehpad	EHPAD Residence les Trois Moulins	CCAS Ste Gemmes sur Loire	11 R de la Fragonelle	49130	Ste Gemmes sur Loire	47.42603	-0.55842	02 41 44 12 45		26490090300032
 finess:490019643	ehpad	EHPAD la Maison d'Accueil	Association la Maison d'Accueil	9 R du Sacre Coeur	49280	La Seguiniere	47.06484	-0.93598	02 41 56 93 05		30911377700010
 finess:490019668	ehpad	EHPAD Residence la Perriere	Ass Gestion du Logement Foyer	9 R Chambretault	49610	Les Garennes sur Loire	47.40382	-0.48127	02 41 54 66 15		38209429000014
@@ -303,7 +303,7 @@ finess:490021599	domicile	SAAD Latitude Services	Service et Aides a Domicile 49	
 finess:490021615	domicile	SAAD Auton'Home Services	Auton'Home Services	23 Av Gal de Gaulle	49400	Saumur	47.26408	-0.07385	02 41 51 54 32		83753212600021
 finess:490021623	domicile	SAAD Residence Domitys Rosa Gallica	SARL Domitys Centre Ouest	24 Av Maurice Mailfert	49100	Angers	47.49537	-0.57495	02 55 97 00 00		45241477400185
 finess:490021649	domicile	SAAD Adom 49	Adom 49	30 R Georges Clemenceau	49150	Bauge en Anjou	47.54301	-0.10512	02 43 44 41 98		82873073900012
-finess:490021656	domicile	SAAD Domicil +	SAS Domicil Plus	152 Av Gal Patton	49001	Angers Cedex 01	47.47332	-0.59709	02 41 42 74 23		49494253500290
+finess:490021656	domicile	SAAD Domicil +	SAS Domicil Plus	152 Av Gal Patton	49001	Angers	47.47332	-0.59709	02 41 42 74 23		49494253500290
 finess:490021672	domicile	Saa Ainea	Maneo	12 R Delaage	49100	Angers	47.46759	-0.55758	02 52 21 01 19		82765191000024
 finess:490021698	domicile	SAAD Residence Quartier de Vie	SAS Iroise Vie de Brion	24 Grand'Rue	49250	Les Bois d Anjou	47.44179	-0.15689	02 41 97 88 88		83131526200012
 finess:490021714	domicile	SAAD Domicilia	Domicilia SAAD	57 R Nationale	49350	Gennes Val de Loire	47.35026	-0.22646	06 40 71 31 43		82499474300014
@@ -332,7 +332,7 @@ finess:490022704	domicile	SAAD Domaliance Cholet	SARL A2micile Region Centre	2 R
 finess:490022720	domicile	SAAD Montana	SAS Montana Cholet	70 R de Lorraine	49300	Cholet	47.05980	-0.86859	02 41 49 84 00		51911456500020
 finess:490022738	domicile	SAAD Nestor Ad'Age 49	Nestor Ad'Age	6 Av des Calins	49300	Cholet	47.06001	-0.87291	02 41 58 12 83		47820131200277
 finess:490022753	domicile	SAAD Simon de Cyrene	Simon de Cyrene Anjou	47 R Volney	49000	Angers	47.46314	-0.54462	06 73 51 23 66		52021890000030
-finess:490022787	handicap_enfants	Dispositif d'Autorégulation	Association Regionale les Chesnaies	21 R Francois Mauriac	49035	Angers Cedex 01	47.44588	-0.56399	02 41 21 14 80		
+finess:490022787	handicap_enfants	Dispositif d'Autorégulation	Association Regionale les Chesnaies	21 R Francois Mauriac	49035	Angers	47.44588	-0.56399	02 41 21 14 80		
 finess:490022803	handicap_enfants	Unite Passerelle Situations Complexes	La Residence Sociale	1869 Rte de Sarrigne	49140	Loire Authion	47.40880	-0.31860			
 finess:490022811	handicap_adultes	Uphv le Chant des Oiseaux	Fassic	18 Av du Plessis	49110	Montrevault sur Evre	47.29206	-0.98337			
 finess:490022936	domicile	SAAD Association la Residence Sociale Pole Lrs 49	La Residence Sociale	1869 Rte de Sarrigne	49140	Loire Authion	47.40880	-0.31860	02 41 66 11 88		77572648200018
@@ -361,12 +361,12 @@ finess:490023934	domicile	Saa Age et Viesegre en Anjou Bleu	SAS Avs Besancon (Ag
 finess:490023942	domicile	Saa Age et Vie Vezins	SAS Avs Besancon (Ages & Vie)	9 Sq du Chateau	49340	Vezins	47.11804	-0.71587			75051007500062
 finess:490024015	domicile	Saa Domitys les Quernons	SARL Domitys Centre Ouest	68 R Andre Gide	49800	Trelaze	47.45727	-0.47420	02 55 97 81 00		45241477400276
 finess:490024031	handicap_adultes	Plateforme Ressource et d'Accueil Temporaire	Fondation Perce Neige	La Belle Étoile	49320	Brissac Loire Aubance	47.35697	-0.44895			
-finess:490024072	handicap_adultes	Dispositif Jeunes Adultes	Handicap Anjou	8 R Joseph Wresinski	49017	Angers Cedex 02	47.47740	-0.58740			
-finess:490024080	handicap_adultes	Dispositif Jeunes Adultes	Handicap Anjou	8 R Joseph Wresinski	49017	Angers Cedex 02	47.47740	-0.58740			78610351500486
+finess:490024072	handicap_adultes	Dispositif Jeunes Adultes	Handicap Anjou	8 R Joseph Wresinski	49017	Angers	47.47740	-0.58740			
+finess:490024080	handicap_adultes	Dispositif Jeunes Adultes	Handicap Anjou	8 R Joseph Wresinski	49017	Angers	47.47740	-0.58740			78610351500486
 finess:490024270	domicile	Saa Verrois	CCAS Verrieres en Anjou	2 R Bles d Or	49480	Verrieres en Anjou	47.51905	-0.46846	02 41 76 75 41		20005668700037
 finess:490024296	domicile	Saa Residences Val d Erdre Auxence	CCAS	1 R des Grillons	49370	Val d Erdre Auxence	47.51967	-0.88571	02 41 77 40 30		20006621500043
 finess:490024353	handicap_enfants	Ueea Saumur	Association Regionale les Chesnaies		49400	Saumur	47.26013	-0.07550			
-finess:490024429	domicile	Saa Bien Dans SA Maison	Bien Dans SA Maison Maine et Loire	4 R de la Vendee	49458	St Macaire en Mauges Cedex	47.12331	-0.99183			92167391900038
+finess:490024429	domicile	Saa Bien Dans SA Maison	Bien Dans SA Maison Maine et Loire	4 R de la Vendee	49458	St Macaire en Mauges	47.12331	-0.99183			92167391900038
 finess:490024445	domicile	Saa Bien Dans SA Maison	Bien Dans SA Maison Maine et Loire	17 R Nationale	49290	Chalonnes sur Loire	47.35232	-0.76286			92167391900061
 finess:490024452	domicile	Saa Bien Dans SA Maison	Bien Dans SA Maison Maine et Loire	6 R du Comte Hector	49310	Lys Haut Layon	47.14569	-0.53363			92167391900087
 finess:490024460	handicap_adultes	Equipe Mobile Mixte Geronto-Handicap	Epms de l'Anjou	29 R du Rocher	49500	Segre en Anjou Bleu	47.68285	-0.86052			
@@ -381,7 +381,7 @@ finess:490025210	domicile	Saa Espace et Vie	G2l Angers	R Suzanne Michaud	49100	A
 finess:490025293	hopital	Hdj Enfants et Adolescents	CH de Saumur Longue Jumelles	106 R du Mouton	49400	Saumur	47.25193	-0.07848	02 41 40 11 80		26490052300178
 finess:490525011	handicap_enfants	Institut Monteclair	Vyv3 Pays de la Loire	51 R du Vallon	49000	Angers	47.46444	-0.60509	02 41 73 38 18		
 finess:490525029	handicap_enfants	Institut Medico Educatif Beaufort	Epms de l'Anjou	R des Airaults	49250	Beaufort en Anjou	47.44633	-0.24380	02 41 92 60 28		26490253700176
-finess:490529005	hopital	Smr CHU Angers	CHU Angers	4 R Larrey	49933	Angers Cedex 9	47.48095	-0.55443	02 41 35 30 79		26490003600106
+finess:490529005	hopital	Smr CHU Angers	CHU Angers	4 R Larrey	49933	Angers	47.48095	-0.55443	02 41 35 30 79		26490003600106
 finess:490530953	residence	Residence Autonomie les Grillons	CCAS	1 R des Grillons	49370	Val d Erdre Auxence	47.51967	-0.88571	02 41 77 40 30		20006621500027
 finess:490530987	ehpad	EHPAD les Fontaines	EHPAD les Fontaines	3 R Henri IV	49120	Chemille en Anjou	47.21302	-0.59390	02 41 45 43 35		26490033300016
 finess:490531001	ehpad	EHPAD Maison de Retraite St-Joseph	Association Maison de Retraite	Le Bourg	49220	Chenille Champteusse	47.66665	-0.65604	02 41 95 11 01		78834997500011
@@ -394,7 +394,7 @@ finess:490531837	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:490531845	handicap_adultes	Etabl et Service d'Aide par le Travail le Jardin des Plantes	Croix Rouge Francaise	9 R du Pave	49700	Doue en Anjou	47.19903	-0.27374	02 41 40 21 00		77567227209810
 finess:490531860	residence	Residence Autonomie Bellefontaine	CCAS Angers	2 R de la Rame	49100	Angers	47.47080	-0.53787	02 41 87 55 11		26490115800024
 finess:490531886	handicap_adultes	Foyer d'Hebergement Odile Chalopin	Kypseli	21 Rue du Chauffeur	49120	Chemillé-en-Anjou	47.21625	-0.71492	02 41 30 58 67		34040781600396
-finess:490531910	hopital	SSR Centre les Capucins	Association les Capucins	11 Bd Jean Sauvage	49103	Angers Cedex 02	47.48710	-0.55641	02 41 35 15 15		32250500900017
+finess:490531910	hopital	SSR Centre les Capucins	Association les Capucins	11 Bd Jean Sauvage	49103	Angers	47.48710	-0.55641	02 41 35 15 15		32250500900017
 finess:490531951	handicap_adultes	Foyer d'Hebergement l'Abri	Association l'Abri	5 Che des Poiriers	49460	Montreuil Juigne	47.52297	-0.59865	02 41 42 71 12		32370588900042
 finess:490531977	residence	Residence Autonomie Saint Michel	CCAS Angers	87 R Lardin Musset	49100	Angers	47.47411	-0.53856	02 41 43 33 33		26490115800065
 finess:490532025	residence	Residence Autonomie Notre Dame	CIAS du Choletais	7 R Tournerit	49300	Cholet	47.05958	-0.88475	02 41 62 85 79		20003163100126
@@ -412,13 +412,13 @@ finess:490534948	handicap_adultes	Foyer d'Hebergement l'Accueil a Doue la Fontai
 finess:490535135	handicap_adultes	Etabl et Service d'Aide par le Travail du Haut Anjou	Cap Anjou Bleu	Za de la Maison Neuve	49520	Segre en Anjou Bleu	47.69643	-0.95691	02 41 94 73 60		33087473600011
 finess:490535143	handicap_adultes	Fh Kypseli Saint Barthélémy	Kypseli	15 R du Petit Moulin	49124	St Barthelemy d Anjou	47.48301	-0.51172	02 41 34 70 05		34040781600032
 finess:490535606	handicap_adultes	Etablissement d'Accueil Non Médicalisé  la Chevalerie	Association la Chevalerie	Rte d'Andard	49800	Trelaze	47.44624	-0.45814	02 41 18 58 90		77561049600017
-finess:490535648	ehpad	EHPAD Residence Picasso	Vyv3 Pays de la Loire	7 Bd Picasso	49044	Angers Cedex 01	47.45287	-0.52207	02 41 80 92 80		84487901500221
+finess:490535648	ehpad	EHPAD Residence Picasso	Vyv3 Pays de la Loire	7 Bd Picasso	49044	Angers	47.45287	-0.52207	02 41 80 92 80		84487901500221
 finess:490535762	handicap_adultes	Foyer d'Accueil Medicalise Madeleine Rochas	Vyv3 Pays de la Loire	31 R Nationale	49620	Mauges sur Loire	47.36657	-0.93435	02 41 78 59 34		
 finess:490535861	residence	Residence Autonomie les Justices	CCAS Angers	4 R Manet	49000	Angers	47.45495	-0.52607	02 41 44 00 40		26490115800032
 finess:490535952	residence	Residence Autonomie Village du Parc	CCAS Loire Authion	1 R du Parc	49800	Loire Authion	47.45632	-0.39721	02 41 54 90 65		20005746100028
 finess:490535978	residence	Residence Autonomie Louis Marie Cadic	CCAS de Tierce	Rte de Cheffes	49125	Tierce	47.61461	-0.47563	02 41 42 60 88		26490103400027
-finess:490536018	ehpad	EHPAD les Cordeliers du Centre Hospitalier de Cholet	CH de Cholet	54 R Maindron	49325	Cholet Cedex	47.05907	-0.88706	02 41 49 71 51		26490039000032
-finess:490536026	ehpad	EHPAD Residence Gilles de Tyr Centre Hospitalier de Saumur	CH de Saumur Longue Jumelles	Rte de Fontevrault	49403	Saumur Cedex	47.24582	-0.06449	02 41 53 35 80		26490052300046
+finess:490536018	ehpad	EHPAD les Cordeliers du Centre Hospitalier de Cholet	CH de Cholet	54 R Maindron	49325	Cholet	47.05907	-0.88706	02 41 49 71 51		26490039000032
+finess:490536026	ehpad	EHPAD Residence Gilles de Tyr Centre Hospitalier de Saumur	CH de Saumur Longue Jumelles	Rte de Fontevrault	49403	Saumur	47.24582	-0.06449	02 41 53 35 80		26490052300046
 finess:490536042	ehpad	EHPAD Residence Antoine Cristal Centre Hospitalier Saumur	CH de Saumur Longue Jumelles	444 R du Chemin Vert	49400	Saumur	47.24139	-0.07737	02 41 38 38 11		26490052300053
 finess:490536059	ehpad	EHPAD des Etab de Sante Baugeois Vallee Site Bauge	Ets de Sante Baugeois Vallee	9 Che de Rancan	49150	Bauge en Anjou	47.53651	-0.10398	02 41 84 13 84		26490664500025
 finess:490536067	ehpad	EHPAD des Etab de Sante Baugeois Vallee Site de Beaufort	Ets de Sante Baugeois Vallee	14 R de l Hopital	49250	Beaufort en Anjou	47.44063	-0.22347	02 41 57 50 00		26490664500066
@@ -430,15 +430,15 @@ finess:490536158	ehpad	EHPAD du Centre Hospitalier Lucien Boissin	CH de Saumur L
 finess:490536166	ehpad	EHPAD du Centre Hospitalier Layon-Aubance	CH Layon Aubance	12 R Colonel Panaget	49540	Terranjou	47.23366	-0.43180	02 41 83 55 55		26490046500024
 finess:490536182	ehpad	EHPAD Residences les Ligeriennes	EHPAD Residences les Ligeriennes	3 R Adrien Meslier	49170	St Georges sur Loire	47.39807	-0.75358	02 41 39 60 60		26490025900062
 finess:490536190	ehpad	EHPAD Residence du Val d'Oudon - les Tilleuls	Les Residences du Val d'Oudon	1 All des Tilleuls	49500	Segre en Anjou Bleu	47.67528	-0.88463	02 41 92 88 60		26490031700027
-finess:490536208	ehpad	EHPAD des Etablissements Saint Martin de Beaupreau	Fassic	49 R Louise Voisine	49601	Beaupreau Cedex	47.20212	-0.98176	02 41 71 31 00		83513636700041
+finess:490536208	ehpad	EHPAD des Etablissements Saint Martin de Beaupreau	Fassic	49 R Louise Voisine	49601	Beaupreau	47.20212	-0.98176	02 41 71 31 00		83513636700041
 finess:490536216	ehpad	EHPAD Village Sante Saint Joseph	Fassic	18 Av du Plessis	49110	Montrevault sur Evre	47.29206	-0.98337	02 41 63 71 63		83513636700066
 finess:490536471	ehpad	EHPAD Residence Jeanson	Assoc. Catholique Angevine	4 R Biardeau	49000	Angers	47.46281	-0.53920	02 41 66 93 66		82069262200013
 finess:490536489	residence	Residence Autonomie Gregoire Bordillon	CCAS Angers	45 Pl Gregoire Bordillon	49100	Angers	47.47347	-0.56356	02 41 86 00 70		26490115800107
 finess:490536547	ehpad	EHPAD la Cormetiere	CIAS du Choletais	3 R Jules Ladoumegue	49300	Cholet	47.04843	-0.88018	02 41 29 36 02		20003163100068
-finess:490536562	ehpad	EHPAD les Capucins	Association les Capucins	11 Bd Jean Sauvage	49103	Angers Cedex 02	47.48710	-0.55641	02 41 35 15 15		32250500900025
+finess:490536562	ehpad	EHPAD les Capucins	Association les Capucins	11 Bd Jean Sauvage	49103	Angers	47.48710	-0.55641	02 41 35 15 15		32250500900025
 finess:490536570	handicap_adultes	ESAT la Breotiere Bpas_Bapc	Epms de l'Anjou	Rte de Vaulandry	49150	Bauge en Anjou	47.62493	-0.10688	02 41 92 60 28		26490253700192
 finess:490536976	residence	Residence Autonomie Val de l'Isle	CCAS Longuenee-en-Anjou	2 R du Vieux Pre	49770	Longuenee en Anjou	47.51697	-0.66902	02 41 32 78 27		26490250300020
-finess:490537040	hopital	Centre les Capucins - Unite de Soins de Longue Duree	Association les Capucins	11 Bd Jean Sauvage	49103	Angers Cedex 02	47.48710	-0.55641	02 41 35 15 15		32250500900033
+finess:490537040	hopital	Centre les Capucins - Unite de Soins de Longue Duree	Association les Capucins	11 Bd Jean Sauvage	49103	Angers	47.48710	-0.55641	02 41 35 15 15		32250500900033
 finess:490537156	residence	Residence Autonomie Henri Douet	Ass. Log. Foyer du Val d'Ombree	1 R de la Chesnaie	49520	Ombree d Anjou	47.70956	-0.99373	02 41 61 57 67		31500274100017
 finess:490537172	residence	Residence Autonomie la Grande Fontaine	CIAS du Choletais	Bd du 8 Mai 1945	49122	Le May sur Evre	47.13535	-0.89639	02 41 63 25 97		20003163100092
 finess:490537180	residence	Residence Autonomie les Toits Bleus	CCAS de Trelaze	6 R Auguste Chouteau	49800	Trelaze	47.44628	-0.49622	02 41 21 58 58		26490067100027
@@ -447,7 +447,7 @@ finess:490537370	handicap_enfants	SESSAD Di-Tc l'Arboretum	Handicap Anjou	74 R d
 finess:490537578	handicap_adultes	Foyer d'Hebergement la Haie Vive pour Handicapes	Apahrc	1 Sq St Briac	49300	Cholet	47.06415	-0.90078	02 41 49 46 46		32554495500041
 finess:490537594	domicile	Sante Loire Vallee de l'Authion	Anjou Accompagnement	R du Dr Rabilloud	49160	Longue Jumelles	47.37043	-0.10365	02 41 52 16 47		49958639400060
 finess:490537768	hopital	USLD Hopital Intercommunal Lys Hyrome	Chi Lys Hyrome	6 R Saint Gilles	49120	Chemille en Anjou	47.20842	-0.72491	02 41 46 24 24		26490667800059
-finess:490538493	handicap_enfants	Service Education Speciale Soins a Domicile Charlotte Blouin	Vyv3 Pays de la Loire	4 R de l'Abbe Fremond	49105	Angers Cedex 02	47.48327	-0.56237	02 41 36 85 85		
+finess:490538493	handicap_enfants	Service Education Speciale Soins a Domicile Charlotte Blouin	Vyv3 Pays de la Loire	4 R de l'Abbe Fremond	49105	Angers	47.48327	-0.56237	02 41 36 85 85		
 finess:490538550	handicap_adultes	Foyer d'Hebergement Maison de Belle Beille	ADAPEI 49	2 Pl du Chanoine Ballu	49000	Angers	47.47603	-0.58578	02 41 73 11 66		77560997700217
 finess:490538576	ehpad	EHPAD Residence Retraite Lac de Maine	Emera Residence Seniors Lac de Maine	18 Rte d'Angers	49080	Bouchemaine	47.45254	-0.59861	02 41 73 55 00		82505515500022
 finess:490538600	handicap_adultes	Etablissement d'Accueil Non Médicalisé  le Petit Plessis	Cap Anjou Bleu	Le Petit Plessis	49520	Segre en Anjou Bleu	47.70406	-0.94731	02 41 61 73 60		33087473600029
@@ -465,12 +465,12 @@ finess:490539152	handicap_adultes	Kypseli Foyer la Possonniere	Kypseli	18 R de l
 finess:490539178	residence	Residence Autonomie les Joncheres	CCAS Moze sur Louet	7 Promenade du Pré Pelote	49610	Mozé-sur-Louet	47.35730	-0.55362	02 41 45 72 45		26490240400039
 finess:490539186	residence	Residence Autonomie Marcel Lebreton	Khera	24 R Anne Frank	49000	Angers	47.46200	-0.53657	02 41 47 80 61		77560955500435
 finess:490539236	ehpad	EHPAD le Parc de la Plesse	Le Parc de la Plesse	Rte de la Meignanne	49240	Avrille	47.49509	-0.60461	02 41 37 43 00		35179247800015
-finess:490539293	hopital	Centre de Planification du Centre Hospitalier de Cholet	CH de Cholet	1 R de Marengo	49325	Cholet Cedex	47.04169	-0.89753	02 41 49 60 00		26490039000099
+finess:490539293	hopital	Centre de Planification du Centre Hospitalier de Cholet	CH de Cholet	1 R de Marengo	49325	Cholet	47.04169	-0.89753	02 41 49 60 00		26490039000099
 finess:490539301	handicap_adultes	Foyer de Vie Pastel de Loire	Vyv3 Pays de la Loire	2 R des Pastels de Loire	49080	Bouchemaine	47.40915	-0.62726	02 41 37 62 60		84487901502326
 finess:490539368	residence	Residence Autonomie les Rosiers	Centre Communal Action Sociale	2 Av de la Petite Garde	49240	Avrille	47.50693	-0.58950	02 41 34 44 38		26490234700055
 finess:490539376	residence	Residence Autonomie les Jonquilles	La Residence Sociale	1 All des Jonquilles	49250	Loire Authion	47.50069	-0.31980	02 41 45 15 46		77572648200075
 finess:490540218	domicile	ADMR SSIAD Entre Loir et Mayenne	APF France Handicap	2 Av des Erables	49125	Tierce	47.61611	-0.46330	02 41 42 18 18		77568873211159
-finess:490540374	handicap_enfants	SESSAD ADAPEI Segre	ADAPEI 49	12 All des Chenes	49503	Segre Cedex	47.69480	-0.87065	02 41 92 31 00		77560997700241
+finess:490540374	handicap_enfants	SESSAD ADAPEI Segre	ADAPEI 49	12 All des Chenes	49503	Segre	47.69480	-0.87065	02 41 92 31 00		77560997700241
 finess:490540408	residence	Residence Autonomie la Perriere	Ass Gestion du Logement Foyer	9 R Chambretault	49610	Les Garennes sur Loire	47.40382	-0.48127	02 41 54 66 15		38209429000014
 finess:490540416	residence	Residence Autonomie la Grand Maison	Vyv3 Pays de la Loire	5 R Mendes France	49460	Montreuil Juigne	47.52983	-0.61195	02 41 42 71 09		84487901502458
 finess:490540556	domicile	SAAD Saint-Pierre	Association Espace Saint-Pierre	39 Rte de Cholet	49610	Murs Erigne	47.39734	-0.53470	02 41 57 71 39		40390761100012
@@ -484,7 +484,7 @@ finess:490541141	residence	Residence Autonomie le Clos des Lilas	CCAS le Coudray
 finess:490541208	ehpad	EHPAD l'Epinette	CCAS de Somloire	1 R du Bois d'Anjou	49360	Somloire	47.03303	-0.60638	02 41 46 30 31		26490059800022
 finess:490541299	handicap_adultes	Foyer d'Hebergement Arceau Anjou	Vyv3 Pays de la Loire	14 R Louis Boisrame	49000	Angers	47.47789	-0.58465	02 41 22 99 30		77560962100575
 finess:490541497	ehpad	EHPAD Françoise d'Andigne	Association Francoise d'Andigne	4 R Jeanne Rivereau	49620	Mauges sur Loire	47.35734	-0.85930	02 41 22 35 16	accueil@francoisedandigne.fr	52833896500015
-finess:490541679	domicile	Spasad A2s	Anjou Accompagnement	25 Av Jean Xxiii	49010	Angers Cedex 01	47.44908	-0.56482	02 41 66 27 66		49958639400078
+finess:490541679	domicile	Spasad A2s	Anjou Accompagnement	25 Av Jean Xxiii	49010	Angers	47.44908	-0.56482	02 41 66 27 66		49958639400078
 finess:490541687	domicile	Service Soins Infirmiers a Domicile	EHPAD Jardin des Magnolias	4 R Cossin de Belletouche	49360	Maulevrier	47.00876	-0.74628	02 41 55 00 11		26490041600019
 finess:490541695	domicile	Service de Soins Infirmiers a Domicile CH Doue en Anjou	CH de Doue en Anjou	30 R Saint Francois	49700	Doue en Anjou	47.19418	-0.27153	02 41 83 46 10		26490048100039
 finess:490542180	handicap_enfants	SESSAD ADAPEI Cholet	ADAPEI 49	59 R Rene Barjot	49300	Cholet	47.05560	-0.88508	02 41 71 92 22		77560997700654
@@ -494,32 +494,32 @@ finess:490542271	handicap_adultes	Annexe Etabl et Service d'Aide par le Travail 
 finess:490542594	handicap_adultes	Etablissement d'Accueil Non Médicalisé le Pont de Varenne	Association le Pont de Varenne	Dom de la Petite Varenne	49250	Brissac Loire Aubance	47.38491	-0.33273	02 41 57 02 66		38480897800033
 finess:490542669	domicile	Service de Soins a Domicile la Blanchine	Association Aide Sociale aux Anciens	15 R de l'Industrie	49280	La Tessoualle	47.00351	-0.85236	02 41 56 32 97		78621550900021
 finess:490542693	handicap_enfants	Saaais-Safep Monteclair	Vyv3 Pays de la Loire	51 R du Vallon	49000	Angers	47.46444	-0.60509	02 41 73 38 18		
-finess:490542735	handicap_enfants	Centre d'Action Medico Sociale Precoce Polyvalent	Vyv3 Pays de la Loire	4 R Larrey	49933	Angers Cedex 9	47.48095	-0.55443	02 41 73 87 19		
+finess:490542735	handicap_enfants	Centre d'Action Medico Sociale Precoce Polyvalent	Vyv3 Pays de la Loire	4 R Larrey	49933	Angers	47.48095	-0.55443	02 41 73 87 19		
 finess:490542750	handicap_adultes	ESAT Bord de Loire	Vyv3 Pays de la Loire	Pas de la Gratellerie	49130	Ste Gemmes sur Loire	47.41997	-0.58281	02 41 66 21 21		84487901503076
 finess:490542768	handicap_adultes	ESAT ADAPEI Mauges/Loire	ADAPEI 49	Za la Botte Moliere	49620	Mauges sur Loire	47.34759	-0.86296	02 41 77 84 40		77560997700308
-finess:490542792	ehpad	Emera EHPAD la Retraite	La Retraite SA	22 R Saumuroise	49044	Angers Cedex 01	47.45852	-0.53472	02 41 68 76 76		38819583600019
-finess:490542974	handicap_enfants	IEM les Tournesols	Handicap Anjou	114 R de la Chalouere	49017	Angers Cedex 02	47.48301	-0.53514	02 41 60 82 88		78610351500205
+finess:490542792	ehpad	Emera EHPAD la Retraite	La Retraite SA	22 R Saumuroise	49044	Angers	47.45852	-0.53472	02 41 68 76 76		38819583600019
+finess:490542974	handicap_enfants	IEM les Tournesols	Handicap Anjou	114 R de la Chalouere	49017	Angers	47.48301	-0.53514	02 41 60 82 88		78610351500205
 finess:490542982	handicap_adultes	Maison d'Accueil Specialisee la Rogerie	Alahmi	2 R de la Rogerie	49120	Chemille en Anjou	47.27830	-0.73101	02 41 64 26 27		30079812100038
 finess:490543022	handicap_adultes	Kypseli ESAT Bouchemaine	Kypseli	12 R Champ de Montigny	49080	Bouchemaine	47.43805	-0.61362	02 41 77 23 52		34040781600297
 finess:490543055	handicap_adultes	Etablissement et Service d'Aide par le Travail de l'a.P.F.	APF France Handicap	1 R Fresnel	49300	Cholet	47.03190	-0.91953	02 41 58 85 86		77568873211084
 finess:490543089	domicile	SAAD ADMR Coiffes de Mel	ADMR Coiffes de Mel	18 R de la Gibaudiere	49183	St Barthelemy d Anjou Cede	47.48213	-0.50793	02 41 33 48 00		45164081700016
 finess:490543113	handicap_enfants	SESSAD Vents d'Ouest	Arpep des Pays de Loire	5 R des Chesnaies	49100	Angers	47.47423	-0.51582	02 41 25 03 18		43145979100155
-finess:490543154	handicap_enfants	Institut Medico Educative Clairval	ADAPEI 49	9 R du Champ de Foire	49503	Segre Cedex	47.68281	-0.87833	02 41 92 11 42		77560997700100
+finess:490543154	handicap_enfants	Institut Medico Educative Clairval	ADAPEI 49	9 R du Champ de Foire	49503	Segre	47.68281	-0.87833	02 41 92 11 42		77560997700100
 finess:490543295	residence	Residence Autonomie du Valboyer	Association Anne de Melun	2 R du Valboyer	49150	Bauge en Anjou	47.54011	-0.10343	02 41 89 81 51		35185636400028
 finess:490543303	handicap_adultes	Maison d'Accueil Specialisee les Romans	Fondation Saint Jean de Dieu	6 R Roger Tarjon	49400	Saumur	47.25066	-0.11398	02 41 83 22 22		75331332900355
 finess:490543311	domicile	SAAD Viexidom	Viexidom Services	28 Bd Jacques Portet	49000	Angers	47.45090	-0.56125	02 41 86 49 00		87831014300010
-finess:490543329	domicile	Saa Anjou Accompagnement	Anjou Accompagnement	25 Av Jean Xxiii	49010	Angers Cedex 01	47.44908	-0.56482	02 41 66 27 66	accueil@anjouaccompagnement.fr	49958639400094
-finess:490543352	domicile	SAAD Adomi Facil	CIAS du Choletais	Av Maudet	49321	Cholet Cedex	47.05643	-0.87981	02 72 77 22 80		20003163100027
+finess:490543329	domicile	Saa Anjou Accompagnement	Anjou Accompagnement	25 Av Jean Xxiii	49010	Angers	47.44908	-0.56482	02 41 66 27 66	accueil@anjouaccompagnement.fr	49958639400094
+finess:490543352	domicile	SAAD Adomi Facil	CIAS du Choletais	Av Maudet	49321	Cholet	47.05643	-0.87981	02 72 77 22 80		20003163100027
 finess:490543386	domicile	SAAD CCAS les Ponts de Ce	CCAS les Ponts de Ce	7 R Charles de Gaulle	49130	Les Ponts de Ce	47.42459	-0.52480	02 41 70 75 72		26490197600045
 finess:490543402	domicile	SAAD Una	Una du Saumurois	111 R du Mouton	49400	Saumur	47.25220	-0.07850	02 41 51 01 37		78621123500050
 finess:490543477	domicile	SAAD CCAS Trelaze	CCAS de Trelaze		49800	Trelaze	47.44602	-0.46696	02 41 33 74 65		26490067100035
 finess:490543618	handicap_adultes	ESAT Ipolais Hauts d Anjou	Ipolais Ms	Les Hauts d Anjou	49330	Les Hauts d Anjou	47.68098	-0.48834	02 41 33 93 93		40022883900017
 finess:490543626	handicap_adultes	Etablissement d'Accueil Non Medicalise la Rogerie	Alahmi	2 R de la Rogerie	49120	Chemille en Anjou	47.27830	-0.73101	02 41 64 26 27		30079812100038
-finess:490543675	hopital	Centre de Soins Medicaux et de Readaptation de l'Anjou	Centre Smr de l'Anjou	Sq de Lattre de Tassigny	49007	Angers Cedex 01	47.44592	-0.53934	02 41 44 79 73		44984722700013
+finess:490543675	hopital	Centre de Soins Medicaux et de Readaptation de l'Anjou	Centre Smr de l'Anjou	Sq de Lattre de Tassigny	49007	Angers	47.44592	-0.53934	02 41 44 79 73		44984722700013
 finess:490544244	domicile	Services de Soins Infirmiers a Domicile le Bocage	Association le Bocage	5 R de l'Hippodrome	49370	Val d Erdre Auxence	47.51979	-0.88126	02 41 77 44 50		40151252000016
 finess:490544343	handicap_adultes	Etablissement d'Accueil Medicalise Mosaic	Alahmi	23 Rue Fardeau	49400	Saumur	47.25347	-0.08345			
 finess:490544350	handicap_adultes	Maison d'Accueil Specialise Mosaic	Alahmi	23 Rue Fardeau	49400	Saumur	47.25347	-0.08345			
-finess:530000017	hopital	Centre Hospitalier Intercommunal du Haut-Anjou	CH du Haut Anjou	1 Qu G Lefevre	53204	Chateau Gontier Cedex	47.82781	-0.70155	02 43 09 33 33		26530008700011
+finess:530000017	hopital	Centre Hospitalier Intercommunal du Haut-Anjou	CH du Haut Anjou	1 Qu G Lefevre	53204	Chateau Gontier	47.82781	-0.70155	02 43 09 33 33		26530008700011
 finess:530000132	hopital	Hopital S.O. Mayennais :Site de Craon	CH du Sud Ouest Mayennais	3 Rte de Nantes	53400	Craon	47.84846	-0.95713	02 43 09 32 32		26530333900013
 finess:530000397	ehpad	EHPAD la Providence	EHPAD la Providence	11 R Tanquerel de la Panissay	53170	Meslay du Maine	47.94857	-0.55071	02 43 98 40 51		26530030100016
 finess:530002013	ehpad	EHPAD Saint Joseph	CH du Haut Anjou	2 R Lecercler	53200	Chateau Gontier sur Mayenn	47.82423	-0.70606	02 43 09 34 00		26530008700029
@@ -527,7 +527,7 @@ finess:530002328	ehpad	EHPAD Maison de Retraite le Vollier	EHPAD le Vollier	9 R 
 finess:530002336	ehpad	EHPAD Residence Ambroise Pare	EHPAD Residence Ambroise Pare	7 R Ambroise Pare	53230	Cosse le Vivien	47.94723	-0.90768	02 43 98 80 14		26530010300016
 finess:530002401	ehpad	EHPAD Victoire Brielle	EHPAD Victoire Brielle	32 R de Bretagne	53230	Meral	47.96043	-0.98578	02 43 91 46 00		26530009500014
 finess:530002468	ehpad	EHPAD Dr Gehere Lamotte	Residence Dr Gehere Lamotte	17 R de Morannes	53290	St Denis d Anjou	47.78961	-0.44164	02 43 70 52 08		26530019400015
-finess:530003284	handicap_enfants	SESSAD la Maillardiere	ADAPEI 53	8 Bd Robert Buron	53202	Chateau Gontier Cedex	47.82017	-0.71403	02 43 09 12 50		77561400100524
+finess:530003284	handicap_enfants	SESSAD la Maillardiere	ADAPEI 53	8 Bd Robert Buron	53202	Chateau Gontier	47.82017	-0.71403	02 43 09 12 50		77561400100524
 finess:530003326	handicap_adultes	Caaj Foyer de Vie pour Adultes Handicapes	ADAPEI 53	76 R du Lieutenant Morillon	53200	Chateau Gontier sur Mayenn	47.82464	-0.69380	02 43 70 58 58		77561400100391
 finess:530003458	handicap_adultes	Foyer de Vie Oasis	Ekla	Dom de Lancheneil	53970	Nuille sur Vicoin	47.98538	-0.78007	02 43 64 12 80		38305938300216
 finess:530003821	domicile	SAAD ADMR Argentre	ADMR de Argentre	31 R de Parne	53260	Entrammes	47.99967	-0.71581	02 43 68 15 41		30034832300050
@@ -553,11 +553,11 @@ finess:530010032	domicile	SAAD Aap Titi Services	Aap Titi Services	Za du Riblay	
 finess:530010206	domicile	SAAD Vivre Adom Sud Mayenne	Vivre Adom Sud Mayenne	1 Av de Razilly	53200	Chateau Gontier sur Mayenn	47.82551	-0.70782	02 43 07 36 44		92170838400018
 finess:530010545	domicile	Saadf ADMR Argentre	ADMR de Argentre	31 R de Parne	53260	Entrammes	47.99967	-0.71581	02 43 68 15 41		30034832300050
 finess:530010578	domicile	Saadf ADMR Chemaze	ADMR Chemaze	2 R de la Poste	53200	Chemaze	47.78709	-0.77424	02 43 07 52 66		81404131500015
-finess:530028547	handicap_adultes	Etablissement et Service d'Aide par le Travail le Geneteil	ADAPEI 53	15 R Romainville	53202	Chateau Gontier Cedex	47.83295	-0.69234	02 43 09 11 90		77561400100375
+finess:530028547	handicap_adultes	Etablissement et Service d'Aide par le Travail le Geneteil	ADAPEI 53	15 R Romainville	53202	Chateau Gontier	47.83295	-0.69234	02 43 09 11 90		77561400100375
 finess:530029149	handicap_enfants	Institut Medico Educatif la Maillardiere	ADAPEI 53	8 Bd Robert Buron	53200	Chateau Gontier sur Mayenn	47.82017	-0.71403	02 43 70 44 78		77561400100508
 finess:530029313	ehpad	EHPAD Bon Accueil	CCAS de Chemaze	4 R du Bon Accueil	53200	Chemaze	47.78715	-0.77662	02 43 70 21 70		26530063200022
-finess:530029461	handicap_adultes	Foyer d Hebergement du 8 Mai	ADAPEI 53	7 R du 8 Mai 1945	53205	Chateau Gontier Cedex	47.82738	-0.69549	02 43 09 18 30		77561400100409
-finess:530029800	domicile	SAAD CCAS Chateau Gontier	CCAS	23 Pl de la Republique	53204	Chateau Gontier Cedex	47.82636	-0.70698	02 43 09 55 43		20008466300026
+finess:530029461	handicap_adultes	Foyer d Hebergement du 8 Mai	ADAPEI 53	7 R du 8 Mai 1945	53205	Chateau Gontier	47.82738	-0.69549	02 43 09 18 30		77561400100409
+finess:530029800	domicile	SAAD CCAS Chateau Gontier	CCAS	23 Pl de la Republique	53204	Chateau Gontier	47.82636	-0.70698	02 43 09 55 43		20008466300026
 finess:530030147	ehpad	EHPAD les Marronniers Centre Hospitalier du Haut Anjou	CH du Haut Anjou	3 Qu Georges Lefevre	53200	Chateau Gontier sur Mayenn	47.82600	-0.70144	02 43 09 34 30		26530008700037
 finess:530031509	hopital	Centre de Soins de la Brehonniere	Centre de Soins de la Brehonniere	Chateau de la Brehonniere	53230	Astille	47.96717	-0.85084	02 43 98 91 17		33225002600017
 finess:530031616	domicile	Service de Soins Infirmiers a Domicile	CH du Haut Anjou	1 Qu G Lefevre	53200	Chateau Gontier sur Mayenn	47.82781	-0.70155	02 43 09 55 65		26530008700144
@@ -582,7 +582,7 @@ finess:720004746	residence	Residence Autonomie du Parc	CCAS de la Fleche	All de 
 finess:720004795	residence	Logement Foyer Saint Denis	CCAS Sable sur Sarthe	1 Av Cerisay	72300	Sable sur Sarthe	47.83785	-0.34491	02 43 95 37 92		26720027700049
 finess:720004803	residence	Residence Autonomie les Bazinieres	CCAS Sable sur Sarthe	16 Av Nicolay	72300	Sable sur Sarthe	47.83670	-0.31671	02 43 95 07 17		26720027700064
 finess:720005958	ehpad	EHPAD Frere Andre	Alliance Basile Moreau	27 R de Durtal	72300	Precigne	47.76469	-0.32125	02 43 62 21 21		78635049600026
-finess:720005982	ehpad	EHPAD la Providence	Acis-France	32 R de la Beufferie	72203	La Fleche Cedex	47.69409	-0.07606	02 43 94 01 44		40072026400060
+finess:720005982	ehpad	EHPAD la Providence	Acis-France	32 R de la Beufferie	72203	La Fleche	47.69409	-0.07606	02 43 94 01 44		40072026400060
 finess:720006105	protection	MECS les Pleiades	Association Acadea	39 R de la Petite Vitesse	72300	Sable sur Sarthe	47.84183	-0.34511	02 43 62 02 10		78630956700059
 finess:720006113	protection	MECS Jeanne Delanoue	Association Acadea	196 Av Rhin et Danube	72200	La Fleche	47.70025	-0.08789	02 43 45 91 77		78630956700117
 finess:720006410	handicap_enfants	SESSAD du Val de Loir	ADAPEI de la Sarthe	11 R de l'Angebaudiere	72200	La Fleche	47.70764	-0.07475	02 43 48 11 30		77565238101083
@@ -644,7 +644,7 @@ mairie:0810df72-dce9-4549-8187-7cc0ffa688ea	mairie	Mairie de Brossay		19 rue de 
 mairie:0980266f-ab54-4306-a879-71c958e12076	mairie	Mairie de Baugé-en-Anjou		Place de l'Europe	49150	Baugé-en-Anjou	47.54029	-0.10106	02 41 84 12 12	mairie@baugeenanjou.fr	20005270200012
 mairie:0a89b786-53df-41d6-88a7-077bd1f7e8a9	mairie	Mairie de Val-du-Maine		27 rue du Maréchal-Leclerc	53340	Val-du-Maine	47.93288	-0.41689	02 43 98 42 34	mairie@valdumaine.fr	20006367500116
 mairie:0b84f4bd-d2da-4bd2-a5a0-36adca968668	mairie	Mairie de La Chapelle-d'Aligné		25 rue du Maine	72300	La Chapelle-d'Aligné	47.73470	-0.23556	02 43 45 51 67	mairie@lachapelledaligne.com	21720061700017
-mairie:0be19263-78b1-40d7-9ed5-379bf2d57b53	mairie	Mairie de Beaupréau-en-Mauges		Rue Robert-Schuman	49602	Beaupréau-en-Mauges Cedex	47.20894	-0.98145	02 41 71 76 80	accueil@beaupreauenmauges.fr	20005361900017
+mairie:0be19263-78b1-40d7-9ed5-379bf2d57b53	mairie	Mairie de Beaupréau-en-Mauges		Rue Robert-Schuman	49602	Beaupréau-en-Mauges	47.20894	-0.98145	02 41 71 76 80	accueil@beaupreauenmauges.fr	20005361900017
 mairie:0ca39c89-6b53-4fb2-b39c-eb8254aec71e	mairie	Mairie de Juvardeil		9 place de la Mairie	49330	Juvardeil	47.65510	-0.49886	02 41 69 88 80	contact@juvardeil.fr	21490170400012
 mairie:0cb636df-dbc9-4e35-a324-1d105f708b76	mairie	Mairie de Maulévrier		4 Place de la Mairie	49360	Maulévrier	47.00730	-0.74516	02 41 55 00 29	mairie@maulevrier.fr	21490192800017
 mairie:0d6d10db-5bf3-4491-876a-54df5351f0cf	mairie	Mairie de Bouchamps-lès-Craon		3 place de Challonges	53800	Bouchamps-lès-Craon	47.81497	-0.99335	02 43 06 43 13	mairie.bouchamps.les.craon@orange.fr	21530035100016

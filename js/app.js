@@ -5,7 +5,7 @@ import { FILIERES, NIVEAUX, PUBLICS, TYPES, VARIABLES, MODELES_DEFAUT } from './
 import { accueil } from './vues/accueil.js';
 import { trouver, apresTrouver, actionsTrouver, changementsTrouver, saisiesTrouver, envoisTrouver } from './vues/trouver.js';
 import { structures, filtrees, choisies } from './vues/structures.js';
-import { affecterVue, placer, proposer, referents, sel } from './vues/affecter.js';
+import { affecterVue, placer, proposer, referents, sel, apresAffecter } from './vues/affecter.js';
 import { suivre, stagesFiltres } from './vues/suivre.js';
 import { eleves } from './vues/eleves.js';
 import { equipe } from './vues/equipe.js';
@@ -31,6 +31,7 @@ function rendre() {
   remplacer(page, VUES[v][1]());
   document.title = `${VUES[v][0]} - Prostage`;
   if (v === 'trouver') apresTrouver(() => { if (vue() === 'trouver') rendre(); });
+  if (v === 'affecter') apresAffecter(() => { if (vue() === 'affecter') rendre(); });
   if (v !== precedente) { if (precedente) { scrollTo(0, 0); page.focus({ preventScroll: true }); } precedente = v; document.querySelector('.haut [aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); }
   F.rafraichir();
 }

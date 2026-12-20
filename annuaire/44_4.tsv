@@ -1,4 +1,4 @@
-finess:070000013	hopital	Centre Hospitalier de Privas Ardeche	CH de Privas Ardeche	2 Av Pasteur	07007	Privas Cedex	44.73179	4.58740	04 75 20 20 00		26071114800015
+finess:070000013	hopital	Centre Hospitalier de Privas Ardeche	CH de Privas Ardeche	2 Av Pasteur	07007	Privas	44.73179	4.58740	04 75 20 20 00		26071114800015
 finess:070000021	hopital	Centre Hospitalier de Joyeuse	CH des Cevennes Ardechoises	2 R du Bourdary	07260	Joyeuse	44.47874	4.23967	04 75 39 97 30		20008480400034
 finess:070000039	hopital	Centre Hospitalier de Vallon Pont d'Arc	CH de Vallon Pont d'Arc	6 R Louis Claron	07150	Vallon Pont d Arc	44.40560	4.39547	04 75 88 42 50		26070021600013
 finess:070000047	hopital	Centre Hospitalier de Villeneuve de Berg	CH de Villeneuve de Berg	204 R de l'Hopital	07170	Villeneuve de Berg	44.55857	4.49907	04 75 88 80 25		26070025700017
@@ -7,10 +7,10 @@ finess:070000070	hopital	Centre Hospitalier du Cheylard	CH du Cheylard	1 R Ferna
 finess:070000112	hopital	Centre Hospitalier Leopold Ollier	CH des Cevennes Ardechoises	27 Che du Ganivay	07140	Chambonas	44.41391	4.14058	04 75 37 80 00		20008480400067
 finess:070000187	hopital	Centre Hospitalier de Lamastre	CH de Lamastre	5 Av du Docteur Elisee Charra	07270	Lamastre	44.98919	4.57967	04 75 06 15 15		26070010900010
 finess:070000484	hopital	CH Ardeche Meridionale - Vals les Bains	CH Ardeche Meridionale	19 Av Paul Ribeyre	07600	Vals les Bains	44.65617	4.36902	04 75 37 89 89		20001138500024
-finess:070000609	hopital	CH Ardeche Meridionale - Aubenas	CH Ardeche Meridionale	14 Av de Bellande	07205	Aubenas Cedex	44.61323	4.39877	04 75 35 60 60		20001138500016
-finess:070001227	handicap_enfants	Centred'Action Medico Sociale Precoce	Federation des APAJH	15 Avenue de Sierre	07202	Aubenas Cedex	44.62300	4.37801	04 75 34 25 52		78457968202217
+finess:070000609	hopital	CH Ardeche Meridionale - Aubenas	CH Ardeche Meridionale	14 Av de Bellande	07205	Aubenas	44.61323	4.39877	04 75 35 60 60		20001138500016
+finess:070001227	handicap_enfants	Centred'Action Medico Sociale Precoce	Federation des APAJH	15 Avenue de Sierre	07202	Aubenas	44.62300	4.37801	04 75 34 25 52		78457968202217
 finess:070001250	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Association Bethanie	16 R du Bourg	07110	Vinezac	44.53830	4.32575	04 75 36 99 20		39066239300102
-finess:070001748	ehpad	EHPAD Saint Joseph	Association Hospitaliere Sainte Marie	46 Bd Jean Mathon	07204	Aubenas Cedex	44.61355	4.38708	04 75 89 79 50		77563330801833
+finess:070001748	ehpad	EHPAD Saint Joseph	Association Hospitaliere Sainte Marie	46 Bd Jean Mathon	07204	Aubenas	44.61355	4.38708	04 75 89 79 50		77563330801833
 finess:070002639	ehpad	EHPAD la Volane	ADAPEI de l'Ardeche	361 Che du Chapelier	07530	Vallees d Antraigues Asper	44.72080	4.35509	04 75 94 05 40		
 finess:070002928	handicap_adultes	EAM la Vallee Bleue	ADAPEI de l'Ardeche	361 Che du Chapelier	07530	Vallees d Antraigues Asper	44.72080	4.35509	04 75 94 05 40		77622955100341
 finess:070002969	handicap_adultes	MAS les Terrasses des Monts d'Ardeche	CH de Villeneuve de Berg	204 R de l'Hopital	07170	Villeneuve de Berg	44.55857	4.49907	04 75 88 80 26		26070025700058
@@ -22,7 +22,7 @@ finess:070005012	residence	Residence Autonomie/Logement Foyer	Oxance Mutuelles d
 finess:070005046	hopital	CH Drome-Vivarais - Hdj Adulte Guilherand	CH Drome-Vivarais	494 R Jean Moulin	07500	Guilherand Granges	44.93556	4.86305	04 75 81 81 20		26260014100457
 finess:070005061	hopital	Hopital de Jour Adultes Aubenas	Association Hospitaliere Sainte Marie	6 All de Sion	07200	Aubenas	44.61944	4.39647	04 75 35 87 20		77563330800967
 finess:070005145	handicap_enfants	Service d'Education Speciale et de Soins a Domicile	Association Bethanie	5 Av de Boisvignal	07200	Aubenas	44.61465	4.39428	04 75 37 37 15		39066239300144
-finess:070005475	handicap_adultes	Foyer d'Accueil Medicalise Rose des Vents Privas	Association Hospitaliere Sainte Marie	Che de la Bareze	07002	Privas Cedex	44.73177	4.57934	04 75 20 14 35		77563330801494
+finess:070005475	handicap_adultes	Foyer d'Accueil Medicalise Rose des Vents Privas	Association Hospitaliere Sainte Marie	Che de la Bareze	07002	Privas	44.73177	4.57934	04 75 20 14 35		77563330801494
 finess:070005491	handicap_adultes	Foyer de Vie Beauchastel	Croix Rouge Francaise	16 Rte du Vieux Rhone	07800	Beauchastel	44.82153	4.81407	04 75 62 20 44		
 finess:070005517	handicap_enfants	Instiut Medico Educatif	Association Bethanie	7 Av de Saint-Exupery	07000	Privas	44.73398	4.60264	04 75 20 25 61		39066239300177
 finess:070005657	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH de Privas Ardeche	Bd du Montoulon	07000	Privas	44.73325	4.59121	04 75 20 21 00		26071114800106
@@ -41,7 +41,7 @@ finess:070007661	domicile	SAAD Association Sante Autonomie Aubenas	Association S
 finess:070007752	domicile	Service Polyvalent d'Aide et de Soins a Domicile	Association Sante Autonomie	6 R Georges Couderc	07200	Aubenas	44.61719	4.38896			
 finess:070007760	domicile	Service Polyvalent d'Aide et de Soins a Domicile	Association Sante Autonomie	6 R Georges Couderc	07200	Aubenas	44.61719	4.38896			
 finess:070007778	domicile	Service Polyvalent d'Aide et de Soins a Domicile	Association Vivre Chez Soi	6 Rte du Vivarais	07140	Les Vans	44.40662	4.13325			
-finess:070007786	domicile	Service Polyvalent d'Aide et de Soins a Domicile	Mutualite Francaise Sud Rhone-Alpes	Za le Lac	07002	Privas Cedex	44.72165	4.60714			77622946000295
+finess:070007786	domicile	Service Polyvalent d'Aide et de Soins a Domicile	Mutualite Francaise Sud Rhone-Alpes	Za le Lac	07002	Privas	44.72165	4.60714			77622946000295
 finess:070007794	domicile	Service Polyvalent d'Aide et de Soins a Domicile	Ardeche Autonomie a Domicile (Aad)	48 R de la Republique	07130	St Peray	44.94523	4.84257			
 finess:070007802	residence	Etablissements Hebergeant des Personnes Agees	SARL le Cheylard	75 Che les Rives de l'Eyrieux	07160	Le Cheylard	44.91378	4.43290	04 75 20 26 10		51210898600021
 finess:070007893	handicap_adultes	Foyer d'Hebergement Etoile du Berger	ADAPEI de l'Ardeche	R Fourneron	07400	Le Teil	44.54490	4.68213	04 75 69 26 43		
@@ -78,7 +78,7 @@ finess:070780226	hopital	SSR Filieris des Vans	Canssm Filieris	Folcheran	07140	G
 finess:070780234	hopital	Centre SSR le Chateau	Fondation de l'Armee du Salut	210 Che des Bains	07800	St Georges les Bains	44.85628	4.80502	04 75 60 81 72		43196860100333
 finess:070780242	hopital	Clinique la Condamine	SAS KORIAN Sante	6 Imp du Couderc	07330	Thueyts	44.67462	4.22112	04 75 36 49 00		65552024500250
 finess:070780267	handicap_enfants	ITEP  Pont Brillant (Ditep)	Assoc des ITEP de l'Ardeche (a.I.a)	196 Rte Departementale 86	07700	St Marcel d Ardeche	44.32934	4.63661	04 75 04 66 23		52825217400073
-finess:070780317	hopital	Centre Hospitalier Specialise Sainte-Marie Privas	Association Hospitaliere Sainte Marie	19 Crs du Temple	07002	Privas Cedex	44.73287	4.59407	04 75 20 15 15		77563330800058
+finess:070780317	hopital	Centre Hospitalier Specialise Sainte-Marie Privas	Association Hospitaliere Sainte Marie	19 Crs du Temple	07002	Privas	44.73287	4.59407	04 75 20 15 15		77563330800058
 finess:070780333	ehpad	EHPAD le Bosc	CH Ardeche Meridionale	2 Rte de St Andeol de Vals	07600	Vals les Bains	44.66632	4.36904	04 75 88 42 50		20001138500032
 finess:070780424	hopital	Clinique Pasteur	Hopital Prive Drome Ardeche	294 Bd General de Gaulle	07500	Guilherand Granges	44.93424	4.88305	04 75 75 24 24		33672010700018
 finess:070780440	handicap_enfants	Institut Medico Educatif	Federation des Oeuvres Laiques	Le Chateau de Soubeyran	07270	St Barthelemy Grozon	44.95663	4.63091	04 75 06 58 60		77555315900051
@@ -102,7 +102,7 @@ finess:070783212	handicap_adultes	ESAT les Amandiers	Association Bethanie	920 Rt
 finess:070783238	handicap_adultes	ESAT les Chenes Verts	Association Bethanie	335 Che de la Blache	07120	Ruoms	44.44216	4.35094	04 75 39 69 10		39066239300037
 finess:070783246	handicap_adultes	Croix Rouge Francaise-Comite de Valence	Croix Rouge Francaise	1 R Henri Dunant	07800	Beauchastel	44.82200	4.81262	04 75 62 20 44		
 finess:070783261	handicap_adultes	Foyer d'Hebergement les Chenes Verts	Association Bethanie	345 Che de la Blache	07120	Ruoms	44.44189	4.35134	04 75 39 61 66		39066239300045
-finess:070783329	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH Ardeche Meridionale	7 Av de la Gare	07205	Aubenas Cedex	44.61277	4.39355	04 75 35 10 60		20001138500081
+finess:070783329	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH Ardeche Meridionale	7 Av de la Gare	07205	Aubenas	44.61277	4.39355	04 75 35 10 60		20001138500081
 finess:070783436	protection	Foyer Departemental de l'Enfance	Departement de l'Ardeche	15 Av du Vanel	07000	Privas	44.73581	4.60778	04 75 66 76 40		22070001700191
 finess:070783535	ehpad	EHPAD Sainte-Monique Aubenas	Association Sainte Monique	3 Che de Grazza	07200	Aubenas	44.62607	4.37622	04 75 36 54 60		77623378500026
 finess:070783543	ehpad	EHPAD Residence du Lac	Centre Communal d'Action Sociale	Le Village	07470	Le Lac d Issarles	44.82214	4.06217	04 66 46 21 70		26070250100024
@@ -120,7 +120,7 @@ finess:070783691	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependan
 finess:070783709	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Mutualite Francaise Sud Rhone-Alpes	80 R des Higoux	07330	Thueyts	44.67651	4.22005	04 75 36 49 50		77622946000071
 finess:070783824	hopital	Maison de Cure du Montoulon	CH de Privas Ardeche	Av des Anciens Combattants	07000	Privas	44.73521	4.59914	04 75 20 21 00		26071114800114
 finess:070783832	ehpad	EHPAD l'Amitie	CCAS le Pouzin	8 Av Ambroise Croizat	07250	Le Pouzin	44.74909	4.74952	04 75 63 88 11		26071021500047
-finess:070783972	domicile	SAD Daphne Aide et Soins Privas	Mutualite Francaise Sud Rhone-Alpes	Qua Chamaras	07002	Privas Cedex	44.72126	4.61241	04 75 64 54 52		77622946000311
+finess:070783972	domicile	SAD Daphne Aide et Soins Privas	Mutualite Francaise Sud Rhone-Alpes	Qua Chamaras	07002	Privas	44.72126	4.61241	04 75 64 54 52		77622946000311
 finess:070784004	domicile	SAD Daphne Aide et Soins le Teil	Mutualite Francaise Sud Rhone-Alpes	79 Bis Rue Victor Hugo	07400	Le Teil	44.53157	4.68929	04 75 52 14 44		
 finess:070784012	domicile	SAD Daphne Aide et Soins Aubenas	Mutualite Francaise Sud Rhone-Alpes	9 R du Docteur Pargoire	07200	Aubenas	44.61885	4.38389	04 75 93 75 05		
 finess:070784053	ehpad	EHPAD la Bastide du Mont Vinobre	SAS la Bastide du Mont Vinobre	90 R des Ecoles	07200	St Sernin	44.57383	4.38789	04 75 89 96 40		75212384400025
@@ -144,7 +144,7 @@ finess:070784616	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependan
 finess:070784624	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	EHPAD Residence le Beauregard	8 R de l'Hopital	07240	Vernoux en Vivarais	44.89324	4.64447	04 75 58 11 43		26070024000021
 finess:070784632	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH de Villeneuve de Berg	R de l'Hopital	07170	Villeneuve de Berg	44.55812	4.49981	04 75 88 80 25		26070025700025
 finess:070784640	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH Intercommunal Bourg Saint Andeol	R du Chemin Neuf	07220	Viviers	44.48386	4.68828	04 75 52 64 96		20001167400062
-finess:070784699	domicile	SAAD Federation ADMR Ardeche	Federation ADMR de l'Ardeche	19 Imp Jean Monnet	07202	Aubenas Cedex	44.61154	4.39961	04 75 35 10 50		41266515000022
+finess:070784699	domicile	SAAD Federation ADMR Ardeche	Federation ADMR de l'Ardeche	19 Imp Jean Monnet	07202	Aubenas	44.61154	4.39961	04 75 35 10 50		41266515000022
 finess:070784897	hopital	Centre de Post-Cure Croix Bleue Virac	Societe  Francaise de la Croix Bleue	Virac	07150	Labastide de Virac	44.35102	4.40256	04 75 38 60 05		
 finess:070784905	domicile	Service Autonomie À Domicile Ardèche Autonomie À Domicile	Ardeche Autonomie a Domicile (Aad)	48 R de la Republique	07130	St Peray	44.94523	4.84257	04 75 64 64 55		77628320200088
 finess:070784939	hopital	Section Long Sejour de l'Hopital de Villeneuve de Berg	CH de Villeneuve de Berg	R de l'Hopital	07170	Villeneuve de Berg	44.55812	4.49981	04 75 88 80 26		26070025700033
@@ -174,8 +174,8 @@ finess:070786512	domicile	Association Familiale Bourg St Andeol	Association Fami
 finess:070786553	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Oxance Mutuelles de France	Av de la Resistance	07350	Cruas	44.65632	4.77045	04 75 49 62 00		77576184400577
 finess:070786561	residence	Les Terrasses de l'Eyrieux	Mutualite Francaise Sud Rhone-Alpes	Pl de l'Eglise	07360	Les Ollieres sur Eyrieux	44.80681	4.62376	04 75 66 31 62		77622946000279
 finess:070786652	domicile	Service de Soins Infirmiers a Domicile	CCAS Saint Pierreville		07190	St Pierreville	44.81518	4.48821	04 75 66 61 46		26071009000044
-finess:260000013	hopital	Centre Hospitalier de Valence	CH de Valence	179 Bd Marechal Juin	26953	Valence Cedex 9	44.91201	4.90590	04 75 75 75 75		26260013300082
-finess:260000138	hopital	Groupement Hospitalier Portes Provence - Montelimar	Groupement Hospitalier Portes Provence	Qua Beausseret	26216	Montelimar Cedex	44.57449	4.78237	04 75 53 40 00		20006353500021
+finess:260000013	hopital	Centre Hospitalier de Valence	CH de Valence	179 Bd Marechal Juin	26953	Valence	44.91201	4.90590	04 75 75 75 75		26260013300082
+finess:260000138	hopital	Groupement Hospitalier Portes Provence - Montelimar	Groupement Hospitalier Portes Provence	Qua Beausseret	26216	Montelimar	44.57449	4.78237	04 75 53 40 00		20006353500021
 finess:260000393	handicap_enfants	IME Chateau de Milan	IME et S Lorient Milan	R Jules Courmont	26200	Montelimar	44.57005	4.78503	04 75 00 86 40		26261102300058
 finess:260000401	handicap_enfants	IME ADAPEI 26 - Pierrelatte	ADAPEI de la Drome	2 R Comtesse de Segur	26700	Pierrelatte	44.38344	4.70329	04 75 04 06 05		77557345400276
 finess:260000435	handicap_enfants	Dime ADAPEI 26 - Valence	ADAPEI de la Drome	295 Che des Baumes	26000	Valence	44.90364	4.89649	04 75 59 51 64		77557345400417
@@ -184,7 +184,7 @@ finess:260000484	handicap_enfants	Dime Val Brian	APAJH de la Drome	1975 Rte de V
 finess:260000492	handicap_enfants	IME Domaine de Lorient	IME et S Lorient Milan	711 Rte de Monteleger	26760	Monteleger	44.86987	4.92089	04 75 59 52 22		26261102300017
 finess:260000823	hopital	Centre Hospitalier Drome-Vivarais	CH Drome-Vivarais	391 Rte des Rebatieres	26760	Monteleger	44.87747	4.91672	04 75 75 60 60		26260014100010
 finess:260000898	ehpad	EHPAD  les Fleuriades	EHPAD Terre des Vignes	14 du Serre Blanc	26130	St Paul Trois Chateaux	44.34483	4.76665	04 75 96 23 00		20010072500015
-finess:260002019	ehpad	EHPAD les Chenes	Fondation Diaconesses de Reuilly	2 Mte de la Chaffine	26802	Portes les Valence Cedex	44.87874	4.88738	04 75 78 00 71		52150496900242
+finess:260002019	ehpad	EHPAD les Chenes	Fondation Diaconesses de Reuilly	2 Mte de la Chaffine	26802	Portes les Valence	44.87874	4.88738	04 75 78 00 71		52150496900242
 finess:260002068	ehpad	EHPAD les Tourterelles	Maison de Retraite de Grignan	41 R du Grand Faubourg	26230	Grignan	44.42017	4.90462	04 75 46 50 23		26260005900014
 finess:260002209	protection	Maison d'Enfants a Caractere Social le Colombier Loriol	Amape	70 Che de Sarrevin	26270	Loriol sur Drome	44.74849	4.82273	04 75 61 12 20		77557226600028
 finess:260003017	hopital	Clinique Kennedy	Clinique Kennedy	Av John Kennedy	26200	Montelimar	44.55521	4.73608	04 75 00 35 00		66298027500025
@@ -192,9 +192,9 @@ finess:260003249	handicap_adultes	Foyer de Vie ADAPEI 26 - les Oliviers	ADAPEI d
 finess:260003413	handicap_adultes	ESAT Ladapt - Valence	Association Ladapt	73 Bd Pierre Tezier	26000	Valence	44.90706	4.91104	04 75 75 45 51		77569338502216
 finess:260003868	ehpad	Résidence des Coteaux de Marsanne	Maison Accueil Services de Marsanne	2 R de la Gendarmerie	26740	Marsanne	44.64217	4.87578	04 75 52 09 65		45291365000019
 finess:260004049	handicap_adultes	Foyer de Vie les Grands Pins a St Paul 3 Chateaux	ADAPEI de la Drome	3 All des Pins	26130	St Paul Trois Chateaux	44.34279	4.78020	04 75 49 14 90		77557345400391
-finess:260004643	protection	Villa des Adolescents	Sauvegarde Enfance/Adolesc.	7 R Lesage	26003	Valence Cedex	44.91877	4.88492	04 75 42 14 29		77947225700152
+finess:260004643	protection	Villa des Adolescents	Sauvegarde Enfance/Adolesc.	7 R Lesage	26003	Valence	44.91877	4.88492	04 75 42 14 29		77947225700152
 finess:260004650	handicap_adultes	ESAT Alain Boubel Croix-Rouge Francaise	Croix Rouge Francaise	R du Bouquet	26200	Montelimar	44.56583	4.74425	04 75 92 30 60		77567227214901
-finess:260004791	domicile	Aide aux Meres de Famille	Aesio Sante Sud Rhone Alpes	5 R Belle Image	26028	Valence Cedex	44.93412	4.89332	04 75 42 27 27		
+finess:260004791	domicile	Aide aux Meres de Famille	Aesio Sante Sud Rhone Alpes	5 R Belle Image	26028	Valence	44.93412	4.89332	04 75 42 27 27		
 finess:260005186	ehpad	EHPAD de Beauvallon	CH de Valence	7 Montee du Chateau	26800	Beauvallon	44.85678	4.90318	04 75 57 02 89		26260013300090
 finess:260005210	handicap_enfants	Centre d'Action Medico-Sociale Precoce	APAJH de la Drome	6 Pl Alain Bombard	26500	Bourg les Valence	44.95074	4.88838	04 75 82 12 51		38983879800251
 finess:260005228	ehpad	Maison de Retraite EHPAD Maison de l'Automne	Diaconat Protestant Drome-Ardeche	44 R Amblard	26000	Valence	44.92832	4.90148	04 75 78 29 20		77946969100058
@@ -215,7 +215,7 @@ finess:260005624	ehpad	EHPAD St Joseph	Association Habitat et Humanisme Soin	24 
 finess:260005657	handicap_adultes	Foyer d'Hebergement ADAPEI 26 - Octave Delhaye	ADAPEI de la Drome	15 Che des Grezes	26200	Montelimar	44.54788	4.73944	04 75 00 65 00		77557345400235
 finess:260005665	handicap_adultes	Foyer d'Hebergement ADAPEI 26 - Surel	ADAPEI de la Drome	1380 R du Rhone	26320	St Marcel les Valence	44.97487	4.94630	04 75 58 81 47		77557345400151
 finess:260005673	handicap_adultes	ESAT ADAPEI 26 Pierrelatte	ADAPEI de la Drome	7 Av Comtesse de Segur	26700	Pierrelatte	44.38624	4.70353	04 75 04 28 36		77557345400284
-finess:260005681	ehpad	EHPAD la Manoudiere	Groupement Hospitalier Portes Provence	R du Coucourdier	26216	Montelimar Cedex	44.55613	4.74942	04 75 52 00 52		20006353500088
+finess:260005681	ehpad	EHPAD la Manoudiere	Groupement Hospitalier Portes Provence	R du Coucourdier	26216	Montelimar	44.55613	4.74942	04 75 52 00 52		20006353500088
 finess:260006002	handicap_adultes	MAS du Plovier	Ugecam Rhone-Alpes	27 Che Rural du Plovier	26000	Valence	44.95636	4.93924	04 75 82 55 00		42462022700043
 finess:260006036	handicap_adultes	ESAT du Plovier	Ugecam Rhone-Alpes	27 Che Rural du Plovier	26000	Valence	44.95636	4.93924	04 75 82 55 00		42462022700118
 finess:260006168	ehpad	EHPAD Maison de Beauvoir	Groupe Sos Seniors	Che des Ferreints	26780	Allan	44.51467	4.79633	04 75 00 80 40		77561815000855
@@ -223,7 +223,7 @@ finess:260006218	ehpad	EHPAD Mr les Cedres	SARL les Cedres	156 Av Victor Hugo	26
 finess:260006267	hopital	Clinique Generale Valence	Hopital Prive Drome Ardeche	15 R Jacques Delpeuch	26000	Valence	44.90069	4.87751	04 75 75 66 66		33672010700026
 finess:260006283	handicap_adultes	Foyer de Vie le Beal	Association Camphill	675 Che du Beal	26770	Taulignan	44.43274	4.97677	04 75 53 55 33		32112782100015
 finess:260006291	handicap_adultes	Foyer d'Hebergement ADAPEI 26 - le Village	ADAPEI de la Drome	5 R Comtesse de Segur	26700	Pierrelatte	44.38344	4.70329	04 75 00 24 10		77557345400409
-finess:260006341	protection	Les Foyers Matter	Association les Foyers Matter	53 Pl du Fust	26204	Montelimar Cedex	44.55844	4.75486	04 75 92 08 20		30256627800081
+finess:260006341	protection	Les Foyers Matter	Association les Foyers Matter	53 Pl du Fust	26204	Montelimar	44.55844	4.75486	04 75 92 08 20		30256627800081
 finess:260006457	handicap_adultes	Foyer de Vie du Plovier	Ugecam Rhone-Alpes	27 Che Rural du Plovier	26000	Valence	44.95636	4.93924	04 75 82 55 00		42462022700043
 finess:260006465	domicile	SSIAD de Montelimar	Mutualite Francaise Sud Rhone-Alpes	4 All de la Carriere	26200	Montelimar	44.54498	4.75088	04 75 01 00 98		
 finess:260006499	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	CCAS Valence	7 Av de Verdun	26000	Valence	44.93783	4.89720	04 75 78 66 30		26261007400078
@@ -237,7 +237,7 @@ finess:260006994	handicap_adultes	Foyer d'Hebergement les Tilleuls	Ass. les Till
 finess:260008529	handicap_adultes	Foyer Dominique Sartre	APAJH de la Drome	93 R Pierre Corneille	26000	Valence	44.91512	4.88790	04 75 55 25 50		38983879800202
 finess:260008909	handicap_enfants	Service d'Aide a l'Acquisition Autonomie et Intégration Scol	Ass. Pupilles Ens. Pub Sud Rhone Alpes	36 R Gustave Eiffel	26000	Valence	44.92310	4.92405	04 75 58 87 02		40149363000107
 finess:260009139	hopital	USLD CH de Montelimar	Groupement Hospitalier Portes Provence	Qua Beausseret	26200	Montelimar	44.57449	4.78237	04 75 53 40 00		20006353500047
-finess:260009154	hopital	USLD CH de Valence	CH de Valence	179 Bd Marechal Juin	26953	Valence Cedex 9	44.91201	4.90590	04 75 75 75 53		26260013300124
+finess:260009154	hopital	USLD CH de Valence	CH de Valence	179 Bd Marechal Juin	26953	Valence	44.91201	4.90590	04 75 75 75 53		26260013300124
 finess:260009311	ehpad	EHPAD Marie-France Preault - Cite des Aines	CCAS Valence	33 R Edouard Branly	26000	Valence	44.91934	4.89668	04 75 78 42 00		26261007400086
 finess:260009378	domicile	Services d'Aide Menagere en Milieu Rural	Federation ADMR de la Drome	37 R du Vivarais	26320	St Marcel les Valence	44.96417	4.94594	04 75 40 84 36		77942220300066
 finess:260009444	domicile	Service Portage de Repas a Domicile pour Personnes Agees	Acepa		26790	Tulette	44.28654	4.93010	04 75 98 32 23		
@@ -305,7 +305,7 @@ finess:260019948	domicile	Domaliance Valence	Domaliance Valence	377 Av Victor Hu
 finess:260019963	domicile	SAD O2 Valence	SARL O2 Valence	4 R Paul-Henri Charles Spaak	26000	Valence	44.92248	4.93209	02 43 72 02 02		48989839500020
 finess:260020011	handicap_enfants	IME Val Brian Loriol-sur-Drome	APAJH de la Drome	R de la Schwalm	26270	Loriol sur Drome	44.75042	4.81810	04 75 62 71 07		38983879800343
 finess:260020037	handicap_enfants	Arc en Ciel	Ass. Gestion la Providence	130 R Jean Vilar	26000	Valence	44.94265	4.91377	04 75 59 91 83		
-finess:260020078	hopital	Service Neurochirurgie - CHU de Saint-Etienne	CHU de Saint Etienne	179 Bd Marechal Juin	26953	Valence Cedex 9	44.91201	4.90590			26420030400832
+finess:260020078	hopital	Service Neurochirurgie - CHU de Saint-Etienne	CHU de Saint Etienne	179 Bd Marechal Juin	26953	Valence	44.91201	4.90590			26420030400832
 finess:260020094	domicile	SAAD les Jardins d'Arcadie Valence	SAS les Jardins d Arcadie Exploitation	12 Che du Thon	26000	Valence	44.91876	4.90074	04 78 18 66 36		42813070200296
 finess:260020334	domicile	Spasad de Montelimar Eovi	Aesio Sante Sud Rhone Alpes	4 All de la Carriere	26200	Montelimar	44.54498	4.75088			
 finess:260020359	domicile	Spasad de Livron-sur-Drome Eovi	Aesio Sante Sud Rhone Alpes	2 R Comte de Sinard	26250	Livron sur Drome	44.77378	4.84118			
@@ -365,16 +365,16 @@ finess:260023254	domicile	O2 Tricastin	Jjm Services	12 R Louis Xi	26700	Pierrela
 finess:260023320	domicile	SAAD Aide a Domicile Drome Ardeche	Aide a Domicile Drome Ardeche	26 Av Kennedy	26200	Montelimar	44.55588	4.73536			50189444800031
 finess:260023361	hopital	Hopital de Jour de Rehabilitation Psychosociale Montelimar	Association Hospitaliere Sainte Marie	1 Pl du Theatre	26200	Montelimar	44.55681	4.74776			
 finess:260023510	domicile	Azae Pierrelatte	A2micile 26	22 R Louis Xi	26700	Pierrelatte	44.37691	4.69481			95191883800024
-finess:260023759	protection	Villa des Enfants	Sauvegarde Enfance/Adolesc.	7 R Lesage	26003	Valence Cedex	44.91890	4.88413	04 75 43 80 20		77947225700152
+finess:260023759	protection	Villa des Enfants	Sauvegarde Enfance/Adolesc.	7 R Lesage	26003	Valence	44.91890	4.88413	04 75 43 80 20		77947225700152
 finess:260023890	hopital	Pui Had du CH de Crest - Valence	CH de Crest	All Barthelemy Thimonnier	26000	Valence	44.89017	4.89118			
 finess:260024286	hopital	CH de Valence - Smr Geriatrie	CH de Valence	73 Bd Pierre Tezier	26000	Valence	44.90706	4.91104			26260013300082
 finess:260024310	handicap_enfants	SESSAD Tsa APAJH Apeda	APAJH de la Drome	82 All du Concept	26500	Bourg les Valence	44.94534	4.88547			
 finess:260024377	domicile	SAD Domitys l'Abricotine	SARL Domitys Sud Est	27 Che Gaston Reynaud	26000	Valence	44.92628	4.93481			
 finess:260024401	domicile	SAAD Amelis Domiciles Services	SAS Amelis Domicile Services	36 Bd Vauban	26000	Valence	44.93469	4.89512			
-finess:300000023	hopital	CH Ales Cevennes	CH Ales Cevennes	811 Av Dr Jean Goubert	30103	Ales Cedex	44.14510	4.09553	04 66 78 31 11		26300017600010
-finess:300000031	hopital	Centre Hospitalier Louis Pasteur Bagnols sur Ceze	CH Louis Pasteur	Av Alphonse Daudet	30205	Bagnols sur Ceze Cedex	44.15312	4.61358	04 66 79 10 00		26300001000011
-finess:300000056	hopital	Centre Hospitalier Pont Saint Esprit (Hop Proximite)	CH Pont St Esprit	10 R Philippe le Bel	30134	Pont St Esprit Cedex	44.26487	4.64610	04 66 33 40 01		26300004400093
-finess:300000064	hopital	Centre Hospitalier Uzes (Hop Proximite)	CH Uzes	1 Av Marechal Foch	30701	Uzes Cedex	44.01033	4.41975	04 66 63 71 02		26300014300010
+finess:300000023	hopital	CH Ales Cevennes	CH Ales Cevennes	811 Av Dr Jean Goubert	30103	Ales	44.14510	4.09553	04 66 78 31 11		26300017600010
+finess:300000031	hopital	Centre Hospitalier Louis Pasteur Bagnols sur Ceze	CH Louis Pasteur	Av Alphonse Daudet	30205	Bagnols sur Ceze	44.15312	4.61358	04 66 79 10 00		26300001000011
+finess:300000056	hopital	Centre Hospitalier Pont Saint Esprit (Hop Proximite)	CH Pont St Esprit	10 R Philippe le Bel	30134	Pont St Esprit	44.26487	4.64610	04 66 33 40 01		26300004400093
+finess:300000064	hopital	Centre Hospitalier Uzes (Hop Proximite)	CH Uzes	1 Av Marechal Foch	30701	Uzes	44.01033	4.41975	04 66 63 71 02		26300014300010
 finess:300000080	hopital	Centre Hospitalier Specialise en Psychiatrie le MAS Careiron	Chs MAS Careiron	20 Chemin du Paradis	30700	Uzès	44.00769	4.40986	04 66 62 69 00		26300013500016
 finess:300002094	handicap_adultes	Foyer de Vie Lou Ventabren	Asvmt	499 Che du Calvaire	30130	Pont St Esprit	44.26109	4.63450	04 66 39 50 73		77593789900067
 finess:300002102	handicap_adultes	Foyer de Vie les Agarrus	Unapei 30	165 Che de Fache	30200	Bagnols sur Ceze	44.17934	4.61754	04 66 39 89 50		77591588700241
@@ -386,9 +386,9 @@ finess:300003118	ehpad	Oxance EHPAD Jean Justin Bonnefond	Oxance Mutuelles de Fr
 finess:300003159	ehpad	EHPAD Residence Val de Ceze	CH Pont St Esprit	La Verune et Comer	30630	Cornillon	44.21809	4.48635	04 66 50 57 57		26300004400101
 finess:300004058	domicile	SSIAD Pa Centre Hospitalier Pont Saint Esprit	CH Pont St Esprit	R Philippe le Bel	30130	Pont St Esprit	44.26487	4.64610	04 66 90 63 15		26300004400077
 finess:300006939	hopital	Hopital de Jour Enfant Ado la Rose Verte Ales	CH Ales Cevennes	367 Che St Etienne d'Alensac	30100	Ales	44.12791	4.11042	04 66 78 99 83		26300017600036
-finess:300007069	handicap_adultes	MAS de l'Eure Cite Chs le MAS Careiron	Chs MAS Careiron	Che du Paradis	30701	Uzes Cedex	44.00808	4.41145	04 66 62 60 98		26300013500016
+finess:300007069	handicap_adultes	MAS de l'Eure Cite Chs le MAS Careiron	Chs MAS Careiron	Che du Paradis	30701	Uzes	44.00808	4.41145	04 66 62 60 98		26300013500016
 finess:300008729	handicap_adultes	MAS Artes	Artes-les Olivettes	1 Rte de Salindres	30340	St Privat des Vieux	44.15066	4.10125	04 66 86 87 32		77558012900077
-finess:300009248	handicap_adultes	Foyer de Vie les Olivettes	Artes-les Olivettes	26 Bd Charles Peguy	30106	Ales Cedex	44.14109	4.10734	04 66 30 12 40		77558012900135
+finess:300009248	handicap_adultes	Foyer de Vie les Olivettes	Artes-les Olivettes	26 Bd Charles Peguy	30106	Ales	44.14109	4.10734	04 66 30 12 40		77558012900135
 finess:300009529	ehpad	EHPAD Residence l'Euziere	SA l'Euziere	R Youri Gagarine	30480	Cendras	44.15845	4.05421	04 66 56 37 37		49024940600011
 finess:300009578	handicap_enfants	SESSAD les Hamelines	Association les Hamelines	20 Rte des Cevennes	30200	Bagnols sur Ceze	44.16802	4.60385	04 66 33 07 09		77585729500015
 finess:300010089	ehpad	EHPAD Residence Samdo Rochebelle	Assoc Samdo	17 R des Chataigniers	30100	Ales	44.13332	4.07137	04 66 34 76 00		39876364900033
@@ -436,7 +436,7 @@ finess:300018926	domicile	SAAD Aap Services Apef	Aap Services	8 Pl de l'Hotel de
 finess:300018983	domicile	SAAD Cote Sud	Cote Sud	339 Che des Castagnets	30200	St Etienne des Sorts	44.17887	4.71119	04 66 33 02 01		51801301600028
 finess:300019049	domicile	SAD Monservices	Monservices	14 Rte de Mejannes	30340	Rousson	44.18366	4.14844	04 66 43 70 35		50833627800033
 finess:300019080	domicile	SAAD At Home Sphere	At Home Sphere	11 Av Maxime Pascal	30700	Uzes	44.01416	4.42309	02 43 72 02 02		81056706500034
-finess:300019205	ehpad	EHPAD CH Pont Saint Esprit - Residen Notre Dame de la Blache	CH Pont St Esprit	1969 Rte de Carsan	30134	Pont St Esprit Cedex	44.24895	4.61297	04 66 90 39 69		26300004400093
+finess:300019205	ehpad	EHPAD CH Pont Saint Esprit - Residen Notre Dame de la Blache	CH Pont St Esprit	1969 Rte de Carsan	30134	Pont St Esprit	44.24895	4.61297	04 66 90 39 69		26300004400093
 finess:300019460	domicile	SAD ADMR Vallee de la Ceze	Federation Departementale ADMR du Gard	36 Vte de Salindres	30340	St Privat des Vieux	44.15939	4.11780	04 66 78 73 15		31565527400035
 finess:300019981	handicap_enfants	SESSAD APF Site de Bagnols	APF France Handicap	945 Av Vigan-Braquet	30200	Bagnols sur Ceze	44.16191	4.62039	04 66 55 66 66		
 finess:300020435	domicile	SAAD Residence Services Villa Sully Uzes	Residence Services Villa Sully Uzes	11 Av du 8 Mai 1945	30700	Uzes	44.01201	4.41219	04 11 71 75 11		81414950600028
@@ -454,7 +454,7 @@ finess:300022431	domicile	SAD Onela Bien a la Maison	SAS Bien a la Maison	6 Che 
 finess:300023041	hopital	Hdj Adulte Soins Sans Consentement le MAS Chalon Ales	CH Ales Cevennes	51 R des Orangers	30100	Ales	44.13428	4.07146			
 finess:300023371	domicile	SAS Domaliance Ales-A2micile Region Centre	SARL A2micile Region Centre	7 R Taisson	30100	Ales	44.12462	4.07806			
 finess:300780111	hopital	Smr Filieris Maison Sante la Pomarede les Salles du Gardon	Canssm Filieris	R de la Maternite	30110	Les Salles du Gardon	44.21194	4.02077	04 66 54 65 00		77568531600454
-finess:300780137	hopital	Nouvelle Clinique Bonnefon Ales	SAS Nouvelle Clinique Bonnefon	45 Av Carnot	30104	Ales Cedex	44.12147	4.08698	04 66 56 34 00		75361648100028
+finess:300780137	hopital	Nouvelle Clinique Bonnefon Ales	SAS Nouvelle Clinique Bonnefon	45 Av Carnot	30104	Ales	44.12147	4.08698	04 66 56 34 00		75361648100028
 finess:300780525	handicap_enfants	Dime la Barandonne	Adpep 30	479 Chemin de la Barandonne	30130	Pont-Saint-Esprit	44.27148	4.64036	04 66 39 17 74		77557973300129
 finess:300780533	handicap_enfants	Institut Medico-Professionnel les Chataigniers	Assoc Educ et Aide Infirmes Mentaux	35 R Soubeyranne	30100	Ales	44.12478	4.07592	04 66 52 56 49		77584821100014
 finess:300780590	handicap_enfants	Institut Medico-Educatif les Hamelines	Association les Hamelines	20 Rte des Cevennes	30200	Bagnols sur Ceze	44.16802	4.60385	04 66 89 61 14		77585729500015
@@ -469,9 +469,9 @@ finess:300781176	ehpad	EHPAD les Lavandines	Les Lavandines	Lot les Cubieres	3015
 finess:300781184	ehpad	EHPAD les Jardins de la Ceze Saint Ambroix	EHPAD les Jardins de la Ceze	160 Mte de la Frigoule	30500	St Ambroix	44.25028	4.19645	04 66 54 70 00		26300019200058
 finess:300781309	protection	Maison d'Enfants a Caractere Social Foyer St Joseph	Ass. Protection Enfance Danger Moral	3 Av Pierre Coiras	30100	Ales	44.12954	4.08229	04 66 30 09 89		77584827800013
 finess:300781374	protection	Maison d'Enfants a Caractere Social Foyer la Misericorde	Oeuvre de la Misericorde	7 Qua Boissier de Sauvage	30100	Ales	44.12690	4.07583	04 66 30 08 03		77584822900016
-finess:300781390	handicap_adultes	ESAT les Olivettes	Artes-les Olivettes	Bd Charles Peguy	30106	Ales Cedex	44.14091	4.10581	04 66 30 12 40		77558012900119
+finess:300781390	handicap_adultes	ESAT les Olivettes	Artes-les Olivettes	Bd Charles Peguy	30106	Ales	44.14091	4.10581	04 66 30 12 40		77558012900119
 finess:300782216	handicap_adultes	ESAT des Gardons	Unapei 30	1218 Rte de Mazac Bp 4	30340	Salindres	44.16213	4.13983	04 66 56 26 86		77591588700126
-finess:300782364	hopital	Hc Adulte Enf Ado Perinat Soins Sans Consentement Ales	CH Ales Cevennes	811 Av du Dr Jean Goubert	30103	Ales Cedex	44.14510	4.09553	04 66 78 31 11		26300017600069
+finess:300782364	hopital	Hc Adulte Enf Ado Perinat Soins Sans Consentement Ales	CH Ales Cevennes	811 Av du Dr Jean Goubert	30103	Ales	44.14510	4.09553	04 66 78 31 11		26300017600069
 finess:300783438	hopital	Centre de Long Sejour Centre Hospitalier de Bagnols sur Ceze	CH Louis Pasteur	R Jacqueline Bret Andre	30200	Bagnols sur Ceze	44.15602	4.61456	04 66 79 10 11		26300001000110
 finess:300783479	ehpad	EHPAD Notre Dame des Mines	CCAS Molieres sur Ceze	Qua la Frigoule	30410	Molieres sur Ceze	44.26101	4.15839	04 66 24 06 18		26300037400029
 finess:300783552	ehpad	EHPAD Chateau de Montvaillant	Fondation Diaconesses de Reuilly	261 Rte de Gaujac	30140	Boisset et Gaujac	44.04911	4.01156	04 66 34 75 00		52150496900150
@@ -484,14 +484,14 @@ finess:300783818	residence	Residence Autonomie le Soleil	CCAS Uzes	2 Pl Docteur 
 finess:300783891	handicap_adultes	Foyer d'Hebergement les Olivettes	Artes-les Olivettes	26 Bd Charles Peguy	30100	Ales	44.14109	4.10734	04 66 30 12 40		77558012900127
 finess:300784022	domicile	Service Autonomie Aide et Soins a Domicile CCAS d'Ales	CCAS Ales	Rue Baronnie	30100	Alès	44.12528	4.08208	04 66 52 80 00		26300029100157
 finess:300784113	handicap_adultes	ESAT Veronique	Unapei 30	107 Imp Eric Jaulmes	30126	St Laurent des Arbres	44.05797	4.71289	04 66 89 92 46		77591588700340
-finess:300784279	handicap_adultes	Foyer d'Hebergement Bernadette	Unapei 30	25 R Conti	30205	Bagnols sur Ceze Cedex	44.16352	4.61854	04 66 89 25 94		77591588700209
+finess:300784279	handicap_adultes	Foyer d'Hebergement Bernadette	Unapei 30	25 R Conti	30205	Bagnols sur Ceze	44.16352	4.61854	04 66 89 25 94		77591588700209
 finess:300784311	domicile	SSIAD Pa Louis Pasteur CH Bagnols sur Ceze	CH Louis Pasteur	85 Av de Fontresquieres	30200	Bagnols sur Ceze	44.15974	4.60724	04 66 89 20 21		26300001000094
 finess:300784337	domicile	SSIAD Pa les Lavandines	Les Lavandines	Bp 12	30150	Roquemaure	44.05205	4.77878	04 66 90 31 06		26300007700044
 finess:300784501	domicile	SSIAD Pa Filieris St Florent sur Auzonnet	Canssm Filieris	La Cantonnade	30960	St Florent sur Auzonnet	44.23762	4.11414	04 66 25 71 02		77568531600439
 finess:300784725	handicap_enfants	Centre d'Action Medico Sociale Precoce d'Ales	CCAS Ales	11 R Jules Renard	30100	Ales	44.13369	4.09724	04 66 56 76 99		26300029100066
 finess:300785086	ehpad	EHPAD Lou Canto CH Ales Cevennes	CH Ales Cevennes	811 Av du Dr Jean Goubert	30100	Ales	44.14510	4.09553	04 66 78 33 33		26300017600085
 finess:300785094	ehpad	EHPAD les 7 Sources CH de Bagnols sur Ceze	CH Louis Pasteur	5 R Jacqueline Bret Andre	30200	Bagnols sur Ceze	44.15570	4.61438	04 66 79 10 26		26300001000102
-finess:300785136	ehpad	EHPAD Centre Hospitalier Pont Saint Esprit	CH Pont St Esprit	R Philippe le Bel	30134	Pont St Esprit Cedex	44.26487	4.64610	04 66 90 63 00		26300004400036
+finess:300785136	ehpad	EHPAD Centre Hospitalier Pont Saint Esprit	CH Pont St Esprit	R Philippe le Bel	30134	Pont St Esprit	44.26487	4.64610	04 66 90 63 00		26300004400036
 finess:300785144	ehpad	EHPAD les Terrasses de Gisfort	CH Uzes	1 Av Marechal Foch	30700	Uzes	44.01033	4.41975	04 66 63 71 00		26300014300044
 finess:300785185	ehpad	EHPAD Maison de Sante Protestante Ales	Oeuvre de la Msp Ales	5 Imp de la Chadenede	30100	Ales	44.12209	4.08794	04 66 55 50 00		77584816100045
 finess:300785318	ehpad	EHPAD Residence les Magnans	SAS les Magnans	85 R du 19 Mars 1962	30520	St Martin de Valgalgues	44.16027	4.08249	04 66 78 44 44		81528934300015
@@ -500,11 +500,11 @@ finess:300785540	residence	Residence Autonomie l'Auzonnet	Amefpa	Imp des Revoque
 finess:300785888	domicile	SAAD Adar	Adar	1 Esp du Mont Cotton	30200	Bagnols sur Ceze	44.16191	4.62039	04 66 89 66 53		77585782400046
 finess:300786100	residence	Unite Hebergement Temporaire pour Personnes Agees	Assoc Aerium St Emetery	61 Che des Horts	30200	Chusclan	44.14684	4.67750	04 66 89 05 08		77586864900010
 finess:300786126	domicile	SSIAD Pa-Ph Filieris d'Ales	Canssm Filieris	1 Av Marcel Cachiin	30100	Ales	44.11999	4.07864	04 66 56 24 99		77568531600413
-finess:300786548	hopital	Unite de Soins de Longue Duree Centre Hospitalier d'Uzes	CH Uzes	1 Av Marechal Foch	30701	Uzes Cedex	44.01033	4.41975	04 66 63 71 00		26300014300051
+finess:300786548	hopital	Unite de Soins de Longue Duree Centre Hospitalier d'Uzes	CH Uzes	1 Av Marechal Foch	30701	Uzes	44.01033	4.41975	04 66 63 71 00		26300014300051
 finess:300786639	domicile	SSIAD les Jardins de la Ceze St Ambroix	EHPAD les Jardins de la Ceze	160 Mte de la Frigoule	30500	St Ambroix	44.25028	4.19645	04 66 54 70 30		26300019200066
 finess:300787041	domicile	SSIAD Pa Vivadom Autonomie	Vivadom Autonomie	8 Qu Jean Jaures	30100	Ales	44.12203	4.07492	04 66 86 91 90		
 finess:300787066	residence	Residence Autonomie les Arcades	Presence 30 - Ravi	1 R des Bourgades	30350	Lezan	44.01149	4.05136	04 66 78 48 00		51206369400016
-finess:300787173	domicile	SSIAD Pa de l'Uzege	CH Uzes	1 Av Marechal Foch	30701	Uzes Cedex	44.01033	4.41975	04 66 22 66 88		26300014300069
+finess:300787173	domicile	SSIAD Pa de l'Uzege	CH Uzes	1 Av Marechal Foch	30701	Uzes	44.01033	4.41975	04 66 22 66 88		26300014300069
 finess:300787454	domicile	SSIAD Pa Filieris de la Grand Combe	Canssm Filieris	5 R Abbe Masson	30110	La Grand Combe	44.21143	4.02959	04 66 34 47 09		77568531600470
 finess:300787470	ehpad	EHPAD Maurice Larguier (Ex Residence les Pins)	Etab Public Autonome Maurice Larguier	5 Che de la Pinede	30110	La Grand Combe	44.21555	4.02764	04 66 34 15 37		20005047400010
 finess:300787660	protection	Annexe du Foyer Departemental de l'Enfance du Gard	Foyer Depart de l'Enfance de Nimes	21 R Gabriel Alegre	30200	Bagnols sur Ceze	44.15871	4.62257	04 66 89 49 69		26300055600021
@@ -514,7 +514,7 @@ finess:300788627	handicap_enfants	Uema de Bagnols sur Ceze	Association les Hamel
 finess:300788643	domicile	SAAD Association des Familles	Association des Familles	4 Rue Salvador Allende	30100	Alès	44.12528	4.07966			
 finess:430005439	ehpad	Etablissement pour Personnes Agees Dependantes	Maison de Retraite Foyer St Jean	14 Rte du Monastier	43150	Laussonne	44.96934	4.05114	04 71 05 11 95		77913229900016
 finess:840000251	handicap_enfants	Institut Medico Educatif l'Olivier	Ass d'Education Specialisee l'Olivier	106 Che de Bournerau	84170	Monteux	44.02204	4.97693	04 90 60 62 65		77571453800011
-finess:840000483	hopital	Centre Hospitalier Louis Giorgi d'Orange	CH Louis Giorgi d'Orange	Av de Lavoisier	84106	Orange Cedex	44.14530	4.82340	04 90 11 22 22		26840026400068
+finess:840000483	hopital	Centre Hospitalier Louis Giorgi d'Orange	CH Louis Giorgi d'Orange	Av de Lavoisier	84106	Orange	44.14530	4.82340	04 90 11 22 22		26840026400068
 finess:840000533	hopital	Centre Hospitalier Jules Niel de Valreas	CH Jules Niel de Valreas	Crs Tivoli	84600	Valreas	44.38228	4.99195	04 90 28 51 51		26840017300012
 finess:840002083	ehpad	EHPAD les Sept Rivieres	EHPAD les Sept Rivieres	241 R des Eglantiers	84370	Bedarrides	44.03400	4.89614	04 90 33 04 66		20002345500021
 finess:840002091	ehpad	EHPAD Jeanne de Baroncelli	EHPAD Jeanne de Baroncelli	2 R de l'Hopital	84860	Caderousse	44.10418	4.75775	04 90 51 91 19		26840027200012
@@ -533,7 +533,7 @@ finess:840002703	handicap_enfants	SESSAD de Haut Vaucluse APEI	APEI d'Orange	1 A
 finess:840003776	handicap_adultes	ESAT les Amis des Tilleuls	Ass. les Tilleuls-Avadi	57 Rte d'Orange	84600	Valreas	44.37035	4.97704	04 90 28 10 68		32108866800025
 finess:840004303	domicile	SAAD	C.C.a.S.de Monteux	28 Pl des Droits de l Homme	84170	Monteux	44.03434	4.99514	04 90 66 97 03		26840071000011
 finess:840005367	domicile	Service Travailleuse Familiale l'Aide aux Meres de Famille	Aide & Intervention À Domicile	619 Av Rodolphe d Aymard	84100	Orange	44.13247	4.81707	04 90 34 05 03		78324196100011
-finess:840005425	domicile	SAAD CCAS d'Orange	CCAS d'Orange	100 R des Phoceens	84108	Orange Cedex	44.14079	4.80392	04 90 51 47 64		26840074400044
+finess:840005425	domicile	SAAD CCAS d'Orange	CCAS d'Orange	100 R des Phoceens	84108	Orange	44.14079	4.80392	04 90 51 47 64		26840074400044
 finess:840006084	ehpad	EHPAD les Capucins	CH Jules Niel de Valreas	Av Meynard	84600	Valreas	44.37902	4.98889	04 90 28 51 47		26840017300020
 finess:840006175	handicap_adultes	Centre d Aide par le Travail Chateau de Kerchene	APEI Foyer de Kerchene le Fourniller	Che des Canterelles	84840	Lapalud	44.30509	4.68698	04 90 40 30 47		31566889700053
 finess:840006191	ehpad	EHPAD Saint Vincent	Association Maison Saint Vincent	25 Che de la Paix	84350	Courthezon	44.08501	4.88500	04 90 70 70 94		77571409000039
@@ -544,7 +544,7 @@ finess:840006746	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:840006753	handicap_adultes	EANM le Royal	APEI d'Orange	1 Av de Champlain	84100	Orange	44.14229	4.80744	04 90 11 63 55		30364487600094
 finess:840007215	domicile	SAAD CCAS de Sorgues	CCAS de Sorgues		84700	Sorgues	44.00717	4.87785	04 90 39 58 03		
 finess:840007272	domicile	SSIAD de Sorgues	Mutuelles de Vaucluse	75 Bd Salvador Allende	84700	Sorgues	44.00289	4.87843	04 90 83 44 87		78320454800201
-finess:840007587	hopital	CH Louis Giorgi Sld d'Orange	CH Louis Giorgi d'Orange	Av de Lavoisier	84106	Orange Cedex	44.14530	4.82340	04 90 11 22 22		26840026400084
+finess:840007587	hopital	CH Louis Giorgi Sld d'Orange	CH Louis Giorgi d'Orange	Av de Lavoisier	84106	Orange	44.14530	4.82340	04 90 11 22 22		26840026400084
 finess:840007660	ehpad	EHPAD les Allees de Chabrieres	EHPAD de Bollene	980 R Alphonse Daudet	84500	Bollene	44.28461	4.75346			26840032200072
 finess:840007785	ehpad	EHPAD Residence Beau Soleil	Ass du Foyer Residence 3 Age Valreas	38 Imp Beau Soleil	84600	Valreas	44.37928	4.98899	04 90 35 52 12		33022120100016
 finess:840007793	residence	Residence Autonomie le Ronquet	CCAS de Sorgues	350 R du Ronquet	84700	Sorgues	44.00817	4.87573	04 90 39 22 50		26840090000026
@@ -554,7 +554,7 @@ finess:840008049	handicap_enfants	SESSAD les Tournesols	Association Regionale po
 finess:840008429	domicile	SSIAD Entraigues	Fed Dept ADMR Vaucluse	100 Av de Fossombronne	84320	Entraigues sur la Sorgue	44.00088	4.92744	04 90 02 68 62		51783269700018
 finess:840010615	hopital	Hj Cmp Cattg Sorgues	Chs de Montfavet	59 R la Coquille Parc Gentilly	84700	Sorgues	44.00627	4.87734	04 90 03 89 14		
 finess:840011175	hopital	Cmp Cattg Valreas	Chs de Montfavet	2 R Saint Augustin	84600	Valreas	44.38359	4.99125	04 90 03 89 79		26840009000968
-finess:840011381	hopital	CH d'Orange Centre de Planification Familiale	CH Louis Giorgi d'Orange	Crs Pourtoule	84106	Orange Cedex	44.13574	4.81114	04 90 11 22 22		26840026400019
+finess:840011381	hopital	CH d'Orange Centre de Planification Familiale	CH Louis Giorgi d'Orange	Crs Pourtoule	84106	Orange	44.13574	4.81114	04 90 11 22 22		26840026400019
 finess:840011415	ehpad	EHPAD la Deymarde	SAS Sedna France	222 Av de l'Argensol	84100	Orange	44.13509	4.81999	04 90 51 33 90		52827800500012
 finess:840011852	domicile	Service d'Aide Menagere	CCAS de Bedarrides	Gde Rue Charles de Gaulle	84370	Bedarrides	44.04060	4.89762	04 90 33 08 59		26840104900013
 finess:840012173	handicap_adultes	Foyer Occupationnel la Respelido	APEI d'Orange	6 Rte d'Orange	84100	Uchaux	44.18025	4.80134	04 90 11 13 21		30364487600029
@@ -598,7 +598,7 @@ finess:840023451	domicile	SAAD Ages et Vie	SAS Avs Besancon (Ages & Vie)	Lieu Di
 finess:840023485	domicile	SAAD Maisage	Maisage	57 Rte du Lac	84600	Valreas	44.39105	4.99720			91326179800015
 finess:840023774	handicap_adultes	MAS Hors les Murs Arausio	APEI d'Orange	566 Av de Lavoisier	84100	Orange	44.14863	4.82641			
 finess:840023816	handicap_enfants	Uema - Ecole Maternelle les Tamaris	APEI d'Orange	Quartier de l'Ecluse	84500	Bollene	44.28500	4.77099			
-finess:840023964	handicap_enfants	IME Hors les Murs	APEI d'Orange	2 Av Antoine Artaud	84108	Orange Cedex	44.14187	4.80672			
+finess:840023964	handicap_enfants	IME Hors les Murs	APEI d'Orange	2 Av Antoine Artaud	84108	Orange	44.14187	4.80672			
 finess:840024012	domicile	SAAD Azae Orange Nord	A2micile 84	1 R Auguste Lacour	84100	Orange	44.13861	4.80567	04 28 69 34 50		53965650400062
 mairie:0028f394-8012-4902-9773-300d08e9678a	mairie	Mairie de Malbosc		49 rue de la Mairie	07140	Malbosc	44.34714	4.07270	04 75 36 90 40	mairie@malbosc.fr	21070148800012
 mairie:007701df-a20f-4453-b2ad-893c65a90161	mairie	Mairie de Tauriers		1 place des Sarpe-Bruges	07110	Tauriers	44.55229	4.28076	04 75 39 22 07	mairie.tauriers@wanadoo.fr	21070318700018
@@ -778,7 +778,7 @@ mairie:506b3c48-5475-49e5-a2e8-9ccad0a9b2be	mairie	Mairie des Salelles		1 place 
 mairie:50882ee2-6f38-4001-bdd1-6d0d4cacd58b	mairie	Mairie de Potelières		24 place de la Mairie	30500	Potelières	44.22085	4.23711	04 66 24 84 54	mairie.potelieres@wanadoo.fr	21300204100019
 mairie:509611b2-f3ac-4c4d-93ad-ba49cf5b4f63	mairie	Mairie de Pont-Saint-Esprit		70 avenue Gaston-Doumergue	30130	Pont-Saint-Esprit	44.25463	4.64506	04 66 90 34 00	mairie@pontsaintesprit.fr	21300202500012
 mairie:50d94ec7-7412-4451-9dca-78d40d2a1c41	mairie	Mairie de Villeneuve-de-Berg		11 rue Notre-Dame	07170	Villeneuve-de-Berg	44.55682	4.50089	04 75 94 80 09	contact@villeneuvedeberg.fr	21070341900015
-mairie:511ccdf2-629f-4e18-9e2d-ed98724435b6	mairie	Mairie de Saint-Péray		18 place de l'Hôtel-de-Ville-Gérard-Mallen	07131	Saint-Péray Cedex	44.94433	4.84088	04 75 81 77 81	secretariatgeneral@st-peray.com	21070281700011
+mairie:511ccdf2-629f-4e18-9e2d-ed98724435b6	mairie	Mairie de Saint-Péray		18 place de l'Hôtel-de-Ville-Gérard-Mallen	07131	Saint-Péray	44.94433	4.84088	04 75 81 77 81	secretariatgeneral@st-peray.com	21070281700011
 mairie:51dd7ec6-cdd1-4018-b23e-2d113a1c438e	mairie	Mairie de Châteaubourg		2 rue de la Mairie	07130	Châteaubourg	44.99696	4.84427	04 75 40 28 01	chateaubourg07@wanadoo.fr	21070059700011
 mairie:521e2f7b-928d-43d5-8092-de3c3a74e751	mairie	Mairie de Saint-Hippolyte-de-Montaigu		250 Chemin des Sources	30700	Saint-Hippolyte-de-Montaigu	44.04550	4.44078	04 66 03 02 34	mairie.sthippolytedemontaigu@orange.fr	21300262900011
 mairie:521f358f-2b4e-46a8-bd94-bd31fe5a05ee	mairie	Mairie de Labastide-sur-Bésorgues		519 route de la Bésorgues	07600	Labastide-sur-Bésorgues	44.72475	4.30310	04 75 88 22 63	mairie@labastidesurbesorgues.fr	21070112400013
@@ -1013,7 +1013,7 @@ mairie:c6ba2cfe-b2fe-489d-988f-b33726669842	mairie	Mairie de Laurac-en-Vivarais	
 mairie:c6c97508-532b-423b-991f-1b5d7ccca739	mairie	Mairie de Althen-des-Paluds		Place de la Mairie	84210	Althen-des-Paluds	44.00434	4.95882	04 90 62 01 02	mairie@althendespaluds.fr	21840001800014
 mairie:c776c444-ade3-4038-bbc4-865120daa0b9	mairie	Mairie de Coux		430 rue de la Mairie	07000	Coux	44.73286	4.62011	04 75 64 22 04	mairie@coux-ardeche.fr	21070072000019
 mairie:c899b0af-2044-434a-a71c-13e73d522b5d	mairie	Mairie de Guilherand-Granges		1 place des Cinq-Continents	07500	Guilherand-Granges	44.93233	4.87338	04 75 81 35 60	contact@guilherand-granges.fr	21070102500160
-mairie:ca0b6a4b-30a9-46ac-9d5a-efc21ab88ab8	mairie	Mairie de Uzès		1 place du Duché	30701	Uzès Cedex	44.01320	4.42017	04 66 03 48 48	accueil-mairie@uzes.fr	21300334600011
+mairie:ca0b6a4b-30a9-46ac-9d5a-efc21ab88ab8	mairie	Mairie de Uzès		1 place du Duché	30701	Uzès	44.01320	4.42017	04 66 03 48 48	accueil-mairie@uzes.fr	21300334600011
 mairie:ca1117e5-0017-47f5-8633-4b4781fbbd18	mairie	Mairie de Vesseaux		2 place de la Mairie	07200	Vesseaux	44.64277	4.42489	04 75 93 40 15	mairie@vesseaux.fr	21070339300012
 mairie:ca7f26b7-c4ef-45c9-b6f3-17df79d1bce0	mairie	Mairie de Valence		1 place de la Liberté	26000	Valence	44.93320	4.89214	04 75 79 20 00		21260362500014
 mairie:cb18a49a-6b09-432d-92b1-c38986aeabc4	mairie	Mairie de Manas		100 Grand'rue	26160	Manas	44.59916	4.98361	04 75 90 15 31	mairiemanas@orange.fr	21260171000016
@@ -1039,7 +1039,7 @@ mairie:d69d5715-817b-460e-be8a-056a4fbad42e	mairie	Mairie de Champis		30 route d
 mairie:d69e2d2b-47a0-4ca4-b37e-f475d3d8eb8d	mairie	Mairie de Vallabrix		1 place de l'Hôtel-de-Ville	30700	Vallabrix	44.06058	4.47748	04 66 22 58 12	mairie@vallabrix.com	21300337900012
 mairie:d79abf49-05f4-4dba-a76e-a19f864bf075	mairie	Mairie de Saint-Restitut		2 place du Colonel-Bertrand	26130	Saint-Restitut	44.33174	4.78928	04 75 04 71 71	mairie@saintrestitut-mairie.fr	21260326000010
 mairie:d7b96d19-ef61-410c-bc2b-66b4ab825da9	mairie	Mairie de La Souche		1 place du Champ-Clos	07380	La Souche	44.62878	4.20157	04 75 37 90 11	contact@lasouche.fr	21070315300010
-mairie:d881d9e0-f621-419d-a3e3-f7c211ec5db4	mairie	Mairie de Pierrelatte		Avenue Jean-Perrin	26702	Pierrelatte Cedex	44.37710	4.69959	04 75 96 97 00	mairie@ville-pierrelatte.fr	21260235300014
+mairie:d881d9e0-f621-419d-a3e3-f7c211ec5db4	mairie	Mairie de Pierrelatte		Avenue Jean-Perrin	26702	Pierrelatte	44.37710	4.69959	04 75 96 97 00	mairie@ville-pierrelatte.fr	21260235300014
 mairie:d8d04b04-6d83-436e-9a29-2c00fab34a37	mairie	Mairie de Baron		1 place des écoles	30700	Baron	44.04896	4.28113	04 66 22 04 69	mairie@baron30700.com	21300030000011
 mairie:d9081bb9-0e95-4ffe-aca6-45d61c76b544	mairie	Mairie de Valvignères		2 place du Fort	07400	Valvignères	44.50048	4.57434	04 75 52 62 21	mairie.valvigneres@hotmail.com	21070332800018
 mairie:d960c005-7725-4f48-b7df-d886074e4754	mairie	Mairie de Gilhac-et-Bruzac		545 route de Charbonnier	07800	Gilhac-et-Bruzac	44.85770	4.73417	04 75 40 83 89	mairie@gilhac-et-bruzac.fr	21070094400015

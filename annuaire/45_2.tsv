@@ -49,7 +49,7 @@ finess:150783934	residence	Res.Heberg.Temporaire.P.a. la Roseraie	CH de Murat	4 
 finess:150783959	handicap_adultes	EAM Centre Genevieve Champsaur	Ass. Genevieve Champsaur-Nafsep (Agcn)	Rte de Condat	15400	Riom Es Montagnes	45.28611	2.66879	04 71 67 45 45		51303262300011
 finess:190000034	hopital	Hopital Local de Bort-les-Orgues	Hopital Local Bort-les-Orgues	190 R Gustave Parre	19110	Bort les Orgues	45.39272	2.49730	05 55 46 33 33		26190280300012
 finess:190000083	ehpad	EHPAD Neuvic	EHPAD de Neuvic	1 Che de la Grive	19160	Neuvic	45.38040	2.26852	05 55 46 18 20		26191480800017
-finess:190000091	hopital	Centre Hospitalier d'Ussel	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel Cedex	45.54422	2.31274	05 55 96 40 00		26192750300019
+finess:190000091	hopital	Centre Hospitalier d'Ussel	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel	45.54422	2.31274	05 55 96 40 00		26192750300019
 finess:190000182	handicap_enfants	Institut Medico-Educatif la Peyrotte	Adpep de la Correze	36 R des Peyrottes	19200	Ussel	45.55145	2.30813	05 55 72 21 70		77796706800092
 finess:190000190	handicap_adultes	Foyer Occupationnel	Etab Public Dptal Autonome Correze	1 Pl du Vieux Chene	19220	Servieres le Chateau	45.13268	2.02175	05 55 28 55 00		26192582000027
 finess:190000711	hopital	Centre Hospitalier du Pays d'Eygurande Monestier-Merlines	Asso de Gestion du CH Pays Eygurande	La Cellette	19340	Monestier Merlines	45.63913	2.51066	05 55 94 32 07		77556684700023
@@ -61,7 +61,7 @@ finess:190002220	handicap_enfants	Centre d'Accueil Peyrelevadois pour Enfants Pe
 finess:190002436	handicap_enfants	ITEP de Liginiac	MSA Services Limousin	Le Bourg	19160	Liginiac	45.41321	2.33193	05 55 93 42 55		50965224400054
 finess:190002451	handicap_adultes	ESAT Ateliers la Source	Fondation Jacques Chirac	2 Rte de Beaune	19290	Sornac	45.67352	2.18740	05 55 94 61 20		49384425200087
 finess:190002568	handicap_adultes	Maison d'Accueil Specialisee	Etab Public Dptal Autonome Correze	1 Pl du Vieux Chene	19220	Servieres le Chateau	45.13268	2.02175	05 55 28 55 00		26192582000019
-finess:190002717	hopital	Unite de Soins de Longue Duree Ussel	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel Cedex	45.54422	2.31274	05 55 96 40 00		26192750300050
+finess:190002717	hopital	Unite de Soins de Longue Duree Ussel	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel	45.54422	2.31274	05 55 96 40 00		26192750300050
 finess:190002725	hopital	Unite Soins Longue Duree de Bort-les-Orgues	Hopital Local Bort-les-Orgues	190 R Gustave Parre	19110	Bort les Orgues	45.39272	2.49730	05 55 46 33 33		26190280300020
 finess:190002733	ehpad	EHPAD de l'Hopital Local de Bort les Orgues	Hopital Local Bort-les-Orgues	190 R Gustave Parre	19110	Bort les Orgues	45.39272	2.49730	05 55 46 33 33		26190280300038
 finess:190002972	domicile	SSIAD ADMR Bort les Orgues	Asso Aide Dom Milieu Rural Bort	771 Bd Jean Jaures	19110	Bort les Orgues	45.39641	2.49183	05 55 96 76 01		33484765400020
@@ -74,7 +74,7 @@ finess:190003913	handicap_adultes	Maison d'Accueil Specialisee les Tilleuls	Fond
 finess:190003921	handicap_adultes	EANM Foyer les Tamaris	Fondation Jacques Chirac	1 Rte de Beaune	19290	Sornac	45.67500	2.18551	05 55 94 60 33		49384425200111
 finess:190004028	ehpad	Etab Hebergeant des Personnes Agees Dependantes	CCAS de Sornac	2 Rte de l'Etang	19290	Sornac	45.66982	2.18952	05 55 94 62 76		26192610900024
 finess:190004036	ehpad	EHPAD Egletons	Ass Gest Mais Ret Egletons	6 R du Cardinal Fabri	19300	Egletons	45.40619	2.04006	05 55 93 00 03		77793405000017
-finess:190004119	ehpad	EHPAD Residence les Ecureuils	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel Cedex	45.54422	2.31274	05 55 96 40 20		26192750300027
+finess:190004119	ehpad	EHPAD Residence les Ecureuils	Centre Hospitalier d'Ussel	2 Av du Docteur Roullet	19208	Ussel	45.54422	2.31274	05 55 96 40 20		26192750300027
 finess:190004135	handicap_adultes	EANM Centre d'Habitat de Sornac	Fondation Jacques Chirac	2 Rte de Beaune	19290	Sornac	45.67352	2.18740	05 55 94 43 60		49384425200152
 finess:190004143	handicap_adultes	EANM Ctre Habitat le Vallon de Fouleix	Fondation Jacques Chirac	15 Rte de la Courtine	19340	Eygurande	45.66175	2.44561	05 55 46 17 00		49384425200079
 finess:190004176	handicap_adultes	ESAT ADAPEI le Theil	ADAPEI  Correze	Zi le Theil	19200	Ussel	45.55667	2.32081	05 55 46 01 25		77556664900130
@@ -109,7 +109,7 @@ finess:190011411	handicap_adultes	Foyer d'Accueil Medicalise	Fondation Jacques C
 finess:190011684	hopital	Unite de Soins l'Atrium	Asso de Gestion du CH Pays Eygurande	Rte d'Eygurande	19340	Monestier Merlines	45.65503	2.46576	05 55 94 12 05		77556684700080
 finess:190011775	handicap_enfants	SESSAD Ripi Esi	Fondation Jacques Chirac	2 Av Pre Pascal	19200	Ussel	45.54541	2.31405	05 44 40 64 00		49384425200319
 finess:190012534	handicap_enfants	SESSAD Limarel	MSA Services Limousin	Le Bourg	19160	Liginiac	45.41321	2.33193	05 55 93 42 55		50965224400153
-finess:190012682	hopital	Unite d'Hospitalisation Psychiatrique - Ussel	Asso de Gestion du CH Pays Eygurande	2 Av Docteur Roullet	19208	Ussel Cedex	45.54445	2.31320	05 55 96 43 11		77556684700171
+finess:190012682	hopital	Unite d'Hospitalisation Psychiatrique - Ussel	Asso de Gestion du CH Pays Eygurande	2 Av Docteur Roullet	19208	Ussel	45.54445	2.31320	05 55 96 43 11		77556684700171
 finess:190012773	domicile	SAAD Callunae	E.V. SAD	R de la Grande Emanee	19250	Meymac	45.53797	2.13367	05 55 95 11 51		82404608000027
 finess:190013086	domicile	Service d'Aide a Domicile Profession Domicile	Profession Domicile	61 Av Carnot	19200	Ussel	45.54988	2.31217	05 55 72 88 38		48443161400029
 finess:190013912	domicile	SAD Ohsmose Ussel	Ohsmose	23 Av Carnot	19200	Ussel	45.54794	2.31080	05 55 72 10 97		10014826100520

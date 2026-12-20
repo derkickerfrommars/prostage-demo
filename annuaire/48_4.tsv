@@ -1,4 +1,4 @@
-finess:100000090	hopital	Centre Hospitalier de Troyes	Centre Hospitalier de Troyes	101 Av Anatole France	10003	Troyes Cedex	48.27990	4.06881	03 25 49 49 49		26100002000014
+finess:100000090	hopital	Centre Hospitalier de Troyes	Centre Hospitalier de Troyes	101 Av Anatole France	10003	Troyes	48.27990	4.06881	03 25 49 49 49		26100002000014
 finess:100000108	hopital	Etablissement Public de Sante Mentale de l'Aube	Epsma	3 Av Bauffremont	10500	Brienne le Chateau	48.39165	4.52069	03 25 92 36 36		26100001200011
 finess:100000116	hopital	Centre Hospitalier de Bar sur Aube	Hopital Local Bar sur Aube	2 R Gaston Cheq	10200	Bar sur Aube	48.23129	4.71497	03 25 27 09 97		26100736300011
 finess:100000124	hopital	Polyclinique  Montier la Celle	SAS Polyclinique Montier la Celle	17 R Baltet	10120	St Andre les Vergers	48.28502	4.05729	03 25 75 94 66		33956422100028
@@ -60,7 +60,7 @@ finess:100006295	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:100006337	domicile	Service d'Auxiliaires de Vie pour Handicapes	Asimat	3 Bd du Premier Ram	10000	Troyes	48.29770	4.07396	03 25 43 34 55		78035014600111
 finess:100006444	hopital	Unite de Soins de Longue Duree CH Troyes	Centre Hospitalier de Troyes	R de la Marne	10000	Troyes	48.27857	4.07216	03 25 49 49 49		26100002000105
 finess:100006493	hopital	Section Moyen Sejour - CH de Troyes	Centre Hospitalier de Troyes	R de la Marne	10000	Troyes	48.27857	4.07216	03 25 49 49 49		26100002000105
-finess:100006501	protection	Foyer l'Oree du Bois	Action Jeunesse de l'Aube	63 R Etienne Pedron	10012	Troyes Cedex	48.30926	4.07472	03 25 80 10 91		78030889600049
+finess:100006501	protection	Foyer l'Oree du Bois	Action Jeunesse de l'Aube	63 R Etienne Pedron	10012	Troyes	48.30926	4.07472	03 25 80 10 91		78030889600049
 finess:100006535	ehpad	Établissement d'Hébergement pour Personnes Âgées Dépendantes	Ass Bréviandes Accueil Social	21 R des Ecoles	10450	Breviandes	48.25697	4.09742	03 25 75 18 34		34879998200015
 finess:100006543	handicap_adultes	Residence les Pres	APEI Aube	1 R des Prairies	10410	St Parres aux Tertres	48.30359	4.10550	03 25 80 24 30		77555526100145
 finess:100006568	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Villa du Tertre	2 Mail Paul Gauguin	10410	St Parres aux Tertres	48.30183	4.11266	03 25 41 61 00		52867769300020
@@ -91,7 +91,7 @@ finess:100007707	handicap_enfants	Centre d'Acc Jour pour Enf Polyhand les Parpai
 finess:100007988	domicile	SSIAD de Brienne le Chateau	Epsma	16 R de Montbreton	10500	Brienne le Chateau	48.39323	4.52530	03 25 92 84 25		
 finess:100008259	domicile	Association de Services aux Personne du Barsequanais (Aspb)	Assoc de Sces aux Pers du Barsequanais	29 R du 14 Juillet	10110	Bar sur Seine	48.11186	4.37887	03 25 38 44 94		43812451300039
 finess:100008267	handicap_adultes	La Fontaine de l'Orme	Epsma	Rte d'Epagne	10500	Brienne le Chateau	48.38885	4.52129	03 25 92 57 51		26100001200375
-finess:100008275	ehpad	Établissement d'Hébergement pour Personnes Âgées Dépendantes	Association Arpavie	3 All Georges Bedez	10603	La Chapelle St Luc Cedex	48.31277	4.05114	03 25 71 53 61		81779709500145
+finess:100008275	ehpad	Établissement d'Hébergement pour Personnes Âgées Dépendantes	Association Arpavie	3 All Georges Bedez	10603	La Chapelle St Luc	48.31277	4.05114	03 25 71 53 61		81779709500145
 finess:100008309	domicile	Service Aide et Accompagnement a Domicile du CCAS Bar /Aube	CCAS de Bar-sur-Aube	Pl Carnot	10200	Bar sur Aube	48.23310	4.70605	03 25 27 39 55		26100031900044
 finess:100008325	ehpad	Établissement d'Hébergement pour Personnes Âgées Dépendantes	Medotels	39 Av Pasteur	10000	Troyes	48.30095	4.06440	03 25 49 02 22		42121627600368
 finess:100008416	handicap_adultes	Lieu de Vie pour Handicapes Mentaux Vieillissants	Ass Bréviandes Accueil Social	19 R des Ecoles	10450	Breviandes	48.25710	4.09729	03 25 75 18 34		34879998200015
@@ -136,7 +136,7 @@ finess:100011162	domicile	Service Aide Accompagnement a Domicile Pleine Vie Serv
 finess:100011204	domicile	Service d'Aide et Accompagnement a Domicile Senior Compagnie	Cec Compagnie	66 Bd Blanqui	10000	Troyes	48.30493	4.05298	03 25 40 67 00		79474884800031
 finess:100011220	domicile	Service d'Aide a Domicile Domaliance Troyes	A2micile 10	21 R du Chateau des Chouettes	10440	La Riviere de Corps	48.28527	4.02320	06 31 45 47 09		78865543900057
 finess:100011246	domicile	SAAD Saveurs de Vie	Saveurs de Vie	54 R de la Croix Blanche	10120	St Andre les Vergers	48.27503	4.05723	03 25 79 26 76		81167058700013
-finess:100011410	protection	Espace Gerard Doucet	Action Jeunesse de l'Aube	1 R des Maraichers	10012	Troyes Cedex	48.31435	4.06220	03 25 70 17 20		78030889600130
+finess:100011410	protection	Espace Gerard Doucet	Action Jeunesse de l'Aube	1 R des Maraichers	10012	Troyes	48.31435	4.06220	03 25 70 17 20		78030889600130
 finess:100011469	handicap_enfants	Dispositif d'Inclusion Sociale Pole Aubtimisme d'Afg Autisme	Afg Autisme	5 R Edouard Vaillant	10000	Troyes	48.28319	4.07580	03 25 79 00 12		48390292000469
 finess:100011527	hopital	Institut Psychotherapique de Champagne	Institut Psychotherapique de Champagne		10000	Troyes	48.29770	4.07396	04 87 91 51 86		
 finess:100011741	domicile	SAAD Vitalliance	SAS Vitalliance	9 Che de la Chasse aux Loups	10430	Rosieres Pres Troyes	48.26385	4.08536	03 51 65 01 69		45105338301868
@@ -154,14 +154,14 @@ finess:100012566	domicile	Serv Aide et Accomp a Dom Familles la Main Tendue du M
 finess:100012947	handicap_adultes	Maison d 'Accueil Specialisee Residence les Lacs d Orient	Fondation Partage et Vie	9 R des Maisons Brulees	10270	Lusigny sur Barse	48.25097	4.26529			43997564001390
 finess:100012988	domicile	Service d'Aide a Domicile Ages et Vie	SAS Avs Besancon (Ages & Vie)	21 R de l'Europe	10200	Bar sur Aube	48.22161	4.71509	07 50 71 14 34		
 finess:100013085	handicap_enfants	Unite d'Enseignement Maternelle Autisme de Sainte Savine	Afg Autisme	58 R Chanteloup	10300	Ste Savine	48.29648	4.04277	03 25 79 00 12		
-finess:100013283	handicap_enfants	Service d'Accompagnement et de Soutien a l'Handicap Aubois	APEI Aube	29 Av des Martyrs de la Resistanc	10011	Troyes Cedex	48.30745	4.09246			
+finess:100013283	handicap_enfants	Service d'Accompagnement et de Soutien a l'Handicap Aubois	APEI Aube	29 Av des Martyrs de la Resistanc	10011	Troyes	48.30745	4.09246			
 finess:100013309	handicap_enfants	Unite d'Enseignement Elementaire Autisme Jean Monnet	Afg Autisme	867 R de Troyes	10120	St Germain	48.25764	4.03059			
 finess:100013382	domicile	Service d'Aide a Domicile les Jardins d'Arcadie	SAS les Jardins d Arcadie Exploitation	21 R des Terrasses	10000	Troyes	48.29214	4.07907	03 10 45 44 05		42813070200759
 finess:100013416	hopital	Hopital de Jour Pere-Mere-Bebe a l'Aube les Liens	Epsma	12 R Begand	10000	Troyes	48.29369	4.06526	03 25 92 57 96		
 finess:100013424	handicap_enfants	Dispositif d'Auto-Regulation College Eureka	A S S a G E	50 Rue Anatole France	10150	Pont-Sainte-Marie	48.32432	4.09572	03 25 41 56 56	contact-ime-chantejoie@assage.org	30332389300287
-finess:510000169	hopital	Centre Hospitalier Leon Bourgeois	Centre Hospitalier Leon Bourgeois	51 R du Commandant Derrien	51005	Chalons en Champagne Cedex	48.97060	4.37123	03 26 69 60 60		26510001600012
-finess:510000219	hopital	Etablissement Public de Sante Mentale de la Marne	Etabt Public Sante Mentale Marne	1 Che de Bouy	51022	Chalons en Champagne Cedex	48.96707	4.36700	03 26 70 37 37		26510915700015
-finess:510000250	hopital	Centre Hospitalier Vitry le Francois	Centre Hospitalier Vitry le Francois	2 R Charles Simon	51308	Vitry le Francois Cedex	48.71561	4.59804	03 26 73 60 60		26510009900018
+finess:510000169	hopital	Centre Hospitalier Leon Bourgeois	Centre Hospitalier Leon Bourgeois	51 R du Commandant Derrien	51005	Chalons en Champagne	48.97060	4.37123	03 26 69 60 60		26510001600012
+finess:510000219	hopital	Etablissement Public de Sante Mentale de la Marne	Etabt Public Sante Mentale Marne	1 Che de Bouy	51022	Chalons en Champagne	48.96707	4.36700	03 26 70 37 37		26510915700015
+finess:510000250	hopital	Centre Hospitalier Vitry le Francois	Centre Hospitalier Vitry le Francois	2 R Charles Simon	51308	Vitry le Francois	48.71561	4.59804	03 26 73 60 60		26510009900018
 finess:510000342	handicap_enfants	Institut Medico Educatif	Acpei	43 Av Jeanne d Arc	51000	Chalons en Champagne	48.94769	4.34789	03 26 21 80 21		30146112500017
 finess:510000474	handicap_enfants	Institut Medico Educatif-Blacy	APEI de Vitry le Francois	16 R des Perrieres	51300	Blacy	48.73055	4.54777	03 26 74 05 25		78036192900018
 finess:510002090	ehpad	Residence Auge-Colin	Residence Auge-Colin	86 All Simon Dinet	51190	Avize	48.97882	4.03392	03 26 58 74 00		26510013100019
@@ -170,7 +170,7 @@ finess:510002132	ehpad	Maison de Retraite Publique Intercommunale	EHPAD Maison d
 finess:510002181	handicap_enfants	Institut Medico Educatif Caps	Caps	47 Av du Gal de Gaulle	51000	Chalons en Champagne	48.95654	4.36325	03 26 69 24 50		26540150500226
 finess:510003536	ehpad	EHPAD la Venise Champenoise	Centre Hospitalier Leon Bourgeois	51 R du Commandant Derrien	51000	Chalons en Champagne	48.97060	4.37123	03 26 69 60 60		26510001600061
 finess:510003619	protection	Foyer Departemental de l Enfance de Chalons en Champagne	Departement de la Marne	33 R Clair Logis	51000	Chalons en Champagne	48.97438	4.36267	03 26 68 12 83		22510001500208
-finess:510003783	ehpad	Residence pour Personnes Agees Sarrail	CCAS de Chalons-en-Champagne	21 R Jean Henri Fabre	51037	Chalons en Champagne Cedex	48.96642	4.36370	03 26 68 21 69		26510097400145
+finess:510003783	ehpad	Residence pour Personnes Agees Sarrail	CCAS de Chalons-en-Champagne	21 R Jean Henri Fabre	51037	Chalons en Champagne	48.96642	4.36370	03 26 68 21 69		26510097400145
 finess:510003817	ehpad	Residence Monseigneur Bardonne	Association de Gestion Jean Xxiii	1 R Jean Sebastien Bach	51000	Chalons en Champagne	48.96316	4.37824	03 26 64 34 75		78042485900038
 finess:510003858	residence	Residence Autonomie la Serenite	Alefpa	25 Av du Colonel Moll	51300	Vitry le Francois	48.72099	4.58478	03 26 74 02 22		77562407502571
 finess:510003874	handicap_adultes	ESAT Isle aux Bois	Acpei	4 Av Leopold Bertot	51000	Chalons en Champagne	48.97056	4.35035	03 26 64 23 58		30146112500181
@@ -182,16 +182,16 @@ finess:510004146	handicap_adultes	ESAT de l'APEI Vitry le Francois	APEI de Vitry
 finess:510004153	handicap_adultes	Foyer d'Hebergement Jean Louis Gabeur	APEI de Vitry le Francois	16 Fg Saint-Dizier	51300	Vitry le Francois	48.72254	4.59715	03 26 74 84 20		78036192900034
 finess:510004211	residence	Logements Foyer Croix Milson	CCAS de Chalons-en-Champagne	3 R de la Croix Milson	51000	Chalons en Champagne	48.96329	4.37700	03 26 64 15 65		26510097400020
 finess:510004237	handicap_adultes	Foyer d Hebergement les Antes	Alefpa	4 R du Four	51320	Le Meix Tiercelin	48.63755	4.41768	03 26 72 41 20		77562407502795
-finess:510004344	ehpad	EHPAD Maison Saint Joseph	Association Maison Saint Joseph	1 Saint Joseph	51037	Chalons en Champagne Cedex	48.95988	4.36402	03 26 26 18 18		78036963300018
+finess:510004344	ehpad	EHPAD Maison Saint Joseph	Association Maison Saint Joseph	1 Saint Joseph	51037	Chalons en Champagne	48.95988	4.36402	03 26 26 18 18		78036963300018
 finess:510006117	protection	MECS Raymonde Aupetit	Alefpa	38 R de la Citadelle	51300	Vitry le Francois	48.72469	4.59405	03 26 74 69 77		77562407502316
 finess:510006711	domicile	SAD Aide aux Meres et aux Familles	Assoc d'Aide aux Meres et aux Familles	23 R du Lycee	51000	Chalons en Champagne	48.95898	4.36286	03 26 68 00 63		78037117500065
 finess:510006810	residence	Residence Autonomie les Tilleuls	Alefpa	1 R des Remparts Notre-Dame	51300	Vitry le Francois	48.72273	4.58597	03 26 74 65 29		77562407502530
 finess:510007008	hopital	Cmp Cattp Adultes de Vitry Epsm Marne	Etabt Public Sante Mentale Marne	13 Av du Colonel Moll	51300	Vitry le Francois	48.72155	4.58459	03 26 74 42 41		26510915700098
-finess:510008766	residence	A.C.F.a. R.P.a. Bellevue	Assoc Chal Foyers d Accueil	25 Che des Bourg	51035	Chalons en Champagne Cedex	48.95020	4.34586	03 26 68 26 13		78036642300017
+finess:510008766	residence	A.C.F.a. R.P.a. Bellevue	Assoc Chal Foyers d Accueil	25 Che des Bourg	51035	Chalons en Champagne	48.95020	4.34586	03 26 68 26 13		78036642300017
 finess:510008808	ehpad	Résidence Paul Gérard	Etab Publ Com  EHPAD de Vertus	42 Av de Bammental	51130	Blancs Coteaux	48.90667	4.01646	03 26 52 16 75		26510016400028
 finess:510009418	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	CCAS de Chalons-en-Champagne	14 R Saint Joseph	51000	Chalons en Champagne	48.96025	4.36482	03 26 65 97 24		26510097400384
-finess:510009525	domicile	SAD Familles Rurales de la Marne	Ass Familles Rurales Federation Marne	41 R Carnot	51012	Chalons en Champagne Cedex	48.95231	4.36781	03 26 68 36 15		78037137300025
-finess:510010226	ehpad	EHPAD Arc en Ciel Jean Juif - CH Vitry	Centre Hospitalier Vitry le Francois	2 R Charles Simon	51308	Vitry le Francois Cedex	48.71561	4.59804	03 26 73 60 89		26510009900034
+finess:510009525	domicile	SAD Familles Rurales de la Marne	Ass Familles Rurales Federation Marne	41 R Carnot	51012	Chalons en Champagne	48.95231	4.36781	03 26 68 36 15		78037137300025
+finess:510010226	ehpad	EHPAD Arc en Ciel Jean Juif - CH Vitry	Centre Hospitalier Vitry le Francois	2 R Charles Simon	51308	Vitry le Francois	48.71561	4.59804	03 26 73 60 89		26510009900034
 finess:510010374	hopital	Unite de Soins de Longue Duree CH Leon Bourgeois	Centre Hospitalier Leon Bourgeois	51 R du Cdt Derrien	51000	Chalons en Champagne	48.97056	4.37134	03 26 69 60 60		26510001600053
 finess:510010457	domicile	SAD Asso Laique Education Formation et Autonomie de Vitry	Alefpa	1 R des Beaux Anges	51300	Vitry le Francois	48.72272	4.58649	03 26 72 21 21		77562407502555
 finess:510011562	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Ass Familles Rurales Federation Marne	30 R a des Hauts Pas	51300	Vitry le Francois	48.72527	4.58270	03 26 74 43 45		78037137300074
@@ -199,7 +199,7 @@ finess:510011935	ehpad	EHPAD Sarmatia	Colisee Residences	24 R Benard	51250	Serma
 finess:510011968	handicap_adultes	M.a.S les Alouettes	Maison d'Accueil Specialisee	4 R Maurice Renard	51000	Chalons en Champagne	48.97439	4.36777	03 26 66 85 70		26510940500026
 finess:510012065	ehpad	KORIAN les Catalaunes	SAS Medica France	6 R de l'Hopital Militaire	51000	Chalons en Champagne	48.96394	4.37838	03 26 66 87 88		34117411800891
 finess:510012073	ehpad	EHPAD Domremy	S.a.R.l Domremy	2 Rle de Domremy	51300	Maisons en Champagne	48.75232	4.50172	03 26 72 74 12		34844253400015
-finess:510012214	domicile	Service de Soins Infirmiers a Domicile	Centre Hospitalier Vitry le Francois	2 R Charles Simon	51308	Vitry le Francois Cedex	48.71561	4.59804	03 26 73 60 83		26510009900117
+finess:510012214	domicile	Service de Soins Infirmiers a Domicile	Centre Hospitalier Vitry le Francois	2 R Charles Simon	51308	Vitry le Francois	48.71561	4.59804	03 26 73 60 83		26510009900117
 finess:510012222	handicap_adultes	Domremy	S.a.R.l Domremy	2 Rle de Domremy	51300	Maisons en Champagne	48.75232	4.50172	03 26 72 74 12		34844253400015
 finess:510012370	handicap_adultes	Foyer Devernay	Acpei	30 R du General Jansen	51000	Chalons en Champagne	48.96419	4.35934	03 26 68 50 42		30146112500173
 finess:510012560	hopital	Cmp - Hopital de Jour - Epsm Marne	Etabt Public Sante Mentale Marne	3 R Saint Joseph	51000	Chalons en Champagne	48.96065	4.36505	03 26 64 39 89		26510915700163
@@ -215,7 +215,7 @@ finess:510018468	handicap_adultes	Foyer de Vie Jean Muller	APEI de Vitry le Fran
 finess:510018518	handicap_adultes	Foyer d'Accueil Medicalise Jean Muller	APEI de Vitry le Francois	7 Av de la Republique	51300	Vitry le Francois	48.71988	4.58796	03 26 74 84 20		78036192900075
 finess:510019599	handicap_enfants	ITEP Chalons-en-Champagne	Fondation Lucy Lebon	14 R de la Croix Milson	51000	Chalons en Champagne	48.96440	4.37697	03 26 21 40 86		78047960600193
 finess:510020639	domicile	SSIAD Afr Chalons	Ass Familles Rurales Federation Marne	38 R des Dats	51520	St Martin sur le Pre	48.97776	4.34486	03 26 65 88 71		78037137300066
-finess:510020688	handicap_adultes	Maison d'Accueil Specialise Epsm Marne	Etabt Public Sante Mentale Marne	1 Che de Bouy	51022	Chalons en Champagne Cedex	48.96707	4.36700	03 26 70 38 05		26510915700528
+finess:510020688	handicap_adultes	Maison d'Accueil Specialise Epsm Marne	Etabt Public Sante Mentale Marne	1 Che de Bouy	51022	Chalons en Champagne	48.96707	4.36700	03 26 70 38 05		26510915700528
 finess:510021058	handicap_adultes	Foyer d'Accueil Medicalise Phv Claude Meyer	Acpei	R Dr Mohen	51000	Chalons en Champagne	48.96596	4.35560			30146112500124
 finess:510022700	residence	Marpa Beauregard	Assoc Gestion Marpa Vanault les Dames	6 R des Fosses	51340	Vanault les Dames	48.84338	4.76733	03 26 41 04 52		42170048500020
 finess:510023393	domicile	SAD Amapa Chalons	Association Amapa	78 Av de Metz	51470	St Memmie	48.95837	4.38271	03 26 65 70 88		79107985800134
@@ -257,15 +257,15 @@ finess:510028046	domicile	SAAD Domaliance Vitry-le-Francois	SARL A2micile Region
 finess:510028459	domicile	SAD Adhap Services Chalons	SAS Aidadomicile 51	2 R Petite de Frignicourt	51300	Vitry le Francois	48.72339	4.58404	03 26 26 30 30		79357995400041
 finess:510028731	domicile	SAD Vitalliance Agence de Chalons en Champagne	SAS Vitalliance	13 Av du General de Gaulle	51000	Chalons en Champagne	48.95013	4.37039	03 51 25 23 46		45105338302080
 finess:520000050	hopital	Centre Hospitalier de Montier-en-Der	Centre Hospitalier de Montier-en-Der	26 R Audiffred	52220	La Porte du Der	48.47707	4.77494	03 25 04 22 20		26520010500012
-finess:520000068	hopital	Centre Hospitalier Genevieve de Gaulle Anthonioz	Centre Hospitalier de Saint-Dizier	1 R Albert Schweitzer	52115	St Dizier Cedex	48.65691	4.96701	03 25 56 84 84		26520513800018
-finess:520000076	hopital	CH de la Haute Marne - Hopital Andre Breton	CH de la Haute-Marne	Car Henri Rollin	52108	St Dizier Cedex	48.63415	4.95512	03 25 56 83 83		26520512000016
+finess:520000068	hopital	Centre Hospitalier Genevieve de Gaulle Anthonioz	Centre Hospitalier de Saint-Dizier	1 R Albert Schweitzer	52115	St Dizier	48.65691	4.96701	03 25 56 84 84		26520513800018
+finess:520000076	hopital	CH de la Haute Marne - Hopital Andre Breton	CH de la Haute-Marne	Car Henri Rollin	52108	St Dizier	48.63415	4.95512	03 25 56 83 83		26520512000016
 finess:520000381	residence	Residence Autonomie la Noue	CCAS de Saint-Dizier	106 R Ernest Renan	52100	St Dizier	48.64076	4.93728	03 25 56 22 11		26520014700071
 finess:520000431	hopital	Centre d'Accueil et de Soins - Espace Averroes et Casa	CH de la Haute-Marne	48 Av des Etats Unis	52100	St Dizier	48.63623	4.97406	03 25 56 66 56		26520512000362
 finess:520000480	hopital	Cmp-Cattp Jehanne Madame-CH Haute Marn	CH de la Haute-Marne	31 R Charles de Gaulle	52130	Wassy	48.50022	4.95583	03 25 55 66 73		26520512000131
 finess:520001058	domicile	SSIAD de Montier en Der	Centre Hospitalier de Montier-en-Der	26 R Audiffred	52220	La Porte du Der	48.47707	4.77494	03 25 04 22 20		26520010500053
 finess:520001819	handicap_adultes	Foyer de Vie Adasms	A.d.a.S.M.S.	62 Av de Champagne	52220	La Porte du Der	48.48634	4.76014	03 25 55 28 10		
-finess:520001868	ehpad	EHPAD Chhm	CH de la Haute-Marne	1 Car Henri Rollin	52103	St Dizier Cedex	48.63415	4.95512	03 25 05 98 87		26520512000339
-finess:520002585	handicap_adultes	Maison d'Accueil Specialisee Jean-Marc Itard	CH de la Haute-Marne	1 Car Henri Rollin	52108	St Dizier Cedex	48.63415	4.95512	03 25 56 83 80		26520512000503
+finess:520001868	ehpad	EHPAD Chhm	CH de la Haute-Marne	1 Car Henri Rollin	52103	St Dizier	48.63415	4.95512	03 25 05 98 87		26520512000339
+finess:520002585	handicap_adultes	Maison d'Accueil Specialisee Jean-Marc Itard	CH de la Haute-Marne	1 Car Henri Rollin	52108	St Dizier	48.63415	4.95512	03 25 56 83 80		26520512000503
 finess:520002593	handicap_enfants	Centre Action Medico Sociale Precoce du CH de la Haute-Marne	CH de la Haute-Marne	R Albert Schweitzer	52100	St Dizier	48.65691	4.96701	03 25 56 98 87		26520512000479
 finess:520002726	domicile	SAAD d'Aide aux Meres et Familles Amfd	Assoc Aide aux Meres et Familles	9 R du Brigadier Albert	52100	St Dizier	48.64032	4.96237	03 25 05 07 31		78049111400069
 finess:520003070	handicap_enfants	Institut Educatif Therapeutique et Pedagogique	Fondation Lucy Lebon	29 R des Ponts	52220	La Porte du Der	48.47541	4.76914	03 25 04 20 58		78047960600011
@@ -284,7 +284,7 @@ finess:520005299	protection	Relais 52 - Mineurs Non Accompagnes Saint Dizier	Rel
 finess:520005307	protection	Relais 52 - Mineurs Non Accompagnes Bettancourt	Relais 52	11 R des Roises	52100	Bettancourt la Ferree	48.65405	4.96577	03 25 05 33 95		33430171000029
 finess:520005406	handicap_enfants	Dar SESSAD Bois l'Abbesse St Dizier	Association le Bois l'Abbesse	2 R de l'Ecole	52100	St Dizier	48.63980	4.97834	03 25 96 04 21		78049053800011
 finess:520005455	handicap_adultes	Etablissement Accueil Medicalise pour Personne Handicapee	A.d.a.S.M.S.	62 Av de Champagne	52220	La Porte du Der	48.48634	4.76014	03 25 55 28 10		40434457400110
-finess:520005620	protection	Centre Maternel Sos Femmes Accueil	Sos Femmes Accueil	2 R Saint John Perse	52103	St Dizier Cedex	48.64498	4.97556	03 25 06 50 70		32280319800025
+finess:520005620	protection	Centre Maternel Sos Femmes Accueil	Sos Femmes Accueil	2 R Saint John Perse	52103	St Dizier	48.64498	4.97556	03 25 06 50 70		32280319800025
 finess:520005638	domicile	Service Autonomie À Domicile Adhap 55	SAS Nt Lorraine Champagne Service	6 Av de Verdun	52100	St Dizier	48.63897	4.94724			48106159600054
 finess:520005653	handicap_enfants	Unite d'Enseignement Elementaire Autisme	Association le Bois l'Abbesse	80 R Marechal Lattre Tassigny	52100	St Dizier	48.63824	4.95138	03 25 96 04 21		
 finess:520005661	protection	Maison d'Enfants a Caractere Social de Wassy, Site d'Eclaron	Federation des APAJH	11 R du Four	52290	Eclaron Braucourt Ste Livi	48.59116	4.86611	03 25 04 66 13	mecs.wassy@apajh.asso.fr	78457968200765
@@ -299,7 +299,7 @@ finess:520780115	handicap_enfants	Institut Medico Educatif Fondation Lucy Lebon	
 finess:520780198	handicap_enfants	Institut Medico Educatif le Bois l'Abbesse	Association le Bois l'Abbesse	26 Che de l'Argente Ligne	52100	St Dizier	48.62657	4.95172	03 25 96 04 21		78049053800011
 finess:520780420	ehpad	EHPAD le Mail	Maison de Retraite	2 R Soeur Helene	52120	Chateauvillain	48.03520	4.92024	03 25 32 95 11	mr.chateauvillain@wanadoo.fr	26520003000012
 finess:520780461	ehpad	EHPAD Gerard de Hault	Centre Hospitalier de Montier-en-Der	2 R du Chateau	52220	Sommevoire	48.41130	4.84049	03 25 55 21 84		26520010500079
-finess:520781527	ehpad	EHPAD le Chêne - CH de Saint Dizier	Centre Hospitalier de Saint-Dizier	35 R des Lachats	52115	St Dizier Cedex	48.63419	4.96223	03 25 56 84 84		26520513800083
+finess:520781527	ehpad	EHPAD le Chêne - CH de Saint Dizier	Centre Hospitalier de Saint-Dizier	35 R des Lachats	52115	St Dizier	48.63419	4.96223	03 25 56 84 84		26520513800083
 finess:520781535	ehpad	EHPAD Saint Charles Wassy	EHPAD Saint Charles	4 R Charles de Gaulle	52130	Wassy	48.50092	4.95711	03 25 55 25 55	directionchw@ghtcge.fr	26520015400028
 finess:520781659	handicap_enfants	Institut Educatif Therapeutique et Pedagogique	Fondation Lucy Lebon	33 R Louis Breguet	52100	St Dizier	48.64714	4.95972	03 25 56 57 09		78047960600037
 finess:520781675	handicap_enfants	Service de Soins d Education  Specialisee a Domicile	Association le Bois l'Abbesse	26 Che de l'Argente Ligne	52100	St Dizier	48.62657	4.95172	03 25 96 04 21		78049053800011
@@ -307,11 +307,11 @@ finess:520781683	handicap_adultes	ESAT les Ateliers de Bois l'Abbesse	Associatio
 finess:520781691	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes Bois l'Abbesse	Association le Bois l'Abbesse		52100	St Dizier	48.63756	4.94754	03 25 96 04 31		78049053800011
 finess:520781709	handicap_adultes	Foyer de Vie pour Handicapes le Bois l'Abbesse	Association le Bois l'Abbesse	26 Che Argente Ligne	52100	St Dizier	48.62657	4.95172	03 25 05 44 81		78049053800011
 finess:520781782	residence	Residence pour Personnes Agees Ambroise Croizat	CCAS de Saint-Dizier	R des Tours	52100	St Dizier	48.64498	4.97693	03 25 05 58 00		26520014700048
-finess:520781881	domicile	Service de Soins a Domicile de Saint Dizier	Centre Hospitalier de Saint-Dizier	1 R Albert Schweitzer	52115	St Dizier Cedex	48.65691	4.96701	03 25 56 84 84		26520513800133
+finess:520781881	domicile	Service de Soins a Domicile de Saint Dizier	Centre Hospitalier de Saint-Dizier	1 R Albert Schweitzer	52115	St Dizier	48.65691	4.96701	03 25 56 84 84		26520513800133
 finess:520782178	ehpad	EHPAD Res des Aines CH Montier-en-Der	Centre Hospitalier de Montier-en-Der	26 R Audiffred	52220	La Porte du Der	48.47707	4.77494	03 25 04 22 20		26520010500020
 finess:520782293	handicap_adultes	ESAT les Ateliers de l'Heronne	A.d.a.S.M.S.	10 R de l'Eglise	52220	Rives Dervoises	48.49761	4.70087	03 25 04 21 45		40434457400029
 finess:520782301	handicap_adultes	Etablissement Accueil Non Medicalise pour Personnes Handicap	A.d.a.S.M.S.	62 Av de Champagne	52220	La Porte du Der	48.48634	4.76014	03 25 04 21 45		40434457400037
-finess:520783093	hopital	Unite de Soins de Longue Duree CH de la Haute-Marne	CH de la Haute-Marne	Car Henri Rollin	52108	St Dizier Cedex	48.63415	4.95512	03 25 56 83 83		26520512000081
+finess:520783093	hopital	Unite de Soins de Longue Duree CH de la Haute-Marne	CH de la Haute-Marne	Car Henri Rollin	52108	St Dizier	48.63415	4.95512	03 25 56 83 83		26520512000081
 finess:520783853	domicile	SAAD Aide a Domicile en Milieu Rural des Vals Boises	Federation ADMR 52	24 Pl de l'Eglise	52330	Colombey les Deux Eglises	48.22235	4.88488	03 25 01 83 19		33342999100040
 finess:520783887	domicile	SAAD Aide a Domicile en Milieu Rural des Rives de la Blaise	Federation ADMR 52	6 Imp de l'Eglise	52110	Dommartin le St Pere	48.39393	4.92274	03 25 05 27 92		32238692100041
 finess:520783960	handicap_enfants	Service de Soins et d'Education Specialisee a Domicile	Fondation Lucy Lebon	29 R des Ponts	52220	La Porte du Der	48.47541	4.76914	03 25 04 20 58		78047960600078
@@ -830,7 +830,7 @@ mairie:e0cd22cf-9519-47d5-ab8a-1d5600dded20	mairie	Mairie de Saint-Mard-sur-le-M
 mairie:e1433b4f-c325-4060-b5c0-3c80970494a3	mairie	Mairie de Saint-Pouange		3 rue Édouard-Herriot	10120	Saint-Pouange	48.22700	4.04223	03 25 41 71 91	maire@saint-pouange.fr	21100349600018
 mairie:e15e534a-2691-4a9f-a7cc-46f3c27008cc	mairie	Mairie de Jessains		2 rue Saint-Nicolas	10140	Jessains	48.29708	4.57793	09 62 39 68 94	mairie.jessains@orange.fr	21100171400016
 mairie:e390e61f-e963-4b7f-b96d-49a883dbbccd	mairie	Mairie de Bétignicourt		3 rue Féréol	10500	Betignicourt	48.44617	4.45507		mairie.betignicourt@orange.fr	21100039300010
-mairie:e456ea5c-30f9-423a-af0e-f52a09d30768	mairie	Mairie de Châlons-en-Champagne		Place du Maréchal-Foch	51022	Châlons-en-Champagne Cedex	48.95665	4.36244	03 26 69 38 38	mairie@chalonsenchampagne.fr	21510101500018
+mairie:e456ea5c-30f9-423a-af0e-f52a09d30768	mairie	Mairie de Châlons-en-Champagne		Place du Maréchal-Foch	51022	Châlons-en-Champagne	48.95665	4.36244	03 26 69 38 38	mairie@chalonsenchampagne.fr	21510101500018
 mairie:e485d465-ad29-4172-b7d4-fb3f45e2fd55	mairie	Mairie de  Ortillon		7 rue de la Chapelle	10700	Ortillon	48.51339	4.25114	09 64 18 06 65	mairie.ortillon@orange.fr	21100265400013
 mairie:e50cb236-59f9-4c94-bb03-b4b85324d1ba	mairie	Mairie de Doulevant-le-Château		Rue Haute	52110	Doulevant-le-Château	48.37761	4.92274	03 25 55 44 28	commune-de-doulevant@orange.fr	21520126000019
 mairie:e523b3c9-d730-4a7f-a61b-9ab972e3c375	mairie	Mairie de Mesnil-la-Comtesse		18 rue Principale	10700	Mesnil-la-Comtesse	48.52740	4.21160	03 25 37 32 83	mesnil.lacomtesse10@wanadoo.fr	21100228200013
@@ -896,7 +896,7 @@ mairie:fd8432d6-e115-488c-8889-0ba39b9c04f7	mairie	Mairie de La-Porte-du-Der		10
 mairie:fd9a7c21-668a-429b-a06d-ca28d4d638ce	mairie	Mairie de Champignol-lez-Mondeville		Place de la Mairie	10200	Champignol-lez-Mondeville	48.14009	4.67487	03 25 27 42 11	mairie-champignol-lez-mondeville@wanadoo.fr	21100071600012
 mairie:fdab47f6-85e6-4083-b598-b9d1ee93efed	mairie	Mairie de Scrupt		4 rue de l'Ormois	51340	Scrupt	48.71671	4.78165	03 26 74 54 35	mairie.scrupt@wanadoo.fr	21510491000017
 mairie:fdb4069d-e74d-4e16-bab1-e11656f2965a	mairie	Mairie de Torcy-le-Grand		Place du Chauffour	10700	Torcy-le-Grand	48.53360	4.17423	03 25 37 01 20	mairie.torcy-le-grand@wanadoo.fr	21100368600014
-mairie:fe872873-b07f-4c62-904c-154c16439eb6	mairie	Mairie de Sainte-Savine		1 rue Lamoricière	10300	Sainte-Savine Cedex	48.29310	4.05604	03 25 71 39 50	com@ste-savine.fr	21100351200178
+mairie:fe872873-b07f-4c62-904c-154c16439eb6	mairie	Mairie de Sainte-Savine		1 rue Lamoricière	10300	Sainte-Savine	48.29310	4.05604	03 25 71 39 50	com@ste-savine.fr	21100351200178
 mairie:feebe66c-bfe6-43a5-87f7-666987dfb1d2	mairie	Mairie de Villy-le-Bois		1 rue Saint-Antoine	10800	Villy-le-Bois	48.16061	4.09299	03 25 42 81 67	commune-de-villy-le-bois@orange.fr	21100419700011
 mairie:feed6f00-67b9-485f-aca7-c4a6946d4113	mairie	Mairie de Moivre		12 rue Saint-Hilaire	51240	Moivre	48.92436	4.65949	03 26 67 93 28	mairie.commune-de-moivre@orange.fr	21510346600011
 mairie:fef8882a-b6ee-4e64-ab24-1e52df9108c8	mairie	Mairie de Lignol-le-Château		1 route de Rouvres	10200	Lignol-le-Château	48.22430	4.80871	03 25 92 01 24	mairie.lignollechateau@orange.fr	21100190400013

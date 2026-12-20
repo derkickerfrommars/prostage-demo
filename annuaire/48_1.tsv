@@ -26,9 +26,9 @@ finess:270031016	domicile	SAAD APF France Handicap	APF France Handicap	La Garenn
 finess:270031305	domicile	SAD la Main Tendue	SARL la Main Tendue 28	32 R Isambard	27530	Ezy sur Eure	48.86556	1.42044	02 37 50 26 60		
 finess:270032006	handicap_adultes	MAS - Home Soleane	Association Marie Helene	2 Chemin de Crieuze	27220	Saint-André-de-l'Eure	48.90493	1.28131			78081635100107
 finess:280000027	handicap_enfants	Dame Leopold Bellan	Fondation  Leopold Bellan	10 R du Coq	28200	Chateaudun	48.06828	1.32741	02 37 44 56 00	dame.chateaudun@fondationbellan.org	77567216500286
-finess:280000043	hopital	Centre Hospitalier de Chartres Hotel Dieu	CH de Chartres	34 R du Docteur Maunoury	28018	Chartres Cedex	48.44085	1.48246	02 37 30 30 30		26280004800015
+finess:280000043	hopital	Centre Hospitalier de Chartres Hotel Dieu	CH de Chartres	34 R du Docteur Maunoury	28018	Chartres	48.44085	1.48246	02 37 30 30 30		26280004800015
 finess:280000050	hopital	CH Bonneval	CH Specialise Henri Ey	32 R de la Greve	28800	Bonneval	48.17881	1.38846	02 37 44 76 00		26280001400025
-finess:280000084	hopital	CH Dreux	Ctre Hospitalier Dreux V. Jousselin	44 Av President John-Fit- Kennedy	28102	Dreux Cedex	48.73600	1.37093	02 37 51 52 53		26280017000017
+finess:280000084	hopital	CH Dreux	Ctre Hospitalier Dreux V. Jousselin	44 Av President John-Fit- Kennedy	28102	Dreux	48.73600	1.37093	02 37 51 52 53		26280017000017
 finess:280000100	hopital	CH de la Loupe	CH de la Loupe	R du Docteur Morchoisne	28240	La Loupe	48.46728	1.01177	02 37 29 33 11		26280090700012
 finess:280000159	hopital	Annexe Notre Dame du Bon Secours	Scté Nvl  Expl Cl St Francois	9 R Croix Jumelin	28000	Chartres	48.45372	1.48603	02 37 20 15 15		47763730000013
 finess:280000167	ehpad	EHPAD Mesquite Auguin	Etbl Soc Medical EHPAD Mesquite Auguin	Rte de Vaubrun	28210	Nogent le Roi	48.64544	1.51764	02 37 51 40 80		26280018800027
@@ -43,7 +43,7 @@ finess:280000449	hopital	Institut Medical Specialise d'Eure et Loir	SAS Emeis Cl
 finess:280000613	ehpad	EHPAD Fondation Aligre et Marie Therese	Ets Pub Dep Aligre et Marie Therese	10 R de Josaphat	28300	Leves	48.46988	1.48465	02 37 36 45 30		26280584900011
 finess:280000639	ehpad	EHPAD Résidence la Rose des Vents	EHPAD de Brezolles	14 Rue de Saint-Rémy	28270	Brezolles	48.69190	1.08020	02 37 48 20 65		26280015400011
 finess:280000647	ehpad	EHPAD Residence Parc du Chateau d Abondant	Association du Parc du Chateau	7 R des Minieres	28410	Abondant	48.78606	1.43587	02 37 62 53 00		77507901500027
-finess:280000662	hopital	CH Chateaudun	CH de Chateaudun	Rte Jallans	28205	Chateaudun Cedex	48.07328	1.35536	02 37 44 40 40		26280005500010
+finess:280000662	hopital	CH Chateaudun	CH de Chateaudun	Rte Jallans	28205	Chateaudun	48.07328	1.35536	02 37 44 40 40		26280005500010
 finess:280000696	hopital	CH Chartres - Val de l'Eure	CH de Chartres	1 R Saint Martin au Val	28000	Chartres	48.43740	1.49325	02 37 30 30 30		26280004800064
 finess:280000704	ehpad	EHPAD Residence Perier	EHPAD Residence Perier	1 Rte de Dreux	28250	Senonches	48.56248	1.03874	02 37 37 49 27		26280019600012
 finess:280001330	handicap_adultes	EAM Maison Saint Fulbert	Oeuvres Hosp de l'Ordre de Malte	4 R St Exupery	28300	Leves	48.46835	1.47303	02 37 84 13 20	fam.saintfulbert@ordredemaltefrance.org	30980220500679
@@ -317,10 +317,10 @@ finess:280505777	hopital	Hopital Prive d'Eure et Loir	Scté Nvl  Expl Cl St Fran
 finess:280505793	domicile	Service de Soins a Domicile pour Personnes Agees	CH de la Loupe	R Docteur Edmond Morchoisne	28240	La Loupe	48.46728	1.01177	02 37 29 33 44		26280090700079
 finess:280505819	ehpad	EHPAD Martial Taugourdeau	EHPAD Martial Taugourdeau	31 R du General de Gaulle	28190	Fontaine la Guyon	48.47077	1.31874	02 37 22 50 28		26285577800011
 finess:280505827	domicile	SAD Aide et Soins ADMR d'Eure-et-Loir - Site ADMR d'Ymonville - Pole Soins	Federation ADMR d'Eure et Loir	8 R du Haut Chemin	28150	Ymonville	48.26444	1.75232	02 37 32 21 30		
-finess:280505835	domicile	Service de Travailleuses Familiales	Assoc ADMR Maintenon et Nogent le Roi	6 R Charles Coullons	28011	Chartres Cedex	48.44391	1.48890			
+finess:280505835	domicile	Service de Travailleuses Familiales	Assoc ADMR Maintenon et Nogent le Roi	6 R Charles Coullons	28011	Chartres	48.44391	1.48890			
 finess:280505843	handicap_adultes	FAM de Leves	Ets Pub Dep Aligre et Marie Therese	10 R de Josaphat	28300	Leves	48.46988	1.48465	02 37 36 45 30	accueil@fondation-aligre.com	26280584900045
 finess:280505850	handicap_enfants	Institut Andre Beule - Site Secondaire	Adpep 28	1 R Faubourg Saint Jean	28000	Chartres	48.44885	1.48303	02 37 30 12 77	secretariatchartres.iab@pep28.asso.fr	
-finess:280505991	handicap_enfants	Centre d'Action Medico-Sociale Precoce	Ctre Hospitalier Dreux V. Jousselin	7 R Henri Dunant	28109	Dreux Cedex	48.73616	1.38514	02 37 42 07 04	camsp.dreux@ch-dreux.fr	26280017000140
+finess:280505991	handicap_enfants	Centre d'Action Medico-Sociale Precoce	Ctre Hospitalier Dreux V. Jousselin	7 R Henri Dunant	28109	Dreux	48.73616	1.38514	02 37 42 07 04	camsp.dreux@ch-dreux.fr	26280017000140
 finess:280506015	hopital	Etablissement de Convalescence et de Repos le C.a.l.M.E.	SARL le Calme	4 Moulin de Montjouvin	28120	Illiers Combray	48.28654	1.22419	02 37 91 63 33		38875892200016
 finess:280506023	handicap_enfants	Eeap le Home des Pres	ADAPEI 28 les Papillons Blancs	1 Che des Pres	28800	Bonneval	48.17365	1.38320	02 37 47 72 00	ime.homedespres@adapei28.com	77510094400187
 finess:280506106	ehpad	EHPAD le Parc Saint Charles	SAS le Parc Saint Charles	12 R du Moulin a Tan	28000	Chartres	48.44935	1.49531	02 37 91 47 47	direction.charles@lna-sante.com	42867031900014
@@ -347,28 +347,28 @@ finess:450016399	handicap_adultes	Foyer de Vie d'Artenay	Fondation de l'Armee du
 finess:450016969	handicap_adultes	FAM d'Artenay	Fondation de l'Armee du Salut	Chateau d'Auvilliers	45410	Artenay	48.08230	1.87877	02 38 80 00 14	cauvilliers@armeedusalut.fr	43196860100481
 finess:780000238	ehpad	EHPAD Marcel Riviere (Ex: Denis Forestier)	Mgen Action Sanitaire et Sociale	Av de Montfort	78320	La Verriere	48.75124	1.94800	01 39 38 87 00		44192191300287
 finess:780000246	handicap_adultes	Maison d Accueil Specialisee	Handi Val de Seine  Asso de Gestion	2 R du Parc	78920	Ecquevilly	48.95022	1.92460	01 34 75 00 00		39007419300033
-finess:780000287	hopital	Centre Hospitalier Francois Quesnay	CH Francois Quesnay Mantes la Jolie	2 Bd Sully	78201	Mantes la Jolie Cedex	48.99805	1.67649	01 34 97 40 00		26780238700071
-finess:780000303	hopital	Centre Hospitalier de Plaisir	Centre Hospitalier de Plaisir	220 R Mansart	78375	Plaisir Cedex	48.82589	1.94012	01 30 79 57 00		20007630500016
-finess:780000329	hopital	Centre Hospitalier de Rambouillet	Centre Hospitalier de Rambouillet	5 R Pierre et Marie Curie	78514	Rambouillet Cedex	48.65244	1.82667	01 34 83 76 06		26780007600064
+finess:780000287	hopital	Centre Hospitalier Francois Quesnay	CH Francois Quesnay Mantes la Jolie	2 Bd Sully	78201	Mantes la Jolie	48.99805	1.67649	01 34 97 40 00		26780238700071
+finess:780000303	hopital	Centre Hospitalier de Plaisir	Centre Hospitalier de Plaisir	220 R Mansart	78375	Plaisir	48.82589	1.94012	01 30 79 57 00		20007630500016
+finess:780000329	hopital	Centre Hospitalier de Rambouillet	Centre Hospitalier de Rambouillet	5 R Pierre et Marie Curie	78514	Rambouillet	48.65244	1.82667	01 34 83 76 06		26780007600064
 finess:780000378	hopital	Centre Hospitalier Local de Houdan	Hopital de Houdan	42 R de Paris	78550	Houdan	48.79291	1.60069	01 30 46 18 00		26780234600010
 finess:780000386	hopital	Centre Hospitalier de la Mauldre Site Saint Louis	Centre Hospitalier de la Mauldre	23 R Saint Louis	78760	Jouars Pontchartrain	48.80531	1.90312	01 34 91 78 78		20003030200018
-finess:780000402	hopital	Centre Hospitalier Charcot Plaisir	Centre Hospitalier de Plaisir	30 Av Marc Laurent	78375	Plaisir Cedex	48.82310	1.94502	01 30 81 84 44		20007630500016
+finess:780000402	hopital	Centre Hospitalier Charcot Plaisir	Centre Hospitalier de Plaisir	30 Av Marc Laurent	78375	Plaisir	48.82310	1.94502	01 30 81 84 44		20007630500016
 finess:780000428	hopital	Centre Hospitalier Intercommunal de Meulan les Mureaux	CH Intercomm Meulan-les Mureaux	1 R Baptiste Marcet	78130	Les Mureaux	48.98720	1.92989	01 30 91 85 00		26780577800029
-finess:780001483	handicap_adultes	Maison d Accueil Specialisee	Centre Hospitalier de Plaisir	220 R Mansart	78373	Plaisir Cedex	48.82589	1.94012	01 30 79 57 57		20007630500081
-finess:780001533	handicap_adultes	FAM Plaisir	Centre Hospitalier de Plaisir	220 R Mansart	78373	Plaisir Cedex	48.82589	1.94012	01 30 79 57 57		20007630500073
+finess:780001483	handicap_adultes	Maison d Accueil Specialisee	Centre Hospitalier de Plaisir	220 R Mansart	78373	Plaisir	48.82589	1.94012	01 30 79 57 57		20007630500081
+finess:780001533	handicap_adultes	FAM Plaisir	Centre Hospitalier de Plaisir	220 R Mansart	78373	Plaisir	48.82589	1.94012	01 30 79 57 57		20007630500073
 finess:780001541	domicile	Service Soins a Domicile P a	Centre Hospitalier de Rambouillet	13 R Pasteur	78120	Rambouillet	48.65036	1.82623	01 34 83 78 78		26780007600023
 finess:780001731	ehpad	EHPAD le Clos Saint Jean	SARL Sofie le Clos St-Jean	3 Av Victor Hugo	78440	Gargenville	48.97648	1.81051	01 34 97 33 00		42031263900024
 finess:780002499	handicap_enfants	SESSAD Rene Fontaine	Association Entraide Union	1 R des Entrepreneurs	78340	Les Clayes sous Bois	48.82970	1.97611	01 30 55 38 17		77567246200519
 finess:780002531	handicap_adultes	Foyer de Vie de Plaisir	Centre Hospitalier de Plaisir	220 R Mansart	78370	Plaisir	48.82589	1.94012	01 30 79 57 57		20007630500016
-finess:780003299	jour	Caj le Catalpa	Instance de Coordination Sud Yvelines	5 R Pierre et Marie Curie	78514	Rambouillet Cedex	48.65244	1.82667	01 61 08 66 66		43336185400014
+finess:780003299	jour	Caj le Catalpa	Instance de Coordination Sud Yvelines	5 R Pierre et Marie Curie	78514	Rambouillet	48.65244	1.82667	01 61 08 66 66		43336185400014
 finess:780003778	handicap_adultes	Etablissement d Accueil Medicalise la Clef des Champs	Oeuvres Hosp de l'Ordre de Malte	370 Rte de la Boulaye-Moutiers	78830	Bullion	48.61992	1.98846	01 30 46 76 15		30980220500505
 finess:780005278	handicap_adultes	Etablissement d Accueil Medicalise Leopold Bellan	Fondation  Leopold Bellan	13 Pl de Verdun	78790	Septeuil	48.89394	1.68031	01 34 97 20 00		77567216500070
 finess:780006508	ehpad	EHPAD les Jardins Medicis	SAS Aubergenville	7 R du Bois Tonnerre	78410	Aubergenville	48.95248	1.85786	01 30 95 89 93		45240555800027
 finess:780008728	residence	Jeanne Belfort	Centre Communal d'Action Sociale	50 R Jean Mace	78520	Limay	48.99488	1.74339	01 34 97 27 27		
-finess:780010328	jour	Accueil de Jour  le Galion	Centre Hospitalier de Plaisir	220 R Mansart	78375	Plaisir Cedex	48.82589	1.94012	01 30 79 57 57		20007630500040
+finess:780010328	jour	Accueil de Jour  le Galion	Centre Hospitalier de Plaisir	220 R Mansart	78375	Plaisir	48.82589	1.94012	01 30 79 57 57		20007630500040
 finess:780010468	handicap_adultes	Foyer Hebergement Adultes Handicapes	Fondation Mallet	Rte Departementale 116	78730	Ste Mesme	48.53124	1.96091	01 30 46 78 00		77566718100033
 finess:780010518	handicap_adultes	Foyer de Vie le Bréau	Fondation Mallet	Rte Departementale 116	78730	Ste Mesme	48.53124	1.96091	01 30 46 78 00		77566718100033
-finess:780010849	handicap_enfants	SESSAD le Patio	Centre Hospitalier de Plaisir	30 Av Marc Laurent	78375	Plaisir Cedex	48.82310	1.94502	01 30 79 57 00		20007630500115
+finess:780010849	handicap_enfants	SESSAD le Patio	Centre Hospitalier de Plaisir	30 Av Marc Laurent	78375	Plaisir	48.82310	1.94502	01 30 79 57 00		20007630500115
 finess:780012308	handicap_adultes	Foyer d Accueil Polyvalent pour Adultes Handicapes	Hestia 78	27 R Gustave Eiffel	78120	Rambouillet	48.62585	1.82351	01 34 57 21 50		44772988000081
 finess:780012878	handicap_adultes	Etablissement et Service d Aide par le Travail	Fondation Mallet	Rte Departemenale 116	78730	Ste Mesme	48.53124	1.96091	01 30 46 78 00		77566718100033
 finess:780013579	jour	Acceuil de Jour pour Personnes Agees de Houdan	Hopital de Houdan	42 R de Paris	78550	Houdan	48.79291	1.60069	01 30 46 18 00		26780234600069
@@ -386,7 +386,7 @@ finess:780018305	handicap_enfants	SESSAD Andre Larche	Handi Val de Seine  Asso d
 finess:780018362	handicap_enfants	SESSAD la Courte Echelle	Hestia 78	49 R du Muguet	78120	Rambouillet	48.64796	1.84108	01 34 57 10 01		44772988000131
 finess:780018370	handicap_adultes	Foyer Hebergement Adultes Handicapes	Hestia 78	32 R Sadi Carnot	78120	Rambouillet	48.64748	1.83075	01 61 08 66 30		44772988000115
 finess:780018404	handicap_adultes	Maison d Accueil Specialisee	Croix Rouge Francaise	1 R des Graviers	78940	La Queue les Yvelines	48.80610	1.76580	01 34 86 53 18		77567227204456
-finess:780018529	handicap_adultes	FAM Phv Plaisir	Centre Hospitalier de Plaisir	220 R Mansart	78375	Plaisir Cedex	48.82589	1.94012	01 30 79 57 57		20007630500016
+finess:780018529	handicap_adultes	FAM Phv Plaisir	Centre Hospitalier de Plaisir	220 R Mansart	78375	Plaisir	48.82589	1.94012	01 30 79 57 57		20007630500016
 finess:780018545	handicap_adultes	Foyer d'Accueil Medicalise	Adef Residences	All des Orchidees	78580	Maule	48.91708	1.84949	01 34 75 07 70		32364952500371
 finess:780018743	hopital	Ctre de Soins de Suite Gerontologie Clinique Leopold Bellan	Fondation  Leopold Bellan	1 Pl Leopold Bellan	78200	Magnanville	48.96845	1.67631	01 30 98 19 00		77567216500088
 finess:780018792	ehpad	EHPAD Leopold Bellan de Mantes la Joli	Fondation  Leopold Bellan	8 R Castor	78200	Mantes la Jolie	48.99485	1.71504	01 30 94 99 00		77567216500013
@@ -394,7 +394,7 @@ finess:780018941	handicap_enfants	SESSAD la Vie au Grand Air	La Vie au Grand Air
 finess:780019501	handicap_adultes	Maison d Accueil Specialisee de l'Hopital de Houdan	Hopital de Houdan	42 R de Paris	78550	Houdan	48.79291	1.60069	01 30 46 18 02		26780234600010
 finess:780019618	handicap_adultes	Maison d Accueil Specialisee	Association  les Tout Petits	61 R Neuve	78490	Les Mesnuls	48.75173	1.83812	01 34 57 01 28		78521671400077
 finess:780019923	domicile	SAAD Libre a Vous	SARL Libre a Vous	243 R du Marechal Foch	78630	Orgeval	48.92187	1.97513	01 39 75 09 08		49841324400019
-finess:780020087	ehpad	EHPAD du CH de Mantes	CH Francois Quesnay Mantes la Jolie	2 Bd Sully	78201	Mantes la Jolie Cedex	48.99805	1.67649	01 34 97 40 00		26780238700147
+finess:780020087	ehpad	EHPAD du CH de Mantes	CH Francois Quesnay Mantes la Jolie	2 Bd Sully	78201	Mantes la Jolie	48.99805	1.67649	01 34 97 40 00		26780238700147
 finess:780020244	hopital	Hopital de Jour Rambouillet	Centre Hospitalier de Plaisir	13 R Pasteur	78120	Rambouillet	48.65036	1.82623			
 finess:780020558	hopital	Hopital de Jour Jean Martin Charcot	Centre Hospitalier de Plaisir	18 R Dubuc	78120	Rambouillet	48.64812	1.82993	01 30 88 61 61		
 finess:780020699	handicap_enfants	SESSAD la Sauvegarde	Sauvegarde Enfant Adolescent Adulte 78	Rte de Bu	78550	Houdan	48.78917	1.57903	01 30 46 82 34		77570874600695
@@ -495,7 +495,7 @@ finess:780690053	handicap_enfants	Institut Medico Professionnel	Association Entr
 finess:780690061	handicap_enfants	IME le Moulin	Hestia 78	17 R du Moulin	78690	Les Essarts le Roi	48.71692	1.89081	01 30 41 60 38		44772988000131
 finess:780690087	handicap_enfants	Institut Medico Educatif le Castel	Hestia 78	8 R de l Eglise	78125	Gazeran	48.63402	1.77276	01 61 08 66 20		44772988000131
 finess:780690137	handicap_enfants	Externat Medico Pedagogique de l Hgms de Plaisir	Centre Hospitalier de Plaisir	220 R Mansart	78370	Plaisir	48.82589	1.94012			20007630500099
-finess:780690202	handicap_enfants	Institut Therapeutique Educatif Pedagogique	Ass pour l'Insert l'Educ et les Soins	18 R Victorien Sardou	78191	Trappes Cedex	48.77237	1.97780	01 30 16 08 70		77570818300071
+finess:780690202	handicap_enfants	Institut Therapeutique Educatif Pedagogique	Ass pour l'Insert l'Educ et les Soins	18 R Victorien Sardou	78191	Trappes	48.77237	1.97780	01 30 16 08 70		77570818300071
 finess:780690293	handicap_enfants	Institut Medico Educatif Alfred Binet	Handi Val de Seine  Asso de Gestion	6 R des Gros Murs	78130	Les Mureaux	48.99744	1.90499	01 34 74 01 24		39007419300108
 finess:780690368	handicap_enfants	Institut d Education Motrice	Fondation Mallet	22 Rte de Gressey	78550	Richebourg	48.82599	1.63343	01 34 85 36 40		77566718100041
 finess:780700290	handicap_adultes	Foyer Hebergement Adultes Handicapes	Association Delos APEI 78	2 R des Cordeliers	78200	Mantes la Jolie	48.98445	1.72327	01 34 77 86 99		38069051100064
@@ -529,19 +529,19 @@ finess:780802138	ehpad	Residence Repotel	SA Repotel Maurepas	1 Sq Puisaye	78310	
 finess:780802302	residence	Logement Foyer Residence Delapierre	Centre Communal Action Sociale	17 R Delapierre	78480	Verneuil sur Seine	48.97838	1.97758	01 39 71 57 66		
 finess:780802732	handicap_adultes	Etablissement d'Accueil Medicalise pour Adultes Autistes	Association Delos APEI 78	R Gilles Derozieres	78370	Plaisir	48.79735	1.95847	01 30 68 43 78		38069051100338
 finess:780803458	handicap_adultes	Etablissement et Service d Aide par le Travail	Handi Val de Seine  Asso de Gestion	22 R des Fontenelles	78920	Ecquevilly	48.94812	1.93435	01 34 75 93 30		39007419300066
-finess:780803995	ehpad	EHPAD les Patios d Angennes	Centre Hospitalier de Rambouillet	5 R Pierre et Marie Curie	78514	Rambouillet Cedex	48.65244	1.82667	01 34 83 78 97		26780007600031
+finess:780803995	ehpad	EHPAD les Patios d Angennes	Centre Hospitalier de Rambouillet	5 R Pierre et Marie Curie	78514	Rambouillet	48.65244	1.82667	01 34 83 78 97		26780007600031
 finess:780804001	handicap_adultes	Foyer Hebergement Adultes Handicapes	Hestia 78	19 R du Moulin	78690	Les Essarts le Roi	48.71724	1.89051	01 30 46 44 60		44772988000156
 finess:780804019	handicap_adultes	Etablissement et Service d Aide par le Travail le Perray	Hestia 78	1 All des Grebes	78610	Le Perray en Yvelines	48.70076	1.85523	01 34 57 82 42		44772988000107
 finess:780804027	hopital	Unite de Soins de Longue Duree	Hopital de Houdan	42 R de Paris	78550	Houdan	48.79291	1.60069	01 30 46 18 00		26780234600036
 finess:780804043	ehpad	EHPAD CH de la Mauldre Site St Louis	Centre Hospitalier de la Mauldre	23 R Saint Louis	78760	Jouars Pontchartrain	48.80531	1.90312	01 34 91 78 78		20003030200018
-finess:780804050	domicile	SSIAD les Mureaux	Centre Communal d'Action Sociale	Pl de la Liberation	78135	Les Mureaux Cedex	48.99324	1.90981	01 34 74 04 51		26780129800030
+finess:780804050	domicile	SSIAD les Mureaux	Centre Communal d'Action Sociale	Pl de la Liberation	78135	Les Mureaux	48.99324	1.90981	01 34 74 04 51		26780129800030
 finess:780804084	handicap_enfants	Eme la Clef Saint Pierre	APAJH Comite des Yvelines	2 R Normandie Niemen	78990	Elancourt	48.79475	1.97591	01 30 68 42 50		30442559800212
 finess:780804209	hopital	Centre de Long Sejour du Centre Hospitalier de Mantes	CH Francois Quesnay Mantes la Jolie	R Gounod	78200	Mantes la Jolie	48.99934	1.67693	01 34 97 40 00		26780238700030
 finess:780804233	residence	Residence l Age d Or	Centre Communal Action Sociale	15 R Jules Ferry	78440	Gargenville	48.99265	1.80936	01 30 98 89 16		26780086000012
 finess:780804829	residence	Residence Saint Jacques	Centre Communal Action Sociale	37 R de Chartres	78610	Le Perray en Yvelines	48.68645	1.84915	01 34 84 85 49		26780140500023
-finess:780805966	ehpad	EHPAD de l'Hopital Gerontologique et Med Soc Plaisir Grignon	Centre Hospitalier de Plaisir	220 R Mansart	78375	Plaisir Cedex	48.82589	1.94012	01 30 79 57 57		
+finess:780805966	ehpad	EHPAD de l'Hopital Gerontologique et Med Soc Plaisir Grignon	Centre Hospitalier de Plaisir	220 R Mansart	78375	Plaisir	48.82589	1.94012	01 30 79 57 57		
 finess:780806295	domicile	Service d Aide Menagere a Domicile	Centre Communal Action Sociale	Pl Charles de Gaulle	78340	Les Clayes sous Bois	48.82149	1.98654	01 30 79 39 20		26780059700010
-finess:780806345	domicile	SAAD de Plaisir	Centre Communal Action Sociale	2 R de la Republique	78375	Plaisir Cedex	48.81715	1.94777	01 30 79 63 92		26780141300019
+finess:780806345	domicile	SAAD de Plaisir	Centre Communal Action Sociale	2 R de la Republique	78375	Plaisir	48.81715	1.94777	01 30 79 63 92		26780141300019
 finess:780806493	domicile	Saa CCAS Guerville	Centre Communal Action Sociale	4 Pl de la Mairie	78930	Guerville	48.94480	1.73480	01 30 42 69 42		26780264300010
 finess:780806527	domicile	Service d Aide Menagere a Domicile	Centre Communal Action Sociale	Pl du General de Gaulle	78820	Juziers	48.99297	1.84578	01 34 75 28 02		26780100900015
 finess:780806592	domicile	Service d'Aide Menagere a Domicile	CCAS de Mezieres-sur-Seine	Pl Grimblot	78970	Mezieres sur Seine	48.96144	1.79585	01 30 90 16 13		26780121500018
@@ -550,7 +550,7 @@ finess:780807319	domicile	Service d'Aide a Domicile	Centre Communal Action Socia
 finess:780807434	domicile	Service d Aide Menagere a Domicile	Centre Communal Action Sociale	18 R du 11 Novembre	78690	Les Essarts le Roi	48.71770	1.89440	01 30 46 48 87		26780070400020
 finess:780807459	domicile	SAAD CCAS de Maurepas	Centre Communal Action Sociale	Sq de la Marche	78310	Maurepas	48.76131	1.94072	01 30 66 53 04		26780321100015
 finess:780807475	domicile	Saa CCAS Montfort l'Amaury	Centre Communal Action Sociale	1 R des Combattants	78490	Montfort l Amaury	48.77488	1.81064	01 34 86 23 47		26780126400032
-finess:780807848	domicile	Service d Aide Menagere a Domicile	Centre Communal d'Action Sociale	14 R Gustave Eiffel	78511	Rambouillet Cedex	48.62436	1.82595	01 34 57 58 85		20007458100022
+finess:780807848	domicile	Service d Aide Menagere a Domicile	Centre Communal d'Action Sociale	14 R Gustave Eiffel	78511	Rambouillet	48.62436	1.82595	01 34 57 58 85		20007458100022
 finess:780808135	domicile	SAAD ADMR Mere et Environs	Federation ADMR des Yvelines	1 Sen de l'Abbaye	78490	Mere	48.78820	1.81871	01 34 86 93 90		33133952300010
 finess:780809448	hopital	Centre Medico Psy Unite de Soins la Pommeraie 78g12 I04	Centre Hospitalier de Plaisir	2 Av de Saint Germain	78370	Plaisir	48.82641	1.94804	01 30 55 34 59		
 finess:780810164	hopital	Hopital de Jour	CH Francois Quesnay Mantes la Jolie	62 R St Vincent	78200	Mantes la Jolie	48.98498	1.71949	01 34 77 38 05		26780238700154
@@ -566,7 +566,7 @@ finess:780823613	domicile	SSIAD de Magnanville	Fondation  Leopold Bellan	1 Pl Le
 finess:780823654	ehpad	EHPAD le Val d Essonne	SAS le Val d'Essonne	1 All du Val d Essonne	78310	Maurepas	48.76564	1.94708	01 30 69 20 00		49940912600012
 finess:780824074	handicap_enfants	Service de Soins et d Education Specialisee a Domicile	Sauvegarde Enfant Adolescent Adulte 78	26 R du Chemin Vert	78610	Le Perray en Yvelines	48.70038	1.85452	01 34 83 02 13		77570874600448
 finess:780824082	ehpad	EHPAD Clairefontaine	SAS Medica France	1 Rte de Sonchamp	78120	Clairefontaine en Yvelines	48.61065	1.90392	01 34 94 50 00		34117411800313
-finess:780824587	hopital	Unite de Soins de Longue Duree	Centre Hospitalier de Plaisir	220 R Mansart	78373	Plaisir Cedex	48.82589	1.94012	01 30 79 57 57		20007630500032
+finess:780824587	hopital	Unite de Soins de Longue Duree	Centre Hospitalier de Plaisir	220 R Mansart	78373	Plaisir	48.82589	1.94012	01 30 79 57 57		20007630500032
 finess:780824595	domicile	Service de Soins Infirmiers a Domicile Hopital de Houdan	Hopital de Houdan	42 R de Paris	78550	Houdan	48.79291	1.60069	01 30 59 60 56		26780234600051
 finess:780824876	ehpad	EHPAD le Clos des Pries	Association Arpavie	4 Av du Clos des Vignes	78540	Vernouillet	48.97368	1.98154	01 39 71 68 58		81779709501044
 finess:780824942	ehpad	EHPAD Relais Tendresse Gazeran	SAS Relais Tendresse	9 R du Haut de Gazeran	78125	Gazeran	48.63193	1.77026	01 34 83 65 00		39328349400028
@@ -607,7 +607,7 @@ mairie:03c12780-e1b4-4a02-9c76-d6c99c6eb7c6	mairie	Mairie de Patay		1 rue Triano
 mairie:03e2deb1-788c-4cf2-862a-03e5d08d6d61	mairie	Mairie de Houdan		69 Grande-Rue	78550	Houdan	48.78950	1.60181	01 30 46 81 30	accueil@villehoudan.fr	21780310500014
 mairie:04171681-0518-4d5e-994f-35a5e075bfac	mairie	Mairie de Bazoches-les-Hautes		8 rue Fauconnière	28140	Bazoches-les-Hautes	48.15750	1.80961	02 37 99 42 07	mairiebazochesleshautes@wanadoo.fr	21280029600015
 mairie:04326776-2538-4541-bfc8-b20d7508719b	mairie	Mairie de Perdreauville		1 rue des Écoles	78200	Perdreauville	48.96680	1.62563	01 34 76 51 23	contact@perdreauville.fr	21780484800018
-mairie:04aca484-7308-4454-ac43-6bbdee72ce9e	mairie	Mairie du Mesnil-Saint-Denis		1 rue Henri-Husson	78322	Le Mesnil-Saint-Denis Cedex	48.74152	1.96370	01 30 13 86 50	mairie@lemesnilsaintdenis.fr	21780397200017
+mairie:04aca484-7308-4454-ac43-6bbdee72ce9e	mairie	Mairie du Mesnil-Saint-Denis		1 rue Henri-Husson	78322	Le Mesnil-Saint-Denis	48.74152	1.96370	01 30 13 86 50	mairie@lemesnilsaintdenis.fr	21780397200017
 mairie:04cf3f7a-e543-477c-b455-9d5bfc2bff2b	mairie	Mairie de Nonvilliers-Grandhoux		4 place de l'Église	28120	Nonvilliers-Grandhoux	48.32470	1.11049	02 37 24 50 42	mairie.nonvilliers.gh@wanadoo.fr	21280282100018
 mairie:056e83e3-a350-4170-8ced-df0465318d29	mairie	Mairie de Mézy-sur-Seine		1 place Paul-Bargeton	78250	Mézy-sur-Seine	48.99950	1.88189	01 34 74 13 31	contact@mairie-mezy.fr	21780403800016
 mairie:05a138d5-2b65-4892-869a-bc9d67e3a376	mairie	Mairie de Villeneuve-sur-Conie		19 Grande-rue	45310	Villeneuve-sur-Conie	48.04395	1.65018	02 38 80 81 56	mairie@villeneuvesurconie.fr	21450341900019
@@ -754,7 +754,7 @@ mairie:3f0809cb-291b-4a9b-ac0b-ea0739893298	mairie	Mairie de Fontaine-la-Guyon		
 mairie:3f683267-ce97-48f1-a3ad-509c0d83c511	mairie	Mairie de Courdemanche		1 place de la Mairie	27320	Courdemanche	48.80532	1.28572	02 37 48 10 40	mairiecourdemanche27@gmail.com	21270181700018
 mairie:3f810a28-bfd7-43d7-bdb7-cf828c86baf0	mairie	Mairie de Bréval		3 place du Maréchal-Leclerc	78980	Bréval	48.94460	1.53397	01 34 97 90 90	accueil@mairie-breval78.fr	21780107500011
 mairie:3face42a-2b03-4347-91fb-ddc660032aea	mairie	Mairie de Escorpain		13 rue de la Mairie	28270	Escorpain	48.72182	1.20827	02 37 38 11 64	escorpain28@wanadoo.fr	21280143500018
-mairie:40035c8b-1e32-47d7-b908-52dc982494a7	mairie	Mairie de Aubergenville		1 avenue de la Division-Leclerc	78410	Aubergenville Cedex	48.95850	1.85555	01 30 90 45 00	mairienet@aubergenville.fr	21780029100015
+mairie:40035c8b-1e32-47d7-b908-52dc982494a7	mairie	Mairie de Aubergenville		1 avenue de la Division-Leclerc	78410	Aubergenville	48.95850	1.85555	01 30 90 45 00	mairienet@aubergenville.fr	21780029100015
 mairie:40466d0c-efb1-47c3-892e-1d102d483be1	mairie	Mairie du Boullay-Thierry		2 rue du Vieux-Puits	28210	Le Boullay-Thierry	48.63792	1.43125	02 37 38 32 71	mairie.boullaythierry@wanadoo.fr	21280055100013
 mairie:406be0ff-61c6-47f4-9347-53d0f4de4e1f	mairie	Mairie de Tivernon		19 rue du Gouanon	45170	Tivernon	48.15547	1.93178	02 38 39 41 49	secretariat@tivernon.fr	21450325200014
 mairie:40dafa84-75f1-445e-8d9c-325e6f2c2799	mairie	Mairie du Perray-en-Yvelines		Place de la Mairie	78610	Le Perray-en-Yvelines	48.69403	1.85480	01 30 46 31 24	mairie@leperray.fr	21780486300017
@@ -929,7 +929,7 @@ mairie:84f9cc9b-325e-4a43-97cf-f91a9c5b672a	mairie	Mairie de Ardelu		12 Grande r
 mairie:8523ab33-c46c-4202-81ec-c25560eef5a0	mairie	Mairie de Saint-Sauveur-Marville		2 rue de la Mairie	28170	Saint-Sauveur-Marville	48.59659	1.28038	02 37 51 62 43	mairiesaintsauveurmarville28@orange.fr	21280360500014
 mairie:853a7d63-5a3d-4d8d-871c-27186948d70e	mairie	Mairie des Villages-Vovéens		5 rue Roger-Gommier	28150	Les Villages-Vovéens	48.27250	1.62754	02 37 99 14 95	contact@villages-voveens.fr	20005417900011
 mairie:85720dee-0fb7-4d2b-9206-dd3dfe7d143e	mairie	Mairie de Montboissier		28 rue du Houssay	28800	Montboissier	48.21870	1.39140	02 37 47 30 64	mairie.montboissier@wanadoo.fr	21280259900010
-mairie:861a9017-efe8-41b6-a699-58c66ea5c77b	mairie	Mairie des Mureaux		Place de la Libération	78135	Les Mureaux Cedex	48.99340	1.91034	01 30 91 37 37	nous.contacter@ville-lesmureaux.fr	21780440000018
+mairie:861a9017-efe8-41b6-a699-58c66ea5c77b	mairie	Mairie des Mureaux		Place de la Libération	78135	Les Mureaux	48.99340	1.91034	01 30 91 37 37	nous.contacter@ville-lesmureaux.fr	21780440000018
 mairie:868d55e3-97c8-4e29-9d6a-29b2f1384ffb	mairie	Mairie de Umpeau		24 rue de la Grouée	28700	Umpeau	48.47472	1.67011	02 37 31 48 41	mairie.umpeau@orange.fr	21280397700017
 mairie:86d60afa-d523-47e9-bf62-8e8612f31272	mairie	Mairie de Fontaine-Simon		12 rue de la Mairie	28240	Fontaine-Simon	48.50395	1.01734	02 37 81 83 02	fontaine-simon@wanadoo.fr	21280156700018
 mairie:88017b91-97a7-4e5d-bf2b-1a5f5ff86270	mairie	Mairie de Boinville-en-Mantois		2 rue du Clos-Doré	78930	Boinville-en-Mantois	48.92950	1.75668	01 30 42 63 94	mairie@boinville-en-mantois.fr	21780070500014
@@ -1206,6 +1206,192 @@ mairie:fed62823-8012-4603-9e1d-cb8b352acdb9	mairie	Mairie de Tournoisis		76 rue 
 mairie:ff19183d-206d-4c7c-b03b-3a38eef5e911	mairie	Mairie de L'Hosmes		1 place de la Mairie	27570	L'Hosmes	48.78696	1.03582	02 32 32 58 61	mairie.lhosmes@orange.fr	21270341700015
 mairie:ffc0be7e-503d-49a3-93b6-1f0fdc62a9b5	mairie	Mairie de Baudreville		1 rue de la Reverdrie	28310	Baudreville	48.33183	1.90573	02 37 99 51 19	communebaudreville-28@orange.fr	21280026200017
 mairie:ffcabcc8-fa27-428e-b193-fb2e9503c08b	mairie	Mairie de Trappes		1 place de la République	78190	Trappes	48.77609	1.99909	01 30 69 17 00	courrier.dg@mairie-trappes.fr	21780621500547
+osm:n13508797330	acm	Centre de loisirs du Château d'Eau	Mairie	Rue du Château d'Eau	78120	Rambouillet	48.63159	1.83519	01 75 03 43 20		
+osm:n13516623084	social	Maison de Quartier			78190	Trappes	48.79265	1.96946			
+osm:n14096213488	acm	Accueil de loisirs	Communauté de communes du Pays Houdanais	3 Route de Flexanville	78910	Orgerus	48.83969	1.70262			
+osm:n14106560952	acm	Accueil de loisirs		7 Rue de la Moutière	78490	Montfort-l'Amaury	48.77564	1.81168			
+osm:n2069625135	acm	Annexe - Centre de Loisirs Petit Nice			91670	Angerville	48.30900	1.99667			
+osm:n2288842601	acm	Centre de loisirs maternels des Bessières			78310	Maurepas	48.76327	1.93595			
+osm:n3245041247	social	Maison de Quartier de la nouvelle Amsterdam			78320	La Verrière	48.76239	1.95444			
+osm:n5405191030	social	Maison de Quartier			78310	Maurepas	48.75231	1.93980			
+osm:n8556501793	creche	micro crèche		15 bis Rue Neuve	78490	Les Mesnuls	48.75652	1.83734			
+osm:n8986838364	creche	Les P'tits Loups	Association Les P'tits Loups	8 Chemin de Fontenelle	78790	Saint-Martin-des-Champs	48.88191	1.71890	01 30 93 46 98	lesptitsloups.clsh@gmail.com	
+osm:r6011191	creche	Les Petits Moulingués	Mairie	9 Rue Montbuzy	78490	Boissy-sans-Avoir	48.82046	1.79696	01 34 86 77 93		
+osm:w1088494895	acm	Centre de loisirs			78322	Le Mesnil-Saint-Denis	48.74487	1.95494			
+osm:w109031033	social	Centre Social Geneviève Anthonioz de Gaulle			78990	Élancourt	48.77115	1.95848			
+osm:w109032940	creche	Île aux enfants	mairie	1 Avenue du 8 Mai 1945	78990	Élancourt	48.76877	1.95190			
+osm:w109033872	social	Maison de Quartier La Ville-Dieu			78320	La Verrière	48.76552	1.96769			
+osm:w121861972	social	MJC			78125	Vieille-Église-en-Yvelines	48.66804	1.87742			
+osm:w132266462	acm	Centre de loisirs	Mairie	54 Chemin de la Cressonnière	78580	Maule	48.90769	1.86048	01 30 90 80 79	centre-loisirs@maule.fr	
+osm:w132331098	acm	Centre de loisirs Bellevue	Mairie de Nézel	1 Route de Montgardé	78410	Nézel	48.94568	1.83752			
+osm:w132497468	creche	Crèche People&Baby			78135	Les Mureaux	48.99367	1.90579			
+osm:w203413755	creche	Charlotte loisir			78322	Le Mesnil-Saint-Denis	48.73912	1.95798			
+osm:w278580208	creche	Maison de la petite enfance Les Ifs		27 Rue de la Brèche	78680	Épône	48.95587	1.81365	01 30 95 00 49		
+osm:w298364386	acm	Cour centre de loisirs			78640	Villiers-Saint-Frédéric	48.81697	1.88939			
+osm:w372455497	creche	Crèche multi-accueil « Arc-en-Ciel »	Croix-Rouge française	30 Rue de Neauphle le Château	78310	Coignières	48.74993	1.91899	01 34 61 46 31		
+osm:w389195867	social	Maison pour Tous			78820	Juziers	48.98989	1.84852			
+osm:w548166469	acm	Centre de Loisirs Le Verger	municipal		78680	Épône	48.95503	1.81262			
+osm:w83661022	social	Centre social Flora Tristan			78370	Plaisir	48.82779	1.94840			
+sirene:10271870700015	creche	Garde de Gosses	Clemence Dumontier (Garde de Gosses)	16 Rue Paul Signac	78370	Plaisir	48.80968	1.96244			10271870700015
+sirene:13333215500018	creche	Rien	Clementine Riviere (Rien)	34 Rue du Pont Forget	78610	Le Perray-en-Yvelines	48.69321	1.84682			13333215500018
+sirene:20000153500018	creche	Sivu de la Petite Enfance		Mairie 7 Rue du Docteur Maurer	78630	Orgeval	48.91907	1.97601			20000153500018
+sirene:20002947800019	creche	Syndicat Intercommunal a Vocation Unique de la Creche Intercommunale de Thoiry		Mairie Rue du Pavillon de Montreuil	78770	Thoiry	48.86232	1.79571			20002947800019
+sirene:21780165300361	acm	Centre de Loisirs Bretechelle	Commune de les Clayes sous Bois	Chemin de la Bretechelle	78340	Les Clayes-sous-Bois	48.81717	1.96973			21780165300361
+sirene:21780165300379	acm	Centre de Loisirs les Bruyeres	Commune de les Clayes sous Bois	41 Rue Henri Prou	78340	Les Clayes-sous-Bois	48.82048	1.98275			21780165300379
+sirene:31590421900021	social	Maison des Jeunes et de la Culture		32 Rue Leon Gambetta	78120	Rambouillet	48.64667	1.82754			31590421900021
+sirene:32534848000055	creche	Familiale Canton Montfort et Environs		5 Ruelle Boutet	78490	Montfort-l'Amaury	48.77574	1.80558			32534848000055
+sirene:33422840000019	creche	Les Lapins Bleus		Place du Jeu de Paume	78730	Saint-Arnoult-en-Yvelines	48.57226	1.94201			33422840000019
+sirene:33453715600252	acm	Centre de Loisirs	Cse Sncf Transilien Laj	40 Rue de Normandie	78480	Verneuil-sur-Seine	48.98726	1.97185			33453715600252
+sirene:33504062200011	creche	Ribambelle		37 Rue Sadi Carnot	78120	Rambouillet	48.64639	1.83016			33504062200011
+sirene:33934867400021	creche	Association Pomme de Reinette		Rue du Pre aux Moutons	78670	Villennes-sur-Seine	48.93699	1.99329			33934867400021
+sirene:35312603000025	creche	Creche les Pitchouns		20 Place du General de Gaulle	78580	Maule	48.91039	1.85011			35312603000025
+sirene:38415401900036	creche	Association Trotte-Menu		Place du Jeu de Paume	78730	Saint-Arnoult-en-Yvelines	48.57226	1.94201			38415401900036
+sirene:38958514200034	creche	Association Camaieu		25 Avenue des Motelles	78920	Ecquevilly	48.95689	1.91636			38958514200034
+sirene:38958514200042	creche	Relais Assistantes Maternelles	Association Camaieu	25 Avenue des Motelles	78920	Ecquevilly	48.95689	1.91636			38958514200042
+sirene:39208802700033	creche	Garderie Peter Pan		2 Rue du Parc	78125	Orcemont	48.58721	1.81017			39208802700033
+sirene:40911292700028	creche	Halte Garderie Creche de Thoiry		5 Rue de la Mare Agrad	78770	Thoiry	48.86536	1.79312			40911292700028
+sirene:41524905100012	creche	Doremi		Rue des Ecoles	78450	Chavenay	48.85417	1.98399			41524905100012
+sirene:41998166700043	creche	Association la Licorne		Groupe Scolaire Roger Gousseau 17 Rue de Crespieres	78580	Les Alluets-le-Roi	48.91086	1.92219			41998166700043
+sirene:42883217400018	creche	Service Entraide Parents		17 Rue du Lac aux Belles	78320	Le Mesnil-Saint-Denis	48.74554	1.95661			42883217400018
+sirene:43973727100015	creche	Ma Mere l'Oye		8 Chemin du Val	78490	Montfort-l'Amaury	48.77265	1.79305			43973727100015
+sirene:44401663800017	creche	Ass Auxillaire		1 Boulevard de Mantes	78410	Aubergenville	48.97149	1.84456			44401663800017
+sirene:44422065100012	creche	Ass Recreative de Breuil Bois Robert (Arbbre)		Rue du Tilleul	78930	Breuil-Bois-Robert	48.94491	1.71355			44422065100012
+sirene:44769648500013	acm	Centre de Culture et de Loisir de Houdan (Cclh)		69 Grande Rue	78550	Houdan	48.78964	1.60238			44769648500013
+sirene:44781860000267	creche	Babilou   a la Claire Fontaine	Evancia (Babilou)	222 Rue de Picquenard	78630	Orgeval	48.92055	1.98134			44781860000267
+sirene:44886840600779	creche	Les Petits Chaperons Rouges	Lpcr Cat (les Petits Chaperons Rouges)	Place de la Gare	78640	Villiers-Saint-Frederic	48.81499	1.87743			44886840600779
+sirene:45345601401272	creche	Les Petits Chaperons Rouges Thoiry les Droles de Zebres (Dsp)	Lpcr Cdf (les Petits Chaperons Rouges)	2 Rue des Bruyeres	78770	Thoiry	48.86539	1.78750			45345601401272
+sirene:48753783900010	creche	Saperlipeaupette		19 Rue B. Deniau	78810	Feucherolles	48.87595	1.97619			48753783900010
+sirene:49126628400026	creche	Lulu Pistache	Mes Premiers Pas	6 Rue Claude Chappe	78120	Rambouillet	48.65255	1.84089			49126628400026
+sirene:49414999000652	creche	Lpcr Collectivites Publiques (les Petits Chaperons Rouges)		6 Rue Maria Montessori	78710	Rosny-sur-Seine	48.99530	1.63366			49414999000652
+sirene:50524798100010	creche	Calins et Compagnie	Calins et Compagnie (C et C)	50 Rue de la Verte Salle	78630	Orgeval	48.91651	1.97113			50524798100010
+sirene:50524798100028	creche	Calins et Compagnie (C et C)		506 Avenue Pasteur	78630	Orgeval	48.92705	1.98007			50524798100028
+sirene:50771396400017	creche	C Chouette		2 Rue des Plantes	78550	Gressey	48.83103	1.60879			50771396400017
+sirene:51765857100024	creche	L Abeille et le Papillon	La Maison Bleue - Jouars Pontchartrain	36 Route du Pontel	78760	Jouars-Pontchartrain	48.80522	1.89520			51765857100024
+sirene:51765857100032	creche	La Maison Bleue - Jouars Pontchartrain		3 Chemin du Fond de Bienval	78760	Jouars-Pontchartrain	48.80086	1.90583			51765857100032
+sirene:51821650200055	creche	Cadet Rousselle		1 Allee des Haphleries	78610	Le Perray-en-Yvelines	48.70332	1.85632			51821650200055
+sirene:51881517000023	creche	La Maison Bleue- Elancourt		Za de la Clef Saint Pierre 4 Rue Normandie-Niemen	78990	Elancourt	48.79486	1.97519			51881517000023
+sirene:51953364000040	creche	La Maison Bleue	La Maison Bleue - Mc Idf 9	1 Boulevard de Mantes	78410	Aubergenville	48.97149	1.84456			51953364000040
+sirene:51953364000065	creche	Les Minis Explorateurs	La Maison Bleue - Mc Idf 9	175 Avenue du President Wilson	78520	Limay	48.98568	1.74484			51953364000065
+sirene:52506864900041	creche	Doma		8 Passage Paul Langevin	78370	Plaisir	48.82908	1.95270			52506864900041
+sirene:52857022900682	creche	Les Petits Chaperons Rouges	Lpcr Groupe (les Petits Chaperons Rouges)	Rue de Folleville	78850	Thiverval-Grignon	48.84139	1.93463			52857022900682
+sirene:52857022900740	creche	Les Petits Chaperons Rouges	Lpcr Groupe (les Petits Chaperons Rouges)	Et Ave du 19 Mars 1962 Rue Abel Guyet	78370	Plaisir	48.83222	1.94218			52857022900740
+sirene:52864260600024	creche	La Maison Bleue - Neauphle		4 Sen de la Pommeraye	78640	Neauphle-le-Chateau	48.80663	1.90355			52864260600024
+sirene:52937039700018	creche	Les P'Tits Petons		2 Rue Maurice Berteaux	78580	Maule	48.90831	1.85058			52937039700018
+sirene:75131704100018	creche	Les P'Tites Bouilles		4 Allee des Tilleuls	78630	Morainvilliers	48.92883	1.93247			75131704100018
+sirene:78505092300024	social	Maison des Jeunes et de la Culture Gerard Philipe (Mjcgp)		Les Clayes sous Bois Pl Charles de Gaulle	78340	Clayes-sous-Bois (les)	48.82131	1.98671			78505092300024
+sirene:78509647000014	acm	Centre de Loisirs et Culture		4 Avenue du Marechal Joffre	78320	Le Mesnil-Saint-Denis	48.73985	1.95708			78509647000014
+sirene:78854587900025	creche	Mod2garde		9 Rue Henri Dunant	78130	Les Mureaux	48.99386	1.91273			78854587900025
+sirene:78927025300022	creche	La Maison Bleue - Plaisir		8-12 8 Rue Jules Verne	78370	Plaisir	48.81752	1.94993			78927025300022
+sirene:79281186100014	creche	Les 101 Bambins		80 a 82 80 Boulevard du Marechal Juin	78200	Mantes-la-Jolie	48.99168	1.70604			79281186100014
+sirene:79492471200027	creche	Eveil And Go		34 a 36 34 Rue de Vernouillet	78670	Medan	48.96019	1.99506			79492471200027
+sirene:79492471200035	creche	Eveil And Go	Eveil And Go	10 B Rue de Verdun	78670	Medan	48.95194	1.99675			79492471200035
+sirene:79887352700021	creche	L'Abeille et le Papillon		2 Rue Eugene Pottier	78190	Trappes	48.77804	1.98587			79887352700021
+sirene:80089508801640	creche	Doudou Lapin	Microbaby	98 Rue Aristide Briand	78130	Les Mureaux	48.98518	1.91095			80089508801640
+sirene:80089508801673	creche	Aloes	Microbaby	Porte 3 46 B Rue Pierre Curie	78370	Plaisir	48.80164	1.97693			80089508801673
+sirene:80089508801749	creche	Amaryllis	Microbaby	62 B Av Prof Emile Sergent	78680	Epone	48.95687	1.81878			80089508801749
+sirene:80112816600015	creche	P'Tit Bebechou	P'Tit Bebechou (P'Tit Bebechou)	4 Rue Paul Curien	78130	Les Mureaux	48.99328	1.90333			80112816600015
+sirene:80304592100027	creche	Poussin & Chaton		66 Chemin du Plant	78670	Villennes-sur-Seine	48.94346	1.98614			80304592100027
+sirene:80304592100035	creche	Poussin & Chaton		5 B Rue de la Greve	78130	Chapet	48.96487	1.93429			80304592100035
+sirene:80865288700015	creche	Association Passerelles et Partages (App)		3 Square Maurice Thorez	78190	Trappes	48.77841	1.99154			80865288700015
+sirene:80967918600027	creche	Tipitwo		705 Avenue du Marechal Foch	78670	Villennes-sur-Seine	48.94640	1.99749			80967918600027
+sirene:80967918600050	creche	Micro Crevhe Vilennes	Tipitwo	212 Avenue Georges Clemenceau	78670	Villennes-sur-Seine	48.93667	1.99957			80967918600050
+sirene:80967918600068	creche	La Cerisaie	Tipitwo	3 Avenue de Triel	78540	Vernouillet	48.97759	1.98402			80967918600068
+sirene:81109854000412	creche	Les Explorateurs de Rambouillet	Crecheo	2-6 2 Rue Chasles	78120	Rambouillet	48.64279	1.82722			81109854000412
+sirene:81131998700020	creche	Calins Doudou Plaisir 2	Calins Doudou Plaisir	1 Rue des Freres Lumiere	78370	Plaisir	48.82968	1.95670			81131998700020
+sirene:81486923600020	creche	A 2 Pas	Oxence	77 Avenue Jean Jaures	78711	Mantes-la-Ville	48.98481	1.70820			81486923600020
+sirene:81508889300012	creche	Les Princes des Aulnes		57 Grande Rue	78480	Verneuil-sur-Seine	48.98016	1.97643			81508889300012
+sirene:81508907300010	creche	La Clairiere d'Olifan		3 Rue du Parc du Chateau	78480	Verneuil-sur-Seine	48.98514	1.97039			81508907300010
+sirene:81521196600032	creche	Lpc Epone	Lpc Yvelines	1 Rue Daniel Bricon	78680	Epone	48.94974	1.81417			81521196600032
+sirene:81814580700025	creche	Lovely 3 Bb Orgeval	Lovely 3 Bb	Cote Chemin de la Cavee 713 Rue de la Maison Blanche	78630	Orgeval	48.93054	1.97303			81814580700025
+sirene:81825580400010	creche	J2cg		15 Route de Houdan	78930	Villette	48.92199	1.69019			81825580400010
+sirene:81833831100017	creche	Babybulle		298 Rue du Dessous des Pres	78630	Orgeval	48.92217	1.97750			81833831100017
+sirene:81833831100025	creche	Babybulle		59 Rue de Dreux	78711	Mantes-la-Ville	48.98416	1.70522			81833831100025
+sirene:81833831100074	creche	Babybulle	Babybulle	11 Rte de Quarante sous	78410	Aubergenville	48.96216	1.85359			81833831100074
+sirene:81833831100082	creche	Babybulle		37 Avenue Charles de Gaulle	78410	Aubergenville	48.96787	1.85089			81833831100082
+sirene:81952475200188	creche	Microstars		7 Pl Lieutenant Col Beltrame	78190	Trappes	48.77980	1.98788			81952475200188
+sirene:81952475200196	creche	Microstars		1703 Rte des Quarante sous	78630	Orgeval	48.92922	1.97745			81952475200196
+sirene:81952475200261	creche	Pomme d'Api	Microstars	6 Place des Halles	78910	Orgerus	48.83855	1.70117			81952475200261
+sirene:81952475200279	creche	La Ronde des Papillons	Microstars	3 Rte de Houdan	78980	Longnes	48.91865	1.58727			81952475200279
+sirene:81952475200287	creche	La Ronde des Papillons	Microstars	13 Rue des Carrieres	78520	Limay	48.99619	1.75125			81952475200287
+sirene:81952475200311	creche	Pomme de Reinette et Cie	Microstars	Residence le Moulin	78790	Septeuil	48.89128	1.67992			81952475200311
+sirene:81952475200394	creche	Microstars		24 Rue du Perray	78690	Les Essarts-le-Roi	48.71527	1.86080			81952475200394
+sirene:81952475200444	creche	Microstars les Essarts 2	Microstars	Porte B 24 Rue du Perray	78690	Les Essarts-le-Roi	48.71527	1.86080			81952475200444
+sirene:81952863900027	creche	A 2 Pas	Mcv	1 Route de Boissy	78940	La Queue-les-Yvelines	48.80527	1.77492			81952863900027
+sirene:82030171100033	creche	Oursons et Cie	Oursons et Cie	4 Rue Hippolyte Mege Mouries	78120	Rambouillet	48.62183	1.82821			82030171100033
+sirene:82181277300066	creche	Plume Orgeval	Plume (Plume Levallois)	506 Avenue Pasteur	78630	Orgeval	48.92705	1.98007			82181277300066
+sirene:82181277300124	creche	Plume Villepreux	Plume (Plume Levallois)	4 B Rue de Vaugirard	78450	Villepreux	48.83442	1.98871			82181277300124
+sirene:82819170000016	creche	Les Petits Petons	Baby Cocooning (les Petits Petons)	6 Rue des Marais	78310	Coignieres	48.73891	1.91135			82819170000016
+sirene:82855510200015	creche	Mantes a l'O		10 Rue Saint Roch	78200	Mantes-la-Jolie	48.99216	1.71421			82855510200015
+sirene:82923425100025	creche	Les Colories Villepreux	Les Colories	Avenue de la Pepiniere	78450	Villepreux	48.83301	1.99596			82923425100025
+sirene:82923425100116	creche	Les Colories de Mantes la Jolie	Les Colories	57 Rue de Gassicourt	78200	Mantes-la-Jolie	48.99332	1.70759			82923425100116
+sirene:82923425100124	creche	Les Colories de Chavenay	Les Colories	4 Rue de Gally	78450	Chavenay	48.85437	1.98013			82923425100124
+sirene:82923425100140	creche	Les Colories de Plaisir	Les Colories	2582 Rue Jules Regnier	78370	Plaisir	48.80240	1.96642			82923425100140
+sirene:82923425100173	creche	Les Colories de Guerville	Les Colories	3 Rue Pierre Curie	78930	Guerville	48.94555	1.73503			82923425100173
+sirene:82923425100199	creche	Les Colories de Clayes	Les Colories	23 Avenue Maurice Jouet	78340	Les Clayes-sous-Bois	48.82367	1.99078			82923425100199
+sirene:82923425100207	creche	Les Colories des Alluets	Les Colories	1 Allee des Coquelicots	78580	Les Alluets-le-Roi	48.91436	1.91130			82923425100207
+sirene:82923425100249	creche	Les Colories de Neauphle	Les Colories	2 a Rue de l'Amandier	78640	Neauphle-le-Vieux	48.81552	1.86200			82923425100249
+sirene:82923425100280	creche	Les Colories de Morainvilliers	Les Colories	Place de l Eglise	78630	Morainvilliers	48.92790	1.93461			82923425100280
+sirene:83049424100011	creche	Kidsphere	Kidsphere (Kidsphere)	19 B Rue de l'Etang d'Or	78120	Rambouillet	48.63254	1.83207			83049424100011
+sirene:83092610100015	creche	Creche Bibou	Creche Bibou	Mantes la Jolie 55 Av du Pdt Franklin Roosevelt	78200	Mantes-la-Jolie	48.98965	1.70450			83092610100015
+sirene:83204327700025	creche	A 2 Pas	Mcm (a 2 Pas)	69 Rue des Graviers	78200	Magnanville	48.97882	1.69783			83204327700025
+sirene:83404213700028	creche	La Maison Bleue	La Maison Bleue - Gargenville	9 Rue Simone Veil	78440	Gargenville	48.98004	1.80644			83404213700028
+sirene:83875378800028	creche	Les Petits Crayons	Lovely 5 Bb	2 Allee des Crayons	78124	Mareil-sur-Mauldre	48.89158	1.87846			83875378800028
+sirene:83909420800015	creche	Creche Clarinae		19 B Rue Pascal	78370	Plaisir	48.80108	1.96825			83909420800015
+sirene:84389393400029	creche	La Maison Bleue	La Maison Bleue - Mantes-la-Jolie 2	1 Rue Frederic Chopin	78200	Mantes-la-Jolie	48.99805	1.68176			84389393400029
+sirene:84451394500031	creche	Lovely 6 Bebes	Lovely 6 Bb SAS	Ld Fontaine Meslin	78200	Flacourt	48.93762	1.63622			84451394500031
+sirene:84492532100029	creche	A 2 Pas	Lilamande	1 Ruelle des Bourbiers	78121	Crespieres	48.88250	1.92448			84492532100029
+sirene:84933943700014	creche	Les Bebidoux	Les Bebidoux (les Bebidoux)	93 Rue Jean Jaures	78190	Trappes	48.77414	1.99712			84933943700014
+sirene:85035325100018	creche	Creche Gribouille		15 Rue Gate Vigne	78200	Mantes-la-Jolie	48.99131	1.71634			85035325100018
+sirene:85172835200010	creche	Doma 3		4 Rue des Freres Lumiere	78370	Plaisir	48.82919	1.95533			85172835200010
+sirene:85344030300016	creche	Les Cherubins de la Verrieres		2 Avenue des Noes	78320	La Verriere	48.75874	1.96057			85344030300016
+sirene:85347029200014	creche	Oursons et Cie - les Petits Cheris	Oursons et Cie (Oursons et Cie - les Petits Cheris)	4 Rue Hippolyte Mege Mouries	78120	Rambouillet	48.62183	1.82821			85347029200014
+sirene:87887463500021	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	94 Rue Andre Thome	78120	Sonchamp	48.57313	1.88080			87887463500021
+sirene:87887463500039	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	5 Route du Tilleul	78125	Raizeux	48.62459	1.68297			87887463500039
+sirene:87887463500047	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	31 Rue de la Sabliere	78120	Rambouillet	48.63954	1.82610			87887463500047
+sirene:87887463500054	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	19 Rue des Ecoles	78125	La Boissiere-Ecole	48.68082	1.64889			87887463500054
+sirene:87887463500062	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	49 Rue du Muguet	78120	Rambouillet	48.64796	1.84109			87887463500062
+sirene:87887463500070	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	50 Rue de la Garenne	78125	Orcemont	48.59157	1.81439			87887463500070
+sirene:87887463500088	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	11 Rue de Chevreuse	78720	Cernay-la-Ville	48.67413	1.97528			87887463500088
+sirene:87887463500096	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	1 Chemin de l'Essart	78120	Clairefontaine-en-Yvelines	48.61200	1.91042			87887463500096
+sirene:87887463500104	creche	La Maison Bleue	La Maison Bleue - Rambouillet Territoires	Chemin de l'Eglise	78730	Longvilliers	48.57989	1.99202			87887463500104
+sirene:88119946700021	creche	Lovely 4 Bb		7 Rue des Fourneaux	78580	Bazemont	48.93698	1.86110			88119946700021
+sirene:88119946700039	creche	Lovely 4 Bb	Lovely 4 Bb	1 Rue de l'Artoire	78610	Auffargis	48.70399	1.87744			88119946700039
+sirene:88142755300022	creche	Rainbow Creche	Rainbow Creche	1 Rue Berthe	78540	Vernouillet	48.97910	1.98776			88142755300022
+sirene:88454486700010	creche	A.N.a de Plaisir		79 Rue de la Gare	78370	Plaisir	48.83403	1.94227			88454486700010
+sirene:88536388700021	creche	Les Chouchoutes		1560 Rte de Quarante sous	78630	Orgeval	48.93018	1.98058			88536388700021
+sirene:89102753400033	creche	La Compagnie des Familles Rambouillet	Little Cat Services (la Compagnie des Familles Rambouillet)	1 Rue des Eveuses	78120	Rambouillet	48.64253	1.83085	02 43 72 02 02		89102753400033
+sirene:89126858300020	creche	Toutouille et Compagnie	Mod2garde	9 Rue Henri Dunant	78130	Les Mureaux	48.99386	1.91273			89126858300020
+sirene:90097291000021	creche	Calins Doudou Villiers		16 Rue Normande	78770	Villiers-le-Mahieu	48.85925	1.77341			90097291000021
+sirene:90384628500018	creche	A.N.a de Rambouillet		45 Rue Leon Gambetta	78120	Rambouillet	48.64652	1.82584			90384628500018
+sirene:91052052700029	creche	Les Petites Lumieres		11 Rue Regine Pernoud	78710	Rosny-sur-Seine	48.99950	1.63739			91052052700029
+sirene:91104475800025	creche	1 2 3 Soleil		1 Rue Georgette Aucher	78980	Breval	48.94581	1.53012			91104475800025
+sirene:91104475800033	creche	1 2 3 Soleil		1 B Rue des Pres de Beaulieu	78980	Neauphlette	48.94137	1.54403			91104475800033
+sirene:91294363600023	creche	Lovely 7 Bebes	Lovely 7 Bb SAS	58 Lieudit Notre Dame de la Roche 1 Che de l Abbaye 3 Route Departementa	78320	Levis-Saint-Nom	48.73537	1.95528			91294363600023
+sirene:91758828700016	creche	Karen, Auxiliaire de Puericulture	Karen Lombardo (Karen, Auxiliaire de Puericulture)	5 Rue de la Terre Pointue	78720	La Celle-les-Bordes	48.64429	1.96599			91758828700016
+sirene:92040667500024	creche	Bdr 78 Trappes 42 Leclerc	Bdr 78 Trappes 42 Leclerc (Bdr 78 Trappes 42 Leclerc) (B78t42l)	42 Avenue de l'Armee Leclerc	78190	Trappes	48.76871	1.98021			92040667500024
+sirene:92190030400012	creche	Little Pious		3 Clos de la Source	78125	Vieille-Eglise-en-Yvelines	48.66703	1.87803			92190030400012
+sirene:92772071400017	creche	Dd Multiservices	Dalila Djaroun (Dd Multiservices)	55 Avenue Salvador Allende	78190	Trappes	48.78463	1.97716			92772071400017
+sirene:93115478500014	creche	Les Cherubins des Clayes	Htby 2 (les Cherubins des Clayes)	7 Rue Henri Prou	78340	Les Clayes-sous-Bois	48.81993	1.98740			93115478500014
+sirene:93404815800018	acm	L'Arche de l'Avenir		56 Rue Nationale	78200	Mantes-la-Jolie	48.98998	1.71587			93404815800018
+sirene:93976531900016	creche	Les Minis Koalas		Route de Houdan le Four a Chaux	78550	Richebourg	48.81068	1.62447			93976531900016
+sirene:94010099300010	creche	Petits Pas Extraordinaires	Anais Gonin (Dourday) (Petits Pas Extraordinaires)	8 Rue de la Mairie	78490	Boissy-Sans-Avoir	48.81958	1.79543			94010099300010
+sirene:94441424200023	creche	Baobab		1 Chemin de la Grande Maison	78710	Rosny-sur-Seine	48.99802	1.61899			94441424200023
+sirene:94818733100020	creche	Ritour'Nel	Nel	Rdc Droite 11 Avenue Jean d'Alembert	78190	Trappes	48.79311	1.98138			94818733100020
+sirene:94818733100038	creche	Polichi'Nel	Nel	Rdc Gauche 11 Avenue Jean d'Alembert	78190	Trappes	48.79311	1.98138			94818733100038
+sirene:94957354700013	creche	Seni'Or	Sasu Seni'Or (Seni'Or) (Seni'Or)	35 B Rue Pasteur	78200	Buchelay	48.98146	1.67254			94957354700013
+sirene:95127256600013	creche	Ambre		5 Sentier des Coins	78540	Vernouillet	48.96777	1.98154			95127256600013
+sirene:95158458000017	creche	Les Explorateurs	Les Explorateurs (les Explorateurs)	20 Rue de la Vallee	78970	Mezieres-sur-Seine	48.96038	1.80587			95158458000017
+sirene:95158458000025	creche	Les Explorateurs	Les Explorateurs (les Explorateurs)	2 Rue Marie Curie	78970	Mezieres-sur-Seine	48.96046	1.79029			95158458000025
+sirene:95293589800025	creche	Berceuses des Etoiles (Bde)		26 Rue du Jeu de Paume	91670	Angerville	48.30914	1.99766			95293589800025
+sirene:95360040000014	creche	Hery Polyservices	Cedric Hery (Hery Polyservices)	22 Avenue des Freres Lumiere	78340	Les Clayes-sous-Bois	48.82724	1.99506			95360040000014
+sirene:95381983600016	creche	Doma 4		10 Rue de la Haie aux Vaches	78690	Les Essarts-le-Roi	48.71781	1.86945			95381983600016
+sirene:95381983600024	creche	Doma 4		11 Rue du Thimerais	78310	Maurepas	48.76464	1.93850			95381983600024
+sirene:98092927700021	creche	O P'Tits Chatons	Jsmlc (O P'Tits Chatons)	14 Rue du Lieutel	78490	Boissy-Sans-Avoir	48.81673	1.79484			98092927700021
+sirene:98915998300026	creche	Les Cherubins de Magnanville I	W5d	69 Rue des Graviers	78200	Magnanville	48.97882	1.69783			98915998300026
+sirene:98915998300034	creche	Les Cherubins de Magnanville II	W5d	Section Ab Numero 38 69 Rue des Graviers	78200	Magnanville	48.97882	1.69783			98915998300034
+sirene:98932644200013	creche	Micro-Creche Cadet Rousselle	Les Etoiles Bleues (Micro-Creche Cadet Rousselle)	1 Allee des Haphleries	78610	Le Perray-en-Yvelines	48.70332	1.85632			98932644200013
+sirene:99029566900016	creche	Lili Clinet	Nawal Boutaleb (Lili) (Lili Clinet)	Chez Mme Lili Daou 5 Rue de la Beauce	78310	Maurepas	48.76569	1.94336			99029566900016
+sirene:99343197200013	creche	Les Bebidoux du Perray		8 B Rue du Roseau	78610	Le Perray-en-Yvelines	48.69424	1.84669			99343197200013
 uai:0270077M	ecole	Ecole maternelle les Petits Loups		8 rue Saint Georges	27220	Saint-André-de-l'Eure	48.90275	1.27654	02 32 37 58 09	ce.0270077M@ac-normandie.fr	
 uai:0270124N	ecole	Ecole primaire		12 rue Aristide Briand	27180	Arnières-sur-Iton	48.99622	1.10553	02 32 34 11 47	ce.0270124N@ac-normandie.fr	
 uai:0270128T	ecole	Ecole élémentaire		2 rue de la Libération	27180	Les Baux-Sainte-Croix	48.96864	1.09699	02 32 24 21 64	ce.0270128T@ac-normandie.fr	

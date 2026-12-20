@@ -1,6 +1,6 @@
-finess:590000337	hopital	Centre Hospitalier de Dunkerque	CH de Dunkerque	130 Av Louis Herbeaux	59385	Dunkerque Cedex 1	51.03813	2.39551	03 28 28 59 05		26590683400014
+finess:590000337	hopital	Centre Hospitalier de Dunkerque	CH de Dunkerque	130 Av Louis Herbeaux	59385	Dunkerque	51.03813	2.39551	03 28 28 59 05		26590683400014
 finess:590001442	hopital	Hopital Maritime Vancauwenberghe Zuydcoote	Centre Hospitalier  Zuydcoote	Bd Vancauwenberghe	59123	Zuydcoote	51.06626	2.48002	03 28 26 20 26		26590702200015
-finess:590001749	hopital	Polyclinique de Grande Synthe	Assoc Polyclinique Grande Synthe	Av de la Polyclinique	59792	Grande Synthe Cedex	51.00472	2.29177	03 28 58 60 00		30805440200026
+finess:590001749	hopital	Polyclinique de Grande Synthe	Assoc Polyclinique Grande Synthe	Av de la Polyclinique	59792	Grande Synthe	51.00472	2.29177	03 28 58 60 00		30805440200026
 finess:590007357	residence	Logement Foyer Montjoie	Association Clairefontaine	110 R Jeanne Jugan	59140	Dunkerque	51.04421	2.42003	03 28 69 10 80		30034761400046
 finess:590020269	jour	Espace Bel Air Ctre de Jour  Alzheimer du CCAS	C.C.a.S.de Dunkerque	56 R General Hoche	59140	Dunkerque	51.04588	2.39935	03 28 69 69 00		20002716700069
 finess:590027488	handicap_adultes	MAS la Meridienne	Afeji Hauts-de-France	537 Av Jean Monnet	59640	Dunkerque	51.01443	2.34470	03 28 58 42 40		30457621800651
@@ -14,12 +14,12 @@ finess:590039582	hopital	Centre de Planification Familiale	CH de Dunkerque	38 R 
 finess:590041414	handicap_adultes	Maison d'Accueil Spécialisée de Zuydcoote	Institut Vancauwenberghe	All des Verotieres	59123	Zuydcoote	51.06216	2.48730	03 28 59 66 00		
 finess:590043881	handicap_adultes	Antenne Saj Téteghem	Asso les Papillons Blancs Dunkerque	R Paul Claudel	59229	Teteghem Coudekerque Villa	51.03231	2.41178	03 28 24 03 76		77562228500366
 finess:590045613	ehpad	Res Val de Roses - EHPAD les Eglantines	Fondation Partage et Vie	47 R Marceau	59240	Dunkerque	51.03601	2.39715	03 28 65 82 90		43997564000319
-finess:590046538	hopital	CH Dunkerque Activites Site Pgs	CH de Dunkerque	Av de la Polyclinique	59792	Grande Synthe Cedex	51.00472	2.29177	03 28 28 59 05		
+finess:590046538	hopital	CH Dunkerque Activites Site Pgs	CH de Dunkerque	Av de la Polyclinique	59792	Grande Synthe	51.00472	2.29177	03 28 28 59 05		
 finess:590047007	jour	Accueil de Jour Alzheimer	Afeji Hauts-de-France	R des Jardins	59760	Grande Synthe	51.00982	2.29206	03 20 28 58 01		30457621800826
 finess:590048294	ehpad	Petite Unité de Vie Alzheimer Maison des Dunes	C.C.a.S.de Dunkerque	48 Av des Sports	59140	Dunkerque	51.05177	2.41332	03 28 20 23 10		20002716700077
 finess:590049342	domicile	Service Aide a Domicile Adhap Services	SARL Apad 59	1050 Av de Rosendael	59140	Dunkerque	51.03836	2.40043	03 28 60 96 12		50947705500024
 finess:590049748	jour	Accueil de Jour Temps Bleu	Asso Assad Dunkerque	6 R Furnes	59140	Dunkerque	51.03053	2.37987	03 28 65 86 61		77562173300135
-finess:590053963	handicap_enfants	SESSAD Tsl Afeji	Afeji Hauts-de-France	62 R Arago	59411	Coudekerque Branche Cedex	51.02282	2.38514	03 28 60 25 63		30457621800321
+finess:590053963	handicap_enfants	SESSAD Tsl Afeji	Afeji Hauts-de-France	62 R Arago	59411	Coudekerque Branche	51.02282	2.38514	03 28 60 25 63		30457621800321
 finess:590055067	domicile	Service Aide a Domicile O2 Dunkerque	SARL O2 Dunkerque	51 R du Sud	59140	Dunkerque	51.03327	2.38053			50061576000021
 finess:590055216	domicile	Service Aide a Domicile Association Aaad	Fondation Partage et Vie	24 R Zamenhoff	59240	Dunkerque	51.04527	2.40950			
 finess:590056917	domicile	Service Aide a Domicile Couleur Opale Services	SARL Couleur Opales Services	31 R Clemenceau	59140	Dunkerque	51.03678	2.37653			80241167800021
@@ -50,10 +50,10 @@ finess:590073276	domicile	Domitys - la Capeline	SARL Domitys Nord	1 R Charles He
 finess:590781506	handicap_enfants	Institut Medico-Educatif de Rosendael	Asso les Papillons Blancs Dunkerque	602 Av de Rosendael	59140	Dunkerque	51.03465	2.38631	03 28 63 62 16		77562228500085
 finess:590783072	protection	MECS du Littoral Afeji  Gravelines	Afeji Hauts-de-France	41 R Victor Hugo	59820	Gravelines	51.00730	2.11663	03 28 23 05 90		30457621800081
 finess:590783338	ehpad	EHPAD Residence Aigue Marine	Residence Aigue Marine Bray Dune	Che de la Petite Mare	59123	Bray Dunes	51.07180	2.53420	03 28 28 29 90		26590718800022
-finess:590784153	handicap_enfants	Institut Medico-Educatif Dunkerquois	Asso les Papillons Blancs Dunkerque	1149 R Achille Peres	59944	Dunkerque Cedex 2	51.00976	2.33496	03 28 24 09 04		77562228500028
+finess:590784153	handicap_enfants	Institut Medico-Educatif Dunkerquois	Asso les Papillons Blancs Dunkerque	1149 R Achille Peres	59944	Dunkerque	51.00976	2.33496	03 28 24 09 04		77562228500028
 finess:590784161	handicap_enfants	Institut Medico Educatif le Banc Vert	Asso les Papillons Blancs Dunkerque	85 R Jean Zay	59140	Dunkerque	51.01681	2.34072	03 28 58 79 59		77562228500077
 finess:590785002	residence	Logement-Foyer Ambroise Croizat Saint-Pol-sur-Mer	Section du Centre d'Action Sociale	2 R Chanzy	59430	Dunkerque	51.03278	2.34839	03 28 27 23 56		26590540600038
-finess:590785523	handicap_enfants	Institut d'Education Motrice  Jacques Collache	Afeji Hauts-de-France	62 R Arago	59411	Coudekerque Branche Cedex	51.02282	2.38514	03 28 60 25 63		30457621800370
+finess:590785523	handicap_enfants	Institut d'Education Motrice  Jacques Collache	Afeji Hauts-de-France	62 R Arago	59411	Coudekerque Branche	51.02282	2.38514	03 28 60 25 63		30457621800370
 finess:590786851	handicap_adultes	ESAT Ateliers du Littoral Dunkerquois	Asso les Papillons Blancs Dunkerque	R du Gaerner Straete	59760	Grande Synthe	51.01368	2.30252	03 28 58 01 40		77562228500093
 finess:590786877	handicap_adultes	Appartements  la Marelle	Asso les Papillons Blancs Dunkerque	36 Sq de Copenhague	59140	Dunkerque	51.03774	2.37665	03 28 21 81 65		77562228500184
 finess:590787719	handicap_adultes	Foyer d'Hebergement pour Handicapes Mentaux	Afeji Hauts-de-France	48 R Rembrandt	59210	Coudekerque Branche	51.02012	2.40260	03 28 58 04 70		30457621800149
@@ -76,7 +76,7 @@ finess:590801213	protection	MECS la Ferme Aaes Teteghem	Action Éducative et Soc
 finess:590801221	protection	MECS Jean Bart Aaes Dunkerque	Action Éducative et Sociale	71 R Jean Bart	59430	Dunkerque	51.02667	2.35426	03 28 61 19 60		78360196600253
 finess:590802906	hopital	C.H.S.Bailleul.Hop.de Jour Francois Tosquelles a Dunkerque	Epsm des Flandres	567 Av Louis Herbeaux	59140	Dunkerque	51.04178	2.39321	03 59 11 80 20		26590707100616
 finess:590803011	protection	MECS la Source Aaes Dunkerque	Action Éducative et Sociale	137 Rte de Fort Mardyck	59640	Dunkerque	51.02634	2.31155	03 28 27 28 73		78360196600113
-finess:590804340	hopital	USLD Villa Colibri Polyclinique de Grande Synthe	Assoc Polyclinique Grande Synthe	Av de la Polyclinique	59792	Grande Synthe Cedex	51.00472	2.29177	03 28 58 60 58		30805440200034
+finess:590804340	hopital	USLD Villa Colibri Polyclinique de Grande Synthe	Assoc Polyclinique Grande Synthe	Av de la Polyclinique	59792	Grande Synthe	51.00472	2.29177	03 28 58 60 58		30805440200034
 finess:590804357	ehpad	EHPAD les Charmilles	CH de Dunkerque	130 Av Louis Herbeaux	59140	Dunkerque	51.03813	2.39551	03 28 28 59 00		26590683400089
 finess:590806162	protection	MECS l'Envol Aaes Dunkerque	Action Éducative et Sociale	16 R Waldeck Rousseau	59210	Coudekerque Branche	51.02043	2.38164	03 28 61 29 13		78360196600402
 finess:590806170	protection	MECS les Roseaux Aaes Coudekerque	Action Éducative et Sociale	53 Rte de Furnes	59210	Coudekerque Branche	51.03255	2.39723	03 28 63 15 00		78360196600394
@@ -93,14 +93,14 @@ finess:590812384	handicap_adultes	Centre d'Aide par le Travail a Teteghem	Asso l
 finess:590812830	handicap_adultes	Maison d'Accueil Specialisee la Dune aux Pins  Ghyvelde	Afeji Hauts-de-France	255 R de la Frontiere	59254	Ghyvelde	51.05830	2.55987	03 28 26 68 00		30457621800636
 finess:590812921	handicap_enfants	Service d'Education Speciale et de Soins a Domicile	Trisomie 21 France	57 Av des Marechaux de France	59140	Dunkerque	51.04419	2.39076	03 28 59 38 62		32770830100095
 finess:590813192	protection	Centre Parental  les Moussaillons  a Dunkerque	Soliha Flandres	11 R de Furnes	59140	Dunkerque	51.03059	2.38066	03 28 63 02 45		78360372300033
-finess:590813382	hopital	Nouvelle Clinique Villette SA	Nouvelle Clinique Villette SA	18 R Parmentier	59941	Dunkerque Cedex 2	51.02794	2.34261	03 28 23 77 00		34985974400022
+finess:590813382	hopital	Nouvelle Clinique Villette SA	Nouvelle Clinique Villette SA	18 R Parmentier	59941	Dunkerque	51.02794	2.34261	03 28 23 77 00		34985974400022
 finess:590815056	hopital	Clinique de Flandre a Coudekerque	S.a Clinique de Flandre	300 R des Forts	59210	Coudekerque Branche	51.00394	2.38435	03 28 28 10 10		40009144300020
 finess:590815064	handicap_enfants	Institut d'Education Motrice a Zuydcoote	Institut Vancauwenberghe	Bd Vancauwenberghe	59123	Zuydcoote	51.06626	2.48002	03 28 28 50 00		26590796400018
 finess:590815759	ehpad	EHPAD Residence Yvon Duval	Simone Delmaere	139 R du Boernhol	59210	Coudekerque Branche	51.01246	2.38633	03 28 61 54 58		26590155300072
 finess:590815973	residence	Residence Bergson pour Personnes Agees	Association Hestia a Dunkerque	9 R Racine	59140	Dunkerque	51.04006	2.39013	03 28 63 80 38		39373681400020
 finess:590816047	handicap_enfants	SESSAD a la Fleur des Champs	Institut Vancauwenberghe	21 R Char	59229	Teteghem Coudekerque Villa	51.03565	2.41335	03 28 51 29 99		26590796400026
 finess:590816252	handicap_adultes	EAM le Relais des Moeres	Asso les Papillons Blancs Dunkerque	4 R Charles Nova	59229	Teteghem Coudekerque Villa	51.03016	2.41821	03 28 58 73 69		77562228500333
-finess:590817334	handicap_enfants	Service d'Education Speciale et de Soins a Domicile	Afeji Hauts-de-France	62 R Arago	59411	Coudekerque Branche Cedex	51.02282	2.38514	03 28 60 25 63		30457621800321
+finess:590817334	handicap_enfants	Service d'Education Speciale et de Soins a Domicile	Afeji Hauts-de-France	62 R Arago	59411	Coudekerque Branche	51.02282	2.38514	03 28 60 25 63		30457621800321
 mairie:159518c9-ddad-42c2-b1ec-c02667f84866	mairie	Mairie de Ghyvelde		145 bis rue Nationale	59254	Ghyvelde	51.05070	2.52715	03 28 26 69 00	mairie@ghyvelde.fr	20005722200016
 mairie:1aa3e2a7-1a9d-4981-8c09-beec68688f41	mairie	Mairie de Uxem		2 route de Ghyvelde	59229	Uxem	51.01972	2.48557	03 28 26 12 27	mairie-uxem@wanadoo.fr	21590605800015
 mairie:1cb9ece4-8720-4079-9bf7-e5509097fe0e	mairie	Mairie de Dunkerque		Place Charles-Valentin	59140	Dunkerque	51.03751	2.37742	03 28 59 12 34	contact@ville-dunkerque.fr	20002715900017

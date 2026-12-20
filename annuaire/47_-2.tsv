@@ -80,11 +80,11 @@ finess:350057162	domicile	SAD Residence Services G2l	SARL G2l Bain de Bretagne	3
 finess:350057253	domicile	SAD Ages et Vie Crevin	SAS Avs Besancon (Ages & Vie)	9 R des Sports	35320	Crevin	47.93983	-1.66213			
 finess:350057261	domicile	SAD Ages et Vie Erce en Lamee	SAS Avs Besancon (Ages & Vie)	1 Res du Parc	35620	Erce en Lamee	47.82985	-1.56050			
 finess:350058244	handicap_adultes	Accueil de Jour	Association Notre Avenir	9 All des Courbettieres	35470	Bain de Bretagne	47.84439	-1.69276	02 99 43 95 44	secretariat@navenir.com	
-finess:440000024	hopital	Centre Hospitalier de Readaptation de Maubreuil	CH Readaptation de Maubreuil	31 Bd Salvador Allende	44819	St Herblain Cedex	47.22134	-1.63352	02 40 68 27 27		26440053200034
+finess:440000024	hopital	Centre Hospitalier de Readaptation de Maubreuil	CH Readaptation de Maubreuil	31 Bd Salvador Allende	44819	St Herblain	47.22134	-1.63352	02 40 68 27 27		26440053200034
 finess:440000032	handicap_enfants	Institut Medico Educatif Alexis Ricordeau	Association Oeuvres de Pen Bron	Rte de Nantes	44370	Loireauxence	47.39049	-1.04824	02 40 09 33 33		77560561100034
 finess:440000040	handicap_enfants	Institut Medico Educatif le Val de Sevre	Association Oeuvres de Pen Bron	Rte de St Fiacre	44120	Vertou	47.16208	-1.45212	02 40 34 40 35		77560561100026
 finess:440000099	handicap_enfants	Ditep la Papotiere	Association Moissons Nouvelles	56 R de la Papotiere	44300	Nantes	47.23999	-1.49707	02 40 49 25 38		77567243900236
-finess:440000107	handicap_enfants	Ies Da Ocens	Institut Public Ocens	2 R Rene Dunan	44262	Nantes Cedex 2	47.19340	-1.53788	02 40 75 63 15		26440270200106
+finess:440000107	handicap_enfants	Ies Da Ocens	Institut Public Ocens	2 R Rene Dunan	44262	Nantes	47.19340	-1.53788	02 40 75 63 15		26440270200106
 finess:440000115	handicap_enfants	Institut Medico Educatif la Bauche de Rouet	Adapeila	33 R des Papillons	44840	Les Sorinieres	47.14826	-1.52056	02 40 31 21 11		77560540500031
 finess:440000123	handicap_enfants	Institut Medico Educatif Paul Eluard	Adapeila	100 Imp Paul Eluard	44150	Ancenis St Gereon	47.37806	-1.18270	02 40 83 04 88		77560540500114
 finess:440000131	handicap_enfants	IME les Perrières	Adapeila	25 R Henry de Montherlant	44110	Chateaubriant	47.71176	-1.36421	02 40 28 15 23		77560540500452
@@ -97,30 +97,30 @@ finess:440000206	handicap_enfants	Institut Medico Educatif Cenro	Association du 
 finess:440000214	handicap_enfants	Institut Medico Educatif les Dorices	Adapeila	Av des Papillons Blancs	44330	Vallet	47.17060	-1.26100	02 40 36 45 00		77560540500130
 finess:440000222	handicap_enfants	Intitut d'Education Motrice la Buissonniere	APF France Handicap	28 R Charles de Gaulle	44240	La Chapelle sur Erdre	47.30544	-1.55987	02 40 72 92 80		77568873200616
 finess:440000230	handicap_enfants	Institut d'Education Motrice la Grillonnais	APF France Handicap	2 R de la Croix des Fosses	44115	Basse Goulaine	47.21296	-1.46762	02 40 03 56 66		77568873200624
-finess:440000255	hopital	Soins Medicaux et de Readaptation la Tourmaline	Ugecam Bretagne et Pays de la Loire	Bd Allende	44818	St Herblain Cedex	47.21963	-1.62415	02 40 38 59 59		42869200800033
-finess:440000271	hopital	CHU de Nantes Site Hotel Dieu Hopital Mere Enfant	CHU de Nantes	1 Pl Alexis Ricordeau	44093	Nantes Cedex 1	47.21198	-1.55410	02 40 08 73 23		26440013600018
+finess:440000255	hopital	Soins Medicaux et de Readaptation la Tourmaline	Ugecam Bretagne et Pays de la Loire	Bd Allende	44818	St Herblain	47.21963	-1.62415	02 40 38 59 59		42869200800033
+finess:440000271	hopital	CHU de Nantes Site Hotel Dieu Hopital Mere Enfant	CHU de Nantes	1 Pl Alexis Ricordeau	44093	Nantes	47.21198	-1.55410	02 40 08 73 23		26440013600018
 finess:440000354	ehpad	EHPAD Residence de la Vallee du Don	EHPAD Residence Vallee du Don	31 Che de la Gree Caillette	44290	Guemene Penfao	47.63515	-1.83790	02 40 51 19 77		26440023500018
-finess:440000396	hopital	Centre Hospitalier Erdre et Loire	CH Erdre et Loire	160 R du Verger	44156	Ancenis Cedex	47.37443	-1.17431	02 40 09 44 00		20007304700017
-finess:440000412	hopital	Clinique Breteche Viaud	Clinique Breteche  Viaud	3 R Beraudiere	44046	Nantes Cedex 1	47.22645	-1.54646	02 51 86 86 86		86680067500021
-finess:440000453	hopital	CHU de Nantes Site Hopital Bellier	CHU de Nantes	41 R Pierre et Marie Curie	44046	Nantes Cedex 1	47.22268	-1.52415	02 40 68 66 60		26440013600711
-finess:440000503	hopital	Centre Hospitalier Chateaubriant	CH Chateaubriant Nozay Pouance	9 R de Verdun	44146	Chateaubriant Cedex	47.72612	-1.38233	02 40 55 88 00		20004497200012
+finess:440000396	hopital	Centre Hospitalier Erdre et Loire	CH Erdre et Loire	160 R du Verger	44156	Ancenis	47.37443	-1.17431	02 40 09 44 00		20007304700017
+finess:440000412	hopital	Clinique Breteche Viaud	Clinique Breteche  Viaud	3 R Beraudiere	44046	Nantes	47.22645	-1.54646	02 51 86 86 86		86680067500021
+finess:440000453	hopital	CHU de Nantes Site Hopital Bellier	CHU de Nantes	41 R Pierre et Marie Curie	44046	Nantes	47.22268	-1.52415	02 40 68 66 60		26440013600711
+finess:440000503	hopital	Centre Hospitalier Chateaubriant	CH Chateaubriant Nozay Pouance	9 R de Verdun	44146	Chateaubriant	47.72612	-1.38233	02 40 55 88 00		20004497200012
 finess:440000552	hopital	Centre Hospitalier Sevre et Loire- Loroux Bottereau	Centre Hospitalier Sevre et Loire	51 R de la Loire	44430	Le Loroux Bottereau	47.24312	-1.35804	02 40 80 80 00		26440306400142
 finess:440000636	handicap_enfants	IME le Tillay	Adapeila	8 Allee J Brissot	44800	St Herblain	47.22899	-1.60261	02 40 58 28 05		77560540500353
 finess:440000677	hopital	Centre Hospitalier Nozay	CH Chateaubriant Nozay Pouance	1 Rte de Nort-sur-Erdre	44170	Nozay	47.56205	-1.62522	02 40 79 47 55		20004497200012
 finess:440000693	hopital	Centre SSR de Saint Sebastien sur Loire	Ug Clinique Mutualiste Jules Verne	Pl des Lucines	44230	St Sebastien sur Loire	47.19212	-1.50264			81834802100010
-finess:440000701	hopital	Etablissement de Soins de Suite et de Réadaptation Roz Arvor	Sasu Roz Arvor	2 R du Fort	44303	Nantes Cedex 3	47.26532	-1.52655	02 40 68 39 00		87080110700026
+finess:440000701	hopital	Etablissement de Soins de Suite et de Réadaptation Roz Arvor	Sasu Roz Arvor	2 R du Fort	44303	Nantes	47.26532	-1.52655	02 40 68 39 00		87080110700026
 finess:440000719	hopital	SSR la Baronnais	Les Apsyades	6 R de la Neustrie	44340	Bouguenais	47.17799	-1.59194	02 40 26 94 00		77560539700337
 finess:440000743	handicap_enfants	Ditep Gesvres Moissons Nouvelles	Association Moissons Nouvelles	4 R des Coteaux	44119	Treillieres	47.31921	-1.62543	02 40 94 64 01		77567243900079
-finess:440000750	handicap_enfants	Institut d'Education Motrice la Marriere	APF France Handicap	94 R de la Marriere	44319	Nantes Cedex 3	47.23649	-1.52670	02 40 49 40 50		77568873201309
+finess:440000750	handicap_enfants	Institut d'Education Motrice la Marriere	APF France Handicap	94 R de la Marriere	44319	Nantes	47.23649	-1.52670	02 40 49 40 50		77568873201309
 finess:440000800	hopital	Clinique du Parc	S.a. Clinique du Parc	125 R Paul Bellamy	44000	Nantes	47.22743	-1.56117	02 51 86 07 00		31097502400012
-finess:440000883	hopital	Centre Hospitalier Sevre et Loire- Vertou	Centre Hospitalier Sevre et Loire	1 All Alphonse Fillion	44122	Vertou Cedex	47.17848	-1.49214	02 40 80 80 00		26440306400092
+finess:440000883	hopital	Centre Hospitalier Sevre et Loire- Vertou	Centre Hospitalier Sevre et Loire	1 All Alphonse Fillion	44122	Vertou	47.17848	-1.49214	02 40 80 80 00		26440306400092
 finess:440001030	domicile	Service de Soins Infirmiers a Domicile le Bois Fleuri	EHPAD Residence le Bois Fleuri	Bd Charbonneau et Rouxeau	44390	Nort sur Erdre	47.44053	-1.50718	02 51 12 00 60	accueil@nortseniors.fr	26440014400038
 finess:440001121	protection	L'Etape Jeunes Anjorrant	Association l'Etape	80 R du General Buat	44000	Nantes	47.23034	-1.53955	02 40 14 51 30		78593648500347
 finess:440001154	handicap_adultes	EANM Terre Neuve	Association Voir Ensemble	Notre Dame de Terre Neuve	44320	Chauve	47.18017	-1.99086	02 40 64 38 00		77566441000070
 finess:440001162	handicap_adultes	ESAT l'Etape Tourniere	Association l'Etape	3 R de la Tourniere	44470	Carquefou	47.31834	-1.46644	02 40 50 95 86		78593648500032
 finess:440001295	hopital	Centre Hospitalier de Savenay	CH de Savenay	13 R de l'Hopital	44260	Savenay	47.35748	-1.94149	02 40 57 50 00		26440029200019
-finess:440001964	hopital	Centre Hospitalier Pierre Delaroche	Hopital Pierre Delaroche	5 R Pasteur	44191	Clisson Cedex	47.09148	-1.29080	02 40 80 19 19		26440005200017
-finess:440001972	hopital	Centre Hospitalier Georges Daumezon	CH Georges Daumezon	55 R Georges Clemenceau	44342	Bouguenais Cedex	47.17827	-1.57973	02 51 82 93 00		26440012800478
+finess:440001964	hopital	Centre Hospitalier Pierre Delaroche	Hopital Pierre Delaroche	5 R Pasteur	44191	Clisson	47.09148	-1.29080	02 40 80 19 19		26440005200017
+finess:440001972	hopital	Centre Hospitalier Georges Daumezon	CH Georges Daumezon	55 R Georges Clemenceau	44342	Bouguenais	47.17827	-1.57973	02 51 82 93 00		26440012800478
 finess:440002053	ehpad	EHPAD la Grange	Association Foyer des Anciens	5 R des Tanneurs	44220	Coueron	47.21358	-1.73164	02 40 38 38 14		78594779700011
 finess:440002061	ehpad	EHPAD Residence la Jonciere	Residence la Jonciere	20 R du Val de Sevre	44190	Boussay	47.04050	-1.18850	02 40 06 81 12		78593476100012
 finess:440002079	ehpad	EHPAD Residence Beaulieu	Vyv3 Pays de la Loire	Pl Simone Veil	44340	Bouguenais	47.17973	-1.62514	02 40 65 13 13		84487901501096
@@ -152,15 +152,15 @@ finess:440002806	ehpad	EHPAD Residence les Jardins de l'Erdre	Assoc Residence de
 finess:440002814	ehpad	EHPAD Residence Sainte Anne	Association  de la Mr Ste Anne	9 R Ste Anne du Vigneau	44680	St Mars de Coutais	47.10495	-1.73801	02 40 31 50 19		78606094700011
 finess:440002830	ehpad	EHPAD Maison d'Accueil St Julien	Assoc Maison Accueil St Julien	7 R des Rochettes	44670	St Julien de Vouvantes	47.64050	-1.23859	02 40 55 51 27		78605818000013
 finess:440002848	ehpad	EHPAD Residence Theophile Bretonniere	Association Theophile Bretonniere	9 R du Pigeon Blanc	44450	St Julien de Concelles	47.25417	-1.38724	02 40 54 10 59		78605773700029
-finess:440002855	ehpad	EHPAD Residence la Bourgonniere	Assistance St Herblain et Indre	32 All de la Bourgonniere	44807	St Herblain Cedex	47.20792	-1.65537	02 40 86 00 35		77560592600010
+finess:440002855	ehpad	EHPAD Residence la Bourgonniere	Assistance St Herblain et Indre	32 All de la Bourgonniere	44807	St Herblain	47.20792	-1.65537	02 40 86 00 35		77560592600010
 finess:440002863	ehpad	EHPAD Residence Saint Andre	Aeapa	6 R Eloi Guitteny	44680	St Hilaire de Chaleons	47.10370	-1.86557	02 40 31 70 65		78605608500016
 finess:440002871	ehpad	EHPAD Residence les 3 Moulins	Residence les 3 Moulins	R des Rochettes	44440	Riaille	47.51772	-1.29794	02 40 97 80 20		78604384400012
 finess:440002889	ehpad	EHPAD Residence Saint Paul	Association Habitat et Humanisme Soin	103 R Jean Fraix	44400	Reze	47.18730	-1.54335	02 40 32 38 65		42157582000608
 finess:440002897	ehpad	EHPAD Residence de la Houssais	Cemavie	126 R Maurice Jouaud	44400	Reze	47.17413	-1.55375	02 40 75 45 79		50375715500158
 finess:440002905	ehpad	EHPAD Residence les Jardins du Vert Praud	Assoc les Jardins du Vert Praud	100 R du Vert Praud	44400	Reze	47.16172	-1.55006	02 28 27 29 00		78604291100028
 finess:440002913	ehpad	EHPAD Residence Mauperthuis	Association les Mahaudieres	20 R Etienne Lemerle	44400	Reze	47.18788	-1.56343	02 40 75 49 92		82067336600010
-finess:440002947	ehpad	EHPAD Maison de Retraite Saint Joseph	Ass Maison de Retraite St Joseph	63 R Gaston Turpin	44042	Nantes Cedex 1	47.22357	-1.54329	02 51 86 01 80		78601200500017
-finess:440002954	ehpad	EHPAD les Rives de l'Erdre	Aepa	5 R Raymonde Guerif	44319	Nantes Cedex 3	47.26267	-1.51706	02 40 67 20 99		32672822700025
+finess:440002947	ehpad	EHPAD Maison de Retraite Saint Joseph	Ass Maison de Retraite St Joseph	63 R Gaston Turpin	44042	Nantes	47.22357	-1.54329	02 51 86 01 80		78601200500017
+finess:440002954	ehpad	EHPAD les Rives de l'Erdre	Aepa	5 R Raymonde Guerif	44319	Nantes	47.26267	-1.51706	02 40 67 20 99		32672822700025
 finess:440002988	ehpad	EHPAD Residence Agelie	Association Agelie	151 All des Bouclieres	44850	Ligne	47.40748	-1.37190	02 40 77 04 23		78596757100031
 finess:440002996	ehpad	EHPAD Residence Retraite Saint Joseph	Residence Retraite St Joseph	6 R des Charmilles	44390	Les Touches	47.44297	-1.43063	02 51 12 89 00		50995434300018
 finess:440003002	ehpad	EHPAD Simon Ringeard	Association Hospitaliere du Pellerin	26 R du Clos Grille	44640	Le Pellerin	47.19983	-1.75513	02 40 04 64 62		78602893600015
@@ -187,13 +187,13 @@ finess:440003598	ehpad	EHPAD Residence l'Immaculee	Association de Bienfaisance	1
 finess:440003606	ehpad	EHPAD Residence du Bocage	Cemavie	340 R du Bocage	44440	Joue sur Erdre	47.49595	-1.41542	02 40 72 35 45		50375715500117
 finess:440003622	ehpad	EHPAD Residence le Ploreau	Association du Ploreau	2 R Emilie Launay	44240	La Chapelle sur Erdre	47.30249	-1.55105	02 40 72 00 10		78833544600027
 finess:440003648	ehpad	EHPAD Saint Joseph la Hautiere	Association St Joseph  la Hautiere	144 R Descartes	44240	Suce sur Erdre	47.34223	-1.52666	02 40 77 72 79		78608056400010
-finess:440003713	handicap_adultes	Etablissement Service d'Aide par le Travail Pays d'Ancenis	Adapeila	440 R Lavoisier	44153	Ancenis Cedex	47.38130	-1.17544	02 40 96 00 11		77560540500791
+finess:440003713	handicap_adultes	Etablissement Service d'Aide par le Travail Pays d'Ancenis	Adapeila	440 R Lavoisier	44153	Ancenis	47.38130	-1.17544	02 40 96 00 11		77560540500791
 finess:440003739	handicap_adultes	ESAT les Ateliers de la Mee	Adapeila	43 R d'Ancenis	44110	Chateaubriant	47.71415	-1.37083	02 40 28 09 51		77560540500122
 finess:440003747	handicap_enfants	IME Ocens	Institut Public Ocens	Rte de St Fiacre	44120	Vertou	47.16208	-1.45212	02 51 79 50 00		26440270200205
 finess:440003812	handicap_enfants	ITEP le Cardo	Arria	5 R du Printemps	44700	Orvault	47.26151	-1.58602	02 40 40 77 77		78835481900062
 finess:440003820	hopital	Hopital de Jour Josephine Baker	CH Georges Daumezon	24 R des Chalonnieres	44400	Reze	47.17666	-1.56073	02 40 75 46 11		26440012800023
 finess:440003887	ehpad	EHPAD Residence le Gue Florent	Aimr	15 R du Raffuneau	44700	Orvault	47.27260	-1.62349	02 40 63 37 01		77560545400062
-finess:440005122	handicap_adultes	ESAT Ateliers du Landas	Adapeila	64 R de la Classerie	44401	Reze Cedex	47.17436	-1.55943	02 40 84 13 34		77560540500759
+finess:440005122	handicap_adultes	ESAT Ateliers du Landas	Adapeila	64 R de la Classerie	44401	Reze	47.17436	-1.55943	02 40 84 13 34		77560540500759
 finess:440005502	handicap_adultes	ESAT les Iris	Adapeila	7 Av de l'Europe	44470	Thouare sur Loire	47.28202	-1.44798	02 40 54 14 08		77560540501260
 finess:440007276	ehpad	EHPAD Residence le Chambellan	CCAS de Nantes	7 R du Chambellan	44300	Nantes	47.23770	-1.50246	02 40 49 63 11		26440039100274
 finess:440007318	ehpad	EHPAD Residence les Trois Clochers	Association les Trois Clochers	R de la Chesnaie	44190	Getigne	47.07712	-1.25265	02 51 71 18 00		31133740600012
@@ -209,7 +209,7 @@ finess:440009389	residence	Residence Autonomie Bel Air	Vyv3 Pays de la Loire	4 R
 finess:440009405	residence	Residence Autonomie Bel Air	Vyv3 Pays de la Loire	11 R du 8 Mai 1945	44830	Bouaye	47.14218	-1.68655	02 40 65 50 24		84487901502292
 finess:440009439	ehpad	EHPAD Residence KORIAN le Ranzay	SAS Medica France	3 R du Port Durand	44300	Nantes	47.25327	-1.53114	02 51 89 83 83		34117411800792
 finess:440009447	ehpad	EHPAD le Repos de Proce	Vyv3 Pays de la Loire	29 R Condorcet	44100	Nantes	47.22075	-1.58412	02 40 95 29 59		84487901501450
-finess:440009462	ehpad	EHPAD Maison du Bon Pasteur	Association le Bon Pasteur	11 R du Haut Moreau	44046	Nantes Cedex 1	47.22984	-1.54516	02 40 74 37 31		78601203900016
+finess:440009462	ehpad	EHPAD Maison du Bon Pasteur	Association le Bon Pasteur	11 R du Haut Moreau	44046	Nantes	47.22984	-1.54516	02 40 74 37 31		78601203900016
 finess:440009488	ehpad	EHPAD Maison de Retraite Ma Maison	Petites Soeurs des Pauvres	10 Pas Petites Soeurs des Pauvres	44000	Nantes	47.22460	-1.56154	02 40 20 00 50		34018273200016
 finess:440009512	ehpad	EHPAD Residence Esperance	Association Residence Esperance	9 R Felibien	44000	Nantes	47.22079	-1.56449	02 72 01 54 00	accueil@residence-esperance.fr	32861091000015
 finess:440011476	residence	Domicile Collectif les Hauts de Chezine	Vyv3 Pays de la Loire	16 R Jean-Baptiste Chardin	44100	Nantes	47.22353	-1.59976	02 40 46 68 74		
@@ -225,9 +225,9 @@ finess:440012565	domicile	SAAD CCAS Rouge	CCAS de Rouge	1 R de la Gare	44660	Rou
 finess:440012573	handicap_adultes	Etab et Service d'Aide par le Travail la Soubretière	Cap Lan	3 All des Marronniers	44260	Savenay	47.35742	-1.93946	02 40 58 90 16		26440259500013
 finess:440012714	handicap_adultes	Etablissement et Service d'Aide par le Travail Horticat	Adapeila	Le Pas de la Haie	44320	Chaumes en Retz	47.11608	-1.94223	02 40 21 36 00		77560540500221
 finess:440012722	handicap_adultes	E.S.a.T Nant'Est	Adapeila	1 R de la Garde	44000	Nantes	47.25079	-1.49960	02 40 50 03 25		77560540500239
-finess:440012847	handicap_enfants	CAMSP Ocens	Institut Public Ocens	11 Rte de Clisson	44263	Nantes Cedex 2	47.19329	-1.52890	02 51 71 04 08		26440270200239
-finess:440012946	handicap_enfants	Centre d'Action Medico Sociale Precoce Centre Hospitalier	CHU de Nantes	1 Pl Alexis Ricordeau	44093	Nantes Cedex 1	47.21198	-1.55410	02 40 08 34 40		26440013600208
-finess:440013142	domicile	SAD Nantes Soins a Domicile	Association Nantes Soins a Domicile	6 R de Bel Air	44013	Nantes Cedex 1	47.22069	-1.55889	02 40 35 43 43	contact@nantessoinsadomicile.fr	32025933600040
+finess:440012847	handicap_enfants	CAMSP Ocens	Institut Public Ocens	11 Rte de Clisson	44263	Nantes	47.19329	-1.52890	02 51 71 04 08		26440270200239
+finess:440012946	handicap_enfants	Centre d'Action Medico Sociale Precoce Centre Hospitalier	CHU de Nantes	1 Pl Alexis Ricordeau	44093	Nantes	47.21198	-1.55410	02 40 08 34 40		26440013600208
+finess:440013142	domicile	SAD Nantes Soins a Domicile	Association Nantes Soins a Domicile	6 R de Bel Air	44013	Nantes	47.22069	-1.55889	02 40 35 43 43	contact@nantessoinsadomicile.fr	32025933600040
 finess:440013233	domicile	Service de Soins Infirmiers a Domicile Erdre Sevre	Vyv3 Pays de la Loire	3 R de Tasmanie	44115	Basse Goulaine	47.19002	-1.47282	02 51 71 88 33		84487901502276
 finess:440013241	domicile	Service Autonomie a Domicile Aide et Soins de Reze	CCAS de Reze	5 Pl J B Daviais	44400	Reze	47.19074	-1.56924	02 51 70 29 08		26440043300050
 finess:440013308	residence	Residence Autonomie le Bout des Landes	CCAS de Nantes	6 R de Concarneau	44000	Nantes	47.26507	-1.57864	02 40 76 44 27		26440039100159
@@ -237,7 +237,7 @@ finess:440013340	residence	Residence Autonomie du Port Boyer	CCAS de Nantes	4 R 
 finess:440013357	ehpad	EHPAD de Fonteny	CCAS de Nantes	27 R de Fonteny	44100	Nantes	47.20466	-1.59188	02 40 92 75 70		26440039100399
 finess:440013365	residence	Residence Autonomie Croissant	CCAS de Nantes	113 Rte de Sainte Luce	44300	Nantes	47.23436	-1.52069	02 40 49 60 97		26440039100381
 finess:440013373	residence	Residence Autonomie Pirmil	CCAS de Nantes	6 R Laurent Bonnevay	44200	Nantes	47.19431	-1.54134	02 40 76 95 77		26440039100142
-finess:440013381	domicile	Service Soins Infirmiers a Domicile Orvault Sautron	CCAS d'Orvault	9 R Marcel Deniau	44706	Orvault Cedex	47.27061	-1.62440	02 40 94 93 21	ssiad@mairie-orvault.fr	26440035900115
+finess:440013381	domicile	Service Soins Infirmiers a Domicile Orvault Sautron	CCAS d'Orvault	9 R Marcel Deniau	44706	Orvault	47.27061	-1.62440	02 40 94 93 21	ssiad@mairie-orvault.fr	26440035900115
 finess:440013399	domicile	Services de Soins Infirmiers a Domicile de St Herblain	CCAS de St Herblain	14 R de l'Hotel de Ville	44800	St Herblain	47.21141	-1.65018	02 28 25 27 83	ssiad@saint-herblain.fr	26440034200129
 finess:440013423	domicile	Service Soins Infirmiers Vivre a Domicile	Vivre a Domicile	110 Imp Terrasses de la Chesnaie	44170	Nozay	47.56217	-1.62413	02 40 51 30 91		32858300000042
 finess:440013449	residence	Residence Autonomie de la Marriere	Vyv3 Pays de la Loire	161 R du Croissant	44300	Nantes	47.23972	-1.52874	02 40 50 64 44		84487901502466
@@ -256,14 +256,14 @@ finess:440017937	handicap_adultes	Etablissement Non Medicalise de Vie de Ste Paz
 finess:440017945	handicap_adultes	Maison d'Accueil Specialisee Sud Loire l'Epeau	Adapeila	1 R Urbain le Verrier	44340	Bouguenais	47.17796	-1.58870	02 40 32 03 45		77560540500874
 finess:440017952	handicap_adultes	Maison d'Accueil Specialisee Fraiche Pasquier	Cap Lan	5 Rte du Fraiche Pasquier	44220	Coueron	47.22692	-1.73533	02 40 85 40 50		
 finess:440017960	handicap_adultes	Maison d'Accueil Specialisee Hopital Sevre et Loire	Centre Hospitalier Sevre et Loire	30 R des Murailles	44430	Le Loroux Bottereau	47.23953	-1.35001	02 40 71 51 00		26440306400134
-finess:440018133	ehpad	EHPAD Centre Hospitalier Chateaubriant - Bere	CH Chateaubriant Nozay Pouance	R de Maumusson	44146	Chateaubriant Cedex	47.72429	-1.38359	07 61 71 26 41		20004497200053
+finess:440018133	ehpad	EHPAD Centre Hospitalier Chateaubriant - Bere	CH Chateaubriant Nozay Pouance	R de Maumusson	44146	Chateaubriant	47.72429	-1.38359	07 61 71 26 41		20004497200053
 finess:440018893	residence	Residence Autonomie les Noelles	Vyv3 Pays de la Loire	17 R du Congo	44800	St Herblain	47.23871	-1.60587	02 40 63 14 33		84487901502607
 finess:440020816	domicile	SAAD APF France Handicap	APF France Handicap	31 Bd Albert Einstein	44300	Nantes	47.26381	-1.57052	02 51 89 98 00		77568873207488
 finess:440020865	handicap_enfants	Internat Anne de Bretagne	APAJH 44	1 R Vigier	44100	Nantes	47.21838	-1.55432	02 40 89 18 72		78602082600354
 finess:440021095	hopital	USLD Anne de Bretagne	CH de Savenay	13 R de l'Hopital	44260	Savenay	47.35748	-1.94149	02 40 57 50 00		26440029200050
 finess:440021103	handicap_adultes	EANM Foyer de Vie la Soubretiere	Cap Lan	3 All des Marronniers	44260	Savenay	47.35742	-1.93946	02 40 58 90 16		26440259500062
 finess:440021111	ehpad	EHPAD Anne de Bretagne	CH de Savenay	13 R de l Hopital	44260	Savenay	47.35748	-1.94149	02 40 57 50 00		26440029200043
-finess:440021228	ehpad	EHPAD Hopital Intercommunal Sevre et Loire	Centre Hospitalier Sevre et Loire	1 All Alphonse Fillion	44122	Vertou Cedex	47.17848	-1.49214	02 40 80 80 00		26440306400100
+finess:440021228	ehpad	EHPAD Hopital Intercommunal Sevre et Loire	Centre Hospitalier Sevre et Loire	1 All Alphonse Fillion	44122	Vertou	47.17848	-1.49214	02 40 80 80 00		26440306400100
 finess:440021236	hopital	Unite Soins Longue Duree CH Sevre et Loire Site Vertou	Centre Hospitalier Sevre et Loire	1 All Alphonse Fillion	44120	Vertou	47.17848	-1.49214	02 40 80 80 00		26440306400118
 finess:440021244	ehpad	EHPAD les Jardins de Botterel	Centre Hospitalier Sevre et Loire	51 R de la Loire	44430	Le Loroux Bottereau	47.24312	-1.35804	02 51 71 15 15		26440306400159
 finess:440021251	hopital	USLD CH Sevre et Loire-Loroux  Bottereau	Centre Hospitalier Sevre et Loire	51 R de la Loire	44430	Le Loroux Bottereau	47.24312	-1.35804	02 40 80 80 00		26440306400167
@@ -272,7 +272,7 @@ finess:440021285	hopital	USLD CH Erdre et Loire	CH Erdre et Loire	160 R du Verge
 finess:440021293	ehpad	EHPAD Residence de la Rochefoucauld	Residence de la Rochefoucauld	6 R du Docteur Alexis Carrel	44630	Plesse	47.54399	-1.88955	02 40 79 60 03		26440028400057
 finess:440021301	ehpad	EHPAD Residence la Baie	Hic du Pays de Retz	25 R du Pont Edelin	44580	Villeneuve en Retz	47.04459	-1.95238	02 40 21 33 43		26440304900051
 finess:440021327	ehpad	EHPAD Centre Hospitalier Nozay	CH Chateaubriant Nozay Pouance	1 Rte de Nort sur Erdre	44170	Nozay	47.56205	-1.62522	02 40 55 89 62		20004497200079
-finess:440021368	ehpad	EHPAD du Centre Hospitalier de Chateaubriant - MAPA	CH Chateaubriant Nozay Pouance	R Denieul et Gastineau	44146	Chateaubriant Cedex	47.72137	-1.37886	07 61 71 26 29		20004497200053
+finess:440021368	ehpad	EHPAD du Centre Hospitalier de Chateaubriant - MAPA	CH Chateaubriant Nozay Pouance	R Denieul et Gastineau	44146	Chateaubriant	47.72137	-1.37886	07 61 71 26 29		20004497200053
 finess:440021376	handicap_adultes	EANM la Residence Mozaik	Cap Lan	2 R des Canaris	44260	Savenay	47.36225	-1.93533	02 40 58 90 16		26440259500021
 finess:440021392	hopital	CHU de Nantes Hopital Psychiatrique Saint-Jacques	CHU de Nantes	85 R St-Jacques	44200	Nantes	47.19604	-1.53719	02 40 48 33 33		26440013600133
 finess:440021400	hopital	Unite de Soins de Longue Duree du CHU Nantes	CHU de Nantes	85 R St-Jacques	44200	Nantes	47.19604	-1.53719	02 40 48 33 33		26440013600232
@@ -286,7 +286,7 @@ finess:440022986	domicile	SAAD ADMR Nord Calstelbriantais	ADMR Nord Caltelbriant
 finess:440023091	domicile	Saa ADMR Goulaine Loire Divatte	ADMR Goulaine Loire Divatte	2 R Victor Hugo	44115	Haute Goulaine	47.19837	-1.43163	02 40 54 84 45		30679708500017
 finess:440023190	ehpad	EHPAD Residence la Madeleine	CCAS de Nantes	1 R des Recollets	44200	Nantes	47.20318	-1.54722	02 40 89 01 00		26440039100464
 finess:440023869	handicap_adultes	EANM Fv Residence des Glycines	Vyv3 Pays de la Loire	All des Glycines	44880	Sautron	47.26552	-1.67469			
-finess:440024578	protection	Maison d'Enfants de Bethleem	Asso Notre Dame de Bethleem	4 Che de la Censive du Tertre	44322	Nantes Cedex 3	47.24306	-1.55408	02 40 74 33 02		34362630500019
+finess:440024578	protection	Maison d'Enfants de Bethleem	Asso Notre Dame de Bethleem	4 Che de la Censive du Tertre	44322	Nantes	47.24306	-1.55408	02 40 74 33 02		34362630500019
 finess:440024610	ehpad	EHPAD Residence St Martin	Association Foyer St Martin	10 R du Docteur Grosse	44118	La Chevroliere	47.09285	-1.60876	02 40 31 32 98		78835681400012
 finess:440024628	ehpad	EHPAD le Bon Vieux Temps	Ass Bon Vieux Temps Gorges	8 Rte de Clisson	44190	Gorges	47.09934	-1.29858	02 40 06 91 71		78595804200018
 finess:440024644	ehpad	EHPAD Roche Maillard	Association  les Bruyeres	R St Michel	44360	Vigneux de Bretagne	47.32614	-1.74254	02 40 57 12 00		31274477400018
@@ -319,15 +319,15 @@ finess:440027381	domicile	SSIAD Aiepa	Aiepa	31 R des Jaunins	44580	Villeneuve en
 finess:440027779	protection	Relais Parental la Courte Echelle	Croix Rouge Francaise	Le Chateau d'aux	44620	La Montagne	47.18092	-1.67684	02 40 58 15 78		77567227236219
 finess:440028553	ehpad	EHPAD Marianne	Vyv3 Pays de la Loire	27 R Marianne	44000	Nantes	47.22801	-1.53660	02 40 37 93 94		84487901503688
 finess:440028595	ehpad	EHPAD Saint Martin Maison Hospitaliere	Association Hospitaliere St Martin	16 R St Martin	44750	Campbon	47.41579	-1.96862	02 40 56 56 56		78593568500020
-finess:440028843	hopital	USLD CH Pierre Delaroche	Hopital Pierre Delaroche	5 R Pasteur	44194	Clisson Cedex	47.09148	-1.29080	02 40 80 19 19		26440005200025
+finess:440028843	hopital	USLD CH Pierre Delaroche	Hopital Pierre Delaroche	5 R Pasteur	44194	Clisson	47.09148	-1.29080	02 40 80 19 19		26440005200025
 finess:440028850	ehpad	Btp Residences Medico Sociales la Croix du Gue	Btp Residences Medico-Sociales	8 R Eugene Pottier	44340	Bouguenais	47.17608	-1.62502	02 40 84 40 40		48841184400068
 finess:440028900	ehpad	EHPAD Residence Renoir	CCAS de Nantes	3 R Ernest Meissonnier	44100	Nantes	47.22394	-1.59101	02 55 58 66 24		26440039100753
 finess:440028918	domicile	Service de Soins a Domicile Personnes Agees et Handicapees	Adapeila	77 Prom de Bellevue	44980	Ste Luce sur Loire	47.23899	-1.46929	02 40 25 82 81		77560540501864
 finess:440028934	ehpad	EHPAD Residence Val de Brutz	Cemavie	1 R de la Fontaine	44660	Rouge	47.78307	-1.44406	02 40 28 72 42		50375715500133
 finess:440028975	hopital	Hdj Epsylan Châteaubriant(Adulte)	Epsylan	9 R Denieul et Gastineau	44110	Chateaubriant	47.72091	-1.37847	02 40 28 33 50		26440054000227
 finess:440028983	hopital	Hdj Epsylan Blain (Enfant / Ados)	Epsylan	15 R Pierre Morin	44130	Blain	47.47260	-1.76612	02 40 79 86 80		26440054000219
-finess:440029338	hopital	Clinique Jules Verne - Pole Hospitalier Mutualiste de Nantes	Ug Clinique Mutualiste Jules Verne	2 Rte de Paris	44314	Nantes Cedex 3	47.24855	-1.52066	02 51 17 17 17		81834802100010
-finess:440029379	hopital	Clinique Jules Verne	S.a.S. Clinique Jules Verne	2 Rte de Paris	44314	Nantes Cedex 3	47.24855	-1.52066	02 51 17 17 17		85880231700041
+finess:440029338	hopital	Clinique Jules Verne - Pole Hospitalier Mutualiste de Nantes	Ug Clinique Mutualiste Jules Verne	2 Rte de Paris	44314	Nantes	47.24855	-1.52066	02 51 17 17 17		81834802100010
+finess:440029379	hopital	Clinique Jules Verne	S.a.S. Clinique Jules Verne	2 Rte de Paris	44314	Nantes	47.24855	-1.52066	02 51 17 17 17		85880231700041
 finess:440029544	ehpad	EHPAD Residence le Muguet	Vyv3 Pays de la Loire	34 R du Lieutenant Auge	44230	St Sebastien sur Loire	47.19759	-1.51937	02 51 71 08 96		84487901501765
 finess:440029825	hopital	Centre de Soins de Longue Duree de l'Isac a Blain	Epsylan	Rte d'Heinlex	44130	Blain	47.46669	-1.82552	02 40 51 52 40		26440054000235
 finess:440030484	ehpad	EHPAD Residence du Moulin Soline	Ass Accueil Goulainais Personnes Agees	21 R du Moulin de Soline	44115	Basse Goulaine	47.21557	-1.46263	02 40 03 50 74		38125803700013
@@ -340,10 +340,10 @@ finess:440031540	handicap_adultes	Service d'Accueil et d'Hébergement Blain	Adap
 finess:440031912	domicile	SSIAD Acheneau-Grand Lieu	Vyv3 Pays de la Loire	13 Rte de Bouguenais	44830	Bouaye	47.15585	-1.65908	02 40 02 47 85	accueil.lacheneau@vyv3.fr	84487901502300
 finess:440032035	handicap_adultes	Etablissement d'Accueil Non Médicalisé la Gilarderie	Adapeila	6 R de la Grande Ouche	44340	Bouguenais	47.18147	-1.57997	02 40 03 34 42		77560540500908
 finess:440032043	handicap_enfants	SESSAD APF France Hancicap de Loire Atlantique	APF France Handicap	50 R Busson Billault	44115	Basse Goulaine	47.21384	-1.46648	02 40 20 21 51		77568873211076
-finess:440032670	handicap_adultes	EANM Foyers Vie Internat 'Jean Seroux'	Cap Lan	6 R Brient 1er	44144	Chateaubriant Cedex	47.71807	-1.38760	02 40 81 59 80		
+finess:440032670	handicap_adultes	EANM Foyers Vie Internat 'Jean Seroux'	Cap Lan	6 R Brient 1er	44144	Chateaubriant	47.71807	-1.38760	02 40 81 59 80		
 finess:440032696	handicap_adultes	Etablissement d'Accueil Non Médicalisé la Passerelle	Ades	3 R de la Galerne	44450	Divatte sur Loire	47.27167	-1.34354	02 40 80 58 45		43505648600341
 finess:440032837	handicap_adultes	Foyer de Vie de Type Occupationnel les Quatre Saisons	Ades	180 R de la Clavellerie	44440	Teille	47.46375	-1.28011	02 40 97 73 43		43505648600226
-finess:440032944	handicap_adultes	ESAT Catouest	Adapeila	12 R Bobby Sands	44813	St Herblain Cedex	47.23070	-1.65216	02 40 63 03 30		77560540500460
+finess:440032944	handicap_adultes	ESAT Catouest	Adapeila	12 R Bobby Sands	44813	St Herblain	47.23070	-1.65216	02 40 63 03 30		77560540500460
 finess:440032985	handicap_adultes	Foyer d'Accueil et d'Hebergement Seneve	Association le Seneve	16 R de la Bournelle	44690	La Haie Fouassiere	47.16366	-1.42207	02 40 36 98 39		33290004200026
 finess:440032993	handicap_adultes	Foyer de Vie Seneve	Association le Seneve	16 R de la Bournelle	44690	La Haie Fouassiere	47.16366	-1.42207	02 51 71 66 79		33290004200026
 finess:440033157	hopital	Hdj les Pibales	CH Georges Daumezon	5 All des Jonquilles	44640	Le Pellerin	47.19827	-1.75256	02 40 05 61 36		26440012800494
@@ -354,25 +354,25 @@ finess:440033496	domicile	Sadapa SSIAD Accompagnement Soins et Sante	Adapeila	32
 finess:440033504	domicile	SSIAD Sevre et Loire	Epa SSIAD Sevre et Loire	84 R Jean Monnet	44450	Divatte sur Loire	47.26344	-1.34186	02 51 71 92 12	soinsadomicile@cc-sevreloire.fr	20006786600067
 finess:440033520	hopital	Hdj la Roche Blanche (5-13 Ans)	CH Georges Daumezon	20 R de la Roche	44190	Gorges	47.10194	-1.30170	02 40 54 42 62		26440012800171
 finess:440033538	hopital	Hdj la Nouaison	CH Georges Daumezon	67 Rte de Cugand	44190	Clisson	47.08098	-1.27841	02 40 54 75 75		26440012800353
-finess:440033645	hopital	Unite de Soins de Longue Duree CH Chateaubriant	CH Chateaubriant Nozay Pouance	R de Verdun	44146	Chateaubriant Cedex	47.72542	-1.38426	02 40 55 88 00		20004497200038
+finess:440033645	hopital	Unite de Soins de Longue Duree CH Chateaubriant	CH Chateaubriant Nozay Pouance	R de Verdun	44146	Chateaubriant	47.72542	-1.38426	02 40 55 88 00		20004497200038
 finess:440033819	hopital	Sante Atlantique	Chirurgie Sante Atlantique	Av Claude Bernard	44800	St Herblain	47.22650	-1.61282	02 40 95 93 93		53406257500020
 finess:440033827	handicap_enfants	Centre d'Accueil Familial Specialise Jeunesse et Avenir	Association Jeunesse et Avenir	17 R Ste Anne	44290	Guemene Penfao	47.60461	-1.76750	02 40 79 23 11		30558811300244
 finess:440033892	handicap_adultes	Etablissement et Service d'Aide par le Travail	Vyv3 Pays de la Loire	17 R Haie d Ancheteau	44620	La Montagne	47.18228	-1.67146	02 40 65 95 00		84487901503357
-finess:440033900	handicap_adultes	ESAT Public Departemental de la Vertonne	Etab Public Dep Autonome la Vertonne	2 R du Bois de Maladrie	44121	Vertou Cedex	47.18381	-1.48292	02 51 71 09 69		26440289200022
+finess:440033900	handicap_adultes	ESAT Public Departemental de la Vertonne	Etab Public Dep Autonome la Vertonne	2 R du Bois de Maladrie	44121	Vertou	47.18381	-1.48292	02 51 71 09 69		26440289200022
 finess:440034304	residence	Residence Florilege pour Personnes Agees	CCAS de Carquefou	2 Av des Argonautes	44470	Carquefou	47.29773	-1.48565	02 28 22 20 30		26440044100046
 finess:440034338	ehpad	EHPAD Residence le Parc de Diane	Le Parc de Diane	16 R de la Fonderie	44200	Nantes	47.20076	-1.52728	02 51 79 52 00		39405560200020
 finess:440034403	hopital	Centre de Soins de Psychiatrie - Hdj Enfant/Ados Epsylan	Epsylan	407 R Louis de Broglie	44300	Nantes	47.26215	-1.56003	02 51 77 12 00		26440054000151
 finess:440034445	hopital	Hdj le Champ Libre	CH Georges Daumezon	2 R de l'Ouche de la Pree	44310	St Philbert de Grand Lieu	47.03440	-1.63913	02 40 78 79 10		26440012800429
 finess:440034460	hopital	Hdj Enfants (3-11 Ans - Secteur I02)	CHU de Nantes	13 R du Douet Garnier	44100	Nantes	47.22553	-1.57306			26440013600463
-finess:440034676	domicile	SAAD Federation Departementale ADMR	Federation Departementale des ADMR	7 All de la Maladrie	44123	Vertou Cedex	47.18249	-1.48650	02 40 02 07 30		78602012300166
+finess:440034676	domicile	SAAD Federation Departementale ADMR	Federation Departementale des ADMR	7 All de la Maladrie	44123	Vertou	47.18249	-1.48650	02 40 02 07 30		78602012300166
 finess:440034742	handicap_adultes	EANM Maison Perce-Neige de Boussay	Fondation Perce Neige	2 Imp des Mimosas	44190	Boussay	47.04050	-1.18891	02 40 06 89 12		
 finess:440034817	handicap_adultes	EANM les Logis Sesame la Montagne	Vyv3 Pays de la Loire	2 All du 8 Mai 1945	44620	La Montagne	47.18009	-1.67758	02 40 65 51 78		
 finess:440034874	handicap_adultes	EANM la Rabotiere	Adapeila	19 Che Rabotiere	44800	St Herblain	47.21349	-1.62227	02 40 43 04 80		77560540500866
 finess:440035368	handicap_adultes	Section Annexe ESAT Ancenis	Adapeila	245 R des Jeux Olympiques	44150	Ancenis St Gereon	47.37926	-1.18539	02 40 96 39 65		77560540500213
-finess:440035392	handicap_adultes	Etablissement d'Accueil Medicalise la Haute Mitrie	Adapeila	8 R de la Haute Mitrie	44319	Nantes Cedex 3	47.23178	-1.52506	02 51 89 60 40		77560540500619
+finess:440035392	handicap_adultes	Etablissement d'Accueil Medicalise la Haute Mitrie	Adapeila	8 R de la Haute Mitrie	44319	Nantes	47.23178	-1.52506	02 51 89 60 40		77560540500619
 finess:440035418	hopital	Hdj les Olivettes (13-18 Ans)	CH Georges Daumezon	10 R des Olivettes	44000	Nantes	47.21177	-1.54994	02 40 20 51 13		26440012800379
 finess:440035459	handicap_adultes	Section Annexe ESAT la Choliere	Adapeila	83 Av Antoine Peccot	44700	Orvault	47.25100	-1.61072	02 40 63 09 23		77560540501112
-finess:440035608	handicap_adultes	EANM Section Annexe de l'ESAT la Vertonne	Etab Public Dep Autonome la Vertonne	2 R du Bois de Maladrie	44121	Vertou Cedex	47.18381	-1.48292	02 51 71 09 69		26440289200048
+finess:440035608	handicap_adultes	EANM Section Annexe de l'ESAT la Vertonne	Etab Public Dep Autonome la Vertonne	2 R du Bois de Maladrie	44121	Vertou	47.18381	-1.48292	02 51 71 09 69		26440289200048
 finess:440035988	handicap_adultes	Etablissement d'Accueil Medicalise Notre Dame de Terre Neuve	Association Voir Ensemble	Ld Terre Neuve	44320	Chauve	47.18033	-1.99136	02 40 64 38 00		77566441000070
 finess:440036069	handicap_adultes	Foyer de Vie Bleu	Fondation Perce Neige	30 Av de la Coutanciere	44240	La Chapelle sur Erdre	47.31292	-1.56286	02 40 72 58 58		78504100500337
 finess:440036259	handicap_adultes	EANM Farador	Adapeila	2 R Charles Richet	44700	Orvault	47.24605	-1.59515	02 28 07 49 52		77560540500593
@@ -409,9 +409,9 @@ finess:440040970	handicap_adultes	Etablissement d'Accueil Medicalisé Chemin de 
 finess:440041184	handicap_enfants	SESSAD Alexis Ricordeau	Association Oeuvres de Pen Bron	Rte de Nantes	44370	Loireauxence	47.39049	-1.04824	02 40 83 45 62		77560561100034
 finess:440041242	domicile	Service Soins Infirmiers a Domicile de Moisdon la Riviere	Association Notre Dame du Don	35 R de Bel Air	44520	Moisdon la Riviere	47.62265	-1.36941	02 40 07 59 91		78597362900039
 finess:440041309	handicap_adultes	Fah Residence les Lucioles	Ades	1 R Alfred Nobel	44300	Nantes	47.23676	-1.51940	02 40 49 12 31		43505648600119
-finess:440041432	domicile	SAAD Adt 44 Nantes	Adt 44	9 R Marcel Sembat	44187	Nantes Cedex 4	47.19923	-1.58127	02 51 80 61 20		30583354300039
+finess:440041432	domicile	SAAD Adt 44 Nantes	Adt 44	9 R Marcel Sembat	44187	Nantes	47.19923	-1.58127	02 51 80 61 20		30583354300039
 finess:440041549	handicap_adultes	Hebergements Accompagnes les Jonquilles	Ades	6 Av d'Assise	44300	Nantes	47.25403	-1.56021	02 40 02 07 30		43505648600127
-finess:440041580	hopital	L'Hopital Prive du Confluent	L'Hopital Prive du Confluent	4 R Eric Tabarly	44277	Nantes Cedex 2	47.19544	-1.54801	02 28 25 50 00		78982358000012
+finess:440041580	hopital	L'Hopital Prive du Confluent	L'Hopital Prive du Confluent	4 R Eric Tabarly	44277	Nantes	47.19544	-1.54801	02 28 25 50 00		78982358000012
 finess:440041747	domicile	SAAD Communaute Communes Sevre et Loire	Communaute de Communes Sevre et Loire	Pl Charles de Gaulle	44330	Vallet	47.16095	-1.26596	02 51 80 65 35		20006786600018
 finess:440041820	handicap_adultes	Foyer de Vie Bonheur Eiffel	Ades	5 All Alphonse Fillion	44120	Vertou	47.17747	-1.49142	02 40 03 32 33		43505648600184
 finess:440041861	ehpad	EHPAD Residence Retraite la Cerisaie	SA la Cerisaie Nantes	17 Bd Georges Pompidou	44200	Nantes	47.20889	-1.52839	02 28 44 13 00		42250510700033
@@ -430,8 +430,8 @@ finess:440042786	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:440042851	ehpad	EHPAD le Clos St Sebastien	SA Emeis - Siege Social	R de la Croix de Sourdeau	44230	St Sebastien sur Loire	47.20228	-1.51911	02 40 80 84 84		40125156602416
 finess:440042877	handicap_adultes	Foyer de Vie du Rouet Personnes Handicapees Vieillissantes	Association de la Cormiere	39 R de la Roche Buttee	44530	Guenrouet	47.51741	-1.95594	02 40 87 64 24		78596001400021
 finess:440043123	hopital	Etabl. de Sante Enfants Adolescents Region Nantaise	APF France Handicap	58 R des Bourdonnieres	44200	Nantes	47.18538	-1.52388	02 40 34 38 84		77568873211142
-finess:440043164	handicap_enfants	SESSAD Da Ocens	Institut Public Ocens	2 R Rene Dunan	44262	Nantes Cedex 2	47.19340	-1.53788	02 40 75 63 15		26440270200148
-finess:440043172	handicap_enfants	SESSAD Dv Ocens	Institut Public Ocens	2 R Rene Dunan	44262	Nantes Cedex 2	47.19340	-1.53788	02 40 75 63 15		26440270200197
+finess:440043164	handicap_enfants	SESSAD Da Ocens	Institut Public Ocens	2 R Rene Dunan	44262	Nantes	47.19340	-1.53788	02 40 75 63 15		26440270200148
+finess:440043172	handicap_enfants	SESSAD Dv Ocens	Institut Public Ocens	2 R Rene Dunan	44262	Nantes	47.19340	-1.53788	02 40 75 63 15		26440270200197
 finess:440043727	handicap_adultes	Etablissement d'Acceuil Medicalisé du Martrais	Cap Lan	15 R du Martrais	44130	Le Gavre	47.52179	-1.74530	02 40 81 59 80		
 finess:440044170	handicap_enfants	Annexe la Reciviere Rattachee a l'IME les Dorices Vallet	Adapeila	La Reciviere	44330	Mouzillon	47.14017	-1.28135	02 40 33 96 31		77560540500130
 finess:440044188	handicap_enfants	Annexe IME les Dorices Vallet	Adapeila	3 R Bertin	44190	Clisson	47.08547	-1.28444	02 40 54 30 88		77560540500130
@@ -454,12 +454,12 @@ finess:440044774	handicap_adultes	Foyer de Vie l'Escale Personnes Agees Handicap
 finess:440044782	handicap_adultes	Etablissement d'Accueil Non Médicalisé les Machaons	Adapeila	11 R Colette Besson	44830	Bouaye	47.15364	-1.68353	02 51 11 05 97		77560540500858
 finess:440044824	handicap_adultes	Foyer de Vie le Loroux Bottereau	Adapeila	15 Rte de Nantes	44430	Le Loroux Bottereau	47.23828	-1.35326	02 28 00 18 72		77560540500783
 finess:440044857	handicap_adultes	Etablissement d'Accueil Médicalisé la Charmeliere	Adapeila	La Charmeliere	44470	Carquefou	47.29913	-1.49289	02 40 92 12 47		77560540500775
-finess:440044915	protection	Centre Educatif Tremeac	Association Rene de Tremeac	3 Bd Leon Jouhaux	44184	Nantes Cedex 4	47.20881	-1.58760	02 40 69 83 71		30957533000043
-finess:440045102	handicap_adultes	EANM ESAT Nantest	Adapeila	1 R de la Garde	44335	Nantes Cedex 3	47.25079	-1.49960	02 28 08 16 05		77560540500239
+finess:440044915	protection	Centre Educatif Tremeac	Association Rene de Tremeac	3 Bd Leon Jouhaux	44184	Nantes	47.20881	-1.58760	02 40 69 83 71		30957533000043
+finess:440045102	handicap_adultes	EANM ESAT Nantest	Adapeila	1 R de la Garde	44335	Nantes	47.25079	-1.49960	02 28 08 16 05		77560540500239
 finess:440045136	handicap_adultes	Foyer de Vie l Etoile du Berger	Association Notre Dame du Don	Rte du Grand Auverne	44670	Petit Auverne	47.61079	-1.29070	02 40 07 83 98		78597362900021
 finess:440045268	handicap_adultes	Etablissement d'Accueil Medicalise Melaine	Ades	3 R de la Galerne	44450	Divatte sur Loire	47.27167	-1.34354	02 40 80 58 45		43505648600366
 finess:440045292	protection	Centre Parental en Vie de Famille	Croix Rouge Francaise	25 R Bouchaud	44100	Nantes	47.21744	-1.57960	02 40 71 66 29		77567227233760
-finess:440045607	ehpad	EHPAD Ste Famille de Grillaud	Fassic	16 R Cheneau	44107	Nantes Cedex 4	47.21892	-1.58588	02 72 22 74 00		83513636700215
+finess:440045607	ehpad	EHPAD Ste Famille de Grillaud	Fassic	16 R Cheneau	44107	Nantes	47.21892	-1.58588	02 72 22 74 00		83513636700215
 finess:440045730	handicap_adultes	Equipement d'Accueil Non Médicalise la Maison Bleue	Ades	12 R de l Elan	44840	Les Sorinieres	47.15005	-1.52880	02 40 58 79 32		43505648600242
 finess:440045953	protection	Centre Departemental Enfance Familles	Departement de la Loire Atlantique	24 R de la Garillere	44230	St Sebastien sur Loire	47.19391	-1.52156	02 40 80 26 00		22440002803213
 finess:440046035	handicap_adultes	Maison d Accueil Specialisee Sud Loire - les Loges	Adapeila	Les Loges	44140	Montbert	47.09408	-1.45473	02 58 00 99 55		77560540501153
@@ -476,7 +476,7 @@ finess:440047165	handicap_adultes	Établissement d'Accueil Médicalisé le Hamea
 finess:440047462	ehpad	EHPAD Residence les Bords de Sevre	Cemavie	20 R Claude Gaulue	44400	Reze	47.18285	-1.53506	02 72 65 31 21		50375715500026
 finess:440047470	ehpad	EHPAD Residence le Parc de l'Amande	Vyv3 Pays de la Loire	15 R Eugene Thomas	44300	Nantes	47.26163	-1.57222	02 28 25 87 10		84487901501609
 finess:440047546	ehpad	EHPAD Residence le Clos de l'Île Mace	SA Emeis - Siege Social	13 R Rue Eugene Orieux	44400	Reze	47.19309	-1.55688	02 51 86 81 33		40125156601871
-finess:440047579	ehpad	EHPAD Pierre Delaroche du Centre Hospitalier Clisson	Hopital Pierre Delaroche	5 R Pasteur	44194	Clisson Cedex	47.09148	-1.29080	02 40 80 19 19		26440005200041
+finess:440047579	ehpad	EHPAD Pierre Delaroche du Centre Hospitalier Clisson	Hopital Pierre Delaroche	5 R Pasteur	44194	Clisson	47.09148	-1.29080	02 40 80 19 19		26440005200041
 finess:440047595	ehpad	EHPAD la Seilleraye - CHU Nantes	CHU de Nantes	Rte de Carquefou	44470	Carquefou	47.28036	-1.50766	02 40 08 33 33		26440013600703
 finess:440047611	ehpad	EHPAD Residence Emile Gibier	Vyv3 Pays de la Loire	65 R de la Garenne	44700	Orvault	47.26554	-1.63512	02 40 63 40 13		84487901502557
 finess:440047629	ehpad	EHPAD Centre Hospitalier de Chateaubriant - Parc de la Lande	CH Chateaubriant Nozay Pouance	R Duguesclin	44110	Chateaubriant	47.72135	-1.38050	07 61 71 26 29		20004497200053
@@ -500,7 +500,7 @@ finess:440049930	handicap_enfants	SESSAD Vents d'Ouest	Arpep des Pays de Loire	9
 finess:440049971	handicap_enfants	IME Pierre de Lune	IME l'Estuaire	5 Pierre de Gilles de Genes	44640	St Jean de Boiseau	47.18497	-1.72099	02 51 74 72 00		26440303100067
 finess:440050201	jour	Accueil de Jour Autonome Plaisance	Vyv3 Pays de la Loire	5 R Madeleine Joret	44830	Bouaye	47.14125	-1.68930	02 28 96 03 19	accueil.plaisance@vyv3.fr	84487901502318
 finess:440050219	protection	L'Etape Jeunes Sema	Association l'Etape	58 R de la Noe de l Epinette	44120	Vertou	47.18494	-1.51645	02 40 94 05 32		78593648500172
-finess:440050458	hopital	Maison Beausejour - Site de Soins de Suite et Réadaptation	CHU de Nantes	R de la Patouillerie	44093	Nantes Cedex 1	47.24167	-1.58362	02 40 68 66 00		
+finess:440050458	hopital	Maison Beausejour - Site de Soins de Suite et Réadaptation	CHU de Nantes	R de la Patouillerie	44093	Nantes	47.24167	-1.58362	02 40 68 66 00		
 finess:440050466	hopital	Maison Pirmil -  Site Soins de Suite et Réadaptation	CHU de Nantes	85 R Saint Jacques	44200	Nantes	47.19604	-1.53719			
 finess:440050482	hopital	Hopital de Jour l'Oree	CH Georges Daumezon	Le Buisson	44140	Montbert	47.05776	-1.48807	02 40 05 41 59		26440012800486
 finess:440050516	handicap_enfants	SESSAD Jeunesse et Avenir	Association Jeunesse et Avenir	Pl de la Gare	44170	Nozay	47.56482	-1.62956	02 40 70 15 05		30558811300319
@@ -526,7 +526,7 @@ finess:440052793	ehpad	EHPAD Residence Bel Air	Vyv3 Pays de la Loire	4 R de l'Er
 finess:440052835	handicap_enfants	SESSAD la Fleuriaye	Association Oeuvres de Pen Bron	7 R Thomas Edison	44470	Carquefou	47.29881	-1.51219	02 40 47 20 20		77560561100232
 finess:440052843	protection	Dispositif Accueil Mna	Association St Benoit Labre	3 All du Cap Horn	44120	Vertou	47.18371	-1.45402	02 40 73 09 52		78835472800099
 finess:440052926	domicile	Saa Onela Bien a la Maison Onela Nantes	SAS Bien a la Maison	173 R Paul Bellamy	44000	Nantes	47.23024	-1.56349	02 52 20 02 16		48937569101063
-finess:440053007	hopital	Antenne Smur du CHU de Nantes - Site CH Ancenis	CHU de Nantes	160 R Rue du Verger	44156	Ancenis Cedex	47.37443	-1.17431			26440013600018
+finess:440053007	hopital	Antenne Smur du CHU de Nantes - Site CH Ancenis	CHU de Nantes	160 R Rue du Verger	44156	Ancenis	47.37443	-1.17431			26440013600018
 finess:440053072	handicap_enfants	SESSAD le Fil Bleu	IME l'Estuaire	7 R du Prieure	44640	St Jean de Boiseau	47.19544	-1.72363	02 51 74 72 00		26440303100075
 finess:440053114	handicap_adultes	Etablissement d'Accueil Non Medicalisé Canteni	Adapeila	23 Che des Reunis	44100	Nantes	47.19937	-1.60033	02 40 46 85 74		77560540501245
 finess:440053288	handicap_enfants	Sessd Plateforme Ressources	APF France Handicap	2 R de la Croix des Fosses	44115	Basse Goulaine	47.21296	-1.46762	02 40 20 24 51		
@@ -542,7 +542,7 @@ finess:440053783	domicile	SAAD Sap 44	Sap 44	14 R de la Gironniere	44980	Ste Luc
 finess:440053833	residence	Residence Autonomie Beaulieu	Vyv3 Pays de la Loire	Pl Simone Veil	44340	Bouguenais	47.17973	-1.62514	02 40 65 13 13		
 finess:440053841	residence	Residence Autonomie le Beguinage	Association Bienfaisance Sud Estuaire	5 R de Bel Air	44320	Frossay	47.24431	-1.93226			78595719200012
 finess:440053866	handicap_enfants	SAS Handicaps Rares	APAJH 44	7 Bd Mendes France	44400	Reze	47.17705	-1.52993	02 72 01 00 51		
-finess:440053932	handicap_adultes	Établissement d'Accueil Non Médicalisé  la Haute Mitrie	Adapeila	8 R de la Haute Mitrie	44319	Nantes Cedex 3	47.23178	-1.52506	02 51 89 60 40		77560540500619
+finess:440053932	handicap_adultes	Établissement d'Accueil Non Médicalisé  la Haute Mitrie	Adapeila	8 R de la Haute Mitrie	44319	Nantes	47.23178	-1.52506	02 51 89 60 40		77560540500619
 finess:440054013	handicap_adultes	Section Annexe de l'ESAT de la Soubretiere	Cap Lan	R Laennec	44260	Savenay	47.35646	-1.94277	02 40 58 90 16		26440259500153
 finess:440054021	handicap_enfants	SESSAD Jean Duret	Fondation Ove	28 R Saint Francois d'Assise	44310	St Philbert de Grand Lieu	47.03548	-1.64314	02 51 78 03 30		
 finess:440054104	handicap_adultes	Saesat Vay les Touches	Association Oeuvres de Pen Bron	9 le Chateau	44170	Vay	47.54917	-1.71250	02 40 87 93 80		77560561100216
@@ -577,7 +577,7 @@ finess:440056398	residence	Residence Autonomie	Cemavie	R du Petit Raffuneau	4470
 finess:440056422	residence	Residence Autonomie	Association les Mahaudieres	R Alexandre Plancher	44400	Reze	47.18826	-1.55980			
 finess:440056430	residence	Residence Autonomie les Moulins	Association les Moulins	Av de l Abbe Paul Mercier	44360	St Etienne de Montluc	47.27453	-1.77709	05 40 86 90 72		92468857500019
 finess:440056448	residence	Residence Autonomie	Adelis	39 R de la Salle	44220	Coueron	47.21955	-1.68886			77560510800643
-finess:440056471	domicile	Saa Adar 44	Adar 44	29 R Jules Verne	44703	Orvault Cedex	47.25245	-1.61864	02 40 16 91 30		30122243600034
+finess:440056471	domicile	Saa Adar 44	Adar 44	29 R Jules Verne	44703	Orvault	47.25245	-1.61864	02 40 16 91 30		30122243600034
 finess:440056497	domicile	Saa Vitalliance Nantes	SAS Vitalliance	3 R d'Autriche	44000	Nantes	47.21616	-1.52510	02 28 02 02 56		45105338300787
 finess:440056513	domicile	SAAD Generale des Services	Ma Services	225 Bd de la Prairie	44150	Ancenis St Gereon	47.37349	-1.19144	02 51 14 36 10		83402374900015
 finess:440056521	domicile	SAAD Domicil +	SAS Domicil Plus	1 Qu de la Fosse	44100	Nantes	47.21197	-1.55958	02 52 71 00 90		49494253500720
@@ -652,10 +652,10 @@ finess:440058964	residence	Residence Autonomie Vallet	Vyv3 Pdl Personnes Agees	B
 finess:440059087	domicile	SAAD Vie Harmonieuse	Vie Harmonieuse	14 Bd Winston Churchill	44000	Nantes	47.20725	-1.61243	02 51 84 26 70		47835815300045
 finess:440059152	domicile	SAAD Axeo Services	Nantes Domicile Services	8 Pl de l'Eglise	44700	Orvault	47.27101	-1.62274	02 28 96 85 84		81363185000019
 finess:440059194	domicile	SAAD Verveine Citron	Verveine Citron	44 R Ernest Sauvestre	44400	Reze	47.16617	-1.54304	02 72 65 12 86		51103465400083
-finess:440059319	hopital	SSR Confluent Lna	Centre Readaptation du Confluent Lna	6 R Eric Tabarly	44263	Nantes Cedex 2	47.19500	-1.54712			84050661200026
-finess:440059335	hopital	SSR Vivalto Confluent	Vs Sub 3	6 R Eric Tabarly	44277	Nantes Cedex 2	47.19500	-1.54712	02 28 22 52 54		88016154200043
+finess:440059319	hopital	SSR Confluent Lna	Centre Readaptation du Confluent Lna	6 R Eric Tabarly	44263	Nantes	47.19500	-1.54712			84050661200026
+finess:440059335	hopital	SSR Vivalto Confluent	Vs Sub 3	6 R Eric Tabarly	44277	Nantes	47.19500	-1.54712	02 28 22 52 54		88016154200043
 finess:440059640	domicile	Saa Vitalliance Chateaubriant	SAS Vitalliance	8 Pl de l'Eglise	44170	Abbaretz	47.55269	-1.53369	02 52 59 66 24		45105338301272
-finess:440059905	protection	Dispositif Accueil en Hebergement Accueils Educatifs 44	La Vie au Grand Air - Priorité Enfance	5 Bd Ampere	44481	Carquefou Cedex	47.30345	-1.50700	02 40 57 56 50		77568340200595
+finess:440059905	protection	Dispositif Accueil en Hebergement Accueils Educatifs 44	La Vie au Grand Air - Priorité Enfance	5 Bd Ampere	44481	Carquefou	47.30345	-1.50700	02 40 57 56 50		77568340200595
 finess:440059913	domicile	Saa Ages et Vie en Loire Atlantique	SAS Avs Besancon (Ages & Vie)	2 Che de la Petite Garenne	44110	Soudan	47.73569	-1.30492	03 81 25 08 23		75051007500047
 finess:440059921	domicile	SAAD Vivre Adom Antenne Clisson	Domicile Assistance	1 All des Caudalies	44330	La Chapelle Heulin	47.17768	-1.34007	02 49 62 66 78		83279067900050
 finess:440059939	domicile	Saa Ages et Vie Marsac sur Don	SAS Avs Besancon (Ages & Vie)	10 R des Roseaux	44170	Marsac sur Don	47.59910	-1.68263	03 81 25 08 23		
@@ -664,7 +664,7 @@ finess:440060010	hopital	Hdj Infanto-Juvenile CHU Nantes - Site St Sebastien	CHU
 finess:440060226	handicap_adultes	Etablisseemnt d'Accueil Non Medicalise les Jardins d'Elisa	Adapeila	14 R des Cedres	44980	Ste Luce sur Loire	47.25112	-1.49150	02 40 83 09 97		77560540501435
 finess:440060408	domicile	Saa Apef Services	Tiloval	3 R de Nantes	44260	Savenay	47.36025	-1.94285	02 40 69 35 33		90020704400018
 finess:440060457	handicap_adultes	Etablissement d'Accueil Médicalisé Ajis	APF France Handicap	36 All de la Civelliere	44200	Nantes	47.18705	-1.52391	02 51 89 45 00		
-finess:440060465	ehpad	EHPAD Beausejour - CHU Nantes	CHU de Nantes	12 R de la Patouillerie	44093	Nantes Cedex 1	47.24066	-1.58418	02 40 08 33 33		26440013600489
+finess:440060465	ehpad	EHPAD Beausejour - CHU Nantes	CHU de Nantes	12 R de la Patouillerie	44093	Nantes	47.24066	-1.58418	02 40 08 33 33		26440013600489
 finess:440060549	domicile	SAAD Apef la Chapelle sur Erdre	Ftl Services	8 R Olivier de Sesmaisons	44240	La Chapelle sur Erdre	47.29912	-1.55184	02 49 62 28 89		89323556400018
 finess:440060580	domicile	SAAD Adar Heric	Adar 44	15 R de l'Ocean	44810	Heric	47.41434	-1.65286	02 40 16 91 30		30122243600232
 finess:440060663	domicile	SAAD du Soleil a Domicile	Du Soleil a Domicile	7 R de la Barre David	44520	Grand Auverne	47.59043	-1.32906	06 49 46 29 05		91975544700019
@@ -682,15 +682,15 @@ finess:440062065	handicap_adultes	EANM la Gilarderie (Reze)	Adapeila	3 Av de la 
 finess:440062099	domicile	SAAD Bien Dans SA Maison	Bien Dans SA Maison Loire Atlantique	10 R du Cheval Blanc	44320	Chaumes en Retz	47.11572	-1.94108	06 47 19 52 57		91809280000039
 finess:440062115	domicile	SAAD Bien Dans SA Maison	Bien Dans SA Maison Loire Atlantique	12 R de Saint Nazaire	44260	Savenay	47.36105	-1.94425	06 70 82 47 98		91809280000054
 finess:440062123	domicile	SAAD Bien Dans SA Maison	Bien Dans SA Maison Loire Atlantique	19 R des Halles	44190	Clisson	47.08678	-1.28220	06 70 40 16 77		91809280000062
-finess:440062164	domicile	Saadf Federation Departmentale ADMR	Federation Departementale des ADMR	7 All de la Maladrie	44123	Vertou Cedex	47.18249	-1.48650	02 40 02 07 30		78602012300166
+finess:440062164	domicile	Saadf Federation Departmentale ADMR	Federation Departementale des ADMR	7 All de la Maladrie	44123	Vertou	47.18249	-1.48650	02 40 02 07 30		78602012300166
 finess:440062172	domicile	Saadf Anadom	Anadom	1 R Charles Lindbergh	44340	Bouguenais	47.15708	-1.59720	02 40 73 73 09		78835411600055
-finess:440062180	domicile	Saadf Adt 44 Nantes	Adt 44	9 R Marcel Semblat	44187	Nantes Cedex 4	47.19922	-1.58130	02 51 80 61 20		30583354300039
+finess:440062180	domicile	Saadf Adt 44 Nantes	Adt 44	9 R Marcel Semblat	44187	Nantes	47.19922	-1.58130	02 51 80 61 20		30583354300039
 finess:440062206	handicap_adultes	Etablissement d'Accueil Non Médicalisé la Charmlière	Adapeila	Che des Gruellieres	44470	Carquefou	47.29737	-1.47278			
 finess:440062214	handicap_adultes	Etablissement d'Accueil Non Médicalisé Nort sur Erdre	Adapeila	Che de Nozea	44390	Nort sur Erdre	47.44455	-1.50196			77560540500718
 finess:440062230	domicile	SSIAD APF 44	APF France Handicap	31 Bd Albert Einstein	44000	Nantes	47.26381	-1.57052			77568873207488
 finess:440062313	protection	Mna 44 Asae	Association Aurore	8 Av des Thebaudieres	44800	St Herblain	47.24409	-1.60771	06 26 99 36 87		77568497003800
 finess:440062594	handicap_enfants	Uema Basse Goulaine	Adapeila		44115	Basse Goulaine	47.21486	-1.46891			
-finess:440062883	handicap_adultes	EANM Foyer de Vie en Accueil de Jour la Vertonne	Etab Public Dep Autonome la Vertonne	2 R du Bois de la Maladrie	44121	Vertou Cedex	47.18381	-1.48292			
+finess:440062883	handicap_adultes	EANM Foyer de Vie en Accueil de Jour la Vertonne	Etab Public Dep Autonome la Vertonne	2 R du Bois de la Maladrie	44121	Vertou	47.18381	-1.48292			
 finess:440062933	domicile	Saa Adhap Services	La Nantaise d Aides a Domicile	1 Imp du Chemin des Dames	44470	Carquefou	47.29754	-1.49349	02 40 14 50 69		48486620700042
 finess:440062941	domicile	Saa Adhap Services	La Nantaise d Aides a Domicile	10 R des Forges	44330	Vallet	47.16078	-1.26687	02 40 74 50 69		48486620700059
 finess:440062958	domicile	Saa Vivre Adom	Vadeg	147 R du General Hagron	44150	Ancenis St Gereon	47.37135	-1.18089	02 49 60 02 50		95169757200034
@@ -700,9 +700,9 @@ finess:440062982	domicile	Saa Vivre Adom	Rva Services	53 R Jean Jaures	44400	Rez
 finess:440063501	handicap_enfants	SESSAD Val de Sevre	Association Oeuvres de Pen Bron	Rte Saint Fiacre	44120	Vertou	47.16208	-1.45212			
 finess:440063824	domicile	Saa Vitalliance Reze	SAS Vitalliance	15 Av Louise Michel	44400	Reze	47.18823	-1.54978	02 30 21 00 11		45105338302973
 finess:440063832	domicile	Saa Vitalliance Saint Herblain	SAS Vitalliance	2 Imp Serge Reggiani	44800	St Herblain	47.23178	-1.62776	02 30 21 00 15		45105338303138
-finess:440063956	hopital	CHU de Nantes Hopital Loire Sante	CHU de Nantes	55 Bd Simone Veil	44093	Nantes Cedex 1	47.20088	-1.56120			
+finess:440063956	hopital	CHU de Nantes Hopital Loire Sante	CHU de Nantes	55 Bd Simone Veil	44093	Nantes	47.20088	-1.56120			
 finess:440064277	domicile	Saa Ages et Vie Sion les Mines	SAS Avs Besancon (Ages & Vie)	12 R de la Masserie	44590	Sion les Mines	47.73574	-1.58962	03 81 25 08 23		
-finess:440064285	domicile	Saa Ages et Vie Chateaubriant	SAS Avs Besancon (Ages & Vie)	8 R Georges Brassens	44146	Chateaubriant Cedex	47.73022	-1.38663	03 81 25 08 23		
+finess:440064285	domicile	Saa Ages et Vie Chateaubriant	SAS Avs Besancon (Ages & Vie)	8 R Georges Brassens	44146	Chateaubriant	47.73022	-1.38663	03 81 25 08 23		
 finess:440064293	domicile	Saa Vizen	SAS Vizen	12 R Carnot	44000	Nantes	47.21372	-1.54532	07 57 02 05 87		82748326400020
 finess:440064319	domicile	Saa Domaliance Chateaubriant	La Fee Services	22 Grande Rue	44110	Chateaubriant	47.71950	-1.37551	02 14 99 24 60		51318525600080
 finess:440064723	hopital	Cmp la Nouaison	CH Georges Daumezon	67 Rte de Cugand	44190	Clisson	47.08098	-1.27841	02 40 54 75 75		26440012800353
@@ -712,12 +712,12 @@ finess:440064863	domicile	Saa G2l Savenay Espace et Vie	G2l Savenay	4 R Simone V
 finess:440064996	hopital	Hdj Crise Ados (Micado)	CHU de Nantes	5 R de Saint Nazaire	44800	St Herblain	47.21139	-1.61382			
 finess:440065035	hopital	Hdj Psy Périnatalité	CHU de Nantes	11 Rte de Clisson	44200	Nantes	47.19329	-1.52890			
 finess:440065076	hopital	Antenne Cmp Savenay - Centre de Consultations	CHU de Nantes	34 R de Nantes	44260	Savenay	47.36116	-1.94200			
-finess:440065084	hopital	Hdj Tca Ados	CHU de Nantes	9 Qu Moncousu	44093	Nantes Cedex 1	47.20927	-1.55451			
+finess:440065084	hopital	Hdj Tca Ados	CHU de Nantes	9 Qu Moncousu	44093	Nantes	47.20927	-1.55451			
 finess:440065100	domicile	Saa Domaliance Clisson	La Fee Services	16 R des Rosiers	44190	Clisson	47.08093	-1.28611	07 57 76 20 90		51318525600098
 finess:440065134	domicile	Association de Developpement aux Domiciles pour l'Autonomie et le Repit	Adar 44	162 Route de Saint Joseph	44300	Nantes	47.24242	-1.53390	02 40 16 90 05		30122243600273
 finess:440065191	domicile	SAD Vyv3 Nantes	Vyv3 Pays de la Loire	29 Quai François Mitterrand	44200	Nantes	47.20775	-1.56488			84487901503886
-finess:440065357	hopital	Hopital de Jour Unite Soins Pedagogique	CHU de Nantes	7 Rue Haute Roche	44101	Nantes Cedex 01	47.22583	-1.56195			
-finess:440065365	hopital	Hopital de Jour Enfants Secteur I01	CHU de Nantes	7 Rue Haute Roche	44101	Nantes Cedex 01	47.22583	-1.56195			
+finess:440065357	hopital	Hopital de Jour Unite Soins Pedagogique	CHU de Nantes	7 Rue Haute Roche	44101	Nantes	47.22583	-1.56195			
+finess:440065365	hopital	Hopital de Jour Enfants Secteur I01	CHU de Nantes	7 Rue Haute Roche	44101	Nantes	47.22583	-1.56195			
 finess:440065373	hopital	Hopital de Jour Clinique du Parc	S.a. Clinique du Parc	17 Rue Fernand Pineau Chaillou	44300	Nantes	47.23482	-1.57716	02 51 86 07 00	par-accueil@ramsaysante.fr	
 finess:490000056	ehpad	EHPAD Bel Air	Ass au Fil du Temps en Evre et Plaine	208 R de Bel Air	49620	Mauges sur Loire	47.35877	-1.07579	02 41 72 51 76		78617325200010
 finess:490000296	hopital	Centre Hospitalier de Cande	CH Erdre et Loire	1 Bd de l'Erdre	49440	Cande	47.56033	-1.03308	02 41 92 73 60		20007304700017
@@ -851,7 +851,7 @@ mairie:36c97102-2c8a-4227-b26c-44995f95218e	mairie	Mairie de La Chevallerais		14
 mairie:37a61910-0eec-4041-ac01-b5b5488055ca	mairie	Mairie de Saint-Malo-de-Phily		1 place de l'Église	35480	Saint-Malo-de-Phily	47.87733	-1.78699	02 99 57 82 40	accueil@saintmalodephily.fr	21350289100012
 mairie:37af9062-ef89-4a51-a31d-f86d55c22396	mairie	Mairie de Coësmes		14 Rue de la Haute Rue,	35134	Coësmes	47.88228	-1.44277	02 99 47 72 04	mairie.coesmes@coesmes.bzh	21350082000013
 mairie:39f2cf09-5adc-45ef-8c00-0771a7a40e3e	mairie	Mairie de Bouguenais		1 rue de la Commune-de-Paris-1871	44340	Bouguenais	47.17909	-1.61881	02 40 32 29 29	courriel@ville-bouguenais.fr	21440020200013
-mairie:3a3f3e29-cc57-4b28-b73d-63b6e84b3117	mairie	Mairie de Rezé		Place Jean-Baptiste-Daviais	44403	Rezé Cedex	47.19120	-1.56958	02 40 84 43 00	administration@mairie-reze.fr	21440143200015
+mairie:3a3f3e29-cc57-4b28-b73d-63b6e84b3117	mairie	Mairie de Rezé		Place Jean-Baptiste-Daviais	44403	Rezé	47.19120	-1.56958	02 40 84 43 00	administration@mairie-reze.fr	21440143200015
 mairie:3d9a47cc-2918-4ed5-8658-aa91d01fb284	mairie	Mairie de Crevin		10 rue de la Mairie	35320	Crevin	47.93630	-1.66101	02 99 42 41 65	accueil.mairie@crevin.fr	21350090300017
 mairie:3dfaaf7f-2595-4138-b1a7-f7a57f58cec8	mairie	Mairie de Saint-Herblain		2 rue de l'Hôtel-de-Ville	44800	Saint-Herblain	47.21095	-1.64874	02 28 25 20 00	contact@saint-herblain.fr	21440162200011
 mairie:3fca0280-0042-4000-92cf-59fc9d8cedd9	mairie	Mairie de Plessé		1 rue Jules-Verne	44630	Plessé	47.54237	-1.88454	02 40 79 60 14	contact@mairie-plesse.fr	21440128300012

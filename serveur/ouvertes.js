@@ -32,12 +32,16 @@ export function telephone(v) {
 
 export const COLONNES = ['ref', 'type', 'nom', 'gestionnaire', 'adresse', 'cp', 'ville', 'lat', 'lon', 'tel', 'email', 'siret'];
 
-// `magasin` : zone(cle), garder(cle, lieux, incomplet) et dans(types, bornes).
-export async function rechercher(magasin, { lat, lon, rayon, types, q }) {
+// `magasin` : infos, zone(cle), garder(cle, lieux, incomplet), dans(types, bornes) et transports(depart).
+// `tc` : durée maximale en transports en commun ; elle remplace alors le rayon. `tout` : sans limite, pour un export.
+export async function rechercher(magasin, { lat, lon, rayon, types, q, tc, tout }) {
   const centre = { lat, lon };
   const avis = [];
+  const transports = await magasin.transports?.(centre).catch(() => null);
+  if (tc && transports) rayon = Math.min(60, 2 + tc * 0.9); // aucun trajet ne dépasse 54 km/h de moyenne à vol d'oiseau
+  const complets = await typesComplets(magasin, centre);
   for (const type of types) {
-    if (!TYPES[type].naf.length) continue;
+    if (!TYPES[type].naf.length || complets.has(type)) continue;
     const cle = `${type}|${lat.toFixed(2)}|${lon.toFixed(2)}|${rayon}`;
     let incomplet = magasin.zone(cle)?.incomplet;
     if (!magasin.zone(cle)) {
@@ -57,7 +61,21 @@ export async function rechercher(magasin, { lat, lon, rayon, types, q }) {
     .map((l) => ({ ...l, km: distance(centre, l) }))
     .filter((l) => l.km <= rayon && mots.every((m) => `${l.nom} ${l.gestionnaire || ''} ${l.ville}`.toLocaleLowerCase('fr').includes(m)))
     .sort((x, y) => x.km - y.km);
-  return { total: lieux.length, lieux: lieux.slice(0, 600), avis };
+  let l = lieux;
+  if (transports) {
+    l = l.map((x) => { const r = transports.vers(x); return r ? { ...x, tc: r.minutes, lignes: r.lignes } : x; });
+    if (tc) l = l.filter((x) => x.tc <= tc).sort((x, y) => x.tc - y.tc || x.km - y.km);
+  }
+  return { total: l.length, lieux: tout ? l : l.slice(0, 600), avis, transports: transports && { depuis: transports.depuis, exact: transports.exact, jour: transports.jour } };
+}
+
+// Dans certaines régions, l'annuaire embarqué contient déjà les crèches et les centres de loisirs (scripts/region.js).
+async function typesComplets(magasin, centre) {
+  const c = magasin.infos?.complets;
+  if (!c) return new Set();
+  const mairies = await magasin.dans(['mairie'], { sud: centre.lat - 0.15, nord: centre.lat + 0.15, ouest: centre.lon - 0.2, est: centre.lon + 0.2 });
+  const proche = mairies.map((m) => ({ cp: m.cp, d: distance(centre, m) })).sort((a, b) => a.d - b.d)[0];
+  return new Set(proche && c.departements.includes(proche.cp.slice(0, 2)) ? c.types : []);
 }
 
 // Crèches, centres de loisirs et centres sociaux : absents des annuaires de l'État, cherchés dans Sirene.
@@ -80,11 +98,12 @@ export function lireEtablissements(resultats, naf, type, centre, rayon) {
     for (const e of r.matching_etablissements || []) {
       if (e.etat_administratif !== 'A' || !naf.includes(e.activite_principale)) continue;
       if (e.statut_diffusion_etablissement && e.statut_diffusion_etablissement !== 'O') continue;
-      // Sans salarié, il n'y a personne pour être tuteur.
-      if (e.caractere_employeur !== 'O') continue;
+      const enseigne = e.nom_commercial || e.liste_enseignes?.[0];
+      // Sans salarié, il n'y a personne pour être tuteur. Sirene se trompe toutefois pour des crèches et des centres
+      // sociaux rattachés à un organisme : une enseigne, ou un nom explicite, suffit alors.
+      if (e.caractere_employeur !== 'O' && !((type === 'creche' && enseigne) || (type === 'social' && /centre soci/i.test(`${enseigne} ${r.nom_complet}`)))) continue;
       const lieu = { lat: Number(e.latitude), lon: Number(e.longitude) };
       if (!lieu.lat || !lieu.lon || distance(centre, lieu) > rayon) continue;
-      const enseigne = e.nom_commercial || e.liste_enseignes?.[0];
       const fin = e.adresse?.lastIndexOf(` ${e.code_postal} `) ?? -1;
       liste.push({
         ref: `sirene:${e.siret}`, siret: e.siret, type, ...lieu, nom: casse(enseigne || r.nom_complet), gestionnaire: enseigne ? casse(r.nom_complet) : '',

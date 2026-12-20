@@ -1,5 +1,5 @@
 finess:970200028	hopital	Centre Hospitalier Intercommunal Lorrain Basse Pointe	Chi Lorrain Basse Pointe	Qua Vallon	97214	Le Lorrain	14.82279	-61.05358	05 96 53 27 27		26972087600011
-finess:970200069	hopital	Centre Hospitalier Maurice Despinoy (Ex CH Colson)	Centre Hospitalier Maurice Despinoy	14 Rte de Balata	97261	Fort de France Cedex	14.61810	-61.07109	05 96 48 89 99		26972072800014
+finess:970200069	hopital	Centre Hospitalier Maurice Despinoy (Ex CH Colson)	Centre Hospitalier Maurice Despinoy	14 Rte de Balata	97261	Fort de France	14.61810	-61.07109	05 96 48 89 99		26972072800014
 finess:970200077	hopital	Hopital Romain Blondet	Hopital Romain Blondet	Qua Grosse Gouttiere	97212	St Joseph	14.66862	-61.04844	05 96 57 60 18		26972075100016
 finess:970200770	hopital	Hopital de Jour de Colson	Centre Hospitalier Maurice Despinoy	Cluny	97233	Schoelcher	14.61885	-61.08235	05 96 64 44 44		26972072800022
 finess:970202313	hopital	Clinique Saint Paul	Clinique Saint Paul	4 R des Hibiscus	97200	Fort de France	14.61123	-61.07821	05 96 63 01 02		31094157000015
@@ -23,7 +23,7 @@ finess:970205910	hopital	Hop. de J. pour Ados et Jeunes Autistes et Psychotiques
 finess:970205936	handicap_adultes	Etablissement et Service d'Aide par le Travail  Riviere l'Or	Ass Action Sociale Martinique	Qua Riviere l'Or	97212	St Joseph	14.67021	-61.03945	05 96 79 70 77		31402570100082
 finess:970206330	ehpad	EHPAD le Temps de Vivre	Sarlle Temps de Vivre	Qua Morne aux Boeufs	97221	Le Carbet	14.69524	-61.17088	05 96 52 82 82		40959550100027
 finess:970206397	residence	Family Home Domaine les Poiriers	Family Home Domaine les Poiriers	8 Lot les Tropiques	97200	Fort de France	14.62682	-61.08096	05 96 64 30 56		41847370800018
-finess:970206769	domicile	Service d'Aide Menagere a Domicile de Fort-de-France	C.C.a.S. Fort de France	Ecole B de Trenelle	97261	Fort de France Cedex	14.61590	-61.06980	05 96 63 70 37		26972009000035
+finess:970206769	domicile	Service d'Aide Menagere a Domicile de Fort-de-France	C.C.a.S. Fort de France	Ecole B de Trenelle	97261	Fort de France	14.61590	-61.06980	05 96 63 70 37		26972009000035
 finess:970208047	domicile	Serv Technicien Intervention Soc Famil	A.d.a.F.a.E	Av Salvador Allende	97200	Fort de France	14.61060	-61.04832	05 96 73 23 15		31429204600013
 finess:970208104	hopital	Ctre de Rééducat Fonct. et de Soins de Suite	Clinique Saint Paul	4 R des Hibiscus	97200	Fort de France	14.61123	-61.07821	05 96 39 41 02		31094157000023
 finess:970208187	handicap_adultes	Etablissement et Service Aide par le Travail Jean Ravoteur	A.d.a.P.E.I.	Qua Savane Petit	97260	Le Morne Rouge	14.77851	-61.12772	05 96 52 48 48		31398809900237
@@ -51,18 +51,18 @@ finess:970210597	handicap_adultes	Foyer de Vie pour Personnes Adultes Handicapee
 finess:970210662	jour	Centre d'Accueil de Jour Man Doudou	Association Logis Saint Jean	169 Che l'Etang	97212	St Joseph	14.65561	-61.04034	05 96 56 44 63		31394391200037
 finess:970210696	jour	Centre d'Accueil de Jour pour Personnes Agées	Association Ove-Caraïbes	Qua Vallon	97214	Le Lorrain	14.82279	-61.05358	05 96 74 44 59		
 finess:970210738	ehpad	EHPAD l' Espace Gran Moun	C.C.a.S. Fort de France	R Gran Moun	97200	Fort de France	14.62069	-61.03854	05 96 75 00 49		26972009000076
-finess:970210779	ehpad	08/09/2025=Date Renouv Autoris; 1ere Auto=08/09/2010	Centre Hospitalier Maurice Despinoy	Rte de Balata	97261	Fort de France Cedex	14.63929	-61.07764	05 96 59 29 61		26972072800113
+finess:970210779	ehpad	08/09/2025=Date Renouv Autoris; 1ere Auto=08/09/2010	Centre Hospitalier Maurice Despinoy	Rte de Balata	97261	Fort de France	14.63929	-61.07764	05 96 59 29 61		26972072800113
 finess:970211165	hopital	Centre Hospitalier Nord Caraibe	Centre Hospitalier Nord Caraibe	Qua Lajus	97221	Le Carbet	14.70613	-61.16976			20003106000011
 finess:970211173	hopital	Centre Hospitalier Nord Caraibe  Site de Saint Pierre	Centre Hospitalier Nord Caraibe	R General de Gaulle	97250	St Pierre	14.74169	-61.17465			20003106000029
 finess:970211181	ehpad	Centre Hospitalier Nord Caraibe - EHPAD du Precheur	Centre Hospitalier Nord Caraibe	Qua Preville	97250	Le Precheur	14.80118	-61.22466	05 96 52 90 06		20003106000037
-finess:970211215	hopital	Chum de Martinique	CHU de Martinique	Qua la Meynard	97261	Fort de France Cedex	14.65594	-61.08440	05 96 55 20 00		20003452800105
+finess:970211215	hopital	Chum de Martinique	CHU de Martinique	Qua la Meynard	97261	Fort de France	14.65594	-61.08440	05 96 55 20 00		20003452800105
 finess:970211231	hopital	CHU de Martinique Site de Mangot Vulcin	CHU de Martinique	Rte du Vert Pre	97232	Le Lamentin	14.61543	-61.00352	05 96 55 20 00		
-finess:970211249	hopital	CHU de Martinique Site de Clarac	CHU de Martinique	Av Pasteur	97261	Fort de France Cedex	14.61215	-61.06666			20003452800154
-finess:970211256	hopital	CHU de Martinique Site Mfme	CHU de Martinique	R du Coup de Main	97261	Fort de France Cedex	14.59849	-61.05599			20003452800162
-finess:970211363	ehpad	EHPAD Emma Ventura - CHU de Martinique	CHU de Martinique	Art de Schoelcher	97261	Fort de France Cedex	14.60503	-61.06909	05 96 55 20 00		20003452800048
-finess:970211389	hopital	CHU de Martinique - USLD Emma Ventur	CHU de Martinique	Cs 90632	97261	Fort de France Cedex	14.60708	-61.06950	05 96 55 20 00		20003452800055
-finess:970211413	hopital	CHU de Martinique - USLD Trinite	CHU de Martinique	R Eugene Fatier	97261	Fort de France Cedex	14.60708	-61.06950			20003452800113
-finess:970211421	hopital	CHU de Martinique - USLD Mangot Vulcin	CHU de Martinique	Cs 90632	97261	Fort de France Cedex	14.60708	-61.06950			
+finess:970211249	hopital	CHU de Martinique Site de Clarac	CHU de Martinique	Av Pasteur	97261	Fort de France	14.61215	-61.06666			20003452800154
+finess:970211256	hopital	CHU de Martinique Site Mfme	CHU de Martinique	R du Coup de Main	97261	Fort de France	14.59849	-61.05599			20003452800162
+finess:970211363	ehpad	EHPAD Emma Ventura - CHU de Martinique	CHU de Martinique	Art de Schoelcher	97261	Fort de France	14.60503	-61.06909	05 96 55 20 00		20003452800048
+finess:970211389	hopital	CHU de Martinique - USLD Emma Ventur	CHU de Martinique	Cs 90632	97261	Fort de France	14.60708	-61.06950	05 96 55 20 00		20003452800055
+finess:970211413	hopital	CHU de Martinique - USLD Trinite	CHU de Martinique	R Eugene Fatier	97261	Fort de France	14.60708	-61.06950			20003452800113
+finess:970211421	hopital	CHU de Martinique - USLD Mangot Vulcin	CHU de Martinique	Cs 90632	97261	Fort de France	14.60708	-61.06950			
 finess:970212635	hopital	Unité de Consultation Mangot Vulcin	Centre Hospitalier Maurice Despinoy	1 Rte du Vert Pre	97232	Le Lamentin	14.61543	-61.00352			
 finess:970212643	hopital	Unite d'Hospitalisation Psychiatrique pour Adultes et Usip	Centre Hospitalier Maurice Despinoy	Route du Vert Pre	97232	Le Lamentin	14.61543	-61.00352			26972072800089
 finess:970212858	handicap_adultes	SAD Mixte - Site Secondaire Catalina	Association Ove-Caraïbes	R Roger Nestoret	97260	Le Morne Rouge	14.77013	-61.13716	05 96 74 44 59		
@@ -99,12 +99,12 @@ finess:970213773	domicile	Volonterre	Association Volonterre	26 R du Docteur More
 finess:970213849	domicile	Service d'Aide et d'Accompagnement a Domicile	Vivra'Dom Services Antilles	142 Bis Rue Bois Boyer	97200	Fort de France	14.63001	-61.04006	05 96 63 04 22		49178611700037
 finess:970213864	domicile	Service d'Aide et d'Accompagnement a Domicile	Nanny Services S.E	6 R des Arts et Metiers	97200	Fort de France	14.60397	-61.04355	06 96 32 86 21		80861755900014
 finess:970213948	domicile	Ass Martiniquaise d'Actions Sociales et de Services aux Pers	Amasap	12 R Voltaire	97200	Fort de France	14.61109	-61.07243	05 96 69 72 47		51906354900025
-finess:970214029	hopital	Chmd Site de Mangot Vulcin	Centre Hospitalier Maurice Despinoy	1 Rte du Vert-Pre	97292	Le Lamentin Cedex 2	14.61543	-61.00352	05 96 48 80 00		
+finess:970214029	hopital	Chmd Site de Mangot Vulcin	Centre Hospitalier Maurice Despinoy	1 Rte du Vert-Pre	97292	Le Lamentin	14.61543	-61.00352	05 96 48 80 00		
 finess:970214037	hopital	Unité d'Hospitalisation Programmée	Centre Hospitalier Maurice Despinoy	Batiment Antares	97232	Le Lamentin	14.61543	-61.00352			
-finess:970214086	domicile	SAAD Avec l'Adarpa	Avec l'Adarpa	Mornecalbasse	97247	Fort de France Cedex	14.61720	-61.05273	06 96 26 83 14		
+finess:970214086	domicile	SAAD Avec l'Adarpa	Avec l'Adarpa	Mornecalbasse	97247	Fort de France	14.61720	-61.05273	06 96 26 83 14		
 finess:970214102	domicile	Association Azalea-Services	Association Azalea-Services	Res Ozanamm Bateliere	97233	Schoelcher	14.60982	-61.09487	05 96 61 98 51		80777267800015
 finess:970214144	domicile	SAAD Idees Plus	Association Idees Plus	Qua Durand	97212	St Joseph	14.68560	-61.05675	05 96 56 16 41		51835001200010
-finess:970214185	domicile	Gpt Insert Per Handi Phys Trav Handi	Gihp Athama	46 R Rene Maran	97257	Fort de France Cedex	14.61336	-61.05550	05 96 54 22 28		48302082200035
+finess:970214185	domicile	Gpt Insert Per Handi Phys Trav Handi	Gihp Athama	46 R Rene Maran	97257	Fort de France	14.61336	-61.05550	05 96 54 22 28		48302082200035
 finess:970214201	domicile	L'Association les Ailes des Anges	Association les Ailes des Anges	122 R Leon Gontrand-Damas	97232	Le Lamentin	14.61543	-61.00352	05 96 39 70 04		79205143500032
 finess:970214243	domicile	Acacia - Ad Seniors	Acacia - Ad Seniors	Res Eliane	97200	Fort de France	14.63202	-61.07064	05 96 60 67 37		78942843000019
 finess:970214268	domicile	Association Madin'Serv Dom	Association Madin'Serv Dom	R Lumina Sophie	97200	Fort de France	14.60577	-61.04615	05 96 42 36 11		81114668700025
@@ -137,7 +137,7 @@ finess:970215406	domicile	SAAD Association Aide a Domicile	Association Aide a Do
 finess:970215570	domicile	Jc Services/Coviva	Jc Services/Coviva	202 Rte de la Fontaine- Didier	97200	Fort de France	14.64150	-61.08446	05 96 42 38 11		51425140400018
 finess:970215596	domicile	SAAD Matinik Services	Matinik Services	Res Karamel- Lc N 005	97200	Fort de France	14.60708	-61.06950			53354736000016
 finess:970215737	domicile	SAAD Multi Services Ppd - Axaid	Multi Services Ddp	8 Av Francois Mitterand	97200	Fort de France	14.60448	-61.06388	05 96 61 79 43		
-finess:970215919	handicap_adultes	Centre d'Accueil de Jour les Peites Tables pour Psh	Le Carbet du Coeur	12 R 23 Mai 1848	97203	Fort de France Cedex	14.61198	-61.07100	06 96 04 36 53	direction@arche-martinique.org	82514582400025
+finess:970215919	handicap_adultes	Centre d'Accueil de Jour les Peites Tables pour Psh	Le Carbet du Coeur	12 R 23 Mai 1848	97203	Fort de France	14.61198	-61.07100	06 96 04 36 53	direction@arche-martinique.org	82514582400025
 mairie:029e81ab-67d0-4fad-85ec-f8ac9212ce31	mairie	Mairie du Lamentin		Place Antonio-Macéo	97232	Le Lamentin	14.61745	-61.00145	05 96 66 68 88	contact@mairie-lelamentin.fr	21972213900017
 mairie:0323a7a7-8ec6-412d-91b0-3c799b503c6a	mairie	Mairie de Macouba		Rue Victor-Hugo	97218	Macouba	14.86982	-61.11454	05 96 78 53 68	dgsmairiemacouba@gmail.com	21972215400016
 mairie:07627f59-349d-4ff7-9eab-30c312b8c94e	mairie	Mairie des Anses-d'Arlet		Rue Félix Éboué	97217	Les Anses-d'Arlet	14.49102	-61.08012	05 96 68 62 02	mairie@mairie-anses-arlet.fr	21972202200015

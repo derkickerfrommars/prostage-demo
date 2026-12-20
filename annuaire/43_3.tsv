@@ -1,11 +1,11 @@
-finess:110000056	hopital	Centre Hospitalier de Narbonne Hotel Dieu	CH Narbonne	Bd Docteur Lacroix	11108	Narbonne Cedex	43.18021	3.00170	04 68 42 60 02		26110010100011
+finess:110000056	hopital	Centre Hospitalier de Narbonne Hotel Dieu	CH Narbonne	Bd Docteur Lacroix	11108	Narbonne	43.18021	3.00170	04 68 42 60 02		26110010100011
 finess:110000262	hopital	Centre Hospitalier Intercommunal Narbonne Port la Nouvelle	CH Narbonne	150 R Frederic de Girard	11210	Port la Nouvelle	43.00684	3.04410	04 68 40 42 50		
 finess:110002649	handicap_enfants	SESSAD les Hirondelles	Afdaim ADAPEI 11	40 Qu Valliere	11100	Narbonne	43.17995	3.00962	04 68 65 13 26		77555569100077
 finess:110002813	ehpad	EHPAD Laetitia	SARL Residence Laetitia	Av Marcel Senty	11110	Coursan	43.23083	3.06178	04 68 46 63 00		41025515200028
 finess:110002854	handicap_adultes	FAM Henri Pech de Laclause	Ansei	R Pierre de Coubertin	11590	Cuxac d Aude	43.24842	3.00120	04 68 33 72 00		77581701800051
 finess:110004231	handicap_enfants	Ditep  les 4 Fontaines- Mo	APAJH 11	8 Bd 1848	11100	Narbonne	43.19307	3.01081	04 68 65 06 20		37812847400434
 finess:110004298	ehpad	EHPAD Jules Seguela	Fondation Partage et Vie	Che des Ormeaux	11110	Salles d Aude	43.23602	3.11780	04 68 46 65 01		43997564000392
-finess:110004389	domicile	SSIAD Pa du Centre Hospitalier de Narbonne	CH Narbonne	Bd Docteur Lacroix	11108	Narbonne Cedex	43.18021	3.00170	04 68 42 60 00		26110010100128
+finess:110004389	domicile	SSIAD Pa du Centre Hospitalier de Narbonne	CH Narbonne	Bd Docteur Lacroix	11108	Narbonne	43.18021	3.00170	04 68 42 60 00		26110010100128
 finess:110004496	ehpad	EHPAD la Bonanca	Fondation Partage et Vie	R des Genets	11430	Gruissan	43.10426	3.09284	04 68 75 23 00		43997564000459
 finess:110004512	jour	Centre d'Accueil de Jour Auxilia	CH Narbonne	1 R du Pont de l'Avenir	11100	Narbonne	43.18005	3.01555	04 68 32 52 68		26110010100219
 finess:110005287	ehpad	EHPAD Centre Hospitalier Narbonne	CH Narbonne	150 R Frederic de Girard	11210	Port la Nouvelle	43.00684	3.04410	04 68 40 42 00		
@@ -62,18 +62,18 @@ finess:300783925	handicap_adultes	Foyer d'Hebergement de la Tessone Pierre Vidal
 finess:300784253	handicap_adultes	Foyer d'Hebergement de la Tessone Pierre Vidal 2	Association Clar-Tes	100 Rte de la Gare	30120	Molieres Cavaillac	43.97274	3.58592	04 67 81 85 99		77585434200034
 finess:300784493	domicile	SSIAD Pa Mrp Pie de Mar Saint Hippolyte du Fort	Mr Pie de Mar	Pl Lieut. Colonnel Berthezenne	30170	St Hippolyte du Fort	43.96538	3.85785	04 66 80 69 69		26300009300041
 finess:300784741	hopital	Hospitalisation de Jour Enfant Ado la Maison Lune le Vigan	CH Ales Cevennes	Che de Goulsou	30120	Le Vigan	43.98672	3.59755	04 67 81 02 19		
-finess:300785151	hopital	Centre de Long Sejour du Centre Hospitalier du Vigan	CH le Vigan	Av Emmanuel d'Alzon	30123	Le Vigan Cedex	43.99222	3.60929	04 67 81 61 00		26300015000023
+finess:300785151	hopital	Centre de Long Sejour du Centre Hospitalier du Vigan	CH le Vigan	Av Emmanuel d'Alzon	30123	Le Vigan	43.99222	3.60929	04 67 81 61 00		26300015000023
 finess:300785169	ehpad	EHPAD les Jardins des Orantes	CH le Vigan	8 Che de la Virenque	30120	Le Vigan	43.99312	3.60823	04 67 81 39 38		26300015000031
 finess:300787504	ehpad	EHPAD les Cigales Centre Mirabel de Pompignan	Assoc les Cigales de Mirabel	Mirabel	30170	Pompignan	43.89383	3.86615	04 66 77 97 00		77591698400013
-finess:300787843	domicile	SSIAD Pa Centre Hospitalier le Vigan	CH le Vigan	Av Emmanuel d'Alzon	30123	Le Vigan Cedex	43.99222	3.60929	04 99 92 20 40		26300015000056
+finess:300787843	domicile	SSIAD Pa Centre Hospitalier le Vigan	CH le Vigan	Av Emmanuel d'Alzon	30123	Le Vigan	43.99222	3.60929	04 99 92 20 40		26300015000056
 finess:300788379	protection	Maison d'Enfants a Caractere Social MAS Cavaillac	Aemc	Route Neuve	30120	Molieres Cavaillac	43.97613	3.57654	04 67 81 64 35		77588497600041
 finess:300788387	handicap_enfants	Dime le Figaret - Pmo - St Hippolyte	Aemc	24 Rte d'Ales	30170	St Hippolyte du Fort	43.96634	3.86606	04 67 81 64 35		77588497600058
 finess:340000025	hopital	Institut Saint Pierre	Assoc St Pierre	371 Av de l'Eveche de Maguelone	34250	Palavas les Flots	43.52461	3.92359	04 67 07 75 00		81168609600017
-finess:340000033	hopital	Centre Hospitalier de Beziers	CH Beziers	2 R Valentin Hauy	34525	Beziers Cedex	43.33967	3.25431	04 67 35 70 35		26340011100013
+finess:340000033	hopital	Centre Hospitalier de Beziers	CH Beziers	2 R Valentin Hauy	34525	Beziers	43.33967	3.25431	04 67 35 70 35		26340011100013
 finess:340000173	hopital	Centre Hospitalier de Pezenas (Hop Proximite)	CH Pezenas	22 R Henri Reboul	34120	Pezenas	43.46006	3.41908	04 67 35 40 40		26340007900012
 finess:340000199	hopital	CHU Montpellier	CHU Montpellier	191 Av du Doyen Gaston Giraud	34000	Montpellier	43.62027	3.90397	04 67 33 67 33		26340016000382
-finess:340000215	hopital	Centre Hospitalier de Lodeve (Hop Proximite)	CH Lodeve	13 Bd Pasteur	34702	Lodeve Cedex	43.73110	3.31620	04 67 88 30 06		26340014500011
-finess:340000223	hopital	Hopital Saint Clair les Hopitaux du Bassin de Thau Sete	Les Hopitaux du Bassin de Thau	Bd Camille Blanc	34207	Sete Cedex	43.40745	3.67068	04 67 46 57 57		26340390900017
+finess:340000215	hopital	Centre Hospitalier de Lodeve (Hop Proximite)	CH Lodeve	13 Bd Pasteur	34702	Lodeve	43.73110	3.31620	04 67 88 30 06		26340014500011
+finess:340000223	hopital	Hopital Saint Clair les Hopitaux du Bassin de Thau Sete	Les Hopitaux du Bassin de Thau	Bd Camille Blanc	34207	Sete	43.40745	3.67068	04 67 46 57 57		26340390900017
 finess:340000249	hopital	Centre Hospitalier de Clermont l'Herault (Hop Proximite)	CH Clermont l'Herault	Crs de la Chicane	34800	Clermont l Herault	43.62625	3.43761	04 67 88 89 90		26340012900015
 finess:340000439	hopital	Centre Orthopedie Maguelonne	Assoc Helio Marine de la Cote Occitane	845 Av Georges Freche	34170	Castelnau le Lez	43.62389	3.90826	04 67 14 79 79		77606541900033
 finess:340001064	hopital	Centre Mutualiste Neurologique Propara	Ump	263 R du Caducee	34000	Montpellier	43.64357	3.83260	04 67 04 67 04		47934358400021
@@ -81,35 +81,35 @@ finess:340002013	protection	Foyer Departemental de l' Enfance et de la Famille	C
 finess:340006816	ehpad	EHPAD de l'Orthus	Sivom de l'Orthus	1 Av du Nouveau Monde	34270	Claret	43.86098	3.90611	04 67 02 87 77		25340204400031
 finess:340006881	ehpad	EHPAD les Reflets d'Argent	Mutuelle du Bien Vieillir	2 R des Hirondelles	34250	Palavas les Flots	43.52905	3.92878	04 67 17 64 00		44456253200044
 finess:340006899	domicile	SSIAD Pa ADMR Montpellier Sud Ouest	ADMR Federation	64 R Francois d'Orbay	34080	Montpellier	43.61440	3.82569	04 99 23 23 50		45073444700029
-finess:340006915	handicap_adultes	Foyer d'Hebergement le Bouquet des Garrigues	Unapei 34	R des Lierles	34115	Frontignan Cedex	43.42790	3.72973	04 67 18 48 60		49399968400183
+finess:340006915	handicap_adultes	Foyer d'Hebergement le Bouquet des Garrigues	Unapei 34	R des Lierles	34115	Frontignan	43.42790	3.72973	04 67 18 48 60		49399968400183
 finess:340006949	ehpad	EHPAD la Poesie	Association Arpavie	1 R Amilcar Calvetti	34200	Sete	43.40700	3.70333	04 67 18 33 80		81779709500061
 finess:340006998	domicile	SSIAD Mutualite Francaise Grand Sud Ssam Roujan	Mutualite Francaise Grand Sud Ssam	11 R du Coustel	34320	Roujan	43.49957	3.31733	04 99 57 10 47		81317979300910
 finess:340007673	handicap_adultes	Foyer d'Hebergement les Ecureuils	Unapei 34	268 R du Caducee	34000	Montpellier	43.64364	3.83279	04 67 41 81 60		49399968400134
 finess:340007681	handicap_adultes	Foyer de Vie EANM Cantaussels Montfloures	Apeai Ouest Herault	26 Bd de Cantaussels	34440	Nissan Lez Enserune	43.28487	3.13031	04 67 49 89 68		31884629200106
-finess:340007939	hopital	Centre Luttes Anti Tuberculeuse Site Arnaud de Villeneuve	CHU Montpellier	371 Av Doyen Gaston Giraud	34295	Montpellier Cedex 5	43.63340	3.85005	04 67 52 28 61		26340016000408
+finess:340007939	hopital	Centre Luttes Anti Tuberculeuse Site Arnaud de Villeneuve	CHU Montpellier	371 Av Doyen Gaston Giraud	34295	Montpellier	43.63340	3.85005	04 67 52 28 61		26340016000408
 finess:340007988	hopital	Centre Gratuit d'Information et de Depistage Site Saint Eloi	CHU Montpellier	80 Av Augustin Fliche	34000	Montpellier	43.62962	3.86133	04 67 33 69 50		26340016000085
-finess:340008028	hopital	Ctre Depistage Gratuit Sida Hepatites	CH Beziers	2 Bd Perreal	34525	Beziers Cedex	43.34585	3.22998	04 67 35 73 84		
-finess:340008069	hopital	Consultations Depart Anti Tuberculeuse	CH Beziers	2 R Valentin Hauy	34525	Beziers Cedex	43.33967	3.25431	04 67 35 70 75		26340011100013
+finess:340008028	hopital	Ctre Depistage Gratuit Sida Hepatites	CH Beziers	2 Bd Perreal	34525	Beziers	43.34585	3.22998	04 67 35 73 84		
+finess:340008069	hopital	Consultations Depart Anti Tuberculeuse	CH Beziers	2 R Valentin Hauy	34525	Beziers	43.33967	3.25431	04 67 35 70 75		26340011100013
 finess:340008192	ehpad	EHPAD Residence Communale les Jardins du Canalet	CCAS Villeneuve les Beziers	1 R Louis Darde	34420	Villeneuve les Beziers	43.31645	3.27844	04 67 11 19 00		26340042600023
 finess:340008234	handicap_enfants	CAMSP  Alexandre Jollien Beziers	Ugecam Occitanie	Av Monseigneur Coste	34500	Beziers	43.34261	3.25157	04 67 95 74 94		42459649200118
-finess:340008275	hopital	Centre Antonin Balmes CHU Montpellier	CHU Montpellier	39 Av Charles Flahault	34295	Montpellier Cedex 5	43.62781	3.85813	04 67 33 67 33		26340016000127
+finess:340008275	hopital	Centre Antonin Balmes CHU Montpellier	CHU Montpellier	39 Av Charles Flahault	34295	Montpellier	43.62781	3.85813	04 67 33 67 33		26340016000127
 finess:340008317	domicile	SSIAD Pa du Bois Joli Maison de Retraite Protestante	Ass Maison de Retraite Protestante	2252 Rte de Mende	34000	Montpellier	43.64125	3.86349	04 67 63 64 30		
 finess:340008788	ehpad	EHPAD l'Estagnol Hopitaux du Bassin de Thau Vias	Les Hopitaux du Bassin de Thau	15 Che de l'Estagnol	34450	Vias	43.31027	3.42202	04 99 44 26 00		26340390900157
 finess:340009018	hopital	Clinique du Pic Saint Loup	SAS Cl du Pic St Loup	96 Av St Sauveur du Pin	34980	St Clement de Riviere	43.65180	3.85354	04 67 14 75 00		44762432100025
 finess:340009182	handicap_adultes	MAS  Csre Alexandre Jollien	Ugecam Occitanie		34240	Lamalou les Bains	43.59308	3.08139	04 67 23 56 05		42459649200118
 finess:340009398	handicap_adultes	MAS du Foyer d'Accueil Medicalise des Quatre Seigneurs	Adages	1082 Av du Pic St Loup	34090	Montpellier	43.63893	3.85078	04 67 63 38 62		33977442400347
-finess:340009885	hopital	Clinique Champeau Mediterranee Groupe Axe Sante	SA Champeau Mediterranee	32 Av Enseigne Albertini	34535	Beziers Cedex	43.34606	3.22706	04 67 09 19 20		42362759500014
+finess:340009885	hopital	Clinique Champeau Mediterranee Groupe Axe Sante	SA Champeau Mediterranee	32 Av Enseigne Albertini	34535	Beziers	43.34606	3.22706	04 67 09 19 20		42362759500014
 finess:340009935	handicap_adultes	ESAT les Hautes Garrigues	Unapei 34	Rte Zae de Frouzet	34380	St Martin de Londres	43.79384	3.73086	04 67 55 15 99		49399968400092
 finess:340009968	handicap_adultes	Foyer d'Accueil Medicalise Henri Wallon	Apsh 34	285 R Robert Koch	34080	Montpellier	43.63742	3.82768	04 99 13 34 20		31971357400220
 finess:340009976	handicap_adultes	Foyer de Vie Camille Claudel	Apsh 34	R Hector Berlioz	34800	Clermont l Herault	43.62744	3.42001	04 67 88 42 45		31971357400097
 finess:340010040	ehpad	EHPAD Maison de Retraite la Palmeraie	SARL les Oliviers	145 Che des Condamines	34980	St Clement de Riviere	43.68093	3.85010	04 67 66 54 54		35376146300010
 finess:340010149	hopital	Clinique Saint Clement	SAS Cl St Clement	Avenue de Saint Sauveur du Pin	34980	Saint-Clément-de-Rivière	43.71081	3.83261	04 67 14 76 76		45056326700027
-finess:340010198	jour	Centre d'Accueil de Jour Centre Hospitalier Beziers	CH Beziers	2 Bd Perreal	34525	Beziers Cedex	43.34585	3.22998	04 67 35 71 67		
+finess:340010198	jour	Centre d'Accueil de Jour Centre Hospitalier Beziers	CH Beziers	2 Bd Perreal	34525	Beziers	43.34585	3.22998	04 67 35 71 67		
 finess:340010206	ehpad	EHPAD le Coulazou	SAS le Coulazou	1 R George Sand	34690	Fabregues	43.55023	3.78333	04 67 85 25 18		43964004600017
 finess:340010305	domicile	SAD Adela Sete	Adela	8 R Montmorency	34200	Sete	43.40677	3.69534	04 67 46 05 00		34945662400023
 finess:340010487	domicile	SAAD Aid'Adom34	Association Aid'Adom34	4 R Frederic Mistral	34190	Ganges	43.93492	3.70880	04 67 73 92 49		90250377000031
 finess:340010545	domicile	Service d'Aide a Domicile-  Association les Penates	Association les Penates	14 R Louis Blanc	34200	Sete	43.40091	3.69501	04 67 74 35 05		39886509700016
-finess:340010636	domicile	Service Prestataire Aide Domicile Assoc le  Lien Services	Assoc le Lien	5012 R de la Croix Verte	34198	Montpellier Cedex 5	43.64513	3.84121	04 67 52 82 00		
+finess:340010636	domicile	Service Prestataire Aide Domicile Assoc le  Lien Services	Assoc le Lien	5012 R de la Croix Verte	34198	Montpellier	43.64513	3.84121	04 67 52 82 00		
 finess:340010685	domicile	SAD Servici	Assoc Servici	23 R de Bastit	34500	Beziers	43.33824	3.25800	04 11 28 16 90		41228270900069
 finess:340010792	domicile	SAAD CCAS Frontignan	CCAS Frontignan	5 R Lucien Valette	34110	Frontignan	43.44687	3.75500	04 67 18 50 42		26340024400012
 finess:340010891	handicap_adultes	Maison d'Accueil Specialisee Perce Neige	Fondation Perce Neige	569 Che du MAS de Rochet	34170	Castelnau le Lez	43.62501	3.90973	04 67 99 80 30		78504100500139
@@ -144,7 +144,7 @@ finess:340015197	handicap_adultes	Foyer d'Hebergement les Hautes Garrigues	Unape
 finess:340015221	domicile	SSIAD Pa ADMR Beziers Nord	ADMR Federation	7 Zae l'Audacieuse	34480	Magalas	43.46951	3.20679	04 67 36 03 68		44071430100049
 finess:340015445	jour	Centre d'Accueil de Jour Ciel Bleu	Fondation Partage et Vie	38 R Lakanal	34090	Montpellier	43.61855	3.87466	04 67 52 15 69		
 finess:340015452	handicap_enfants	SESSAD la Corniche	Association Groupe Sos Solidarites	16 Bd Joliot Curie	34200	Sete	43.39585	3.67121	04 67 51 28 29		34106240401435
-finess:340015502	hopital	Clinique du Millenaire Montpellier	SAS Cl du Millenaire	220 Bd Penelope	34960	Montpellier Cedex 2	43.60239	3.91460	04 99 53 60 00		45880034900029
+finess:340015502	hopital	Clinique du Millenaire Montpellier	SAS Cl du Millenaire	220 Bd Penelope	34960	Montpellier	43.60239	3.91460	04 99 53 60 00		45880034900029
 finess:340015510	domicile	SSIAD Pa Centre Hospitalier Bedarieux	CH Bedarieux	Av Noemie Berthomieu	34600	Bedarieux	43.61872	3.16121	04 67 95 51 24		26340010300069
 finess:340015536	handicap_adultes	Foyer de Vie EANM Archipel de Massane	Adages	1855 R de St Priest	34090	Montpellier	43.63888	3.83106	04 99 77 26 40		33977442400289
 finess:340015544	handicap_adultes	Foyer de Vie  Jean Piaget Bassin de Thau	Association Vallee de l'Herault	13 R Michel Clerc	34110	Frontignan	43.42936	3.72297	04 67 18 45 80		77599746300077
@@ -154,11 +154,11 @@ finess:340015932	hopital	Centre Hospitalisation a Temps Partiel en Psychiatrie	C
 finess:340015940	hopital	Ctre Hospitalisation a Temps Partiel de Jour en Psychiatrie	SAS Cl Rech Montpellier	9 Av Charles Flahault	34000	Montpellier	43.62037	3.86497			45780137100016
 finess:340015965	hopital	Polyclinique Saint Privat	SAS Polycl St Privat	10 R de la Margeride	34760	Boujan sur Libron	43.36656	3.25485	04 67 35 46 00		39508019500039
 finess:340016021	domicile	SAD Adapt Destia	SARL Adapt	7 Av Pierre Verdier	34500	Beziers	43.34549	3.23678	04 67 76 32 12		43018109900044
-finess:340016146	domicile	SAAD CCAS Sete	CCAS Ville de Sete	220 Av du Marechal Juin	34201	Sete Cedex	43.40692	3.70373	04 67 51 65 10		26340029300118
+finess:340016146	domicile	SAAD CCAS Sete	CCAS Ville de Sete	220 Av du Marechal Juin	34201	Sete	43.40692	3.70373	04 67 51 65 10		26340029300118
 finess:340016153	domicile	Service Prestataire Aide Domicile CCAS Villeneuve Beziers	CCAS Villeneuve les Beziers	1 R de la Marianne	34420	Villeneuve les Beziers	43.31636	3.28132	04 67 39 90 03		26340042600049
 finess:340016211	domicile	SAAD Age d'Or Service Montpellier Est	Ei Flecheux Jean Pierre	23 Av Saint Lazare	34000	Montpellier	43.62107	3.88736	04 67 72 06 94		43971616800026
 finess:340016237	domicile	Service Prestataire Aide Domicile Age d'Or Services	Ei Michel Gabino	27 R Caraussane	34200	Sete	43.40424	3.69051	06 15 18 30 20		32503574900051
-finess:340016252	domicile	SAAD du CIAS du Pays de l'Or	CIAS du Pays de l'Or	300 Av Jacqueline Auriol	34137	Mauguio Cedex	43.58003	3.95390	04 67 12 35 00		20001225000029
+finess:340016252	domicile	SAAD du CIAS du Pays de l'Or	CIAS du Pays de l'Or	300 Av Jacqueline Auriol	34137	Mauguio	43.58003	3.95390	04 67 12 35 00		20001225000029
 finess:340016294	domicile	Saaddomidom Services	SARL Domidom Services	3 Bd Renouvier	34000	Montpellier	43.60546	3.86758	04 67 02 01 90		44239603200421
 finess:340016575	handicap_adultes	Accueil de Jour Belles Terres	APF France Handicap	142 R Docteur Celeste Bringer	34500	Beziers	43.36523	3.25626	04 67 98 50 07		77568873212512
 finess:340016583	handicap_adultes	Accueil de Jour Pôle Est Herault	APF France Handicap	515 R de l'Industrie	34070	Montpellier	43.58621	3.88285	04 67 10 46 82		77568873208098
@@ -177,7 +177,7 @@ finess:340017326	ehpad	EHPAD Residence Terre Blanche	CCAS Maraussan	Rte de Pouss
 finess:340017342	ehpad	EHPAD l'Oree du Pech	CCAS Thezan les Beziers	9 Av de Beziers	34490	Thezan les Beziers	43.42012	3.16980	04 67 32 67 50		26340326300027
 finess:340017359	ehpad	EHPAD Louis Fonoll	Croix Rouge Francaise	Che Sainte Eulalie	34440	Nissan Lez Enserune	43.28631	3.12145	04 67 26 51 40		77567227223928
 finess:340017383	handicap_enfants	SESSAD la Pinede	Aelp	14 Av Cyprien Olivier	34830	Jacou	43.66405	3.90489	04 67 59 11 78		77600312100014
-finess:340017425	ehpad	EHPAD le MAS de Marguerite	SARL le MAS de Marguerite	11 R de l'Abrivado	34742	Vendargues Cedex	43.65545	3.96602	04 67 10 17 30		44969451200020
+finess:340017425	ehpad	EHPAD le MAS de Marguerite	SARL le MAS de Marguerite	11 R de l'Abrivado	34742	Vendargues	43.65545	3.96602	04 67 10 17 30		44969451200020
 finess:340017474	ehpad	EHPAD l'Ecrin des Sages	Aesio Sante Mediterranee	426 Rte de Villeveyrac	34140	Meze	43.43547	3.60286	04 67 51 64 30		44427032600135
 finess:340017508	ehpad	EHPAD Gerard Soulatges Mfgs Ssam	Mutualite Francaise Grand Sud Ssam	1 R Saute la Paille	34800	Aspiran	43.56773	3.44661	04 67 44 80 00		81317979300522
 finess:340017516	ehpad	EHPAD les Jardins de la Fontaine	SAS les Jardins de la Fontaine	3 R Suzanne Yvanes Chupin	34570	Murviel les Montpellier	43.60703	3.73565	04 67 17 17 17	direction.lesjardins@capsante.fr	50070571000019
@@ -187,7 +187,7 @@ finess:340017623	handicap_adultes	Annexe ESAT Via Europa	Apeai Ouest Herault	3 A
 finess:340017672	ehpad	EHPAD l'Ostal du Lac	Adages	1 All Louis Pallies	34920	Le Cres	43.65529	3.93595	04 67 16 39 50		33977442400404
 finess:340017680	ehpad	EHPAD Pierre Laroque	CCAS Montpellier	830 R de la Salaison	34000	Montpellier	43.62181	3.90247	04 67 16 67 00		26340028500221
 finess:340017763	ehpad	EHPAD les Cascades	CCAS Beziers	150 R Maurice Bejart	34500	Beziers	43.33236	3.25056	04 67 62 32 53		26340020200168
-finess:340017771	hopital	Soins de Suite et de Readaptation CH de Beziers	CH Beziers	2 Bd Perreal	34525	Beziers Cedex	43.34585	3.22998			
+finess:340017771	hopital	Soins de Suite et de Readaptation CH de Beziers	CH Beziers	2 Bd Perreal	34525	Beziers	43.34585	3.22998			
 finess:340017797	ehpad	EHPAD la Madelon	SAS Rochecour	2 Av de la Cave Cooperative	34660	Cournonsec	43.54944	3.70741	04 99 54 90 40	direction.lamadelon@capsante.fr	48749304100023
 finess:340017805	domicile	SSIAD Pa la Farigoule	Sivom Berange Cadoule et Salaison	177 R de la Guesse	34160	Castries	43.68112	3.98307	04 67 87 73 00		20004268700026
 finess:340017979	handicap_enfants	CAMSP Csre Alexandre Jollien -Antenne de Sete	Ugecam Occitanie	62 Bd Camille Blanc	34200	Sete	43.40769	3.66801	04 67 18 56 01		44495687400028
@@ -218,13 +218,13 @@ finess:340020320	hopital	Hj Psy Adultes Arceaux Volontaires	CHU Montpellier	8 R 
 finess:340020338	hopital	Hj Psy Adultes Pavillon 41 Colombiere (la Maison d'Eurydice)	CHU Montpellier	34 Av Charles Flahaut	34000	Montpellier	43.62274	3.86373	04 67 03 32 91		
 finess:340020353	hopital	Hj Psychiatrie Adultes le Clos du Moulin Meze	CHU Montpellier	Av du Marechal Leclerc	34140	Meze	43.42557	3.60706	04 67 43 98 08		
 finess:340020361	hopital	Hj Psy Adultes la Maire Atelier Therapeutique Cournonterral	CHU Montpellier	Av de la Gare	34660	Cournonterral	43.55421	3.72400	04 67 85 34 18		
-finess:340020585	hopital	Hj Adult-Ea-Perinat-Ssc Blanc Sete	Les Hopitaux du Bassin de Thau	Bd Camille Blanc	34207	Sete Cedex	43.40745	3.67068	04 67 51 52 96		26340390900140
+finess:340020585	hopital	Hj Adult-Ea-Perinat-Ssc Blanc Sete	Les Hopitaux du Bassin de Thau	Bd Camille Blanc	34207	Sete	43.40745	3.67068	04 67 51 52 96		26340390900140
 finess:340020593	hopital	Hj Adult-Ea-Perinat-Ssc Frontignan	Les Hopitaux du Bassin de Thau		34110	Frontignan	43.44566	3.75623			
 finess:340020601	hopital	Hj Adult-Ea-Perinat-Ssc Meze	Les Hopitaux du Bassin de Thau		34140	Meze	43.42557	3.60706			
 finess:340020692	protection	Espace Famille – Vpt	Adages	191 R Louis Aragon	34070	Montpellier	43.59324	3.86465	04 67 27 43 92		33977442400339
 finess:340020734	protection	Structure d'Hébergement Individualisée et Suivi Social	Association Hlin	8 R du Pouget	34570	Saussan	43.56602	3.77584	04 67 58 19 56		48847729000065
 finess:340020791	protection	Maison d'Enfants a Caractere Social Marie Caizergues	Etablissement Public Communal	1 R Saint Vincent de Paul	34000	Montpellier	43.62122	3.87532	04 67 14 59 70		26340089700017
-finess:340021195	handicap_adultes	ESAT la Palanca Ugecam Occitanie	Ugecam Occitanie	435 Av Georges Freche	34173	Castelnau le Lez Cedex	43.62652	3.90603	04 67 33 18 00		42459649200167
+finess:340021195	handicap_adultes	ESAT la Palanca Ugecam Occitanie	Ugecam Occitanie	435 Av Georges Freche	34173	Castelnau le Lez	43.62652	3.90603	04 67 33 18 00		42459649200167
 finess:340021229	handicap_adultes	Fv EANM l'Horizon	L'Arche À Montpellier	R St Alexis	34090	Montpellier	43.61700	3.87579	04 67 72 69 00		42073787600037
 finess:340021237	ehpad	EHPAD les Terrasses du Caroux	SARL les Terrasses du Caroux	3 Rte de Thezan	34490	Corneilhan	43.40643	3.18160	04 67 30 83 08		50218327000029
 finess:340021252	ehpad	EHPAD le Grand Chai Domusvi	SARL Balaruc les Bains	1315 Av des Bains	34540	Balaruc le Vieux	43.45861	3.68555	04 99 02 21 10		48972547300032
@@ -233,13 +233,13 @@ finess:340021286	hopital	Hj Psy Adultes New Fresco Chs Colombiere	CHU Montpellie
 finess:340021294	hopital	Hj Psy Infanto Juvenile Villa les 2 Ruisseaux Mtp	CHU Montpellier	116 Imp des 2 Ruisseaux	34070	Montpellier	43.62533	3.85324	04 67 54 39 48		
 finess:340021302	hopital	Hj Psy Infanto Juvenile Villa Saint Georges Mtp	CHU Montpellier	432 R du Pas du Loup	34000	Montpellier	43.59844	3.91049	04 99 51 24 53		
 finess:340021419	ehpad	EHPAD CCAS Beziers (Saint- Antoine)	CCAS Beziers	17 R du Tunnel	34500	Beziers	43.33662	3.22265	04 67 76 86 96		26340020200176
-finess:340021567	handicap_adultes	EAM  l'Archipel de Massane Montpellier	Adages	1885 R de St Priest	34097	Montpellier Cedex 5	43.63884	3.83105	04 99 77 26 40		33977442400289
+finess:340021567	handicap_adultes	EAM  l'Archipel de Massane Montpellier	Adages	1885 R de St Priest	34097	Montpellier	43.63884	3.83105	04 99 77 26 40		33977442400289
 finess:340022714	domicile	SAAD Bien a la Maison	SAS Bien a la Maison	15 Bd Louis Blanc	34000	Montpellier	43.61477	3.87915	04 11 95 01 18		48937569101279
 finess:340022748	residence	EHPA les Floreales	SAS les Floreales	1 R des Floreales	34850	Pinet	43.40429	3.49799	04 67 77 74 64		35010169700034
 finess:340022771	hopital	CHU Montpellier Smur Antenne Clinique Saint Louis Ganges	CHU Montpellier	13 Pl Joseph Boudouresques	34190	Ganges	43.93243	3.70303	04 67 81 68 00		26340016000432
 finess:340022821	handicap_adultes	Foyer de Vie Thierry Albouy	Assoc Thierry Albouy	10 R Evariste Galois	34500	Beziers	43.32844	3.24767	04 67 35 84 84		77597185600015
-finess:340022888	domicile	Spasad Servi Sud	Assoc Servici	255 All de la Marquerose	34433	St Jean de Vedas Cedex	43.58406	3.82199			41228270900028
-finess:340022979	hopital	Polyclinique Saint Roch	SAS Polycl St Roch	560 Av du Colonel Andre Pavelet	34075	Montpellier Cedex 3	43.58304	3.86192	04 67 61 27 80		47280053100023
+finess:340022888	domicile	Spasad Servi Sud	Assoc Servici	255 All de la Marquerose	34433	St Jean de Vedas	43.58406	3.82199			41228270900028
+finess:340022979	hopital	Polyclinique Saint Roch	SAS Polycl St Roch	560 Av du Colonel Andre Pavelet	34075	Montpellier	43.58304	3.86192	04 67 61 27 80		47280053100023
 finess:340023282	domicile	SAAD Gihp Beziers Pezenas	Gihp	7 R Joseph Fabre	34500	Beziers	43.34041	3.22511	04 67 09 22 89		77606106100094
 finess:340023365	domicile	Services d'Aide À la Personne Age d'Or Services	Age d'Or Services	2 Esp de l'Europe	34000	Montpellier	43.60666	3.89561	04 34 35 31 16		75265538100065
 finess:340023373	domicile	Services d'Aide À la Personne Age d'Or Services	Age d'Or Services	49 R Voltaire	34300	Agde	43.31021	3.47437	04 67 31 13 11		75265538100057
@@ -259,13 +259,13 @@ finess:340024223	domicile	SAAD Coop Europe	SARL Coop Europe	16 R du Berry	34500	
 finess:340024249	domicile	SAD Maynada Services Apef Juvignac	SARL Maynada Services	4 R des Magnanarelles	34990	Juvignac	43.61371	3.80433	04 67 52 25 30		50779576300048
 finess:340024256	domicile	SAD Maynada Services Apef Sete	SARL Maynada Services	18 R Rouget de Lisle	34200	Sete	43.40844	3.69276	04 67 52 25 30		50779576300030
 finess:340024272	domicile	SAAD Apef Services Montpellier	Asphodeles Services	840 Av de la Pompignane	34000	Montpellier	43.61346	3.89825	04 67 72 03 92		50485825900022
-finess:340024314	hopital	Clinique Saint Jean Sud de France	SAS Cl St Jean	1 Pl de l'Europe	34433	St Jean de Vedas Cedex	43.56978	3.83674	04 67 61 20 68	direction.stjean@capsante.fr	45680083800025
+finess:340024314	hopital	Clinique Saint Jean Sud de France	SAS Cl St Jean	1 Pl de l'Europe	34433	St Jean de Vedas	43.56978	3.83674	04 67 61 20 68	direction.stjean@capsante.fr	45680083800025
 finess:340024348	domicile	SAAD la Main de Jeanne	Auxivita	21 R Alfred Cortot	34500	Beziers	43.35357	3.23990	04 67 36 58 32		51847425900034
 finess:340024355	domicile	SAD la Main de Jeanne Colombiers	Auxivita	12 Av de Beziers	34440	Colombiers	43.31309	3.14261	04 67 36 58 32		51847425900042
 finess:340024488	domicile	SAAD Sapsud (Nom Commercial Apef)	SARL Sapsud	8 R de la Condamine	34970	Lattes	43.57262	3.90720	04 67 23 81 05		50239637700025
 finess:340024504	domicile	SAAD Acanthe (Nom Commercial Ad Seniors)	SARL Acanthe	36 R Diderot	34500	Beziers	43.34500	3.22080	06 15 55 31 61		80778885600027
 finess:340024512	hopital	SSR les Jardins de Sophia Castelnau le Lez	SAS les Jardins de Sophia	715 Che du MAS de Rochet	34170	Castelnau le Lez	43.62412	3.90963	04 99 58 33 33		34949009400019
-finess:340024546	hopital	Clinique Plein Soleil Site Montpellier	SARL Plein Soleil	214 Av Nina Simone	34960	Montpellier Cedex 2	43.60075	3.91343	04 67 51 70 51		30951668000035
+finess:340024546	hopital	Clinique Plein Soleil Site Montpellier	SARL Plein Soleil	214 Av Nina Simone	34960	Montpellier	43.60075	3.91343	04 67 51 70 51		30951668000035
 finess:340024629	residence	Residence Autonomie les Garrigues	Croix Rouge Francaise	1 Che de la Bergerie	34660	Cournonterral	43.56296	3.70771			77567227240203
 finess:340024645	residence	Residence Autonomie Clémentia Béziers	Ass. Gestion Etablissements Sce-Ages	23 R de Bastit	34500	Beziers	43.33824	3.25800			82946755400061
 finess:340024652	residence	Residence Autonomie Terre et Sens	Maison de Retraite Croix d'Argent	205 R Jacques Bounin	34070	Montpellier	43.59214	3.86165	04 34 35 85 46		26340066500026
@@ -438,7 +438,7 @@ finess:340030386	domicile	ADMR Servian	ADMR Pays Heraultais	25 Gr	34290	Servian	
 finess:340030402	domicile	SAAD ADMR Hortus Pic Saint Loup	ADMR Hortus Pic St Loup	Pl Forum	34980	St Gely du Fesc	43.69155	3.80421			90279353800015
 finess:340030527	hopital	Hj Adultes Tannes Basses CHU (Ex Hj Gignac et Cmp Clermont)	CHU Montpellier	4 R du Moucede	34800	Clermont l Herault	43.62764	3.42947			
 finess:340030592	domicile	SAD Presence Verte Services Capestang	Presence Verte Services	36 R Gambetta	34310	Capestang	43.32651	3.04466			78162278200253
-finess:340030774	handicap_enfants	Dar Ecole Elementaire Jean Moulin	Ugecam Occitanie	315 Che des Mendrous	34171	Castelnau le Lez Cedex	43.63612	3.91653			
+finess:340030774	handicap_enfants	Dar Ecole Elementaire Jean Moulin	Ugecam Occitanie	315 Che des Mendrous	34171	Castelnau le Lez	43.63612	3.91653			
 finess:340030840	residence	Residence Autonomie <<Ages Pezenas>>	Ass. Gestion Etablissements Sce-Ages	Che de St Chirtol	34120	Pezenas	43.45960	3.42088			
 finess:340030857	residence	Residence Autonomie <<Ages Gignac>>	Ass. Gestion Etablissements Sce-Ages	Av du MAS Salat	34150	Gignac	43.65906	3.54115			
 finess:340030865	residence	Residence Autonomie <<Grabels>>	Ass. Gestion Etablissements Sce-Ages	R St Charles	34790	Grabels	43.64620	3.80267			
@@ -456,7 +456,7 @@ finess:340031889	handicap_enfants	Ditep le Languedoc- Site de Béziers	Adages	22
 finess:340031970	handicap_enfants	IME les Hirondelles- Site Cazouls	Apeai Ouest Herault		34370	Cazouls les Beziers	43.39187	3.10110			
 finess:340031988	handicap_enfants	Dime le Figaret - Pmo - Ganges	Aemc	1 Rue des Maquisards	34190	Ganges	43.93438	3.70590			
 finess:340032010	hopital	Smr les Pergolines Sete	Les Hopitaux du Bassin de Thau	Che de la Poule d'Eau	34200	Sete	43.39908	3.66105	04 67 46 56 26		
-finess:340032028	hopital	Had Hbt Sete	Les Hopitaux du Bassin de Thau	83 Bd Camille Blanc	34207	Sete Cedex	43.40286	3.66219	04 67 46 56 26		
+finess:340032028	hopital	Had Hbt Sete	Les Hopitaux du Bassin de Thau	83 Bd Camille Blanc	34207	Sete	43.40286	3.66219	04 67 46 56 26		
 finess:340032036	handicap_enfants	Ueea IME les Oliviers	Adages	120 R de la Jalade	34090	Montpellier	43.62651	3.86386			33977442400305
 finess:340032119	domicile	SAD Objectif Emergences 34 Lattes	Assoc Objectif Emergence 34	4 All du Levant	34970	Lattes	43.58402	3.92202			41846428500182
 finess:340032465	hopital	Smr Clinique Saint Jean Sud de France Saint Jean de Vedas	SAS Cap Sante	250 R des Jasses	34430	St Jean de Vedas	43.57046	3.83031			49350364300014
@@ -486,7 +486,7 @@ finess:340780436	hopital	Hopital Saint Loup Hopitaux Bassin Thau Agde	Les Hopita
 finess:340780444	hopital	Centre Hospitalier de Bedarieux (Hop Proximite)	CH Bedarieux	Av Noemie Berthomieu	34600	Bedarieux	43.61872	3.16121	04 67 95 51 51		26340010300010
 finess:340780485	hopital	Chs la Colombiere CHU Montpellier	CHU Montpellier	39 Av Charles Flahault	34090	Montpellier	43.62781	3.85813	04 67 33 67 33		26340016000127
 finess:340780642	hopital	Clinique Beau Soleil Montpellier	Aesio Sante Mediterranee	119 Av de Lodeve	34070	Montpellier	43.61031	3.85056	04 67 75 99 99		44427032600051
-finess:340780667	hopital	Clinique du Parc	Gestion Cl du Parc	50 R Emile Combes	34171	Castelnau le Lez Cedex	43.63458	3.89079	04 67 33 13 31		46680005900019
+finess:340780667	hopital	Clinique du Parc	Gestion Cl du Parc	50 R Emile Combes	34171	Castelnau le Lez	43.63458	3.89079	04 67 33 13 31		46680005900019
 finess:340780675	hopital	Clinique Clementville	SAS Cl Clementville	25 R de Clementville	34000	Montpellier	43.61312	3.85220	04 67 06 70 00		47080135800016
 finess:340780717	hopital	Clinique Saint Louis	SAS Cl St Louis	2 Pl Joseph Boudouresques	34190	Ganges	43.93250	3.70283	04 67 81 69 95	direction.stlouis@capsante.fr	81748186400020
 finess:340780741	hopital	Polyclinique Sainte Therese	Polycl Ste Therese	6 Qu du MAS Coulet	34200	Sete	43.40854	3.70414	04 67 46 36 00		58268042700025
@@ -497,10 +497,10 @@ finess:340780857	hopital	Clinique le Castelet	Cl le Castelet	18 Av Georges Cleme
 finess:340780907	handicap_enfants	Ditep  Bourneville-Site Montpellier	Adages	120 R du MAS de Prunet	34070	Montpellier	43.59935	3.83398	04 67 42 43 66		33977442400057
 finess:340780931	hopital	Clinique Saint Martin de Vignogoul Pignan	SAS Cl St Martin du Vignogoul	Che St Martin de Vignogoul	34570	Pignan	43.58862	3.78925	04 67 07 86 86		47280138000016
 finess:340780949	handicap_enfants	IME les Oliviers	Adages	695 R des Bouisses	34070	Montpellier	43.60198	3.83370	04 67 13 23 40		33977442400305
-finess:340780956	handicap_enfants	Ditep  le Languedoc- Site de Montpellier	Adages	38 R du Mazet	34077	Montpellier Cedex 3	43.60097	3.82848	04 67 42 45 44		33977442400024
+finess:340780956	handicap_enfants	Ditep  le Languedoc- Site de Montpellier	Adages	38 R du Mazet	34077	Montpellier	43.60097	3.82848	04 67 42 45 44		33977442400024
 finess:340780980	handicap_enfants	IEM la Cardabelle	Adages	21 Av de Castelnau	34000	Montpellier	43.62146	3.88260	04 67 72 42 62		33977442400198
 finess:340780998	handicap_enfants	Etablissement Enfant et Adolescent Polyhandycap Coste Rousse	Adages	43 Av des Baronnes	34730	Prades le Lez	43.69330	3.87272	04 67 59 52 50		33977442400115
-finess:340781012	handicap_enfants	Dime Chateau d'O	Unapei 34	2539 Av du Pere Soulas	34094	Montpellier Cedex 5	43.63029	3.84273	04 67 63 18 92		49399968400050
+finess:340781012	handicap_enfants	Dime Chateau d'O	Unapei 34	2539 Av du Pere Soulas	34094	Montpellier	43.63029	3.84273	04 67 63 18 92		49399968400050
 finess:340781020	handicap_enfants	Institut Medico Educatif les Muriers	Unapei 34	1804 Av du Pere Soulas	34090	Montpellier	43.62581	3.84971	04 67 63 13 48		49399968400233
 finess:340781038	handicap_enfants	Ditep  Nazareth	Fondation de l'Armee du Salut	13 R de Nazareth	34000	Montpellier	43.62216	3.88170	04 99 58 21 21		43196860100515
 finess:340781046	handicap_enfants	IME la Pinede	Aelp	Av Cyprien Olivier	34830	Jacou	43.66393	3.90614	04 67 59 11 78		77600312100014
@@ -518,13 +518,13 @@ finess:340781483	ehpad	EHPAD le Foyer du Romarin Clapiers	Asso pour Une Vieilles
 finess:340781491	handicap_adultes	Foyer de Vie - EANM les Ecureuils	Unapei 34	268 R du Caducee	34090	Montpellier	43.64283	3.83469	04 67 41 81 60		49399968400076
 finess:340781509	handicap_adultes	ESAT Ateliers Kennedy	Adpep 34	285 R MAS de Prunet	34070	Montpellier	43.59983	3.83111	04 67 42 62 78		34034342500252
 finess:340781517	protection	Maison d'Enfants a Caractere Sociale de Baldy	Apea 34	11 Che de l'Abbe Pierre Deilhes	34300	Agde	43.30572	3.50134	04 67 01 06 66		77606057600068
-finess:340781541	handicap_adultes	Foyer de Vie I le Parc	Unapei 34	227 R du MAS de Villaret	34076	Montpellier Cedex 3	43.59130	3.86454	04 67 27 10 70		49399968400209
+finess:340781541	handicap_adultes	Foyer de Vie I le Parc	Unapei 34	227 R du MAS de Villaret	34076	Montpellier	43.59130	3.86454	04 67 27 10 70		49399968400209
 finess:340781582	protection	Maison d'Enfants Action Jeunes- Enclos St Francois	Association Charles Prevost-Nd de Lenn	18 Av de Castelnau	34000	Montpellier	43.62074	3.88198	04 67 02 90 80		77606893400038
 finess:340782002	hopital	Smr la Petite Paix Lamalou les Bains	SARL la Petite Paix	Rue Bellevue	34240	Lamalou-les-Bains	43.59643	3.08015	04 67 23 53 53	direction.lpp@capsante.fr	31116753000014
-finess:340782036	hopital	Hopital Saint Eloi CHU Montpellier	CHU Montpellier	80 Av Augustin Fliche	34295	Montpellier Cedex 5	43.62962	3.86133	04 67 33 67 33		26340016000036
-finess:340782085	hopital	Hopital Gui de Chauliac CHU Montpellier	CHU Montpellier	80 Av Augustin Fliche	34295	Montpellier Cedex 5	43.62962	3.86133	04 67 33 67 33		26340016000085
+finess:340782036	hopital	Hopital Saint Eloi CHU Montpellier	CHU Montpellier	80 Av Augustin Fliche	34295	Montpellier	43.62962	3.86133	04 67 33 67 33		26340016000036
+finess:340782085	hopital	Hopital Gui de Chauliac CHU Montpellier	CHU Montpellier	80 Av Augustin Fliche	34295	Montpellier	43.62962	3.86133	04 67 33 67 33		26340016000085
 finess:340782176	protection	Soae	Adages	7 R Joseph Fabre	34500	Beziers	43.34041	3.22511	04 67 09 12 50		33977442400271
-finess:340782192	handicap_adultes	ESAT Thierry Albouy	Assoc Thierry Albouy	10 R Evariste Galois	34514	Beziers Cedex	43.32844	3.24767	04 67 35 84 84		77597185600015
+finess:340782192	handicap_adultes	ESAT Thierry Albouy	Assoc Thierry Albouy	10 R Evariste Galois	34514	Beziers	43.32844	3.24767	04 67 35 84 84		77597185600015
 finess:340782259	handicap_adultes	FAM du Millenaire Gihp Montpellier	Gihp	341 R Hippolyte Fizeau	34000	Montpellier	43.61444	3.91308	04 67 20 21 18		77606106100078
 finess:340782309	handicap_adultes	ESAT l'Envol Castelnau le Lez	Unapei 34	369 Av Blaise Pascal	34170	Castelnau le Lez	43.64286	3.92040	04 67 02 92 80		49399968400084
 finess:340782317	protection	Maison d'Enfants a Caractere Social Nd de Bon Secours	Assoc MAS des Moulins	2452 Av du Pere Soulas	34090	Montpellier	43.62982	3.84377	04 67 63 07 40		77605426400010
@@ -533,10 +533,10 @@ finess:340782341	handicap_adultes	ESAT Catar	Assoc Centre Herault	10 R Rene Laen
 finess:340782358	handicap_adultes	ESAT les Compagnons de Maguelone	Assoc les Compagnons de Maguelone		34250	Palavas les Flots	43.52879	3.93353	04 67 50 63 63		78015507300015
 finess:340782374	handicap_adultes	ESAT Apsh	Apsh 34	2 Rte de Plaisance	34610	St Genies de Varensal	43.66884	3.00867	04 67 23 60 29		31971357400089
 finess:340782440	protection	Maison d'Enfants a Caractere Social les Mariniers	Adpep 34	2 R du Pasteur Benoit	34200	Sete	43.39436	3.67543	04 67 53 07 12		34034342500328
-finess:340782481	hopital	Centre de Soins Bellevue CHU Montpellier	CHU Montpellier	1 Pl Jean Baumel	34295	Montpellier Cedex 5	43.64073	3.85787	04 67 33 67 33		26340016000200
-finess:340782531	hopital	Centre de Soins d'Enseignement et de Recherche Dentaire	CHU Montpellier	R Viala	34295	Montpellier Cedex 5	43.61675	3.85488	04 67 33 67 10		26340016000226
+finess:340782481	hopital	Centre de Soins Bellevue CHU Montpellier	CHU Montpellier	1 Pl Jean Baumel	34295	Montpellier	43.64073	3.85787	04 67 33 67 33		26340016000200
+finess:340782531	hopital	Centre de Soins d'Enseignement et de Recherche Dentaire	CHU Montpellier	R Viala	34295	Montpellier	43.61675	3.85488	04 67 33 67 10		26340016000226
 finess:340782622	hopital	Cac Adult-Ssc Rivetti Beziers	CH Beziers	R Robert Rivetti	34500	Beziers	43.34399	3.24233	04 67 35 70 34		26340011100104
-finess:340782689	ehpad	EHPAD les Pergolines Hopitaux du Bassin de Thau Sete	Les Hopitaux du Bassin de Thau	Che de la Poule d'Eau	34207	Sete Cedex	43.40004	3.65987	04 67 46 57 97		26340390900124
+finess:340782689	ehpad	EHPAD les Pergolines Hopitaux du Bassin de Thau Sete	Les Hopitaux du Bassin de Thau	Che de la Poule d'Eau	34207	Sete	43.40004	3.65987	04 67 46 57 97		26340390900124
 finess:340783752	residence	Residence Autonomie le Thonnaire	CCAS Ville de Sete	Bd Mendes	34200	Sete	43.40200	3.69577	04 67 53 11 90		26340029300076
 finess:340783760	ehpad	EHPAD Residence Foyer les Muriers	CCAS Castelnau le Lez	12 R Archimede	34170	Castelnau le Lez	43.62019	3.91686	04 67 14 77 14		26340018600023
 finess:340783778	ehpad	EHPAD Maison de Retraite l'Ecureuil	CCAS Lodeve	25 Av de la Republique	34700	Lodeve	43.73615	3.32280	04 67 88 43 00		26340019400027
@@ -581,7 +581,7 @@ finess:340784487	ehpad	EHPAD Notre Dame du Bon Accueil	SAS les Grenadiers	411 Ch
 finess:340784495	handicap_adultes	Foyer de Vie Marquerose EANM	Unapei 34	135 R Casillac	34380	Viols le Fort	43.74217	3.70759	04 67 41 80 60		49399968400142
 finess:340784503	ehpad	EHPAD l'Oustal	Assoc l'Oustal	11 Av Henri Majurel	34570	Pignan	43.58145	3.75013	04 67 17 93 17		34211354500020
 finess:340784537	handicap_adultes	Foyer d'Hebergement EANM  le Roc Castel	Ets Public Autonome le Roc Castel	156 R des Ecoles	34520	Le Caylar	43.86248	3.31876	04 67 44 50 22		
-finess:340784545	handicap_adultes	Foyer d'Hebergement Thierry Albouy	Assoc Thierry Albouy	10 R Evariste Galois	34514	Beziers Cedex	43.32844	3.24767	04 67 35 84 84		77597185600015
+finess:340784545	handicap_adultes	Foyer d'Hebergement Thierry Albouy	Assoc Thierry Albouy	10 R Evariste Galois	34514	Beziers	43.32844	3.24767	04 67 35 84 84		77597185600015
 finess:340784560	handicap_adultes	Foyer d'Hebergement Maguelone	Assoc les Compagnons de Maguelone	Av de l'Eveche	34250	Palavas les Flots	43.52312	3.91970	04 67 50 63 63		78015507300023
 finess:340784578	handicap_adultes	Foyer d'Hebergement Robert Faliu	Apsh 34	Plaisance	34610	St Genies de Varensal	43.67290	3.00733	04 67 23 60 29		31971357400204
 finess:340784594	handicap_adultes	Foyer d'Hebergement MAS Poulit	Unapei 34	R Lou Castel	34110	Frontignan	43.43495	3.73346	04 67 18 48 60		49399968400183
@@ -592,13 +592,13 @@ finess:340784727	ehpad	EHPAD Montplaisir	CCAS Saint Pargoire	Che de Montplaisir	
 finess:340784735	residence	Residence Autonomie Foyer Eugenie Milleret (Ex EHPA)	Assoc Eugenie Milleret Assomption	200 R Portalieres des Masques	34000	Montpellier	43.61548	3.86638	04 67 41 08 68		34840569700015
 finess:340784743	ehpad	EHPAD Foyer Residence l'Accueil	Assoc l'Accueil	21 R Tras la Muraille	34190	Ganges	43.93459	3.71091	04 67 73 03 00		33831013900021
 finess:340784776	domicile	Saas du CCAS de Montpellier	CCAS Montpellier	830 R de Salaison	34000	Montpellier	43.62181	3.90247	04 99 52 77 77		26340028500213
-finess:340784941	handicap_enfants	Centre d'Action Medico Sociale Precoce CHU Montpellier	CHU Montpellier	191 Av du Doyen G. Giraud	34295	Montpellier Cedex 5	43.63041	3.85537	04 67 33 68 63		26340016000358
+finess:340784941	handicap_enfants	Centre d'Action Medico Sociale Precoce CHU Montpellier	CHU Montpellier	191 Av du Doyen G. Giraud	34295	Montpellier	43.63041	3.85537	04 67 33 68 63		26340016000358
 finess:340784966	handicap_adultes	ESAT la Croix Verte	Unapei 34	455 R de la Croix Verte	34000	Montpellier	43.64717	3.83851	04 67 04 13 76		49399968400258
 finess:340785013	handicap_adultes	Maison d'Acceuil Specialisee de Montfloures	Apeai Ouest Herault	Tra de Colombiers	34500	Beziers	43.32921	3.18304	04 67 49 89 62		31884629200056
 finess:340785021	handicap_adultes	Maison Accueil Specialisee APEI Pays de Thau  Meze	Unapei 34	1 Av du Pin	34140	Meze	43.42152	3.59486	04 99 57 23 10		49399968400357
 finess:340785054	domicile	SSIAD Pa Filieris de Graissessac	Canssm Filieris	9 R des Ecoles	34260	Graissessac	43.67997	3.09278	04 67 23 34 58		77568531600876
 finess:340785120	ehpad	EHPAD le Chateau de la Roche	SAS Rochemare	Rte de Castanet le Bas	34610	St Gervais sur Mare	43.66309	3.05853	04 67 23 60 87		39859650200011
-finess:340785161	hopital	Hopital Lapeyronie CHU Montpellier	CHU Montpellier	371 Av du Doyen Gaston Giraud	34295	Montpellier Cedex 5	43.63340	3.85005	04 67 33 67 33		26340016000010
+finess:340785161	hopital	Hopital Lapeyronie CHU Montpellier	CHU Montpellier	371 Av du Doyen Gaston Giraud	34295	Montpellier	43.63340	3.85005	04 67 33 67 33		26340016000010
 finess:340785195	ehpad	EHPAD les Jardins du Riveral (Ex le Micocoulier)	CCAS Gignac	800 Av MAS Salat	34150	Gignac	43.66066	3.53823	04 67 57 66 22		26340074900044
 finess:340786011	domicile	SAAD Gihp Sete	Gihp	45 Pas du Cannas	34200	Sete	43.41264	3.66130	04 67 53 02 45		77606106100128
 finess:340786037	domicile	SAAD Gihp Secteur Montpellier	Gihp	341 R Hippolyte Fizeau	34000	Montpellier	43.61444	3.91308	04 67 20 21 17		77606106100078
@@ -606,7 +606,7 @@ finess:340786086	domicile	Service Prestataire Aide Domicile CCAS Montpellier	CCA
 finess:340786110	domicile	Service Prestataire Aide Domicile CCAS Beziers	CCAS Beziers	14 R Boieldieu	34500	Beziers	43.34291	3.21750	04 67 49 84 60		26340020200150
 finess:340786292	ehpad	EHPAD Residence Foyer l'Oustalet Montagnac	CCAS Montagnac	6 Pl Frederic Mistral	34530	Montagnac	43.48268	3.48137	04 67 24 19 40		26340179600028
 finess:340786300	ehpad	EHPAD Maison de Retraite Sainte Clotilde	SA Emeis - Siege Social	Av de Fauville en Caux	34720	Caux	43.51559	3.36403	04 67 98 40 20		40125156602093
-finess:340786458	domicile	SSIAD le Lien Montpellier	Assoc le Lien	912 R de la Croix Verte	34198	Montpellier Cedex 5	43.64388	3.84232	04 67 52 18 18		33023130900015
+finess:340786458	domicile	SSIAD le Lien Montpellier	Assoc le Lien	912 R de la Croix Verte	34198	Montpellier	43.64388	3.84232	04 67 52 18 18		33023130900015
 finess:340786524	ehpad	EHPAD KORIAN la Pompignane	Medotels	662 Av de la Pompignane	34000	Montpellier	43.61175	3.89845	04 67 65 50 24		42121627600087
 finess:340786581	ehpad	EHPAD l'Ensoleilhada	CCAS Servian	68 Grand Rue	34290	Servian	43.42568	3.30400	04 67 39 29 66		26340064000029
 finess:340786615	ehpad	EHPAD Vincent Badie	CCAS Paulhan	8 Av de Campagnan	34230	Paulhan	43.54260	3.46218	04 67 25 28 80		26340079800025
@@ -627,14 +627,14 @@ finess:340787480	ehpad	EHPAD KORIAN les Gardioles	SAS Medica France	455 R du Dev
 finess:340787522	handicap_adultes	Foyer d'Hebergement Henri Wallon	Apsh 34	357 Av Professeur Jean Louis Viala	34080	Montpellier	43.63629	3.82674	04 99 13 34 20		31971357400220
 finess:340787530	ehpad	EHPAD les Tilleuls	CCAS Murviel les Beziers	3 All des Tilleuls	34490	Murviel les Beziers	43.43959	3.14645	04 67 76 80 80		26340058200023
 finess:340787555	handicap_adultes	Foyer de Vie Hestia EANM	Assoc Centre Herault	178 R Gisele Halimi	34120	Pezenas	43.45190	3.41696	04 67 90 43 23		34298470500026
-finess:340787563	domicile	SSIAD Pa Hopitaux du Bassin de Thau Agde Marseillan	Les Hopitaux du Bassin de Thau	7 R du Docteur Barral	34304	Agde Cedex	43.30944	3.47350	04 67 46 57 00		26340390900033
+finess:340787563	domicile	SSIAD Pa Hopitaux du Bassin de Thau Agde Marseillan	Les Hopitaux du Bassin de Thau	7 R du Docteur Barral	34304	Agde	43.30944	3.47350	04 67 46 57 00		26340390900033
 finess:340787597	ehpad	EHPAD Residence Mutualiste Lou Castellas	Mutualite Francaise Grand Sud Ssam	8 Av de la Prade	34620	Puisserguier	43.36428	3.04571	04 67 09 86 00		81317979300498
 finess:340787670	residence	Residence Autonomie Jacques d'Aragon	Fondation Partage et Vie	617 Av de Montpellier	34970	Lattes	43.56922	3.90453	04 67 64 11 00		43997564000772
 finess:340787688	ehpad	EHPAD Residence Anatole France	Mrp Frontignan la Peyrade	R Anatole France	34110	Frontignan	43.44832	3.75347	04 67 80 71 10		26340002000024
 finess:340787712	ehpad	EHPAD Mathilde Lartigues (Ex Residence Foyer la Carriera)	CCAS Montpellier	50 R Louis Pergaud	34080	Montpellier	43.64154	3.81701	04 67 75 25 70		26340028500171
 finess:340787829	hopital	Hj Adult-Ssc Voltaire Pezenas	CH Beziers	5 Bd Voltaire	34120	Pezenas	43.46281	3.42223	04 67 98 01 02		26340011100096
 finess:340787860	ehpad	EHPAD Residence Foyer d'Aubeterre	CCAS Teyran	7 R des Pilles	34820	Teyran	43.68110	3.92608	04 67 70 87 07		26340080600026
-finess:340787886	ehpad	EHPAD les Monts d'Aurelle	SA Emeis - Siege Social	1632 R St Priest	34097	Montpellier Cedex 5	43.63856	3.83383	04 99 74 75 00		40125156601194
+finess:340787886	ehpad	EHPAD les Monts d'Aurelle	SA Emeis - Siege Social	1632 R St Priest	34097	Montpellier	43.63856	3.83383	04 99 74 75 00		40125156601194
 finess:340787894	ehpad	EHPAD les Glycines	SAS les Glycines	60 R Colin	34000	Montpellier	43.60103	3.87809	04 67 61 10 60		41763696600034
 finess:340787902	residence	Residence Autonomie le Tremont	Association Arpavie	1057 Bd Jean Mathieu Grangent	34200	Sete	43.40584	3.66564	04 67 51 34 00		81779709501242
 finess:340787910	ehpad	EHPAD les Amandiers	CCAS Nezignan l'Eveque	Av de Tourbes	34120	Nezignan l Eveque	43.42235	3.40615	04 67 90 45 35		26340085500023
@@ -644,7 +644,7 @@ finess:340788595	hopital	Centre de Long Sejour du Centre Hospitalier de Bedarieu
 finess:340788611	ehpad	EHPAD Laurent Antoine Hopitaux Bassin Thau	Les Hopitaux du Bassin de Thau	2 R du Docteur Barral	34300	Agde	43.30998	3.47204	04 34 85 85 00		26340390900041
 finess:340788629	hopital	USLD Saint Loup Agde Hopitaux du Bassin de Thau	Les Hopitaux du Bassin de Thau	Bd des Hellenes	34300	Agde	43.29821	3.48336	04 99 44 20 00		
 finess:340788645	ehpad	EHPAD Maison de Retraite CH de Clermont l'Herault	CH Clermont l'Herault	Crs Chicane	34800	Clermont l Herault	43.62598	3.43741	04 67 88 89 90		26340012900023
-finess:340788660	ehpad	EHPAD Public Centre Hospitalier de Lodeve	CH Lodeve	13 Bd Pasteur	34702	Lodeve Cedex	43.73110	3.31620	04 67 88 30 00		26340014500029
+finess:340788660	ehpad	EHPAD Public Centre Hospitalier de Lodeve	CH Lodeve	13 Bd Pasteur	34702	Lodeve	43.73110	3.31620	04 67 88 30 00		26340014500029
 finess:340788678	hopital	Centre de Long Sejour du Centre Hospitalier de Lodeve	CH Lodeve	13 Bd Pasteur	34700	Lodeve	43.73110	3.31620	04 67 88 30 00		26340014500037
 finess:340788686	ehpad	EHPAD Centre Hospitalier de Pezenas	CH Pezenas	22 R Henri Reboul	34120	Pezenas	43.46006	3.41908	04 67 35 40 40		26340007900020
 finess:340789205	ehpad	EHPAD Residence Foyer de Capestang	CCAS de  Capestang	R de Metz	34310	Capestang	43.32630	3.04138	04 67 93 49 49		26340091300020
@@ -658,7 +658,7 @@ finess:340789387	ehpad	EHPAD Maison de Retraite le MAS du Moulin	SARL le MAS du 
 finess:340789718	ehpad	EHPAD les Feuillantines	Sasu les Feuillantines	40 R Raoul Bayou	34500	Beziers	43.34444	3.25136	04 67 31 83 90		34941525700022
 finess:340789742	ehpad	EHPAD la Residentielle	SARL la Residentielle	Av de Beziers	34440	Colombiers	43.31371	3.14104	04 67 37 21 21		34437994600017
 finess:340789973	handicap_adultes	Maison d'Accueil Specialisee Saint Vital	SAS St Vital	St Vital	34240	Combes	43.61052	3.04891	04 67 23 52 00		38980621700011
-finess:340789981	hopital	SSR Clinique Fontfroide	Cl Fontfroide	1800 R de St Priest	34009	Montpellier Cedex 1	43.63906	3.83093	04 67 61 79 79		34457756400018
+finess:340789981	hopital	SSR Clinique Fontfroide	Cl Fontfroide	1800 R de St Priest	34009	Montpellier	43.63906	3.83093	04 67 61 79 79		34457756400018
 finess:340790005	handicap_adultes	Foyer Hebergement les Grands Arbres	Adene Medico Social	R du Docteur Jacques Milane	34380	Viols le Fort	43.74300	3.70898	04 67 55 76 54		30294110900068
 finess:340790039	handicap_adultes	Foyer d'Accueil Medicalise les Quatre Seigneurs	Adages	1082 Av du Pic St Loup	34090	Montpellier	43.63893	3.85078	04 67 63 38 62		33977442400073
 finess:340790187	ehpad	EHPAD du Docteur Raoul Boubal	CCAS le Pouget	13 R des Amandiers	34230	Le Pouget	43.59363	3.52703	04 67 88 76 88		26340084800028
@@ -670,16 +670,16 @@ finess:340795913	handicap_adultes	Foyer d'Accueil Medicalise Robert Faliu Plaisa
 finess:340795947	hopital	Centre de Planification Hopital Beziers	CH Beziers	2 R Valentin Hauy	34500	Beziers	43.33967	3.25431	04 67 76 90 80		26340011100278
 finess:340796051	hopital	Centre Long Sejour les Pergolines Hopitaux Bassin Thau Sete	Les Hopitaux du Bassin de Thau	Che des Poules d Eau	34200	Sete	43.40027	3.65976	04 67 46 57 97		26340390900090
 finess:340796093	hopital	Centre Reeducation Fonctionnelle Ster St Clement de Riviere	SAS Cl Ster Lamalou les Bains	Coli St Sauveur	34980	St Clement de Riviere	43.70979	3.83238	04 67 84 52 00		64292041700044
-finess:340796143	ehpad	EHPAD Perreal-les Arenes	CH Beziers	2 Bd Ernest Perreal	34525	Beziers Cedex	43.34508	3.23001	04 67 35 70 35		26340011100047
-finess:340796150	hopital	Centre de Long Sejour du Centre Hospitalier de Beziers	CH Beziers	2 Bd Ernest Perreal	34525	Beziers Cedex	43.34508	3.23001	04 67 35 79 42		26340011100302
+finess:340796143	ehpad	EHPAD Perreal-les Arenes	CH Beziers	2 Bd Ernest Perreal	34525	Beziers	43.34508	3.23001	04 67 35 70 35		26340011100047
+finess:340796150	hopital	Centre de Long Sejour du Centre Hospitalier de Beziers	CH Beziers	2 Bd Ernest Perreal	34525	Beziers	43.34508	3.23001	04 67 35 79 42		26340011100302
 finess:340796291	handicap_adultes	Maison d' Accueil Specialisee Camille Claudel	Apsh 34	R Hector Berlioz	34800	Clermont l Herault	43.62744	3.42001	04 67 88 42 45		31971357400097
-finess:340796317	ehpad	EHPAD les Couralies Montpellier	Groupe Acppa	13 R Nazareth	34092	Montpellier Cedex 5	43.62216	3.88170	04 67 02 37 37		32735516000166
-finess:340796333	residence	Residence Autonomie Coural	Groupe Acppa	13 R Nazareth	34092	Montpellier Cedex 5	43.62216	3.88170	04 67 02 37 37		32735516000174
+finess:340796317	ehpad	EHPAD les Couralies Montpellier	Groupe Acppa	13 R Nazareth	34092	Montpellier	43.62216	3.88170	04 67 02 37 37		32735516000166
+finess:340796333	residence	Residence Autonomie Coural	Groupe Acppa	13 R Nazareth	34092	Montpellier	43.62216	3.88170	04 67 02 37 37		32735516000174
 finess:340796416	ehpad	EHPAD la Quintessence	SA Residence la Quintessence	Ld l'Esplanade	34270	St Mathieu de Treviers	43.76936	3.86420	04 67 55 36 70		38112214200015
 finess:340796580	domicile	SSIAD Pa ADMR Beziers Est	ADMR Federation	1 R Francois Astier	34410	Serignan	43.27924	3.28229	04 67 32 43 17		34355732800063
 finess:340796598	domicile	SSIAD Pa ADMR Beziers Ouest	ADMR Federation	4 Pl Ferrer	34310	Capestang	43.32755	3.04657	04 67 93 86 40		39330271600047
 finess:340796630	handicap_adultes	Foyer Hebergement Severine	Apeai Ouest Herault	24 R Argence	34500	Beziers	43.35077	3.21980	04 67 49 89 59		31884629200189
-finess:340796663	hopital	CHU Montpellier Hopital Arnaud de Villeneuve	CHU Montpellier	371 Av du Doyen Gaston Giraud	34295	Montpellier Cedex 5	43.63340	3.85005	04 67 33 67 33		26340016000408
+finess:340796663	hopital	CHU Montpellier Hopital Arnaud de Villeneuve	CHU Montpellier	371 Av du Doyen Gaston Giraud	34295	Montpellier	43.63340	3.85005	04 67 33 67 33		26340016000408
 finess:340796721	domicile	SSIAD Pa Centre Hospitalier Lodeve	CH Lodeve	13 Bd Pasteur	34700	Lodeve	43.73110	3.31620	04 67 88 30 00		26340014500045
 finess:340797240	ehpad	EHPAD la Meridienne	Mutuelle du Bien Vieillir	R Monte Cassino	34500	Beziers	43.33889	3.25691	04 67 11 13 13		44456253200028
 finess:340797349	domicile	SSIAD Pa Presence Verte Services Aniane Gignac	Presence Verte Services	29 Bd de l'Esplanade	34150	Gignac	43.65224	3.55376	04 67 57 96 29		78162278200055
@@ -690,7 +690,7 @@ finess:340797455	ehpad	EHPAD Maison de Famille	Snc Groupe Maisons de Famille	891
 finess:340797562	handicap_enfants	SESSAD Marcel Foucault	Adages	419 R Leon Blum	34000	Montpellier	43.60668	3.89035	04 67 54 25 35		33977442400412
 finess:340797570	handicap_adultes	MAS du Centre a.P.I.G.H.R.E.M.	Adene Medico Social	4 R des Ourgouillous	34270	St Mathieu de Treviers	43.76637	3.87141	04 67 55 16 00		30294110900092
 finess:340797588	handicap_adultes	EAM Apard	Adene Medico Social	4 R des Ourgouillous	34270	St Mathieu de Treviers	43.76637	3.87141	04 67 55 16 00		30294110900092
-finess:340797596	hopital	Centre du Melezet	SAS Emeis Cliniques	1482 R de Saint Priest	34097	Montpellier Cedex 5	43.63735	3.83470	04 67 03 11 11		30116075000529
+finess:340797596	hopital	Centre du Melezet	SAS Emeis Cliniques	1482 R de Saint Priest	34097	Montpellier	43.63735	3.83470	04 67 03 11 11		30116075000529
 finess:340797802	handicap_adultes	Foyer de Vie les Aramons	Assoc Prato	175 R du Caducee	34000	Montpellier	43.64327	3.83350	04 67 04 43 88		38947134300027
 finess:340797877	domicile	Service de Soins Infirmiers a Domicile de Frontignan	Mrp Frontignan la Peyrade	13 Av Frederic Mistral	34110	Frontignan	43.44744	3.75297	04 67 51 81 61		26340002000040
 finess:340797885	domicile	SSIAD Pa ADMR Sete	ADMR Federation	2 Pl Jules Moch	34200	Sete	43.40560	3.69408	04 99 57 22 02		42133118200020
@@ -700,8 +700,8 @@ finess:340798032	domicile	SAD a Domicile Herault Montpellier	Assoc a Domicile He
 finess:340798107	handicap_enfants	Service Soins et Education Speciale IME Fontcaude	Ugecam Occitanie	70 Rue de Tipasa	34080	Montpellier	43.62907	3.81667	04 67 10 23 00		42459649200035
 finess:340798115	handicap_enfants	Dime Csre Alexandre Jollien - Site Béziers	Ugecam Occitanie	Av Monseigneur Coste	34500	Beziers	43.34261	3.25157	04 67 31 82 29		42459649200183
 finess:340798131	handicap_adultes	MAS Csre Alexandre Jollien Ugecam	Ugecam Occitanie	8 Pl General de Gaulle	34240	Lamalou les Bains	43.60577	3.07754	04 67 95 74 94		42459649200118
-finess:340798198	handicap_adultes	Foyer d'Hebergement III le Colibri	Unapei 34	227 R MAS de Villaret	34076	Montpellier Cedex 3	43.59130	3.86454	04 67 27 10 70		49399968400225
-finess:340798206	handicap_adultes	Foyer d'Hebergement II les Lavandes	Unapei 34	227 R MAS de Villaret	34076	Montpellier Cedex 3	43.59130	3.86454	04 67 27 10 70		49399968400217
+finess:340798198	handicap_adultes	Foyer d'Hebergement III le Colibri	Unapei 34	227 R MAS de Villaret	34076	Montpellier	43.59130	3.86454	04 67 27 10 70		49399968400225
+finess:340798206	handicap_adultes	Foyer d'Hebergement II les Lavandes	Unapei 34	227 R MAS de Villaret	34076	Montpellier	43.59130	3.86454	04 67 27 10 70		49399968400217
 finess:340798297	handicap_enfants	SESSAD les Capitelles	Apeai Ouest Herault	17 R Jean Senegas	34490	Thezan les Beziers	43.42437	3.16223	04 67 95 10 59		31884629200239
 finess:340798313	handicap_enfants	Ditep Campestre-Pmo	Apsh 34	16 Q Ter Avenue de Montpellier	34800	Clermont l Herault	43.63055	3.43589	04 67 44 23 44		31971357400113
 finess:340798354	handicap_enfants	SESSAD la Domitienne	Unapei 34	1804 Av du Pere Soulas	34090	Montpellier	43.62581	3.84971	04 67 54 43 54		49399968400274
@@ -726,7 +726,7 @@ mairie:06542540-ce96-4da1-9eb6-7d4d63541ba1	mairie	Mairie de Jonquières		Rue de
 mairie:071b8c69-dd3d-4b49-9e78-4613e7fc204a	mairie	Mairie de Ceilhes-et-Rocozels		Le Village	34260	Ceilhes-et-Rocozels	43.80392	3.11041	04 67 23 40 89	mairieceilhesetrocozels@orange.fr	21340071600014
 mairie:07273dc6-5963-491c-a9af-ca0a69860cb2	mairie	Mairie de Pinet		Place Pierre-Thieule	34850	Pinet	43.40430	3.51004	04 67 77 01 15	accueil@pinet-mairie.fr	21340203500017
 mairie:08efb1f9-c992-4274-b9f0-e3bcc36e6f5a	mairie	Mairie de Murviel-lès-Béziers		Place Georges-Clemenceau	34490	Murviel-lès-Béziers	43.44002	3.14385	04 67 37 84 97	mairie@murviel-les-beziers.fr	21340178900010
-mairie:095f7661-0c91-4389-bba4-d45f1fa27e04	mairie	Mairie de Saint-Gély-du-Fesc		Parc de Fontgrande	34980	Saint-Gély-du-Fesc Cedex 1	43.69203	3.80518	04 67 66 86 00		21340255500014
+mairie:095f7661-0c91-4389-bba4-d45f1fa27e04	mairie	Mairie de Saint-Gély-du-Fesc		Parc de Fontgrande	34980	Saint-Gély-du-Fesc	43.69203	3.80518	04 67 66 86 00		21340255500014
 mairie:099c1f34-4f4f-4c1e-894c-82668d786ee6	mairie	Mairie de Saint-André-de-Sangonis		Cours de la Place	34725	Saint-André-de-Sangonis	43.64923	3.50314	04 67 57 00 60	accueil@sangonis.fr	21340239900017
 mairie:0a4be252-920b-440f-b08d-be607c188876	mairie	Mairie de Maureilhan		place Jean-Jaurès	34370	Maureilhan	43.35793	3.12106	04 67 90 52 98	mairiemaureilhan@wanadoo.fr	21340155700011
 mairie:0c4ee693-9904-4fa9-92e8-aa4f49d94e6b	mairie	Mairie de Brignac		1 route de Fouscaïs	34800	Brignac	43.62283	3.47295	04 67 96 07 03	accueil@mairiebrignac34.fr	21340041900015
@@ -780,7 +780,7 @@ mairie:3310944e-40ee-49ca-b781-4f74b61201d7	mairie	Mairie de Puissalicon		Place 
 mairie:33241f41-9845-43e5-bcf3-ee0c9083f90c	mairie	Mairie de Cournonterral		12 avenue Armand-Daney	34660	Cournonterral	43.55530	3.71728	04 67 85 00 11	mairie@ville-cournonterral.fr	21340088000018
 mairie:33676e38-a472-44f6-8684-59616e62e5c9	mairie	Mairie de La Vacquerie-et-Saint-Martin-de-Castries		39 Grande-Rue	34520	La Vacquerie-St-Martin-Castries	43.78790	3.45966	04 67 44 60 54	mairie.lavacquerie@lodevoisetlarzac.fr	21340317300015
 mairie:34225c12-c204-4bf2-8db0-a22150d85188	mairie	Mairie de Aspiran		1 place du Peyrou	34800	Aspiran	43.56615	3.44968	04 67 96 50 11	mairie-aspiran@orange.fr	21340013800011
-mairie:34e23d5d-34b6-4002-aa61-02580dc70ebb	mairie	Mairie de Vic-la-Gardiole		30 boulevard des Aresquiers	34116	Vic-la-Gardiole Cedex	43.49037	3.79776	04 67 46 64 11	mairie@viclagardiole.fr	21340333000011
+mairie:34e23d5d-34b6-4002-aa61-02580dc70ebb	mairie	Mairie de Vic-la-Gardiole		30 boulevard des Aresquiers	34116	Vic-la-Gardiole	43.49037	3.79776	04 67 46 64 11	mairie@viclagardiole.fr	21340333000011
 mairie:34e94cf6-90b7-4f13-82e2-00046dc44990	mairie	Mairie de Saint-Saturnin-de-Lucian		8 bis Rue des Écoles	34725	Saint-Saturnin-de-Lucian	43.69458	3.47144	04 67 96 61 63	mairie-de-saint-saturnin@wanadoo.fr	21340287800010
 mairie:3566eee2-21a2-484c-83c6-4fea3f419763	mairie	Mairie de Gabian		2 rue des Violettes	34320	Gabian	43.51218	3.27262	04 67 24 65 18	mairie.de.gabian@wanadoo.fr	21340109400056
 mairie:358465a4-7f17-4491-8184-9cc84017d396	mairie	Mairie de Gruissan		Boulevard Victor-Hugo	11430	Gruissan	43.10633	3.08645	04 68 75 21 21	contact@ville-gruissan.fr	21110170400016
@@ -810,7 +810,7 @@ mairie:48e91a28-5551-4436-b81c-f9e67bb85930	mairie	Mairie de Vias		6 place des A
 mairie:4a424be9-f47f-425a-a575-307238b777f6	mairie	Mairie de Saint-Nazaire-de-Ladarez		8 rue de Laurens	34490	Saint-Nazaire-de-Ladarez	43.50790	3.08272	04 67 89 64 57	accueil@mairie-stnazairedeladarez.fr	21340279500016
 mairie:4a945fa4-db27-46b0-b6c0-ec28d751f948	mairie	Mairie des Plans		Place de la Mairie	34700	Les Plans	43.75312	3.27569	04 67 96 41 80	mairie.lesplans@lodevoisetlarzac.fr	21340205000016
 mairie:4c2056e0-2898-43dc-9e80-d6665ad5fe92	mairie	Mairie de Saint-Privat		Rue des Écoles	34700	Saint-Privat	43.75525	3.43604	04 67 44 71 90	mairie.stprivat@lodevoisetlarzac.fr	21340286000018
-mairie:4d6b6982-ab43-4f8a-b45f-90034071b340	mairie	Mairie de Lattes		Avenue de Montpellier	34973	Lattes Cedex	43.57010	3.89875	04 67 99 77 77	mairie@ville-lattes.fr	21340129200015
+mairie:4d6b6982-ab43-4f8a-b45f-90034071b340	mairie	Mairie de Lattes		Avenue de Montpellier	34973	Lattes	43.57010	3.89875	04 67 99 77 77	mairie@ville-lattes.fr	21340129200015
 mairie:4da9b2b2-1ccb-4a31-84fd-4ce74a8dcebc	mairie	Mairie de Lamalou-les-Bains		3 avenue Clemenceau	34240	Lamalou-les-Bains	43.59100	3.08217	04 67 95 63 07	contact@mairielamalou.fr	21340126800130
 mairie:4e84acde-9145-481f-8b8f-ccd71bf6d41b	mairie	Mairie de Fabrègues		8 rue Paul-Doumer	34690	Fabrègues	43.54970	3.77884	04 67 85 11 57	contact@fabregues.fr	21340095500018
 mairie:4f6b7d53-31d2-4f8a-8e6e-fce6799563e3	mairie	Mairie de Nissan-lez-Enserune		1 place de la République	34440	Nissan-lez-Enserune	43.28960	3.12873	04 67 11 84 84	contact@nissanlezenserune.com	21340183900013
@@ -854,7 +854,7 @@ mairie:6b9051de-71d5-4de2-8ced-039cd4918ce6	mairie	Mairie de Romiguières		Le Vi
 mairie:6d1389a0-06f5-499d-bf8f-45955d9d5a5c	mairie	Mairie du Vigan		Place Quatrefages-de-Laroquète	30120	Le Vigan	43.99198	3.60808	04 67 81 66 00	service.accueil@levigan.fr	21300350200019
 mairie:6d274537-c5c8-48d4-90d7-c290c35a4353	mairie	Mairie de Soubès		1 place Terral	34700	Soubès	43.76709	3.34648	04 67 44 05 79	mairie.soubes@lodevoisetlarzac.fr	21340304100014
 mairie:6de215cb-0246-453f-9d48-69596f595b8a	mairie	Mairie de Paulhan		19 cours National	34230	Paulhan	43.53960	3.45775	04 67 25 00 08	mairie@paulhan.fr	21340194600016
-mairie:6e491bf4-2399-43ef-bafd-8e5e00a531b0	mairie	Mairie de Castelnau-le-Lez		2 rue de la Crouzette	34170	Castelnau-le-Lez Cedex	43.63300	3.89752	04 67 14 27 14	contact@castelnau-le-lez.fr	21340057500014
+mairie:6e491bf4-2399-43ef-bafd-8e5e00a531b0	mairie	Mairie de Castelnau-le-Lez		2 rue de la Crouzette	34170	Castelnau-le-Lez	43.63300	3.89752	04 67 14 27 14	contact@castelnau-le-lez.fr	21340057500014
 mairie:6ecb55ed-4c03-47a5-a8c0-c5549ae4bdd1	mairie	Mairie de Saint-Michel		Place de l'Église	34520	Saint-Michel	43.85573	3.38660	04 67 44 51 10	mairie.stmichel@lodevoisetlarzac.fr	21340278700013
 mairie:6ef5cae1-0ce9-4fff-9a91-5ee467e1570d	mairie	Mairie de Viala-du-Pas-de-Jaux		74 rue du Calvaire	12250	Viala-du-Pas-de-Jaux	43.95703	3.05520	05 65 59 95 83	mairie@vialapasdejaux.fr	21120295700018
 mairie:6facb1a6-3044-4c7c-886a-28dc1b74a988	mairie	Mairie de Usclas-d'Hérault		1 place de la Mairie	34230	Usclas-d'Hérault	43.51886	3.46494	04 67 25 04 86	mairie-usclas@orange.fr	21340315700018

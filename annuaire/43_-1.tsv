@@ -27,13 +27,13 @@ finess:320784697	domicile	Saas Bas Armagnac	CH Nogaro	1 Av des Pyrenees	32110	No
 finess:320784754	handicap_adultes	Foyer d'Accueil Medicalise l'Oustalou Monguilhem	Association l' Essor	15 Pl de la Mairie	32240	Monguilhem	43.85513	-0.18127	05 62 09 67 02		77565769500117
 finess:320784812	domicile	Saas Armagnac Adour	CIAS Armagnac-Adour	162 Che des Carrieres	32400	Riscle	43.65223	-0.08831	05 62 69 82 21		26320109700031
 finess:320785025	ehpad	EHPAD les Magnolias le Houga	CCAS le Houga	Che de la Bourdette	32460	Le Houga	43.77057	-0.17846	05 62 08 93 33		26320124600026
-finess:400000113	hopital	Centre Hospitalier Specialise des Landes	Chi Mont de Marsan et Pays des Sources	782 Av de Noneres	40012	Mont de Marsan Cedex	43.90132	-0.50000	05 58 05 20 06		26400428400024
-finess:400000139	hopital	Chi de Mont de Marsan et du Pays des Sources	Chi Mont de Marsan et Pays des Sources	Av Pierre de Coubertin	40024	Mont de Marsan Cedex	43.89490	-0.49027	05 58 05 10 10		26400428400016
+finess:400000113	hopital	Centre Hospitalier Specialise des Landes	Chi Mont de Marsan et Pays des Sources	782 Av de Noneres	40012	Mont de Marsan	43.90132	-0.50000	05 58 05 20 06		26400428400024
+finess:400000139	hopital	Chi de Mont de Marsan et du Pays des Sources	Chi Mont de Marsan et Pays des Sources	Av Pierre de Coubertin	40024	Mont de Marsan	43.89490	-0.49027	05 58 05 10 10		26400428400016
 finess:400000147	hopital	Centre Hospitalier de Saint Sever	Centre Hospitalier de Saint Sever	3 R de la Guillerie	40500	St Sever	43.75707	-0.57169	05 58 76 45 45		26400331000010
 finess:400006680	handicap_enfants	Ditep de Gascogne - Site Hagetmau	Association Renovation	Zi Monplaisir	40700	Hagetmau	43.63934	-0.61950	05 58 79 45 85		77558503700382
 finess:400006805	handicap_adultes	ESAT les Jardins de Noneres	Conseil Departemental des Landes	1276 Av de Noneres	40000	Mont de Marsan	43.90520	-0.49627	05 58 06 73 04		22400001800412
 finess:400007308	protection	Centre Accueil Relais l'Escale de Vie	L'Escale	44 Av de l'Adour	40270	Larriviere St Savin	43.77057	-0.42833	05 58 45 10 26		38752173500036
-finess:400007779	handicap_enfants	SESSAD l'Estancade	Association Renovation	Av de Tursan	40501	St Sever Cedex	43.74965	-0.56624	05 58 76 30 57		77558503700499
+finess:400007779	handicap_enfants	SESSAD l'Estancade	Association Renovation	Av de Tursan	40501	St Sever	43.74965	-0.56624	05 58 76 30 57		77558503700499
 finess:400008058	handicap_enfants	SESSAD de l'ADAPEI des Landes	ADAPEI  des Landes	515 R Renee Darriet	40000	Mont de Marsan	43.89778	-0.49160	05 58 85 25 60		77559848500313
 finess:400008249	handicap_enfants	SESSAD Saaas et Ssefs	Inst Regionale Sourds et Aveugles	902 Av Eloi Ducom	40000	Mont de Marsan	43.89094	-0.48616	05 58 06 93 31		78184263800194
 finess:400009098	ehpad	EHPAD Residence de Mâa	CIAS du Pays Tarusate	170 R des Alouettes	40370	Rion des Landes	43.93788	-0.92457	05 58 98 79 90		26400429200068
@@ -55,10 +55,10 @@ finess:400012522	hopital	CH de Mont-de-Marsan - Antenne Smur d'Aire-sur-l'Adour	
 finess:400013371	hopital	Hopital de Jour pour Adultes - Montfort	Chi Mont de Marsan et Pays des Sources	Av Jean Jaures	40380	Montfort en Chalosse	43.71038	-0.83512	05 58 05 20 23		26400428400016
 finess:400013389	hopital	Hopital de Jour pour Adultes - Aire sur Adour	Chi Mont de Marsan et Pays des Sources	929 Rte du Houga	40800	Aire sur l Adour	43.71355	-0.24907	05 58 05 20 12		26400428400016
 finess:400013397	hopital	Hdj - Site Saint Pierre du Mont	Chi Mont de Marsan et Pays des Sources	567 R de Saint Pierre	40280	St Pierre du Mont	43.87791	-0.49786	05 58 05 20 21		
-finess:400013405	hopital	Hopital de Jour - Accueil Ados - Mt de Marsan	Chi Mont de Marsan et Pays des Sources	17 R Lesbazeilles	40024	Mont de Marsan Cedex	43.89013	-0.49812	05 58 05 21 70		26400428400016
+finess:400013405	hopital	Hopital de Jour - Accueil Ados - Mt de Marsan	Chi Mont de Marsan et Pays des Sources	17 R Lesbazeilles	40024	Mont de Marsan	43.89013	-0.49812	05 58 05 21 70		26400428400016
 finess:400013595	ehpad	EHPAD Nouvielle	Chi Mont de Marsan et Pays des Sources	1188 Rte de Grenade sur Adour	40280	Bretagne de Marsan	43.84732	-0.45914	05 58 05 12 10		26400428400065
 finess:400013827	protection	Foyers Familiaux d'Hagetmau - Dax Esquirole	Association Foyer Familial de Hagetmau	113 R Pascal Duprat	40700	Hagetmau	43.65561	-0.59476	05 58 79 33 19		30621540100028
-finess:400013934	handicap_enfants	Ditep de Gascogne - Pole du Marsan	Association Renovation	63 Imp Joliot Curie	40281	St Pierre du Mont Cedex	43.87027	-0.48486	05 58 51 36 36		77558503700382
+finess:400013934	handicap_enfants	Ditep de Gascogne - Pole du Marsan	Association Renovation	63 Imp Joliot Curie	40281	St Pierre du Mont	43.87027	-0.48486	05 58 51 36 36		77558503700382
 finess:400013959	handicap_enfants	CAMSP Territoire des Landes - Antenne de Mont-de-Marsan	Centre Hospitalier Dax - Cote d'Argent	76 Imp Jf Campeyrot	40280	St Pierre du Mont	43.86476	-0.51720	05 58 35 65 20		26400332800095
 finess:400014072	hopital	Centre Montois de Psychiatrie Ambulatoire	Cmpa	61 Av de Portal	40280	St Pierre du Mont	43.88655	-0.52326	05 54 00 01 30		82262970500010
 finess:400014320	domicile	SAAD du CCAS Hagetmau	CCAS Hagetmau	132 Av du Marechal Leclerc	40700	Hagetmau	43.65584	-0.59626	05 58 05 78 00		26400117300089
@@ -89,7 +89,7 @@ finess:400016465	protection	MECS les Grenadiers	Algeei	61 R du Casse	40270	Grena
 finess:400016523	domicile	Saa Domitys les Craies Blanches	SARL Domitys Sud Ouest	6 R de la Croix Blanche	40000	Mont de Marsan	43.88938	-0.49789	05 54 73 08 00		51908340600255
 finess:400016564	domicile	Saa Villas Ginkgos les Amandiers	Villas Ginkgos les Amandiers	16 R Henri Duparc	40000	Mont de Marsan	43.89420	-0.50533	05 25 23 01 81		83335468100037
 finess:400016580	protection	Centre de Jour la Pyramide	L'Escale	1062 Che Peyre	40270	Castandet	43.79199	-0.38143			
-finess:400780227	handicap_enfants	Institut Medico Educ  du Centre Departemental de l'Enfanc	Conseil Departemental des Landes	2 R de la Jeunesse	40012	Mont de Marsan Cedex	43.90758	-0.46294	05 58 46 62 00		22400001800081
+finess:400780227	handicap_enfants	Institut Medico Educ  du Centre Departemental de l'Enfanc	Conseil Departemental des Landes	2 R de la Jeunesse	40012	Mont de Marsan	43.90758	-0.46294	05 58 46 62 00		22400001800081
 finess:400780250	hopital	Had Centre Nouvielle	Chi Mont de Marsan et Pays des Sources	Rte de Grenade	40280	Bretagne de Marsan	43.83302	-0.46874	05 58 05 12 10		26400428400073
 finess:400780367	hopital	Clinique Fsef Aire-sur-l'Adour	Fondation Sante Etudiants de France	2 R de  Prat	40800	Aire sur l Adour	43.70107	-0.26659	05 58 71 65 08		77568300600115
 finess:400780383	hopital	Smr Saint Louis	Association Missions Pere Cestac	396 R des Pelerins	40990	St Vincent de Paul	43.78390	-0.99025	05 58 55 99 00		49019250700062
@@ -101,12 +101,12 @@ finess:400780755	ehpad	EHPAD Maisons du Part'Age - Labastide d'Armagnac	EHPAD le
 finess:400780789	ehpad	EHPAD St Jacques	Maison de Retraite St Jacques	7 R Jean Darcet	40250	Mugron	43.74998	-0.74769	05 58 97 69 00		26400339300016
 finess:400780839	ehpad	EHPAD de Villeneuve de Marsan	EHPAD Public	205 All d'Haussez	40190	Villeneuve de Marsan	43.89372	-0.30818	05 58 45 89 89		26400334400019
 finess:400780854	ehpad	EHPAD Hestiadour	EHPAD Hestiadour	52 R du Champ du Bourg	40465	Pontonx sur l Adour	43.78860	-0.92941	05 58 57 20 58		26400353400023
-finess:400780920	handicap_adultes	EAM Foyer Majouraou	L'Autre Regard	475 Bd du Chemin Vert	40004	Mont de Marsan Cedex	43.88561	-0.47824	05 58 85 85 70		
-finess:400780938	ehpad	EHPAD Lesbaseilles	Chi Mont de Marsan et Pays des Sources	R Augustin Lesbazeilles	40024	Mont de Marsan Cedex	43.89027	-0.49917	05 58 05 12 70		26400428400057
+finess:400780920	handicap_adultes	EAM Foyer Majouraou	L'Autre Regard	475 Bd du Chemin Vert	40004	Mont de Marsan	43.88561	-0.47824	05 58 85 85 70		
+finess:400780938	ehpad	EHPAD Lesbaseilles	Chi Mont de Marsan et Pays des Sources	R Augustin Lesbazeilles	40024	Mont de Marsan	43.89027	-0.49917	05 58 05 12 70		26400428400057
 finess:400781233	ehpad	EHPAD du Cap de Gascogne	CIAS Chalosse Tursan	4 R Michel Montaigne	40500	St Sever	43.75570	-0.57657	05 58 76 41 80		26400437500038
 finess:400781274	ehpad	EHPAD les Peupliers	CIAS des Luys Amou	170 Av des Peupliers	40330	Amou	43.58884	-0.75118	05 58 89 00 62		20002296000021
 finess:400781282	ehpad	EHPAD Residence Saint Pierre	CIAS du Marsan	108 R Marie Curie	40280	St Pierre du Mont	43.88006	-0.52277	05 58 46 67 10		26400434200095
-finess:400781431	handicap_adultes	Etablissement & Service d'Aide par le Travail du Conte	ADAPEI  des Landes	369 R de la Ferme du Conte	40006	Mont de Marsan Cedex	43.89999	-0.46652	05 58 75 40 88		77559848500230
+finess:400781431	handicap_adultes	Etablissement & Service d'Aide par le Travail du Conte	ADAPEI  des Landes	369 R de la Ferme du Conte	40006	Mont de Marsan	43.89999	-0.46652	05 58 75 40 88		77559848500230
 finess:400781449	handicap_adultes	Appartements Foyer d'Hebergement pour Adultes Handicapes	ADAPEI  des Landes	2800 Rte du Houga	40000	Mont de Marsan	43.87238	-0.46312	05 58 85 40 21		77559848500065
 finess:400781589	protection	MECS les Acacias Asael	Asael Sauvegarde Action Educati Landes	1439 R de la Ferme Carboue	40000	Mont de Marsan	43.89820	-0.46127	05 58 45 95 37		78209932900420
 finess:400781688	domicile	SAAD ADMR Amou	Ass Locale ADMR  Amou	62 R du Moulin	40330	Amou	43.59311	-0.74871	05 58 89 24 75		31352518000029
@@ -122,12 +122,12 @@ finess:400786018	domicile	Service de Soins Infirmiers a Domicile d'Hagetmau	CIAS
 finess:400786117	domicile	Service de Soins Infirmiers a Domicile  Villeneuve de Marsan	EHPAD Public	205 All d'Haussez	40190	Villeneuve de Marsan	43.89372	-0.30818	05 58 45 89 24		26400334400035
 finess:400786141	domicile	Service de Soins Infirmiers a Domicile de Saint Sever	CIAS Chalosse Tursan	1 R du Bellocq	40500	St Sever	43.75894	-0.57106	05 58 76 41 41		26400437500053
 finess:400786174	handicap_adultes	Foyer d'Hebergement pour Adultes le Marcade	ADAPEI  des Landes	2800 Rte du Houga	40000	Mont de Marsan	43.87238	-0.46312	05 58 85 40 21		77559848500040
-finess:400786182	protection	Foyer du Centre Departemental de l'Enfance	Conseil Departemental des Landes	2 R de la Jeunesse	40012	Mont de Marsan Cedex	43.90758	-0.46294	05 58 46 62 20		22400001800065
+finess:400786182	protection	Foyer du Centre Departemental de l'Enfance	Conseil Departemental des Landes	2 R de la Jeunesse	40012	Mont de Marsan	43.90758	-0.46294	05 58 46 62 20		22400001800065
 finess:400786190	handicap_adultes	Foyer de Vie le Marcade	ADAPEI  des Landes	2800 Rte du Houga	40000	Mont de Marsan	43.87238	-0.46312	05 58 85 40 20		77559848500040
 finess:400786216	domicile	Service de Soins Infirmiers a Domicile de Mugron	Maison de Retraite St Jacques	7 R Jean Darcet	40250	Mugron	43.74998	-0.74769	05 58 97 69 00		
 finess:400786455	ehpad	EHPAD le Conte	Adgessa	875 Rte des Pyrenees	40360	Pomarez	43.62269	-0.82258	05 58 55 39 70		37892515000203
 finess:400787362	hopital	EHPAD - Unite de Soins de Longue Duree du CH de St-Sever	Centre Hospitalier de Saint Sever	3 R de la Guillerie	40500	St Sever	43.75707	-0.57169	05 58 76 45 45		26400331000010
-finess:400787396	ehpad	EHPAD du Marsan	CIAS du Marsan	54 R Vice Amiral Georges Gayral	40003	Mont de Marsan Cedex	43.89083	-0.50093	05 58 05 68 80		26400434200046
+finess:400787396	ehpad	EHPAD du Marsan	CIAS du Marsan	54 R Vice Amiral Georges Gayral	40003	Mont de Marsan	43.89083	-0.50093	05 58 05 68 80		26400434200046
 finess:400787537	protection	Centre Familial Cdef	Conseil Departemental des Landes	24 R de Vezelay	40500	St Sever	43.75168	-0.57824	05 58 46 16 16		22400001800065
 finess:400787727	domicile	SSIAD Coeur du Tursan	EHPAD Residence Coeur du Tursan	12 R Jean Moulin	40320	Geaune	43.64115	-0.38143	05 58 44 51 04		26400344300027
 finess:400787735	ehpad	EHPAD des Cent Marches	CIAS Terres de Chalosse	30 Av Jean Jaures	40380	Montfort en Chalosse	43.71025	-0.84001	05 58 56 49 00		20002384400034
@@ -137,14 +137,14 @@ finess:400789772	handicap_adultes	ESAT les Jardins de Noneres - Site 2	Conseil D
 finess:400790093	domicile	SAAD CIAS Pays Villeneuve Armagnac Landais	CIAS Pays Villeneuve Armagnac Landais	7 R de la Birole	40190	Villeneuve de Marsan	43.89431	-0.30852	05 58 93 07 90		20003673900049
 finess:400790630	domicile	Service de Soins Infirmiers a Domicile de Tartas	EHPAD	54 All Daret	40400	Tartas	43.83041	-0.80539	05 58 73 41 42		26400347600035
 finess:400790911	hopital	EHPAD - USLD Centre de Nouvielle CH de Mont-de-Marsan	Chi Mont de Marsan et Pays des Sources	Rte de Grenade	40280	Bretagne de Marsan	43.83302	-0.46874	05 58 05 10 10		26400428400065
-finess:400791190	handicap_adultes	Maison d'Accueil Specialisee Simone Signoret	CCAS de Mont de Marsan	187 Bd Jean Larrieu	40003	Mont de Marsan Cedex	43.88887	-0.48916	05 58 85 41 41		26400189200126
-finess:400791257	ehpad	EHPAD Jeanne Mauleon	CIAS du Marsan	532 Av de Noneres	40011	Mont de Marsan Cedex	43.89902	-0.50022	05 58 05 74 74		26400434200053
+finess:400791190	handicap_adultes	Maison d'Accueil Specialisee Simone Signoret	CCAS de Mont de Marsan	187 Bd Jean Larrieu	40003	Mont de Marsan	43.88887	-0.48916	05 58 85 41 41		26400189200126
+finess:400791257	ehpad	EHPAD Jeanne Mauleon	CIAS du Marsan	532 Av de Noneres	40011	Mont de Marsan	43.89902	-0.50022	05 58 05 74 74		26400434200053
 finess:400791406	domicile	SAAD ADMR Tartas	Ass Loc ADMR Tartas	44 All Marine	40400	Tartas	43.83168	-0.80984	05 58 73 82 69		32646393200037
 finess:640000402	hopital	Centre Hospitalier Orthez	Centre Hospitalier d'Orthez	R du Moulin	64300	Orthez	43.48461	-0.76997	05 59 69 70 70		26640548900011
-finess:640000410	hopital	Centre Hospitalier Oloron	Centre Hospitalier d'Oloron Ste Marie	Av Dr Fleming	64404	Oloron Ste Marie Cedex	43.19435	-0.60519	05 59 88 30 30		26640549700022
+finess:640000410	hopital	Centre Hospitalier Oloron	Centre Hospitalier d'Oloron Ste Marie	Av Dr Fleming	64404	Oloron Ste Marie	43.19435	-0.60519	05 59 88 30 30		26640549700022
 finess:640000428	hopital	Centre Hospitalier de Mauleon	Centre Hospitalier de Mauleon	4 Av de Treville	64130	Mauleon Soule	43.21796	-0.88947	05 59 28 79 00		26640550500014
-finess:640000436	hopital	Centre Hospitalier des Pyrenees	CH Pyrenees Pau  Psychiatrie	29 Av du General Leclerc	64039	Pau Cedex	43.30353	-0.33671	05 59 80 90 90		26640561200018
-finess:640000600	hopital	Centre Hospitalier de Pau	Centre Hospitalier de Pau	4 Bd Hauterive	64046	Pau Cedex	43.32420	-0.34627	05 59 92 48 48		26640552100110
+finess:640000436	hopital	Centre Hospitalier des Pyrenees	CH Pyrenees Pau  Psychiatrie	29 Av du General Leclerc	64039	Pau	43.30353	-0.33671	05 59 80 90 90		26640561200018
+finess:640000600	hopital	Centre Hospitalier de Pau	Centre Hospitalier de Pau	4 Bd Hauterive	64046	Pau	43.32420	-0.34627	05 59 92 48 48		26640552100110
 finess:640005393	hopital	Groupe de Radiotherapie et Oncologie des Pyrenees	SAS Grop	57 R Aristide Briand	64000	Pau	43.30481	-0.35939			97947661100012
 finess:640005500	handicap_enfants	SESSAD de l'IEM Hameau de Bellevue	Les Pep 64	1 Av de la Gare	64270	Salies de Bearn	43.47104	-0.93209	05 59 38 05 97		77563866100352
 finess:640005591	hopital	Etab Soins de Suite & Readaptation Clinea les Jeunes Chenes	SAS Emeis Cliniques	21 Av de l'Europe	64000	Pau	43.32789	-0.35276	05 59 02 19 20		30116075000578
@@ -275,7 +275,7 @@ finess:640023453	handicap_enfants	IME Hameau Bellevue	Les Pep 64	Av de la Gare	6
 finess:640780102	handicap_enfants	ITEP les Events	Association les Events	4 R du Saison	64190	Rivehaute	43.34420	-0.88068	05 59 38 67 17		32466640300013
 finess:640780904	hopital	Le Nid Bearnais - SSR Pediatrique	Croix Rouge Francaise	Bd Hauterive	64000	Pau	43.32400	-0.35343	05 59 06 45 22		77567227225717
 finess:640780938	hopital	Polyclinique Pau Pyrenees Site Marzet	Polyclinique Pau Pyrenees	40 Bd Alsace Lorraine	64000	Pau	43.30393	-0.36479	05 59 92 72 72		40803425400065
-finess:640780946	hopital	Polyclinique Pau Pyrenees Site Navarre	Polyclinique Pau Pyrenees	8 Bd Hauterive	64075	Pau Cedex	43.32412	-0.34992	05 59 14 54 54		40803425400040
+finess:640780946	hopital	Polyclinique Pau Pyrenees Site Navarre	Polyclinique Pau Pyrenees	8 Bd Hauterive	64075	Pau	43.32412	-0.34992	05 59 14 54 54		40803425400040
 finess:640781084	handicap_enfants	ITEP Gerard Forgues	Les Pep 64	4 Av du Pic du Midi	64800	Igon	43.16270	-0.23269	05 59 61 10 01		77563866100147
 finess:640781100	handicap_enfants	ITEP Craps	Craps	19 Av du Chateau d'Este	64000	Pau	43.30739	-0.37946	05 59 72 06 20		78230470300062
 finess:640781126	handicap_enfants	Iemfp le Hameau Bellevue	Les Pep 64	1 Av de la Gare	64270	Salies de Bearn	43.47104	-0.93209	05 59 38 05 97		77563866100154
@@ -305,12 +305,12 @@ finess:640782025	handicap_adultes	ESAT les Ateliers de Bidos	Adiaph	19 R Jean Ba
 finess:640782116	protection	Maison d'Enfants À Caractere Social Planterose	Ajir : Action Jeunesse Innovation et	9 R du Boulau	64400	Moumour	43.21349	-0.65338	05 59 39 23 73		77563824000025
 finess:640782124	ehpad	EHPAD Sainte Marie	Association  Saint Joseph	35 Av Peboue	64000	Pau	43.31125	-0.33162	05 59 02 71 65		78232557500036
 finess:640782363	ehpad	EHPAD Maison Lavigerie	Federation d'Entraide Sociale	22 Av Montilleul	64140	Billere	43.30899	-0.38394	05 59 13 08 20		48477648900052
-finess:640782504	protection	Foyer Educatif St Vincent de Paul	Oeuvre Protection Enfance& Adolescence	72 Av General Leclerc	64011	Pau Cedex	43.30323	-0.34951	05 59 30 56 99		34351287700055
+finess:640782504	protection	Foyer Educatif St Vincent de Paul	Oeuvre Protection Enfance& Adolescence	72 Av General Leclerc	64011	Pau	43.30323	-0.34951	05 59 30 56 99		34351287700055
 finess:640784013	protection	MECS Pyrenees  Actions Jeunesse	Ajir : Action Jeunesse Innovation et	18 R Louis Barthou	64110	Gelos	43.28437	-0.37548	05 59 06 07 67		77563824000058
 finess:640784088	protection	Foyer d'Ossau	Notre Dame de Charite du Bon Pasteur	34 R Deveria	64000	Pau	43.30438	-0.35852	05 59 80 11 11		31115796000015
 finess:640784187	handicap_adultes	Etab. & Service d'Aide par le Travail Bellevue	ADAPEI des Pyrenees Atlantiques	113 Che de Bellevue	64300	Baigts de Bearn	43.53417	-0.83965	05 59 65 33 02		77563873700442
 finess:640785382	ehpad	EHPAD de la Visitation	Centre Hospitalier d'Orthez	R du Moulin	64300	Orthez	43.48461	-0.76997	05 59 69 72 00		26640548900029
-finess:640785416	ehpad	EHPAD l'Age d'Or - CH d'Oloron	Centre Hospitalier d'Oloron Ste Marie	160 Av Dr Fleming	64404	Oloron Ste Marie Cedex	43.19435	-0.60519	05 59 89 65 00		26640549700030
+finess:640785416	ehpad	EHPAD l'Age d'Or - CH d'Oloron	Centre Hospitalier d'Oloron Ste Marie	160 Av Dr Fleming	64404	Oloron Ste Marie	43.19435	-0.60519	05 59 89 65 00		26640549700030
 finess:640785465	residence	Residence pour Personnes Agees de Morlaas	Centre Communal d'Action Sociale	Pl de la Bastide	64160	Morlaas	43.34732	-0.26195	05 59 33 00 60		26640386400017
 finess:640785549	ehpad	EHPAD Fondation Pomme	Association de la Fondation Pomme	43 Che des Ourtigous	64400	Oloron Ste Marie	43.19138	-0.59669	05 59 39 04 45		78232892600020
 finess:640785556	ehpad	EHPAD les Pyrenees	Chemins d'Esperance	24 R Montpensier	64000	Pau	43.30039	-0.37232	05 59 27 33 80		80826970800117
@@ -354,7 +354,7 @@ finess:640788352	domicile	SAAD du CCAS de Monein	CCAS Monein	28 R du Commerce	64
 finess:640788493	domicile	SAAD du CCAS Baigts de Bearn	CCAS de Baigts de Bearn	73 Pl de la Mairie	64300	Baigts de Bearn	43.51224	-0.83947	05 59 65 33 09		26640082900013
 finess:640789111	handicap_adultes	Foyer d'Hebergement Bellevue	ADAPEI des Pyrenees Atlantiques	113 Che de Bellevue	64300	Baigts de Bearn	43.53417	-0.83965	05 59 65 33 02		77563873700137
 finess:640789129	domicile	SAAD ADMR de Nay Ouest	ADMR de Nay Ouest	8 Crs Pasteur	64800	Nay	43.18004	-0.25740	05 59 13 02 73		33049451900037
-finess:640789137	domicile	SAAD CCAS de Pau	CCAS de Pau	1 Pl Samuel de Lestapis	64002	Pau Cedex	43.29941	-0.36754	05 59 27 67 31		26640425000158
+finess:640789137	domicile	SAAD CCAS de Pau	CCAS de Pau	1 Pl Samuel de Lestapis	64002	Pau	43.29941	-0.36754	05 59 27 67 31		26640425000158
 finess:640789152	domicile	Saa du CIAS de la Vallee d'Ossau	CIAS de la Vallee d'Ossau	8 Av d'Ossau	64260	Arudy	43.10171	-0.42689	05 59 05 76 79		20009421700037
 finess:640789426	hopital	Clinique de l'Ossau	SAS les Acacias	33 Rte de Pau	64290	Gan	43.25318	-0.39194	05 59 98 33 32		37765527900018
 finess:640789533	residence	Résidence Autonomie Joséphine Baker	CCAS de Pau	8 Rue de Lajus	64000	Pau	43.28957	-0.37886	05 59 30 43 11		26640425000216
@@ -374,10 +374,10 @@ finess:640790622	handicap_adultes	EANM les Vallees	Adiaph	Za Camou	64400	Bidos	4
 finess:640790861	hopital	Hj - Cmp - Cmpea - Cattp - Nay	CH Pyrenees Pau  Psychiatrie	Pl Berchon	64800	Nay	43.18062	-0.26129	05 59 80 75 60		26640561200273
 finess:640791075	protection	Acc. Meres Enfants du Bearn	Centre Departemental Enfance & Famille	20 Che du Lanot	64140	Lons	43.32422	-0.40260	05 59 80 71 34		22640001800074
 finess:640791885	domicile	Service de Soins Infirmiers a Domicile de l'Asiad	Asiad du Bearn des Gaves	3 R du Vieux Lavoir	64390	Sauveterre de Bearn	43.39940	-0.94135	05 59 38 95 37		33169068500051
-finess:640791893	hopital	USLD Nouste Maysou	Centre Hospitalier de Pau	4 Bd Hauterive	64046	Pau Cedex	43.32420	-0.34627	05 59 92 48 48		26640552100169
+finess:640791893	hopital	USLD Nouste Maysou	Centre Hospitalier de Pau	4 Bd Hauterive	64046	Pau	43.32420	-0.34627	05 59 92 48 48		26640552100169
 finess:640791943	ehpad	EHPAD du Centre Hospitalier de Mauleon	Centre Hospitalier de Mauleon	4 Av de Treville	64130	Mauleon Soule	43.21796	-0.88947	05 59 28 79 00		26640550500014
 finess:640791950	ehpad	EHPAD des Ets de Coulomme	Hecia Sud Aquitaine	14 R Yan Dou Sabalot	64390	Sauveterre de Bearn	43.40381	-0.93145	05 59 38 79 79		78210168700039
-finess:640791984	hopital	USLD du CH d'Orthez	Centre Hospitalier d'Orthez	R du Moulin	64301	Orthez Cedex	43.48461	-0.76997	05 59 69 70 70		26640548900052
+finess:640791984	hopital	USLD du CH d'Orthez	Centre Hospitalier d'Orthez	R du Moulin	64301	Orthez	43.48461	-0.76997	05 59 69 70 70		26640548900052
 finess:640792016	hopital	EHPAD - USLD du CH d'Oloron-Sainte-Marie	Centre Hospitalier d'Oloron Ste Marie	Av Alexandre Fleming	64400	Oloron Ste Marie	43.19659	-0.61827	05 59 88 30 30		26640549700055
 finess:640792222	domicile	Service de Soins Infirmiers a Domicile de Theze	Pap  15	R des Pyrenees	64450	Theze	43.47303	-0.34462	05 59 04 30 40		33769405300014
 finess:640792230	domicile	Service de Soins Infirmiers a Domicile des 2 Rives du Gave	Association des 2 Rives du Gave	22 Imp du Lagoin	64320	Aressy	43.27825	-0.32025	05 59 06 66 94		33531015700011
@@ -426,7 +426,7 @@ finess:640797023	handicap_adultes	EANM Maison Cordeya	Les Pep 64	22 R du Goundet
 finess:640797114	domicile	Service de Soins Infirmiers a Domicile a Case	Association a Case	113 Av Pierre Mendes France	64300	Orthez	43.47912	-0.75071	05 59 69 26 51		38980432900024
 finess:640797171	domicile	Service de Soins Infirmiers a Domicile de Gan	Association Service Soins Infirmiers	14 R Gaston de Foix	64290	Gan	43.21966	-0.38218	05 59 21 68 49		44831775000041
 finess:640797221	domicile	Service de Soins Infirmiers a Domicile de Lasseube	Ass Prof Lib Sante du Haut Bearn	R de la Republique	64290	Lasseube	43.22088	-0.47754	05 59 04 25 24		34949813900048
-finess:650000045	hopital	Centre Hospitalier Tarbes Lourdes Site Lourdes	CH Tarbes Lourdes	2 Av Alexandre Marqui	65107	Lourdes Cedex	43.09988	-0.04530	05 62 42 42 42		26650018000200
+finess:650000045	hopital	Centre Hospitalier Tarbes Lourdes Site Lourdes	CH Tarbes Lourdes	2 Av Alexandre Marqui	65107	Lourdes	43.09988	-0.04530	05 62 42 42 42		26650018000200
 finess:650000995	handicap_adultes	ESAT APF les 7 Vallees Argeles Gazost	APF France Handicap	3 Av de Pierre de Coubertin	65400	Argeles Gazost	43.00043	-0.09621	06 80 62 37 19		77568873210409
 finess:650001571	ehpad	EHPAD la Pastourelle a Lourdes	Residence la Pastourelle	34 R de Langelle	65100	Lourdes	43.09693	-0.04222	05 62 94 26 55		38275044600025
 finess:650004088	handicap_adultes	Foyer de Vie a Madiran	Asei	58 Rte du Vignoble	65700	Madiran	43.54503	-0.05527	05 62 31 99 30		
@@ -441,7 +441,7 @@ finess:650005200	ehpad	EHPAD les Balcons du Hautacam Argeles-Gazost Res. Canarie
 finess:650005705	handicap_adultes	Etablissement Public d'Accompagnement et de Soins des H. Pyr	Epas 65	16 R Castelle	65700	Castelnau Riviere Basse	43.58328	-0.02628	05 62 31 99 00		20006733800018
 finess:650005713	handicap_adultes	Foyer d'Hebergement de l'Epas	Epas 65	16 R de la Castelle	65700	Castelnau Riviere Basse	43.58328	-0.02628	05 62 31 99 00		
 finess:650005846	domicile	SAAD ADMR de l'Ouest du Canton d'Ossun	ADMR de l'Ouest du Canton d'Ossun	2 R Richelieu	65380	Ossun	43.18348	-0.02772	05 62 32 82 22		52426431400013
-finess:650006638	hopital	SSR Site Labastide CH Tarbes Lourdes	CH Tarbes Lourdes	Che de Labastide	65107	Lourdes Cedex	43.10205	-0.05236	05 62 42 40 17		26650018000234
+finess:650006638	hopital	SSR Site Labastide CH Tarbes Lourdes	CH Tarbes Lourdes	Che de Labastide	65107	Lourdes	43.10205	-0.05236	05 62 42 40 17		26650018000234
 finess:650006661	handicap_adultes	Foyer de Vie Las Neous	ADAPEI Hautes-Pyrenees	Che de Saint Pauly	65100	Lourdes	43.10835	-0.06232	05 62 94 94 48		
 finess:650006737	domicile	Saa Lourdeservices	SAS Lourdeservices	23 Av du General Leclerc	65100	Lourdes	43.09394	-0.04336	05 62 32 64 12		85186534500025
 finess:650006745	domicile	Saa Cap'Services Amely	SAS Cap Services	19 Av General Baron Maransin	65100	Lourdes	43.09724	-0.04559	06 45 45 05 71		81954063400063
@@ -1058,7 +1058,7 @@ mairie:d3ddcaf5-14b4-4106-bc09-25795761100a	mairie	Mairie de Louer		37 route du 
 mairie:d3e06669-08d0-44d3-a345-55a012e0e40a	mairie	Mairie de Ribarrouy		13 chemin de la mairie	64330	Ribarrouy	43.52350	-0.27227	05 59 04 91 08	mairie.ribarrouy@orange.fr	21640464000015
 mairie:d47ef713-32c9-4b2d-be28-1eb15caaa9b5	mairie	Mairie de Lamothe		25 impasse des Érables	40250	Lamothe	43.79115	-0.65397	05 58 76 13 00	mairie-de-lamothe@wanadoo.fr	21400143000013
 mairie:d4a2e2fc-3d70-46be-bd4a-38fac0c1bee8	mairie	Mairie de Alçay-Alçabéhéty-Sunharette		Le Bourg	64470	Alçay-Alçabéhéty-Sunharette	43.09403	-0.91144	05 59 28 58 70	mairie@alcay.fr	21640015000019
-mairie:d5a509b3-ed23-4d7b-a269-447684f2fce3	mairie	Mairie de Orthez		1 place d'Armes	64301	Orthez Cedex	43.48807	-0.77402	05 59 69 00 83	accueil@mairie-orthez.fr	21640430100014
+mairie:d5a509b3-ed23-4d7b-a269-447684f2fce3	mairie	Mairie de Orthez		1 place d'Armes	64301	Orthez	43.48807	-0.77402	05 59 69 00 83	accueil@mairie-orthez.fr	21640430100014
 mairie:d62e3ba8-8a5e-44e3-8122-029aea0a533b	mairie	Mairie de Artigueloutan		4 rue de la Mairie	64420	Artigueloutan	43.27380	-0.24577	05 59 81 70 01	mairie@artigueloutan.fr	21640059800019
 mairie:d71493a8-a994-4e1f-b2a7-f8825ae9cf52	mairie	Mairie de Lespourcy		8 route de Baleix	64160	Lespourcy	43.36205	-0.15088	05 59 68 37 77	mairie.lespourcy@sfr.fr	21640338600016
 mairie:d7917657-5c25-4699-b845-f85a488999bc	mairie	Mairie de Arsague		2 place Jean-Marc Bordenave	40330	Arsague	43.58708	-0.79414	05 58 89 31 90	mairie.arsague@wanadoo.fr	21400011900013

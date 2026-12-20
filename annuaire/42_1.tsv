@@ -19,7 +19,7 @@ finess:090002916	residence	Etablissement pour Personnes Agees Autonomes Villa le
 finess:090002932	hopital	Hj Adult-Ssc Saint Girons	CH Ariege Couserans	49 R Joseph Pujol	09200	St Girons	42.98295	1.14417			26090016200256
 finess:090002940	ehpad	Puv l'Oustal	Association la Lausada		09600	La Bastide sur l Hers	42.95629	1.91051	05 61 01 43 96		31719552700021
 finess:090003799	hopital	Hj Ea-Ssc l'Herm	CH Ariege Couserans	La Vergniere	09000	L Herm	42.97774	1.67346			26090016200330
-finess:090003823	hopital	Unite de Soins de Longue Duree St Lizier CH Ariege Couserans	CH Ariege Couserans	Bd Noel Peyrevidal	09201	St Girons Cedex	42.98273	1.14721	05 61 96 21 97		26090016200033
+finess:090003823	hopital	Unite de Soins de Longue Duree St Lizier CH Ariege Couserans	CH Ariege Couserans	Bd Noel Peyrevidal	09201	St Girons	42.98273	1.14721	05 61 96 21 97		26090016200033
 finess:090004094	protection	Disp.Accueil Evalu Orient. Mineurs Isoles Etrangers Seva 09	Anras	Hameau de Reins	09000	Foix	42.96404	1.60537	05 34 67 15 39		30587411700792
 finess:090004102	protection	Disp.Accueil Evalu Orient. Mineurs Isoles Etrangers Saho 09	Ad Pep 09	Hameau du Reins	09000	Foix	42.96404	1.60537	05 67 64 44 59		30524289300082
 finess:090004136	domicile	SAD Service a Dom Lavelanet	Service À Dom	6 R Jean Jaures	09300	Lavelanet	42.93249	1.84760	05 61 01 22 53	lavelanet@service-a-dom.fr	
@@ -66,7 +66,7 @@ finess:090783952	domicile	SSIAD CH Lavelanet	Chiva	Prairie de Madame	09300	Lavel
 finess:090783994	handicap_adultes	Etabl et Serv d'Aide par le Travail a Caractere Industriel	Epms la Vergniere	71 R Jean Jaures	09300	Lavelanet	42.92985	1.84428	05 61 03 61 50		26090022000021
 finess:090784117	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Ass. Ariege Assistance	3 R Principale	09250	Luzenac	42.76162	1.76127	05 61 64 42 10		77665630800041
 finess:090784265	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes	APAJH 09	39 Av Henri Bernere	09200	St Girons	42.99138	1.14316	05 61 04 85 95		32912211300130
-finess:090784356	handicap_enfants	Institut Therap Educ Pedagog de la Vergniere	Epms la Vergniere	Cht de la Vergniere	09004	Foix Cedex	42.96404	1.60537	05 34 09 84 04		26090022000047
+finess:090784356	handicap_enfants	Institut Therap Educ Pedagog de la Vergniere	Epms la Vergniere	Cht de la Vergniere	09004	Foix	42.96404	1.60537	05 34 09 84 04		26090022000047
 finess:090784372	handicap_enfants	ITEP Apajh09	APAJH 09	R Pierre Brossolette	09200	St Girons	42.98014	1.15321	05 61 66 18 18		32912211300320
 finess:090784935	hopital	USLD Chiva Site Pays d'Olmes Lavelanet	Chiva	1 Rue Catherine de Caulet	09300	Lavelanet	42.93175	1.85089			
 finess:110002896	residence	Residence Autonomie la Mariapolis	Assoc Al Pe Dal Foc	1 R Petite Versane	11340	Belcaire	42.81736	1.96341	04 68 20 72 62		33967948200028

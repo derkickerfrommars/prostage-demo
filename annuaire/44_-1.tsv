@@ -1,10 +1,10 @@
 finess:330000217	hopital	Maison de Sante Marie Galene Assoc des Dames du Calvaire	Maison de Sante Marie Galene	30 R Kleber	33200	Bordeaux	44.82915	-0.56996	05 57 22 25 57		78187582800019
-finess:330000332	hopital	Hopital Suburbain du Bouscat	Hopital Suburbain	97 Av Georges Clemenceau	33491	Le Bouscat Cedex	44.86727	-0.61787	05 56 42 49 49		33785791600015
-finess:330000340	hopital	Msp Bordeaux Bagatelle	Fondation Msp Bagatelle	201 R Robespierre	33401	Talence Cedex	44.80866	-0.57641	05 57 12 34 56		78202130700015
-finess:330000589	hopital	CH Sud Gironde Langon-la Reole - Site Langon	CH Sud Gironde Langon-la Reole	R Paul Langevin	33212	Langon Cedex	44.54386	-0.24344	05 56 76 57 57		20002309100081
-finess:330000597	hopital	CH Sud Gironde Langon-la Reole - Site la Reole	CH Sud Gironde Langon-la Reole	Pl Saint Michel	33192	La Reole Cedex	44.58450	-0.03898	05 56 76 57 57		20002309100016
-finess:330000605	hopital	Centre Hospitalier Robert Boulin-Libourne	Centre Hospitalier de Libourne	112 R de la Marne	33505	Libourne Cedex	44.91940	-0.22974	05 57 55 34 34		26330565800019
-finess:330000639	hopital	Centre Hospitalier Charles Perrens	CH Charles Perrens	121 R de la Bechade	33076	Bordeaux Cedex	44.82362	-0.60027	05 56 56 34 34		26330584900014
+finess:330000332	hopital	Hopital Suburbain du Bouscat	Hopital Suburbain	97 Av Georges Clemenceau	33491	Le Bouscat	44.86727	-0.61787	05 56 42 49 49		33785791600015
+finess:330000340	hopital	Msp Bordeaux Bagatelle	Fondation Msp Bagatelle	201 R Robespierre	33401	Talence	44.80866	-0.57641	05 57 12 34 56		78202130700015
+finess:330000589	hopital	CH Sud Gironde Langon-la Reole - Site Langon	CH Sud Gironde Langon-la Reole	R Paul Langevin	33212	Langon	44.54386	-0.24344	05 56 76 57 57		20002309100081
+finess:330000597	hopital	CH Sud Gironde Langon-la Reole - Site la Reole	CH Sud Gironde Langon-la Reole	Pl Saint Michel	33192	La Reole	44.58450	-0.03898	05 56 76 57 57		20002309100016
+finess:330000605	hopital	Centre Hospitalier Robert Boulin-Libourne	Centre Hospitalier de Libourne	112 R de la Marne	33505	Libourne	44.91940	-0.22974	05 57 55 34 34		26330565800019
+finess:330000639	hopital	Centre Hospitalier Charles Perrens	CH Charles Perrens	121 R de la Bechade	33076	Bordeaux	44.82362	-0.60027	05 56 56 34 34		26330584900014
 finess:330000647	hopital	Centre Hospitalier de Cadillac	Centre Hospitalier de Cadillac	89 R Cazeaux-Cazalet	33410	Cadillac	44.63492	-0.31779	05 56 76 54 00		26330585600019
 finess:330005182	hopital	USLD de l'Espass de Podensac	Espass de Podensac	5 All Georges Montel	33720	Podensac	44.65363	-0.35771	05 56 76 55 00		26330566600012
 finess:330007451	handicap_enfants	SESSAD Entre-Deux Mers	Association Renovation	12 Pl du 19 Mars 1962	33760	Frontenac	44.73834	-0.16343	05 56 23 52 87		77558503700689
@@ -28,7 +28,7 @@ finess:330014499	domicile	Service de Soins Infirmiers a Domicile Anfasiad	Associ
 finess:330014648	residence	Maison Accueil en Milieu Rural Pr Personnes Agees Cantelanne	CCAS de Captieux	17 R de Maillas	33840	Captieux	44.28665	-0.25599	05 56 65 69 66		26330094900025
 finess:330014689	handicap_enfants	SESSAD Est Gironde	Association Renovation	9 R Jules Ferry	33350	Castillon la Bataille	44.85312	-0.04555	05 57 40 01 01		77558503700606
 finess:330014739	handicap_enfants	SESSAD Macanan	Oreag	5 Che de la Croix d'Ardit	33270	Bouliac	44.80466	-0.50198	05 56 20 51 53		78182818100029
-finess:330014978	handicap_enfants	Centre pour Enfants et Adolescents Polyhandicapés la Réole	CH Sud Gironde Langon-la Reole	Pl Saint Michel	33192	La Reole Cedex	44.58450	-0.03898	05 56 61 52 45		20002309100065
+finess:330014978	handicap_enfants	Centre pour Enfants et Adolescents Polyhandicapés la Réole	CH Sud Gironde Langon-la Reole	Pl Saint Michel	33192	La Reole	44.58450	-0.03898	05 56 61 52 45		20002309100065
 finess:330015058	handicap_adultes	Etab. & Service d'Aide par le Travail de Bassens	Adiaph	24 R Franklin	33530	Bassens	44.89187	-0.52624	05 56 38 37 37		77558499800147
 finess:330017179	ehpad	EHPAD Simone de Beauvoir	CCAS de St Medard en Jalles	29 All du Preuilha	33160	St Medard en Jalles	44.89571	-0.70465	05 56 70 13 63		26330440400027
 finess:330017559	handicap_enfants	Jardin d'Enfants Specialise Clair de Lune	Inst Regionale Sourds et Aveugles	302 Avenue Aristide Briand	33700	Merignac	44.82470	-0.64643	05 56 47 59 25		78184263800061
@@ -42,7 +42,7 @@ finess:330019498	handicap_adultes	Foyer Occupationnel Residence  Jean Riviere	Ad
 finess:330020439	handicap_adultes	EANM de Martignas	ADAPEI	Av Marechal Lattre de Tassigny	33127	Martignas sur Jalle	44.83685	-0.77268	05 56 33 69 50		77558500300772
 finess:330020488	handicap_adultes	Centre d'Activite du Parc	ADAPEI	31 R de l'Ecole Normale	33200	Bordeaux	44.84745	-0.60072	05 56 17 10 22		77558500300616
 finess:330020629	ehpad	EHPAD le Doyenne de Langon	Association les Doyennes	91 Crs Mal de Lattre de Tassigny	33210	Langon	44.54629	-0.24374	05 57 98 27 90		49198625300038
-finess:330020678	ehpad	EHPAD Residence le Bois de Loret	Fondation Partage et Vie	30 R Clement Ader	33152	Cenon Cedex	44.85631	-0.50888	05 56 67 95 95		43997564001739
+finess:330020678	ehpad	EHPAD Residence le Bois de Loret	Fondation Partage et Vie	30 R Clement Ader	33152	Cenon	44.85631	-0.50888	05 56 67 95 95		43997564001739
 finess:330020819	ehpad	EHPAD le Moulin de Jeanne	SAS Moulin de Saint Loubes	29 R du Moulin Rouge	33450	St Loubes	44.90483	-0.42856	05 56 78 99 20		48286975700021
 finess:330020918	ehpad	EHPAD les Jardins d'Ombeline	SA Emeis - Siege Social	24 R Racine	33560	Carbon Blanc	44.90816	-0.49699	05 57 30 89 00		40125156602382
 finess:330021049	ehpad	EHPAD la Memoire des Ailes	Ass. Educative d'Insertion Sociale	5 R Elise Deroche	33380	Marcheprime	44.70050	-0.84923	05 56 94 43 00		51192189200069
@@ -68,13 +68,13 @@ finess:330025149	ehpad	EHPAD Louise Michel	Fondation Erik & Odette Bocke	4 R Lou
 finess:330025198	ehpad	EHPAD les Parenteles	Les Parenteles de Merignac	65 Av de l'Alouette	33700	Merignac	44.82412	-0.66151	05 56 05 50 00		79883259800014
 finess:330025529	handicap_adultes	ESAT Trisomie 21	Trisomie 21 Aquitaine	70 Av des Pyrenees	33140	Villenave d Ornon	44.77017	-0.56388	05 57 99 09 80		75163123500106
 finess:330025628	ehpad	EHPAD Residence Aime Cesaire	Colisee France	20 R du Professeur Lannelongue	33300	Bordeaux	44.86777	-0.57290	05 57 01 66 00		48008096900409
-finess:330025768	handicap_adultes	Maison d'Accueil Spécialisé-CH Sud Gironde Langon-la Reole	CH Sud Gironde Langon-la Reole	Pl Saint-Michel	33192	La Reole Cedex	44.58450	-0.03898	05 56 61 53 36		20002309100073
+finess:330025768	handicap_adultes	Maison d'Accueil Spécialisé-CH Sud Gironde Langon-la Reole	CH Sud Gironde Langon-la Reole	Pl Saint-Michel	33192	La Reole	44.58450	-0.03898	05 56 61 53 36		20002309100073
 finess:330026089	domicile	SSIAD Asgasd	Asgasd	18 Pl des Tilleuls	33490	Caudrot	44.57675	-0.14341	05 56 62 75 00		33392634300018
 finess:330026188	handicap_adultes	EANM du Cypressat	Association Edea	12 R Dumune	33150	Cenon	44.84725	-0.52859	05 56 67 70 05		78203081100098
 finess:330026279	ehpad	EHPAD le Platane du Grand Parc	Association les Doyennes	17 R des Generaux Duche	33300	Bordeaux	44.85739	-0.58176	05 56 14 16 30		49198625300046
 finess:330026428	ehpad	EHPAD le Parc des Oliviers	SAS Aquila le Parc des Oliviers	61 R de Vassivey	33290	Parempuyre	44.95130	-0.60116	05 56 15 40 51		51058723100026
 finess:330026618	ehpad	EHPAD les Pilets	Fondation Erik & Odette Bocke	2 All des Pignots	33380	Biganos	44.64901	-0.95233	05 56 03 00 10		31710026100039
-finess:330026709	domicile	SAAD GCSMS de la Presqu'Ile	GCSMS de la Presqu'Ile	7 Av de la Liberation	33305	Lormont Cedex	44.87244	-0.52007	05 57 77 63 60		13000489800024
+finess:330026709	domicile	SAAD GCSMS de la Presqu'Ile	GCSMS de la Presqu'Ile	7 Av de la Liberation	33305	Lormont	44.87244	-0.52007	05 57 77 63 60		13000489800024
 finess:330026949	domicile	SAAD Soins Sante a Domicile - Begles	Soins Sante Domicile	80 R Chevalier de la Barre	33130	Begles	44.80331	-0.54648	05 56 85 99 00		32445481800018
 finess:330027319	domicile	SAAD Coup d'Pouce 33	Coup d'Pouce 33	59 R Monsarrat	33800	Bordeaux	44.82099	-0.57562	05 57 95 83 49		49094379200039
 finess:330027749	domicile	Service de Soins Infirmiers a Domicile Agir a Domicile	Association Agir a Domicile	21 Rte de Casteljaloux	33690	Grignols	44.38651	-0.04303	05 56 25 29 13		51840519600032
@@ -101,7 +101,7 @@ finess:330043878	handicap_enfants	SESSAD Autisme Bassin d'Arcachon	ADAPEI	13 Rte
 finess:330043928	handicap_enfants	SESSAD Pro Metropole	ADAPEI	10 R des Saules	33130	Begles	44.81580	-0.54994	05 56 52 71 08		77558500300848
 finess:330044348	domicile	SAAD Anfasiad Galgon	Association Anfasiad	42 Av Fernand Pillot	33133	Galgon	44.99046	-0.27181	05 57 55 14 57		48014691900018
 finess:330048018	hopital	Hj Cmp Cmpea Merignac	CH Charles Perrens	3 R du Jard	33700	Merignac	44.84047	-0.63963	05 56 10 18 27		26330584900360
-finess:330048109	hopital	Hopital de Jour de Psychiatrie Perinatale	CH Charles Perrens	Pl Amelie Raba Leon	33076	Bordeaux Cedex	44.83039	-0.60313	05 57 82 19 10		
+finess:330048109	hopital	Hopital de Jour de Psychiatrie Perinatale	CH Charles Perrens	Pl Amelie Raba Leon	33076	Bordeaux	44.83039	-0.60313	05 57 82 19 10		
 finess:330050618	handicap_adultes	Residence Luis Daney - FAM Irsa	Inst Regionale Sourds et Aveugles	21 Av de Kaolack	33700	Merignac	44.82304	-0.66451	05 47 50 12 74		78184263800178
 finess:330050659	handicap_adultes	FAM les Fontaines de Monjous	Btp Residences Medico-Sociales	9 R des Fontaines de Monjous	33170	Gradignan	44.77505	-0.60345	05 57 35 28 28		48841184400027
 finess:330050709	handicap_adultes	FAM de la Residence Jean Riviere	Adiaph	2 R de Neptune	33360	Carignan de Bordeaux	44.81748	-0.47772	05 56 78 30 68		77558499800154
@@ -136,7 +136,7 @@ finess:330055757	hopital	Centre Psychotherapeutique de Caychac	CH Charles Perren
 finess:330055799	ehpad	EHPAD la Belle Isle	Centre Hospitalier de Libourne	70 R des Reaux	33500	Libourne	44.89843	-0.22801	05 57 55 34 34		26330565800043
 finess:330055864	domicile	SAAD Unadev Sud Ouest	Union des Aveugles du Sud Ouest Unadev	12 R de Cursol	33000	Bordeaux	44.83492	-0.57604	05 56 90 02 97		78184684500035
 finess:330055963	domicile	Saa Reso Emplois a Domicile	Reso Emplois a Domicile	39 R Hermitage de l'Hippodrome	33320	Eysines	44.87257	-0.63488	05 56 15 91 88		41749318600023
-finess:330056094	handicap_adultes	EAM la Reole	CH Sud Gironde Langon-la Reole	Pl Saint Michel	33192	La Reole Cedex	44.58450	-0.03898	05 56 71 74 00		20002309100057
+finess:330056094	handicap_adultes	EAM la Reole	CH Sud Gironde Langon-la Reole	Pl Saint Michel	33192	La Reole	44.58450	-0.03898	05 56 71 74 00		20002309100057
 finess:330056102	handicap_enfants	SESSAD Sud Gironde	Association Renovation	45 Crs du General Leclerc	33210	Langon	44.55445	-0.25005	05 56 63 46 30		77558503700697
 finess:330056144	handicap_enfants	SESSAD Saute Mouton	Association Institut Don Bosco	19 R Henry de Montherlant	33400	Talence	44.79623	-0.58147	05 56 02 70 74		78190352100065
 finess:330056185	domicile	SAAD Adomi Begles	Adomi	80 R Chevalier de la Barre	33130	Begles	44.80331	-0.54648	05 56 85 99 00		42006236600042
@@ -148,7 +148,7 @@ finess:330056748	ehpad	EHPAD les Jardins de Leysotte	Les Jardins de Leysotte	126
 finess:330056771	handicap_enfants	SESSAD de Trisomie 21 Nouvelle Aquitaine	Trisomie 21 Aquitaine	70 Av des Pyrenees	33140	Villenave d Ornon	44.77017	-0.56388	05 57 99 09 81		75163123500056
 finess:330056870	domicile	SAAD Aafp	Association Aide Familiale Populaire	9 R Montgolfier	33700	Merignac	44.85502	-0.65311	05 56 43 26 94		78177430200058
 finess:330057076	ehpad	EHPAD Anna Hamilton (P)	Fondation Msp Bagatelle	3 R du 19 Mars 1962	33760	Targon	44.73461	-0.25715	05 56 23 46 23		78202130700098
-finess:330057142	handicap_adultes	Etablissement d'Accueil Medicalise les Lilas	Hapogys	6 R Jean Zay	33305	Lormont Cedex	44.87741	-0.51604	05 57 30 65 00		78188037200078
+finess:330057142	handicap_adultes	Etablissement d'Accueil Medicalise les Lilas	Hapogys	6 R Jean Zay	33305	Lormont	44.87741	-0.51604	05 57 30 65 00		78188037200078
 finess:330057183	handicap_adultes	Centre Occupationnel de Jour	A.F.T.C.  Avenir	61 Av Emile Counord	33000	Bordeaux	44.85706	-0.57481	05 57 87 62 51		42180954200028
 finess:330057290	handicap_adultes	Unite d'Hebergement les Tourelles	ADAPEI	3 R de Malagenne	33290	Blanquefort	44.90630	-0.63668	05 56 35 88 99		77558500300558
 finess:330057472	protection	MECS Godard Saint Ferdinand	Ass. Educative d'Insertion Sociale	14 R Carton	33200	Bordeaux	44.85774	-0.63188	05 56 12 89 95		51192189200044
@@ -170,7 +170,7 @@ finess:330058561	handicap_enfants	SESSAD Grand Barail	Ass. Educative d'Insertion
 finess:330058595	handicap_adultes	Foyer Accueil Medicalise Chateau Sauvage	Association Laïque le Prado	8 Av Robert Clave	33600	Pessac	44.79148	-0.65134	05 56 56 69 40		77558666200477
 finess:330058603	hopital	Esap la Rencontre	Fondation John Bost	291 R Frederic Sevene	33400	Talence	44.80695	-0.57666	05 57 97 49 80		78166960100275
 finess:330058611	hopital	Hj Adultes la Riviere Bleue	Centre Hospitalier de Cadillac	119 Av du Marechal Leclerc	33130	Begles	44.80977	-0.54206	05 56 85 19 10		
-finess:330058702	hopital	Msp Bagatelle Site Robert Picqué	Fondation Msp Bagatelle	351 Rte de Toulouse	33882	Villenave d Ornon Cedex	44.79941	-0.56984			78202130700130
+finess:330058702	hopital	Msp Bagatelle Site Robert Picqué	Fondation Msp Bagatelle	351 Rte de Toulouse	33882	Villenave d Ornon	44.79941	-0.56984			78202130700130
 finess:330058751	handicap_enfants	SESSAD l'Estape	ADAPEI	11 R de Verdun	33490	St Macaire	44.56654	-0.22806	05 57 31 00 28		77558500300921
 finess:330058926	handicap_adultes	Logement Foyer pour Adultes Handicapes	ADAPEI	11 R Paulette Sauboua	33130	Begles	44.80940	-0.54643	05 56 11 11 11		77558500301010
 finess:330058959	domicile	SAAD Azae Bordeaux Nord	A2micile Region Sud	13 R Bothiron	33290	Blanquefort	44.90783	-0.63875	05 56 58 72 20		52756104700368
@@ -192,8 +192,8 @@ finess:330060070	handicap_adultes	ESAT Hors Murs	APAJH  Ad 33		33500	Libourne	44
 finess:330060138	handicap_enfants	SESSAD Pro Bordeaux Metropole	APAJH  Ad 33	272 Bd President Wilson	33000	Bordeaux	44.84888	-0.59695	05 56 01 42 84		78196349100522
 finess:330060229	domicile	Saa Domitys le Millesime	SARL Domitys Sud Ouest	10 R Henri Salmide	33300	Bordeaux	44.86608	-0.55082	05 57 01 58 00		51908340600123
 finess:330060351	hopital	Centre d'Oncologie et de Radiotherapie Tivoli	Estiv	220 R Mandron	33000	Bordeaux	44.85740	-0.58711			98482441700013
-finess:330060369	hopital	CH Charles Perrens - Site Pellegrin	CH Charles Perrens	Pl Amelie Raba Leon	33076	Bordeaux Cedex	44.83039	-0.60313			26330584900196
-finess:330060377	hopital	Aquitaine Kt - Site Hp Saint Martin	Scm Aquitaine Kt	All des Tulipes	33608	Pessac Cedex	44.79015	-0.63139	05 40 13 02 67		35117288700017
+finess:330060369	hopital	CH Charles Perrens - Site Pellegrin	CH Charles Perrens	Pl Amelie Raba Leon	33076	Bordeaux	44.83039	-0.60313			26330584900196
+finess:330060377	hopital	Aquitaine Kt - Site Hp Saint Martin	Scm Aquitaine Kt	All des Tulipes	33608	Pessac	44.79015	-0.63139	05 40 13 02 67		35117288700017
 finess:330060401	residence	Residence Autonomie Plein Ciel	Ville de Merignac	72 Av de la Liberation	33700	Merignac	44.84933	-0.64409	05 56 24 45 75		
 finess:330060427	domicile	SAAD du CCAS de Nerigean	CCAS de Nerigean	25 Rte de la Souloire	33750	Nerigean	44.84156	-0.28909	05 57 24 52 70		26330299400029
 finess:330060732	handicap_enfants	SESSAD Plein Air	Association Ari	10 All du Petit Gravelot	33380	Mios	44.61412	-0.91917	05 56 82 23 14		78186077000309
@@ -345,9 +345,9 @@ finess:330067398	protection	MECS Dklic	Etab Public Nat Antoine Koenigswarter	44 
 finess:330067646	handicap_enfants	SESSAD Pro - Eysines	Association St Vincent de Paul	74 Av du Taillan Medoc	33320	Eysines	44.87597	-0.64023	05 56 28 03 23		39259342200018
 finess:330067653	handicap_enfants	SESSAD de l'ITEP Stehelin - Eysines	Ass. Educative d'Insertion Sociale	18 R du Lieutenant Villemeur	33320	Eysines	44.88357	-0.64810			
 finess:330067687	handicap_enfants	IME Gerard Michelitz - Villegouge	Pti Jean Elien Jambon	20 Che de Labattut	33141	Villegouge	44.97471	-0.30817	05 57 49 84 84		26330586400013
-finess:330067760	protection	Centre Scolaire - Service Pead 33	Association Institut Don Bosco	181 R Saint Francois Xavier	33174	Gradignan Cedex	44.77541	-0.59061	05 56 84 34 99		78190352100412
+finess:330067760	protection	Centre Scolaire - Service Pead 33	Association Institut Don Bosco	181 R Saint Francois Xavier	33174	Gradignan	44.77541	-0.59061	05 56 84 34 99		78190352100412
 finess:330067828	domicile	SAAD Logea Domicile	Logea Domicile	2 Pl Ravezies	33000	Bordeaux	44.86523	-0.57588			81285204400021
-finess:330067943	handicap_enfants	SESSAD Chateau Breillan - Blanquefort	Ass. Educative d'Insertion Sociale	Bp 13	33291	Blanquefort Cedex	44.90877	-0.62951	05 56 35 03 01		
+finess:330067943	handicap_enfants	SESSAD Chateau Breillan - Blanquefort	Ass. Educative d'Insertion Sociale	Bp 13	33291	Blanquefort	44.90877	-0.62951	05 56 35 03 01		
 finess:330067968	handicap_enfants	SESSAD Pro Handimoteur	APAJH  Ad 33	22 R du Moulineau	33320	Eysines	44.87594	-0.66477			78196349100126
 finess:330068115	hopital	Hdj du Parc Fragonard - Renovation	Association Renovation	9 R Fragonard	33200	Bordeaux	44.85644	-0.63386	05 56 02 24 80		
 finess:330068123	hopital	Hdj du Parc Corot - Renovation	Association Renovation	16 R Corot	33200	Bordeaux	44.85662	-0.63354	05 56 02 24 80		
@@ -362,31 +362,31 @@ finess:330068370	domicile	Saadf Bordeaux Rive Droite Services	SARL Bordeaux Rive
 finess:330068388	domicile	Saadf Exeo Services	Fm Services 33	156 Av Montaigne	33160	St Medard en Jalles	44.89409	-0.71267	05 64 10 00 63		75073415400024
 finess:330068396	domicile	Saadf a Viedom	A Viedom	9 R Vicotr Hugo	33350	Castillon la Bataille	44.85353	-0.04395	05 64 10 12 92		51445587200044
 finess:330068412	domicile	Saadf P'Tit Plus	P Tit Plus	10 Za de Tresses Melac	33370	Tresses	44.84766	-0.46424	09 82 54 90 10		50091173000033
-finess:330068438	domicile	Saadf CCAS de Libourne	CCAS de Libourne	146 R du President Doumer	33503	Libourne Cedex	44.91482	-0.24040	05 57 55 33 74		26330240800095
-finess:330068446	domicile	Saadf CCAS de Cenon	CCAS de Cenon	1 Av Carnot	33152	Cenon Cedex	44.85779	-0.53103	05 47 30 50 60		26330117800103
+finess:330068438	domicile	Saadf CCAS de Libourne	CCAS de Libourne	146 R du President Doumer	33503	Libourne	44.91482	-0.24040	05 57 55 33 74		26330240800095
+finess:330068446	domicile	Saadf CCAS de Cenon	CCAS de Cenon	1 Av Carnot	33152	Cenon	44.85779	-0.53103	05 47 30 50 60		26330117800103
 finess:330068511	domicile	Centre Aide Familiale Don Bosco	Association Institut Don Bosco	160 Crs du Medoc	33300	Bordeaux	44.86195	-0.57137	05 56 96 49 34		78190352100024
 finess:330068958	handicap_enfants	SESSAD Cses Alfred Peyrelongue Site Rive Gauche Nord	Inst Regionale Sourds et Aveugles	8 R du Professeur Lavignolle	33300	Bordeaux	44.88476	-0.56859			78184263800038
 finess:330068982	domicile	SAAD ADMR Grignols	Association ADMR de Grignols	80 R de la Maison Medicale	33690	Grignols	44.38670	-0.04191			99906012200010
-finess:330780040	hopital	Nouvelle Clinique Bel Air	SARL Nouvelle Clinique Bel Air	138 Av de la Republique	33073	Bordeaux Cedex	44.83957	-0.60649	05 57 81 06 05		45920049900018
-finess:330780081	hopital	Clinique Saint Augustin	SAS Clinique Saint-Augustin	114 Av d'Ares	33074	Bordeaux Cedex	44.83648	-0.60543	08 26 30 31 30		45520353900016
-finess:330780115	hopital	SA Clinique Tivoli-Ducos	SA Clinique Tivoli-Ducos	91 R de Riviere	33030	Bordeaux Cedex	44.85692	-0.58876	05 56 11 60 00		46020257500011
+finess:330780040	hopital	Nouvelle Clinique Bel Air	SARL Nouvelle Clinique Bel Air	138 Av de la Republique	33073	Bordeaux	44.83957	-0.60649	05 57 81 06 05		45920049900018
+finess:330780081	hopital	Clinique Saint Augustin	SAS Clinique Saint-Augustin	114 Av d'Ares	33074	Bordeaux	44.83648	-0.60543	08 26 30 31 30		45520353900016
+finess:330780115	hopital	SA Clinique Tivoli-Ducos	SA Clinique Tivoli-Ducos	91 R de Riviere	33030	Bordeaux	44.85692	-0.58876	05 56 11 60 00		46020257500011
 finess:330780263	hopital	Polyclinique Bordeaux Rive Droite - Cliniq Quatre Pavillons	SA Polyclinique Bordeaux Rive Droite	24 R des Cavailles	33310	Lormont	44.86479	-0.52163	05 57 80 84 84		45820191000023
 finess:330780289	hopital	Hopital de Jour pour Enfants l'Oiseau Lyre	Association Ari	All Jehan de Guilloche	33850	Leognan	44.73481	-0.61046	05 56 64 52 82		78186077000085
 finess:330780297	hopital	Clinique  Anouste	Clinique Anouste	56 R Maitre Jean	33000	Bordeaux	44.82884	-0.61153	05 56 98 17 29		46720242000015
 finess:330780313	hopital	Maison de Sante les Pins	Maison de Sante les Pins	35 R du Blayais	33600	Pessac	44.77107	-0.72432	05 57 89 69 20		47120060000016
 finess:330780321	hopital	Clinique Bethanie	Clinique Bethanie	144 Av Roul	33400	Talence	44.80584	-0.59916	05 56 84 81 00		30657536600019
 finess:330780354	hopital	Polyclinique de Bordeaux Cauderan les Pins Francs	S.a Polyclinique de Bordeaux-Cauderan	19 R Jude	33200	Bordeaux	44.85932	-0.62489	05 56 17 16 16		33114101000016
-finess:330780370	hopital	Smr les Fontaines de Monjous	Btp Residences Medico-Sociales	9 R Fontaines de Monjous	33173	Gradignan Cedex	44.77609	-0.60665	05 57 35 28 28		48841184400027
-finess:330780479	hopital	Polyclinique Bordeaux Nord Aquitaine	Polyclinique Bx-Nord-Aquitaine	33 R du Docteur Finlay	33077	Bordeaux Cedex	44.86334	-0.58057	05 56 43 71 11		40314968500030
-finess:330780503	hopital	Hopital Prive Saint-Martin	SAS Hopital Prive Saint Martin	All des Tulipes	33608	Pessac Cedex	44.79015	-0.63139	05 40 13 02 67		46420003900020
+finess:330780370	hopital	Smr les Fontaines de Monjous	Btp Residences Medico-Sociales	9 R Fontaines de Monjous	33173	Gradignan	44.77609	-0.60665	05 57 35 28 28		48841184400027
+finess:330780479	hopital	Polyclinique Bordeaux Nord Aquitaine	Polyclinique Bx-Nord-Aquitaine	33 R du Docteur Finlay	33077	Bordeaux	44.86334	-0.58057	05 56 43 71 11		40314968500030
+finess:330780503	hopital	Hopital Prive Saint-Martin	SAS Hopital Prive Saint Martin	All des Tulipes	33608	Pessac	44.79015	-0.63139	05 40 13 02 67		46420003900020
 finess:330780511	hopital	Clinique Sainte Anne	Clinique Sainte Anne	19 Rte de Brannens	33210	Langon	44.54921	-0.23728	05 57 98 03 03		32144654400017
-finess:330780529	hopital	Clinique Mutualiste de Pessac	Pavillon de la Mutualite	46 Av du Docteur Schweitzer	33608	Pessac Cedex	44.80572	-0.63028	08 26 30 56 46		77558497200027
+finess:330780529	hopital	Clinique Mutualiste de Pessac	Pavillon de la Mutualite	46 Av du Docteur Schweitzer	33608	Pessac	44.80572	-0.63028	08 26 30 56 46		77558497200027
 finess:330780578	handicap_enfants	ITEP Plein Air	Association Ari	10 All du Petit Gravelot	33380	Mios	44.61412	-0.91917	05 56 82 23 14		78186077000309
 finess:330780594	handicap_enfants	Eeap Archipel Alienor - APAJH	APAJH  Ad 33	300 Av du Xi Novembre	33290	Blanquefort	44.93318	-0.62041	05 56 16 71 60		78196349100407
 finess:330780750	hopital	Centre de Soins de Suite et de Readaptation les Lauriers	Ugecam Aquitaine	2 Av de la Resistance	33310	Lormont	44.88109	-0.51731	05 56 77 37 37		42349433500171
 finess:330780768	hopital	Maison de Repos l'Ajonciere	Fondation Msp Bagatelle	40 Che de Camparian	33610	Canejan	44.74875	-0.65280	05 56 68 52 00		78202130700080
 finess:330780792	handicap_enfants	ITEP Saint Denis	Association Ari	54 R Paulin de Nole	33440	Ambares et Lagrave	44.95225	-0.49782	05 56 38 82 60		78186077000051
-finess:330780800	handicap_enfants	ITEP Chateau Breillan	Ass. Educative d'Insertion Sociale	Bp 13	33291	Blanquefort Cedex	44.90877	-0.62951	05 56 35 03 01		51192189200036
+finess:330780800	handicap_enfants	ITEP Chateau Breillan	Ass. Educative d'Insertion Sociale	Bp 13	33291	Blanquefort	44.90877	-0.62951	05 56 35 03 01		51192189200036
 finess:330780826	handicap_enfants	ITEP Stehelin	Ass. Educative d'Insertion Sociale	131 R Stehelin	33200	Bordeaux	44.85729	-0.63330	05 56 97 01 00		51192189200051
 finess:330780842	handicap_enfants	Centre Education Specialisee pour Deficients Auditifs	Inst Regionale Sourds et Aveugles	61 R de Marseille	33000	Bordeaux	44.84301	-0.59818	05 56 90 82 22		78184263800079
 finess:330780859	handicap_enfants	Imp Saint Joseph	Association Institut Don Bosco	130 Crs Journu Auber	33300	Bordeaux	44.86182	-0.57435	05 56 12 46 10		78190352100073
@@ -396,7 +396,7 @@ finess:330780891	handicap_enfants	IEM Domaine de Bire - Site de Tresses	Hapogys	
 finess:330780909	handicap_enfants	Institut de Reeducation Psychotherapique  Bellefonds	Association Bellefonds	8 Cote de l'Empereur	33150	Cenon	44.84572	-0.52323	05 56 86 38 19		78188038000014
 finess:330780925	handicap_enfants	ITEP Saint-Vincent	Association St Vincent de Paul	74 Av du Taillan- Medoc	33320	Eysines	44.87597	-0.64023	05 56 28 03 23		39259342200034
 finess:330780941	handicap_enfants	Institut National des Jeunes Sourds de Bordeaux	Institut Nat Jeunes Sourds	25 Crs du General de Gaulle	33170	Gradignan	44.78490	-0.60609	05 56 75 70 00		18330026800012
-finess:330780958	handicap_enfants	Institut Medico-Educatif Don Bosco	Association Institut Don Bosco	181 R St  Francois Xavier	33173	Gradignan Cedex	44.77541	-0.59061	05 56 75 78 72		78190352100016
+finess:330780958	handicap_enfants	Institut Medico-Educatif Don Bosco	Association Institut Don Bosco	181 R St  Francois Xavier	33173	Gradignan	44.77541	-0.59061	05 56 75 78 72		78190352100016
 finess:330780966	handicap_enfants	ITEP Langon	Association Renovation	6 R Marcel Paul	33210	Langon	44.54096	-0.24025	05 56 63 51 29		77558503700697
 finess:330780990	handicap_enfants	Centre de l'Audition et du Langage	Aogpe	15 R Jean Giono	33700	Merignac	44.85197	-0.64878	05 56 47 15 94		78201926900201
 finess:330781014	handicap_enfants	Institut Medico Pedagogique la Foret	APAJH  Ad 33	44 R du Moulineau	33320	Eysines	44.87351	-0.66474	05 57 93 22 40		78196349100399
@@ -408,15 +408,15 @@ finess:330781071	handicap_enfants	IEM Chateau Raba	APF France Handicap	R Ronsard
 finess:330781097	handicap_enfants	Institut Medico-Professionnel Chateau Bel Air	Association Edea	2 Av du Perigord	33370	Tresses	44.86538	-0.47165	05 57 34 11 35		78203081100015
 finess:330781105	handicap_enfants	Institut Medico-Educatif Pierre Delmas	Adiaph	47 Av de l'Alouette	33700	Merignac	44.82482	-0.66282	05 56 47 77 37		77558499800105
 finess:330781121	hopital	Centre de Medecine Physique et de Readaptation Chateau Rauze	Association Ladapt	26 Av du Rauze	33360	Cenac	44.77791	-0.44493	05 56 20 71 65		77569338500210
-finess:330781139	hopital	Centre de Readaptation Fonctionnelle	Ugecam Aquitaine	R Tour de Gassies	33523	Bruges Cedex	44.88194	-0.62101	05 56 16 33 33		42349433500064
+finess:330781139	hopital	Centre de Readaptation Fonctionnelle	Ugecam Aquitaine	R Tour de Gassies	33523	Bruges	44.88194	-0.62101	05 56 16 33 33		42349433500064
 finess:330781147	handicap_enfants	Institut d'Education Motrice  de l'APAJH	APAJH  Ad 33	22 R du Moulineau	33320	Eysines	44.87594	-0.66477	05 56 28 52 44		78196349100126
-finess:330781154	hopital	Clinique les Grands Chenes	Clinique Medecine Physiq-Readpt Fonct.	40 R Stehelin	33021	Bordeaux Cedex	44.85426	-0.62321	05 57 81 08 00		46920244400011
+finess:330781154	hopital	Clinique les Grands Chenes	Clinique Medecine Physiq-Readpt Fonct.	40 R Stehelin	33021	Bordeaux	44.85426	-0.62321	05 57 81 08 00		46920244400011
 finess:330781311	hopital	Hopital de Jour pour Enfant l'Ile Verte	Centre Hospitalier de Cadillac	4 R de l'Eglise	33210	Toulenne	44.55881	-0.26217	05 56 63 19 01		26330585600076
-finess:330781337	hopital	Hopital Xavier Arnozan - CHU	CHU de Bordeaux	Av du Haut Leveque	33604	Pessac Cedex	44.79105	-0.65722	05 56 55 65 65		26330582300449
-finess:330781352	hopital	Hopital Saint-Andre - CHU	CHU de Bordeaux	1 R Jean Burguet	33075	Bordeaux Cedex	44.83396	-0.57828	05 56 79 56 79		26330582300076
-finess:330781360	hopital	Groupe Hospitalier Pellegrin - CHU	CHU de Bordeaux	Pl Amelie Raba Leon	33076	Bordeaux Cedex	44.83039	-0.60313	05 56 79 56 79		26330582300035
+finess:330781337	hopital	Hopital Xavier Arnozan - CHU	CHU de Bordeaux	Av du Haut Leveque	33604	Pessac	44.79105	-0.65722	05 56 55 65 65		26330582300449
+finess:330781352	hopital	Hopital Saint-Andre - CHU	CHU de Bordeaux	1 R Jean Burguet	33075	Bordeaux	44.83396	-0.57828	05 56 79 56 79		26330582300076
+finess:330781360	hopital	Groupe Hospitalier Pellegrin - CHU	CHU de Bordeaux	Pl Amelie Raba Leon	33076	Bordeaux	44.83039	-0.60313	05 56 79 56 79		26330582300035
 finess:330781402	hopital	Nouvelle Clinique Bordeaux Tondu	Nouvelle Clinique Bordeaux Tondu	46 Av Jean Alfonsea	33270	Floirac	44.82513	-0.52964	05 56 00 26 26		35321284800033
-finess:330781428	ehpad	EHPAD Terre-Negre	Maison de Retraite Terre Negre	95 R Ernest Renan	33081	Bordeaux Cedex	44.85097	-0.59218	05 56 44 04 40		78183755400018
+finess:330781428	ehpad	EHPAD Terre-Negre	Maison de Retraite Terre Negre	95 R Ernest Renan	33081	Bordeaux	44.85097	-0.59218	05 56 44 04 40		78183755400018
 finess:330781444	handicap_adultes	ESAT le Puch	Association Voir Ensemble	Le Puch	33540	Sauveterre de Guyenne	44.71655	-0.10000	05 56 71 51 15		77566441000088
 finess:330781584	handicap_enfants	Institut Medico-Educatif Chateau Terrien	APAJH  Ad 33	Chateau Terrien	33570	Lussac	44.96265	-0.08839	05 57 74 60 26		78196349100084
 finess:330781592	handicap_enfants	Institut Medico-Pedagogique  Beaulieu	Adiaph	9 Rte de Soulac	33290	Le Pian Medoc	44.96093	-0.71367	05 56 70 21 32		77558499800048
@@ -449,7 +449,7 @@ finess:330782301	protection	Foyer d'Accueil Montmejan	Aogpe	75 R Montmejan	33100
 finess:330782319	protection	Centre d'Accueil Raba	Aogpe	13 Av Lucien Lerousseau	33130	Begles	44.80782	-0.55455	05 56 80 77 53		78201926900151
 finess:330782350	hopital	Centre Psychotherapique les Platanes	Association St Vincent de Paul	74 Av du Taillan Medoc	33320	Eysines	44.87597	-0.64023	05 56 28 07 03		39259342200026
 finess:330782368	handicap_adultes	ESAT Metropole Pessac Alouette	ADAPEI	37 Av du Port Aerien	33600	Pessac	44.78412	-0.70018	05 57 26 16 26		77558500300483
-finess:330782376	handicap_enfants	CAMSP Audiologie du CHU de Bordeaux	CHU de Bordeaux	Pl Amelie Raba-Leon	33076	Bordeaux Cedex	44.83039	-0.60313	05 56 79 59 94		26330582300241
+finess:330782376	handicap_enfants	CAMSP Audiologie du CHU de Bordeaux	CHU de Bordeaux	Pl Amelie Raba-Leon	33076	Bordeaux	44.83039	-0.60313	05 56 79 59 94		26330582300241
 finess:330782426	handicap_enfants	IME les Joualles	Association Laïque le Prado	R des Amoureux	33310	Lormont	44.87303	-0.52918	05 56 74 90 34		77558666200048
 finess:330782434	protection	Institut d'Education Specialisee la Verdiere	Association Laïque le Prado	8 Che des Iris	33310	Lormont	44.86852	-0.53129	05 56 06 00 64		77558666200063
 finess:330782442	handicap_enfants	ITEP Raymond Bloy	Association Laïque le Prado	77 R Jacques-Yves Cousteau	33140	Villenave d Ornon	44.78385	-0.58037	05 56 37 02 80		77558666200378
@@ -460,13 +460,13 @@ finess:330782533	ehpad	EHPAD Residence Medicalisee John Talbot	EHPAD de Castillo
 finess:330782558	ehpad	EHPAD le Hameau de la Pelou	Le Hameau de la Pelou	8 Bd de Verdun	33670	Creon	44.77435	-0.35255	05 57 34 53 11		26330583100012
 finess:330782566	ehpad	EHPAD les Balcons de Tivoli	EHPAD les Balcons de Tivoli	132 Av Victor Hugo	33110	Le Bouscat	44.86530	-0.59080	05 57 81 15 55		26330562500026
 finess:330782574	ehpad	EHPAD le Jardin des Provinces	EHPAD  le Jardin des Provinces	33 R Sarah Bernhardt	33600	Pessac	44.80056	-0.68325	05 56 07 81 81		26330577300032
-finess:330782582	hopital	Polyclinique Jean Villar	Aquitaine Sante	56 Av Maryse Bastie	33523	Bruges Cedex	44.88578	-0.61140	05 56 16 13 57		42178865400018
+finess:330782582	hopital	Polyclinique Jean Villar	Aquitaine Sante	56 Av Maryse Bastie	33523	Bruges	44.88578	-0.61140	05 56 16 13 57		42178865400018
 finess:330782608	ehpad	EHPAD la Fontaine d'Ursuline	EHPAD la Fontaine d'Ursuline	8 R de Verdun	33490	St Macaire	44.56791	-0.22809	05 56 62 23 30		26330570800012
 finess:330782616	ehpad	EHPAD Chateau Garderes	Mais Retraite  Chateau Garderes	24 Av du Lycee	33400	Talence	44.80327	-0.59451	05 56 04 04 58		26330572400019
 finess:330782699	residence	Residence Autonomie les Sequoias	CCAS de Gradignan	13 Av Charles et Emile Lestage	33170	Gradignan	44.77569	-0.61629	05 56 81 45 45		26330190500026
 finess:330782723	ehpad	EHPAD Bon Secours	Assoc.Beglaise de Bon Secours	R Ste Marie	33130	Begles	44.80628	-0.54404	05 56 49 18 06		44877874600017
 finess:330782749	ehpad	EHPAD Residence Marie Durand	Maison Protestante de Retraite	174 Av Emile Counord	33300	Bordeaux	44.86240	-0.57516	05 57 87 02 61		78183753900035
-finess:330782756	ehpad	EHPAD Notre Dame de Bonne Esperance	Adgessa	40 R du Fils	33063	Bordeaux Cedex	44.82326	-0.61200	05 57 81 14 30		37892515000021
+finess:330782756	ehpad	EHPAD Notre Dame de Bonne Esperance	Adgessa	40 R du Fils	33063	Bordeaux	44.82326	-0.61200	05 57 81 14 30		37892515000021
 finess:330782764	handicap_adultes	EANM Foyer  Jenny Lepreux	Adgessa	155 Av Aristide Briand	33700	Merignac	44.82536	-0.63022	05 56 45 78 36		37892515000054
 finess:330782780	ehpad	EHPAD les Fleurs de Gambetta	Fondation Erik & Odette Bocke	19 R Gambetta	33200	Bordeaux	44.84961	-0.61557	05 56 08 14 70		31710026100112
 finess:330782798	ehpad	EHPAD Grand Bon Pasteur	Adgessa	66 Av Charles de Gaulle	33200	Bordeaux	44.84936	-0.60084	05 56 08 33 10		37892515000104
@@ -475,7 +475,7 @@ finess:330782814	ehpad	EHPAD Residence Sainte Germaine	Fondation Partage et Vie	
 finess:330782830	ehpad	EHPAD Residence le Vigean	Fondation Partage et Vie	2 Pl Andre et Yvonne Baudon	33320	Eysines	44.88325	-0.62952	05 56 28 03 63		43997564001796
 finess:330782848	ehpad	EHPAD Residence Belle-Croix	Ass du S O Veuves de Guerre	27 Av Avenue Pierre Mendes France	33270	Floirac	44.84273	-0.51059	05 56 86 38 12		78189690700016
 finess:330782855	ehpad	EHPAD la Clairiere de Lussy	CCAS de Bordeaux	10 Av Bel Air	33200	Bordeaux	44.84089	-0.60797	05 24 99 36 00		26330062600318
-finess:330782863	ehpad	EHPAD Residence Btp Rms les Fontaines de Monjous	Btp Residences Medico-Sociales	9 R des Fontaines de Monjous	33173	Gradignan Cedex	44.77505	-0.60345	05 57 35 28 28		48841184400027
+finess:330782863	ehpad	EHPAD Residence Btp Rms les Fontaines de Monjous	Btp Residences Medico-Sociales	9 R des Fontaines de Monjous	33173	Gradignan	44.77505	-0.60345	05 57 35 28 28		48841184400027
 finess:330782889	ehpad	EHPAD les Coteaux	Ugecam Aquitaine	2 Av de la Resistance	33310	Lormont	44.88109	-0.51731	05 56 77 37 02		42349433500163
 finess:330782897	handicap_adultes	Foyer Chateau Sauvage - Alp	Association Laïque le Prado	8 Av Robert Clave	33600	Pessac	44.79148	-0.65134	05 56 56 69 40		77558666200477
 finess:330783069	protection	MECS Foyer Labarthe	Association Laïque le Prado	11 R Tamatave	33000	Bordeaux	44.82147	-0.60443	05 56 24 99 56		77558666200097
@@ -485,17 +485,17 @@ finess:330783101	handicap_enfants	IEM Domaine de Bire - Site de Voltaire	Hapogys
 finess:330783119	handicap_adultes	ESAT Saint Jean	Adgessa	1 R Semens	33540	St Brice	44.70340	-0.14328	05 56 71 58 44		37892515000179
 finess:330783333	ehpad	EHPAD Seguin	EHPAD Seguin	15 Che du Biala	33610	Cestas	44.73809	-0.68322	05 56 78 13 90		26330602900012
 finess:330783465	ehpad	EHPAD Chateau Pomerol	Union Mutualiste Res.  Chateau Pomerol	21 Av des Griffons	33530	Bassens	44.89118	-0.51646	05 57 77 50 00		47972811500011
-finess:330783531	protection	Centre Departemental de l'Enfance et de la Famille	Conseil Departemental de la Gironde	21 Av de l'Hippodrome	33326	Eysines Cedex	44.87569	-0.62462	05 56 16 11 60		22330001300149
+finess:330783531	protection	Centre Departemental de l'Enfance et de la Famille	Conseil Departemental de la Gironde	21 Av de l'Hippodrome	33326	Eysines	44.87569	-0.62462	05 56 16 11 60		22330001300149
 finess:330783580	ehpad	EHPAD Villa Bourgailh	Villa Bourgailh	72 Av du Bourgailh	33600	Pessac	44.80939	-0.66283	05 57 01 94 00		33191375600044
 finess:330783614	hopital	Hopital de Jour du Parc	Association Renovation	347 Boulevard du Président Wilson	33000	Bordeaux	44.85123	-0.59556	05 56 02 24 80		77558503700424
-finess:330783648	hopital	Hopital Haut-Leveque - CHU	CHU de Bordeaux	Av de Magellan	33604	Pessac Cedex	44.78357	-0.66324	05 56 79 56 79		26330582300092
+finess:330783648	hopital	Hopital Haut-Leveque - CHU	CHU de Bordeaux	Av de Magellan	33604	Pessac	44.78357	-0.66324	05 56 79 56 79		26330582300092
 finess:330783713	hopital	Hopital de Jour pour Enfants la Pomme Bleue	CH Charles Perrens	355 Crs de la Somme	33800	Bordeaux	44.81600	-0.57250	05 56 91 88 90		26330584900055
-finess:330783721	hopital	Hopital Garderose	Centre Hospitalier de Libourne	70 R des Reaux	33505	Libourne Cedex	44.89843	-0.22801	05 57 55 34 34		26330565800035
+finess:330783721	hopital	Hopital Garderose	Centre Hospitalier de Libourne	70 R des Reaux	33505	Libourne	44.89843	-0.22801	05 57 55 34 34		26330565800035
 finess:330783754	hopital	Hopital de Jour pour Enfants Chateau d'Halloran	CH Charles Perrens	33 Av de Noes	33600	Pessac	44.81211	-0.64068	05 56 45 71 34		26330584900121
 finess:330783788	handicap_enfants	Centre de Soins & Education Specialises Alfred Peyrelongue	Inst Regionale Sourds et Aveugles	12 R Alfred de Musset	33440	Ambares et Lagrave	44.93880	-0.47307	05 56 38 85 85		78184263800038
 finess:330783960	hopital	Csm Mgen-Action Sanitaire et Sociale.	Mgen Action Sanitaire et Sociale	116 R Malbec	33800	Bordeaux	44.82398	-0.56511	05 56 33 39 00		44192191300246
-finess:330785114	ehpad	EHPAD Victor Schoelcher	Centre Hospitalier de Libourne	112 R de la Marne	33505	Libourne Cedex	44.91940	-0.22974	05 57 55 26 56		26330565800043
-finess:330785130	ehpad	EHPAD de la Reole - CH Sud Gironde Langon-la Reole	CH Sud Gironde Langon-la Reole	Che de Ronde	33192	La Reole Cedex	44.58407	-0.03521	05 56 61 52 90		20002309100032
+finess:330785114	ehpad	EHPAD Victor Schoelcher	Centre Hospitalier de Libourne	112 R de la Marne	33505	Libourne	44.91940	-0.22974	05 57 55 26 56		26330565800043
+finess:330785130	ehpad	EHPAD de la Reole - CH Sud Gironde Langon-la Reole	CH Sud Gironde Langon-la Reole	Che de Ronde	33192	La Reole	44.58407	-0.03521	05 56 61 52 90		20002309100032
 finess:330785353	handicap_adultes	EANM Foyer la Lorette	Association Edea	34 R Clement Ader	33150	Cenon	44.85600	-0.50837	09 85 60 38 75		78203081100080
 finess:330785379	handicap_adultes	Etab. & Service d'Aide par le Travail la Ferme des Coteaux	Adiaph	1 Rte Narce	33490	Verdelais	44.59509	-0.24938	05 57 98 04 60		77558499800055
 finess:330785387	handicap_adultes	ESAT Bassin Medoc	ADAPEI	15 R du Hapchot	33980	Audenge	44.69526	-0.98325	05 56 26 94 08		77558500300863
@@ -525,8 +525,8 @@ finess:330785890	residence	Residence Autonomie Rene Cassagne	CCAS de Carbon Blan
 finess:330785916	protection	Maison d'Enfants À Caractere Social Francois Constant	Maison d'Enfants Francois Constant	4 Crs Tourny	33500	Libourne	44.91158	-0.24084	05 57 51 07 96		26330607800027
 finess:330786062	residence	Residence Autonomie Ambroise Croizat	Vilogia Societe Anonyme d'Hlm	R du Marechal Joffre	33130	Begles	44.80520	-0.55048	09 69 37 36 35		47568081500465
 finess:330786088	residence	Residence Autonomie le Sourire	CCAS Bruges	41 Av CH de Gaulle	33520	Bruges	44.87866	-0.61501	05 56 16 84 50		26330074100067
-finess:330786187	ehpad	EHPAD Ma Maison - Petites Soeurs des Pauvres	Petites Soeurs des Pauvres	181 R Judaique	33081	Bordeaux Cedex	44.84083	-0.59201	05 56 90 12 20		34017179200013
-finess:330786203	ehpad	EHPAD Cos Villa Pia	Fondation Cos Alexandre Glasberg	52 R des Treuils	33082	Bordeaux Cedex	44.82516	-0.58336	05 56 96 13 59		77565757000278
+finess:330786187	ehpad	EHPAD Ma Maison - Petites Soeurs des Pauvres	Petites Soeurs des Pauvres	181 R Judaique	33081	Bordeaux	44.84083	-0.59201	05 56 90 12 20		34017179200013
+finess:330786203	ehpad	EHPAD Cos Villa Pia	Fondation Cos Alexandre Glasberg	52 R des Treuils	33082	Bordeaux	44.82516	-0.58336	05 56 96 13 59		77565757000278
 finess:330786211	ehpad	EHPAD Public Hubert Lalanne	EHPAD Public Hubert Lalanne	1 R de la Victoire	33730	Prechac	44.39767	-0.35454	05 24 05 00 05		20000106300011
 finess:330786229	ehpad	EHPAD les Muriers	SAS les Muriers	4 All de l'Etoile du Berger	33360	Carignan de Bordeaux	44.81938	-0.47586	05 56 20 53 39		35361527100015
 finess:330786237	ehpad	EHPAD le Home Medocain	Colisee France	All du Chateau	33460	Arsac	44.99317	-0.69584	05 57 88 56 56		
@@ -552,7 +552,7 @@ finess:330790973	residence	Residence Autonomie Villa Tolosa	Eneal	327 Rte de Tou
 finess:330790981	residence	Residence Autonomie Alsace Lorraine	CCAS de Bordeaux	11 Crs d'Alsace Lorraine	33000	Bordeaux	44.83802	-0.56860	06 78 60 81 68		26330062600292
 finess:330791013	residence	Residence Autonomie le Petit Roux	CCAS de Targon	Le Bourg	33760	Targon	44.73429	-0.26423	05 56 23 65 86		26330511200025
 finess:330791021	ehpad	EHPAD Btp Rms la Berge du Lac	Btp Residences Medico-Sociales	41 R Marceline Desbordes Valmore	33300	Bordeaux	44.88208	-0.56921	05 56 33 36 36		48841184400167
-finess:330791039	domicile	Service de Soins Infirmiers a Domicile Msp Bagatelle	Fondation Msp Bagatelle	203 Rte de Toulouse	33401	Talence Cedex	44.80851	-0.57396	05 57 12 40 07		78202130700056
+finess:330791039	domicile	Service de Soins Infirmiers a Domicile Msp Bagatelle	Fondation Msp Bagatelle	203 Rte de Toulouse	33401	Talence	44.80851	-0.57396	05 57 12 40 07		78202130700056
 finess:330791054	ehpad	EHPAD le Clos des Acacias	Le Clos des Acacias	6 R d'Arche de Luxe	33490	Caudrot	44.57579	-0.14354	05 56 62 81 12		48475949300022
 finess:330791062	ehpad	EHPAD les Jardins d'Iroise	Les Jardins d'Iroise de Libourne	26 Che du Casse	33500	Libourne	44.91814	-0.22413	05 56 46 37 37		82488821800024
 finess:330791153	ehpad	EHPAD Villa Presentine	SAS Maison du Pays de Rauzan		33420	Rauzan	44.77868	-0.12509	05 57 84 50 34		41956482800020
@@ -576,16 +576,16 @@ finess:330791807	handicap_adultes	EANM Bois Joly	ADAPEI	1 Che du Biala	33610	Ces
 finess:330791823	protection	Foyer Don Bosco	Association Institut Don Bosco	102 Avenue de Candau	33600	Pessac	44.80818	-0.61117			78190352100040
 finess:330791963	hopital	Hdj Adultes Enfants - Cmp - Cmpea Biganos	CH Charles Perrens	115 Av de la Cote d'Argent	33380	Biganos	44.63891	-0.96584	05 56 82 78 30		26330584900030
 finess:330792078	domicile	SSIAD Mutualite Sante Service du Medoc	Pavillon de la Mutualite	66 R des Anciens Combattants	33480	Ste Helene	44.96624	-0.87359	05 56 58 73 90		77558497200613
-finess:330792110	protection	MECS Dominique Savio	Association Institut Don Bosco	181 R St Francois Xavier	33173	Gradignan Cedex	44.77541	-0.59061			78190352100420
+finess:330792110	protection	MECS Dominique Savio	Association Institut Don Bosco	181 R St Francois Xavier	33173	Gradignan	44.77541	-0.59061			78190352100420
 finess:330792177	ehpad	EHPAD Chateau la Cure	S.a.R.l. Chateau la Cure	1 Rte du Stade	33880	St Caprais de Bordeaux	44.74769	-0.43304	05 56 78 71 48		32982376900016
 finess:330792201	ehpad	EHPAD le Relais des Sens	SA Emeis - Siege Social	5 R Georges Pompidou	33400	Talence	44.80258	-0.57864	05 56 84 40 00		40125156602473
-finess:330792383	protection	MECS Olympe	Association Institut Don Bosco	181 R St Francois Xavier	33173	Gradignan Cedex	44.77541	-0.59061			78190352100446
+finess:330792383	protection	MECS Olympe	Association Institut Don Bosco	181 R St Francois Xavier	33173	Gradignan	44.77541	-0.59061			78190352100446
 finess:330792482	handicap_enfants	ITEP la Marelle	Association Laïque le Prado	18 Che Passerat	33130	Begles	44.80671	-0.53627	05 56 75 82 73		77558666200436
 finess:330792565	hopital	Service du Soir S.H.M.a.	Societe d'Hygiene Mentale d'Aquitaine	175 Bd du President Wilson	33200	Bordeaux	44.84469	-0.59917	05 56 17 12 14		32246411600027
-finess:330792573	ehpad	EHPAD les Jardins de l'Alouette - CHU	CHU de Bordeaux	Av du Haut-Leveque	33604	Pessac Cedex	44.79105	-0.65722	05 57 62 33 35		26330582300357
+finess:330792573	ehpad	EHPAD les Jardins de l'Alouette - CHU	CHU de Bordeaux	Av du Haut-Leveque	33604	Pessac	44.79105	-0.65722	05 57 62 33 35		26330582300357
 finess:330792607	hopital	Hopital de Jour pour Adultes le Seuil	CH Charles Perrens	22 R Blumerel	33400	Talence	44.80341	-0.58231	05 56 80 06 41		26330584900139
 finess:330792631	ehpad	EHPAD du CH de Bazas Site Caillavet	Centre Hospitalier de Bazas	Rue du 8 Mai 1945	33430	Bazas	44.43644	-0.20583	05 56 65 04 65		26330560900061
-finess:330792656	ehpad	EHPAD le Val de Brion - CH Sud Gironde Langon-la Reole	CH Sud Gironde Langon-la Reole	R Paul Langevin	33212	Langon Cedex	44.54386	-0.24344	05 56 76 57 53		20002309100024
+finess:330792656	ehpad	EHPAD le Val de Brion - CH Sud Gironde Langon-la Reole	CH Sud Gironde Langon-la Reole	R Paul Langevin	33212	Langon	44.54386	-0.24344	05 56 76 57 53		20002309100024
 finess:330793175	ehpad	EHPAD Villa Lormontia – CHU de Bordeaux	CHU de Bordeaux	Rue Pierre Mendes-France	33310	Lormont	44.87998	-0.51518	05 56 33 25 26		26330582300423
 finess:330793233	handicap_adultes	ESAT Magdeleine de Vimont	Association Institut Don Bosco	1 R des Lilas	33640	Castres Gironde	44.69593	-0.43726	05 56 67 39 60		78190352100131
 finess:330793373	residence	Residence Autonomie les Jacobins	CCAS de la Reole	R des Remparts	33190	La Reole	44.58313	-0.03471	05 56 61 13 58		26330346300024
@@ -611,7 +611,7 @@ finess:330797051	residence	Residence Autonomie la Belle Etoile	CIAS de la Cc du 
 finess:330797218	residence	Residence Autonomie Pont Saint Jean	Association Arpavie	34 R Jean Descas	33800	Bordeaux	44.82957	-0.55779	05 56 92 52 14		81779709500111
 finess:330797242	residence	Residence Autonomie la Madeleine	CCAS de Bassens	45 R Lafontaine	33530	Bassens	44.90561	-0.50819	05 56 06 21 19		26330032900038
 finess:330797259	residence	Residence Autonomie Castets et Castillon	CCAS de Castets en Dorthe	Rue du Ra	33210	Castets et Castillon	44.56210	-0.15264	05 56 62 83 09		99374618900022
-finess:330797267	residence	Residence Autonomie Eva	CCAS de Cestas	5 Pl de la Republique	33611	Cestas Cedex	44.77181	-0.70220	05 57 83 54 98		26330120200044
+finess:330797267	residence	Residence Autonomie Eva	CCAS de Cestas	5 Pl de la Republique	33611	Cestas	44.77181	-0.70220	05 57 83 54 98		26330120200044
 finess:330797283	residence	Residence Autonomie Migron	CCAS d' Eysines	All Leo Lagrange	33320	Eysines	44.86693	-0.63863	05 56 16 69 81		26330160800026
 finess:330797382	residence	Residence Autonomie Villa des Platanes	Association Logea	11 R des Platanes	33910	St Denis de Pile	44.99471	-0.20224	05 57 74 29 90		50336580100169
 finess:330797390	residence	Residence Autonomie Noste Petit Oustaou	CCAS de Saint Pierre d'Aurillac	10 Rte de Saint Andre du Bois	33490	St Pierre d Aurillac	44.57540	-0.18863	05 56 63 30 27		26330453700032
@@ -644,7 +644,7 @@ finess:330799040	ehpad	EHPAD du Bourg	SAS Gemovie	5 R Louis Pasteur	33127	Martig
 finess:330799057	ehpad	EHPAD Residence Paul Claudel	SAS Saint Remi -Residence Paul Claudel	12 R Paul Claudel	33700	Merignac	44.82386	-0.62323	05 56 00 49 49		37782359600012
 finess:330799073	ehpad	EHPAD Pagneau	Fondation Erik & Odette Bocke	8 Che Pagneau	33700	Merignac	44.81686	-0.70063	05 56 34 81 09		31710026100088
 finess:330799081	ehpad	EHPAD Residence du Duc de Lorge	SARL Duc de Lorge	437 Av du Duc de Lorge	33127	St Jean d Illac	44.80581	-0.78538	05 56 21 67 05		35204463000015
-finess:330799172	ehpad	EHPAD Accueil Temporaire le Relais	Fondation Msp Bagatelle	Che de Camparian	33612	Cestas Cedex	44.74619	-0.65704	05 56 68 54 94		78202130700114
+finess:330799172	ehpad	EHPAD Accueil Temporaire le Relais	Fondation Msp Bagatelle	Che de Camparian	33612	Cestas	44.74619	-0.65704	05 56 68 54 94		78202130700114
 finess:330799198	ehpad	EHPAD KORIAN Villa Bontemps	SAS Villa Bontemps	257 Rte de Toulouse	33400	Talence	44.80647	-0.57307	05 56 84 49 49		38451063200019
 finess:330799230	ehpad	EHPAD les Jardins de l'Ombriere	SAS les Jardins de l'Ombriere	5 R Olivier de Serres	33320	Eysines	44.88982	-0.65586	05 56 01 19 19		45205821700020
 finess:330799263	ehpad	EHPAD la Cheneraie	SA Emeis - Siege Social	78 R de Lacanau	33200	Bordeaux	44.84834	-0.61882	05 56 02 82 27		40125156602390
@@ -653,7 +653,7 @@ finess:330799347	ehpad	EHPAD Residence Vermeil	Colisee France	138 Av General Lec
 finess:330799388	ehpad	EHPAD les Jardins de Cauderan	Colisee France	207 R Pasteur	33200	Bordeaux	44.84602	-0.61281	05 56 08 36 15		48008096900391
 finess:330799404	ehpad	EHPAD Villa des Cinq Sentes	Association Logea	35 Sente des Compagnons	33300	Bordeaux	44.86251	-0.55775	05 57 87 33 66		50336580100110
 finess:330799412	ehpad	EHPAD Residence la Canopee	Sedna Bordeaux	11 R Furtado	33000	Bordeaux	44.82510	-0.56219	05 56 79 65 65		38519076400022
-finess:330799461	ehpad	EHPAD Residence Abelia	SAS Favols Sante	18 R J Raymond Guyon	33564	Carbon Blanc Cedex	44.89645	-0.50214	05 56 33 44 44		37987531300023
+finess:330799461	ehpad	EHPAD Residence Abelia	SAS Favols Sante	18 R J Raymond Guyon	33564	Carbon Blanc	44.89645	-0.50214	05 56 33 44 44		37987531300023
 finess:330799784	ehpad	EHPAD Residence le Verger d'Anna	SAS Douce France Sante	8 R du Grand Jeannot	33350	Ste Terre	44.84004	-0.10147	05 57 49 86 00		
 finess:330799818	handicap_enfants	Service Education Specialisee a Domicile  Jeunes Aveugles	Inst Regionale Sourds et Aveugles	12 R Alfred de Musset	33440	Ambares et Lagrave	44.93880	-0.47307	05 56 44 29 51		78184263800038
 finess:330799826	domicile	SAAD CCAS d'Ambares et Lagrave	CCAS d'Ambares et Lagrave	18 Pl de la Victoire	33440	Ambares et Lagrave	44.92644	-0.49039	05 56 77 34 55		26330003000032
@@ -663,7 +663,7 @@ finess:330799925	ehpad	EHPAD les Bois de Landecotte	Colisee France	890 Rte Royal
 finess:330799933	domicile	Saa CCAS de Begles	CCAS de Begles	4 R Calixte Camelle	33130	Begles	44.80764	-0.54855	05 56 49 88 45		26330039400024
 finess:330799990	domicile	SAAD CCAS de Blanquefort	CCAS  de Blanquefort	31 R de la Republique	33290	Blanquefort	44.90885	-0.63191	05 56 57 48 50		26330055000047
 finess:330800087	ehpad	EHPAD Residence les Charmilles	Clos Sequoia II	29 Av de l'Epinette	33500	Libourne	44.91206	-0.23352	05 57 25 13 89		44770268900012
-finess:330800319	hopital	Service de Long Sejour  du CHU - Hopital Xavier-Arnozan	CHU de Bordeaux	Av du Haut Leveque	33604	Pessac Cedex	44.79105	-0.65722	05 57 65 65 65		26330582300498
+finess:330800319	hopital	Service de Long Sejour  du CHU - Hopital Xavier-Arnozan	CHU de Bordeaux	Av du Haut Leveque	33604	Pessac	44.79105	-0.65722	05 57 65 65 65		26330582300498
 finess:330800343	domicile	SAAD CCAS de Cabanac et Villagrains	CCAS de Cabanac et Villagrains	1 Pl du General Doyen	33650	Cabanac et Villagrains	44.60688	-0.55344	05 56 20 22 13		26330076600023
 finess:330800350	domicile	SAAD CCAS de Cadaujac	CCAS de Cadaujac	3 Pl de l'Eglise	33140	Cadaujac	44.75571	-0.52952	05 57 83 82 00		26330079000023
 finess:330800368	domicile	SAAD CCAS de Canejan	CCAS de Canejan	33 Che des Peyreres	33610	Canejan	44.76257	-0.64948	05 56 89 86 76		26330089900022
@@ -680,9 +680,9 @@ finess:330801036	domicile	SAAD CCAS de Vayres	CCAS  Vayres	44 Av de Libourne	338
 finess:330801044	domicile	SAAD du CIAS de la Cdc du Sud Gironde	CIAS de la Cdc du Sud Gironde	1 Rte de Prechac	33730	Villandraut	44.45453	-0.37046	05 56 25 85 55		20006273500028
 finess:330801069	domicile	SAAD CCAS de Cestas	CCAS de Cestas	2 Av du Baron Haussmann	33610	Cestas	44.74151	-0.68421	05 56 78 84 82		26330120200010
 finess:330801093	domicile	SAAD du CCAS de Floirac	CCAS de Floirac	4 Av Pasteur	33270	Floirac	44.84165	-0.53074	05 57 80 87 10		26330165700031
-finess:330801127	domicile	Saa CCAS de Libourne	CCAS de Libourne	146 R du President Doumer	33503	Libourne Cedex	44.91482	-0.24040	05 57 55 33 70		26330240800095
+finess:330801127	domicile	Saa CCAS de Libourne	CCAS de Libourne	146 R du President Doumer	33503	Libourne	44.91482	-0.24040	05 57 55 33 70		26330240800095
 finess:330801135	domicile	SAAD CCAS de Saint Pierre d'Aurillac	CCAS de Saint Pierre d'Aurillac	124 Av de la Liberation	33490	St Pierre d Aurillac	44.57184	-0.19037	05 56 63 69 40		26330453700024
-finess:330801150	domicile	Saa CCAS de Cenon	CCAS de Cenon	1 Av Carnot	33152	Cenon Cedex	44.85779	-0.53103	05 47 30 50 60		26330117800103
+finess:330801150	domicile	Saa CCAS de Cenon	CCAS de Cenon	1 Av Carnot	33152	Cenon	44.85779	-0.53103	05 47 30 50 60		26330117800103
 finess:330801168	domicile	SAAD CCAS de Lormont	CCAS de Lormont	7 Av de la Liberation	33310	Lormont	44.87244	-0.52007	05 57 77 63 60		26330246500012
 finess:330801176	domicile	SAAD CCAS de Merignac	Ville de Merignac	60 Av Mal de Lattre de Tassigny	33700	Merignac	44.84618	-0.65623	05 56 55 66 50		21330281300398
 finess:330801184	domicile	SAAD CCAS de Pessac	CCAS de Pessac	22 Bd Saint Martin	33600	Pessac	44.80383	-0.62950	05 57 93 67 67		26330313300049
@@ -698,7 +698,7 @@ finess:330802398	handicap_adultes	ESAT les Ateliers d'Ornon	APAJH  Ad 33	4 Av Ro
 finess:330802539	handicap_adultes	EANM Foyer Levite	ADAPEI	10 Che de Peyrefitte	33190	La Reole	44.58870	-0.03953	05 56 71 21 09		77558500300905
 finess:330802703	handicap_adultes	MAS le Junca	APAJH  Ad 33	1 Che des Cressonnieres	33140	Villenave d Ornon	44.76659	-0.54544	05 56 87 47 44		78196349100183
 finess:330802711	handicap_adultes	Foyer de Vie Ad'Appro	Association Institut Don Bosco	247 R Lecocq	33000	Bordeaux	44.83120	-0.59422	05 56 96 11 79		
-finess:330802752	hopital	Centre Jean Abadi - CHU	CHU de Bordeaux	89 R des Sablieres	33077	Bordeaux Cedex	44.82383	-0.57505	05 56 79 56 79		26330582300068
+finess:330802752	hopital	Centre Jean Abadi - CHU	CHU de Bordeaux	89 R des Sablieres	33077	Bordeaux	44.82383	-0.57505	05 56 79 56 79		26330582300068
 finess:330802778	hopital	Clinique les Hauts de Cenon	Serience Soins de Suite & Readaptation	2 All Saint Romain	33150	Cenon	44.84897	-0.52961	05 56 33 43 00		42085555300061
 finess:330802786	ehpad	EHPAD le Verger du Coteau	Fondation Erik & Odette Bocke	7 R de Malagenne	33290	Blanquefort	44.90599	-0.63697	05 56 95 01 04		31710026100104
 finess:330802851	handicap_adultes	Appartement de Preparation et d'Entrainement a l'Autonomie	APF France Handicap	9 R du Muguet	33700	Merignac	44.83716	-0.63631	05 56 97 57 52		77568873204998
@@ -711,7 +711,7 @@ finess:330803032	hopital	Chs Cadillac - Site Bazas	Centre Hospitalier de Cadilla
 finess:330803289	handicap_adultes	EANM du Bon Pasteur	Adgessa	1 R Semens	33540	St Brice	44.70340	-0.14328	05 56 71 54 07		37892515000047
 finess:330803321	ehpad	EHPAD Tropayse	Fondation Erik & Odette Bocke	13 R Pierre Mendes-France	33530	Bassens	44.91088	-0.51257	05 56 31 53 22		31710026100062
 finess:330803669	ehpad	EHPAD Maison de Fontaudin	Chemins d'Esperance	2 All Jeanne Chanay	33600	Pessac	44.79810	-0.62329	05 56 46 45 70		80826970800208
-finess:330803859	handicap_enfants	Centre Action Medico Social Precoce	CHU de Bordeaux	Pl Amelie Raba-Leon	33076	Bordeaux Cedex	44.83039	-0.60313	05 56 79 56 27		26330582300241
+finess:330803859	handicap_enfants	Centre Action Medico Social Precoce	CHU de Bordeaux	Pl Amelie Raba-Leon	33076	Bordeaux	44.83039	-0.60313	05 56 79 56 27		26330582300241
 finess:330803933	ehpad	EHPAD KORIAN Clos Serena	Medotels	1 R Jean Renaud Dandicolle	33000	Bordeaux	44.83346	-0.58486	05 56 99 43 43		42121627600129
 finess:330803958	handicap_adultes	ESAT du Gua	Association Edea	Che la Palue de Sabareges	33440	Ambares et Lagrave	44.92846	-0.51343	05 56 38 70 53		78203081100049
 finess:330804261	handicap_enfants	SESSAD de Cenon	Hapogys	2 R Alfred de Vigny	33150	Cenon	44.85964	-0.52062	05 57 77 59 40		78188037200052
@@ -910,7 +910,7 @@ mairie:5ebd60fd-b595-4a51-8811-80cecaede20c	mairie	Mairie de Créon		50 place de
 mairie:5f44e4a3-ffe5-4425-86e3-96e2765a2d44	mairie	Mairie de Floirac		6 avenue Pasteur	33270	Floirac	44.83048	-0.52745	05 57 80 87 00	accueil@floirac.fr	21330167400015
 mairie:60ab5e7d-ff88-4fa4-b109-60c7bbfd5f33	mairie	Mairie de Saucats		4 rue Louis-Roger-Giraudeau	33650	Saucats	44.65107	-0.59728	05 57 97 70 20	mairie@saucats.fr	21330501400010
 mairie:614856ea-4ebb-42bf-9e8c-fa68bba98d7a	mairie	Mairie de Gajac		1670 route de bazas	33430	Gajac	44.43754	-0.12475	05 56 25 03 02	communedegajac@orange.fr	21330178100018
-mairie:6256eee0-8761-4846-81dc-44625534e2ba	mairie	Mairie de Bruges		87 avenue Charles-de-Gaulle	33523	Bruges Cedex	44.88170	-0.61290	05 56 16 80 80	e-accueil@mairie-bruges.fr	21330075900015
+mairie:6256eee0-8761-4846-81dc-44625534e2ba	mairie	Mairie de Bruges		87 avenue Charles-de-Gaulle	33523	Bruges	44.88170	-0.61290	05 56 16 80 80	e-accueil@mairie-bruges.fr	21330075900015
 mairie:63189e16-43c5-488e-a2c2-2fafb82cb540	mairie	Mairie de Lignan-de-Bazas		3 Impasse du Leinha	33430	Lignan-de-Bazas	44.43075	-0.27828	05 56 25 02 31	mairiedelignandebazas@orange.fr	21330244100018
 mairie:639048bc-1bea-4ad2-aa05-33aa7a009f2c	mairie	Mairie de Sainte-Foy-la-Longue		1597 route de Damis	33490	Sainte-Foy-la-Longue	44.61004	-0.14527	05 56 76 41 43	mairiestefoylalongue@wanadoo.fr	21330403300011
 mairie:642b099b-8451-4626-afee-0dffc6e6cec6	mairie	Mairie de Saint-Hilaire-du-Bois		1 A l'Église	33540	Saint-Hilaire-du-Bois	44.66311	-0.08136	05 56 71 57 60	mairie@sainthilairedubois33.fr	21330419900010
@@ -952,7 +952,7 @@ mairie:793c4f83-9f50-463d-b8e1-4692759d32ae	mairie	Mairie de Villegouge		3 place
 mairie:79635a32-3244-4701-a54c-3c304296341a	mairie	Mairie de Néac		6 avenue de la Mairie	33500	Néac	44.94150	-0.18054	05 57 51 09 54	communedeneac@orange.fr	21330302700014
 mairie:799cb8e9-4967-445e-ab82-d3153c8c147e	mairie	Mairie de Guillos		110 route de l'Aouilleyre	33720	Guillos	44.54798	-0.50120	05 56 62 52 08	mairie.guillos@orange.fr	21330197100015
 mairie:799fa0cd-23ac-4fb2-8661-7d9b0ef80389	mairie	Mairie de Lavazan		40 Le Bourg	33690	Lavazan	44.39313	-0.10936	05 56 25 55 23	mairie.lavazan@orange.fr	21330235900012
-mairie:79da6f84-369f-4846-bc8a-700a6ba9b2bd	mairie	Mairie de Blanquefort		12 rue Dupaty	33294	Blanquefort Cedex	44.91008	-0.63524	05 56 95 50 95	webmaster@ville-blanquefort.fr	21330056900018
+mairie:79da6f84-369f-4846-bc8a-700a6ba9b2bd	mairie	Mairie de Blanquefort		12 rue Dupaty	33294	Blanquefort	44.91008	-0.63524	05 56 95 50 95	webmaster@ville-blanquefort.fr	21330056900018
 mairie:7b850df3-7695-47b2-bef7-cdd076d44d45	mairie	Mairie de Sendets		70 place Marc-Labat	33690	Sendets	44.42220	-0.08862	05 56 25 59 82	mairie.sendets33@orange.fr	21330511300010
 mairie:7bbd64c0-b059-4186-a4f4-74a6cc39d475	mairie	Mairie de Branne		2 place du 11 Novembre	33420	Branne	44.83010	-0.18557	05 57 84 52 33	mairie-de-branne@orange.fr	21330071800011
 mairie:7c47b213-50b6-46de-919e-03a4b9b5a72c	mairie	Mairie de Bellebat		7 rue du Bourg	33760	Bellebat	44.73887	-0.21697	05 56 23 96 33	commune@bellebat.fr	21330043700018
@@ -986,7 +986,7 @@ mairie:951224b2-4efa-4d64-941d-0aa6b021369a	mairie	Mairie du Tourne		2 chemin de
 mairie:953f029c-a6f2-4372-a8d0-b62d138d2b02	mairie	Mairie de Brannens		67 route Michel Duffau	33124	Brannens	44.52044	-0.15323	05 56 65 40 58	mairie.brannens@wanadoo.fr	21330072600014
 mairie:95f13738-0281-461b-836e-59669eae6e55	mairie	Mairie de Canenx-et-Réaut		144 route de Lucbarbez	40090	Canenx-et-Réaut	44.00668	-0.44328	05 58 51 60 30	mairie@canenxetreaut.fr	21400064800011
 mairie:98241deb-8c53-4693-b7bd-90ccf9c5187f	mairie	Mairie de Saint-Vincent-de-Pertignas		119 route de la Mairie	33420	Saint-Vincent-de-Pertignas	44.79774	-0.11248	05 57 84 13 88	stvincentdepertignas@orange.fr	21330488400017
-mairie:9829a33d-5822-4cad-b6dc-98a91ce092da	mairie	Mairie de Saint-Médard-en-Jalles		Place de l'Hôtel-de-Ville	33167	Saint-Médard-en-Jalles Cedex	44.89587	-0.71713	05 56 57 40 40	mairie@saint-medard-en-jalles.fr	21330449600010
+mairie:9829a33d-5822-4cad-b6dc-98a91ce092da	mairie	Mairie de Saint-Médard-en-Jalles		Place de l'Hôtel-de-Ville	33167	Saint-Médard-en-Jalles	44.89587	-0.71713	05 56 57 40 40	mairie@saint-medard-en-jalles.fr	21330449600010
 mairie:987b21f8-be99-41c6-8285-8dea31520992	mairie	Mairie de Saint-Aubin-de-Médoc		Route de Joli-Bois	33160	Saint-Aubin-de-Médoc	44.91615	-0.72193	05 56 70 15 15	accueil@saintaubindemedoc.fr	21330376100018
 mairie:99894199-5aed-474c-a64c-04bbf62b26e9	mairie	Mairie de Saint-Michel-de-Rieufret		15 le Bourg	33720	Saint-Michel-de-Rieufret	44.62188	-0.43259	05 56 62 52 25	mairie.smrieufret@orange.fr	21330452000017
 mairie:9ad94645-1fcc-4021-be9e-571c07175f34	mairie	Mairie de Belin-Béliet		29 avenue Aliénor	33830	Belin-Béliet	44.49728	-0.79023	05 56 88 00 06	mairie@belin-beliet.fr	21330042900015
@@ -1012,7 +1012,7 @@ mairie:acbf6ca4-0163-406d-b576-fcb970057a85	mairie	Mairie de Parempuyre		1 avenu
 mairie:acd4320d-0082-48aa-9319-ab00bcd2efd4	mairie	Mairie de Cadarsac		25 bis avenue des Bergères	33750	Cadarsac	44.86280	-0.28736	05 57 24 81 39	mairie-cadarsac@orange.fr	21330079100018
 mairie:aec4e43c-9294-466a-ba28-6398b7faac97	mairie	Mairie de Landerrouet-sur-Ségur		707 rue du Ségur	33540	Landerrouet-sur-Ségur	44.65226	-0.02072	05 56 71 49 19	mairie.landerrouet-sur-segur@orange.fr	21330224300018
 mairie:af2a9c29-5eda-4c11-a0e3-c413dd0bd584	mairie	Mairie de Garein		20 place Félix-Arnaudin	40420	Garein	44.04673	-0.65231	05 58 51 41 65	mairie@garein.fr	21400105900010
-mairie:b07323e7-d721-45a4-95fe-bfa3ae0dea6f	mairie	Mairie du Bouscat		Place Gambetta	33491	Le Bouscat Cedex	44.86522	-0.60000	05 57 22 26 66	communication@bouscat.fr	21330069200018
+mairie:b07323e7-d721-45a4-95fe-bfa3ae0dea6f	mairie	Mairie du Bouscat		Place Gambetta	33491	Le Bouscat	44.86522	-0.60000	05 57 22 26 66	communication@bouscat.fr	21330069200018
 mairie:b287fffc-6355-436a-aa76-4e117df253cb	mairie	Mairie de Latresne		1 avenue Jean Baldé	33360	Latresne	44.78482	-0.49668	05 57 97 02 70	mairie@mairie-latresne.fr	21330234200018
 mairie:b2a27dd5-40d3-43cb-89f3-9ed101ede6b1	mairie	Mairie de La Sauve		19 rue Saint-Jean	33670	La Sauve	44.76962	-0.31182	05 57 97 02 20	mairielasauvemajeure@orange.fr	21330505500013
 mairie:b3cba226-df68-489f-9a38-185f6da3bdc4	mairie	Mairie de Ludon-Médoc		1 rue de la Mairie	33290	Ludon-Médoc	44.98160	-0.60250	05 57 88 44 09	contact@ludonmedoc.fr	21330256500014
@@ -1032,7 +1032,7 @@ mairie:c272eb59-13a7-4960-a916-247be764975a	mairie	Mairie de Capian		16 route de
 mairie:c2a39182-07b2-46b7-acc4-762cdd9da2c6	mairie	Mairie de Saillans		1 Champ-de-Villard	33141	Saillans	44.95874	-0.27435	05 57 84 32 10	mairie-de-saillans@orange.fr	21330364700019
 mairie:c3864dd6-bf85-442e-871d-3db983676c89	mairie	Mairie de Arveyres		8 rue de l'Église	33500	Arveyres	44.88488	-0.28487	05 57 24 80 14	contact@arveyres.fr	21330015500016
 mairie:c42be997-7708-4b26-8f03-c8640d62694a	mairie	Mairie de Beychac-et-Caillau		1 route de la Mairie	33750	Beychac-et-Caillau	44.87531	-0.37472	05 56 72 96 35	mairie@beychac-caillau.fr	21330049400019
-mairie:c444cf95-507b-4cbd-807b-0c4a7172d62c	mairie	Mairie de Pessac		Place de la Ve République	33604	Pessac Cedex	44.80553	-0.63060	05 57 93 63 63	courrier@mairie-pessac.fr	21330318300015
+mairie:c444cf95-507b-4cbd-807b-0c4a7172d62c	mairie	Mairie de Pessac		Place de la Ve République	33604	Pessac	44.80553	-0.63060	05 57 93 63 63	courrier@mairie-pessac.fr	21330318300015
 mairie:c5c128d1-c873-47f5-8e2b-55df52642cd7	mairie	Mairie de Marcheprime		3 avenue de la République	33380	Marcheprime	44.69110	-0.85376	05 57 71 18 70	accueil@ville-marcheprime.fr	21330555000013
 mairie:c605acd3-ec2c-4bc8-af91-8e63024285e5	mairie	Mairie de Saint-Magne-de-Castillon		81 avenue du Général-de-Gaulle	33350	Saint-Magne-de-Castillon	44.86280	-0.06168	05 57 40 07 54	saintmagnedecastillon@orange.fr	21330437100015
 mairie:c69cc994-7dc5-4a70-97f3-8f510c530c48	mairie	Mairie de Saint-André-du-Bois		36 le Bourg-Sud	33490	Saint-André-du-Bois	44.60443	-0.18374	05 56 76 40 48	mairie.saint.andredubois@wanadoo.fr	21330367000011
@@ -1062,7 +1062,7 @@ mairie:d3721bf2-3f77-4e0f-81cd-b469ed4df7ba	mairie	Mairie de Saint-Pierre-de-Mon
 mairie:d531eb96-045a-43da-b867-bcb1e6189911	mairie	Mairie de Sauviac		8 le Bourg	33430	Sauviac	44.40586	-0.18589	05 56 25 09 19	mairie-de-sauviac@wanadoo.fr	21330507100010
 mairie:d585022f-cdf6-4d87-8783-67e62e44448e	mairie	Mairie de Saint-Romain-la-Virvée		2 place de la Mairie	33240	Saint-Romain-la-Virvée	44.96542	-0.40040	05 57 58 21 38	mairie@stromainlavirvee.fr	21330470200011
 mairie:d60962d7-4abd-48f7-b7d8-0b55af926870	mairie	Mairie de Fontet		87 rue de la Mairie	33190	Fontet	44.55988	-0.02957	05 56 61 08 30	mairie.de.fontet@orange.fr	21330170800011
-mairie:d6bab7ad-55fc-474a-9729-12147dafcaf9	mairie	Mairie de Cenon		1 avenue Carnot	33152	Cenon Cedex	44.85910	-0.52991	05 57 80 70 00	info@cenon.fr	21330119500011
+mairie:d6bab7ad-55fc-474a-9729-12147dafcaf9	mairie	Mairie de Cenon		1 avenue Carnot	33152	Cenon	44.85910	-0.52991	05 57 80 70 00	info@cenon.fr	21330119500011
 mairie:d7982646-c13f-45ff-9531-63cc361c8842	mairie	Mairie de Yvrac		9 avenue Blanzac	33370	Yvrac	44.87826	-0.45518	05 56 06 68 78	mairie@yvrac.fr	21330554300018
 mairie:d939f2ca-f7cd-49df-a8bc-112bb866cc60	mairie	Mairie de Bonnetan		1 allée de la Loubière	33370	Bonnetan	44.81905	-0.41185	05 56 21 25 92	mairie@bonnetan.fr	21330061900011
 mairie:d97e6647-1c70-4cda-9fa0-7bc4429132e0	mairie	Mairie de Captieux		1 place du 8-Mai-1945	33840	Captieux	44.29200	-0.26185	05 56 65 60 31	accueil@captieux.fr	21330095700015

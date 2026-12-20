@@ -4,7 +4,7 @@ import { aujourdhui, plusJours, TYPES } from '../js/regles.js';
 
 export const COMPTES = [['Camille', 'Rivière'], ['Nadia', 'Benali'], ['Hugo', 'Lambert']].map(([prenom, nom]) => ({ prenom, nom, email: `${prenom.toLowerCase()}@demo.example` }));
 export const MOT_DE_PASSE = 'demonstration';
-export const VILLE = { nom: 'Niort', lat: 46.3239, lon: -0.4588 };
+export const VILLE = { nom: 'Créteil', lat: 48.76974, lon: 2.47117 };
 
 const STRUCTURES = {
   ehpad: ['EHPAD Les Tilleuls', 'EHPAD Le Clos Fleuri', 'EHPAD Les Glycines', 'EHPAD Bel Horizon', 'EHPAD La Roseraie', 'EHPAD Les Magnolias'],
@@ -29,7 +29,7 @@ export async function peupler({ db, annuaire, session, portail, code: codeInstal
   const { code } = await a('etat', null, 'GET');
   await b('rejoindre', { code, ...COMPTES[1], mdp: MOT_DE_PASSE });
   await c('rejoindre', { code, ...COMPTES[2], mdp: MOT_DE_PASSE });
-  db.regler('lycee', { nom: 'Lycée de démonstration', ville: centre.nom, tel: '05 36 49 00 00', email: 'lycee@demo.example', proviseur: 'Mme Exemple', lat: centre.lat, lon: centre.lon });
+  db.regler('lycee', { nom: 'Lycée de démonstration', ville: centre.nom, tel: '01 99 00 10 00', email: 'lycee@demo.example', proviseur: 'Mme Exemple', lat: centre.lat, lon: centre.lon });
 
   const classes = [];
   for (const [nom, filiere, niveau, pp_id] of [['1ASSP', 'ASSP', '1', 1], ['1AEPA', 'AEPA', '1', 2], ['TASSP', 'ASSP', 'T', 3]]) classes.push(await a('classes', { nom, filiere, niveau, pp_id }));
@@ -51,7 +51,7 @@ export async function peupler({ db, annuaire, session, portail, code: codeInstal
   for (const [type, noms] of Object.entries(STRUCTURES)) {
     for (const nom of noms) {
       const m = communes[(n * 5) % communes.length], angle = n * 2.4;
-      await b('structures', { nom, type, publics: TYPES[type].publics, adresse: `${3 + n * 2} rue de l'Exemple`, cp: m.cp, ville: m.ville, lat: m.lat + 0.008 * Math.sin(angle), lon: m.lon + 0.011 * Math.cos(angle), tel: `05 36 49 00 ${deux(10 + n)}`, email: `contact${n + 1}@structure.example`, notes: 'Structure inventée pour la démonstration.' });
+      await b('structures', { nom, type, publics: TYPES[type].publics, adresse: `${3 + n * 2} rue de l'Exemple`, cp: m.cp, ville: m.ville, lat: m.lat + 0.008 * Math.sin(angle), lon: m.lon + 0.011 * Math.cos(angle), tel: `01 99 00 10 ${deux(10 + n)}`, email: `contact${n + 1}@structure.example`, notes: 'Structure inventée pour la démonstration.' });
       n++;
     }
   }

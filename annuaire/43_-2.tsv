@@ -1,10 +1,10 @@
-finess:400000105	hopital	Centre Hospitalier de Dax	Centre Hospitalier Dax - Cote d'Argent	51 Bd Yves du Manoir	40107	Dax Cedex	43.71321	-1.04673	05 58 91 48 48		26400332800087
+finess:400000105	hopital	Centre Hospitalier de Dax	Centre Hospitalier Dax - Cote d'Argent	51 Bd Yves du Manoir	40107	Dax	43.71321	-1.04673	05 58 91 48 48		26400332800087
 finess:400000261	hopital	Institut Helio-Marin de Labenne	Association Heliadour	315 Rte Oceane	40530	Labenne	43.59028	-1.44009	05 59 45 45 86		31799351700018
 finess:400006748	ehpad	EHPAD Cante Cigale	CCAS de Vielle Saint Girons	84 All des Cigales	40560	Vielle St Girons	43.95185	-1.30177	05 58 47 92 66		26400321100028
-finess:400007076	handicap_enfants	Centre d'Action Medico-Sociale Precoce du C H. de Dax	Centre Hospitalier Dax - Cote d'Argent	Av de Logrono	40107	Dax Cedex	43.71405	-1.04624	05 58 58 40 20		26400332800095
+finess:400007076	handicap_enfants	Centre d'Action Medico-Sociale Precoce du C H. de Dax	Centre Hospitalier Dax - Cote d'Argent	Av de Logrono	40107	Dax	43.71405	-1.04624	05 58 58 40 20		26400332800095
 finess:400007084	handicap_adultes	Maison d'Accueil Specialisee du CH Dax pour Autistes Adultes	Centre Hospitalier Dax - Cote d'Argent	806 Rte de Leon	40140	Magescq	43.78960	-1.22404	05 58 47 67 00		26400332800186
 finess:400008819	handicap_adultes	MAS Mosaiques	Etab. Public MAS Mosaiques	110 Rte d'Angouade	40990	St Paul les Dax	43.73640	-1.04996	05 58 97 60 30		20002584900015
-finess:400009429	handicap_enfants	SESSAD Landes Sud Ocean	Les Pep 64	184 R des Cerfs	40994	St Paul les Dax Cedex	43.73093	-1.08957	05 58 77 17 20		77563866100626
+finess:400009429	handicap_enfants	SESSAD Landes Sud Ocean	Les Pep 64	184 R des Cerfs	40994	St Paul les Dax	43.73093	-1.08957	05 58 77 17 20		77563866100626
 finess:400009759	handicap_adultes	ESAT les Ateliers de Caminante	Association Caminante	75 Av de Terreblanque	40230	St Vincent de Tyrosse	43.66879	-1.27752	05 59 56 79 89		81378556500264
 finess:400010518	ehpad	EHPAD les Magnolias	CCAS de Soorts Hossegor	30 Imp Bellevue	40150	Soorts Hossegor	43.66320	-1.39271	05 58 47 64 64		26400299900037
 finess:400010559	ehpad	EHPAD - CH de Dax (Ex USLD E1)	Centre Hospitalier Dax - Cote d'Argent	Rte de Tercis	40100	Dax	43.69358	-1.06986	05 58 91 48 48		26400332800103
@@ -51,7 +51,7 @@ finess:400016663	domicile	Saadf Xl Autonomie	Xl Autonomie	36 R Pascal Lafitte	40
 finess:400016689	protection	Pôle Appartements Asael	Asael Sauvegarde Action Educati Landes	10 R Gustave Eiffel	40990	St Paul les Dax	43.72890	-1.05421	05 58 75 17 60		78209932900149
 finess:400016762	domicile	SAAD Azae Dax	A2micile Region Sud	123 Che de Talence	40990	St Paul les Dax	43.72501	-1.07221	05 19 99 20 38		52756104700327
 finess:400780102	hopital	Clinique Napoleon	SAS Clinique Napoleon	All de Christus	40990	St Paul les Dax	43.72952	-1.06671	05 58 91 22 00		32745793300015
-finess:400780169	handicap_enfants	Institut Medico Educatif les Pleiades	ADAPEI  des Landes	6 R Frederic Bastiat	40103	Dax Cedex	43.69641	-1.05994	05 58 58 00 90		77559848500180
+finess:400780169	handicap_enfants	Institut Medico Educatif les Pleiades	ADAPEI  des Landes	6 R Frederic Bastiat	40103	Dax	43.69641	-1.05994	05 58 58 00 90		77559848500180
 finess:400780342	hopital	Clinique Jean le Bon	SA Clinique Jean le Bon	35 R Jean le Bon	40100	Dax	43.70233	-1.05927	05 36 28 80 80		98722029000017
 finess:400780375	hopital	Clinique Maylis	SAS Clinique Maylis	31 R du Docteur Noyer	40180	Narrosse	43.70249	-1.00472	05 58 56 41 41		34775713000013
 finess:400780425	hopital	Clinique Smr Primerose	Maison de Repos Primerose	187 Av de Gaujac	40150	Soorts Hossegor	43.65864	-1.43743	05 58 41 79 79		98652007000012
@@ -61,9 +61,9 @@ finess:400780565	handicap_enfants	Institut Medico-Educatif Pierre Duplaa	Associa
 finess:400780797	ehpad	EHPAD Domaine Nauton Truquez	EHPAD Domaine Nauton Truquez	283 R des Chapons	40300	Peyrehorade	43.54744	-1.10976	05 58 73 03 39		26400338500012
 finess:400780813	ehpad	EHPAD Leon Lafourcade	Maison de Retraite Publique	101 Imp de Gascogne	40390	St Martin de Seignanx	43.54321	-1.38600	05 59 56 52 38		26400336900016
 finess:400780847	ehpad	EHPAD Bernard Lesgourgues	EHPAD Bernard Lesgourgues	4 Pl de la Pepiniere	40130	Capbreton	43.64081	-1.42362	05 58 72 12 38		26400333600015
-finess:400780896	handicap_adultes	ESAT Sud Adour Multiservices	ADAPEI  des Landes	416 R Denis Papin	40993	St Paul les Dax Cedex	43.75648	-1.06626	05 58 91 75 65		77559848500164
+finess:400780896	handicap_adultes	ESAT Sud Adour Multiservices	ADAPEI  des Landes	416 R Denis Papin	40993	St Paul les Dax	43.75648	-1.06626	05 58 91 75 65		77559848500164
 finess:400781035	ehpad	EHPAD la Chenaie	C.C.a.S. St Vincent-de-Tyrosse	20 R Mounsempes	40230	St Vincent de Tyrosse	43.66316	-1.30738	05 58 77 01 98		26400281700023
-finess:400781043	hopital	Unite de Soins de Longue Duree le Lanot CH de Dax	Centre Hospitalier Dax - Cote d'Argent	Rte des Roches	40107	Dax Cedex	43.69018	-1.07479	05 58 91 48 48		26400332800194
+finess:400781043	hopital	Unite de Soins de Longue Duree le Lanot CH de Dax	Centre Hospitalier Dax - Cote d'Argent	Rte des Roches	40107	Dax	43.69018	-1.07479	05 58 91 48 48		26400332800194
 finess:400781159	ehpad	EHPAD le Berceau	Adgessa	601 Imp de l'Oeuvre	40990	St Vincent de Paul	43.74186	-1.01394	05 58 55 97 80		37892515000252
 finess:400781175	handicap_adultes	Etab. & Service d'Aide par le Travail le Colombier	APAJH Cote Basque-Sud des Landes	1500 Rd 817	40390	Biaudos	43.55190	-1.32021	05 59 56 72 04		78227457500037
 finess:400781217	ehpad	EHPAD la Martiniere	Association Missions Pere Cestac	424 Rte de l'Adour	40390	St Martin de Seignanx	43.52704	-1.38502	05 59 52 55 55		49019250700088
@@ -73,7 +73,7 @@ finess:400781399	handicap_adultes	Etab. & Service d'Aide par le Travail Esperanc
 finess:400781423	handicap_adultes	Etab. & Service d'Aide par le Travail du Marensin	Association Caminante	685 Rte du Bourreguet	40260	Lesperon	43.96360	-1.09539	05 58 89 28 88		81378556500033
 finess:400781530	protection	MECS le Rebond Asael	Asael Sauvegarde Action Educati Landes	135 R du Pouillon Prolongee	40990	St Paul les Dax	43.73468	-1.05263	05 58 45 95 37		78209932900412
 finess:400782108	domicile	SAAD CIAS Grand Dax	CIAS Grand Dax	Pl du Marche	40990	St Paul les Dax	43.72356	-1.05415	05 58 55 50 50		20001809100039
-finess:400782777	hopital	Hopital Thermal de Dax	Centre Hospitalier Dax - Cote d'Argent	1 R Labadie	40107	Dax Cedex	43.70589	-1.05142	05 58 91 48 48		26400332800038
+finess:400782777	hopital	Hopital Thermal de Dax	Centre Hospitalier Dax - Cote d'Argent	1 R Labadie	40107	Dax	43.70589	-1.05142	05 58 91 48 48		26400332800038
 finess:400782900	ehpad	Etab. d'Hebergement pour Personnes Agees Hameau de Saubagnac	Centre Hospitalier Dax - Cote d'Argent	Rte de Tercis	40100	Dax	43.69358	-1.06986	05 58 91 48 48		26400332800111
 finess:400782934	handicap_adultes	EAM Andre Lestang	Vivre et Devenir Villepinte St Michel	Che de la Republique	40140	Soustons	43.73336	-1.31230	05 58 41 50 06		77567245400441
 finess:400782967	ehpad	EHPAD le Marensin	CCAS Castets	66 R des Arts	40260	Castets	43.88128	-1.14405	05 58 55 09 60		26400073800031
@@ -91,7 +91,7 @@ finess:400791026	ehpad	EHPAD Alex Lizal	CCAS	52 R Joseph Darque	40100	Dax	43.704
 finess:400791034	handicap_enfants	ITEP du Pays Dacquois	Conseil Departemental des Landes	65 All du Yet	40990	St Paul les Dax	43.73783	-1.05103	05 58 55 05 60		22400001800503
 finess:400791042	handicap_enfants	SESSAD de l'ITEP du Pays Dacquois	Conseil Departemental des Landes	65 All du Yet	40990	St Paul les Dax	43.73783	-1.05103	05 58 55 37 37		22400001800495
 finess:400791752	ehpad	EHPAD Lucienne Montot- Ponsolle	C.C.a.S. Tarnos	13 Che Tichene	40220	Tarnos	43.54298	-1.46364	05 59 64 57 57		26400307000044
-finess:640000162	hopital	CH Cote Basque	Centre Hospitalier de la Cote Basque	13 Av de l'Interne Jacques Loeb	64109	Bayonne Cedex	43.48226	-1.48219	05 59 44 35 35		26640567900017
+finess:640000162	hopital	CH Cote Basque	Centre Hospitalier de la Cote Basque	13 Av de l'Interne Jacques Loeb	64109	Bayonne	43.48226	-1.48219	05 59 44 35 35		26640567900017
 finess:640005526	ehpad	EHPAD Notre Maison	CCAS de Biarritz	78 Av de Verdun	64200	Biarritz	43.48177	-1.54864	05 59 22 70 00		26640116500052
 finess:640005617	handicap_adultes	EANM Foyer de Mesples	Les Pep 64	Che de Chehour	64240	Urt	43.49046	-1.29252	05 59 56 28 44		77563866100345
 finess:640006458	ehpad	EHPAD Urtaburu	Colisee France	5 Av Lahanchipia	64500	St Jean de Luz	43.40088	-1.63286	05 59 85 27 00		48008096900292
@@ -199,18 +199,18 @@ finess:640023107	domicile	SAAD Vitalliance Saint Jean de Luz	SAS Vitalliance	9 R
 finess:640023131	jour	Centre de Jour - Ciboure	Adapa	Che d'Olhaberrieta	64500	Ciboure	43.37524	-1.65815			
 finess:640023479	domicile	SAD Adin Ederra Hasparren	Adin Ederra	54 R Francis	64240	Hasparren	43.38577	-1.30482			
 finess:640780144	protection	MECS Institution Louis Edouard Cestac	Association Missions Pere Cestac	14 R de Lembeye	64600	Anglet	43.48033	-1.50723	05 59 03 68 05		49019250700054
-finess:640780151	handicap_enfants	IME Centre Haiekin	Asei	7 R Henri Dunant	64701	Hendaye Cedex	43.37387	-1.76550	05 59 20 04 61		77558122601490
+finess:640780151	handicap_enfants	IME Centre Haiekin	Asei	7 R Henri Dunant	64701	Hendaye	43.37387	-1.76550	05 59 20 04 61		77558122601490
 finess:640780169	handicap_enfants	Eea Polyhandicapes la Rosee	Association la Rosee		64430	Banca	43.12630	-1.37395	05 59 37 40 15		78224596300015
 finess:640780185	hopital	Institut Helio Marin du Docteur Peyret les Embruns	Ass Institut Helio Marin Doc Peyret	R de l'Uhabia	64210	Bidart	43.43504	-1.59573	05 59 51 56 56		78227455900015
 finess:640780193	handicap_enfants	ITEP Idekia	Sauvegarde Enfance  Adulte Pays Basque	108 R Maubec	64100	Bayonne	43.50019	-1.46667	05 59 55 72 75		77563761400121
 finess:640780235	handicap_enfants	Institut Medico Professionnel Beila Bidia	Abefpa Beila Bidia	Bourg	64120	Luxe Sumberraute	43.34649	-1.07801	05 59 65 74 11		30438180900025
-finess:640780250	handicap_enfants	Institut Medico Educatif le Nid Basque	Assoc le Nid Basque	11 Prom des Falaises	64601	Anglet Cedex	43.49860	-1.54095	05 59 58 31 31		78223665700014
+finess:640780250	handicap_enfants	Institut Medico Educatif le Nid Basque	Assoc le Nid Basque	11 Prom des Falaises	64601	Anglet	43.49860	-1.54095	05 59 58 31 31		78223665700014
 finess:640780268	hopital	Clinique Delay	SAS Clinique Delay	36 Av de l'Interne Jacques Loeb	64100	Bayonne	43.47950	-1.48425	05 59 58 44 00		68272002400012
 finess:640780292	ehpad	EHPAD Fondation Luro	Etablissement Public de Sante Garazi	Le Bourg	64220	Ispoure	43.17087	-1.23321	05 59 37 10 48		20009345800012
 finess:640780334	hopital	Clinique d'Amade	SAS Clinique d'Amade	14 Che d'Amade	64100	Bayonne	43.50464	-1.47638	05 59 55 09 96		53536265100015
 finess:640780342	handicap_enfants	Institut d'Education Motrice Aintzina	Vivre et Devenir Villepinte St Michel	24 R de Matignon	64340	Boucau	43.53162	-1.46400	05 59 64 21 20		77567245400409
 finess:640780409	hopital	Maison de Sante pour Maladies Mentales Clinique Mirambeau	Clinique Mirambeau	22 Av de Maignon	64600	Anglet	43.47782	-1.50478	05 59 52 33 00		67272058800017
-finess:640780490	hopital	Capio Clinique Aguilera	SAS Clinique Aguilera	21 R de l'Estagnas	64201	Biarritz Cedex	43.48577	-1.53922	05 36 28 64 00		78227189400019
+finess:640780490	hopital	Capio Clinique Aguilera	SAS Clinique Aguilera	21 R de l'Estagnas	64201	Biarritz	43.48577	-1.53922	05 36 28 64 00		78227189400019
 finess:640780516	handicap_enfants	Institut Medico Educatif Plan Cousut	Les Pep 64	5 Route d'Arcangues	64200	Biarritz	43.45583	-1.54186	05 59 23 15 74		77563866100188
 finess:640780557	hopital	Centre Medical Cardio-Respiratoire Toki Eder	Association Centre Medical Toki Eder	7 Av Jean Rumeau	64250	Cambo les Bains	43.36154	-1.39387	05 59 93 56 00		32567699700019
 finess:640780573	ehpad	EHPAD Musdehalsuenia	S.a.R.l. Dieudonne	32 R des Basques	64250	Cambo les Bains	43.35591	-1.40128	05 59 93 72 72		70272024400012
@@ -222,7 +222,7 @@ finess:640780631	hopital	Clinique Grancher Cyrano	Clinique Grancher Cyrano	16 Av
 finess:640780649	hopital	Centre Medical Landouzy	SAS Centre Medical Landouzy	Bd Juanchuto	64250	Cambo les Bains	43.35750	-1.40004	05 59 93 73 00		42367701200019
 finess:640780672	hopital	Clinique Marienia	Marienia SA	34 Av de  Navarre	64250	Cambo les Bains	43.34940	-1.39929	05 59 93 68 00		63272006600018
 finess:640780714	hopital	Smr Villa Concha Berri	Itinova	15 R d'Hapetenia	64700	Hendaye	43.35352	-1.77203	05 59 20 70 33		77564661500812
-finess:640780748	hopital	Polyclinique Cote Basque Sud	SA Polyclinique Cote Basque Sud	7 R Leonce Goyetche	64501	St Jean de Luz Cedex	43.39775	-1.63962	05 59 51 63 63		30999047100026
+finess:640780748	hopital	Polyclinique Cote Basque Sud	SA Polyclinique Cote Basque Sud	7 R Leonce Goyetche	64501	St Jean de Luz	43.39775	-1.63962	05 59 51 63 63		30999047100026
 finess:640780755	hopital	CH Cote Basque - St Jean de Luz	Centre Hospitalier de la Cote Basque	Rue Duconte	64500	Saint-Jean-de-Luz	43.39223	-1.65597	05 59 26 43 50		26640567900439
 finess:640780771	handicap_enfants	Centre Reeducation Motrice Herauritz	Ugecam Aquitaine	71 Rte Inthatateak	64480	Ustaritz	43.41161	-1.46792	05 59 93 00 54		42349433500023
 finess:640781795	ehpad	EHPAD Jean Dithurbide	EHPAD Jean Dithurbide	325 Larrungo Bidea	64310	Sare	43.31254	-1.57751	05 59 54 21 59		26640553900013
@@ -237,8 +237,8 @@ finess:640784229	ehpad	EHPAD  Pausa - Lekua	Aapava		64240	Isturits	43.36662	-1.2
 finess:640784237	ehpad	EHPAD Adindunen Egoitza	Etablissement Public de Sante Garazi	1 R Sainte Eulalie	64220	St Jean Pied de Port	43.16517	-1.23606	05 59 37 06 77		20009345800020
 finess:640784245	ehpad	EHPAD Berebiste	Aide aux Personnes Agees	Rte de Pessarou	64240	La Bastide Clairence	43.41393	-1.23054	05 59 29 66 47		78230543700017
 finess:640784278	hopital	CH Cote Basque - Site Cam de Prats	Centre Hospitalier de la Cote Basque	Av Cam de Prats	64100	Bayonne	43.48409	-1.46369	05 59 44 35 35		26640567900033
-finess:640785424	ehpad	EHPAD Goxoki Argia	Centre Hospitalier de la Cote Basque	Av de Cam de Prats	64109	Bayonne Cedex	43.48409	-1.46369	05 59 44 35 35		26640567900041
-finess:640785499	handicap_adultes	Foyer de Vie Francois de Paule	Association Missions Pere Cestac	36 Prom de la Barre	64601	Anglet Cedex	43.49831	-1.52770	05 59 03 10 26		49019250700039
+finess:640785424	ehpad	EHPAD Goxoki Argia	Centre Hospitalier de la Cote Basque	Av de Cam de Prats	64109	Bayonne	43.48409	-1.46369	05 59 44 35 35		26640567900041
+finess:640785499	handicap_adultes	Foyer de Vie Francois de Paule	Association Missions Pere Cestac	36 Prom de la Barre	64601	Anglet	43.49831	-1.52770	05 59 03 10 26		49019250700039
 finess:640785507	ehpad	EHPAD Mariama	Association Missions Pere Cestac	36 Prom de la Barre	64600	Anglet	43.49831	-1.52770	05 59 74 03 00		49019250700021
 finess:640785614	ehpad	EHPAD  Beau  Rivage	Assoc Beau Rivage	12 Av Beau Rivage	64200	Biarritz	43.47435	-1.56663	05 59 23 04 08		78227195100017
 finess:640785705	protection	MECS St Vincent de Paul	Assoc Saint Vincent de Paul	16 R Ambroise  Pare	64200	Biarritz	43.48009	-1.55337	05 59 24 22 23		78227232200010
@@ -266,14 +266,14 @@ finess:640789558	residence	Logement Foyer Eliza Hegi	Association Eliza Hegi	30 R
 finess:640789681	domicile	SSIAD Sante Service Bayonne et Region	Sante Service Bayonne	20 Av de Plantoun	64100	Bayonne	43.49627	-1.45609	05 59 50 31 10		78226072300021
 finess:640790010	handicap_adultes	Foyer Hebergement Gure Nahia	APAJH Cote Basque-Sud des Landes	Rte de Saint Pee	64210	Arbonne	43.41433	-1.54537	05 59 41 94 13		78227457500029
 finess:640790028	handicap_adultes	EANM Fh - Mapha Beila Bidia	Abefpa Beila Bidia	Bourg	64120	Luxe Sumberraute	43.34649	-1.07801	05 59 65 74 11		30438180900025
-finess:640790150	hopital	Hopital Marin de la Ville de Paris	Assistance Publique-Hopitaux de Paris	Rte de la Corniche	64701	Hendaye Cedex	43.37567	-1.75089	05 59 48 08 00		26750045200581
+finess:640790150	hopital	Hopital Marin de la Ville de Paris	Assistance Publique-Hopitaux de Paris	Rte de la Corniche	64701	Hendaye	43.37567	-1.75089	05 59 48 08 00		26750045200581
 finess:640790200	handicap_adultes	Foyer de Vie  Celhaya	Association Celhaya	Rte Celhaya	64250	Cambo les Bains	43.36829	-1.39543	05 59 29 74 00		78228357600018
 finess:640791836	handicap_adultes	Etab. & Service d'Aide par le Travail Recur - Bayonne	Les Pep 64	43 Av Duvergier de Hauranne	64100	Bayonne	43.48553	-1.46593	05 59 59 43 39		77563866100683
 finess:640791851	handicap_adultes	Maison d'Accueil Specialisee Biarritzenia	Comite Hygiene Sociale	Che Muesca	64240	Briscous	43.45662	-1.34249	05 59 31 70 82		33348713000010
 finess:640791901	hopital	USLD Trikaldi a St Jean de Luz - CH de la Cote Basque	Centre Hospitalier de la Cote Basque	38 Av Andre Ithurralde	64500	St Jean de Luz	43.39599	-1.64654	05 59 51 45 45		26640567900116
 finess:640791919	ehpad	EHPAD Udazkena	Centre Hospitalier de la Cote Basque	Av Andre Ithurralde	64500	St Jean de Luz	43.39428	-1.64994	05 59 51 45 80		26640567900124
 finess:640791927	hopital	USLD Arrayade CH de la Cote Basque	Centre Hospitalier de la Cote Basque	Av Cam de Prats	64100	Bayonne	43.48409	-1.46369	05 59 44 41 50		26640567900090
-finess:640791935	handicap_adultes	MAS Haiekin	Asei	7 R Henri Dunant	64701	Hendaye Cedex	43.37387	-1.76550	05 59 20 04 61		77558122601508
+finess:640791935	handicap_adultes	MAS Haiekin	Asei	7 R Henri Dunant	64701	Hendaye	43.37387	-1.76550	05 59 20 04 61		77558122601508
 finess:640792438	handicap_enfants	SESSAD Aintzina	Vivre et Devenir Villepinte St Michel	24 R de Matignon	64340	Boucau	43.53162	-1.46400	05 59 64 21 20		77567245400409
 finess:640792909	ehpad	EHPAD Residence Arpege	Tiers Temps Anglet	66 Av d'Espagne	64600	Anglet	43.47722	-1.52511	05 59 03 60 00		33979421600020
 finess:640792958	ehpad	EHPAD l'Hesperie	Ambroisie Holding	102 Av Kennedy	64200	Biarritz	43.48315	-1.55848	05 59 23 13 90		
@@ -303,7 +303,7 @@ finess:640796199	ehpad	EHPAD Eliza Hegi	Association Eliza Hegi	30 R des Erables	
 finess:640796694	handicap_adultes	Foyer d’Hebergement Mapha Goxoa	Association Celhaya	Rte Celhaya	64250	Cambo les Bains	43.36829	-1.39543	05 59 29 74 00		78228357600018
 finess:640796926	handicap_adultes	Maison d'Accueil Specialisee Herauritz	Ugecam Aquitaine	71 Rte Inthatarteak	64480	Ustaritz	43.41582	-1.46883	05 59 93 00 54		42349433500023
 finess:640797148	ehpad	EHPAD a Noste le Gargale	Adapa	2 R Pierre Lacouture	64340	Boucau	43.52859	-1.47382	05 59 64 75 69		31705042500014
-finess:640797387	handicap_enfants	SESSAD le Nid Basque	Assoc le Nid Basque	11 Prom des Falaises	64601	Anglet Cedex	43.49860	-1.54095	05 59 58 31 31		78223665700014
+finess:640797387	handicap_enfants	SESSAD le Nid Basque	Assoc le Nid Basque	11 Prom des Falaises	64601	Anglet	43.49860	-1.54095	05 59 58 31 31		78223665700014
 mairie:016a6348-db94-46f9-9419-f253a03718c8	mairie	Mairie de Saint-André-de-Seignanx		227 route du Bourg	40390	Saint-André-de-Seignanx	43.55863	-1.35305	05 59 56 79 90	accueil@saintandredeseignanx.fr	21400248700012
 mairie:020b8d2b-0794-45ec-b500-360fe835deac	mairie	Mairie de Aincille		55 route de Maldarro	64220	Aincille	43.14421	-1.19489	05 59 37 30 26	mairie.aincille@wanadoo.fr	21640011900014
 mairie:0461475c-2bbd-47f3-8317-8bb6c23968a8	mairie	Mairie de Bénesse-lès-Dax		242 allée de Lesplaces	40180	Bénesse-lès-Dax	43.64206	-1.03834	05 58 98 74 38	mairie@benesse-les-dax.fr	21400035800017
@@ -321,7 +321,7 @@ mairie:0f2223d5-c79a-40b6-809c-a2eca26b678c	mairie	Mairie de Ayherre		25 Elisako
 mairie:0f2be2de-0988-450a-9e24-01a17beebc59	mairie	Mairie de Saint-Pé-de-Léren		41 camin deu Sarralh	64270	Saint-Pé-de-Léren	43.49108	-1.03707	05 24 37 01 98	mairie@saintpedeleren.fr	21640494700014
 mairie:0fbb856e-e836-4b1a-a226-88eaa22f58ab	mairie	Mairie de Béhorléguy		Bourg	64220	Béhorléguy	43.12868	-1.11807	05 59 37 01 04	mairie.behorleguy@wanadoo.fr	21640107500017
 mairie:1211b31e-bc95-4845-9844-a2ac9205e4db	mairie	Mairie de Banca		195 Karrikako-bidea	64430	Banca	43.12638	-1.37390	05 59 37 40 40	mairie.banca@orange.fr	21640092900016
-mairie:158a527d-32c8-46e1-a3e5-8f6b727387fb	mairie	Mairie de Soustons		9 place de l'Hôtel-de-Ville	40141	Soustons Cedex	43.75560	-1.32696	05 58 41 50 11	contact@mairie-soustons.fr	21400310500019
+mairie:158a527d-32c8-46e1-a3e5-8f6b727387fb	mairie	Mairie de Soustons		9 place de l'Hôtel-de-Ville	40141	Soustons	43.75560	-1.32696	05 58 41 50 11	contact@mairie-soustons.fr	21400310500019
 mairie:164c3868-2823-4ea2-a686-c3682b2d3593	mairie	Mairie de Bustince-Iriberry		1205 Herriko Etxeko Errepidea	64220	Bustince-Iriberry	43.18340	-1.18359	05 59 37 23 23	mairie.bustince-iriberry@wanadoo.fr	21640155400011
 mairie:18d29fa9-68c8-40f3-bbc8-f2cac362dbed	mairie	Mairie de Lacarre		300 route de Saint-Jean-Pied-de Port	64220	Lacarre	43.19014	-1.16623	05 59 37 12 04	mairie.lacarre@wanadoo.fr	21640297400010
 mairie:1cbe90db-4e31-49af-9802-247e9b2d1967	mairie	Mairie de Halsou		200 Karrikako-Bidea	64480	Halsou	43.37466	-1.42371	05 59 93 03 28	mairie@halsou.fr	21640255200014
@@ -470,7 +470,7 @@ mairie:e12dde39-990b-4a15-8065-cbfbdbbebcf0	mairie	Mairie de Orist		90 allée du
 mairie:e188b343-bdea-4e66-adb6-05f3c657b9a5	mairie	Mairie de La Bastide-Clairence		40 place des Arceaux	64240	La Bastide-Clairence	43.42940	-1.25582	05 59 70 29 10	mairie@labastideclairence.fr	21640289100016
 mairie:e2de1847-1dfd-46d8-9d1a-5cbc5eb82fc5	mairie	Mairie de Saint-Just-Ibarre		10 rue Peko-Plaza	64120	Saint-Just-Ibarre	43.19354	-1.05626	05 59 37 85 17	commune-st-just-ibarre@orange.fr	21640487100016
 mairie:e878b340-f19e-43f9-a9bf-07c568d26e7b	mairie	Mairie de Aicirits-Camou-Suhast		Le Bourg	64120	Aicirits-Camou-Suhast	43.33696	-1.02203	05 59 65 71 74	contact@mairieaicirits.eus	21640010100012
-mairie:e9cd1e54-2026-4d5c-a774-a8afddaff9b5	mairie	Mairie de Saint-Paul-lès-Dax		111 avenue du Maréchal-Foch	40992	Saint-Paul-lès-Dax Cedex	43.72476	-1.05096	05 58 91 20 20	mairie@st-paul-les-dax.fr	21400279200015
+mairie:e9cd1e54-2026-4d5c-a774-a8afddaff9b5	mairie	Mairie de Saint-Paul-lès-Dax		111 avenue du Maréchal-Foch	40992	Saint-Paul-lès-Dax	43.72476	-1.05096	05 58 91 20 20	mairie@st-paul-les-dax.fr	21400279200015
 mairie:e9d15b6d-fb58-4397-8ee1-aa350499587c	mairie	Mairie de Messanges		5 route des Lacs	40660	Messanges	43.82210	-1.37362	05 58 48 91 44	contact@messanges40.fr	21400181000016
 mairie:e9e26e6a-d0f9-4896-972e-17a9acc5d095	mairie	Mairie de Saint-Pée-sur-Nivelle		75 rue Karrika	64310	Saint-Pée-sur-Nivelle	43.35574	-1.55036	05 59 54 10 19	contact@senpere64.fr	21640495400010
 mairie:ee4d8bb8-cfcb-4daa-a7aa-2e6e8f02f43d	mairie	Mairie de Gamarthe		35 rue Elizateko-Bidea	64220	Gamarthe	43.20152	-1.14217	05 59 37 15 24	mairie.gamarthe@wanadoo.fr	21640229700016

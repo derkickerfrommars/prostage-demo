@@ -1,10 +1,10 @@
 finess:060000296	hopital	Ctre Readapt Fonct Aff Pulm et Cardia la Maison du Mineur	Association la Maison du Mineur	577 Av Henri Giraud	06140	Vence	43.72851	7.10309	04 93 24 58 00		30483906100013
 finess:060000304	hopital	Centre Hospitalier de Breil sur Roya	Centre Hospitalier de Breil sur Roya	R Cordier	06540	Breil sur Roya	43.94528	7.51443	04 93 04 37 00		26060002800013
 finess:060000486	hopital	Centre Hospitalier Saint Eloi de Sospel	CH Saint Eloi de Sospel	Pl Saint Francois	06380	Sospel	43.87828	7.45118	04 93 04 30 00		26060011900010
-finess:060000510	hopital	Centre Hospitalier d'Antibes Juan les Pins	CH d'Antibes Juan les Pins	107 Av de Nice	06606	Antibes Cedex	43.60060	7.12159	04 97 24 78 90		26060015000015
-finess:060000544	hopital	Centre Hospitalier de Cannes Simone Veil	CH de Cannes Simone Veil	15 Av des Broussailles	06414	Cannes Cedex	43.56282	7.00529	04 93 69 70 01		26060020000018
-finess:060000551	hopital	USLD Pole Sante Vallauris Golfe Juan Centre Gerontologique	Pole Sante Vallauris Golfe Juan	Pl St Roch	06227	Vallauris Cedex	43.58113	7.06049	04 93 64 72 00		26060018400014
-finess:060002102	hopital	Centre Hospitalier la Palmosa de Menton	CH la Palmosa de Menton	2 Av Antoine Peglion	06507	Menton Cedex	43.77572	7.47350	04 93 28 77 77		26060021800010
+finess:060000510	hopital	Centre Hospitalier d'Antibes Juan les Pins	CH d'Antibes Juan les Pins	107 Av de Nice	06606	Antibes	43.60060	7.12159	04 97 24 78 90		26060015000015
+finess:060000544	hopital	Centre Hospitalier de Cannes Simone Veil	CH de Cannes Simone Veil	15 Av des Broussailles	06414	Cannes	43.56282	7.00529	04 93 69 70 01		26060020000018
+finess:060000551	hopital	USLD Pole Sante Vallauris Golfe Juan Centre Gerontologique	Pole Sante Vallauris Golfe Juan	Pl St Roch	06227	Vallauris	43.58113	7.06049	04 93 64 72 00		26060018400014
+finess:060002102	hopital	Centre Hospitalier la Palmosa de Menton	CH la Palmosa de Menton	2 Av Antoine Peglion	06507	Menton	43.77572	7.47350	04 93 28 77 77		26060021800010
 finess:060003183	handicap_adultes	Maison d'Accueil Specialisee Canta Galet	ADAPEI des Alpes Maritimes	120 Av Joseph Durandy	06200	Nice	43.71899	7.21753	04 92 15 18 00		77555226800309
 finess:060003217	ehpad	EHPAD Maison Jean  Dehon	Association Maison Jean Dehon	745 Av du Golf	06250	Mougins	43.60238	7.01637	04 92 92 49 49		39170438400018
 finess:060003266	ehpad	EHPAD Residence Cantazur	M.d.R. Publique Cantazur	5 Che des Marguerites	06800	Cagnes sur Mer	43.66416	7.16520	04 92 12 69 00		26060324600018
@@ -42,7 +42,7 @@ finess:060010659	jour	Centre d'Accueil de Jour pour Personnes Agees Alzheimer	CC
 finess:060010899	hopital	Iufc Institut Universitaire de la Face et du Cou	Ctre Hospitalier Universitaire de Nice	31 Av de Valombrose	06100	Nice	43.72469	7.28033	04 92 03 17 18		26060070500081
 finess:060011459	domicile	Service d'Aide Menagere a Domicile	Centre Communal d'Action Sociale	Pl du General de Gaulle	06270	Villeneuve Loubet	43.65831	7.12135	04 92 02 60 80		26060066300025
 finess:060011798	domicile	Service d'Aide Menagere	CCAS Saint Paul de Vence	Pl de la Mairie	06570	St Paul de Vence	43.69700	7.12225	04 93 32 41 12		26060182800015
-finess:060011848	domicile	Service d'Aide et d'Accompagnement a Domicile	Centre Communal d'Action Sociale	27 Bd Sadi-Carnot	06113	Le Cannet Cedex	43.57621	7.01928	04 93 69 39 39		26060031700077
+finess:060011848	domicile	Service d'Aide et d'Accompagnement a Domicile	Centre Communal d'Action Sociale	27 Bd Sadi-Carnot	06113	Le Cannet	43.57621	7.01928	04 93 69 39 39		26060031700077
 finess:060012069	ehpad	EHPAD la Corniche Fleurie	SA Emeis - Siege Social	89 Bd de la Corniche Fleurie	06200	Nice	43.68931	7.20597	04 97 18 12 00		40125156601079
 finess:060012168	ehpad	EHPAD Residence les Paillons	SAS les Paillons	17 Bd General de Gaulle	06340	Drap	43.75696	7.32054	04 93 79 11 08		47807975900013
 finess:060012788	ehpad	EHPAD les Jardins de St Paul	SARL EHPAD les Jardins de St Paul	2160 Av Jean Michard Pelissier	06600	Antibes	43.60625	7.11264	04 92 38 38 60		48847101200028
@@ -54,13 +54,13 @@ finess:060013489	handicap_enfants	IME les Coteaux d'Azur	Autisme Apprendre Autre
 finess:060013588	ehpad	Residence Chateau des Ollieres	SAS Residence Chateau des Ollieres	39 Av des Baumettes	06000	Nice	43.69515	7.24825	04 92 03 18 18		94385642700027
 finess:060014099	ehpad	EHPAD les Jardins d'Ines	SAS Douce France Sante	10 Imp des Arums	06800	Cagnes sur Mer	43.66844	7.13201	04 92 02 39 39		40191656400057
 finess:060014529	handicap_adultes	EAM l'Eolienne du Centre Hospitalier de Breil sur Roya	Centre Hospitalier de Breil sur Roya	2 R Cordier	06540	Breil sur Roya	43.94556	7.51472	04 93 04 37 00		26060002800013
-finess:060014859	domicile	Service Repas a Domicile	CCAS de Menton	4 Prom du Marechal Leclerc	06506	Menton Cedex	43.77569	7.50294	04 92 41 76 00		26060041600010
+finess:060014859	domicile	Service Repas a Domicile	CCAS de Menton	4 Prom du Marechal Leclerc	06506	Menton	43.77569	7.50294	04 92 41 76 00		26060041600010
 finess:060016029	handicap_adultes	Etablissement d'Accueil Medicalise les Clémentines	ADAPEI des Alpes Maritimes	Bd d'Oxford	06400	Cannes	43.56487	7.02606	04 93 94 75 10		77555226800424
 finess:060016128	handicap_adultes	Etablissement Accueil Medicalise	Autisme Apprendre Autrement	Che de la Madone	06670	Levens	43.85187	7.23904	04 93 38 40 26		48404736000074
 finess:060016219	domicile	SSIAD ADMR Menton	Federation ADMR des Alpes-Maritimes	5 R Victor Hugo	06500	Menton	43.77466	7.49564	04 92 10 59 73		50488109500013
 finess:060016359	domicile	SSIAD Valbonne (Ex. SSIAD Personnes Agees)	Had Nice & Region	2 R Calendal	06560	Valbonne	43.62237	7.04650	04 97 21 82 76		78260904400097
 finess:060016458	jour	Accueil de Jour Gsf Jean-Louis Noisiez	Fondation Gsf Jl Noisiez	55 All Charles Victor Naudin	06410	Biot	43.61219	7.07921	04 97 21 69 30		79384121400026
-finess:060016748	domicile	Service Portage Repas a Domicile	CCAS Antibes	2 Av de la Liberation	06602	Antibes Cedex	43.58522	7.12007	04 92 91 10 00		26060022600070
+finess:060016748	domicile	Service Portage Repas a Domicile	CCAS Antibes	2 Av de la Liberation	06602	Antibes	43.58522	7.12007	04 92 91 10 00		26060022600070
 finess:060016789	handicap_adultes	Foyer d'Accueil Medicalise	Apreh	1425 Rte de Saint Jeannet	06140	Vence	43.73486	7.12290	04 93 24 50 10		
 finess:060018918	ehpad	EHPAD Lyna	SARL Residence Lyna	636 Rte de St Paul	06480	La Colle sur Loup	43.69603	7.10929	04 26 78 13 13		49983432300028
 finess:060019213	hopital	USLD Dolce Farniente	Recam	29 Av Dolce Farniente	06110	Le Cannet	43.56880	7.02154	04 93 06 56 56		32781357200028
@@ -119,7 +119,7 @@ finess:060024205	handicap_enfants	Institut Educatif et Professionnel Specialise 
 finess:060024213	handicap_enfants	IME Villa Anne Marie Ieps	Afpjr	143 Av des Pugets	06700	St Laurent du Var	43.67663	7.18851	04 97 12 70 70		
 finess:060024221	handicap_enfants	IME Carros (Es)	Afpjr	17 Av des Cigales	06510	Carros	43.77112	7.19151	04 97 12 70 70		
 finess:060024262	ehpad	EHPAD Villa de Rimiez (Ex Villa de Falicon)	SAS Villa de Falicon	160 Av de Rimiez	06100	Nice	43.74435	7.26796	04 89 22 42 00		52923857800064
-finess:060024395	hopital	CHU de Nice Antenne Smur Site CH la Palmosa	Ctre Hospitalier Universitaire de Nice	Antoine Peglion	06507	Menton Cedex	43.77560	7.47377	04 93 28 77 77		26060070500016
+finess:060024395	hopital	CHU de Nice Antenne Smur Site CH la Palmosa	Ctre Hospitalier Universitaire de Nice	Antoine Peglion	06507	Menton	43.77560	7.47377	04 93 28 77 77		26060070500016
 finess:060024403	domicile	SAAD Onela Bien a la Maison	SAS Bien a la Maison	250 Av de Grasse	06400	Cannes	43.56653	7.00480	04 93 94 11 92		48937569101428
 finess:060024411	hopital	CHU Nice Antenne Smur Site Hop Pediatriques Nice CHU Lenval	Ctre Hospitalier Universitaire de Nice	57 Av de la Californie	06000	Nice	43.68940	7.24123	04 92 03 03 00		26060070500099
 finess:060024460	ehpad	EHPAD Villa Gallia	SA Emeis - Siege Social	7 R de Turckheim	06400	Cannes	43.55404	7.02964	04 97 06 78 20		40125156602119
@@ -197,7 +197,7 @@ finess:060027448	domicile	SAAD CCAS Breil sur Roya	CCAS Breil sur Roya	Hotel de 
 finess:060027463	domicile	SAAD CCAS Carros	CCAS Carros	Parvis de l'Hotel de Ville	06510	Carros	43.77282	7.19254			26060074700018
 finess:060027489	domicile	SAAD CCAS Contes	CCAS Contes	R du 8 Mai 1945	06390	Contes	43.81153	7.31470			26060036600017
 finess:060027505	domicile	SAAD CCAS Levens	CCAS Levens	Place de la Republique	06670	Levens	43.85884	7.22622			26060133100010
-finess:060027513	domicile	SAAD CCAS Nice	CCAS Nice	4 Pl Pierre Gauthier	06364	Nice Cedex 4	43.69602	7.27505			26060047300011
+finess:060027513	domicile	SAAD CCAS Nice	CCAS Nice	4 Pl Pierre Gauthier	06364	Nice	43.69602	7.27505			26060047300011
 finess:060027539	domicile	SAAD CCAS Saint Andre de la Roche	CCAS Saint Andre de la Roche	21 Bd du 8 Mai 1945	06730	St Andre de la Roche	43.73851	7.28760			26060055600021
 finess:060027554	domicile	SAAD CCAS Sospel	CCAS Sospel	1 Pl Saint Pierre	06380	Sospel	43.87705	7.44965			26060081200010
 finess:060027570	domicile	SAAD Adomi Services	SAS Adomi Services	18 R des Comb. d'Afrique du Nord	06000	Nice	43.69598	7.27145			98414860100011
@@ -242,7 +242,7 @@ finess:060028461	domicile	SAAD APF France Handicap	APF France Handicap	3 Av Anto
 finess:060028495	domicile	SAAD Victoria Palazzo	SAS Reside Etudes Seniors - Res	25 Bd Armee des Alpes	06000	Nice	43.70779	7.29262			79748872300017
 finess:060028503	domicile	SAAD Amelis Domicile Services	SAS Amelis Domicile Services	17 R de l'Hotel des Postes	06000	Nice	43.70054	7.27403			48120950000067
 finess:060028511	domicile	SAAD Vitalliance	SAS Vitalliance	80 Rte des Lucioles	06560	Valbonne	43.61419	7.04737	04 93 39 15 37		45105338300035
-finess:060028529	domicile	SAAD Domicil +	SAS Domicil Plus	291 R Albert Caquot	06902	Sophia Antipolis Cedex	43.61885	7.05682			49494253500365
+finess:060028529	domicile	SAAD Domicil +	SAS Domicil Plus	291 R Albert Caquot	06902	Sophia Antipolis	43.61885	7.05682			49494253500365
 finess:060028552	domicile	SAAD Vivaservices Vallauris	Eurl Sgsp	7 Bd du Docteur Jacques Ugo	06220	Vallauris	43.57853	7.05489			81136711900013
 finess:060028578	domicile	SAAD Ambiance a Domicile St Lau du Var	SARL Ambiance a Domicile	138 Bd de Provence	06700	St Laurent du Var	43.66902	7.18828			50787712400010
 finess:060028586	domicile	SAAD Ambiance a Domicile Villeneuve	SARL Ambiance a Domicile	1495 Rte Nationale 7	06270	Villeneuve Loubet	43.65809	7.12191			50787712400010
@@ -401,16 +401,16 @@ finess:060780186	hopital	Les Lauriers Roses	Association Chaines de Vie 06	54 Rte
 finess:060780343	hopital	E3s Saint Jean	SAS SSR Saint Jean	81 Av du Docteur Maurice Donat	06800	Cagnes sur Mer	43.66074	7.13635	04 92 13 55 65		95041709700025
 finess:060780350	hopital	Clinique les Hellenides	SAS KORIAN Sante	Qua Sainte Helene	06390	Contes	43.80702	7.34838	04 93 91 65 00		65552024500052
 finess:060780392	hopital	Centre de Convalescence Montsinery	SAS Montsinery	2160 Av Jean Michard Pelissier	06600	Antibes	43.60625	7.11264	04 92 91 80 00		03622015000027
-finess:060780442	hopital	Clinique Saint Francois	Lusebor Clinique Saint Francois	10 Bd Pasteur	06046	Nice Cedex 1	43.72220	7.28190	04 93 13 65 00		38917874000012
-finess:060780491	hopital	Institut Arnault Tzanck	Assoc des Amis de la Transfusion Iat	231 Av du Docteur Maurice Donat	06721	St Laurent du Var Cedex	43.66154	7.18522	04 92 27 37 05		78263477800024
+finess:060780442	hopital	Clinique Saint Francois	Lusebor Clinique Saint Francois	10 Bd Pasteur	06046	Nice	43.72220	7.28190	04 93 13 65 00		38917874000012
+finess:060780491	hopital	Institut Arnault Tzanck	Assoc des Amis de la Transfusion Iat	231 Av du Docteur Maurice Donat	06721	St Laurent du Var	43.66154	7.18522	04 92 27 37 05		78263477800024
 finess:060780517	hopital	Polyclinique Saint Jean	Polyclinique Saint Jean	92 Av du Docteur Maurice Donat	06800	Cagnes sur Mer	43.66083	7.13673	04 92 13 55 81		32494775300020
-finess:060780558	hopital	Clinique Fsef Vence	Fondation Sante Etudiants de France	11 Rte de Saint Paul	06141	Vence Cedex	43.71807	7.11921	04 93 24 55 00		77568300600149
-finess:060780715	hopital	Clinique Saint George	Clinique Saint George	2 Av de Rimiez	06105	Nice Cedex 2	43.73336	7.27730	04 93 81 71 50		96880224900019
-finess:060780723	hopital	Clinique du Parc Imperial	Clinique du Parc Imperial	28 Bd Tzarewitch	06045	Nice Cedex 1	43.70285	7.25190	08 26 30 75 76		44442640700011
+finess:060780558	hopital	Clinique Fsef Vence	Fondation Sante Etudiants de France	11 Rte de Saint Paul	06141	Vence	43.71807	7.11921	04 93 24 55 00		77568300600149
+finess:060780715	hopital	Clinique Saint George	Clinique Saint George	2 Av de Rimiez	06105	Nice	43.73336	7.27730	04 93 81 71 50		96880224900019
+finess:060780723	hopital	Clinique du Parc Imperial	Clinique du Parc Imperial	28 Bd Tzarewitch	06045	Nice	43.70285	7.25190	08 26 30 75 76		44442640700011
 finess:060780749	hopital	Clinique Saint Luc	Clinique Saint Luc	42 Av de la Voie Romaine	06000	Nice	43.72304	7.28014	04 92 26 15 15		43861347300018
 finess:060780756	hopital	Polyclinique Santa Maria	Polyclinique Santa Maria	57 Av de la Californie	06200	Nice	43.68940	7.24123	04 92 03 02 45		96180200600026
 finess:060780947	hopital	Hopitaux Pediatriques de Nice CHU Lenval	Fondation Lenval	57 Av de la Californie	06200	Nice	43.68940	7.24123	04 92 03 03 00		77555200300094
-finess:060780996	hopital	Chs Sainte Marie de l'Assomption	Association Hospitaliere Sainte Marie	87 Av Joseph Raybaud	06009	Nice Cedex 1	43.73132	7.28399	04 93 13 56 56		77563330800066
+finess:060780996	hopital	Chs Sainte Marie de l'Assomption	Association Hospitaliere Sainte Marie	87 Av Joseph Raybaud	06009	Nice	43.73132	7.28399	04 93 13 56 56		77563330800066
 finess:060781069	hopital	Hopital de Jour Costanzo 06i05	Fondation Lenval	84 Bd General Louis Delfino	06000	Nice	43.70313	7.29195	04 93 89 54 06		77555200300045
 finess:060781119	handicap_enfants	IEM Rossetti (Dispositif Integre)	Association Pep	400 Bd de la Madeleine	06000	Nice	43.71708	7.22375	08 06 00 15 23		31091456900085
 finess:060781234	handicap_enfants	Institut Deficients Auditifs Berlioz	Federation des APAJH	12 R Berlioz	06000	Nice	43.69931	7.25927	04 93 88 45 98		32602670500029
@@ -434,9 +434,9 @@ finess:060781994	protection	Centre Maternel Bon Voyage Ppep Nice	Association Alc
 finess:060782042	protection	Pôle Enfance et Adolescence	Association Alc	42 Bd Auguste Raynaud	06100	Nice	43.71395	7.25873	04 93 51 43 72		78162681700147
 finess:060782091	handicap_enfants	Institut Medico Educatif le Mont Boron Nice (Es IME Chenes)	Adsea 06	191 Bd du Mont Boron	06300	Nice	43.70506	7.29497	04 93 55 49 66		77555221900252
 finess:060782109	handicap_adultes	Foyer de Vie les Bougainvilliers	Inst Reg Sourds Aveugles de Marseille	49 Av d'Estienne d'Orves	06000	Nice	43.70174	7.24610	04 93 97 01 35		77555989100160
-finess:060782125	ehpad	E.H.P.a.d. Fondation Pauliani	Fondation Pauliani	4 Av Pauliani	06046	Nice Cedex 1	43.70633	7.28017	04 92 17 66 00		78260942400018
+finess:060782125	ehpad	E.H.P.a.d. Fondation Pauliani	Fondation Pauliani	4 Av Pauliani	06046	Nice	43.70633	7.28017	04 92 17 66 00		78260942400018
 finess:060782141	ehpad	EHPAD les Bougainvillees	Ass les Bougainvillees	2 Bd Delaup	06400	Cannes	43.55565	7.01126	04 93 06 32 22		78250839400015
-finess:060782158	ehpad	EHPAD la Vençoise	Mr EHPAD la Vencoise	14 R Saint Michel	06142	Vence Cedex	43.72154	7.11605	04 92 11 22 22		26060019200017
+finess:060782158	ehpad	EHPAD la Vençoise	Mr EHPAD la Vencoise	14 R Saint Michel	06142	Vence	43.72154	7.11605	04 92 11 22 22		26060019200017
 finess:060782166	ehpad	EHPAD le Temps des Cerises	Maison de Retraite Publique de Saorge	13 Av Pasteur	06540	Saorge	43.98537	7.55427	04 93 04 54 60		26060001000011
 finess:060782174	ehpad	EHPAD Fondation Jules Gastaldy(Anciennement Mer et Monts)	Fondation Jules Gastaldy	862 Rte du Sanatorium	06500	Gorbio	43.77941	7.46793	04 92 41 79 00		26060069700015
 finess:060782190	ehpad	EHPAD Fontdivina	Medotels	271 Che Romain	06240	Beausoleil	43.75138	7.43147	04 97 17 75 00		42121627600145
@@ -457,7 +457,7 @@ finess:060784154	handicap_adultes	Esatitude Menton	ADAPEI des Alpes Maritimes	95
 finess:060784204	ehpad	E.H.P.a.d. la Colline	Fondation Casip Cojasor	181 Rte de St Antoine de Ginestiere	06200	Nice	43.70408	7.20445	04 93 86 50 90		42921211100091
 finess:060784220	protection	Centre d'Action Educative la Guitare	Fondation de Nice Psp Actes	4 Av de Gairaut	06100	Nice	43.72511	7.25753	04 92 07 12 13		78262139500030
 finess:060784279	handicap_adultes	Etablissements et Services d'Aide par le Travail Epis	Adsea 06	86 Rue de l'Iscle	06340	Cantaron	43.76316	7.31659	04 93 27 74 60		77555221900716
-finess:060785003	hopital	CHU de Nice Hopital Pasteur	Ctre Hospitalier Universitaire de Nice	30 Av de la Voie Romaine	06001	Nice Cedex 1	43.72494	7.28282	04 92 03 77 77		26060070500099
+finess:060785003	hopital	CHU de Nice Hopital Pasteur	Ctre Hospitalier Universitaire de Nice	30 Av de la Voie Romaine	06001	Nice	43.72494	7.28282	04 92 03 77 77		26060070500099
 finess:060785052	handicap_enfants	Institut Medico Educatif Pierre Merli	ADAPEI des Alpes Maritimes	340 Av Weisweiller	06600	Antibes	43.59682	7.08403	04 93 33 55 09		
 finess:060786191	handicap_enfants	Service Soins Educ.Specialisee les Chenes 2eme Unite	Adsea 06	15 Av Marconi	06100	Nice	43.72620	7.25337	04 93 84 98 50		77555221900542
 finess:060786209	handicap_enfants	Service Soins Educ.Specialisee Dom. les Chenes 1ere Unite	Adsea 06	9 Av George V	06000	Nice	43.70976	7.26750	04 93 53 23 10		77555221900526
@@ -465,7 +465,7 @@ finess:060786456	ehpad	EHPAD la Fontouna	EHPAD la Fontouna	187 Av du Comte Saiss
 finess:060787587	hopital	Hj Saint Michel Chs Sainte Marie	Association Hospitaliere Sainte Marie	16 R Prato	06500	Menton	43.77465	7.49860	04 92 10 49 49		77563330800397
 finess:060787835	hopital	Hj Sainte Agathe Chs Sainte Marie	Association Hospitaliere Sainte Marie	6 Bd du General Delfino	06300	Nice	43.70568	7.28344	04 93 55 01 57		77563330800413
 finess:060788114	domicile	Service d Aide Menagere a Domicile de la Colle sur Loup	C.C.a.S. la Colle sur Loup	24 Rue Marechal Foch	06480	La Colle-sur-Loup	43.68674	7.10549	04 93 32 36 36		26060035800022
-finess:060788171	domicile	Service Aide Menagere de Cagnes sur Mer	C.C.a.S. Cagnes sur Mer	37 Av de la Gare	06801	Cagnes sur Mer Cedex	43.65773	7.14743	04 93 73 63 17		26060027500036
+finess:060788171	domicile	Service Aide Menagere de Cagnes sur Mer	C.C.a.S. Cagnes sur Mer	37 Av de la Gare	06801	Cagnes sur Mer	43.65773	7.14743	04 93 73 63 17		26060027500036
 finess:060788189	domicile	Service d'Aide Menagere de Beausoleil	C.C.a.S. Beausoleil	1 R Jules Ferry	06240	Beausoleil	43.74267	7.42398	04 93 78 93 33		26060025900121
 finess:060788197	domicile	Service d'Aide Menagere de Biot	C.C.a.S. Biot	6 Che Neuf	06410	Biot	43.62802	7.09533	04 93 65 00 25		26060075400022
 finess:060788205	domicile	Service d Aide Menagere de    Beaulieu sur Mer	Centre Communal Action Sociale	2 R du 8 Mai 1945	06310	Beaulieu sur Mer	43.70807	7.33182	04 93 01 21 55		26060024200036
@@ -473,20 +473,20 @@ finess:060788262	hopital	Hj CHU Nice	Ctre Hospitalier Universitaire de Nice	35 B
 finess:060788379	hopital	Hj Cagnes sur Mer Chs Sainte Marie	Association Hospitaliere Sainte Marie	65 Av de la Gare	06800	Cagnes sur Mer	43.66120	7.14867	04 93 20 12 12		77563330800066
 finess:060788577	hopital	Hj Raimbaldi Chs Sainte Marie	Association Hospitaliere Sainte Marie	26 Bd Raimbaldi	06000	Nice	43.70655	7.26675	04 93 87 80 27		77563330800447
 finess:060788759	hopital	Hj Jeunes Enfants Lenval Secteur 06i03	Fondation Lenval	337 Che Saint Antoine Ginestiere	06200	Nice	43.70829	7.21267	04 92 10 01 07		77555200300334
-finess:060788957	hopital	CHU de Nice Hopital de Cimiez	Ctre Hospitalier Universitaire de Nice	4 Av Reine Victoria	06003	Nice Cedex 1	43.72085	7.27227	04 92 03 44 22		26060070500040
+finess:060788957	hopital	CHU de Nice Hopital de Cimiez	Ctre Hospitalier Universitaire de Nice	4 Av Reine Victoria	06003	Nice	43.72085	7.27227	04 92 03 44 22		26060070500040
 finess:060789039	domicile	SSIAD du CCAS de Nice	CCAS Nice	4 R Maryse Carlin	06300	Nice	43.70891	7.29010	04 92 12 53 81		26060047300516
-finess:060789195	hopital	CHU de Nice Hopital de l'Archet	Ctre Hospitalier Universitaire de Nice	151 Rte Saint Antoine de Ginestiere	06202	Nice Cedex 3	43.70157	7.20364	04 92 03 77 77		26060070500073
+finess:060789195	hopital	CHU de Nice Hopital de l'Archet	Ctre Hospitalier Universitaire de Nice	151 Rte Saint Antoine de Ginestiere	06202	Nice	43.70157	7.20364	04 92 03 77 77		26060070500073
 finess:060789245	hopital	CHU de Nice Hop Annexe de Cantaron	Ctre Hospitalier Universitaire de Nice	254 Che de la Lauvette	06340	Cantaron	43.75561	7.30582	04 93 54 99 70		26060070500024
 finess:060789674	hopital	Centre Helio Marin	Ugecam Paca Corse Siege	1090 Voi Julia	06220	Vallauris	43.57841	7.03580	04 92 95 91 89		43017105800109
 finess:060789716	handicap_adultes	ESAT les Pres	Afpjr	1 R 1er Avenue Zone Carros	06510	Carros	43.78804	7.20669	04 93 59 40 80		78263178200086
 finess:060789757	domicile	Service Soins Domicile Acassad	Mutualite Francaise Paca Ssam	2 R Forville	06400	Cannes	43.55202	7.01119	04 93 69 46 40		35209813100878
 finess:060789799	handicap_enfants	CAMSP de l'Hop de l'Archet II	Ctre Hospitalier Universitaire de Nice	52 Av Denis Semeria	06300	Nice	43.71532	7.29093	04 92 03 60 77		26060070500156
-finess:060789807	handicap_enfants	CAMSP CH Cannes	CH de Cannes Simone Veil	15 Av des Broussailles	06414	Cannes Cedex	43.56282	7.00529	04 93 69 71 80		26060020000075
+finess:060789807	handicap_enfants	CAMSP CH Cannes	CH de Cannes Simone Veil	15 Av des Broussailles	06414	Cannes	43.56282	7.00529	04 93 69 71 80		26060020000075
 finess:060789815	handicap_enfants	C a M S P de l Association  APAJH	Federation des APAJH	12 R Berlioz	06000	Nice	43.69931	7.25927	04 93 88 45 98		
 finess:060789823	handicap_enfants	CAMSP de l Hopital Lenval	Fondation Lenval	57 Av de la Californie	06200	Nice	43.68940	7.24123	04 92 03 04 00		
-finess:060790094	handicap_enfants	CAMSP CH Antibes	CH d'Antibes Juan les Pins	107 Av de Nice	06606	Antibes Cedex	43.60060	7.12159	04 97 24 76 93		26060015000031
-finess:060790185	hopital	USLD Simone Veil CH Cannes	CH de Cannes Simone Veil	15 Av des Broussailles	06414	Cannes Cedex	43.56282	7.00529	04 93 69 72 80		26060020000067
-finess:060790227	domicile	SSIAD du CCAS de Menton	CCAS de Menton	4 Prom Marechal Leclerc	06506	Menton Cedex	43.77569	7.50294	04 92 41 76 20		26060041600069
+finess:060790094	handicap_enfants	CAMSP CH Antibes	CH d'Antibes Juan les Pins	107 Av de Nice	06606	Antibes	43.60060	7.12159	04 97 24 76 93		26060015000031
+finess:060790185	hopital	USLD Simone Veil CH Cannes	CH de Cannes Simone Veil	15 Av des Broussailles	06414	Cannes	43.56282	7.00529	04 93 69 72 80		26060020000067
+finess:060790227	domicile	SSIAD du CCAS de Menton	CCAS de Menton	4 Prom Marechal Leclerc	06506	Menton	43.77569	7.50294	04 92 41 76 20		26060041600069
 finess:060790250	handicap_adultes	Foyer du Cat Epis	Adsea 06	86 R de l'Iscle	06340	Cantaron	43.76316	7.31659	04 93 27 74 60		77555221900377
 finess:060790268	handicap_adultes	Foyer pour Handicapes Torrini	ADAPEI des Alpes Maritimes	8 R Torrini	06000	Nice	43.70755	7.25828	04 93 87 44 40		77555226800150
 finess:060790276	domicile	Service Soins Domicile Personnes Agees	C C a S Roquebrune Cap Martin	Av de la Lodola	06190	Roquebrune Cap Martin	43.76466	7.48047	04 93 28 18 92		26060050700024
@@ -496,11 +496,11 @@ finess:060790433	ehpad	EHPAD Francoise Pellegrin (Ex St Eloi de Sospel)	CH Saint
 finess:060790565	ehpad	EHPAD les Tourelles	SAS Alph Age Gestion	3 Av des Jasmins	06220	Vallauris	43.57475	7.05025	04 93 64 70 00		34918573600072
 finess:060790573	hopital	Institut de Medecine Bucco Dentaire Riquier	Ctre Hospitalier Universitaire de Nice	28 Bd Riquier	06300	Nice	43.70250	7.28912	04 92 03 77 77		26060070500107
 finess:060790623	domicile	Service Soins Infirmiers de Carros	Oxance Mutuelles de France	2 R des Abeilles	06510	Carros	43.77122	7.19192	04 93 29 24 04		77576184401518
-finess:060790631	hopital	CH la Palmosa Sld de Menton	CH la Palmosa de Menton	2 Av Antoine Peglion	06507	Menton Cedex	43.77572	7.47350	04 93 28 77 77		26060021800044
+finess:060790631	hopital	CH la Palmosa Sld de Menton	CH la Palmosa de Menton	2 Av Antoine Peglion	06507	Menton	43.77572	7.47350	04 93 28 77 77		26060021800044
 finess:060790698	ehpad	EHPAD Residence Ste Marguerite (Ex-Clinique Ste Marguerite)	SARL Residence Sainte Marguerite	2 R Mantega	06100	Nice	43.71081	7.25531	04 92 07 80 80		32972465200014
 finess:060790722	ehpad	EHPAD la Brise des Pins	Ste Hoteliere Brise des Pins	2 R Louis Michel Feraud	06610	La Gaude	43.72194	7.15349	04 93 24 40 26		41545008900016
 finess:060790870	domicile	SSIAD des Vallees du Var et de la Tinee	Unisad	Pl Robini	06710	Villars sur Var	43.93675	7.09745	04 93 22 37 11		89753099400101
-finess:060790912	domicile	Service Soins Domicile Personnes Agees	CCAS Antibes	2 Av de la Liberation	06602	Antibes Cedex	43.58522	7.12007	04 92 91 10 00		26060022600096
+finess:060790912	domicile	Service Soins Domicile Personnes Agees	CCAS Antibes	2 Av de la Liberation	06602	Antibes	43.58522	7.12007	04 92 91 10 00		26060022600096
 finess:060790920	domicile	Service Soins a Domicile pour Personnes Agees	Assoc. Vesubienne de Lantosque	Pl du General de Gaulle	06450	Lantosque	43.97462	7.31111	04 93 03 05 05		33091525700027
 finess:060790979	residence	Ex- Logement Foyer pour Personnes Agees St Barthelemy	CCAS Nice	64 Av Cyrille Besset	06100	Nice	43.71797	7.25443	04 93 52 63 77		26060047300458
 finess:060791027	domicile	SSIAD Unisad des Trois Corniches	Unisad	2 Av de la Victoire	06320	La Turbie	43.74539	7.39878	04 93 22 37 11		89753099400135
@@ -513,11 +513,11 @@ finess:060791316	domicile	Service Soins Infirmiers a Domicile Mr Villefranche	EH
 finess:060791324	ehpad	EHPAD Oreadis	SAS Quietude Chartrettes	78 Av de Brancolar	06100	Nice	43.72141	7.26843	04 93 84 69 69		
 finess:060791365	domicile	Service Soins Infirmiers Domicile  Personnes Agees Vence	C C a S de Vence	67 Av Emile Hugues	06140	Vence	43.71371	7.12084	04 93 24 08 90		26060062200062
 finess:060791373	residence	Logement Foyer Villa Jacob Nice. HAS (Arrêté 28/01/1985)	Fondation Casip Cojasor	32 Av General Estienne	06000	Nice	43.71695	7.27621	04 93 53 00 62		42921211100109
-finess:060791381	ehpad	Pole Sante Vallauris Golfe Juan (Ex. Centre Long Sejour)	Pole Sante Vallauris Golfe Juan	Pl Saint Roch	06227	Vallauris Cedex	43.57970	7.05921	04 93 64 72 00		26060018400030
+finess:060791381	ehpad	Pole Sante Vallauris Golfe Juan (Ex. Centre Long Sejour)	Pole Sante Vallauris Golfe Juan	Pl Saint Roch	06227	Vallauris	43.57970	7.05921	04 93 64 72 00		26060018400030
 finess:060791423	ehpad	EHPAD Pension les Oliviers	SARL Pension les Oliviers	226 Bd Leon Sauvan	06690	Tourrette Levens	43.78896	7.27348	04 93 91 07 01		32839731000017
 finess:060791472	hopital	Hopital de Jour la Caravelle	Fondation Lenval	57 Av de la Californie	06200	Nice	43.68940	7.24123	04 93 92 64 65		77555200300268
 finess:060791589	residence	Ex- Logement Foyer les Mille Soleils	S.a Hexafinance	228 Av Henri Barbusse	06220	Vallauris	43.58497	7.04348	04 97 21 60 10		
-finess:060791613	domicile	SSIAD Iat (Ex. SSIAD Institut Arnault Tzanck)	Unisad	231 Av du Docteur Maurice Donat	06702	St Laurent du Var Cedex	43.66154	7.18522	04 92 27 37 11		89753099400119
+finess:060791613	domicile	SSIAD Iat (Ex. SSIAD Institut Arnault Tzanck)	Unisad	231 Av du Docteur Maurice Donat	06702	St Laurent du Var	43.66154	7.18522	04 92 27 37 11		89753099400119
 finess:060791639	residence	Ex-Logement Foyer les Lucioles	Fondation Asile Evangelique	3 Av des Baumettes	06000	Nice	43.69447	7.25118	04 93 37 75 00		
 finess:060791670	handicap_adultes	Foyer d Hebergement Adultes Handicapes le Roc Antibes	ADAPEI des Alpes Maritimes	656 R Henri Laugier	06600	Antibes	43.60688	7.07264	04 92 91 40 00		77555226800200
 finess:060791688	handicap_adultes	Centre d Habitat la Marcelline	Apreh	911 Av Dr Lefebvre	06270	Villeneuve Loubet	43.65809	7.12191	04 93 22 81 81		
@@ -535,7 +535,7 @@ finess:060792314	handicap_enfants	Institut Medico Educatif les Hirondelles	Croix
 finess:060792322	ehpad	EHPAD Chateau de la Brague	SAS Beval	250 Av du Chateau de la Brague	06600	Antibes	43.61642	7.11760	04 93 74 02 03		31747099500018
 finess:060792413	residence	Ex-Logement-Foyer la Fraternelle du C.C.a.S.Cagnes/Mer	C.C.a.S. Cagnes sur Mer	34 Av Auguste Renoir	06800	Cagnes sur Mer	43.66475	7.15206	04 93 73 48 17		
 finess:060792439	domicile	SSIAD la Bevera (Ex. Aparamedis)	Unisad	2 Che du Caramel	06500	Menton	43.80891	7.48546	04 93 35 84 00		89753099400143
-finess:060792520	ehpad	Les Jardins d'Arnault Tzanck Ex Residence Retraite 3s	Residence Retraite 3 S Mougins	122 Av du Docteur Maurice Donat	06254	Mougins Cedex	43.60855	7.01145	04 97 16 68 48		51896164400011
+finess:060792520	ehpad	Les Jardins d'Arnault Tzanck Ex Residence Retraite 3s	Residence Retraite 3 S Mougins	122 Av du Docteur Maurice Donat	06254	Mougins	43.60855	7.01145	04 97 16 68 48		51896164400011
 finess:060792579	ehpad	Maison de Retraite Thiers du CH d'Antibes Juan les Pins	CH d'Antibes Juan les Pins	19 Av Thiers	06600	Antibes	43.58288	7.12191	04 97 24 79 59		26060015000023
 finess:060792611	domicile	Service Soins Infirmiers de Nice	Oxance Mutuelles de France	9 R Alfred Mortier	06000	Nice	43.70060	7.27565	04 93 87 86 60		77576184401435
 finess:060792660	domicile	Service Soins Infirmiers de Drap	Oxance Mutuelles de France	8 Av du General de Gaulle	06340	Drap	43.75526	7.32047	04 93 54 39 13		77576184401443
@@ -545,14 +545,14 @@ finess:060792827	handicap_adultes	Foyer pour Grands Handicapes Physiques Nice	Ap
 finess:060792868	residence	Ex-Logement Foyer d'Antibes	CCAS Antibes	16 Av Pasteur	06600	Antibes	43.58311	7.12139	04 92 91 38 80		26060022600062
 finess:060792918	handicap_adultes	Foyer d'Accueil Medicalise Handicapes Moteurs APF	APF France Handicap	36 Av des Mimosas	06110	Le Cannet	43.56709	7.00038	04 93 46 00 60		77568873203891
 finess:060793064	handicap_adultes	Complexe la Madeleine	ADAPEI des Alpes Maritimes	44 Bd de la Madeleine	06000	Nice	43.69627	7.24197	04 92 15 21 60		
-finess:060793239	hopital	Hopital Prive Geriatrique les Sources Sld	Asso Gest Hop Prive Geriat les Sources	10 Camin Rene Pietruschi	06105	Nice Cedex 2	43.74020	7.27729	04 92 15 40 00		32387167300014
+finess:060793239	hopital	Hopital Prive Geriatrique les Sources Sld	Asso Gest Hop Prive Geriat les Sources	10 Camin Rene Pietruschi	06105	Nice	43.74020	7.27729	04 92 15 40 00		32387167300014
 finess:060793312	domicile	SSIAD Unisad du Val d'Esteron	Unisad	31 Rte de Gilette	06830	Gilette	43.83863	7.19102	04 93 08 52 08		89753099400085
 finess:060793684	ehpad	EHPAD Residence du Golf	SARL Residence du Golf	17 les Jardins du Sinodon	06330	Roquefort les Pins	43.67344	7.02958	04 93 77 15 15		39143518700029
 finess:060793718	handicap_adultes	Complexe les Lucioles	ADAPEI des Alpes Maritimes	95 Rte de Gorbio	06500	Menton	43.77618	7.47348	04 92 10 46 46		77555226800135
-finess:060793775	hopital	CHU de Nice Sld de l'Hopital de Cimiez	Ctre Hospitalier Universitaire de Nice	4 Av Reine Victoria	06003	Nice Cedex 1	43.72085	7.27227	04 92 03 44 44		26060070500164
+finess:060793775	hopital	CHU de Nice Sld de l'Hopital de Cimiez	Ctre Hospitalier Universitaire de Nice	4 Av Reine Victoria	06003	Nice	43.72085	7.27227	04 92 03 44 44		26060070500164
 finess:060793833	handicap_adultes	Foyer d'Adaptation au Travail les Terrasses	Adsea 06	350 All Charles Victor Naudin	06410	Biot	43.61073	7.08196	04 93 95 96 92		77555221900658
 finess:060793908	hopital	Hopital de Jour Intersectoriel pour Adolescents	Fondation Lenval	2 R Raynardi	06000	Nice	43.69978	7.26675	04 92 03 04 29		77555200300094
-finess:060793932	hopital	Centre Planif Gyn Obs CH Cannes	CH de Cannes Simone Veil	15 Av des Broussailles	06414	Cannes Cedex	43.56282	7.00529	04 93 69 71 00		26060020000018
+finess:060793932	hopital	Centre Planif Gyn Obs CH Cannes	CH de Cannes Simone Veil	15 Av des Broussailles	06414	Cannes	43.56282	7.00529	04 93 69 71 00		26060020000018
 finess:060793940	handicap_enfants	SESSAD Rattache a l'Ir la Luerna	Adsea 06	243 Av de la Lanterne	06200	Nice	43.68915	7.21219	04 92 29 44 00		
 finess:060794070	handicap_adultes	Centre d'Accueil de Jour le Trident	ADAPEI des Alpes Maritimes	44 Av Denis Semeria	06300	Nice	43.71536	7.29011	04 92 00 28 70		77555226800218
 finess:060794104	handicap_enfants	Soins et Education Specialisee a Domicile Pierre Merli	ADAPEI des Alpes Maritimes	2791 Che de St Bernard	06220	Vallauris	43.59986	7.05832	04 93 65 44 12		77555226800069
@@ -579,7 +579,7 @@ finess:060799889	ehpad	EHPAD  le Grand MAS	SAS Medica France	73 R du Plateau Cal
 finess:060799897	ehpad	EHPAD Azureva	S.a.R.l Azureva	24 R Th de Banville	06100	Nice	43.71189	7.26018	04 92 09 77 77		35210504300017
 finess:060799905	ehpad	EHPAD Maria Helena	Snc Maria Helena	51 Bd Pasteur	06000	Nice	43.71988	7.28167	04 93 62 40 30		35330815800016
 finess:060799921	ehpad	EHPAD la Rosee 2	SARL la Rosee	41 Av St Barthelemy	06100	Nice	43.71964	7.25529	04 93 84 64 33		44020442800021
-finess:060800166	hopital	Hopital Prive a. Tzanck Mougins Sophia Antipolis	Hp Tzanck Mougins Sophia Antipolis	122 Av du Docteur Maurice Donat	06254	Mougins Cedex	43.60855	7.01145	04 97 16 68 00		69642130400028
+finess:060800166	hopital	Hopital Prive a. Tzanck Mougins Sophia Antipolis	Hp Tzanck Mougins Sophia Antipolis	122 Av du Docteur Maurice Donat	06254	Mougins	43.60855	7.01145	04 97 16 68 00		69642130400028
 finess:060800208	ehpad	EHPAD l'Albarea	SAS Albarea	228 Rte d'Utelle	06420	La Tour	43.94357	7.18982	04 93 02 06 30		82773530900029
 finess:060800422	ehpad	EHPAD Residence Arc en Ciel	SARL les Plantiers	256 Av Paul Cezanne	06700	St Laurent du Var	43.66861	7.18030	04 92 12 30 30		39937185500020
 finess:060800430	ehpad	EHPAD les Iris	SARL Adama	Qua de la Manda Rn 202	06670	Colomars	43.76361	7.22233	04 93 08 75 35		38400203600018
@@ -597,7 +597,7 @@ finess:060801206	ehpad	EHPAD Residence Cantazur	Snc Anna	343 Rte de Bellet	06200
 finess:060801354	ehpad	EHPAD  les Noisetiers	SARL Revazur Retraite	86 Bd Jean Behra	06100	Nice	43.72983	7.24376	04 97 14 88 88		42495646400012
 finess:060801362	handicap_enfants	SESSAD la Corniche Fleurie	Apreh	306 Av de Fabron	06200	Nice	43.69332	7.21770	04 93 83 02 79		
 finess:060801420	handicap_enfants	Uema Rene Cassin	Apreh	452 Avenue de Pradès	06500	Menton	43.78065	7.48356			
-mairie:09b51360-4c05-46a5-be10-50b5f2ab5258	mairie	Mairie de Cannes		1 Place Cornut-Gentille	06000	Cannes Cedex	43.55115	7.01175	04 97 06 40 00	mairie@ville-cannes.fr	21060029200010
+mairie:09b51360-4c05-46a5-be10-50b5f2ab5258	mairie	Mairie de Cannes		1 Place Cornut-Gentille	06000	Cannes	43.55115	7.01175	04 97 06 40 00	mairie@ville-cannes.fr	21060029200010
 mairie:0a9e0aaf-0f38-4285-abe0-f3dac8a8ea28	mairie	Mairie de Saint-Jean-Cap-Ferrat		21 avenue Denis-Semeria	06230	Saint-Jean-Cap-Ferrat	43.69168	7.33278	04 93 76 51 00	mairie2@saintjeancapferrat.fr	21060121700016
 mairie:0d44309c-0864-40ab-a930-0f24a83ede91	mairie	Mairie de Toudon		25 allée Saint-Jean	06830	Toudon	43.90132	7.11244	04 93 08 55 25	mairie-de-toudon@wanadoo.fr	21060141500016
 mairie:0f0bb2d3-11a2-4100-a42f-f550faa5fb30	mairie	Mairie de Moulinet		2 Place Saint-Joseph	06380	Moulinet	43.94090	7.41306	04 93 04 80 07	info@moulinet.net	21060086200010
@@ -663,11 +663,11 @@ mairie:a60058f2-c09f-4d44-8c04-b1b665bfbbf4	mairie	Mairie de Villeneuve-Loubet		
 mairie:ab60433c-e377-45aa-957e-6193d68cb2c1	mairie	Mairie de La Trinité		19 rue de l'Hôtel-de-Ville	06340	La Trinité	43.74312	7.31376	04 93 27 64 00	service.courrier@villelt.fr	21060149800012
 mairie:b06d8bed-6eb3-409b-a8e8-868680534e80	mairie	Mairie de Gilette		1 place du Docteur-René-Morani	06830	Gilette	43.84947	7.16346	04 93 08 57 19	mairie@gilette.fr	21060066400010
 mairie:b67404b1-04b5-4f8b-beda-260bc7a7c9c9	mairie	Mairie de Roquefort-les-Pins		1 place Jean-Antoine-Merle	06330	Roquefort-les-Pins	43.66584	7.05087	04 92 60 35 00	mairie@ville-roquefort-les-pins.fr	21060105000011
-mairie:b76f2df7-4131-4805-9856-f638324ac068	mairie	Mairie de Vence		Place Georges-Clemenceau	06141	Vence Cedex	43.72270	7.11346	04 93 58 41 00	mairie@ville-vence.fr	21060157100016
+mairie:b76f2df7-4131-4805-9856-f638324ac068	mairie	Mairie de Vence		Place Georges-Clemenceau	06141	Vence	43.72270	7.11346	04 93 58 41 00	mairie@ville-vence.fr	21060157100016
 mairie:b9633a6c-b70a-4047-aba0-1fecd27695b1	mairie	Mairie de Peillon		Quartier Sainte-Thècle	06440	Peillon	43.77785	7.38110	04 93 79 91 04	mairie@peillon.fr	21060092000016
 mairie:b9732a35-57b5-478c-91a9-3004e56db9e8	mairie	Mairie de Roquebrune-Cap-Martin		22 avenue Paul-Doumer	06190	Roquebrune-Cap-Martin	43.75782	7.47363	04 92 10 48 48	accueil@mairiercm.fr	21060104300016
 mairie:c4000eaf-b1e1-4da2-8f15-96246763eeb9	mairie	Mairie de Beaulieu-sur-Mer		3 boulevard du Maréchal-Leclerc	06310	Beaulieu-sur-Mer	43.70943	7.33512	04 93 76 47 00	mairie@beaulieusurmer.fr	21060011000014
-mairie:c58176ac-0352-4fa1-8b62-1face3852f6a	mairie	Mairie de Valbonne		1 place de l'Hôtel-de-Ville	06902	Valbonne-Sophia-Antipolis Cedex	43.64152	7.00919	04 93 12 31 00	mairie@ville-valbonne.fr	21060152200175
+mairie:c58176ac-0352-4fa1-8b62-1face3852f6a	mairie	Mairie de Valbonne		1 place de l'Hôtel-de-Ville	06902	Valbonne-Sophia-Antipolis	43.64152	7.00919	04 93 12 31 00	mairie@ville-valbonne.fr	21060152200175
 mairie:cd926a63-ef96-4c96-ac8e-1d3c55cdd789	mairie	Mairie de Peille		Place Carnot	06440	Peille	43.80310	7.40268	04 93 91 71 71	mairie@peille.fr	21060091200013
 mairie:cea93db3-0e9f-496e-877b-68a308c1b490	mairie	Mairie de Revest-les-Roches		3 place Saint-Laurent	06830	Revest-les-Roches	43.88140	7.15607	04 93 08 55 72	mairie.revestlesroches@wanadoo.fr	21060100100014
 mairie:cf7a6f3d-5c5e-4641-9232-f768d6b64a10	mairie	Mairie de Tourette-du-Château		22 place de la Fontaine	06830	Tourette-du-Château	43.88237	7.14285	04 93 08 59 83	mairie@touretteduchateau.fr	21060145600010
@@ -684,7 +684,7 @@ mairie:e1f28b8e-0536-442b-a4a8-efef95d2ca6b	mairie	Mairie de Bonson		1 place Dé
 mairie:e64653f9-ef56-4de1-b79d-4c0a96073a5c	mairie	Mairie de Saint-Blaise		11 place de l'Église	06670	Saint-Blaise	43.82160	7.23924	04 93 79 72 93	contact@mairie-saint-blaise06.fr	21060117500016
 mairie:e68cc4c8-7fc5-43e1-8e4d-16ea9e863eb4	mairie	Mairie de L'Escarène		Place d'Audiffret	06440	L'Escarène	43.83375	7.35544	04 93 91 64 00	mairie@escarene.fr	21060057300013
 mairie:ea2700a4-aa45-40cb-93eb-e7acc840f87b	mairie	Mairie de Cap-d'Ail		62 avenue du 3-Septembre	06320	Cap-d'Ail	43.72208	7.40584	04 92 10 59 59	secretariatmaire@cap-dail.fr	21060032600016
-mairie:eed9faf1-9551-4ecd-b40e-aa7b6f61f415	mairie	Mairie de Antibes-Juan-les-Pins		Cours Massena	06605	Antibes Cedex	43.58065	7.12767	04 92 90 50 00	mairie@ville-antibes.fr	21060004500012
+mairie:eed9faf1-9551-4ecd-b40e-aa7b6f61f415	mairie	Mairie de Antibes-Juan-les-Pins		Cours Massena	06605	Antibes	43.58065	7.12767	04 92 90 50 00	mairie@ville-antibes.fr	21060004500012
 mairie:f33b1cca-0a99-4bd1-819e-90d7083c8671	mairie	Mairie de Thiéry		6 La-Carrière	06710	Thiéry	43.97807	7.03034	04 93 05 79 98	mairie.thiery@wanadoo.fr	21060139900012
 mairie:f89d81f5-d3fb-4f75-a652-7b7ea9d24314	mairie	Mairie de La Tour		Grand'place	06420	La Tour	43.94617	7.18404	04 93 02 05 27	secretariat@mairielatour.org	21060144900015
 mairie:fad79dbc-5fab-4afe-a6c3-01a137e68765	mairie	Mairie de Eze		6 avenue du Jardin-Exotique	06360	Eze	43.72909	7.36173	04 92 10 60 60	contact@ville-eze.fr	21060059900018

@@ -1,14 +1,14 @@
 finess:570000208	handicap_enfants	Institut Medico-Educatif le Himmelsberg Sarreguemines	GCSMS les 3s	4 R de la Colline	57200	Sarreguemines	49.10981	7.05508	03 87 98 20 56		51867626700090
-finess:570000661	hopital	Hopital St Joseph Bitche ( CH Robert Pax )	CH de Sarreguemines	1 R de Lebach	57233	Bitche Cedex	49.04688	7.42231	03 87 98 76 00		26570005400066
-finess:570000893	hopital	Centre Hospitalier Specialise de Sarreguemines	Chs de Sarreguemines	1 R Calmette	57212	Sarreguemines Cedex	49.09932	7.08265	03 87 27 98 00		26570016100010
-finess:570000901	hopital	Hopital Robert Pax de Sarreguemines	CH de Sarreguemines	2 R Rene Francois-Jolly	57211	Sarreguemines Cedex	49.10153	7.09650	03 87 27 33 10		26570005400074
+finess:570000661	hopital	Hopital St Joseph Bitche ( CH Robert Pax )	CH de Sarreguemines	1 R de Lebach	57233	Bitche	49.04688	7.42231	03 87 98 76 00		26570005400066
+finess:570000893	hopital	Centre Hospitalier Specialise de Sarreguemines	Chs de Sarreguemines	1 R Calmette	57212	Sarreguemines	49.09932	7.08265	03 87 27 98 00		26570016100010
+finess:570000901	hopital	Hopital Robert Pax de Sarreguemines	CH de Sarreguemines	2 R Rene Francois-Jolly	57211	Sarreguemines	49.10153	7.09650	03 87 27 33 10		26570005400074
 finess:570002469	hopital	Hopital de Jour Enfants Villa des Pins	Chs de Sarreguemines	9 R de Graefinthal	57200	Sarreguemines	49.12099	7.08144			26570016100093
 finess:570002899	hopital	Cmp/Cattp Arc en Ciel & Hopital de Jour la Majolite	Chs de Sarreguemines	7 Av de la Blies	57200	Sarreguemines	49.11665	7.07027	03 87 27 21 20		26570016100143
-finess:570003103	hopital	Centre de Medecine Physique et de Readaptation le Hohberg	Ugecam Nord-Est	50 R de Rouhling	57216	Sarreguemines Cedex	49.11639	7.03664	03 87 95 96 97		42427340700066
+finess:570003103	hopital	Centre de Medecine Physique et de Readaptation le Hohberg	Ugecam Nord-Est	50 R de Rouhling	57216	Sarreguemines	49.11639	7.03664	03 87 95 96 97		42427340700066
 finess:570003608	handicap_adultes	Foyer d'Accueil Specialise Charles et Marie Knell	GCSMS les 3s	21 R Victor Hugo	57200	Sarreguemines	49.10756	7.05616	03 87 06 83 22		51867626700033
 finess:570003749	ehpad	EHPAD les Alisiers	Groupe Sos Seniors	R Lamartine	57520	Rouhling	49.14289	7.00560	03 87 13 90 00		77561815000533
 finess:570003970	handicap_enfants	Service Education Spec. et Soins a Domicile de Sarreguemines	GCSMS les 3s	23 R Victor Hugo	57200	Sarreguemines	49.10786	7.05584	03 87 28 64 31		51867626700165
-finess:570004382	ehpad	EHPAD Ste Marie	Association Sainte Marie	40 R des Romains	57218	Sarreguemines Cedex	49.12172	7.08573	03 87 95 17 05		78003343700010
+finess:570004382	ehpad	EHPAD Ste Marie	Association Sainte Marie	40 R des Romains	57218	Sarreguemines	49.12172	7.08573	03 87 95 17 05		78003343700010
 finess:570004416	ehpad	EHPAD Notre Dame du Blauberg	Fondation Vincent de Paul	29 R du Blauberg	57200	Sarreguemines	49.10223	7.06511	03 87 98 20 55		43842088700384
 finess:570004606	handicap_adultes	Etablissement Ou Service d'Aide par le Travail  la Ruche	GCSMS les 3s	2 R des Freres Lumiere	57200	Sarreguemines	49.11090	7.09563	03 87 95 11 21		51867626700041
 finess:570004754	protection	Maison d'Enfants a Caractere Social le Grand Chêne	Cmsea	46 R du Marechal Foch	57200	Sarreguemines	49.11558	7.07676	03 87 95 35 50		77561868900027
@@ -21,11 +21,11 @@ finess:570010009	ehpad	EHPAD Résidence Albert Schweitzer	Assoc. Gest. Med. a. S
 finess:570011932	residence	Residence Autonomie les Lilas	Association du 3eme Age Pays de Bitche	2 R de Lebach	57230	Bitche	49.04672	7.42354	03 87 96 21 11		32362376900102
 finess:570013268	hopital	Cmp/Cattp pour Enfants	Chs de Sarreguemines	10 R Marechal Foch	57200	Sarreguemines	49.11290	7.07241	03 87 95 10 66		26570016100200
 finess:570013276	hopital	Cmp Cattp Hdj Adultes de Bitche	Chs de Sarreguemines	1 R de Lebach	57230	Bitche	49.04688	7.42231	03 87 96 23 01		26570016100226
-finess:570013367	hopital	USLD Chs de Sarreguemines	Chs de Sarreguemines	1 R Calmette	57206	Sarreguemines Cedex	49.09932	7.08265	03 87 27 99 14		26570016100085
+finess:570013367	hopital	USLD Chs de Sarreguemines	Chs de Sarreguemines	1 R Calmette	57206	Sarreguemines	49.09932	7.08265	03 87 27 99 14		26570016100085
 finess:570014563	hopital	Hopital de Jour Enfants les Lucioles	Chs de Sarreguemines	49 Rte de Bitche	57200	Sarreguemines	49.11867	7.09461	03 87 02 90 92		26570016100218
 finess:570014969	handicap_adultes	Foyer d'Hebergt pour Ah Travaillant en ESAT	GCSMS les 3s	18 R du Marechal Joffre	57200	Sarreguemines	49.11754	7.07688	03 87 02 94 84		51867626700116
 finess:570015198	ehpad	EHPAD les Saules	Groupe Sos Seniors	86 R Nationale	57910	Hambach	49.06253	7.03796	03 87 98 99 30		77561815000178
-finess:570015784	hopital	USLD Hopital Saint-Joseph de Bitche	CH de Sarreguemines	1 R de Lebach	57233	Bitche Cedex	49.04688	7.42231	03 87 98 76 02		26570005400058
+finess:570015784	hopital	USLD Hopital Saint-Joseph de Bitche	CH de Sarreguemines	1 R de Lebach	57233	Bitche	49.04688	7.42231	03 87 98 76 02		26570005400058
 finess:570021998	handicap_adultes	FAM Fleur de Vie	Association Groupe Sos Solidarites	1 Imp des Ecoles	57415	Enchenberg	49.01320	7.33773	03 87 27 27 28		34106240400932
 finess:570022491	domicile	SSIAD de Sarreguemines	Ohsmose	16 R Rouget de Lisle	57200	Sarreguemines	49.11198	7.07996	03 87 95 38 99		10014826100314
 finess:570023523	domicile	SAAD Avs Service	SARL a Votre Service	1 Rte de Bitche	57200	Sarreguemines	49.11979	7.09000	03 87 95 22 69		48768018300018
@@ -41,11 +41,11 @@ finess:570029579	handicap_adultes	Maison d'Accueil Specialisee Opaline (MAS) Sar
 finess:570029876	handicap_enfants	Unite d'Enseignement Maternelle	GCSMS les 3s	23 R Victor Hugo	57200	Sarreguemines	49.10786	7.05584	03 87 28 64 31		51867626700017
 finess:570031104	domicile	SAD Amapa	Ohsmose	16 R Rouget de Lisle	57200	Sarreguemines	49.11198	7.07996			
 finess:570032011	domicile	SAD Domitys la Florentine	SARL Domitys Est	9 R du Colonel Edouard Cazal	57200	Sarreguemines	49.11005	7.07496	03 72 64 02 60		75018463200248
-finess:670000272	hopital	Centre Hospitalier Intercommunal de la Lauter	CH Intercommunal de la Lauter	24 Rte de Weiler	67166	Wissembourg Cedex	49.04027	7.93334	03 88 54 11 11		26670058200015
+finess:670000272	hopital	Centre Hospitalier Intercommunal de la Lauter	CH Intercommunal de la Lauter	24 Rte de Weiler	67166	Wissembourg	49.04027	7.93334	03 88 54 11 11		26670058200015
 finess:670011808	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapés Wissembourg	ADAPEI Papillons Blancs d'Alsace	13 R du General Abel Douay	67160	Wissembourg	49.03136	7.94758	03 88 90 90 89		
 finess:670014356	hopital	Hopital de Jour Wissembourg 67 G01 Epsan	Epsan	24 R de la Laine	67160	Wissembourg	49.03832	7.94715	03 88 05 39 39		26670602700015
 finess:670014422	hopital	Hopital de Jour Wissembourg 67 I01 Epsan	Epsan	12 R de la Paix	67160	Wissembourg	49.03714	7.95229	03 88 64 46 90		26670602700346
-finess:670015551	ehpad	EHPAD Intrahospitalier du CH Intercommunal de la Lauter	CH Intercommunal de la Lauter	24 Rte de Weiler	67166	Wissembourg Cedex	49.04027	7.93334	03 88 54 11 11		26670058200098
+finess:670015551	ehpad	EHPAD Intrahospitalier du CH Intercommunal de la Lauter	CH Intercommunal de la Lauter	24 Rte de Weiler	67166	Wissembourg	49.04027	7.93334	03 88 54 11 11		26670058200098
 finess:670016245	ehpad	Accueil de Jour Villa Germania Chil Wissembourg	CH Intercommunal de la Lauter	25 R Bannacker	67160	Wissembourg	49.03612	7.95213	03 88 54 11 11		26670058200114
 finess:670016732	handicap_enfants	Annexe Imp les Glycines de Haguenau	Association Arsea	75 Bd de l'Europe	67160	Wissembourg	49.04138	7.95100	03 88 63 82 14		
 finess:670019447	domicile	SAAD Domaliance Wissembourg	Az Services 67	3 R de la Laine	67160	Wissembourg	49.03684	7.94664	03 52 79 51 70		80952615500068
@@ -55,8 +55,8 @@ finess:670780485	protection	Maison d'Enfants a Caractere Social Alphonse Oberle	
 finess:670784404	ehpad	EHPAD Stanislas	CH Intercommunal de la Lauter	7 R de la Montagne	67160	Wissembourg	49.03537	7.94165	03 88 54 11 11		26670058200023
 finess:670792100	handicap_adultes	Maison d'Accueil Specialisee Mont des Oiseaux	Aede	102 R de la Vallee	67160	Wissembourg	49.03968	7.90752	03 88 94 98 02		77572284600315
 finess:670793165	residence	Residence pour Personnes Agees Abrapa de Wissembourg	Abrapa	17 R de la Pepiniere	67160	Wissembourg	49.03017	7.94641	03 88 54 27 54		77564206900071
-finess:670793629	hopital	Centre de Planification Familiale du C.H. de Wissembourg	CH Intercommunal de la Lauter	24 Rte Weiler	67166	Wissembourg Cedex	49.04027	7.93334	03 88 54 11 11		26670058200015
-finess:670796705	domicile	Service Soins Infirmiers a Domicile du Chil Wissembourg	CH Intercommunal de la Lauter	24 Rte de Weiler	67166	Wissembourg Cedex	49.04027	7.93334	03 88 54 11 37		26670058200064
+finess:670793629	hopital	Centre de Planification Familiale du C.H. de Wissembourg	CH Intercommunal de la Lauter	24 Rte Weiler	67166	Wissembourg	49.04027	7.93334	03 88 54 11 11		26670058200015
+finess:670796705	domicile	Service Soins Infirmiers a Domicile du Chil Wissembourg	CH Intercommunal de la Lauter	24 Rte de Weiler	67166	Wissembourg	49.04027	7.93334	03 88 54 11 37		26670058200064
 finess:670799352	handicap_adultes	ESAT de Wissembourg	ADAPEI Papillons Blancs d'Alsace	42 R de l'Industrie	67160	Wissembourg	49.02674	7.95439	03 88 54 84 14		77564261400413
 mairie:00cdf91e-9eb9-4920-8b59-052ec959be69	mairie	Mairie de Petit-Réderching		3 rue de la Mairie	57410	Petit-Réderching	49.05460	7.30445	03 87 09 80 78	mairie.petitrederching@gmail.com	21570535100017
 mairie:05a51b9b-62cc-459c-b1be-5c3231fc1a8c	mairie	Mairie de Roppeviller		13 rue Principale	57230	Roppeviller	49.10227	7.50520	03 87 96 57 75	mairie.roppeviller@wanadoo.fr	21570594800010
@@ -73,7 +73,7 @@ mairie:283305a6-da24-4e54-b536-716ef9fb04c0	mairie	Mairie de Sarreinsming		26 Gr
 mairie:29bf7a27-9755-4f70-b04f-8e101c1edd5b	mairie	Mairie de Rohrbach-lès-Bitche		1 rue du Chanoine-Châtelain	57410	Rohrbach-lès-Bitche	49.04535	7.26703	03 87 09 70 95	mairie@rohrbach.fr	21570589800017
 mairie:2c3a6e81-dfa0-4b2b-818b-1f4a27f7433e	mairie	Mairie de Lengelsheim		14 rue de l'École	57720	Lengelsheim	49.10817	7.40960	03 87 96 71 56	mairie.lengelsheim@gmail.com	21570393500043
 mairie:30c9e7e8-ed80-4c72-aa9a-786b233abe3d	mairie	Mairie de Walschbronn		109 rue Principale	57720	Walschbronn	49.14700	7.48733	03 87 96 52 48	mairie@walschbronn.fr	21570741500018
-mairie:343d0e3f-8eb1-4575-b530-69c2046bcb19	mairie	Mairie de Bitche		31 rue Maréchal-Foch	57232	Bitche Cedex	49.05020	7.42630	03 87 96 00 13	mairie@ville-bitche.fr	21570089900010
+mairie:343d0e3f-8eb1-4575-b530-69c2046bcb19	mairie	Mairie de Bitche		31 rue Maréchal-Foch	57232	Bitche	49.05020	7.42630	03 87 96 00 13	mairie@ville-bitche.fr	21570089900010
 mairie:421486d4-64e7-40cb-8a20-bc4fa3161b99	mairie	Mairie de Ippling		2 rue de la Gare	57990	Ippling	49.10490	7.00326	03 87 02 50 58	ippling.mairie@numericable.fr	21570348900017
 mairie:4532a499-b795-41de-a106-d925785e4e54	mairie	Mairie de Oberhoffen-lès-Wissembourg		4 rue Principale	67160	Oberhoffen-lès-Wissembourg	49.01640	7.91992	03 88 94 01 87	mairie-oberhoffen2@orange.fr	21670344700013
 mairie:4b79fb9e-748e-4b49-bfad-1841f8506acf	mairie	Mairie de Lambach		Place de l'Église	57410	Lambach	49.03421	7.35965	03 87 96 42 22	mairie-de-lambach@wanadoo.fr	21570376000011

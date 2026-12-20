@@ -1,4 +1,4 @@
-finess:120000039	hopital	Centre Hospitalier de Rodez  Hopital Jacques Puel	CH de Rodez Hopital Jacques Puel	Av de l'Hopital	12027	Rodez Cedex 9	44.35999	2.55542	05 65 55 12 12		26120011700123
+finess:120000039	hopital	Centre Hospitalier de Rodez  Hopital Jacques Puel	CH de Rodez Hopital Jacques Puel	Av de l'Hopital	12027	Rodez	44.35999	2.55542	05 65 55 12 12		26120011700123
 finess:120000054	hopital	CH Villefranche de Rouergue Site la Chartreuse	CH Villefranche Rouergue Chartreuse	Av Caylet	12200	Villefranche de Rouergue	44.33894	2.03265	05 65 65 30 03		26120020800013
 finess:120000070	hopital	Centre Hospitalier Pierre Delpech Decazeville	CH Pierre Delpech Decazeville	60 Av Prosper Alfaric	12300	Decazeville	44.56912	2.25186	05 65 43 71 01		26120019000013
 finess:120000088	hopital	CH Etienne Rivie Saint Geniez d'Olt (Hop Proximite)	CH St Geniez d'Olt et Aubrac	R Rivie	12130	St Geniez d Olt et d Aubra	44.46769	2.97550	05 65 67 60 00		26120012500019
@@ -18,7 +18,7 @@ finess:120004726	ehpad	EHPAD Julie Chauchard	Assoc. Ms de Retraite Julie Chaucha
 finess:120004759	hopital	Clinique Sainte Marie Bourran Rodez Chs Ste Marie	Association Hospitaliere Sainte Marie	2 R de Lisbonne	12000	Rodez	44.35986	2.55961	05 65 73 86 10		
 finess:120004809	hopital	Clinique Sainte Marie Villefranche de Rouergue	Association Hospitaliere Sainte Marie	32 Av Caylet	12200	Villefranche de Rouergue	44.34065	2.03222	05 65 65 15 15		77563330801353
 finess:120004817	hopital	Hj Psy Generale Cattp le Verdier CH Sainte Marie	Association Hospitaliere Sainte Marie	4 R Georges Buchens	12500	Espalion	44.51871	2.75949	05 65 51 10 91		77563330801098
-finess:120004833	handicap_adultes	MAS les Rutenes	Association Hospitaliere Sainte Marie	348 Rte Sainte-Marie	12032	Rodez Cedex 9	44.35434	2.57693	05 65 67 53 00		77563330801080
+finess:120004833	handicap_adultes	MAS les Rutenes	Association Hospitaliere Sainte Marie	348 Rte Sainte-Marie	12032	Rodez	44.35434	2.57693	05 65 67 53 00		77563330801080
 finess:120004890	domicile	SAAD Al ADMR Pays Baraquevillois	Federation Departementale ADMR Aveyron	65 R du Stade	12160	Baraqueville	44.27526	2.43219	05 65 77 22 22		
 finess:120004924	domicile	SAAD Al ADMR Bozouls-Comtal	Federation Departementale ADMR Aveyron	16 Av Arsene Ratier	12340	Bozouls	44.47014	2.72703	05 65 77 22 22		
 finess:120004957	domicile	SAAD Al ADMR Levezou	Federation Departementale ADMR Aveyron	Rte de Rodez	12290	Pont de Salars	44.28390	2.72256	05 65 77 22 22		
@@ -113,7 +113,7 @@ finess:120780176	handicap_enfants	Institut Therapeutique Educatif et Pedagogique
 finess:120780234	handicap_enfants	Dite de Massip	Anras	51 R Roger Salingro	12700	Capdenac Gare	44.56259	2.08218	05 65 80 25 25		30587411700339
 finess:120780259	handicap_adultes	Maison d'Accueil Specialisee Saint Leons	Fondation Opteo	252 Imp Aime Thalamas	12780	St Leons	44.21622	2.99184	05 65 61 86 16		77555638400102
 finess:120780267	handicap_enfants	Dispositif Cdds	Centre Dep pour Deficients Sensoriels	15 Bd Francois Fabie	12000	Rodez	44.34646	2.57546	05 65 42 54 66		26120028100010
-finess:120780283	hopital	Chs Sainte Marie Rodez	Association Hospitaliere Sainte Marie	Olemps	12032	Rodez Cedex 9	44.34941	2.57602	05 65 67 53 00	direction.secretariat.rod@ahsm.fr	77563330800041
+finess:120780283	hopital	Chs Sainte Marie Rodez	Association Hospitaliere Sainte Marie	Olemps	12032	Rodez	44.34941	2.57602	05 65 67 53 00	direction.secretariat.rod@ahsm.fr	77563330800041
 finess:120780408	ehpad	EHPAD d'Aubin	Maison de Retraite	11 R Deslhens	12110	Aubin	44.52814	2.24501	05 65 63 14 65		26120017400017
 finess:120780432	ehpad	EHPAD Residence du Pays Capdenacois	EHPAD Residence du Pays Capdenacois	2 R Vincent Auriol	12700	Capdenac Gare	44.56993	2.08195	05 65 64 75 86		20004467500011
 finess:120780457	ehpad	EHPAD du Chi du Vallon	Chi Vallon Salles la Source	R des Mansois	12330	Marcillac Vallon	44.47334	2.46445	05 65 46 31 58		26120648600027
@@ -226,7 +226,7 @@ finess:120788005	ehpad	EHPAD Sainte Anne	Ass Maison de Retraite Ste Anne	2 R de 
 finess:120788146	ehpad	EHPAD Marie Immaculee	Ass. Maison de Retraite Sainte Marthe	484 Av de la Basilique	12450	Calmont	44.27286	2.52476	05 65 71 42 73		77669531400026
 finess:120788179	ehpad	EHPAD Saint-Dominique	Association le Moutier	R Saint Dominique	12160	Gramond	44.26533	2.36560	05 65 69 14 12		32649159400015
 finess:120788203	residence	Résidence Autonomie	Association Habitat et Humanisme Soin	Rue des Pradeaux	12420	Argences en Aubrac	44.80233	2.75478			
-finess:150000040	hopital	Centre Hospitalier Henri Mondor - Aurillac	CH d'Aurillac	50 Av de la Republique	15002	Aurillac Cedex	44.92552	2.43907	04 71 46 56 56		26150284300012
+finess:150000040	hopital	Centre Hospitalier Henri Mondor - Aurillac	CH d'Aurillac	50 Av de la Republique	15002	Aurillac	44.92552	2.43907	04 71 46 56 56		26150284300012
 finess:150000446	ehpad	EHPAD Saint- Joseph	Cites Cantaliennes de l'Automne	8 Imp Aristide Briand	15000	Aurillac	44.92586	2.44686	04 71 43 31 10		77556256400093
 finess:150000909	ehpad	EHPAD Residence les Pres Verts	Cites Cantaliennes de l'Automne	2 R Henri Mondor	15250	Reilhac	44.97274	2.42092	04 71 46 24 40		77556256400184
 finess:150001709	handicap_adultes	FAM de l'Arch	Ass de Rehabil Cant Hand (Arch)	2 R du Pont d'Alies	15000	Aurillac	44.92501	2.44580	04 71 45 24 32		32292630400054
@@ -250,7 +250,7 @@ finess:150003069	handicap_enfants	Ditep du Cantal Internat des Grands	Adsea du C
 finess:150003242	domicile	Saa ADMR Haute Chataigneraie - SAD Mixte	ADMR du Cantal	21 R Louis Dauzier	15130	Arpajon sur Cere	44.90064	2.45680			
 finess:150003358	handicap_adultes	ESAT de Conthe Site Blaise Pascal	ADAPEI du Cantal	R Blaise Pascal	15000	Aurillac	44.90159	2.42773	04 71 45 48 00		32198413000260
 finess:150003457	handicap_adultes	Foyer d'Accueil Medicalise d'Aron	ADAPEI du Cantal	10 R Ampere	15000	Aurillac	44.91429	2.42273	04 71 64 27 50		
-finess:150003598	jour	Plateforme d Accompagnement et de Repit des Aidants (Pfr)	UDAF du Cantal		15007	Aurillac Cedex	44.92996	2.44546	04 71 43 14 24		77907950800049
+finess:150003598	jour	Plateforme d Accompagnement et de Repit des Aidants (Pfr)	UDAF du Cantal		15007	Aurillac	44.92996	2.44546	04 71 43 14 24		77907950800049
 finess:150003671	hopital	Hdj Adultes le Compas	CH d'Aurillac	50 Av de la Republique	15000	Aurillac	44.92552	2.43907	04 71 46 56 56		
 finess:150003804	handicap_adultes	Foyer de Vie Residence Saint Nicolas	Assoc Résidence St Nicolas	Le Bourg	15600	Boisset	44.78272	2.25416	04 66 46 61 54		
 finess:150003812	handicap_adultes	Foyer Handi Aide l'Ostalet	Handi Aide	Cote Rouge	15290	Le Rouget Pers	44.85425	2.23236			78056876200162
@@ -292,33 +292,33 @@ finess:150782001	ehpad	EHPAD le Chateau	CCAS Montsalvy	R Tour de Ville	15120	Mon
 finess:150782027	ehpad	EHPAD Louis Taurant	CCAS Aurillac	1 R de la Jordanne	15000	Aurillac	44.91915	2.44217	04 71 64 28 00		26150026800055
 finess:150782035	handicap_adultes	Foyer de l'Arche	Ass de Rehabil Cant Hand (Arch)	1 R du Pont d'Alies	15000	Aurillac	44.92534	2.44583	04 71 48 10 06		32292630400021
 finess:150782084	domicile	SSIAD CCAS Aurillac - SAD Aide et Soins Aurillac Ville	CCAS Aurillac	7 R Marie Landes	15000	Aurillac	44.92784	2.43120	04 71 64 16 07		26150026800048
-finess:150782092	handicap_adultes	Foyer d Hebergement pour Handicapes	ADAPEI du Cantal	21 R Jacques Prevert	15007	Aurillac Cedex	44.91534	2.42162	04 71 64 29 49		32198413000039
+finess:150782092	handicap_adultes	Foyer d Hebergement pour Handicapes	ADAPEI du Cantal	21 R Jacques Prevert	15007	Aurillac	44.91534	2.42162	04 71 64 29 49		32198413000039
 finess:150782100	handicap_enfants	Institut d'Education Sensorielle	Asso Departementale des Pep 15	R de la Planeze	15000	Aurillac	44.93146	2.43778	04 71 48 90 55		77907804700031
 finess:150782266	handicap_adultes	Foyer d'Olmet	Association Acap Olmet	Olmet	15800	Vic sur Cere	44.95480	2.61048	04 71 47 51 81		77572846200026
-finess:150782316	hopital	USLD du Centre Hospitalier Henri Mondor - Aurillac	CH d'Aurillac	50 Av de la Republique	15002	Aurillac Cedex	44.92552	2.43907	04 71 46 56 56		26150284300079
+finess:150782316	hopital	USLD du Centre Hospitalier Henri Mondor - Aurillac	CH d'Aurillac	50 Av de la Republique	15002	Aurillac	44.92552	2.43907	04 71 46 56 56		26150284300079
 finess:150782563	ehpad	EHPAD du Centre Hospitalier Henri Mondor - Aurillac	CH d'Aurillac	50 Av de la Republique	15000	Aurillac	44.92552	2.43907	04 71 46 56 56		26150284300095
 finess:150782589	domicile	Saa Ased - SAD Mixte	Ased	2 Rue Gutenberg	15000	Aurillac	44.91642	2.42813	04 71 48 42 46		77907947400036
 finess:150782605	handicap_adultes	ESAT de Conthe - Site Pont de Julien	ADAPEI du Cantal	133 Av de Conthe	15000	Aurillac	44.91098	2.42183	04 71 45 48 10		32198413000088
 finess:150782688	handicap_enfants	Service de Soins et d'Education Specialisee a Domicile	Asso Departementale des Pep 15	R Planeze	15000	Aurillac	44.93126	2.43657	04 71 48 29 37		77907804700031
 finess:150782738	ehpad	EHPAD de Raulhac	CCAS Raulhac	18 Rte d'Aurillac	15800	Raulhac	44.90049	2.65666	04 71 49 57 57		26150354400023
-finess:150782779	handicap_adultes	Foyer d'Heberg. Tronquieres	ADAPEI du Cantal	135 Av de Tronquieres	15007	Aurillac Cedex	44.90357	2.42645	04 71 64 64 27		32198413000161
+finess:150782779	handicap_adultes	Foyer d'Heberg. Tronquieres	ADAPEI du Cantal	135 Av de Tronquieres	15007	Aurillac	44.90357	2.42645	04 71 64 64 27		32198413000161
 finess:150783025	ehpad	EHPAD le Floret	CCAS Laroquebrou	R Emile Dumas	15150	Laroquebrou	44.96802	2.19586	04 71 46 02 02		26150320500021
 finess:150783058	domicile	SSIAD ADMR la Chataigneraie - SAD Mixte	ADMR Chataigneraie SSIAD	3 Pl de la Fontaine	15130	Labrousse	44.85612	2.54168	04 71 49 42 71		34902525400013
 finess:150783066	domicile	SSIAD EHPAD Maurs - SAD Mixte	EHPAD Roger Jalenques	2 R Antonin Fel	15600	Maurs	44.71329	2.19955	04 71 49 01 92		26150006000031
 finess:150783116	ehpad	EHPAD Residence de Coissy	SA Emeis - Siege Social	7 R Louise Michel	15000	Aurillac	44.91416	2.44401	04 71 45 65 65		40125156600469
 finess:150783355	domicile	SSIAD CH Aurillac - Ased Cantal	CH d'Aurillac	50 Av de la Republique	15000	Aurillac	44.92552	2.43907	04 71 46 56 56		26150284300103
 finess:150783678	domicile	SSIAD EHPAD la Mainada - SAD Mixte	Maison de Retraite la Mainada	15 R du Carreau	15230	Pierrefort	44.92004	2.84283	04 71 23 69 30		26150008600028
-finess:150783686	handicap_adultes	Maison d'Accueil Specialisee Ilotopie	ADAPEI du Cantal	Rte d'Ytrac	15002	Aurillac Cedex	44.92996	2.44546	04 71 46 47 19		
+finess:150783686	handicap_adultes	Maison d'Accueil Specialisee Ilotopie	ADAPEI du Cantal	Rte d'Ytrac	15002	Aurillac	44.92996	2.44546	04 71 46 47 19		
 finess:150783744	domicile	SAAD du Departement du Cantal	Departement du Cantal	28 Av Gambetta	15000	Aurillac	44.92713	2.44598	04 71 46 20 20		22150001000014
 finess:150783751	domicile	SAAD ADMR du Cantal	ADMR du Cantal	1 R Meallet de Cours	15000	Aurillac	44.91974	2.43941	04 71 48 66 40		77907952400053
 finess:150783777	domicile	SAAD Aide aux Meres de Famille	Aide aux Meres de Famille	9 R de la Gare	15000	Aurillac	44.92238	2.43605	04 71 48 63 25		77907946600032
 finess:150784015	protection	Le Relais des Haras	Itinova	6 Route de Cansel	15800	Polminhac	44.94866	2.58654	04 71 48 91 63	chanteclair-mecs@itinova.org	77564661500952
 finess:150784023	domicile	Service Dvm Theophile Roussel	Ased	2 Rue Gutenberg	15000	Aurillac	44.91642	2.42813	04 71 48 42 46	contact@asedcantal.fr	
-finess:460000045	hopital	Centre Hospitalier Figeac Site Martin Malvy	CH Figeac	1 Esp Martin Malvy	46106	Figeac Cedex	44.61003	2.03481	05 65 50 65 50		26460003200017
+finess:460000045	hopital	Centre Hospitalier Figeac Site Martin Malvy	CH Figeac	1 Esp Martin Malvy	46106	Figeac	44.61003	2.03481	05 65 50 65 50		26460003200017
 finess:460002751	handicap_adultes	Foyer de Vie l'Oree du Bois	Handi Aide	R Yvette Bonal	46100	Figeac	44.61946	2.04266	05 65 34 20 78		78056876200154
 finess:460002769	hopital	Hj Adult Appart Therap Ssc Figeac	Institut Camille Miret	1 Av des Cretes	46100	Figeac	44.61386	2.02638	05 65 10 20 30		30818675800485
 finess:460004989	ehpad	EHPAD le Bataillé	CCAS de Figeac	14 Che du Bataille	46100	Figeac	44.61159	2.04073	05 65 34 54 15		26460107100089
-finess:460005416	jour	Accueil de Jour et de Soins	Apeai -Adar	Av des Carmes	46102	Figeac Cedex	44.61311	2.02940	05 65 34 41 25		
+finess:460005416	jour	Accueil de Jour et de Soins	Apeai -Adar	Av des Carmes	46102	Figeac	44.61311	2.02940	05 65 34 41 25		
 finess:460005721	handicap_enfants	SESSAD l'Envol -Site de Figeac	Association les Roitelets	2 R Plancat	46100	Figeac	44.60847	2.03613	05 65 11 47 10		31138227900025
 finess:460006687	handicap_adultes	Foyer de Vie les Cedres	Apeai -Adar		46100	Figeac	44.61003	2.03481	05 65 34 62 77		32965137600025
 finess:460006737	domicile	O2 Figeac- Aides a Dom pour Tous	02 Figeac	12 Rue Paul Bert	46100	Figeac	44.60988	2.03053	06 81 98 17 79		84215559000024
@@ -337,14 +337,14 @@ finess:460781578	residence	Residence Autonomie Bataillé	CCAS de Figeac	14 Che d
 finess:460781669	ehpad	Etablissement pour Personnes Agees Dependantes Jacques Dumas	Union Mutualiste la Roseraie	2 R des Ursulines	46190	Sousceyrac en Quercy	44.87443	2.03524	05 65 40 49 40		39299380400047
 finess:460781768	ehpad	EHPAD Val du Cele	CCAS Bagnac sur Cele	3 Rte des Sonneries	46270	Bagnac sur Cele	44.66755	2.15542	05 65 34 90 84		26460136000029
 finess:460781990	ehpad	EHPAD Montviguier Site Centre Hospitalier Figeac	CH Figeac	22 R du Grial	46100	Figeac	44.61582	2.03822	05 65 50 65 50		26460003200082
-finess:460782402	domicile	SAD Apeai-Adar de Figeac	Apeai -Adar	10 Av des Carmes	46103	Figeac Cedex	44.61310	2.02944	05 65 34 41 25		32965137600090
+finess:460782402	domicile	SAD Apeai-Adar de Figeac	Apeai -Adar	10 Av des Carmes	46103	Figeac	44.61310	2.02944	05 65 34 41 25		32965137600090
 finess:460782725	handicap_adultes	EAM  les Cedres	Apeai -Adar	7 Av Georges Clemenceau	46100	Figeac	44.60545	2.03659	05 65 34 62 77		32965137600025
-finess:460785066	domicile	Service de Soins Infirmiers a Domicile de Figeac	Apeai -Adar	10 Av des Carmes	46102	Figeac Cedex	44.61310	2.02944	05 65 34 41 25		32965137600090
+finess:460785066	domicile	Service de Soins Infirmiers a Domicile de Figeac	Apeai -Adar	10 Av des Carmes	46102	Figeac	44.61310	2.02944	05 65 34 41 25		32965137600090
 finess:460785322	handicap_adultes	Etablissement d'Aide par le Travail  les Sources de Nayrac	Arseaa	1 R des Bleuets	46100	Figeac	44.61109	2.01137	05 65 34 27 72		77558121800473
 finess:460785801	hopital	Hj Enf Ado Figeac	Institut Camille Miret	14 Bd Pasteur	46100	Figeac	44.61049	2.02593	05 65 10 20 30		30818675800568
 finess:460785819	hopital	Hj Adulte-Ssc Figeac	Institut Camille Miret	R de l'Abbe Debons	46100	Figeac	44.60961	2.02657	05 65 10 20 30		30818675800790
 finess:460786106	protection	Annexe Maison d'Enfants a Caractere Sociale la Main	Federation des APAJH	12 Bd du Colonel Teulie	46100	Figeac	44.60931	2.03791	05 65 50 02 43		78457968202589
-finess:460786486	handicap_adultes	Etablissement d'Aide par le Travail l'Abeille	Apeai -Adar	6 R de Londieu	46103	Figeac Cedex	44.60616	2.03785	05 65 34 26 90		32965137600066
+finess:460786486	handicap_adultes	Etablissement d'Aide par le Travail l'Abeille	Apeai -Adar	6 R de Londieu	46103	Figeac	44.60616	2.03785	05 65 34 26 90		32965137600066
 finess:460787039	ehpad	EHPAD les Segalines	CCAS Latronquiere	Le Bourg	46210	Latronquiere	44.79929	2.07808	05 65 11 90 66		26460269900029
 finess:460787153	handicap_enfants	Centre Action Medico-Sociale Precoce Figeac	Arseaa	1 R des Bleuets	46100	Figeac	44.61109	2.01137	05 65 50 07 27		77558121800697
 finess:460787229	ehpad	EHPAD Ortabadial Site Centre Hospitalier Figeac	CH Figeac	R du Xi Novembre	46100	Figeac	44.60853	2.03303	05 65 50 65 50		26460003200090

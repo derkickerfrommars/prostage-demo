@@ -21,7 +21,7 @@ finess:020014999	handicap_enfants	CAMSP CH Laon Hirson	CH de Laon	21 Pl Rousseau
 finess:020018040	domicile	SAD ADMR Montcornet	Federation ADMR de l'Aisne	8 R du Ruisseau	02340	Montcornet	49.69153	4.02453	03 23 21 31 28		
 finess:020018511	handicap_adultes	Unité de Vie de l'Abbaye	Fondation Savart	R Jean Jaures	02830	St Michel	49.92844	4.14213			
 finess:080000011	handicap_enfants	Institut Medico Educatif Argonne	Edpams Jacques Sourdille	Rte de Chatillon	08240	Belleville et Chatillon Su	49.47055	4.82393	03 24 30 70 59		20001113800043
-finess:080000110	hopital	Centre Hospitalier de Sedan	Chi Nord Ardennes	2 Av General Margueritte	08209	Sedan Cedex	49.70510	4.94053	03 24 22 80 00		20009020700024
+finess:080000110	hopital	Centre Hospitalier de Sedan	Chi Nord Ardennes	2 Av General Margueritte	08209	Sedan	49.70510	4.94053	03 24 22 80 00		20009020700024
 finess:080000136	hopital	Clinique de la Pointe	SAS Emeis Cliniques	76 R Waldeck Rousseau	08500	Revin	49.94065	4.63481	03 24 41 38 38		30116075000909
 finess:080000169	handicap_enfants	Serv Accueil Accomp Médico-Éduc Thérèse et Charles Fortier	Federation Ardennes Ligue Enseignement	Pl Andree Pierre Vienot	08310	Dricourt	49.40562	4.52004	03 24 71 30 30		79102297300030
 finess:080000185	handicap_enfants	Institut Medico Educatif	Ensemble	4 R du Fourneau	08160	Flize	49.68313	4.76719	03 24 54 01 91		77555385200051
@@ -29,20 +29,20 @@ finess:080000193	handicap_enfants	Institut Medico Educatif les Sapins de Rocroi	
 finess:080000201	handicap_enfants	Institut Medico-Professionel de Revin	A.F.E.I.P.H	1081 Av de la Cite Scolaire	08500	Revin	49.92630	4.65051	03 24 40 12 94		30664220800046
 finess:080000219	hopital	Centre Hospitalier de Rethel	Groupe Hospitalier Sud Ardennes	1 Pl Hourtoule	08300	Rethel	49.51056	4.36394	03 24 38 66 66		26080533800019
 finess:080000227	handicap_enfants	Institut Medico-Educatif Departemental de Montcy Notre Dame	Edpams Jacques Sourdille	4 Chemin de Chaumont	08090	Montcy Notre Dame	49.78876	4.73813	03 24 33 76 60		20001113800027
-finess:080000250	hopital	Centre de Readaptation Fonctionnelle pour Adultes	Ugecam Nord-Est	36 R de Warcq	08011	Charleville Mezieres Cedex	49.76371	4.70017	03 24 52 63 00		42427340700165
-finess:080000268	hopital	Soins de Suite Saint Julien	Ugecam Nord-Est	36 R de Warcq	08011	Charleville Mezieres Cedex	49.76371	4.70017	03 24 52 63 00		42427340700181
+finess:080000250	hopital	Centre de Readaptation Fonctionnelle pour Adultes	Ugecam Nord-Est	36 R de Warcq	08011	Charleville Mezieres	49.76371	4.70017	03 24 52 63 00		42427340700165
+finess:080000268	hopital	Soins de Suite Saint Julien	Ugecam Nord-Est	36 R de Warcq	08011	Charleville Mezieres	49.76371	4.70017	03 24 52 63 00		42427340700181
 finess:080000276	hopital	Centre Hospitalier de Vouziers	Groupe Hospitalier Sud Ardennes	12 R Henrionnet	08400	Vouziers	49.39531	4.70180	03 24 30 71 00		26080533800084
 finess:080000284	hopital	Centre Hospitalier de Fumay	Chi Nord Ardennes	30 Pl du Baty	08170	Fumay	49.99224	4.70939	03 24 36 26 00		20009020700032
 finess:080000300	hopital	Centre Hospitalier de Nouzonville	Chi Nord Ardennes	65 R Edouard Vaillant	08700	Nouzonville	49.81495	4.74736	03 24 53 93 20		20009020700040
-finess:080000318	hopital	Centre Hospitalier Belair	CH Belair	1 R Pierre Hallali	08109	Charleville Mezieres Cedex	49.78741	4.72227	03 24 56 88 88		26080492700010
-finess:080000425	hopital	CH de Charleville Mezieres - Hopital de Manchester	Chi Nord Ardennes	45 Av de Manchester	08011	Charleville Mezieres Cedex	49.76270	4.69837	03 24 58 70 70		20009020700016
+finess:080000318	hopital	Centre Hospitalier Belair	CH Belair	1 R Pierre Hallali	08109	Charleville Mezieres	49.78741	4.72227	03 24 56 88 88		26080492700010
+finess:080000425	hopital	CH de Charleville Mezieres - Hopital de Manchester	Chi Nord Ardennes	45 Av de Manchester	08011	Charleville Mezieres	49.76270	4.69837	03 24 58 70 70		20009020700016
 finess:080000490	domicile	Service de Soins Infirmiers a Domicile	Aasad	27 R Etienne Dolet	08500	Revin	49.94357	4.63640	03 24 32 21 65		32374979600013
 finess:080001613	hopital	Hj/Cmp/Cattp Adultes l'Heliotrope	CH Belair	10 Pl Andre Carree	08400	Vouziers	49.39362	4.70229	03 24 71 68 48		26080492700184
 finess:080001647	hopital	Hj/Cmp/Cattp Adultes le Val de Meuse	CH Belair	10 R du Colonel Vaulet	08500	Revin	49.93609	4.63146	03 24 59 74 53		
 finess:080001654	hopital	Hj/Cmp/Cattp Adultes Camille Claudel	CH Belair	2 R de la Fonderie	08000	Charleville Mezieres	49.75682	4.71943	03 24 33 39 33		26080492700853
 finess:080001787	hopital	Cmp/Cattp Enfants les Tournelles	CH Belair	42 Av d'Arches	08000	Charleville Mezieres	49.76472	4.71967	03 24 35 34 95		26080492700705
 finess:080001860	hopital	Cat la Cle des Vents	CH Belair	173 Av de Gaulle	08000	Charleville Mezieres	49.77390	4.70403	03 24 37 67 97		26080492700374
-finess:080001894	handicap_enfants	Centre d'Audiophonologie et d'Education Sensorielle	Association Vas	15 Av Jean Jaures	08107	Charleville Mezieres Cedex	49.77048	4.72110	03 24 59 25 42		77555398500026
+finess:080001894	handicap_enfants	Centre d'Audiophonologie et d'Education Sensorielle	Association Vas	15 Av Jean Jaures	08107	Charleville Mezieres	49.77048	4.72110	03 24 59 25 42		77555398500026
 finess:080002017	ehpad	EHPAD  de Flamanville	Les Residences de la Mosane	24 R Flamanville	08140	Bazeilles	49.67793	4.97788	03 24 27 18 68		26080485100020
 finess:080002025	ehpad	EHPAD les Vignes	Epsms du Sud Ardennais	1 R Morteau	08360	Chateau Porcien	49.52388	4.24256	03 24 72 80 42		26080005700010
 finess:080002033	ehpad	EHPAD St Benoit	Les Residences de la Mosane	2 R de Cdt Bourges	08350	Donchery	49.69476	4.87635	03 24 26 00 56		26080485100012
@@ -68,8 +68,8 @@ finess:080003387	protection	MECS la Cite des Enfants	Sauvegarde des Ardennes	1 R
 finess:080003395	ehpad	EHPAD Geneviève de Gaulle Anthonioz	Groupe Hospitalier Sud Ardennes	R Latecoere	08300	Rethel	49.52065	4.36739	03 24 38 66 15		26080533800134
 finess:080003403	handicap_adultes	Foyer Occupationnel d'Acy-Romance	Edpams Jacques Sourdille	2 Rte de Nanteuil sur Aisne	08300	Acy Romance	49.50045	4.34533	03 24 38 46 22		20001113800191
 finess:080003502	domicile	SAAD ADMR de Tisf et Autres Sce	Federation Departementale ADMR	26 Av Charles de Gaulle	08000	Charleville Mezieres	49.76778	4.71697	03 24 71 85 01		83858598200013
-finess:080003544	handicap_enfants	Centre d'Action Medico-Sociale Precoce	Association Vas	12 Crs a Briand	08105	Charleville Mezieres Cedex	49.76986	4.71922	03 24 33 09 98		77555398500018
-finess:080003643	ehpad	EHPAD la Residence	Chi Nord Ardennes	13 R Jean Mermoz	08011	Charleville Mezieres Cedex	49.77980	4.71483	03 24 33 20 36		20009020700065
+finess:080003544	handicap_enfants	Centre d'Action Medico-Sociale Precoce	Association Vas	12 Crs a Briand	08105	Charleville Mezieres	49.76986	4.71922	03 24 33 09 98		77555398500018
+finess:080003643	ehpad	EHPAD la Residence	Chi Nord Ardennes	13 R Jean Mermoz	08011	Charleville Mezieres	49.77980	4.71483	03 24 33 20 36		20009020700065
 finess:080003668	protection	Foyer Departemental de l'Enfance	Conseil Departemental des Ardennes	154 Rte de Montherme	08000	Charleville Mezieres	49.79291	4.71368	03 24 56 16 33		
 finess:080003684	ehpad	EHPAD Glaire	Chi Nord Ardennes	Rte de Sedan	08200	Glaire	49.70954	4.91851	03 24 22 83 00		20009020700123
 finess:080003692	ehpad	EHPAD les Peupliers	Chi Nord Ardennes	87 Av de la Marne	08200	Sedan	49.69545	4.91211	03 24 22 84 01		20009020700156
@@ -86,7 +86,7 @@ finess:080005937	domicile	Service de Soins Infirmiers a Domicile	Federation Depa
 finess:080005960	hopital	Centre de Sante Manchester Service de Long Sejour	Chi Nord Ardennes	R Savigny Pre	08000	Charleville Mezieres	49.76754	4.68638	03 24 58 77 60		20009020700073
 finess:080006018	ehpad	EHPAD le Pre du Sart	Mutualite Française Champ.Ardenne Ssam	28 R Leon Blum	08000	Charleville Mezieres	49.76428	4.70850	03 24 37 22 42		78034983300332
 finess:080006067	ehpad	EHPAD Roland Garros	Groupe Hospitalier Sud Ardennes	12 R Henrionnet	08400	Vouziers	49.39531	4.70180	03 24 30 71 00		26080533800100
-finess:080006075	hopital	Unite de Soins de Longue Duree	Chi Nord Ardennes	2 Av General Margueritte	08208	Sedan Cedex	49.70510	4.94053	03 24 22 80 08		20009020700131
+finess:080006075	hopital	Unite de Soins de Longue Duree	Chi Nord Ardennes	2 Av General Margueritte	08208	Sedan	49.70510	4.94053	03 24 22 80 08		20009020700131
 finess:080006117	handicap_adultes	Foyer d'Hébergement  les Allées  Travailleurs Handicapés	A.a.P.H.	79 Cours Briand	08000	Charleville Mezieres	49.76816	4.71976	06 67 29 36 58		78025535200152
 finess:080006125	handicap_adultes	Foyer d'Hebergement pour Travailleurs Handicapes	A.F.E.I.P.H	230 Pl du Baty	08170	Fumay	49.98974	4.70911	03 24 41 15 01		30664220800020
 finess:080006174	ehpad	EHPAD du CH de Fumay	Chi Nord Ardennes	30 Pl du Baty	08170	Fumay	49.99224	4.70939	03 24 36 26 00		20009020700032
@@ -122,7 +122,7 @@ finess:080008469	handicap_enfants	I. T. E. P. Edpams	Edpams Jacques Sourdille	4 
 finess:080008519	handicap_enfants	SESSAD Tcc	Edpams Jacques Sourdille	R Louis Hanot	08000	Charleville Mezieres	49.76319	4.68994	03 24 57 47 29		
 finess:080008899	handicap_adultes	Centre d'Activites Occupationnelles Albatros 08	Association Albatros 08	R des Vieux Pres	08090	Montcornet	49.83258	4.63036	03 24 55 54 30		49473538400021
 finess:080009038	domicile	SAD Alliance Services Ardenne (Asa)	SARL Alliance Services Ardennes	26 R Monge	08000	Charleville Mezieres	49.76070	4.71762	03 24 26 16 09		49166432200055
-finess:080009178	ehpad	EHPAD la Petite Venise	Chi Nord Ardennes	2 Av du General Margueritte	08208	Sedan Cedex	49.70510	4.94053	03 24 22 80 08		20009020700149
+finess:080009178	ehpad	EHPAD la Petite Venise	Chi Nord Ardennes	2 Av du General Margueritte	08208	Sedan	49.70510	4.94053	03 24 22 80 08		20009020700149
 finess:080009194	handicap_enfants	Institut Thérapeutique Éducatif et Pédagogique Edpams	Edpams Jacques Sourdille	Rte de Chatillon	08240	Belleville et Chatillon Su	49.47055	4.82393	03 24 30 70 73		20001113800076
 finess:080009202	handicap_adultes	Foyer Occupationnel	Edpams Jacques Sourdille	23 R Jean Jaures	08400	Vouziers	49.39446	4.69391	03 24 71 61 35		20001113800183
 finess:080009277	handicap_enfants	Institut Thérapeutique Éducatif et Pédagogique Bazeilles	Sauvegarde des Ardennes	1 R de Vassoigne	08140	Bazeilles	49.67565	4.97594	03 24 27 75 90		33059693300011
@@ -133,7 +133,7 @@ finess:080009327	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:080009368	ehpad	EHPAD Residence Ducale	SAS Ducale	7 R des Aliziers	08000	Villers Semeuse	49.73700	4.74171	03 24 35 78 85		52773644100025
 finess:080009384	hopital	Hj/Cmp/Cattp Enfants Forest	CH Belair	5 Av Forest	08000	Charleville Mezieres	49.77013	4.72440	03 24 33 81 05		26080492700168
 finess:080009517	handicap_adultes	Maison d'Accueil Specialisee d'Etrepigny	Ensemble	Rte de Boulzicourt	08160	Etrepigny	49.68727	4.74851	03 24 52 40 20		77555385200036
-finess:080009806	handicap_adultes	Maison d'Accueil Specialisee Clos de la Fontaine	CH Belair	1 R Pierre Hallali	08013	Charleville Mezieres Cedex	49.78741	4.72227	03 24 56 87 28	direction@ch-belair.fr	26080492700648
+finess:080009806	handicap_adultes	Maison d'Accueil Specialisee Clos de la Fontaine	CH Belair	1 R Pierre Hallali	08013	Charleville Mezieres	49.78741	4.72227	03 24 56 87 28	direction@ch-belair.fr	26080492700648
 finess:080009814	hopital	Antenne de Smur - CH Charleville	Chi Nord Ardennes	Pl du Baty	08170	Fumay	49.99165	4.70981	03 24 36 26 00		20009020700099
 finess:080009871	handicap_enfants	SESSAD Iepm de  Montvillers	Assoc Aide aux Imc Nord-Est	2 R des Genets	08140	Bazeilles	49.68293	4.98029	03 24 27 31 61		31387289700050
 finess:080009905	handicap_enfants	SESSAD Centre d'Audiophonologie et d'Education Sensorielle	Association Vas	15 Av Jean Jaures	08000	Charleville Mezieres	49.77048	4.72110	03 24 59 25 42		77555398500026
@@ -146,7 +146,7 @@ finess:080009996	handicap_adultes	Foyer d'Accueil Medicalise la Baraudelle	Assoc
 finess:080010051	hopital	Hj/Cmp/Cattp Adultes Aquarelle	CH Belair	8 R Edouard Vaillant	08700	Nouzonville	49.81554	4.74275	03 24 53 30 89		26080492700291
 finess:080010192	handicap_enfants	ITEP Therese et Charles Fortier	Federation Ardennes Ligue Enseignement	Pl Andree Pierre Vienot	08310	Dricourt	49.40562	4.52004	03 24 71 30 30		79102297300030
 finess:080010499	ehpad	EHPAD Docteur l'Hoste	SA Emeis - Siege Social	33 Av Jean Jaures	08000	Villers Semeuse	49.74123	4.74367	03 24 55 09 00		40125156601848
-finess:080010523	hopital	Clinique du Parc	SAS Emeis Cliniques	18 Av Georges Corneau	08011	Charleville Mezieres Cedex	49.76814	4.72309			30116075000818
+finess:080010523	hopital	Clinique du Parc	SAS Emeis Cliniques	18 Av Georges Corneau	08011	Charleville Mezieres	49.76814	4.72309			30116075000818
 finess:080010564	hopital	USLD - Smti  Vouziers	Groupe Hospitalier Sud Ardennes	12 R Henrionnet	08400	Vouziers	49.39531	4.70180			26080533800167
 finess:080010580	handicap_adultes	FAM l'Espieglerie	Institut Albatros	32 Rte de Petite Chapelle	08230	Gue d Hossus	49.94668	4.51271	03 24 26 90 55		49473456900010
 finess:080010689	jour	Aj Relais Pass'Age	Mutualite Française Champ.Ardenne Ssam	20 R General de Gaulle	08700	Nouzonville	49.81894	4.75367	06 34 01 00 40		78034983300399
@@ -211,14 +211,14 @@ finess:080012917	residence	Residence d'Arches	Résidence d'Arches	R de Warcq	080
 finess:080012925	protection	Unite de Vie Adelphe	Association  l'Esperance	8 R Paul Royaux	08090	Aiglemont	49.77110	4.75666			
 finess:510000094	ehpad	EHPAD Jean Collery	EHPAD Jean Collery	18 Bd Charles de Gaulle	51160	Ay Champagne	49.05209	4.00996	03 26 55 19 33	direction@jean-collery.fr	26510014900011
 finess:510000110	ehpad	EHPAD Fondation Duchatel	Maison de Retraite de Verzenay	3 R Walbaum	51360	Verzenay	49.15924	4.14578	03 26 49 40 13	direction-verzenay@mdr-verzenay.fr	26510008100016
-finess:510000185	hopital	Polyclinique de Courlancy	SA Courlancy Sante	38 R de Courlancy	51057	Reims Cedex	49.24526	4.01823	03 26 77 26 77		33718016000018
-finess:510000201	hopital	Residence Medicale Jean d'Orbais	Btp Residences Medico-Sociales	3 R Bertrand de Mun	51051	Reims Cedex	49.25221	4.05962	03 26 02 50 50		48841184400100
+finess:510000185	hopital	Polyclinique de Courlancy	SA Courlancy Sante	38 R de Courlancy	51057	Reims	49.24526	4.01823	03 26 77 26 77		33718016000018
+finess:510000201	hopital	Residence Medicale Jean d'Orbais	Btp Residences Medico-Sociales	3 R Bertrand de Mun	51051	Reims	49.25221	4.05962	03 26 02 50 50		48841184400100
 finess:510000284	hopital	Clinique des Sacres	SAS Maison de Sante Merfy	2 R des Montepillois	51350	Cormontreuil	49.21451	4.03178	03 26 03 10 11		33588036500036
 finess:510000300	handicap_enfants	Centre Reed et Educ Spec Vision Audition et Langage	Ass.  Gestion de l'Inst Michel Fandre	51 R Leon Mathieu	51100	Reims	49.24192	4.01074	03 26 08 41 88		78068209200017
 finess:510000391	handicap_enfants	IME l'Eveil	Association Seve-Eveil	1 R des Montepillois	51350	Cormontreuil	49.21422	4.03164	03 26 82 63 60		78042478400046
 finess:510000417	handicap_enfants	Institut Medico Educatif la Sitelle	Papillons Blancs en Champagne	16 Cour Wawrzyniak	51100	Reims	49.20879	4.02534	03 26 85 41 86		77561271600164
 finess:510000425	handicap_enfants	Institut Medico Educatif l'Eoline	Papillons Blancs en Champagne	12 Cour Wawrzyniack	51100	Reims	49.20891	4.02459	03 26 85 05 40		77561271600131
-finess:510000433	handicap_enfants	I M E Elan Argonnais	Association Elan Argonnais	Qua Valmy	51801	Ste Menehould Cedex	49.09064	4.89154	03 26 60 84 07		77561284900015
+finess:510000433	handicap_enfants	I M E Elan Argonnais	Association Elan Argonnais	Qua Valmy	51801	Ste Menehould	49.09064	4.89154	03 26 60 84 07		77561284900015
 finess:510000466	hopital	Centre Hospitalier de Sainte-Menehould	Centre Hospitalier de Sainte-Menehould	All de la Cour d'Honneur	51800	Ste Menehould	49.09274	4.90774	03 26 60 15 25		26510006500118
 finess:510000748	ehpad	Residence les Jardins Medicis	SAS Avenay Val d'Or	1 Av Pierre Dubois	51160	Avenay Val d Or	49.06731	4.04512	03 26 52 30 30		48439190900021
 finess:510000763	domicile	SAD Aradopa	Aradopa  Reims	38 R de Courlancy	51100	Reims	49.24526	4.01823	03 26 79 30 40		78042942900050
@@ -226,12 +226,12 @@ finess:510000797	handicap_adultes	ESAT de l'APF	APF France Handicap	R Jacques Mu
 finess:510002116	ehpad	EHPAD la Cle des Champs	Maison de Retraite Vienne-le-Chateau	280 R de la Croix	51800	Vienne le Chateau	49.18765	4.88675	03 26 60 10 22		26510018000016
 finess:510002363	handicap_enfants	IME Villa In Sylva	Ugecam Nord-Est	1 Rte Departementale 33	51500	Ville en Selve	49.12570	4.08118	03 26 61 11 77		42427340700033
 finess:510002421	handicap_enfants	Centre de Reeducation Motrice pour Infirmes Moteurs et I.M.C	Assoc Aide aux Imc Nord-Est	42 Bd Edmond Michelet	51100	Reims	49.22093	4.03491	03 26 36 08 08		
-finess:510002447	hopital	Hopitaux Christian Cabrol - Robert Debre CHU Reims	CHU Reims	R du General Koenig	51092	Reims Cedex	49.22576	4.02097	03 26 78 78 78		26510005700180
-finess:510002454	hopital	Hopital Sebastopol CHU Reims	CHU Reims	48 R de Sebastopol	51092	Reims Cedex	49.26478	4.04764	03 26 78 44 61		26510005700040
-finess:510002470	hopital	American Memorial Hospital CHU Reims	CHU Reims	47 R Cognacq Jay	51092	Reims Cedex	49.23079	4.01680	03 26 78 78 78		26510005700032
+finess:510002447	hopital	Hopitaux Christian Cabrol - Robert Debre CHU Reims	CHU Reims	R du General Koenig	51092	Reims	49.22576	4.02097	03 26 78 78 78		26510005700180
+finess:510002454	hopital	Hopital Sebastopol CHU Reims	CHU Reims	48 R de Sebastopol	51092	Reims	49.26478	4.04764	03 26 78 44 61		26510005700040
+finess:510002470	hopital	American Memorial Hospital CHU Reims	CHU Reims	47 R Cognacq Jay	51092	Reims	49.23079	4.01680	03 26 78 78 78		26510005700032
 finess:510003577	hopital	Unite de Soins de Longue Duree CH Sainte Menehould	Centre Hospitalier de Sainte-Menehould	All de la Cour d'Honneur	51800	Ste Menehould	49.09274	4.90774	03 26 60 94 22		26510006500027
 finess:510003585	protection	Foyer Departemental de l Enfance de Reims	Departement de la Marne	31 R Cognacq Jay	51100	Reims	49.23209	4.02000	03 26 06 28 13		22510001500216
-finess:510003668	ehpad	Residence pour Personnes Agees	Btp Residences Medico-Sociales	3 R Bertrand de Mun - Cs30013	51722	Reims Cedex	49.25824	4.03151	03 26 02 50 50		48841184400100
+finess:510003668	ehpad	Residence pour Personnes Agees	Btp Residences Medico-Sociales	3 R Bertrand de Mun - Cs30013	51722	Reims	49.25824	4.03151	03 26 02 50 50		48841184400100
 finess:510003676	hopital	Hopital de Jour - Epsm-Marne	Etabt Public Sante Mentale Marne	13 R Voltaire	51100	Reims	49.25227	4.03522	03 26 40 22 54		26510915700056
 finess:510003684	domicile	Service de Soins Infirmiers a Domicile	Croix Rouge Francaise	26 R Houzeau Muiron	51100	Reims	49.25499	4.04467	03 26 40 00 38		77567227200769
 finess:510003692	protection	Foyer Saint-Remi	Association Foyer Saint Remi	3 R Fery	51100	Reims	49.24240	4.04293	03 26 87 71 85		78042486700015
@@ -250,13 +250,13 @@ finess:510004005	residence	Residence Betheny	Association Residences  Foyers (Arf
 finess:510004013	residence	Residence Avranches	Association Residences  Foyers (Arfo)	3 R d Avranches	51100	Reims	49.23635	4.01716	03 26 08 31 79		78042967600031
 finess:510004021	residence	Residence Lucien Doyen	Association Residences  Foyers (Arfo)	7 R du Docteur Billard	51100	Reims	49.23694	4.00679	03 26 08 18 46		78042967600031
 finess:510004047	residence	Residence Coubertin	Association Residences  Foyers (Arfo)	10 R Leopold Charpentier	51100	Reims	49.27721	4.01846	03 26 87 05 88		78042967600031
-finess:510004278	ehpad	Residence Roux CHU Reims	CHU Reims	1 Bd Docteur Roux	51092	Reims Cedex	49.23210	4.02316	03 26 78 72 54		26510005700081
-finess:510004286	ehpad	Residence Wilson CHU Reims	CHU Reims	25 Bd President Wilson	51092	Reims Cedex	49.24095	4.01950	03 26 78 72 82		26510005700057
-finess:510004294	ehpad	Fondat  Roederer Boisseau CHU de Reims	CHU Reims	72 R de Courlancy	51092	Reims Cedex	49.24263	4.02304	03 26 78 32 27		26510005700073
-finess:510004302	hopital	Hopital Maison Blanche CHU Reims	CHU Reims	45 R Cognacq Jay	51092	Reims Cedex	49.23141	4.01891	03 26 78 78 78		26510005700065
+finess:510004278	ehpad	Residence Roux CHU Reims	CHU Reims	1 Bd Docteur Roux	51092	Reims	49.23210	4.02316	03 26 78 72 54		26510005700081
+finess:510004286	ehpad	Residence Wilson CHU Reims	CHU Reims	25 Bd President Wilson	51092	Reims	49.24095	4.01950	03 26 78 72 82		26510005700057
+finess:510004294	ehpad	Fondat  Roederer Boisseau CHU de Reims	CHU Reims	72 R de Courlancy	51092	Reims	49.24263	4.02304	03 26 78 32 27		26510005700073
+finess:510004302	hopital	Hopital Maison Blanche CHU Reims	CHU Reims	45 R Cognacq Jay	51092	Reims	49.23141	4.01891	03 26 78 78 78		26510005700065
 finess:510004336	residence	Residence Chatillons	Association Residences  Foyers (Arfo)	72 Bd Vasco de Gama	51100	Reims	49.22529	4.03429	03 26 06 21 50		78042967600031
 finess:510004369	ehpad	EHPAD le Sourire Champenois	Omeg'Age Gestion	64 R Georges Charpak	51430	Bezannes	49.22249	4.00028	03 26 85 08 62		45111438300107
-finess:510004377	ehpad	EHPAD Residence Saint Martin	Association Habitat et Humanisme Soin	38 R de Betheny	51097	Reims Cedex	49.26682	4.04583	03 26 07 33 44		42157582000228
+finess:510004377	ehpad	EHPAD Residence Saint Martin	Association Habitat et Humanisme Soin	38 R de Betheny	51097	Reims	49.26682	4.04583	03 26 07 33 44		42157582000228
 finess:510006018	ehpad	Residence la Montagne de Reims	SA Emeis - Siege Social	Rte Nationale 51	51500	Villers Allerand	49.16443	4.01129	03 26 97 62 34		40125156600188
 finess:510006208	handicap_adultes	ESAT Elan Argonnais	Association Elan Argonnais	33 R Chanzy	51800	Ste Menehould	49.09207	4.89619	03 26 60 09 09		77561284900031
 finess:510006752	domicile	Service Aide a Domicile Servici	Assoc Servici	10 R Gambetta	51100	Reims	49.25056	4.03547	03 26 40 40 20		41228270900051
@@ -266,13 +266,13 @@ finess:510007032	handicap_adultes	Foyer de Vie Cognacq Jay	Departement de la Mar
 finess:510009475	domicile	Service de Soins Infirmiers a Domicile	Assoc Aide aux Imc Nord-Est	14 R du Marechal Gallieni	51100	Reims	49.27939	4.02244	03 26 87 02 84		31387289700258
 finess:510010119	handicap_adultes	Foyer d'Hebergement l'Elan Argonnais	Association Elan Argonnais	25 R Gaillot Aubert	51800	Ste Menehould	49.09248	4.89578	03 26 60 09 12		77561284900098
 finess:510010135	ehpad	Maison de Retraite CH d'Argonne	Centre Hospitalier de Sainte-Menehould	All de la Cour d'Honneur	51800	Ste Menehould	49.09274	4.90774	03 26 60 81 41		26510006500068
-finess:510011208	ehpad	Residence Marguerite Rousselet CHU Reims	CHU Reims	7 Pl Marguerite Rousselet	51092	Reims Cedex	49.26421	4.04847	03 26 78 45 35		26510005700479
+finess:510011208	ehpad	Residence Marguerite Rousselet CHU Reims	CHU Reims	7 Pl Marguerite Rousselet	51092	Reims	49.26421	4.04847	03 26 78 45 35		26510005700479
 finess:510011364	handicap_adultes	Maison d'Accueil Specialisee Foyer Odile Madelin	Papillons Blancs en Champagne	5 Imp des Noues Crats	51420	Cernay les Reims	49.26454	4.12057	03 26 02 00 83		77561271600123
 finess:510011489	handicap_adultes	Foyer d'Accueil Medicalise Jean Thibierge	Assoc Aide aux Imc Nord-Est	65 R Edmond Rostand	51100	Reims	49.21663	4.01985	03 26 50 65 75		31387289700035
 finess:510011505	protection	Pôle Adolescents	Asaesm	2 R de la Justice	51100	Reims	49.26107	4.03695	03 26 36 21 14		78042954400098
 finess:510011521	protection	Village de Jeunes Travailleurs et d Etudiants Yvon Morandat	Alefpa	11 Rte de la Neuvilette	51450	Betheny	49.28711	4.05026	03 26 11 42 00		77562407500492
 finess:510011570	handicap_adultes	Foyer de Vie la Seve et le Rameau	Association Seve-Eveil	100 R de la Bonne Femme	51100	Reims	49.23717	4.02175	03 26 06 20 11		78042478400111
-finess:510011679	hopital	Unite de Soins de Longue Duree	CHU Reims	Bd du Dr Roux	51092	Reims Cedex	49.23351	4.02477	03 26 78 80 23		26510005700305
+finess:510011679	hopital	Unite de Soins de Longue Duree	CHU Reims	Bd du Dr Roux	51092	Reims	49.23351	4.02477	03 26 78 80 23		26510005700305
 finess:510011752	handicap_adultes	ESAT Epi	Association Seve-Eveil	3 R des Montepillois	51350	Cormontreuil	49.21384	4.03389	03 26 82 49 59		78042478400053
 finess:510011885	handicap_adultes	Foyer de Vie le Jolivet	Association Elan Argonnais	6 R de la Liberation	51600	Suippes	49.13061	4.52825	03 26 70 03 65		77561284900064
 finess:510011893	ehpad	Maison de Retraite Residence Pierre Simon a Suippes	CIAS de Suippes	1 Pl Marin la Meslee	51600	Suippes	49.13141	4.52908	03 26 70 05 08		20007223900037

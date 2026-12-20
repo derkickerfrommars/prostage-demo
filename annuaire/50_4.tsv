@@ -7,12 +7,12 @@ finess:080007750	handicap_enfants	Service Education Specialisee et  Soins a Domi
 finess:080010556	hopital	Hj/Cattp Adultes Millepertuis	CH Belair	4 Av Pasteur	08600	Givet	50.13845	4.82077	03 24 56 88 88		26080492700770
 finess:080010952	domicile	SAAD Giv'Home Service	Sasu Giv'Home Services	44 R Gambetta	08600	Givet	50.13669	4.82423	09 82 48 07 28		82391888300013
 finess:080012412	domicile	SAAD ADMR de la Pointe	Federation Departementale ADMR	Pl Louis Debette	08320	Aubrives	50.10301	4.76248	03 24 71 85 01		92310877300014
-finess:590000444	hopital	CH Jeumont - Centre de Soins de Suite	CH Jeumont	871 Av du General de Gaulle	59572	Jeumont Cedex	50.28926	4.10240	03 27 53 00 70		26590690900048
-finess:590000469	hopital	Centre Hospitalier de Fourmies	CH Fourmies	R de l Hopital	59611	Fourmies Cedex	50.01175	4.05964	03 27 56 47 47		26590685900011
+finess:590000444	hopital	CH Jeumont - Centre de Soins de Suite	CH Jeumont	871 Av du General de Gaulle	59572	Jeumont	50.28926	4.10240	03 27 53 00 70		26590690900048
+finess:590000469	hopital	Centre Hospitalier de Fourmies	CH Fourmies	R de l Hopital	59611	Fourmies	50.01175	4.05964	03 27 56 47 47		26590685900011
 finess:590000543	hopital	Hôpital Départemental Felleries-Liessies	CH Felleries-Liessies	21 Rte du Val Joly	59740	Felleries	50.13723	4.08260	03 27 56 72 00		26590684200017
 finess:590008512	handicap_adultes	Foyer Logement Traits d'Union	Association Traits d'Union	3 Rue de Verdun	59132	Trelon	50.05914	4.10087	03 27 57 67 23		78385408600056
 finess:590020129	handicap_adultes	Residence de Vie les Acacias	Afeji Hauts-de-France	Esp les Charmilles	59177	Sains du Nord	50.08802	4.00535	03 27 61 27 02		30457621800552
-finess:590031019	handicap_adultes	MAS de Ferriere la Grande	CH Jeumont	R Hector Despret	59571	Jeumont Cedex	50.29638	4.09797	03 27 69 71 63		26590690900063
+finess:590031019	handicap_adultes	MAS de Ferriere la Grande	CH Jeumont	R Hector Despret	59571	Jeumont	50.29638	4.09797	03 27 69 71 63		26590690900063
 finess:590033932	handicap_adultes	Centre d'Accueil de Jour les Tourelles	Les Papillons Blancs de Maubeuge	2 R de la Feutrerie	59245	Recquignies	50.28443	4.04567	03 27 66 77 64		77562554400108
 finess:590035457	handicap_enfants	SESSAD Fourmies	Association Traits d'Union	50 R des Eliets	59610	Fourmies	50.01411	4.04028	03 27 57 20 27		78385408600098
 finess:590037438	handicap_adultes	Foyer d'Accueil Medicalise par la Medicalisation	E.P.d.S.a.E.	20 R Roger Salengro	59132	Trelon	50.05674	4.09668	03 27 59 76 66		26590776600017
@@ -33,7 +33,7 @@ finess:590071510	domicile	SAAD Ages et Vie	SAS Avs Besancon (Ages & Vie)	260 R d
 finess:590071536	domicile	SAAD Ages et Vie	SAS Avs Besancon (Ages & Vie)	6 R Jean-Baptiste Lebas	59164	Marpent	50.29769	4.07094			
 finess:590071551	domicile	SAAD Ages et Vie	SAS Avs Besancon (Ages & Vie)	2 R Louis Pasteur	59216	Sars Poteries	50.16689	4.02440			
 finess:590781696	handicap_enfants	IME Lmde Trélon	Association Traits d'Union	49 R Roger Salengro	59132	Trelon	50.05322	4.09337	03 27 60 81 40		78385408600015
-finess:590781720	handicap_enfants	Institut Medico-Educatif  Charles de Foucauld  Jeumont	Les Papillons Blancs de Maubeuge	R Jean Mermoz	59572	Jeumont Cedex	50.29518	4.11330	03 27 53 14 90		77562554400041
+finess:590781720	handicap_enfants	Institut Medico-Educatif  Charles de Foucauld  Jeumont	Les Papillons Blancs de Maubeuge	R Jean Mermoz	59572	Jeumont	50.29518	4.11330	03 27 53 14 90		77562554400041
 finess:590783569	ehpad	EHPAD  Residence la Roseraie	Maison de Retraite de Sains du Nord	Bp 8	59177	Sains du Nord	50.09529	4.01068	03 27 59 85 87		26590750100026
 finess:590783601	ehpad	EHPAD Residence du Chemin Vert	EHPAD Residence du Chemin Vert	2 R du Chemin Vert	59132	Trelon	50.05676	4.09496	03 59 21 00 00		26590756800025
 finess:590787040	handicap_adultes	ESAT Lmde Féron	Association Traits d'Union	3	59610	Feron	50.04532	4.02477	03 27 60 83 83		78385408600023
@@ -45,9 +45,9 @@ finess:590791844	handicap_adultes	Foyer Occupationnnel Pr Handicapes Mentaux Cla
 finess:590793774	domicile	Service Autonomie Aide de l'Adar de Fourmies	Association Adar Sambre Avesnois	54 R Berthelot	59610	Fourmies	50.01814	4.04770	03 27 60 35 93		31716743500021
 finess:590797338	residence	Logement-Foyer a Jeumont	C.C.a.S de Jeumont	R des Anges	59460	Jeumont	50.29661	4.09744	03 27 67 15 87		26590324500024
 finess:590800892	domicile	SAD Aide et Soins de Fourmies	Association Adar Sambre Avesnois	54 R Bereelot	59610	Fourmies	50.01814	4.04770	03 27 60 63 33		31716743500039
-finess:590804373	hopital	Unité de Soins de Longue Durée du CH  de Fourmies	CH Fourmies	R de l'Hopital	59611	Fourmies Cedex	50.01175	4.05964	03 27 56 47 47		26590685900029
-finess:590804423	ehpad	EHPAD Residence du Carre d'Or	CH Jeumont	871 Av du General de Gaulle	59572	Jeumont Cedex	50.28926	4.10240	03 27 53 00 70		26590690900055
-finess:590804654	ehpad	EHPAD Victor Delloue	CH Fourmies	36 R Victor Delloue	59611	Fourmies Cedex	50.01402	4.03527	03 27 60 13 72		26590685900037
+finess:590804373	hopital	Unité de Soins de Longue Durée du CH  de Fourmies	CH Fourmies	R de l'Hopital	59611	Fourmies	50.01175	4.05964	03 27 56 47 47		26590685900029
+finess:590804423	ehpad	EHPAD Residence du Carre d'Or	CH Jeumont	871 Av du General de Gaulle	59572	Jeumont	50.28926	4.10240	03 27 53 00 70		26590690900055
+finess:590804654	ehpad	EHPAD Victor Delloue	CH Fourmies	36 R Victor Delloue	59611	Fourmies	50.01402	4.03527	03 27 60 13 72		26590685900037
 finess:590809570	ehpad	SARL Residence le Verlaine	Association Acces	2 R Victor Hugo	59680	Colleret	50.25694	4.07897	03 27 69 18 00		
 finess:590810743	handicap_adultes	Ctre d'Hebergement et d'Aide a l'Integration	Afeji Hauts-de-France	2 R du Monument	59740	Felleries	50.14464	4.02707	03 27 59 03 63		30457621800222
 finess:590816120	handicap_adultes	Maison d'Accueil Specialisee	CH Felleries-Liessies	Rte de Solre le Chateau	59740	Felleries	50.14843	4.04999	03 27 56 72 00		26590684200033
@@ -60,7 +60,7 @@ mairie:03601ad4-afd6-46a5-9e21-96fcb508767f	mairie	Mairie de Chooz		1 place de l
 mairie:056b057c-77b3-49c7-bfd7-ed306f371c67	mairie	Mairie de Ohain		51 place Foch	59132	Ohain	50.04000	4.11774	03 27 60 00 96	mairie@ohain.fr	21590445900017
 mairie:0c0ac76a-89ed-4750-a6d3-c599d29b7643	mairie	Mairie de Dimechaux		3 chemin des Écoliers	59740	Dimechaux	50.19392	4.03852	03 27 59 34 72	mairie.dimechaux@orange.fr	21590174500012
 mairie:0c0c4147-a0d5-44c1-b10d-5cf57b8626cc	mairie	Mairie de Vireux-Wallerand		Place de l'Église	08320	Vireux-Wallerand	50.08320	4.72928	03 24 41 60 77	vireuxwallerand@orange.fr	21080445600015
-mairie:0fb6f2ab-c8a9-4361-a638-8c8cb218ea14	mairie	Mairie de Fourmies		3 place de Verdun	59611	Fourmies Cedex	50.01819	4.04652	03 27 59 69 79	dgs@fourmies.fr	21590249500013
+mairie:0fb6f2ab-c8a9-4361-a638-8c8cb218ea14	mairie	Mairie de Fourmies		3 place de Verdun	59611	Fourmies	50.01819	4.04652	03 27 59 69 79	dgs@fourmies.fr	21590249500013
 mairie:108fae22-1e4d-4304-8759-3bfc2281c78b	mairie	Mairie de Clairfayts		1 la place	59740	Clairfayts	50.15790	4.12209	03 27 61 64 42	mairie-de-clairfayts@wanadoo.fr	21590148900017
 mairie:10bac646-578c-4607-88c9-62566c2cb892	mairie	Mairie de Liessies		20 rue du Maréchal-Foch	59740	Liessies	50.11688	4.08217	03 27 61 81 43	mairieliessies@wanadoo.fr	21590347700010
 mairie:11ef54ec-c4af-4561-a6d7-fda806f1a3f4	mairie	Mairie de Haybes		6 place de l'Hôtel-de-Ville	08170	Haybes	50.01014	4.70569	03 24 41 11 36	mairie.haybes@wanadoo.fr	21080204700014

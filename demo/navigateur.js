@@ -4,10 +4,13 @@ import { creerBase } from '../serveur/base.js';
 import { creerApi, Erreur } from '../serveur/api.js';
 import { utilisateurDe } from '../serveur/auth.js';
 import { rechercher } from '../serveur/ouvertes.js';
+import { ouvrirTransports } from '../serveur/transports.js';
 import { aujourdhui, ecartJours } from '../js/regles.js';
 import { peupler, COMPTES, MOT_DE_PASSE, VILLE } from './peupler.js';
 
 const CODE = 'demo';
+// À augmenter quand les données de départ changent : les copies déjà installées repartent alors de zéro.
+const EDITION = 2;
 const SQL = await globalThis.initSqlJs({ locateFile: (f) => new URL(`../vendor/sqljs/${f}`, import.meta.url).href });
 
 /* ---------- Conservation ---------- */
@@ -41,6 +44,7 @@ async function garder() {
 }
 
 /* ---------- Annuaire, découpé en carrés d'un degré ---------- */
+const reseau = globalThis.fetch.bind(globalThis);
 const DOSSIER = new URL('../annuaire/', import.meta.url);
 const [infos, tuiles] = await Promise.all(['infos.json', 'tuiles.json'].map((f) => fetch(new URL(f, DOSSIER)).then((r) => r.json())));
 const existantes = new Set(tuiles), chargees = new Map(), enPlus = new Map(), zones = new Map(), memoire = new Map(), parRef = new Map();
@@ -50,9 +54,15 @@ const tuile = (nom) => chargees.get(nom) || chargees.set(nom, fetch(new URL(`${n
   parRef.set(ref, o);
   return o;
 })).catch((e) => { chargees.delete(nom); throw e; })).get(nom);
+const transports = ouvrirTransports(async (nom) => {
+  const r = await reseau(new URL(`transports/${nom}`, DOSSIER));
+  if (!r.ok) throw new Error('transports');
+  return nom.endsWith('.json') ? r.json() : new Uint8Array(await r.arrayBuffer());
+});
 const annuaire = {
-  infos,
+  infos, transports,
   chercher: (p) => rechercher({
+    infos, transports,
     zone: (cle) => zones.get(cle),
     garder(cle, lieux, incomplet) { zones.set(cle, { incomplet }); for (const l of lieux) { enPlus.set(l.ref, l); parRef.set(l.ref, l); } },
     async dans(types, b) {
@@ -114,13 +124,13 @@ async function preparer(centre) {
     session() { let j; return (chemin, corps, methode = 'POST') => traiter(methode, `/api/${chemin}`, corps, j, (s) => { j = s?.jeton; }); },
     portail: (j, corps) => traiter('POST', `/api/portail/${j}`, corps),
   });
-  fiche = { jour: aujourdhui(), ville: centre.nom, periode };
+  fiche = { edition: EDITION, jour: aujourdhui(), ville: centre.nom, periode };
   await garder();
 }
 await navigator.locks.request('prostage-demo', async () => {
   const copie = await lireCopie();
   // Les dates de la démonstration sont relatives : au bout d'une semaine, elle n'aurait plus de sens.
-  if (copie && Math.abs(ecartJours(copie.fiche.jour, aujourdhui())) <= 7) {
+  if (copie?.fiche.edition === EDITION && Math.abs(ecartJours(copie.fiche.jour, aujourdhui())) <= 7) {
     brancher(copie.octets); numero = copie.numero; fiche = copie.fiche;
     db = creerBase(bas);
     api = creerApi({ db, annuaire, diffuser, codeInstallation: CODE });
@@ -130,8 +140,7 @@ silence = false;
 
 /* ---------- Remplace le réseau pour /api/ ---------- */
 const CLE = 'prostage-demo-session';
-const reseau = globalThis.fetch.bind(globalThis);
-const SANS_BASE = /^\/api\/(annuaire|adresse|trajet|isochrone)$/;
+const SANS_BASE = /^\/api\/(annuaire|adresse|trajet|isochrone|transports)$/;
 globalThis.fetch = async (url, o = {}) => {
   if (typeof url !== 'string' || !url.startsWith('/api/')) return reseau(url, o);
   const methode = o.method || 'GET';

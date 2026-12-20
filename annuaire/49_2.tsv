@@ -1,11 +1,12 @@
-finess:600000012	hopital	Chi Epsm de l'Oise - Site de Clermont	CH Isarien - Epsm de l'Oise	2 R des Finets	60607	Clermont Cedex	49.37651	2.41577	03 44 77 50 00		26600711100013
-finess:600000020	hopital	HL Crépy-en-Valois	Hopital Local de Crépy-en-Valois	16 R Saint Lazare	60803	Crepy en Valois Cedex	49.23419	2.88833	03 44 59 11 19		26600703800018
-finess:600000046	hopital	CH Pont-Sainte-Maxence	Centre Hospitalier Georges Decroze	R Ambroise Croizat	60721	Pont Ste Maxence Cedex	49.29555	2.60723	03 44 31 77 00		26600698000012
-finess:600000053	hopital	CH Ghpso Senlis	Ghpso	14 Av Paul Rouge	60309	Senlis Cedex	49.19604	2.57482	03 44 21 70 00		20002961900059
+eaje:93-4901065-256278	creche	Crèche Les Mignonettes	Société "la Maison Bleue"	1 Rue de la Haye - Roissy Pôle - le Dome	93290	Tremblay-en-France	49.01065	2.56278	01 74 25 78 80		79516331000027
+finess:600000012	hopital	Chi Epsm de l'Oise - Site de Clermont	CH Isarien - Epsm de l'Oise	2 R des Finets	60607	Clermont	49.37651	2.41577	03 44 77 50 00		26600711100013
+finess:600000020	hopital	HL Crépy-en-Valois	Hopital Local de Crépy-en-Valois	16 R Saint Lazare	60803	Crepy en Valois	49.23419	2.88833	03 44 59 11 19		26600703800018
+finess:600000046	hopital	CH Pont-Sainte-Maxence	Centre Hospitalier Georges Decroze	R Ambroise Croizat	60721	Pont Ste Maxence	49.29555	2.60723	03 44 31 77 00		26600698000012
+finess:600000053	hopital	CH Ghpso Senlis	Ghpso	14 Av Paul Rouge	60309	Senlis	49.19604	2.57482	03 44 21 70 00		20002961900059
 finess:600000186	hopital	CH Clermont	Centre Hospitalier de Clermont	R Frederic Raboisson	60600	Clermont	49.38141	2.41185	03 44 77 33 00		26600708700015
-finess:600000194	hopital	CH Beauvais	Centre Hospitalier de Beauvais	40 Av Leon Blum	60021	Beauvais Cedex	49.45066	2.07181	03 44 11 21 21		26600697200183
-finess:600000285	hopital	CH Chicn Noyon	CH Intercommunal Compiègne-Noyon	Av d'Alsace Lorraine	60406	Noyon Cedex	49.58626	2.99920	03 44 44 42 22		20003465000081
-finess:600000467	hopital	CH Ghpso Creil	Ghpso	Bd Laennec	60109	Creil Cedex 1	49.24862	2.46346	03 44 61 60 00		20002961900026
+finess:600000194	hopital	CH Beauvais	Centre Hospitalier de Beauvais	40 Av Leon Blum	60021	Beauvais	49.45066	2.07181	03 44 11 21 21		26600697200183
+finess:600000285	hopital	CH Chicn Noyon	CH Intercommunal Compiègne-Noyon	Av d'Alsace Lorraine	60406	Noyon	49.58626	2.99920	03 44 44 42 22		20003465000081
+finess:600000467	hopital	CH Ghpso Creil	Ghpso	Bd Laennec	60109	Creil	49.24862	2.46346	03 44 61 60 00		20002961900026
 finess:600001713	handicap_adultes	FAM Cdno Cires-Lès-Mello	Assoc  le Clos du Nid de l Oise	Che des Patures	60660	Cires les Mello	49.25983	2.33881	03 44 56 89 40		
 finess:600001721	handicap_adultes	ESAT Unapei60 Méru	Unapei de l'Oise	1 All Lucien Barbier	60110	Meru	49.22116	2.12849	03 44 22 67 03		77562913200314
 finess:600001762	residence	Résidence Eugène et Eugénie Pécry	Association la Compassion	14 R du Professeur Calmette	60550	Verneuil en Halatte	49.27734	2.52438	03 44 24 11 30		
@@ -27,7 +28,7 @@ finess:600008031	residence	Résidence Hector Dubois	Asso les Compagnons du Marai
 finess:600008049	residence	Résidence Labbaye	Association la Compassion	Sen de l'Abbaye	60410	Verberie	49.30584	2.72962	03 44 97 50 13		
 finess:600008098	residence	Résidence les Cordeliers	Association la Compassion	1 Av de la Republique	60000	Beauvais	49.42727	2.08441	03 44 15 09 16		
 finess:600008197	handicap_enfants	CAMSP CH Beauvais	Centre Hospitalier de Beauvais	Av Leon Blum	60000	Beauvais	49.45114	2.07347	03 44 11 25 05		26600697200274
-finess:600008379	ehpad	EHPAD Mic Thourotte	Mic- Reseau de Sante Solidaire	101 R de la Republique	60777	Thourotte Cedex	49.48148	2.87899	03 44 23 23 40		48186524400026
+finess:600008379	ehpad	EHPAD Mic Thourotte	Mic- Reseau de Sante Solidaire	101 R de la Republique	60777	Thourotte	49.48148	2.87899	03 44 23 23 40		48186524400026
 finess:600008510	hopital	L'Esterel Agnetz Ado Chi Epsm Oise	CH Isarien - Epsm de l'Oise	206 R du Pont de Terre	60600	Agnetz	49.39861	2.38082	03 44 50 22 87		26600711100542
 finess:600008544	handicap_enfants	Safep-Saaas Pep60 Agnetz	Asso Territoriale Pep Grand Oise	51 R Marcel Thomas	60600	Agnetz	49.38092	2.38912	03 44 68 29 90		77562808400136
 finess:600008585	hopital	Hdj Aloise Creil Chi Epsm Oise	CH Isarien - Epsm de l'Oise	30 Qu d'Amont	60100	Creil	49.26369	2.48045	03 44 55 02 10		26600711100567
@@ -67,7 +68,7 @@ finess:600009757	ehpad	EHPAD Ohmsgc Creil	Oeuvre Hospitalière et Médico-Social
 finess:600009849	hopital	Chi Epsm Oise - Site Cpht Compiègne	CH Isarien - Epsm de l'Oise	24 R du Fonds Pernant	60200	Compiegne	49.38397	2.78826	03 44 91 69 30		
 finess:600009989	domicile	SAD Aide et Soins Acsso Nogent-sur-Oise	Acsso	106 R Faidherbe	60180	Nogent sur Oise	49.28543	2.45395	03 60 74 10 09		39448622900104
 finess:600010094	hopital	SSR HL Crèvecoeur-le-Grand	Hôpital Local de Crèvecoeur-le-Grand	Pl de l'Hotel de Ville	60360	Crevecoeur le Grand	49.60823	2.07660	03 44 13 36 36		26600024900018
-finess:600010102	hopital	Had Chicn Compiègne	CH Intercommunal Compiègne-Noyon	8 Av Henri Adnot	60321	Compiegne Cedex	49.38740	2.79040	03 44 93 44 50		20003465000057
+finess:600010102	hopital	Had Chicn Compiègne	CH Intercommunal Compiègne-Noyon	8 Av Henri Adnot	60321	Compiegne	49.38740	2.79040	03 44 93 44 50		20003465000057
 finess:600010235	hopital	Hdj Beauvais Adulte Chi Epsm Oise	CH Isarien - Epsm de l'Oise	1 R des Filatures	60000	Beauvais	49.43062	2.07024	03 44 07 11 34		26600711101110
 finess:600010466	handicap_enfants	SESSAD Unapei60 Beauvais	Unapei de l'Oise	4 R Pierre Chardeaux	60000	Beauvais	49.42151	2.07524	03 44 45 88 88		
 finess:600010508	handicap_adultes	FAM Bellan Monchy-Saint-Éloi	Fondation  Leopold Bellan	3 R de la Croix Blanche	60290	Monchy St Eloi	49.30128	2.46578	03 60 74 60 01		77567216500484
@@ -115,8 +116,8 @@ finess:600014054	handicap_adultes	FAM St Nicolas	Unapei de l'Oise	16 R Vivaldi	6
 finess:600014062	ehpad	EHPAD Printania	Résidence le Printania	6 Av du Poteau	60300	Chamant	49.21609	2.59585			69598021900023
 finess:600014070	handicap_enfants	Antenne ITEP Nouvelle Forge	Association la Nouvelle Forge	2 Imp de l'Abbaye	60130	St Just en Chaussee	49.50608	2.43471			
 finess:600014088	handicap_enfants	Antenne ITEP Nouvelle Forge	Association la Nouvelle Forge	101 R de la Republique	60150	Thourotte	49.48148	2.87899			
-finess:600014195	protection	MECS Sava Lucien Apprentis d'Auteuil Beauvais	Fondation Apprentis d'Auteuil	4 Sq Bellot	60006	Beauvais Cedex	49.44164	2.07684	09 72 63 66 07		77568879901779
-finess:600014302	handicap_adultes	Fh Étincelle Creil	Association l'Étincelle	28 R Philibert Bopin	60104	Creil Cedex 1	49.26062	2.47274			
+finess:600014195	protection	MECS Sava Lucien Apprentis d'Auteuil Beauvais	Fondation Apprentis d'Auteuil	4 Sq Bellot	60006	Beauvais	49.44164	2.07684	09 72 63 66 07		77568879901779
+finess:600014302	handicap_adultes	Fh Étincelle Creil	Association l'Étincelle	28 R Philibert Bopin	60104	Creil	49.26062	2.47274			
 finess:600014336	protection	MECS Apprentis Auteuil Nogent-S/-Oise	Fondation Apprentis d'Auteuil	5 Bd Branly	60180	Nogent sur Oise	49.27665	2.46285			77568879901894
 finess:600014369	protection	Shamna Fondation Diaconesses de Reuilly Compiègne	Fondation Diaconesses de Reuilly	72 R de l'Imperatrice Eugenie	60350	Pierrefonds	49.35859	2.97660	03 44 42 81 10		52150496900317
 finess:600014401	handicap_adultes	EAM le Beaucamp	Assoc  le Clos du Nid de l Oise	3 R des Patures	60660	Cires les Mello	49.27544	2.35828			
@@ -129,7 +130,7 @@ finess:600014914	domicile	Service Aide et Accompagnement a Domicile a Dom' Compi
 finess:600014930	domicile	Service Aide et Accompagnement a Domicile a Dom' Beauvais	SARL a Dom	43 Pl de l'Hotel Dieu	60000	Beauvais	49.43524	2.08593	03 44 10 13 56		50194920000080
 finess:600014963	hopital	Soins de Suite et Readaptation	Assoc  le Clos du Nid de l Oise	Che de la Chaussee	60270	Gouvieux	49.20036	2.42996			
 finess:600015200	ehpad	EHPAD Residence de la Foret	Residence de la Foret	2 Rte de Senlis	60500	Vineuil St Firmin	49.19743	2.51459			44021677800033
-finess:600015853	hopital	Laboratoire de Biologie Médicale -Site Centre Hospitalier de Clermont de l'Oise	Centre Hospitalier de Beauvais	R Frederic Raboisson	60607	Clermont Cedex	49.38141	2.41185			
+finess:600015853	hopital	Laboratoire de Biologie Médicale -Site Centre Hospitalier de Clermont de l'Oise	Centre Hospitalier de Beauvais	R Frederic Raboisson	60607	Clermont	49.38141	2.41185			
 finess:600015887	domicile	Adhap Compiègne	Assistance Famille Dépendance Handicap	149 R de Paris	60200	Compiegne	49.40761	2.81370	03 44 36 72 96		49115393800031
 finess:600015895	domicile	Adhap Noyon	Assistance Famille Dépendance Handicap	34 Bd Carnot	60400	Noyon	49.57768	2.99761	03 44 36 72 96		49115393800049
 finess:600015903	domicile	Adhap Creil	Assistance Famille Dépendance Handicap	9 R Jules Juillet	60100	Creil	49.26436	2.47247	03 44 36 72 96		49115393800056
@@ -208,10 +209,10 @@ finess:600100275	hopital	Le Chateau du Tillet	Btp Residences Medico-Sociales	Cha
 finess:600100283	hopital	Clinique de Rééducation Alphonse de Rothschild	Fondation de Rothschild	20 R Victor Hugo	60270	Gouvieux	49.18690	2.45855	03 44 58 48 48		77568109100176
 finess:600100317	handicap_enfants	Ditep Ugecam Oise	Siège Ugecam Hauts de France	7 R du Prieure	60700	Fleurines	49.26033	2.59924	03 44 63 84 10		42362826200051
 finess:600100325	handicap_enfants	IME Cdno Creil	Assoc  le Clos du Nid de l Oise	44 Rue Léon Blum	60100	Creil	49.25422	2.47788	03 44 64 69 40		77562841500033
-finess:600100549	ehpad	Résidence les Belles Eaux	EHPAD Liancourt	1 R Marcel Cachin	60332	Liancourt Cedex	49.32540	2.46672	03 44 73 02 27		26600011600019
+finess:600100549	ehpad	Résidence les Belles Eaux	EHPAD Liancourt	1 R Marcel Cachin	60332	Liancourt	49.32540	2.46672	03 44 73 02 27		26600011600019
 finess:600100556	ehpad	EHPAD Beaulieu-les-Fontaines	EHPAD Bellifontaine	9 R de Noyon	60310	Beaulieu les Fontaines	49.65770	2.91467	03 44 43 40 21		
 finess:600100564	ehpad	EHPAD Condé Chantilly	Fondation Condé	Pl Maurice Versepuy	60500	Chantilly	49.19325	2.46369	03 44 67 44 67		77562819100055
-finess:600100754	hopital	Polyclinique Saint Côme	SA Polyclinique Saint Côme	7 R Jean-Jacques Bernard	60204	Compiegne Cedex	49.40317	2.80866	03 44 92 43 43		92612015500029
+finess:600100754	hopital	Polyclinique Saint Côme	SA Polyclinique Saint Côme	7 R Jean-Jacques Bernard	60204	Compiegne	49.40317	2.80866	03 44 92 43 43		92612015500029
 finess:600100861	hopital	SSR Lna Breteuil	Lna Es	32 R de Paris	60120	Breteuil	49.63132	2.29854	03 44 80 69 00		48443411300045
 finess:600100879	handicap_enfants	Emp Pep Grand Oise	Asso Territoriale Pep Grand Oise	6 R Jacques-Yves Cousteau	60000	Beauvais	49.41892	2.08985	03 44 02 14 15		77562808400144
 finess:600100887	handicap_enfants	IME la Faisanderie	Unapei de l'Oise	Car de la Faisanderie	60200	Compiegne	49.39487	2.86978	03 44 92 75 00		
@@ -255,7 +256,7 @@ finess:600102313	protection	MECS Anne Marie Javouhey Association St Joseph	Assoc
 finess:600102370	protection	MECS Reuilly Pierrefonds	Fondation Diaconesses de Reuilly	72 R de l'Imperatrice Eugenie	60350	Pierrefonds	49.35859	2.97660	03 44 42 81 10		52150496900317
 finess:600102461	ehpad	EHPAD Residence les Cedres	Colisee France	18 R de Paris	60128	Plailly	49.10383	2.58368	03 44 60 46 00		
 finess:600102487	protection	Foyer Departemental de l Enfance	Conseil Départemental de l'Oise	20 R Brulet	60000	Beauvais	49.44842	2.07453	03 44 45 03 53		22600001600486
-finess:600102511	protection	Foyer Departemental de l Enfance	Conseil Départemental de l'Oise	39 R de Brichebay	60303	Senlis Cedex	49.19758	2.57187	03 44 10 78 00		22600001600197
+finess:600102511	protection	Foyer Departemental de l Enfance	Conseil Départemental de l'Oise	39 R de Brichebay	60303	Senlis	49.19758	2.57187	03 44 10 78 00		22600001600197
 finess:600102529	ehpad	EHPAD Armée du Salut Chantilly	Fondation de l'Armee du Salut	5 Bd de la Liberation Schumann	60500	Chantilly	49.19320	2.46635	03 44 57 00 33		43196860100176
 finess:600102677	ehpad	EHPAD Rond Royal Compiègne	SA le Rond Royal les Sablons	2 R de l'Aigle	60200	Compiegne	49.41084	2.83742	03 44 20 23 89		30198331800025
 finess:600102792	ehpad	EHPAD Iroise Laboissière-en-Thelle	SAS les Jardins d'Iroise	50 R de Meru	60570	Laboissiere en Thelle	49.28717	2.15981	03 44 08 61 62		33871603800017
@@ -279,14 +280,14 @@ finess:600103584	handicap_adultes	Fh Handi Aide Quinquempoix	Handi Aide	3 Sq Val
 finess:600103626	handicap_adultes	ESAT Saint Médard	Fondation  Leopold Bellan	3 Av des Bouleaux	60550	Verneuil en Halatte	49.26563	2.50092	03 44 24 09 75		
 finess:600103642	handicap_adultes	ESAT Creil l'Envolée Chi Epsm Oise	CH Isarien - Epsm de l'Oise	14 Bd Salvador Allende	60100	Creil	49.24728	2.47180	03 44 25 34 88		26600711100039
 finess:600103824	ehpad	Crouy-en-Thelle	Crouy-en-Thelle	188 Grande Rue	60530	Crouy en Thelle	49.21519	2.32144	03 44 73 92 80		47915439500020
-finess:600103840	handicap_adultes	Fp Étincelle Creil	Association l'Étincelle	28 R Philibert Borin	60104	Creil Cedex 1	49.25413	2.47923	03 44 25 42 17		78053160400053
+finess:600103840	handicap_adultes	Fp Étincelle Creil	Association l'Étincelle	28 R Philibert Borin	60104	Creil	49.25413	2.47923	03 44 25 42 17		78053160400053
 finess:600103899	protection	MECS Sos Jeunesse Nivillers	Groupe Sos Jeunesse	1 Grande Rue	60510	Nivillers	49.45502	2.16525	03 44 79 52 52		77568550600039
 finess:600104921	handicap_adultes	MAS Cesap Gouvieux	Cesap	1 R de Chantilly	60270	Gouvieux	49.18795	2.41971	03 44 67 10 40		77566205900143
 finess:600104954	handicap_adultes	Fv Cdno Cires-Lès-Mello Ergothérapique	Assoc  le Clos du Nid de l Oise	Le Tillet Bp 26	60660	Cires les Mello	49.27544	2.35828	03 44 56 88 40		77562841500116
 finess:600104962	handicap_enfants	Ida APAJH Agnetz	Langage et Integration	577 R de la Croix Verte	60600	Agnetz	49.38935	2.39264	03 44 68 28 30		
 finess:600105183	ehpad	EHPAD Chicn Noyon	CH Intercommunal Compiègne-Noyon	Av d'Alsace Lorraine	60400	Noyon	49.58626	2.99920	03 44 44 42 01		20003465000099
 finess:600105225	ehpad	EHPAD HL Crépy-en-Valois Primevères	Hopital Local de Crépy-en-Valois	1 R des Primeveres	60800	Crepy en Valois	49.22827	2.88031	03 44 59 11 19		26600703800034
-finess:600105266	ehpad	EHPAD CH Beauvais	Centre Hospitalier de Beauvais	92 R de la Mie au Roy	60021	Beauvais Cedex	49.44606	2.07089	03 44 11 21 21		26600697200167
+finess:600105266	ehpad	EHPAD CH Beauvais	Centre Hospitalier de Beauvais	92 R de la Mie au Roy	60021	Beauvais	49.44606	2.07089	03 44 11 21 21		26600697200167
 finess:600105308	ehpad	EHPAD Quietude	Hôpital Local de Crèvecoeur-le-Grand	2 R du 8 Mai 1945	60110	Meru	49.23318	2.12689	03 44 52 38 45		26600024900059
 finess:600105381	hopital	USLD Condé Chantilly	Fondation Condé	1 Pl Maurice Versepuy	60500	Chantilly	49.19328	2.46415	03 44 67 44 67		77562819100048
 finess:600105399	residence	Lf CCAS Creil Somasco	Ctre Communal d Action Sociale	14 R Charles Somasco	60100	Creil	49.26477	2.48230	03 44 55 24 00		26600175900049
@@ -312,9 +313,9 @@ finess:600106355	handicap_adultes	Fh Unapei60 Longueil-Sainte-Marie	Unapei de l'
 finess:600106405	handicap_adultes	Fh Cdno Mouy Corroyer	Assoc  le Clos du Nid de l Oise	45 R Jean Corroyer	60250	Mouy	49.32149	2.32091	03 44 26 24 12		77562841500207
 finess:600107254	domicile	SSIAD Asdapa Compiègne	Fédération ADMR de l'Oise	12 R de la Huitieme Division	60200	Compiegne	49.42062	2.82735	03 44 40 29 73		
 finess:600107320	handicap_adultes	Foyer Hébergement Creil Chi Epsm Oise	CH Isarien - Epsm de l'Oise	14 Bd Salvador Allende	60100	Creil	49.24728	2.47180	03 44 25 34 88		26600711100161
-finess:600107478	hopital	USLD Ghpso Senlis	Ghpso	4 Av Paul Rouge	60309	Senlis Cedex	49.19624	2.57282	03 44 21 70 00		20002961900067
-finess:600107486	ehpad	EHPAD Ghpso Senlis	Ghpso	Av Paul Rouge	60309	Senlis Cedex	49.19617	2.57336	03 44 21 70 00		20002961900075
-finess:600107494	hopital	USLD CH Beauvais	Centre Hospitalier de Beauvais	92 R de la Mie au Roy	60021	Beauvais Cedex	49.44606	2.07089	03 44 11 21 21		26600697200035
+finess:600107478	hopital	USLD Ghpso Senlis	Ghpso	4 Av Paul Rouge	60309	Senlis	49.19624	2.57282	03 44 21 70 00		20002961900067
+finess:600107486	ehpad	EHPAD Ghpso Senlis	Ghpso	Av Paul Rouge	60309	Senlis	49.19617	2.57336	03 44 21 70 00		20002961900075
+finess:600107494	hopital	USLD CH Beauvais	Centre Hospitalier de Beauvais	92 R de la Mie au Roy	60021	Beauvais	49.44606	2.07089	03 44 11 21 21		26600697200035
 finess:600107510	hopital	USLD CH Pont-Sainte-Maxence	Centre Hospitalier Georges Decroze	R Ambroise Croizat	60700	Pont Ste Maxence	49.29555	2.60723	03 44 31 77 21		26600698000020
 finess:600107544	ehpad	EHPAD CH Clermont	Centre Hospitalier de Clermont	R Frederic Raboisson	60600	Clermont	49.38141	2.41185	03 44 77 33 00		26600708700031
 finess:600107551	hopital	USLD CH Clermont	Centre Hospitalier de Clermont	R Frederic Raboisson	60600	Clermont	49.38141	2.41185	03 44 77 33 00		26600708700023
@@ -345,7 +346,7 @@ finess:600110381	residence	Résidence Brichebay	Association la Compassion	57 R d
 finess:600110423	domicile	SAD Aide et Soins Crèvecoeur-le-Grand	Hôpital Local de Crèvecoeur-le-Grand	Pl de l'Hotel de Ville	60360	Crevecoeur le Grand	49.60823	2.07660	03 44 13 36 42		26600024900026
 finess:600110431	handicap_adultes	Fv le Levain Compiègne	Association Arche Oise	85 R de Paris	60200	Compiegne	49.41140	2.81856	03 44 30 27 89		
 finess:600110498	domicile	Service d'Aide Menagere a Domicile Pers Agees	Assoc Aide a Dom Pers Agees	12 R Juliette Adam	60410	Verberie	49.30853	2.72984	03 44 40 51 49		42512583800010
-finess:600110589	hopital	USLD Chicn Noyon	CH Intercommunal Compiègne-Noyon	Av d'Alsace Lorraine	60406	Noyon Cedex	49.58626	2.99920	03 44 44 42 01		20003465000107
+finess:600110589	hopital	USLD Chicn Noyon	CH Intercommunal Compiègne-Noyon	Av d'Alsace Lorraine	60406	Noyon	49.58626	2.99920	03 44 44 42 01		20003465000107
 finess:600110597	ehpad	EHPAD Noyon	SA Emeis - Siege Social	48 Bd Carnot	60400	Noyon	49.57757	2.99980	03 44 44 20 00		40125156600212
 finess:600110605	handicap_adultes	Fv Unapei60 Clairoix	Unapei de l'Oise	18 R d'Oradour	60280	Clairoix	49.44174	2.85188	03 44 90 00 53		77562913200256
 finess:600110696	ehpad	EHPAD KORIAN la Grange des Pres	SAS Medica France	6 Av de la Liberation	60260	Lamorlaye	49.14753	2.44172	03 44 21 35 99		34117411800305
@@ -375,9 +376,9 @@ finess:600112544	domicile	SAD Aide et Soins Lacroix-Saint-Ouen	Fondation  Leopol
 finess:600112650	domicile	Service Aide aux Familles a Domicile 60	A Domicile 60	173 R du Chemin Croissant	60280	Venette	49.41668	2.77669	03 44 38 33 80		78050821400118
 finess:600112700	residence	Lf CCAS Lamorlay Berthou	Ctre Communal d'Action Sociale	34 R Louis Barthou	60260	Lamorlaye	49.15797	2.44327	03 44 21 28 34		26600344100034
 finess:600112718	residence	Résidence la Roselière	Association la Compassion	4 R du Docteur Vincent	60270	Gouvieux	49.18932	2.41277	03 44 57 00 58		
-finess:600113062	domicile	Centres Sociaux Ruraux	Assoc Dept Ctres Sociaux Ruraux	8 Av Victor Hugo	60005	Beauvais Cedex	49.43487	2.07874	03 44 06 80 70		30270134700015
+finess:600113062	domicile	Centres Sociaux Ruraux	Assoc Dept Ctres Sociaux Ruraux	8 Av Victor Hugo	60005	Beauvais	49.43487	2.07874	03 44 06 80 70		30270134700015
 finess:600113260	handicap_enfants	SESSAD Unapei60 Compiègne Lamartine	Unapei de l'Oise	1 Sq Lamartine	60200	Compiegne	49.40664	2.80170	03 44 86 46 28		77562913200330
-finess:600113476	hopital	CH Chicn Compiègne	CH Intercommunal Compiègne-Noyon	8 Av Henri Adnot	60321	Compiegne Cedex	49.38740	2.79040	03 44 23 60 00		20003465000073
+finess:600113476	hopital	CH Chicn Compiègne	CH Intercommunal Compiègne-Noyon	8 Av Henri Adnot	60321	Compiegne	49.38740	2.79040	03 44 23 60 00		20003465000073
 finess:600113484	ehpad	Les Lys	Precy sur Oise	2 R Michaulane	60460	Precy sur Oise	49.20405	2.37287	03 44 27 08 00		47915440300022
 finess:600113559	handicap_adultes	MAS Cdno Cires-Lès-Mello	Assoc  le Clos du Nid de l Oise	Che des Patures	60660	Cires les Mello	49.25983	2.33881	03 44 56 89 40		77562841500066
 finess:600113674	ehpad	EHPAD Colisée Margny-les-Compiègne	Colisee France	183 R du 14 Juillet	60280	Margny les Compiegne	49.42069	2.81426	03 44 83 88 88		48008096900052
@@ -395,21 +396,21 @@ finess:780690269	handicap_enfants	Institut Medico Pedagogique les Papillons Blan
 finess:780802211	handicap_enfants	SESSAD Francoise Jaillard	APAJH Comite des Yvelines	15 R Pierre Philippe Crepin	78700	Conflans Ste Honorine	49.00670	2.08969	01 39 72 75 28		30442559800279
 finess:780804720	handicap_adultes	Maison d Accueil Specialisee	Avenir APEI	2 Pl des Rossignols	78700	Conflans Ste Honorine	49.00766	2.10232	01 39 72 57 32		78503905800017
 finess:800000010	handicap_adultes	Fv Notre Dame Harbonnières	Fassic	2 R de Mesmy	80131	Harbonnieres	49.84853	2.66958	03 22 85 35 35		
-finess:800000192	hopital	Annexe CHU Amiens Nord	CHU Amiens-Picardie	Pl Victor Pauchet	80054	Amiens Cedex 1	49.90730	2.29017	03 22 66 80 00		
+finess:800000192	hopital	Annexe CHU Amiens Nord	CHU Amiens-Picardie	Pl Victor Pauchet	80054	Amiens	49.90730	2.29017	03 22 66 80 00		
 finess:800000200	hopital	CH Corbie	Centre Hospitalier de Corbie	33 R Gambetta	80800	Corbie	49.91399	2.51473	03 22 96 40 00		26800007200010
 finess:800000283	handicap_enfants	IME les 4 Chemins	ADAPEI 80	R du 60e Regiment Dinfanterie	80470	Ailly sur Somme	49.92693	2.19360	03 22 51 81 56		77571066800085
 finess:800000291	handicap_enfants	IME Henry Dunant	Croix Rouge Francaise	287 R de Paris	80000	Amiens	49.88413	2.28678	03 22 95 39 64		77567227212665
 finess:800000309	handicap_enfants	IME Bussy-Lès-Daours	ADAPEI 80	4 Che des Buissonnets	80800	Bussy les Daours	49.90738	2.43238	03 22 40 30 00		77571066800390
-finess:800000317	handicap_enfants	IME Adsea80 Amiens	Adsea 80	Rte Nationale Dury	80044	Amiens Cedex 1	49.88042	2.28919	03 22 53 77 40		78061242000023
-finess:800000358	handicap_enfants	IME de Péronne	Adsea 80	20 R du Mont Saint Quentin	80201	Peronne Cedex	49.94124	2.93336	03 22 84 06 80		78061242000056
+finess:800000317	handicap_enfants	IME Adsea80 Amiens	Adsea 80	Rte Nationale Dury	80044	Amiens	49.88042	2.28919	03 22 53 77 40		78061242000023
+finess:800000358	handicap_enfants	IME de Péronne	Adsea 80	20 R du Mont Saint Quentin	80201	Peronne	49.94124	2.93336	03 22 84 06 80		78061242000056
 finess:800000390	hopital	CH Chimr Montdidier	CH Intercommunal Montdidier-Roye	25 R Amand de Vienne	80500	Montdidier	49.64787	2.57433	03 22 78 70 00		26800016300017
 finess:800000408	handicap_adultes	ESAT Adsea Glisy	Adsea 80	34 Av de l'Etoile du Sud	80440	Glisy	49.86472	2.39422	03 22 09 50 01		78061242000106
 finess:800000416	handicap_enfants	IME Ercheu	ADAPEI 80	13 R Soeur Saint-Vincent	80400	Ercheu	49.70193	2.94349	03 22 87 15 54		77571066800051
-finess:800000432	hopital	CH Péronne	Centre Hospitalier de Péronne	Pl du Jeu de Paume	80201	Peronne Cedex	49.93522	2.93114	03 22 83 60 00		26800020500016
+finess:800000432	hopital	CH Péronne	Centre Hospitalier de Péronne	Pl du Jeu de Paume	80201	Peronne	49.93522	2.93114	03 22 83 60 00		26800020500016
 finess:800000440	hopital	CH Chimr Roye	CH Intercommunal Montdidier-Roye	1 R de la Pecherie	80700	Roye	49.69706	2.79615	03 22 73 45 45		26800016300140
-finess:800000457	hopital	Etablissement Public de Santé Mentale de la Somme	Et Public de Santé Mentale de la Somme	670 Rte de Paris	80044	Amiens Cedex 1	49.88534	2.28749	03 22 53 46 46		26800029600015
+finess:800000457	hopital	Etablissement Public de Santé Mentale de la Somme	Et Public de Santé Mentale de la Somme	670 Rte de Paris	80044	Amiens	49.88534	2.28749	03 22 53 46 46		26800029600015
 finess:800000572	handicap_enfants	IEM Pep80 Amiens	Pep 80	89 R Sagebien	80000	Amiens	49.87624	2.29123	03 22 53 11 60		77571070000169
-finess:800000614	hopital	CHU Amiens Saint Victor	CHU Amiens-Picardie	354 Bd de Beauville	80054	Amiens Cedex 1	49.90449	2.31695	03 22 82 40 00		26800014800059
+finess:800000614	hopital	CHU Amiens Saint Victor	CHU Amiens-Picardie	354 Bd de Beauville	80054	Amiens	49.90449	2.31695	03 22 82 40 00		26800014800059
 finess:800000630	ehpad	EHPAD Seneos Moreuil	Epsms Seneos	1 Che de Plessier	80110	Moreuil	49.77357	2.49474	03 22 35 36 90		26800012200070
 finess:800000655	ehpad	EHPAD Seneos Bray-sur-Somme	Epsms Seneos	1 R du Chevalier de la Barre	80340	Bray sur Somme	49.93924	2.71704	03 22 76 01 41		26800012200054
 finess:800000705	handicap_adultes	Fv Tilloloy	Foyer de Vie de Tilloloy	58 R de Flandre	80700	Tilloloy	49.64752	2.74715	03 22 87 62 62		26800026200017
@@ -419,11 +420,11 @@ finess:800000770	ehpad	EHPAD Athies	Maison de Retraite d'Athies	2 R Sainte Radeg
 finess:800000796	ehpad	EHPAD Residence la Neuville	Fassic	5 Pl Augustin Dujardin	80090	Amiens	49.88594	2.33130	03 22 46 21 69		
 finess:800001133	hopital	Hdj  les Trois Baies Adulte	Et Public de Santé Mentale de la Somme	Che des Foulons	80480	Dury	49.86657	2.27663	03 22 53 47 23		26800029600221
 finess:800002099	protection	Foyer d'Aide de Reinsertion et de Traitement	Assoc Action Sociale et Medico-Soc Hdf	4 R du Chateau	80480	Pont de Metz	49.88089	2.24314	03 22 33 26 60		77562406700192
-finess:800002214	protection	Foyer Educatif Picardie de l'Ass Dep Pr Sauvegarde Enf & Ado	Adsea 80	1 Che des Vignes	80094	Amiens Cedex 3	49.86622	2.33603	03 22 46 16 47		78061242000031
+finess:800002214	protection	Foyer Educatif Picardie de l'Ass Dep Pr Sauvegarde Enf & Ado	Adsea 80	1 Che des Vignes	80094	Amiens	49.86622	2.33603	03 22 46 16 47		78061242000031
 finess:800002313	ehpad	EHPAD Seneos Fouilloy	Epsms Seneos	52 R Hippolyte Noiret	80800	Fouilloy	49.89971	2.49590	03 22 96 42 42		26800012200013
 finess:800002321	ehpad	EHPAD Mathilde d'Yseu Picquigny	Epsoms	16 R de l'Abreuvoir	80310	Picquigny	49.94505	2.14070	03 22 51 40 40		20001321700142
 finess:800002339	ehpad	EHPAD Seneos Villers-Bretonneux	Epsms Seneos	56 R d Herville	80800	Villers Bretonneux	49.86788	2.50712	03 22 48 50 70		26800012200088
-finess:800002412	protection	MECS le Moulin de Association Yves le Febvre Amiens	Association Yves le Febvre	646 R de Cagny	80088	Amiens Cedex 2	49.87191	2.33237	03 22 53 52 56		77571080900390
+finess:800002412	protection	MECS le Moulin de Association Yves le Febvre Amiens	Association Yves le Febvre	646 R de Cagny	80088	Amiens	49.87191	2.33237	03 22 53 52 56		77571080900390
 finess:800002537	handicap_enfants	IME Andechy	Pep 80	3 R de l'Ecole	80700	Andechy	49.71435	2.70982	03 22 37 48 56		77571070000193
 finess:800003659	hopital	Service Médico Psycho Régional	Et Public de Santé Mentale de la Somme	85 Av de la Defense Passive	80000	Amiens	49.90852	2.32389	03 22 51 37 58		
 finess:800003717	residence	Redidence Autonomie les Tilleuls Ailly-sur-Noye	Fassic	Rte de Berny	80250	Ailly sur Noye	49.74691	2.35433	03 22 41 04 03		
@@ -434,12 +435,12 @@ finess:800003840	handicap_adultes	ESAT Adapei80 Roye	ADAPEI 80	23 R de Montdidie
 finess:800003857	handicap_adultes	ESAT Adapei80 Allaines	ADAPEI 80	1 R d'Aizecourt	80200	Allaines	49.96406	2.95192	03 22 84 06 63		77571066800614
 finess:800003873	handicap_adultes	ESAT Avs Conty	Association Agesm	47 Rte de Loeuilly	80160	Conty	49.74547	2.15928	03 22 41 23 31		
 finess:800003923	ehpad	EHPAD Residence Marie-Marthe	Fassic	6 R Flamant	80000	Amiens	49.89607	2.29138	03 22 71 89 89		
-finess:800003956	handicap_adultes	ESAT Epsoms Amiens	Epsoms	5 R Pierre Rollin	80092	Amiens Cedex 3	49.87898	2.31200	03 60 12 34 86		20001321700027
+finess:800003956	handicap_adultes	ESAT Epsoms Amiens	Epsoms	5 R Pierre Rollin	80092	Amiens	49.87898	2.31200	03 60 12 34 86		20001321700027
 finess:800003972	handicap_adultes	ESAT Alençons Camon	Association Agesm	156 R Nationale	80450	Camon	49.91796	2.35843	03 22 93 04 58		
 finess:800004004	ehpad	EHPAD CH Corbie Foucart	Centre Hospitalier de Corbie	2 R Andre Foucart	80800	Corbie	49.90662	2.50792	03 22 48 33 71		26800007200036
 finess:800004111	hopital	Centre Henry Ey CH Peronne	Centre Hospitalier de Péronne	R Hector Berlioz	80200	Peronne	49.93675	2.92042	03 22 83 61 96		26800020500107
 finess:800004152	hopital	SSR CH Peronne	Centre Hospitalier de Péronne	R Hector Berlioz	80200	Peronne	49.93675	2.92042	03 22 84 36 86		26800020500065
-finess:800004160	ehpad	EHPAD CH Péronne Paume	Centre Hospitalier de Péronne	Pl du Jeu de Paume	80201	Peronne Cedex	49.93522	2.93114	03 22 83 60 00		26800020500032
+finess:800004160	ehpad	EHPAD CH Péronne Paume	Centre Hospitalier de Péronne	Pl du Jeu de Paume	80201	Peronne	49.93522	2.93114	03 22 83 60 00		26800020500032
 finess:800004186	ehpad	EHPAD Chimr Montdidier	CH Intercommunal Montdidier-Roye	25 R Amand de Vienne	80500	Montdidier	49.64787	2.57433	03 22 78 70 50		26800016300116
 finess:800004228	ehpad	EHPAD les Quatres Chenes	Epms Amiens	8 R Lescouve	80000	Amiens	49.89102	2.27665	03 22 33 23 00		20002719100028
 finess:800004251	ehpad	EHPAD Leon Burckel	Epms Amiens	1 R Verrier Lebel	80000	Amiens	49.90242	2.27676	03 22 43 25 12		20002719100044
@@ -455,15 +456,15 @@ finess:800005712	ehpad	EHPAD Chimr Roye	CH Intercommunal Montdidier-Roye	1 R de 
 finess:800005738	domicile	SAD Soins Service Boves	Association Soins Service	4 R de l'Ile Mysterieuse	80440	Boves	49.84329	2.39922	03 22 70 79 75		78060712300087
 finess:800005753	handicap_adultes	Fh Cagny	ADAPEI 80	R Latapie	80330	Cagny	49.86343	2.34327	03 22 47 41 41		77571066800176
 finess:800005829	domicile	SAD Aide et Soins Amiens	Association la Nouvelle Forge	17 R de la Delivrance	80000	Amiens	49.88672	2.32656	03 22 53 85 98		
-finess:800006124	hopital	CHU Amiens Sud	CHU Amiens-Picardie	1 Rpt Professeur Christian Cabrol	80054	Amiens Cedex 1	49.88017	2.26952	03 22 08 80 00		26800014800125
+finess:800006124	hopital	CHU Amiens Sud	CHU Amiens-Picardie	1 Rpt Professeur Christian Cabrol	80054	Amiens	49.88017	2.26952	03 22 08 80 00		26800014800125
 finess:800006165	hopital	USLD CH Corbie	Centre Hospitalier de Corbie	33 R Gambetta	80800	Corbie	49.91399	2.51473	03 22 96 40 00		26800007200044
-finess:800006181	ehpad	EHPAD CH Péronne Berlioz	Centre Hospitalier de Péronne	R Hector Berlioz	80201	Peronne Cedex	49.93675	2.92042	03 22 83 60 00		26800020500115
-finess:800006249	hopital	USLD CH Péronne	Centre Hospitalier de Péronne	R Hector Berlioz	80201	Peronne Cedex	49.93675	2.92042	03 22 83 61 20		26800020500040
-finess:800006264	hopital	USLD CHU Amiens	CHU Amiens-Picardie	354 Bd de Beauville	80054	Amiens Cedex 1	49.90449	2.31695	03 22 82 43 85		26800014800190
+finess:800006181	ehpad	EHPAD CH Péronne Berlioz	Centre Hospitalier de Péronne	R Hector Berlioz	80201	Peronne	49.93675	2.92042	03 22 83 60 00		26800020500115
+finess:800006249	hopital	USLD CH Péronne	Centre Hospitalier de Péronne	R Hector Berlioz	80201	Peronne	49.93675	2.92042	03 22 83 61 20		26800020500040
+finess:800006264	hopital	USLD CHU Amiens	CHU Amiens-Picardie	354 Bd de Beauville	80054	Amiens	49.90449	2.31695	03 22 82 43 85		26800014800190
 finess:800006322	hopital	USLD Chimr Montdidier	CH Intercommunal Montdidier-Roye	12 R Amand de Vienne	80500	Montdidier	49.64714	2.57493	03 22 73 45 06		26800016300033
 finess:800006504	handicap_adultes	MAS Adapei80 Cagny	ADAPEI 80	2 Pl Jean Jaures	80330	Cagny	49.86223	2.34168	03 22 47 04 47		77571066800218
 finess:800006512	ehpad	EHPAD CH Corbie Gambetta	Centre Hospitalier de Corbie	33 R Gambetta	80800	Corbie	49.91399	2.51473	03 22 96 40 00		26800007200051
-finess:800006942	handicap_adultes	EANM Georges Couthon Amiens	Epsoms	5 R Pierre Rollin	80092	Amiens Cedex 3	49.87898	2.31200	03 60 12 34 86		20001321700050
+finess:800006942	handicap_adultes	EANM Georges Couthon Amiens	Epsoms	5 R Pierre Rollin	80092	Amiens	49.87898	2.31200	03 60 12 34 86		20001321700050
 finess:800007544	handicap_enfants	Impro Adapei80 Corbie	ADAPEI 80	17 Rem des Poissonniers	80800	Corbie	49.90635	2.51258	03 22 96 80 19		77571066800432
 finess:800007825	handicap_adultes	ESAT Crf Amiens	Croix Rouge Francaise	287 R de Paris	80000	Amiens	49.88413	2.28678	03 22 95 39 64		77567227206915
 finess:800007841	handicap_adultes	EANM Château d'en Bas	Epsoms	3 Rte Nationale	80310	Belloy sur Somme	49.96625	2.13612	03 22 43 89 81		20001321700126
@@ -474,11 +475,11 @@ finess:800008435	domicile	SAAD Ass Aide Domicile Nesle	Site Fédération ADMR So
 finess:800008443	domicile	Service d'Aide-Menageres	Association  Saint Jean	R Jean Perrin	80200	Peronne	49.91411	2.92626			31407814800025
 finess:800008591	domicile	SAAD ADMR Corbie-Bray	Site Fédération ADMR Somme	1 R Ulphy Cottinet	80800	Lamotte Warfusee	49.87171	2.59819	03 22 96 84 18		78062741000084
 finess:800008666	domicile	Service d'Aide Menageres de Montdidier	Sivom de Montdidier	R Pasteur Prolongee	80500	Montdidier	49.65498	2.59020	03 22 37 04 32		24800073900024
-finess:800008690	handicap_enfants	CAMSP CHU Amiens	CHU Amiens-Picardie	Pl Victor Pauchet	80054	Amiens Cedex 1	49.90730	2.29017	03 22 66 81 90		26800014800299
+finess:800008690	handicap_enfants	CAMSP CHU Amiens	CHU Amiens-Picardie	Pl Victor Pauchet	80054	Amiens	49.90730	2.29017	03 22 66 81 90		26800014800299
 finess:800008708	domicile	SAD Mixte Avre Luce Noye	Epsoms	120 R Victor Hugo	80440	Boves	49.84486	2.38451	03 22 09 58 11		
 finess:800008989	hopital	SSR Aquennes Villers-Bretonneux	SAS Clinique du Val d'Aquennes	Che du Bois	80800	Villers Bretonneux	49.86816	2.51808	03 22 96 60 60		35194877300012
 finess:800009037	domicile	SAD du Chimr Roye	CH Intercommunal Montdidier-Roye	1 R de la Pecherie	80700	Roye	49.69706	2.79615	03 22 87 69 13		26800016300199
-finess:800009052	ehpad	EHPAD Ma Maison	Petites Soeurs des Pauvres	15 R Just Hauy	80041	Amiens Cedex 1	49.88660	2.31273	03 22 91 47 94		34072111700018
+finess:800009052	ehpad	EHPAD Ma Maison	Petites Soeurs des Pauvres	15 R Just Hauy	80041	Amiens	49.88660	2.31273	03 22 91 47 94		34072111700018
 finess:800009151	domicile	SAD Aide et Soins ADMR Corbie-Bray Corbie	Site Fédération ADMR Somme	1 R Ulphy Cottinet	80800	Lamotte Warfusee	49.87171	2.59819	03 22 96 90 69		
 finess:800009169	handicap_adultes	Fv Verpillières	Fassic	12 Grande Rue	80700	Verpillieres	49.66688	2.82243	03 22 87 22 57		
 finess:800009193	handicap_adultes	Fh Arassoc Amiens	Fassic	12 R du General Frere	80080	Amiens	49.90591	2.30409	03 22 44 32 11		
@@ -488,19 +489,19 @@ finess:800009375	ehpad	EHPAD Seneos Longueau	Epsms Seneos	1 Pl Odette Calfy	8033
 finess:800009433	handicap_enfants	IEM APF Amiens	APF France Handicap	3 R du Pinceau	80000	Amiens	49.88735	2.31641	03 22 80 45 45		77568873209492
 finess:800009615	handicap_adultes	Saj Albert	ADAPEI 80	54 R de la Fontaine	80300	Albert	49.99816	2.64585	03 22 75 45 29		77571066800275
 finess:800009623	handicap_adultes	Fv l'Aquarelle Villers Bretonneux	ADAPEI 80	42 Rte d'Amiens	80800	Villers Bretonneux	49.87021	2.50721	03 22 53 96 73		77571066800465
-finess:800009631	protection	Centre Departemental de l'Enfance et de la Famille	Ctre Dep Enfance & Famille	45 R Moise Delouard	80084	Amiens Cedex 2	49.90651	2.29140	03 22 43 53 63		26800902400012
+finess:800009631	protection	Centre Departemental de l'Enfance et de la Famille	Ctre Dep Enfance & Famille	45 R Moise Delouard	80084	Amiens	49.90651	2.29140	03 22 43 53 63		26800902400012
 finess:800009656	residence	Residence Autonomie du Plateau des Villers	Communauté de Communes Somme Sud-Ouest	18 R Sainneville	80710	Quevauvillers	49.82291	2.08312	03 22 90 87 70		20008104000020
 finess:800009680	handicap_enfants	Impro Adapei80 Amiens	ADAPEI 80	15 R Jean de la Fontaine	80000	Amiens	49.91183	2.25537	03 22 44 56 52		77571066800358
 finess:800009714	handicap_adultes	ESAT APF Rivery	APF France Handicap	14 R Helene Boucher	80136	Rivery	49.91439	2.33424	03 22 70 20 90		77568873207298
 finess:800009730	hopital	Centre d'Adictologie Sesame	Et Public de Santé Mentale de la Somme	464 R Sant Fuscien	80000	Amiens	49.87151	2.30691	03 22 53 46 32		26800029600049
-finess:800009920	hopital	Clinique Victor Pauchet de Butler	Clinique Victor Pauchet de Butler	2 Av d'Irlande	80094	Amiens Cedex 3	49.87141	2.29540	03 22 33 70 00		64172029700028
+finess:800009920	hopital	Clinique Victor Pauchet de Butler	Clinique Victor Pauchet de Butler	2 Av d'Irlande	80094	Amiens	49.87141	2.29540	03 22 33 70 00		64172029700028
 finess:800010209	domicile	SAAD a Dom 80	Epsoms	42 Bd de Beauville	80000	Amiens	49.89603	2.31082	03 22 92 79 29		
-finess:800010233	handicap_enfants	SESSAD Creda APAJH Amiens	Federation des APAJH	181 R Jean Jaures	80016	Amiens Cedex 1	49.90017	2.28265	03 22 43 97 83		78457968201870
+finess:800010233	handicap_enfants	SESSAD Creda APAJH Amiens	Federation des APAJH	181 R Jean Jaures	80016	Amiens	49.90017	2.28265	03 22 43 97 83		78457968201870
 finess:800010282	ehpad	EHPAD Chateau de Montieres	Epms Amiens	162 R Baudoin d'Ailly	80000	Amiens	49.91462	2.25827	03 22 43 27 42		20002719100036
 finess:800010449	handicap_adultes	Fv Corbie	ADAPEI 80	Bd Camille Roland	80800	Corbie	49.91186	2.50736	03 22 48 10 48		77571066800325
 finess:800010472	ehpad	EHPAD KORIAN Amiens	Medotels	30 R Saint Germain	80000	Amiens	49.89659	2.29517	03 22 22 26 00		42121627600194
 finess:800010571	ehpad	EHPAD Péronne	SA Emeis - Siege Social	28 R Saint Sauveur	80200	Peronne	49.93060	2.93711	03 22 84 03 34		40125156600238
-finess:800010589	ehpad	EHPAD les Jardins d'Henriville	Les Jardins d'Henriville	138 R Camille Desmoulins	80094	Amiens Cedex 3	49.88220	2.29709	03 22 33 48 00		41245811900028
+finess:800010589	ehpad	EHPAD les Jardins d'Henriville	Les Jardins d'Henriville	138 R Camille Desmoulins	80094	Amiens	49.88220	2.29709	03 22 33 48 00		41245811900028
 finess:800011389	handicap_adultes	FAM Notre Dame Harbonnières	Fassic	2 R de Mesmy	80131	Harbonnieres	49.84853	2.66958	03 22 85 35 35		
 finess:800012429	handicap_adultes	Saj les Clubs Sociaux Amiens	Croix Rouge Francaise	287 Rte de Paris	80000	Amiens	49.88413	2.28678	03 22 95 39 64		77567227212657
 finess:800012528	hopital	SSR Pauchet Corbie	Clinique Victor Pauchet de Butler	37 R Gambetta	80800	Corbie	49.91616	2.51362	03 22 33 17 00		64172029700036
@@ -514,14 +515,14 @@ finess:800014904	ehpad	EHPAD St Joseph Cagny	Association St-Joseph Ste Famille	2
 finess:800014920	handicap_adultes	Saj Adapei80 Amiens	ADAPEI 80	12 R de la Bruyere	80080	Amiens	49.90963	2.31629	03 22 95 55 60		77571066800549
 finess:800014961	residence	Lf Agmarpa Rosière-en-Santerre	Agmarpa du Santerre	16 R Anatole France	80170	Rosieres en Santerre	49.81172	2.70228	03 22 88 12 30		43272552100012
 finess:800015026	hopital	Hdj les Fougères Adulte	Et Public de Santé Mentale de la Somme	64 R du Vivier	80000	Amiens	49.89281	2.30894	03 22 89 01 90		26800029600148
-finess:800015208	protection	L.a.M.I.E  Agena  Amiens	Association  Agena	124 R de Rouen	80001	Amiens Cedex 1	49.88801	2.28538	03 22 33 39 39		30999097600016
+finess:800015208	protection	L.a.M.I.E  Agena  Amiens	Association  Agena	124 R de Rouen	80001	Amiens	49.88801	2.28538	03 22 33 39 39		30999097600016
 finess:800015414	handicap_adultes	MAS Epsm de la Somme	Et Public de Santé Mentale de la Somme	R de Paris	80480	Dury	49.87327	2.27812	03 22 53 47 11		26800029600155
 finess:800015422	domicile	Fédération ADMR de la Somme - ADMR de Rivery	Site Fédération ADMR Somme	51 R Sully	80000	Amiens	49.90866	2.27222	03 22 88 42 90		78061277600069
-finess:800015448	hopital	Had CH Péronne	Centre Hospitalier de Péronne	Pl du Jeu de Paume	80201	Peronne Cedex	49.93522	2.93114	03 22 83 63 61		
+finess:800015448	hopital	Had CH Péronne	Centre Hospitalier de Péronne	Pl du Jeu de Paume	80201	Peronne	49.93522	2.93114	03 22 83 63 61		
 finess:800015455	domicile	Domicile Services de la Somme À Rivery	Site Fédération ADMR Somme	36 Boulevard de Bapaume	80090	Amiens	49.88209	2.31694	03 22 45 08 97		34317623600051
 finess:800015497	handicap_enfants	SESSAD APF Amiens	APF France Handicap	4 R Cesar Cascabel	80440	Boves	49.86481	2.36549	03 22 33 36 90		77568873209393
 finess:800015547	handicap_enfants	Centre Medico Educatif APF Cagny	APF France Handicap	6 Res de la Briqueterie	80330	Cagny	49.85811	2.34681	02 22 44 05 29		77568873209674
-finess:800015778	handicap_enfants	SESSAD APAJH Amiens Jaurès	Federation des APAJH	181 R Jean Jaures	80016	Amiens Cedex 1	49.90017	2.28265	03 22 43 97 80		78457968201888
+finess:800015778	handicap_enfants	SESSAD APAJH Amiens Jaurès	Federation des APAJH	181 R Jean Jaures	80016	Amiens	49.90017	2.28265	03 22 43 97 80		78457968201888
 finess:800016131	hopital	Service Pédo Psychiatrie CH Péronne	Centre Hospitalier de Péronne	20 Pl du Jeu de Paume	80200	Peronne	49.93587	2.93070	03 22 83 60 42		26800020500123
 finess:800016263	hopital	Hdj Adolescents le Romanée Tca	Et Public de Santé Mentale de la Somme	7 Av du Danemark	80000	Amiens	49.86894	2.28373	03 22 22 09 68		26800029600239
 finess:800016297	protection	MECS François Libermann  Fondation Apprentis Auteuil Amiens	Fondation Apprentis d'Auteuil	28 R Millevoye	80000	Amiens	49.88669	2.29729	03 22 33 27 70		77568879900854
@@ -534,22 +535,22 @@ finess:800016776	hopital	Had Chimr Montdidier	CH Intercommunal Montdidier-Roye	2
 finess:800016784	handicap_enfants	SESSAD APF Chaulnes	APF France Handicap	3 R Lieut. Terpraut et Grenier	80320	Chaulnes	49.81853	2.79873	03 22 33 36 90		
 finess:800016792	handicap_adultes	FAM Bacouel-sur-Selle	Fassic	18 R du Chateau	80480	Bacouel sur Selle	49.83014	2.22606	03 22 53 01 54		
 finess:800016818	handicap_adultes	FAM du Coquelicot Bray-sur-Somme	Autisme & Familles	3 Av Georges Duhamel	80340	Bray sur Somme	49.94467	2.71728	03 22 74 30 95		38134409200204
-finess:800016909	handicap_enfants	SESSAD APAJH Amiens Creda	Federation des APAJH	181 R Jean Jaures	80016	Amiens Cedex 1	49.90017	2.28265	03 22 43 97 83		78457968201979
+finess:800016909	handicap_enfants	SESSAD APAJH Amiens Creda	Federation des APAJH	181 R Jean Jaures	80016	Amiens	49.90017	2.28265	03 22 43 97 83		78457968201979
 finess:800016966	handicap_adultes	FAM Ladapt Amiens	Association Ladapt	84 Cite Esnault Pelterie	80000	Amiens	49.90104	2.26620	03 22 80 14 55		77569338501697
-finess:800016990	ehpad	EHPAD CHU Amiens	CHU Amiens-Picardie	354 Bd de Beauville	80054	Amiens Cedex 1	49.90449	2.31695	03 22 82 43 85		26800014800349
+finess:800016990	ehpad	EHPAD CHU Amiens	CHU Amiens-Picardie	354 Bd de Beauville	80054	Amiens	49.90449	2.31695	03 22 82 43 85		26800014800349
 finess:800017055	handicap_adultes	Fh Polygone Amiens	Association le Polygone	47 Rte de Doullens	80000	Amiens	49.90491	2.30647	03 22 47 04 69		
 finess:800017105	handicap_adultes	FAM Gerard et Camille Proffit Verpiliere	Fassic	17 Grande Rue	80700	Verpillieres	49.66681	2.82228	03 22 87 22 57		
-finess:800017196	jour	Saaj CHU Amiens	CHU Amiens-Picardie	354 Bd de Beauville	80054	Amiens Cedex 1	49.90449	2.31695	03 22 82 43 85		26800014800349
+finess:800017196	jour	Saaj CHU Amiens	CHU Amiens-Picardie	354 Bd de Beauville	80054	Amiens	49.90449	2.31695	03 22 82 43 85		26800014800349
 finess:800017253	hopital	CHU Amiens Iop	CHU Amiens-Picardie	6 R de l'Ours et la Lune	80000	Amiens	49.87523	2.27029	03 60 12 42 03		26800014800356
-finess:800017279	residence	Résidence Autonomie Jeanne Jugan	Petites Soeurs des Pauvres	15 R Just Hauy	80041	Amiens Cedex 1	49.88660	2.31273	03 22 91 47 94		34072111700018
+finess:800017279	residence	Résidence Autonomie Jeanne Jugan	Petites Soeurs des Pauvres	15 R Just Hauy	80041	Amiens	49.88660	2.31273	03 22 91 47 94		34072111700018
 finess:800017345	domicile	Spasad Croix Rouge Francaise	Croix Rouge Francaise	6 R Colbert	80000	Amiens	49.89331	2.27537	03 22 33 10 00		77567227235567
-finess:800017386	handicap_adultes	EANM Georges Couthon Amiens	Epsoms	5 R Pierre Rollin	80092	Amiens Cedex 3	49.87898	2.31200	03 60 12 34 86		20001321700068
+finess:800017386	handicap_adultes	EANM Georges Couthon Amiens	Epsoms	5 R Pierre Rollin	80092	Amiens	49.87898	2.31200	03 60 12 34 86		20001321700068
 finess:800017519	handicap_enfants	SESSAD Pep80 Amiens	Pep 80	30 Av d'Allemagne	80000	Amiens	49.87117	2.28465	03 22 40 37 50		77571070000318
-finess:800018186	handicap_enfants	ITEP Adsea Péronne	Adsea 80	20 R du Mont Saint Quentin	80201	Peronne Cedex	49.94124	2.93336	03 22 84 06 80		78061242000056
+finess:800018186	handicap_enfants	ITEP Adsea Péronne	Adsea 80	20 R du Mont Saint Quentin	80201	Peronne	49.94124	2.93336	03 22 84 06 80		78061242000056
 finess:800018228	hopital	Clinique du Campus Psychiatrique d'Amiens	SAS Clinique du Campus	Voi des Foulons	80480	Dury	49.86594	2.27171	03 22 50 22 50		75152659100027
 finess:800018400	handicap_adultes	MAS Nouvelle Forge Amiens	Association la Nouvelle Forge	Rte de Paris	80000	Amiens	49.89807	2.26238			
 finess:800018442	protection	Emamna France Terre d'Asile Amiens	France Terre d'Asile	25 R Robert de Luzarches	80000	Amiens	49.89372	2.30128	03 22 09 01 60		78454750700540
-finess:800018541	domicile	Menage Service Particuliers	Ménage Service Particuliers	30 Rte d'Abbeville	80011	Amiens Cedex 1	49.90607	2.27051	03 22 71 20 00		33406938200060
+finess:800018541	domicile	Menage Service Particuliers	Ménage Service Particuliers	30 Rte d'Abbeville	80011	Amiens	49.90607	2.27051	03 22 71 20 00		33406938200060
 finess:800018822	hopital	Hdj de Pédopsychiatrie la Grande Ourse	Et Public de Santé Mentale de la Somme	6 R Alexandre Dumas	80000	Amiens	49.87104	2.30584	03 22 53 46 86		26800029600213
 finess:800019002	protection	Maison Maternelle la Courte Echelle Agena Amiens	Association  Agena	124 Rte de Rouen	80000	Amiens	49.88801	2.28538	03 22 33 39 39		30999097600016
 finess:800019135	handicap_enfants	Saaas-Safep Apajh80 Pont-de-Metz	APAJH 80	2 All Marc Siberchicot	80480	Pont de Metz	49.87855	2.25636			77733572000135
@@ -558,7 +559,7 @@ finess:800019499	hopital	Cmp Corbie 80i02 Enfants	Et Public de Santé Mentale de
 finess:800019747	handicap_enfants	SESSAD de Peronne	Adsea 80	20 R Saint Quentin	80200	Peronne	49.93001	2.93557	03 22 84 06 80		
 finess:800019887	handicap_adultes	FAM Epissos Amiens	Étab Pub Intercom Sant Sud-Ouest Somme	41 R Dufour	80000	Amiens	49.88463	2.29668			
 finess:800019952	handicap_adultes	ESAT Rene Brunelle	Handi Aide	Zi de la Roseraie	80500	Montdidier	49.65134	2.59223			
-finess:800020232	protection	Dispositif d'Accueil pour Mineurs Non Accompagnes Adsea 80	Adsea 80	1 Che des Vignes	80094	Amiens Cedex 3	49.86622	2.33603	03 22 46 16 47		78061242000122
+finess:800020232	protection	Dispositif d'Accueil pour Mineurs Non Accompagnes Adsea 80	Adsea 80	1 Che des Vignes	80094	Amiens	49.86622	2.33603	03 22 46 16 47		78061242000122
 finess:800020315	handicap_adultes	Aj Claire-Joie Amiens	Association Claire Joie	73 R des Teinturiers Prolongee	80080	Amiens	49.90223	2.28897			
 finess:800020331	handicap_adultes	Aj Bacouel-sur-Selle	Fassic	20 R du Chateau	80480	Bacouel sur Selle	49.83007	2.22606			
 finess:800020349	handicap_adultes	Saj le Petit Prince Verpilleres	Fassic	17 R Grande Rue	80700	Verpillieres	49.66681	2.82228			
@@ -569,7 +570,7 @@ finess:800020661	handicap_adultes	Foyer de Vie Claire Joie Adsea80 Amiens	Adsea 
 finess:800020687	hopital	Consultations Fédération Intersectorielle Pédopsychiatrie	Et Public de Santé Mentale de la Somme	7 Av du Danemark	80000	Amiens	49.86894	2.28373			
 finess:800021123	domicile	Domicil	SAS Domicil Plus	18 Pl de l'Hotel de Ville	80000	Amiens	49.89292	2.29519			49494253500811
 finess:800021248	handicap_enfants	Antenne SESSAD Creda APAJH Amiens	Federation des APAJH		80320	Chaulnes	49.81864	2.79880			
-finess:800021289	handicap_enfants	ITEP Adsea Amiens	Adsea 80	Rte Nationale	80044	Amiens Cedex 1	49.92855	2.30607			
+finess:800021289	handicap_enfants	ITEP Adsea Amiens	Adsea 80	Rte Nationale	80044	Amiens	49.92855	2.30607			
 finess:800021297	domicile	S.a.a.d. Vitalliance Amiens	SAS Vitalliance	6 R des Hautes Cornes	80000	Amiens	49.89549	2.30455			
 finess:800021495	domicile	SAAD O2 Amiens	SARL O2 Amiens	12 R de la 2eme Division Blindee	80000	Amiens	49.89303	2.29250			
 finess:800021537	domicile	Azae Amiens	SAS A2micile Region Nord	20 Port d'Amont	80000	Amiens	49.89505	2.30738			50008813300250
@@ -594,7 +595,7 @@ finess:800022451	domicile	SAAD Proche de Vous	SAS Dubois Lt	8 Grand Rue	80160	Be
 finess:800022469	domicile	SAAD - Ase	Epsoms	44 Bd Alexandre Dumas	80000	Amiens	49.87121	2.30169			
 finess:800022485	domicile	SAAD Domitys la Plume de Samara	SARL Domitys Nord	R du Professeur Christian Cab	80000	Amiens	49.88072	2.27034	03 75 69 26 00		
 finess:800022535	domicile	SAAD Amicial Montdidier	Croix Rouge Francaise	6 R Armand de Vienne	80500	Montdidier	49.64773	2.57319	09 70 82 13 49		
-finess:800022543	hopital	Urgences Hospitalieres Psychiatriques (Uhp)	Et Public de Santé Mentale de la Somme	1 Rpt du Pr Christian Cabrol	80054	Amiens Cedex 1	49.87618	2.25573	03 22 53 46 46		26800029600437
+finess:800022543	hopital	Urgences Hospitalieres Psychiatriques (Uhp)	Et Public de Santé Mentale de la Somme	1 Rpt du Pr Christian Cabrol	80054	Amiens	49.87618	2.25573	03 22 53 46 46		26800029600437
 finess:800022675	domicile	SAD les Tilleuls	Fassic	Rte de Berny	80250	Ailly sur Noye	49.74691	2.35433			83513636700108
 finess:800022691	domicile	Saadf - Ase	GCSMS - Gcap	6 Av Danicourt	80200	Peronne	49.93277	2.94086	03 75 00 50 24		
 finess:800022857	handicap_enfants	Equipe Mobile au Fil du Temps	APAJH 80		80480	Pont de Metz	49.88160	2.24354			
@@ -691,7 +692,7 @@ finess:950043547	domicile	SAD Apef Services	Cergy Vexin Home Services	9 Pl de la
 finess:950043588	domicile	SAD Gheni Assistance	Gheni Assistance	4 R de la Croix Blanche	95370	Montigny les Cormeilles	49.00399	2.19941			79410485100017
 finess:950043638	handicap_adultes	Foyer le Verger	Fondation John Bost	5 All de la Fontaine au Roy	95270	St Martin du Tertre	49.10414	2.33560			78166960100200
 finess:950043802	domicile	SAD Aadsp Noval	Aadsp Noval	Av Jules Valles	95490	Vaureal	49.03361	2.01803			80079217800025
-finess:950043869	domicile	SAD Ad  Seniors 95	Ad Seniors 95 Nord	32 Bd du Port	95015	Cergy Pontoise Cedex	49.03251	2.06547			80907591400022
+finess:950043869	domicile	SAD Ad  Seniors 95	Ad Seniors 95 Nord	32 Bd du Port	95015	Cergy Pontoise	49.03251	2.06547			80907591400022
 finess:950043901	domicile	SAD Cathy Services	SARL Cathy Services	22 R Carnot	95330	Domont	49.02983	2.32743			81755080900021
 finess:950043927	domicile	SAD Delta Services	Delta Services	56 Av Marcel Perrin	95540	Mery sur Oise	49.06208	2.18797			81018552000014
 finess:950043943	domicile	Saa Service et Confort Personne Agee - Villiers le Bel	Association Scpa Villiers le Bel	14 Av de l'Europe	95400	Villiers le Bel	49.00135	2.39975			51815663300027
@@ -718,7 +719,7 @@ finess:950046284	domicile	SAD O2 Cergy	Societe O2 Cergy	2 R du Mail	95310	St Oue
 finess:950046557	domicile	SAD O2 Beaumont	O2 Beaumont	1 R Leon Godin	95260	Beaumont sur Oise	49.14190	2.28612			82212913600021
 finess:950046565	protection	Dispositif d'Accueil Modulable Famille	La Vie au Grand Air - Priorité Enfance	34 R d'Epluches	95310	St Ouen l Aumone	49.05515	2.12159	01 30 37 87 66		77568340200694
 finess:950046581	protection	Amina	La Vie au Grand Air - Priorité Enfance	66 R de Gisors	95300	Pontoise	49.05389	2.09372	01 73 25 94 99		77568340200751
-finess:950046656	domicile	SAD Domitys Galilee	SARL Domitys Nord	7 R des Marjoberts	95001	Cergy Pontoise Cedex	49.04122	2.07646			
+finess:950046656	domicile	SAD Domitys Galilee	SARL Domitys Nord	7 R des Marjoberts	95001	Cergy Pontoise	49.04122	2.07646			
 finess:950046847	domicile	Gds 95 Services	Gds 95 Services	6 R Paul Signac	95220	Herblay sur Seine	49.00424	2.19356			90365753400017
 finess:950046946	ehpad	EHPAD Adelaide Hautval	Association Arpavie	1 R Helene Bertaux	95400	Villiers le Bel	49.00389	2.40205	01 82 32 08 00		81779709501408
 finess:950047050	domicile	SAD Axe2vie	Axe2vie	9 Av des Erables	95400	Villiers le Bel	49.00111	2.39210			75320280300023
@@ -829,7 +830,7 @@ finess:950806638	handicap_enfants	Service d Education Speciale et de Soins a Dom
 finess:950806752	ehpad	EHPAD CCAS Edf Gdf d Andilly	Cais.Ctrale Action Sociale Edf	1 R Aristide Briand	95580	Andilly	49.00373	2.30471	01 34 27 10 00		77569474800044
 finess:950806893	residence	Residence pour Personnes Agees Saint Christophe	Association Arpavie	2 Pl du Marche	95800	Cergy	49.04781	2.03417	01 30 32 05 37		81779709501077
 finess:950806950	ehpad	Établiss. Héberg. Pers. Âgées Dépendantes	Snc Residence des Charmilles	1 R des Charmilles	95560	Montsoult	49.07160	2.31170	01 34 73 98 88		41248657300022
-finess:950806984	ehpad	Établissement Hébergeant des Personnes Âgées Dépendantes	SA Emeis - Siege Social	5 R Robert Desnos	95332	Domont Cedex	49.03027	2.33838	01 39 35 59 59		40125156600592
+finess:950806984	ehpad	Établissement Hébergeant des Personnes Âgées Dépendantes	SA Emeis - Siege Social	5 R Robert Desnos	95332	Domont	49.03027	2.33838	01 39 35 59 59		40125156600592
 finess:950807370	hopital	Unite de Soins de Longue Dure de l Hopital Chantepie Mancier	Fondation Chantepie Mancier	9 R Chantepie Mancier	95290	L Isle Adam	49.11418	2.22334	01 34 69 00 33		78587795200032
 finess:950807388	ehpad	EHPAD Residence le Village	Association Arpavie	238 R de Paris	95150	Taverny	49.02838	2.22174	01 39 32 00 32		81779709501218
 finess:950807404	ehpad	Etablissement Hebergeant des Personnes Agees Dependantes	Asli	2 R Reinebourg	95390	St Prix	49.01423	2.26773	01 34 27 45 00		38899625800033
@@ -1291,7 +1292,7 @@ mairie:70c1845b-6d0e-4b7f-85a9-1ed8fcd4385c	mairie	Mairie de Lieuvillers		Parc P
 mairie:70cc346f-1a52-4e36-b9cf-567470ceccc4	mairie	Mairie de Arronville		12 rue de la Mairie	95810	Arronville	49.18610	2.10873	01 34 66 51 63	arronville@wanadoo.fr	21950023800015
 mairie:7101037c-61c4-43ed-ab93-314ae717785c	mairie	Mairie de Ermenonville		2 place Léon-Radziwill	60950	Ermenonville	49.12588	2.69542	03 44 54 00 15	secretariat@ermenonville60.fr	21600211300019
 mairie:714bc03a-7874-4b55-8c32-848c2aec5e6d	mairie	Mairie de Avrigny		11 allée d'Arcy	60190	Avrigny	49.38306	2.58129	03 44 77 03 30	mairie@avrigny.fr	21600035600016
-mairie:718a8eae-ac80-49fc-8ddd-15a5b4b4e612	mairie	Mairie de Camon		3 bis place du Général-Leclerc	80334	Camon Cedex	49.88790	2.34420	03 22 49 30 00	accueil@camon.fr	21800157600014
+mairie:718a8eae-ac80-49fc-8ddd-15a5b4b4e612	mairie	Mairie de Camon		3 bis place du Général-Leclerc	80334	Camon	49.88790	2.34420	03 22 49 30 00	accueil@camon.fr	21800157600014
 mairie:71a16b64-946a-4853-b50d-b6c9113d5e10	mairie	Mairie de Maucourt		11 Grande-Rue	80170	Maucourt	49.79338	2.75413	03 22 83 26 12	commune-de-maucourt@orange.fr	21800493500019
 mairie:71ddf867-5d81-4a5e-8ff5-00f11fb1ebba	mairie	Mairie de Roye-sur-Matz		12 rue de l'Église	60310	Roye-sur-Matz	49.59151	2.77486	03 44 43 07 16	mairie.roye.sur.matz@wanadoo.fr	21600552000012
 mairie:7349f09e-eb34-44eb-b98b-43f1d0c4e359	mairie	Mairie de Antilly		2 place de l'Église	60620	Antilly	49.15212	2.98442	03 44 87 22 23	communedeantilly@orange.fr	21600020800019
@@ -1406,7 +1407,7 @@ mairie:8cb192e3-666e-46bc-a70c-d7aad56c9949	mairie	Mairie de Hénonville		20 rue
 mairie:8cdccd23-3ade-42b3-9a3d-2df2b777338a	mairie	Mairie de Croissy Sur Celle		2 rue de l'Église	60120	Croissy-sur-Celle	49.69757	2.17095	03 44 82 91 77	mairie@croissysurcelle.fr	21600182600017
 mairie:8d339d0c-1bec-4995-84f4-6f26313c72c6	mairie	Mairie de Vieux-Moulin		18 rue Saint-Jean	60350	Vieux-Moulin	49.39140	2.93223	03 44 85 60 99	mairie@vieux-moulin60.fr	21600665000016
 mairie:8dbe8f9a-b07a-4c59-997f-ed0652961bbc	mairie	Mairie de Épiais-lès-Louvres		8 rue du Manoir	95380	Épiais-lès-Louvres	49.03180	2.55701	01 34 68 14 60	mairie@epiaisleslouvres.fr	21950212700018
-mairie:8dc71ad4-d1e9-400f-8496-fde3dfb304b4	mairie	Mairie de Méru		Place de l'Hôtel-de-Ville	60111	Méru Cedex	49.23619	2.13512	03 44 52 36 00	services@ville-meru.fr	21600391300011
+mairie:8dc71ad4-d1e9-400f-8496-fde3dfb304b4	mairie	Mairie de Méru		Place de l'Hôtel-de-Ville	60111	Méru	49.23619	2.13512	03 44 52 36 00	services@ville-meru.fr	21600391300011
 mairie:8dd79b83-c4ef-4519-a918-a495d0b1850b	mairie	Mairie de Bucamps		4 rue de la Mairie	60480	Bucamps	49.52280	2.32429	03 44 80 79 22	mairie.bucamps@wanadoo.fr	21600113100012
 mairie:8df6bbe6-6de2-4b14-97bc-0d30f7952887	mairie	Mairie du Cardonnois		Rue de Broyes	80500	Le Cardonnois	49.62920	2.48135	03 44 51 88 23	mairie.le-cardonnois@laposte.net	21800167500014
 mairie:8e786237-2deb-438f-82da-680e3a6dbae4	mairie	Mairie du Plessis-Placy		29 rue de l'Église	77440	Le Plessis-Placy	49.05360	2.98882	01 60 01 16 17	mairie@leplessisplacy.fr	21770367700013
@@ -1554,7 +1555,7 @@ mairie:b82e7aa2-ff7b-40fb-8f4f-41fbac1844f7	mairie	Mairie de Bailleul-sur-Théra
 mairie:b8ca77d1-0bf7-4328-953d-a8f7ae22f16a	mairie	Mairie de Lacroix-Saint-Ouen		65 rue Nationale	60610	Lacroix-Saint-Ouen	49.35539	2.78731	03 44 41 20 43	contact@lacroixsaintouen.fr	21600335000016
 mairie:b92c7580-edc0-4e4f-b6cb-f91a8403df6e	mairie	Mairie de Ayencourt-le-Monchel		Rue de Paris	80500	Ayencourt-le-Monchel	49.62170	2.54994	03 22 78 38 81	mairie.ayencourt@laposte.net	21800047900012
 mairie:b97e3f72-0a2d-4d9e-9d76-ce25d4ea08a4	mairie	Mairie de Cinqueux		10 place Georges-Teinturier	60940	Cinqueux	49.31900	2.52784	03 44 72 81 13	mairie@cinqueux.fr	21600153700010
-mairie:b9b02bf4-edf4-4f2a-9e7e-a77412b6d7cd	mairie	Mairie de Compiègne		Place de l'Hôtel-de-Ville	60321	Compiègne Cedex	49.41790	2.82537	03 44 40 72 00	courrier@mairie-compiegne.fr	21600158600017
+mairie:b9b02bf4-edf4-4f2a-9e7e-a77412b6d7cd	mairie	Mairie de Compiègne		Place de l'Hôtel-de-Ville	60321	Compiègne	49.41790	2.82537	03 44 40 72 00	courrier@mairie-compiegne.fr	21600158600017
 mairie:b9eb261f-d00d-418a-a046-17d6ab92b86c	mairie	Mairie de Mélicocq		50 place du Commandant-Perreau	60150	Mélicocq	49.49400	2.85786	03 44 76 11 96	secretariat@melicocq.fr	21600388900013
 mairie:ba37f23a-55c5-4072-bef2-d1b08c50de8c	mairie	Mairie de Revelles		2 rue d'Amiens	80540	Revelles	49.84960	2.12522	03 22 90 89 63	mairie.revelles@laposte.net	21800630200010
 mairie:ba996a62-41e9-4a58-afcd-5206e418d014	mairie	Mairie de Muidorge		18 bis rue Marcel-Dassault	60480	Muidorge	49.53076	2.14107	03 44 81 71 44	mairiedemuidorge@wanadoo.fr	21600437400015
@@ -1662,7 +1663,7 @@ mairie:d7bc82d5-70fc-46fe-8fed-5ff26a5fccc7	mairie	Mairie de Seugy		5 rue de la 
 mairie:d7bd9a0b-01f0-4cac-8f32-1ad8e7836083	mairie	Mairie de Léglantiers		6 grande-Rue	60420	Léglantiers	49.49570	2.53392	03 44 51 81 74	mairiesecretariat@leglantiers.fr	21600354100010
 mairie:d7c12502-243d-467d-84cf-59235300fe50	mairie	Mairie de Francières		10 rue du Bout-du-Monde	60190	Francières	49.44080	2.66346	03 44 41 35 56	contact@mairie-francieres.fr	21600252700010
 mairie:d7fd5917-0d5e-409b-a6b1-bbb2da292d85	mairie	Mairie de Lavacquerie		1 rue Neuve	60120	Lavacquerie	49.68087	2.09173	03 44 46 69 56	mairie@lavacquerie.com	21600350900017
-mairie:d827bf64-1064-417d-8f1c-3ec65438ecc1	mairie	Mairie du Plessis-Bouchard		3 bis rue Pierre-Brossolette	95131	Franconville Cedex	49.00162	2.23489	01 34 13 71 39	mairie@leplessisbouchard.fr	21950491700010
+mairie:d827bf64-1064-417d-8f1c-3ec65438ecc1	mairie	Mairie du Plessis-Bouchard		3 bis rue Pierre-Brossolette	95131	Franconville	49.00162	2.23489	01 34 13 71 39	mairie@leplessisbouchard.fr	21950491700010
 mairie:d84d212f-c26f-4de3-be09-97bdf104b090	mairie	Mairie de Lassy		Grande rue	95270	Lassy	49.09630	2.44432	01 34 71 05 82	mairie-de-lassy@orange.fr	21950331500018
 mairie:d85f9708-f7d3-40aa-ba8d-c702101d77e2	mairie	Mairie de Cormeilles		1 rue de l'Église	60120	Cormeilles	49.64070	2.19393	03 44 82 94 26	mairie@cormeillesoise.fr	21600162800017
 mairie:d867700d-7f93-49ab-9f81-da2a4abd43a9	mairie	Mairie de Morlancourt		23 rue d'Albert	80300	Morlancourt	49.95126	2.62945	03 22 75 27 20	mairie@morlancourt.fr	21800539500015
@@ -1790,7 +1791,7 @@ mairie:f40aec02-6106-4310-a68f-987848d1e839	mairie	Mairie de Bacouel-sur-Selle		
 mairie:f4253d1e-7496-44a5-8464-71322171b138	mairie	Mairie de Marquéglise		40 rue de Margny	60490	Marquéglise	49.51690	2.76294	03 44 42 66 20	mairie.marqueglise@wanadoo.fr	21600382200014
 mairie:f4d19a85-f76c-4dc1-9616-68132e38b64f	mairie	Mairie de Saint-Ouen-l'Aumône		2 place Pierre-Mendès-France	95310	Saint-Ouen-l'Aumône	49.04410	2.10658	01 34 21 25 00	courrier@ville-soa.fr	21950572400209
 mairie:f4ecb199-7efd-467d-85f2-b9b52897d828	mairie	Mairie de Domfront		Rue de l'Église	60420	Domfront	49.60310	2.55624	03 44 51 07 22	mairie@domfront-oise60.fr	21600199000011
-mairie:f54e9972-851d-443a-95ba-927dc8e785d3	mairie	Mairie de Péronne		Place Louis-Daudré	80201	Péronne Cedex	49.92950	2.93478	03 22 73 31 00	accueil@ville-peronne.fr	21800585800012
+mairie:f54e9972-851d-443a-95ba-927dc8e785d3	mairie	Mairie de Péronne		Place Louis-Daudré	80201	Péronne	49.92950	2.93478	03 22 73 31 00	accueil@ville-peronne.fr	21800585800012
 mairie:f571d982-0eef-4edd-891a-cd4ad895a572	mairie	Mairie de Survilliers		3 rue de la Liberté	95470	Survilliers	49.09890	2.54343	01 34 68 26 00	contact@mairiesurvilliers.fr	21950604500018
 mairie:f5a9554e-7dd2-4c43-b571-c9b1b7acc1d9	mairie	Mairie de Écuvilly		1 place de la Mairie	60310	Écuvilly	49.65000	2.92038	03 44 43 43 60	mairie-de-ecuvilly@wanadoo.fr	21600202200012
 mairie:f5b3730a-7b1a-4360-af9c-44cdc7db67e0	mairie	Mairie de Cagny		Place Émile-Zola	80330	Cagny	49.86209	2.34347	03 22 50 30 00	mairie.cagny@amiens-metropole.com	21800153500010
@@ -1830,6 +1831,212 @@ mairie:ff845de2-7283-47b8-8b49-3b06dad40a43	mairie	Mairie de Courcelles-sur-Vios
 mairie:ff8589aa-78df-40f1-9831-b978d61ebea5	mairie	Mairie de Curchy		1 rue de la Mairie	80190	Curchy	49.77547	2.85828	03 22 88 89 78	mairie.curchy@laposte.net	21800222800011
 mairie:ffa91a1b-3acc-4f3c-ab45-675ff5e3b0f1	mairie	Mairie de Vauvillers		8 place Publique	80131	Vauvillers	49.84916	2.70426	03 22 85 18 70		21800732600018
 mairie:ffdabec6-0bd2-4376-94c7-51dbc06f1d33	mairie	Mairie de Proyart		5 place de l'Église	80340	Proyart	49.88673	2.70660	03 22 85 37 17	commune.proyart@orange.fr	21800606200010
+osm:n10297901786	creche	maison de la petite enfance			95490	Vauréal	49.02978	2.01976			
+osm:n11158956505	creche	Maison de l'enfance		6 bis Grande Rue	95460	Ézanville	49.03083	2.36477	01 39 35 44 10	mde@ezanville.fr	
+osm:n14039527027	creche	Creche collective d'entreprise "Les Petites Canailles"	Les Petites Canailles		95250	Beauchamp	49.01043	2.20913			
+osm:n1604077623	acm	Centre de Loisirs			95250	Beauchamp	49.00083	2.19397			
+osm:n2480343475	acm	Centre de Loisirs			95500	Le Thillay	49.00243	2.47259			
+osm:n3503991612	social	Centre Socio-Culturel			95650	Génicourt	49.08816	2.06657			
+osm:n5469240259	social	Centre Socioculturel Marc Sangnier		17 Place Marc Sangnier	95500	Gonesse	49.00280	2.42390			
+osm:n6130413157	social	Centre Social Empreinte			95380	Puiseux-en-France	49.03783	2.45989	01 39 88 80 88		
+osm:n6130413386	acm	Centre de loisirs			95380	Puiseux-en-France	49.03633	2.46135			
+osm:n6132599817	acm	Centre de loisirs			95380	Puiseux-en-France	49.03072	2.45771			
+osm:n6167671275	creche	Halte-Garderie Les Écureuils		24 Rue Madame	95550	Bessancourt	49.04112	2.21536			
+osm:n6192306152	acm	Centre de Loisirs les crayons de couleurs			95480	Pierrelaye	49.02488	2.15600			
+osm:n6207278077	creche	Crèche Anne Frank			95250	Beauchamp	49.00974	2.21092			
+osm:n6774476906	creche	MAM "A Petits pas"		41 Avenue des Marronniers	95250	Beauchamp	49.01889	2.19897			
+osm:n6802324566	social	Maison pour tous Simone Veil		15 Résidence du Clos Saint-Pierre	95480	Pierrelaye	49.02242	2.15050			
+osm:n7123998504	acm	Centre de Loisirs du Bois de Cergy			95610	Éragny-sur-Oise	49.02701	2.07702			
+osm:n7997233696	creche	Crèche Arc-en-Ciel (Horloge)		13 Rue de l'Abondance	95800	Cergy	49.04752	2.03374	01 34 33 43 61		
+osm:n8219621885	social	Maison de quartier Joséphine Baker			95150	Taverny	49.02218	2.22151			
+osm:n8497070392	social	Maison de quartier Florence Arthaud			95150	Taverny	49.02856	2.21631			
+osm:n8646896862	creche	Les Petits Chaperons Rouges			95250	Beauchamp	49.00844	2.19988			
+osm:n8647476818	creche	Maison des enfants montessori		10 Avenue de Verdun	95150	Taverny	49.01679	2.20838			
+osm:n8835523948	social	Maison pour tous			77280	Othis	49.07355	2.67399			
+osm:n9878454347	social	Maison de Quartier Salvador Allende	Mairie de Villiers Le Bel	10 Boulevard Salvador Allende	95400	Villiers-le-Bel	49.00419	2.39083			
+osm:n9931229650	creche	Chabullon			95550	Bessancourt	49.03535	2.20976			
+osm:w100625622	acm	Centre de Loisirs			95000	Cergy-Pontoise	49.01541	2.04076			
+osm:w102467173	creche	MAM Crapahute	Crapahute	102 Rue du Mail	95310	Saint-Ouen-l'Aumône	49.05174	2.11389	09 86 50 90 41		
+osm:w102467936	social	Maison de Quartier d'Épluches			95300	Pontoise	49.06083	2.13474			
+osm:w102979791	creche	Crèche de la Courte Échelle / Haut de Gency	Ville de Cergy	9 Place du Haut de Gency	95800	Cergy	49.04635	2.04515	01 71 66 71 63		
+osm:w103710197	social	Espace social 3F			95150	Taverny	49.01848	2.21474			
+osm:w103720333	creche	Maison de la petite enfance "Les mini pousses"			95250	Beauchamp	49.01526	2.21203			
+osm:w103721314	acm	Centre de Loisirs la clé des Champs			95250	Beauchamp	49.01705	2.21316			
+osm:w115562462	social	Maison pour Tous Pierre Boudinet - Ludothèque			95320	Saint-Leu-la-Forêt	49.01926	2.24827			
+osm:w1444765258	acm	Centre de loisirs			77230	Rouvres	49.06172	2.71453			
+osm:w147404284	acm	Centre de loisirs			95660	Champagne-sur-Oise	49.13903	2.23715			
+osm:w161252096	acm	Accueil Périscolaire Henri Bertin			95630	Mériel	49.07270	2.19679			
+osm:w210996710	social	MJC			95190	Goussainville	49.02637	2.46622			
+osm:w211010026	acm	Centre de Loisirs Prevert			95380	Puiseux-en-France	49.03149	2.45177			
+osm:w249306934	acm	Centre de Loisirs "Abracadabra"			77230	Juilly	49.01548	2.70180			
+osm:w283159253	social	Maison de Quartier Axe Majeur - Horloge		2 Avenue du Jour	95800	Cergy	49.04502	2.03195	01 34 33 43 78	accueil.amh@cergy.fr	
+osm:w315864065	acm	Centre de Loisirs Maternel			95350	Saint-Brice-sous-Forêt	49.00421	2.36259			
+osm:w329554145	acm	Accueil de Loisirs Maternel		Rue Champollion	95570	Bouffémont	49.04517	2.31643			
+osm:w346296261	social	Maison de quartier Camille Claudel		32 bis Avenue du 8 Mai 1945	95400	Villiers-le-Bel	49.00751	2.40208			
+osm:w346296295	creche	Halte gaderie les pitschounes		32 Avenue du 8 Mai 1945	95400	Villiers-le-Bel	49.00770	2.40192			
+osm:w346296432	social	Maison de quartier Boris Vian		4 Rue Scribe	95400	Villiers-le-Bel	49.00157	2.41648			
+osm:w346297535	acm	Centre de loisirs			95400	Villiers-le-Bel	49.00071	2.40294			
+osm:w355315868	acm	Accueil de loisirs			95200	Sarcelles	49.00130	2.37253			
+osm:w369393301	social	Espace social			95250	Beauchamp	49.01323	2.19600			
+osm:w500989425	creche	Crèche Kids'up Roissy-en-France		16 Avenue de la Demi Lune	95700	Roissy-en-France	49.00550	2.49150			
+osm:w527102551	acm	Centre de loisirs Les P'tits Loups			95131	Franconville	49.00125	2.23361			
+osm:w681602571	acm	Centre de loisirs Elémentaire et Adolescent			95250	Beauchamp	49.01773	2.18782			
+osm:w71160294	social	Centre Social Culturel Domontois			95330	Domont	49.02955	2.34075			
+osm:w772713208	acm	Centre de Loisirs	AOJE		95300	Ennery	49.07941	2.10956			
+osm:w77982008	creche	Tapis-Vole			78700	Conflans-Sainte-Honorine	49.00864	2.10166			
+osm:w80495019	creche	Maison de l'enfance			95390	Saint-Prix	49.00520	2.26271			
+osm:w807656730	social	Maison des Jeunes		7 bis Rue Jean-Baptiste Clément	95570	Bouffémont	49.04093	2.31242			
+osm:w850159332	acm	Accueil de Loisirs Sans Hébergement Bout’Chou		Chemin de Saint-Leu	95820	Bruyères-sur-Oise	49.16004	2.33127			
+osm:w85232590	social	Maison de quartier des Dix Arpents			95610	Éragny-sur-Oise	49.01934	2.10729			
+osm:w85233325	social	Maison de Quartier			95610	Éragny-sur-Oise	49.01898	2.09972			
+osm:w85316910	acm	Accueil de Loisirs Les Lilas			95480	Pierrelaye	49.00683	2.13155			
+sirene:10048330400018	creche	Marilyn Liwanag	Marilyn Magtaan (Liawanag) (Marilyn Liwanag)	17 Chemin de Pontoise	95540	Mery-sur-Oise	49.05972	2.17606			10048330400018
+sirene:10247558900028	creche	O Ptit Jade	O Ptit Jade	109 Avenue Jacques Vogt	95340	Persan	49.15360	2.27088			10247558900028
+sirene:10333127800012	creche	Apservice	Pascale Abazaj (Givry) (Apservice)	15 Avenue des Americains	77910	Varreddes	49.00125	2.92142			10333127800012
+sirene:10697431400010	creche	Royal Baby Nursery	Royal Baby Nursery (Royal Baby Nursery) (Rbn)	27 Rue de Paris	95150	Taverny	49.02197	2.23561			10697431400010
+sirene:10762573300012	acm	Faire Avec Collectif		15 Rue Notre Dame des Champs	95560	Maffliers	49.07788	2.30669			10762573300012
+sirene:10879493400019	creche	Nova Services	Lynda Zegrour (Nova Services)	8 Rue de la Boissellerie	95800	Cergy	49.04292	2.02536			10879493400019
+sirene:13078727800014	creche	Myriam Educ	Myriam Bouhejba (Myriam Educ)	6 Rue Marguerite Yourcenar	95820	Bruyeres-sur-Oise	49.15948	2.34213			13078727800014
+sirene:13185179200013	creche	Yanzo Services	Karima Sadi Korichene (Yanzo Services)	3 Rue Emile Aimond	95320	Saint-Leu-la-Foret	49.01868	2.24315			13185179200013
+sirene:30321381300015	social	Mjc la Fabrique 95 (Mjc la Fabrique 95)		7 Place du Petit Martroy	95300	Pontoise	49.05085	2.09658			30321381300015
+sirene:30524151500066	social	Fed Dep Mjc & Aep du Val d Oise (Fdmjc)		C/O Hotel de Ville Pl du Trente Aout	95550	Bessancourt	49.03848	2.21700			30524151500066
+sirene:31531062300022	social	Mjc Maison pour Tous		Maison pour Tous 161 Rue de Paris	95380	Louvres	49.04982	2.51073			31531062300022
+sirene:31759917300026	social	Maison de Meriel Mjc		2 Parc du Chateau Blanc	95630	Meriel	49.07772	2.20214			31759917300026
+sirene:32343997600016	social	Centre Social Culturel Domontois (Cscd)		46 Rue Aristide Briand	95330	Domont	49.03650	2.33368			32343997600016
+sirene:32689277500106	acm	En Droits d'Enfance		Zone d'Activites 43 Avenue de l'Europe	95330	Domont	49.02766	2.34404			32689277500106
+sirene:32689277500122	acm	En Droits d'Enfance		43 Avenue de l'Europe	95330	Domont	49.02697	2.34435			32689277500122
+sirene:32689277500130	acm	En Droits d'Enfance		Parc d'Activites de la Gare 9 B Rue Louise Michel	95570	Bouffemont	49.04708	2.31996			32689277500130
+sirene:33255417900033	creche	Assoc pour Halte Garderie Meriel		Espace Rive Gauche Rue des Petits Pres	95630	Meriel	49.07857	2.20294			33255417900033
+sirene:34045608600016	creche	Halte Garderie Parentale		1 Rue de la Butte aux Bergers	95470	Saint-Witz	49.08728	2.57236			34045608600016
+sirene:34090753400036	creche	Les Petits Lutins	Creche Parentale les P'Tits Lutins	20 Rue Pierre Semard	95190	Goussainville	49.03621	2.45946			34090753400036
+sirene:34897525100029	creche	Multi Accueil les Marcassins		3 Rue de la Liberte	95470	Survilliers	49.09910	2.54087			34897525100029
+sirene:34897525100037	creche	Multi Accueil les Marcassins		19 Rue de la Gare	95470	Survilliers	49.09860	2.53650			34897525100037
+sirene:38108634700030	acm	Association pour l Accompagnement et la Formation des Femmes et Familles (Afavo)		40 Avenue du Martelet	95800	Cergy	49.05028	2.04003			38108634700030
+sirene:38959434200013	creche	Association le Phare		10 Rue Leon Godin	95260	Beaumont-sur-Oise	49.14006	2.28467			38959434200013
+sirene:39253425100039	creche	Les P Tits Avions Creche Escale		15 Rue de Louvres	95380	Chennevieres-les-Louvres	49.04341	2.54711			39253425100039
+sirene:40793677200042	creche	Animation Quartiers Ressources et Logist (Aquarel)		3 Rue de Bourgogne	95300	Pontoise	49.06253	2.09208			40793677200042
+sirene:41016314100014	social	Maison pour Tous (Mpt)		Mairie Rue de la Republique	95650	Boissy-l'Aillerie	49.08058	2.03593			41016314100014
+sirene:41945576100025	creche	Association  les Lutins du Vexin (Clsh)		Crh - Creche les Pitchouns 26 B Rue de la Mairie	95640	Haravilliers	49.17315	2.04206			41945576100025
+sirene:42041144900010	creche	Les Loupandises Halte-Garderie		67 Rue Jacques Prevert	95320	Saint-Leu-la-Foret	49.00890	2.24179			42041144900010
+sirene:42958303200017	creche	Le Maillon		37 Rue Francis Combe	95000	Cergy	49.04485	2.07203			42958303200017
+sirene:43278045000016	creche	Les Petites Canailles		Ecole J.de la Fontaine Rue Veuve Quatremain	95650	Boissy-l'Aillerie	49.07756	2.02752			43278045000016
+sirene:43322868100030	acm	Ecpat 360		Immeuble le Dome - Bat 6 6 Rue de la Haye	93290	Tremblay-en-France	49.01105	2.56444			43322868100030
+sirene:44781860000291	creche	Babilou Osny	Evancia (Babilou)	6 Rue Alexander Fleming	95520	Osny	49.07567	2.07388			44781860000291
+sirene:44886840600654	creche	Chaperons Rouges Saint-Mard Dammartin - Juilly - Saint-Mard	Lpcr Cat (les Petits Chaperons Rouges)	Gare de Dammartin Juilly St Mard Place de la Gare	77230	Saint-Mard	49.02986	2.69711			44886840600654
+sirene:44886840601355	creche	Les Petits Chaperons Rouges	Lpcr Cat (les Petits Chaperons Rouges)	Zacparc  Activites  Portes de Vemar Rue de la Tour Carree	95470	Vemars	49.06864	2.56030			44886840601355
+sirene:44886840601553	creche	Liveli Creches	Lpcr Cat (les Petits Chaperons Rouges)	Zone Technique Route des Anniversaires	95700	Roissy-en-France	49.01113	2.53324			44886840601553
+sirene:44886840601686	creche	Les Petits Chaperons Rouges	Lpcr Cat (les Petits Chaperons Rouges)	18-20 18 Rue des Beaux Soleils	95520	Osny	49.05334	2.06985			44886840601686
+sirene:44886840601694	creche	Les Petits Chaperons Rouges	Lpcr Cat (les Petits Chaperons Rouges)	Parc d Activites de la Gare 15 Rue Louise Michel	95570	Bouffemont	49.04362	2.32046			44886840601694
+sirene:45345601400365	creche	Creches de France	Lpcr Cdf (les Petits Chaperons Rouges)	Place du 8 Mai 1945	95500	Le Thillay	49.00259	2.47354			45345601400365
+sirene:45386817600075	creche	Association Toupty		129 Rue Desire Clement	78700	Conflans-Sainte-Honorine	49.00453	2.11467			45386817600075
+sirene:47803737700197	creche	La Maison Kangourou Pn2		16 Allee Saint Medard	77230	Saint-Mard	49.03709	2.69085			47803737700197
+sirene:47912771400018	creche	Les Coccinelles		Mr Delahaye Stephane 4 Rue Desire Martin	95270	Bellefontaine	49.09890	2.46546			47912771400018
+sirene:47918275002226	creche	Feuillete	People And Baby (Creches pour Tous Collectivites)	9 Avenue Morere	95250	Beauchamp	49.01466	2.18733			47918275002226
+sirene:48344630800064	creche	Cap Enfants	Cap Enfants	10 Avenue de l'Entreprise	95800	Cergy	49.04033	2.03033			48344630800064
+sirene:49414999000157	creche	Creche Ennery Coquelicot	Lpcr Collectivites Publiques (les Petits Chaperons Rouges)	Chemin d'Une Ruelle a l'Autre	95300	Ennery	49.07935	2.10904			49414999000157
+sirene:49414999000249	creche	Creche Auvers sur Oise Dsp	Lpcr Collectivites Publiques (les Petits Chaperons Rouges)	4 Passage des Tournesols	95430	Auvers-sur-Oise	49.07042	2.17388			49414999000249
+sirene:49823351900012	creche	Babychou Cergy	Charbonnel Services	15 Rue des Pas Perdus	95800	Cergy	49.04909	2.03328			49823351900012
+sirene:51167286700013	acm	La Croix Petit - Agir pour Reussir Agpr		Maison de Quartier des Linandes Rue des Linandes Beiges	95000	Cergy	49.04372	2.06919			51167286700013
+sirene:51393986800040	creche	A Ce Soir les Enfants		24 Rue Alexandre Prachay	95300	Pontoise	49.04959	2.09955			51393986800040
+sirene:51485428000021	creche	Petits Patapons		247 Rue de l'Ambassadeur	78700	Conflans-Sainte-Honorine	49.01316	2.09023			51485428000021
+sirene:51485428000047	creche	Petits Patapons		18 Rue Roger Salengro	95580	Margency	49.00269	2.29148			51485428000047
+sirene:51505686900024	creche	Micro Creche les Petits Multiens	Graines de Nos Villages	12 Rue de la Fontaine	77139	Puisieux	49.06566	2.91516			51505686900024
+sirene:52217363200012	creche	Trankiladom		15 Rue des Pas Perdus	95800	Cergy	49.04909	2.03328			52217363200012
+sirene:52843018400028	creche	O P'Tits Coeurs		103 Rue Aristide Briand	95330	Domont	49.03827	2.33001			52843018400028
+sirene:52857022903751	creche	Les Petits Chaperons Rouges	Lpcr Groupe (les Petits Chaperons Rouges)	13 Rue Stephane Charbonnier	95300	Pontoise	49.04787	2.09348			52857022903751
+sirene:53162700800026	creche	Au Pays des Enfants (Ape)		1 Etage Gauche 11 Chemin des Marais	95330	Domont	49.03492	2.33067			53162700800026
+sirene:75100916800012	creche	Au Pays des Enfants	Mon Bebe d'Or (au Pays des Enfants)	1 Er Etage 11 Chemin des Marais	95330	Domont	49.03492	2.33067			75100916800012
+sirene:75164720700016	creche	Association l'Etoile (Ass)		20 Rue Carnot	95690	Nesles-la-Vallee	49.11746	2.18129			75164720700016
+sirene:75177850700010	creche	Le Val Fleury Lapin Blanc		3 Rue Pasteur	95650	Boissy-l'Aillerie	49.07316	2.02911			75177850700010
+sirene:75193739200015	creche	La Joie des Chouchous		19 B Avenue de Paris	95290	L'Isle-Adam	49.11118	2.22310			75193739200015
+sirene:75193739200023	creche	La Joie des Chouchous		20 Rue Carnot	95690	Nesles-la-Vallee	49.11746	2.18129			75193739200023
+sirene:75193739200031	creche	La Joie des Chouchous		13 Rue Berlioz	95430	Butry-sur-Oise	49.08993	2.20406			75193739200031
+sirene:75193739200049	creche	La Joie des Chouchous		7 Rue des Paquerettes	95660	Champagne-sur-Oise	49.14159	2.24442			75193739200049
+sirene:75292220300019	social	Association Socio Culturelle Portuguaise		Maison de Quartier des Linandes Pl des Linandes	95000	Cergy	49.04372	2.06919			75292220300019
+sirene:77567230601078	social	Centre Social	Animation Loisirs Famil Action Sociale (Alfa)	Carre Ste Honorine Rue des Peupliers	95150	Taverny	49.01044	2.20871			77567230601078
+sirene:78584712000066	acm	Ass Departementale des Francas du Val d'Oise		Locaux Associatifs de la Lanterne 10 Avenue du Jour	95800	Cergy	49.04484	2.03143			78584712000066
+sirene:78589300900015	social	Maison des Jeunes et de la Culture (Mjc)		1 Rue Pasteur	95340	Persan	49.15139	2.27637			78589300900015
+sirene:78589841200016	creche	Ass des Familles de Pontoise Cordeliers		2 Rue Rodin	95300	Pontoise	49.05704	2.09491			78589841200016
+sirene:78897553000023	creche	Au Village de Nounours		239 Boulevard des Aviateurs Allies	95610	Eragny	49.01521	2.09207			78897553000023
+sirene:78897553000056	creche	Au Village de Nounours		2 Rue Sebastien Delagrange	95000	Neuville-sur-Oise	49.01752	2.05742			78897553000056
+sirene:78897553000072	creche	Au Village de Nounours		43 Rue d'Epluches	95310	Saint-Ouen-l'Aumone	49.05838	2.12522			78897553000072
+sirene:78897553000080	creche	Au Village de Nounours		187 Avenue Roger Guichard	95610	Eragny	49.02555	2.09745			78897553000080
+sirene:78897553000098	creche	Au Village de Nounours		10 Chemin de la Princesse	95000	Neuville-sur-Oise	49.01667	2.07854			78897553000098
+sirene:78897553000106	creche	Au Village de Nounours		212 Rue de l'Ambassadeur	95610	Eragny	49.01230	2.09568			78897553000106
+sirene:78921071300010	social	Institut An-Nour,Association Socio-Culturelle de la Federation Muslumane de Cergy		Maison de Quartier Cergy St Christophe 12 Allee des Petits Pains	95800	Cergy	49.04751	2.03443			78921071300010
+sirene:79236322800018	creche	Au Pays des Enfants - les Galopins		11 Chemin des Marais	95330	Domont	49.03492	2.33067			79236322800018
+sirene:80089508801582	creche	Les Abeilles	Microbaby	Zone du Vert Galant 1 Avenue de l'Eguillette	95310	Saint-Ouen-l'Aumone	49.04859	2.12532			80089508801582
+sirene:80089508801939	creche	Les Libellules	Microbaby	1 B Avenue de l'Eguillette	95310	Saint-Ouen-l'Aumone	49.04859	2.12532			80089508801939
+sirene:80315127300015	creche	Amilou	Amilou (Amilou)	5 Rue Ferrie	95300	Ennery	49.06931	2.11809			80315127300015
+sirene:81068522200053	creche	Assadia Idf 3		69 Rue Pierre Butin	95300	Pontoise	49.04931	2.09666			81068522200053
+sirene:81076967900020	creche	La Vallee des Loupiots		34 B Route de Pontoise	95540	Mery-sur-Oise	49.05935	2.16504			81076967900020
+sirene:81076967900038	creche	La Vallee des Loupiots		23 B Rue Francois Mitterrand	95430	Auvers-sur-Oise	49.07432	2.16280			81076967900038
+sirene:81080234800013	creche	Les Amis de Lily	Les Amis de Lily (les Amis de Lily)	11 B Avenue Michel Poniatowski	95290	L'Isle-Adam	49.11568	2.22934			81080234800013
+sirene:81109854000248	creche	Les Explorateurs de Montigny-les-Cormeilles	Crecheo	4 Rue Simone Veil	95370	Montigny-les-Cormeilles	49.00513	2.19581			81109854000248
+sirene:81938069200015	creche	Kiamondoudou		39 Rue des Voltigeurs	95520	Osny	49.06695	2.07278			81938069200015
+sirene:81952475200469	creche	Microstars	Microstars	5 Rue de la Cigale	77280	Othis	49.07169	2.66922			81952475200469
+sirene:81952475200477	creche	Microstars		1 B Allee des Inventions	95000	Cergy	49.04213	2.07557			81952475200477
+sirene:82181277300264	creche	Plume Asnieres sur Oise	Plume (Plume Levallois)	1 Che de l Atelier	95270	Asnieres-sur-Oise	49.13428	2.36147			82181277300264
+sirene:82251384200010	creche	La Marelle		50 Avenue Roger Salengro	95250	Beauchamp	49.01376	2.19531			82251384200010
+sirene:82480339900016	creche	Coccinelle et Pissenlit SARL (Cep)		Centre Commercial des Arcades Rue du General de Gaulle	95620	Parmain	49.10592	2.20532			82480339900016
+sirene:82905281000027	creche	Kangourou Kids	Raoudis (Kangourou Kids)	12-14 12 Rue des Chauffours	95000	Cergy	49.04078	2.07877			82905281000027
+sirene:82923425100066	creche	Les Colories		124 T Av Carnot	78700	Conflans Sainte Honorine	49.00433	2.09372			82923425100066
+sirene:82923425100355	creche	Les Colories de Cormeilles	Les Colories	4 Allee des Terres Rouges	95830	Cormeilles-en-Vexin	49.10963	2.02247			82923425100355
+sirene:82923425100363	creche	Les Colories de Pontoise	Les Colories	12 Rue Eric de Martimprey	95300	Pontoise	49.04575	2.08997			82923425100363
+sirene:83061861700013	social	Centre Social le Refuge		13 Rue David Tabakoff	95190	Goussainville	49.03763	2.46953			83061861700013
+sirene:83088594300027	creche	Les Petits Pirates	Les Petits Pirates	26 Rue Charles de Gaulle	77440	Congis-sur-Therouanne	49.00939	2.97349			83088594300027
+sirene:83174338000014	creche	La Cabane des P'Tits Pandas	La Cabane des Lutins (la Cabane des P'Tits Pandas)	7 Rue de la Croix Vigneron	95160	Montmorency	49.00462	2.32241			83174338000014
+sirene:83174338000022	creche	La Cabane des P'Tits Pandas	La Cabane des Lutins (la Cabane des P'Tits Pandas)	8-10-Eragny Parc   Immeuble Colorado 8 Rue Rosa Luxemburg	95610	Eragny	49.02588	2.10552			83174338000022
+sirene:83174338000030	creche	La Cabane des P'Tits Pandas	La Cabane des Lutins (la Cabane des P'Tits Pandas)	185 Rue Aristide Briand	78700	Conflans-Sainte-Honorine	49.00825	2.09090			83174338000030
+sirene:83174338000048	creche	La Cabane des P'Tits Pandas	La Cabane des Lutins (la Cabane des P'Tits Pandas)	Bat Westminster 12 Rue Rosa Luxemburg	95610	Eragny	49.02651	2.10671			83174338000048
+sirene:83174338000055	creche	La Cabane des P'Tits Pandas	La Cabane des Lutins (la Cabane des P'Tits Pandas)	16 Rue Ampere	95300	Pontoise	49.04592	2.07687			83174338000055
+sirene:83774846600062	creche	Lpc St Leu la Foret	Lpc Val d'Oise (Lpc le Lac)	62 Rue du General de Gaulle	95320	Saint-Leu-la-Foret	49.01600	2.24465			83774846600062
+sirene:83774846600112	creche	Lpc Taverny	Lpc Val d'Oise (Lpc le Lac)	3 Rue des Ecoles	95150	Taverny	49.01115	2.20498			83774846600112
+sirene:84151001900026	creche	Le Jardin des Coccinelles	Aglm (le Jardin des Coccinelles)	41 Rue Colette	95310	Saint-Ouen-l'Aumone	49.05522	2.13000			84151001900026
+sirene:84151001900034	creche	Le Jardin des Coccinelles	Aglm (le Jardin des Coccinelles)	27 Rue du Gros Murger	95220	Herblay-sur-Seine	49.02432	2.11804			84151001900034
+sirene:84151001900042	creche	Le Jardin des Coccinelles	Aglm (le Jardin des Coccinelles)	Parc Vidichri Bat 9 18 Boulevard de la Paix	95800	Cergy	49.05319	2.02955			84151001900042
+sirene:84982752200038	creche	Montessori Neokids Asnieres-sur-Oise	Neokids 78	1 Rue de l'Atelier	95270	Asnieres-sur-Oise	49.13458	2.36182			84982752200038
+sirene:85098900500028	creche	La Cabane des P'Tits Dodis	La Cabane des P'Tits Dodis (la Cabane des P'Tits Dodis)	10 Rue Francoise Dolto	77230	Dammartin-en-Goele	49.06723	2.68199			85098900500028
+sirene:87806724800012	creche	La Teranga des Cherubins	Teranga (la Teranga des Cherubins)	3 Rue des Bleuets	95520	Osny	49.05867	2.05233			87806724800012
+sirene:88298543500040	creche	Montessori Nounou	Samira Lorne (Montessori Nounou)	Residence du Plein Air 1 44 Rue Desire Clement	78700	Conflans-Sainte-Honorine	49.00061	2.11039			88298543500040
+sirene:88519167600018	creche	L'Eveil des Tout Petits	L'Eveil des Tout Petits (l'Eveil des Tout Petits)	22 Avenue Victor Hugo	95630	Meriel	49.07556	2.20124			88519167600018
+sirene:88852426100011	creche	Ouchly Services	Lynda Ouchene (Ouchly Services)	Chez Mr Ouchene Lounes 23 Avenue des Amandiers	95350	Saint-Brice-sous-Foret	49.00095	2.36092			88852426100011
+sirene:89198662200027	creche	Micro Creche les P'Tits Oursons		6 Rue Ronsard	77230	Dammartin-en-Goele	49.06446	2.68439			89198662200027
+sirene:89198662200035	creche	Les P'Tits Oursons	Micro Creche les P'Tits Oursons	9 Rue Jean Jacques Rousseau	77230	Dammartin-en-Goele	49.06384	2.68630			89198662200035
+sirene:89198662200043	creche	Les P'Tits Oursons	Micro Creche les P'Tits Oursons	58 Rue Jean Mermoz	77178	Saint-Pathus	49.08264	2.78570			89198662200043
+sirene:89231255400033	creche	Graine de Vie		9 Allee de la Loire	77178	Saint-Pathus	49.06609	2.80442			89231255400033
+sirene:89298641500032	creche	Nounou Chou  At Home	Laeticia Barclais (Nounou Chou  At Home)	1 Impasse des Grouettes	95610	Eragny	49.02226	2.09446			89298641500032
+sirene:89454481600016	acm	Mosaicc Plus		15 Rue Gustave Eiffel	95190	Goussainville	49.02252	2.46682			89454481600016
+sirene:89491626100031	creche	Assadia	Vayssiric (Assadia)	69 Rue Pierre Butin	95300	Pontoise	49.04931	2.09666			89491626100031
+sirene:89773334100027	acm	Pole Parentalite		1 Rue des Chateaux Saint-Sylvere	95000	Cergy	49.03025	2.07642			89773334100027
+sirene:89795573800017	creche	Les Petits Pandas d'Osny		Centre Commercial Leclerc Chemin des Hayettes	95520	Osny	49.06637	2.09068			89795573800017
+sirene:90803783100025	creche	La Maison Bleue	La Maison Bleue - Pontoise	Quartier Bossut Mail de la Cavalerie	95300	Pontoise	49.04115	2.08565			90803783100025
+sirene:90852577700029	creche	La Cabane d'Alya		6 Rue de la Sablonniere	77139	Etrepilly	49.03604	2.92996			90852577700029
+sirene:90963056800048	creche	Micro Creche les Crocos		50 Rue de Maincourt	77230	Longperrier	49.05250	2.66092			90963056800048
+sirene:91015142200011	creche	Hissez Haut Petite Enfance		Lot N 42 - Village-Expo Villapolis Chemin de Courcelles	95650	Puiseux-Pontoise	49.06206	2.00181			91015142200011
+sirene:91164918400015	creche	Baby'S Pirates	Baby'S Pirates (Baby'S Pirates)	Lot 13 a 2 Rue de la Belle Etoile Lot 13 a -	77230	Longperrier	49.04617	2.66278			91164918400015
+sirene:91164918400031	creche	Baby'S Jones	Baby'S Pirates (Baby'S Pirates)	Lot 13 B 2 Rue de la Belle Etoile	77230	Longperrier	49.04617	2.66278			91164918400031
+sirene:91326580700010	creche	Au Royaume des Reves	Au Royaume des Reves (au Royaume des Reves)	6 Impasse des Cytises	77178	Oissery	49.07432	2.82430			91326580700010
+sirene:91409416400011	creche	Lu et Compagnie	Lu et Compagnie (Lu et Compagnie)	5 Rue Aristide Briand	95440	Ecouen	49.02013	2.38149			91409416400011
+sirene:91509143300010	creche	Les P'Tits Grains de Folie	Les P'Tits Grains de Folie (les P'Tits Grains de Folie)	69 Rue de la Fontaine	95270	Seugy	49.11876	2.39044			91509143300010
+sirene:91860197200014	creche	Aide aux Fonctions Support des Entreprises	Anne-Nelly Kodjia (Aide aux Fonctions Support des Entreprises)	16 Place Rude	95300	Pontoise	49.05829	2.09356			91860197200014
+sirene:91953577300023	creche	Le P'Tit Jardin d'Eden		11 T Rue Bergeret	95290	Isle Adam	49.11247	2.22014			91953577300023
+sirene:92014361700016	creche	Plupy et Ses Amis		8 Avenue de Copenhague	95380	Louvres	49.05218	2.49888			92014361700016
+sirene:92522386900015	creche	Confiez-Nous	Cdming.Serv (Confiez-Nous)	12 Rue du Beffroi	95260	Beaumont-sur-Oise	49.14227	2.28679			92522386900015
+sirene:92900971000021	creche	La Cabane des Explorateurs	La Cabane des Explorateurs	Bat 1 18 Boulevard de la Paix	95800	Cergy	49.05319	2.02955			92900971000021
+sirene:93185207300028	creche	Babilou Cergy la Constellation	Babilou Cergy	18 Avenue des Beguines	95800	Cergy	49.05116	2.03276			93185207300028
+sirene:93224919600027	creche	SAS les Boutchous		5 Rue du Rapporteur	95310	Saint-Ouen-l'Aumone	49.04182	2.14490			93224919600027
+sirene:93353027100016	acm	Residence Pavillon de l'Esperance		86 Rue de la Republique	95370	Montigny-les-Cormeilles	49.00081	2.20601			93353027100016
+sirene:93534599100019	creche	Fati	Fatma Mamlouk (Fati)	2 Rue Francoise Sagan	77230	Dammartin-en-Goele	49.06440	2.67847			93534599100019
+sirene:93951284400019	creche	Arya Mobilite	Christian Tawi (Arya Mobilite)	15 Square de la Garenne	95500	Gonesse	49.00042	2.42344			93951284400019
+sirene:94936557100049	creche	Clamand		20 Rue Abel Gance	95340	Bernes-sur-Oise	49.16311	2.29619			94936557100049
+sirene:95213963200014	creche	Les Cherubins de Goussainville	C&Tj (les Cherubins de Goussainville) (C&Tj)	25 Grande Rue	95460	Ezanville	49.03073	2.36217			95213963200014
+sirene:98102628900026	creche	Rf Services	Ferroudja Ramdane (Rf Services)	2 Rue des Grands Champs	95380	Louvres	49.05519	2.50681			98102628900026
+sirene:98321758900016	creche	Djamalo Services	Assetou Diabate (Djamalo Services)	1 Rue des Plants Pourpres	95000	Cergy	49.03069	2.08121			98321758900016
+sirene:98439287800018	creche	12 Sneakers	Lyce Milandou (12 Sneakers)	103 Rue des Chenes Mauves	95000	Cergy	49.03965	2.07059			98439287800018
+sirene:98881656700016	creche	Francilia (les Cosmonautes)		62 Rue de Paris	95400	Villiers-le-Bel	49.00752	2.38355			98881656700016
+sirene:99048332300012	creche	Nid'Anges	Louloucreche Beaumont (Nid'Anges)	1 B Rue Nationale	95260	Beaumont-sur-Oise	49.14240	2.28512			99048332300012
+sirene:99993414400018	creche	Tiphaine Masala Lema	Tiphaine Masala Lema (Tiphaine Masala Lema)	72 B Rue Danielle Casanova	95260	Beaumont-sur-Oise	49.13908	2.29652			99993414400018
 uai:0600039S	ecole	Ecole élémentaire Victor Duruy		1 bis rue LEON JOUHAUX	60100	Creil	49.25607	2.48366	03 44 64 02 47	ce.0600039S@ac-amiens.fr	
 uai:0600073D	ecole	Ecole élémentaire le Vieux Lavoir		43 rue des Ceramistes	60390	Auneuil	49.36975	2.00074	03 44 47 79 57	ce.0600073D@ac-amiens.fr	
 uai:0600075F	ecole	Ecole élémentaire des Larris		37 rue de Gournay	60390	Auteuil	49.34089	2.08760	03 44 48 92 56	ce.0600075F@ac-amiens.fr	

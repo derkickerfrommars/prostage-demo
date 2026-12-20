@@ -1,4 +1,4 @@
-finess:520000027	hopital	Centre Hospitalier de Chaumont	Centre Hospitalier de Chaumont	2 R Jeanne d'Arc	52014	Chaumont Cedex	48.12187	5.13891	03 25 30 70 30		26520004800014
+finess:520000027	hopital	Centre Hospitalier de Chaumont	Centre Hospitalier de Chaumont	2 R Jeanne d'Arc	52014	Chaumont	48.12187	5.13891	03 25 30 70 30		26520004800014
 finess:520000035	hopital	Hopital Local	Hopital de Joinville	34 R de la Pitie	52300	Joinville	48.43822	5.13693	03 25 04 30 30		26520006300013
 finess:520000456	hopital	Cmp-Cattp Jean Bodel - CH Haute-Marne	CH de la Haute-Marne	R de la Pitie	52300	Joinville	48.43812	5.13690	03 25 04 46 76		26520512000305
 finess:520001918	handicap_adultes	FAM Saint Blin APEI de l'Aube	APEI Aube	33 Rte d'Humberville	52700	St Blin	48.27211	5.41127	03 25 02 13 70		77555526100384
@@ -31,7 +31,7 @@ finess:520005695	domicile	Service Aide et Accompagnement a Domicile Familles Mcv
 finess:520005737	domicile	Saa ADMR Chaumont Est	Federation ADMR 52	30 R du Commandant Hugueny	52000	Chaumont	48.11575	5.14492	06 83 35 01 56		93105510700011
 finess:520005745	domicile	Saa ADMR Chaumont Ouest	Federation ADMR 52	30 R du Commandant Hugueny	52000	Chaumont	48.11575	5.14492	06 85 02 25 66		92995181200015
 finess:520005927	protection	Dispositif d'Accueil de Mineurs Non Accompagnes	Fondation Lucy Lebon	30 Av de la Republique	52000	Chaumont	48.10292	5.14431	03 25 04 20 58		78047960600284
-finess:520780214	hopital	Centre Medico Chirurgical Chaumont le Bois	SA Ctre Medico Chir le Bois	17 Av des Etats Unis	52001	Chaumont Cedex	48.11964	5.14198	08 25 16 34 34		84722002700019
+finess:520780214	hopital	Centre Medico Chirurgical Chaumont le Bois	SA Ctre Medico Chir le Bois	17 Av des Etats Unis	52001	Chaumont	48.11964	5.14198	08 25 16 34 34		84722002700019
 finess:520780396	ehpad	EHPAD Felix Grelot	Maison de Retraite	6 R Felix Grelot	52800	Nogent	48.02683	5.34807	03 25 02 09 40		26520011300016
 finess:520780404	handicap_enfants	IME Val de Suize	Ugecam Nord-Est	R de la Quellemele	52000	Chaumont	48.07807	5.13846	03 25 32 04 73		42427340700116
 finess:520780438	ehpad	EHPAD Pougny	Maison de Retraite	4 R Pougny	52270	Doulaincourt Saucourt	48.32326	5.20481	03 25 94 61 65		26520007100016
@@ -50,7 +50,7 @@ finess:520782160	handicap_enfants	Institut d'Education Sensorielle Joseph Creuss
 finess:520782939	hopital	Unite de Soins de Longue Duree CH de Chaumont	Centre Hospitalier de Chaumont	18 R Chenevieres	52000	Riaucourt	48.17840	5.15175	03 25 30 71 39		26520004800071
 finess:520783002	domicile	Service de Soins Infirmiers a Domicile	Assoc les Violettes Berges de la Meuse	63 R du Faubourg de France	52150	Bourmont Entre Meuse et Mo	48.19892	5.58515	03 25 01 17 54		34079509500033
 finess:520783150	ehpad	EHPAD de Bourmont	C.C.a.S. Bourmont Meus Mouz	3 R du Stade	52150	Bourmont Entre Meuse et Mo	48.20001	5.58671	03 25 01 02 28		20008284000022
-finess:520783341	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Centre Hospitalier de Chaumont	2 R Jeanne d'Arc	52014	Chaumont Cedex	48.12187	5.13891	03 25 30 70 36		26520004800097
+finess:520783341	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Centre Hospitalier de Chaumont	2 R Jeanne d'Arc	52014	Chaumont	48.12187	5.13891	03 25 30 70 36		26520004800097
 finess:520783531	hopital	Centre Medico-Psychologique Gabriel Pertat	CH de la Haute-Marne	4 R des Ursulines	52300	Joinville	48.44405	5.13697	03 25 94 10 11		26520512000313
 finess:520783820	domicile	SAAD Aide a Domicile en Milieu Rural d'Andelot	Federation ADMR 52	87 R Division Leclerc	52700	Andelot Blancheville	48.24369	5.29914	03 25 01 96 82		32849855500049
 finess:520783846	domicile	SAAD Aide a Domicile en Milieur Rural du Bassigny	Federation ADMR 52	57 R Gouriere	52240	Clefmont	48.09832	5.50697	03 25 32 16 38		33055694500054
@@ -62,18 +62,18 @@ finess:520784083	domicile	Service de Soins Infirmiers a Domicile	Maison de Retra
 finess:520784133	hopital	Centre Medical Maine de Biran	CH de la Haute-Marne	1 Av Marc Chagall	52000	Chaumont	48.09928	5.15348	03 25 02 60 00		26520512000107
 finess:520784208	domicile	Service de Soins Infirmiers a Domicilie	Hopital de Joinville	34 R de la Pitie	52300	Joinville	48.43822	5.13693	03 25 04 30 44		26520006300039
 finess:520784463	handicap_enfants	Ets Polyhandicapes les Cyclades	Ugecam Nord-Est	R de la Quellemelle	52000	Chaumont	48.07807	5.13846	03 25 32 04 73		42427340700116
-finess:540000023	hopital	Centre Hospitalier Saint Charles de Toul	Centre Hospitalier Saint Charles Toul	1 Crs Raymond Poincare	54201	Toul Cedex	48.67571	5.88684	03 83 62 20 20		26540018400015
-finess:540000213	handicap_enfants	Institut Medico-Educatif Georges Finance	Aeim	4 Av Jf Kennedy	54202	Toul Cedex	48.69401	5.89706	03 83 43 06 56		77561559400030
+finess:540000023	hopital	Centre Hospitalier Saint Charles de Toul	Centre Hospitalier Saint Charles Toul	1 Crs Raymond Poincare	54201	Toul	48.67571	5.88684	03 83 62 20 20		26540018400015
+finess:540000213	handicap_enfants	Institut Medico-Educatif Georges Finance	Aeim	4 Av Jf Kennedy	54202	Toul	48.69401	5.89706	03 83 43 06 56		77561559400030
 finess:540002631	ehpad	EHPAD Ste Sophie	Etab Public Communal de Thiaucourt	2 R Henri Poulet	54470	Thiaucourt Regnieville	48.95533	5.86688	03 83 81 90 04		26540017600011
 finess:540004082	handicap_adultes	Etablissement d'Accueil Non Medicalise Personnes Handicapees	Caps	5 R du Cimetiere	54470	Thiaucourt Regnieville	48.95622	5.86151	03 83 84 23 30		
 finess:540004819	protection	MECS Sepad la Chaumiere Vilcey	Ass les Amis de la Chaumiere	Sq Jeanne Hermann	54700	Vilcey sur Trey	48.93493	5.97310	03 83 83 13 13		78337319400019
 finess:540004983	residence	Foyer de Personnes Agees Crosmarie Allée de la Louviere	CCAS  de Toul	115 All de la Louviere	54200	Toul	48.66991	5.88530	03 83 43 08 90		26540038200023
 finess:540005170	residence	Foyer de Personnes Agees Docteur Douzain	CCAS  de Toul	Crs Raymond Poincare	54200	Toul	48.67440	5.88642	03 83 43 08 73		26540038200031
 finess:540006418	residence	Residence Andre Picquot	CCAS  de Toul	Quai de la Glaciere	54200	Toul	48.67729	5.89508	03 83 43 23 63		26540038200049
-finess:540006608	ehpad	Maison de Retraite du CH de Toul	Centre Hospitalier Saint Charles Toul	R l'Hopital Militaire	54201	Toul Cedex	48.67701	5.88766	03 83 62 20 20		26540018400031
+finess:540006608	ehpad	Maison de Retraite du CH de Toul	Centre Hospitalier Saint Charles Toul	R l'Hopital Militaire	54201	Toul	48.67701	5.88766	03 83 62 20 20		26540018400031
 finess:540007275	domicile	SSIAD Dependant du GCSMS Grandir Veillir Pays de Colombey	GCSMS Grandir Vieillir Pays Colombey	4 R de la Gare	54170	Colombey les Belles	48.52894	5.89495	03 83 52 80 32		87974381300021
 finess:540008356	domicile	Service de Soins Inf a Domicile Assoc Toulois Nord Familial	Ass le Toulois-Nord Familial	11 R Carnot	54200	Royaumeix	48.77728	5.87075	03 83 62 87 23		78335623100010
-finess:540008364	hopital	Unite de Soins de Longue Duree CH Toul	Centre Hospitalier Saint Charles Toul	R Hopital Militaire	54201	Toul Cedex	48.67701	5.88766	03 83 62 20 20		26540018400072
+finess:540008364	hopital	Unite de Soins de Longue Duree CH Toul	Centre Hospitalier Saint Charles Toul	R Hopital Militaire	54201	Toul	48.67701	5.88766	03 83 62 20 20		26540018400072
 finess:540010824	protection	Remm Unite d'Accueil et d'Orientation de Toul	Direction des Solidarites	3 R Capitaine Marechal	54200	Toul	48.67177	5.88475	03 83 40 16 57		22540001901536
 finess:540012408	handicap_adultes	Etablissement d'Accueil Non Medicalise Personnes Handicapes	Caps	R du Bas Moulin	54470	Thiaucourt Regnieville	48.95732	5.86574	03 83 84 23 30		26540150500200
 finess:540012994	ehpad	EHPAD les Grands Jardins (GCSMS)	GCSMS Grandir Vieillir Pays Colombey	4 R de la Gare	54170	Colombey les Belles	48.52894	5.89495	03 83 52 84 00		87974381300013
@@ -96,22 +96,22 @@ finess:540026465	protection	Maison d'Enfants a Caractere Social de Foug	Associat
 finess:540026473	protection	Service Educatif de Placement a Domicile	Association Realise	651 R Guy Pernin	54200	Toul	48.69963	5.91033	07 61 01 09 31		77561537000621
 finess:540026663	domicile	SAAD Maison Ages & Vie	SAS Avs Besancon (Ages & Vie)	1 R de la Gare	54119	Domgermain	48.64563	5.83559	07 56 02 39 53		
 finess:540027018	domicile	SAAD 02 Toul	02 Toul	1 Pl de la Republique	54200	Toul	48.67262	5.89178			88380230800014
-finess:540027620	handicap_enfants	Unite d'Enseignement Elementaire Autisme	Aeim	53 R Albert Denis	54202	Toul Cedex	48.66896	5.88247			
+finess:540027620	handicap_enfants	Unite d'Enseignement Elementaire Autisme	Aeim	53 R Albert Denis	54202	Toul	48.66896	5.88247			
 finess:540028727	domicile	Service a Domicile Vitaliance Toul	SAS Vitalliance	27 Av du Marechal Foch	54200	Toul	48.67216	5.87865	03 52 15 12 93		45105338302858
-finess:550000038	hopital	Centre Hospitalier  Saint-Charles de Commercy	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy Cedex	48.76053	5.58773	03 29 91 63 00		26550003300013
-finess:550000178	hopital	Polyclinique du Parc	Polyclinique du Parc	53 Rte de Behonne	55005	Bar le Duc Cedex	48.78701	5.16567	03 29 79 58 58		48672014700033
+finess:550000038	hopital	Centre Hospitalier  Saint-Charles de Commercy	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy	48.76053	5.58773	03 29 91 63 00		26550003300013
+finess:550000178	hopital	Polyclinique du Parc	Polyclinique du Parc	53 Rte de Behonne	55005	Bar le Duc	48.78701	5.16567	03 29 79 58 58		48672014700033
 finess:550000202	hopital	Centre Hospitalier Sainte-Anne de Saint-Mihiel	Centre Hospitalier Verdun/Saint Mihiel	Pl Jean Berain	55300	St Mihiel	48.88935	5.54063	03 29 91 81 81	secretariatdirection@ch-verdun.fr	
 finess:550000210	ehpad	EHPAD Vallee de la Meuse - Site Vaucouleurs	EHPAD Vallée de la Meuse	3 Voi Romaine	55140	Vaucouleurs	48.60555	5.66382	03 29 89 20 33		20006649600015
 finess:550000251	hopital	CH Bar-le-Duc Fains-Veel Site Fains-Veel	CH de Bar-le-Duc Fains-Veel	36 R de Bar	55000	Fains Veel	48.78996	5.13277	03 29 76 86 86		26550002500209
-finess:550000434	hopital	CH de Bar-le-Duc Fains-Veel Site de Bar-le-Duc	CH de Bar-le-Duc Fains-Veel	1 Bd d'Argonne	55012	Bar le Duc Cedex	48.78486	5.16500	03 29 45 88 88		26550002500019
+finess:550000434	hopital	CH de Bar-le-Duc Fains-Veel Site de Bar-le-Duc	CH de Bar-le-Duc Fains-Veel	1 Bd d'Argonne	55012	Bar le Duc	48.78486	5.16500	03 29 45 88 88		26550002500019
 finess:550000608	protection	Maison d'Enfants a Caractere Social Ferrette	Seisaam	113 R de St Mihiel	55000	Bar le Duc	48.77456	5.17768	03 29 77 12 15		20008438200213
 finess:550000673	handicap_adultes	Site Eclate de l'ESAT des Islettes - Seisaam	Seisaam	4 R du Port	55000	Bar le Duc	48.77861	5.15525	03 29 88 23 06		20008438200304
 finess:550000798	protection	Maison d'Enfants a Caractere Social Bousmard	Seisaam	1 R Carnot	55300	St Mihiel	48.88940	5.54365	03 29 89 29 61		20008438200221
-finess:550000814	handicap_enfants	Centre d'Accueil pour Polyhandicapes	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy Cedex	48.76053	5.58773	03 29 91 63 00		26550003300070
+finess:550000814	handicap_enfants	Centre d'Accueil pour Polyhandicapes	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy	48.76053	5.58773	03 29 91 63 00		26550003300070
 finess:550000848	protection	Maison de l'Enfance	Seisaam	2 Pl Nazareth	55000	Bar le Duc	48.76916	5.15648	03 29 79 07 22		20008438200171
 finess:550000889	protection	Maison de l'Enfance	Seisaam	20 R des Capucins	55200	Commercy	48.76092	5.59176	03 29 46 75 26		20008438200197
 finess:550001028	handicap_adultes	Maison Accueil Specialisee les Pleiades a Commercy Jb Thiery	Association Jean-Baptiste Thiery	1 R du Terme du Vin	55200	Commercy	48.75749	5.57820	03 29 90 49 80		34841773400046
-finess:550001648	handicap_enfants	SESSAD Professionnel - Seisaam	Seisaam	20 R Bradfer	55012	Bar le Duc Cedex	48.76965	5.17071	03 29 45 73 77		20008438200494
+finess:550001648	handicap_enfants	SESSAD Professionnel - Seisaam	Seisaam	20 R Bradfer	55012	Bar le Duc	48.76965	5.17071	03 29 45 73 77		20008438200494
 finess:550001739	handicap_enfants	SESSAD Professionnel de l'IME	ADAPEI de la Meuse	Rte de Neuville	55800	Vassincourt	48.80457	5.03116	03 29 45 04 87		77561659200199
 finess:550001838	handicap_enfants	SESSAD Professionnel de l'ITEP	Association l'Avenir Montplonne		55000	Montplonne	48.68871	5.16933	03 29 45 04 87		
 finess:550002232	ehpad	EHPAD Saint-Charles  a  Gondrecourt le Chateau	EHPAD Saint Charles Gondrecourt	6 R du Panorama	55130	Gondrecourt le Chateau	48.51028	5.50680	03 29 89 63 80		26550005800044
@@ -130,7 +130,7 @@ finess:550003248	handicap_enfants	Centre d'Action Medico Sociale Precoce du Sud 
 finess:550003289	domicile	Service de Soins Infirmiers a Dom de la Vallee de la Meuse	EHPAD Vallée de la Meuse	3 Voi Romaine	55140	Vaucouleurs	48.60555	5.66382	03 29 91 31 96		
 finess:550003305	domicile	SAAD ADMR Ligny en Barrois	Federation ADMR de la Meuse	5 R de Strasbourg	55500	Ligny en Barrois	48.68835	5.32420	03 29 78 17 62		78340930300030
 finess:550003313	domicile	SAAD ADMR Remberval	Federation ADMR de la Meuse	11 R Raymond Poincare	55260	Pierrefitte sur Aire	48.89832	5.33059	03 29 78 06 01		32121268000029
-finess:550003321	hopital	Unite de Soins de Longue Duree les Cepages Bar le Duc	CH de Bar-le-Duc Fains-Veel	1 Bd d'Argonne	55012	Bar le Duc Cedex	48.78486	5.16500	03 29 45 88 06		26550002500100
+finess:550003321	hopital	Unite de Soins de Longue Duree les Cepages Bar le Duc	CH de Bar-le-Duc Fains-Veel	1 Bd d'Argonne	55012	Bar le Duc	48.78486	5.16500	03 29 45 88 06		26550002500100
 finess:550003453	handicap_adultes	Foyer d'Accueil Medicalise Res J.Fontaine Site Vassincourt	ADAPEI de la Meuse	Rte de Neuville	55800	Vassincourt	48.80457	5.03116	03 29 78 58 15		77561659200090
 finess:550003461	handicap_adultes	ESAT les Jardins de Vassincourt	ADAPEI de la Meuse	Rte de Neuville	55800	Vassincourt	48.80457	5.03116	03 29 78 58 03		77561659200074
 finess:550003479	handicap_adultes	Etablissement et Service d'Aide par le Travail de Bar le Duc	ADAPEI de la Meuse	55 R du Port	55000	Bar le Duc	48.78081	5.15336	03 29 45 73 52		77561659200082
@@ -141,8 +141,8 @@ finess:550003792	handicap_enfants	Institut Therapeutique Educatif et Pedagogique
 finess:550003826	residence	Residence Autonomie au Temps des Cerises	CCAS  de Commercy	34 R Edmond Morelle	55200	Commercy	48.75777	5.59055	03 29 91 08 33		26550031400025
 finess:550003883	domicile	Service de Soins Infirmiers a Domicile	CIAS Bar le Duc - Sud Meuse	1 All Henriot du Coudray	55000	Bar le Duc	48.78115	5.17327	03 56 75 00 02		20003407200070
 finess:550004063	handicap_enfants	Service Educ. Spec. et Soins a Domic. Enfts Trisom et Autres	Federation des APAJH	4 Espace Theuriet	55000	Bar-le-Duc	48.77429	5.16433	03 29 45 30 37	sessadapajh55@gmail.com	78457968203058
-finess:550004618	ehpad	EHPAD du CH de Commercy	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy Cedex	48.76053	5.58773	03 29 91 63 00		26550003300021
-finess:550004626	hopital	Unite de Soins de Longue Duree du CH de Commercy	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy Cedex	48.76053	5.58773	03 29 91 63 12		26550003300039
+finess:550004618	ehpad	EHPAD du CH de Commercy	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy	48.76053	5.58773	03 29 91 63 00		26550003300021
+finess:550004626	hopital	Unite de Soins de Longue Duree du CH de Commercy	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy	48.76053	5.58773	03 29 91 63 12		26550003300039
 finess:550004634	ehpad	EHPAD Sainte Anne - Saint Mihiel	Centre Hospitalier Verdun/Saint Mihiel	2 Pl Jean Berain.	55300	St Mihiel	48.88950	5.54064	03 29 91 81 81		20003978200061
 finess:550004725	domicile	SAAD ADMR Vaucouleurs	Federation ADMR de la Meuse	2 R de la Rochelle	55140	Vaucouleurs	48.60153	5.66563	03 29 89 27 36		30948126500036
 finess:550004816	domicile	SAAD ADMR Vigneulles	Federation ADMR de la Meuse	25 R Raymond Poincare	55210	Vigneulles les Hattonchate	48.98105	5.70349	03 29 90 60 20		78341512800017
@@ -163,17 +163,17 @@ finess:550005599	residence	EHPA Residence la Vigne	Assoc Locale ADMR la Vigne	6 
 finess:550005615	ehpad	Residence les Melezes	Colisee Residences 2	26 R de la Piscine	55000	Bar le Duc	48.77195	5.18060	03 29 45 50 60		91008221300059
 finess:550005656	domicile	Service Soins Infirmiers a Domicile Ancerville	Federation ADMR de la Meuse	7 R Jean Bourgeois	55170	Ancerville	48.63517	5.01472	03 29 75 38 11		38839533700024
 finess:550005706	handicap_enfants	Institut Medico-Educatif	ADAPEI de la Meuse	Rte de Neuville	55800	Vassincourt	48.80457	5.03116	03 29 78 50 63	ime-vassincourt@adapei-meuse.fr	77561659200025
-finess:550005847	domicile	Service Soins Infirmiers a Domicile	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy Cedex	48.76053	5.58773	03 29 91 63 00		26550003300062
+finess:550005847	domicile	Service Soins Infirmiers a Domicile	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55205	Commercy	48.76053	5.58773	03 29 91 63 00		26550003300062
 finess:550005862	handicap_adultes	Maison d'Accueil Specialisee de Commercy	Centre Hospitalier St-Charles Commercy	1 R Henri Garnier	55200	Commercy	48.76053	5.58773	03 29 91 63 00		26550003300054
 finess:550005896	domicile	Service de Soins Infirmiers a Domicile de St Mihiel	Centre Hospitalier Verdun/Saint Mihiel	Pl Jean Berain	55300	St Mihiel	48.88935	5.54063	03 29 91 81 81		20003978200038
 finess:550005961	handicap_enfants	SESSAD Bar le Duc - Seisaam	Seisaam	20 R Bradfer	55000	Bar le Duc	48.76965	5.17071	03 29 45 73 77		20008438200437
 finess:550006001	residence	Marpa la Vigne Seguin Dammarie sur Saulx	Association Marpa la Vigne Seguin	2 Che des Gendarmes	55500	Dammarie sur Saulx	48.59365	5.24338	03 29 45 36 28		51384250000029
 finess:550006225	hopital	Hopital de Jour Cattp Cmp Enfants de Ligny en Barrois	CH de Bar-le-Duc Fains-Veel	95 R Leroux	55500	Ligny en Barrois	48.69087	5.31891	03 29 77 05 71		26550002500225
 finess:550006290	handicap_enfants	Service Educat Spec et Soins a Domicile Bar le Duc - Avenir	Association l'Avenir Montplonne	20 R Bradfer	55000	Bar le Duc	48.76965	5.17071	03 29 45 04 87		
-finess:550006316	handicap_enfants	IME Epdams 55 la Federation	Seisaam	All Francoise Dolto	55012	Bar le Duc Cedex	48.79121	5.15752	03 29 45 12 31		20008438200361
+finess:550006316	handicap_enfants	IME Epdams 55 la Federation	Seisaam	All Francoise Dolto	55012	Bar le Duc	48.79121	5.15752	03 29 45 12 31		20008438200361
 finess:550006324	handicap_adultes	Foyer d'Accueil Specialise de Bar-le-Duc	Seisaam	13 R de la Marechale	55000	Bar le Duc	48.77179	5.16234	03 29 45 58 70		20008438200080
 finess:550006332	handicap_enfants	ITEP de Bar le Duc Association Avenir	Association l'Avenir Montplonne	54 R de Begarennes	55000	Fains Veel	48.78661	5.14048	06 71 57 49 99		
-finess:550006340	ehpad	EHPAD les Cepages Bar le Duc	CH de Bar-le-Duc Fains-Veel	1 Bd d'Argonne	55012	Bar le Duc Cedex	48.78486	5.16500	03 29 45 88 06		26550002500134
+finess:550006340	ehpad	EHPAD les Cepages Bar le Duc	CH de Bar-le-Duc Fains-Veel	1 Bd d'Argonne	55012	Bar le Duc	48.78486	5.16500	03 29 45 88 06		26550002500134
 finess:550006357	ehpad	EHPAD les Eaux Vives de Triaucourt	Les Nouvelles Eaux Vives	20 Voi de Beaulieu	55250	Seuil d Argonne	48.98313	5.06004	03 29 46 71 20		92521914900026
 finess:550006373	ehpad	EHPAD les Eaux Vives de Perrefitte-sur-Aire	Les Nouvelles Eaux Vives	21 Rue du Moulin	55260	Pierrefitte sur Aire	48.90179	5.32884	03 29 79 50 80		92521914900067
 finess:550006407	handicap_adultes	Foyer d'Accueil Medicalise de Bar-le-Duc - Seisaam	Seisaam	13 R de la Marechale	55000	Bar le Duc	48.77179	5.16234	03 29 45 58 70		20008438200148
@@ -192,8 +192,8 @@ finess:550007777	domicile	SAAD ADMR Revyduc	Federation ADMR de la Meuse	5 R Sain
 finess:550007850	protection	Assistance Educative en Milieu Ouvert Renforce Avec Hebt	Fondation Action Enfance	68 Che de Curmont	55000	Bar le Duc	48.78219	5.18753	03 29 46 46 90		42843366800152
 finess:550007975	domicile	SAAD Adhap Services Commercy	SAS Nt Lorraine Champagne Service	18 Av Stanislas	55200	Commercy	48.76257	5.59011	03 29 89 65 64		48106159600070
 finess:550008684	handicap_enfants	Kairos - Accueil de Repit	ADAPEI de la Meuse	Rue du Lieutenant Vasseur	55000	Bar-le-Duc	48.76513	5.17481			
-finess:880000054	hopital	CH Intercommunal de l'Ouest Vosgien Site Neufchateau	Chi de l' Ouest Vosgien	1280 Av de la Division Leclerc	88307	Neufchateau Cedex	48.36908	5.70815	03 29 94 80 00		20003308200013
-finess:880000070	hopital	Centre Hosp Intercommunal de l'Ouest Vosgien Site de Vittel	Chi de l' Ouest Vosgien	191 Av Maurice Barres	88804	Vittel Cedex	48.20610	5.94838	03 29 05 88 88		20003308200021
+finess:880000054	hopital	CH Intercommunal de l'Ouest Vosgien Site Neufchateau	Chi de l' Ouest Vosgien	1280 Av de la Division Leclerc	88307	Neufchateau	48.36908	5.70815	03 29 94 80 00		20003308200013
+finess:880000070	hopital	Centre Hosp Intercommunal de l'Ouest Vosgien Site de Vittel	Chi de l' Ouest Vosgien	191 Av Maurice Barres	88804	Vittel	48.20610	5.94838	03 29 05 88 88		20003308200021
 finess:880000187	hopital	Hopital Local de Lamarche	Hopital Local de Lamarche	4 R de Bellune	88320	Lamarche	48.06935	5.78029	03 29 09 50 28		26880019000012
 finess:880001706	ehpad	EHPAD Justine Pernot	Association Habitat et Humanisme Soin	12 R du Moulinot	88300	Neufchateau	48.36066	5.69114	03 29 95 00 35		42157582000491
 finess:880003348	handicap_adultes	Etablissement d'Accueil Non Medicalise le Chaneau	ADAPEI 88	Rte de Valaincourt	88170	Chatenois	48.30588	5.83519	03 29 95 00 40		77571736600287
@@ -218,7 +218,7 @@ finess:880781166	ehpad	Maison de Retraite Raynald Merlin de Dommartin-sur-Vraine
 finess:880781174	ehpad	Maison de Retraite Saint Simon de Liffol le Grand	Maison Retraite Liffol le Grand	1 Che Derrieres la Ville	88350	Liffol le Grand	48.32054	5.58482	03 29 06 65 54		26880006700012
 finess:880783139	ehpad	EHPAD du Centre Hospitalier Intercommunal de l'Ouest Vosgien	Chi de l' Ouest Vosgien	241 R Soeur Catherine	88800	Vittel	48.20172	5.95043	03 29 05 83 90		20003308200039
 finess:880783246	ehpad	EHPAD du Val de Meuse	Chi de l' Ouest Vosgien	151 R Roger Laurent	88300	Neufchateau	48.37036	5.71077	03 29 94 82 00		20003308200096
-finess:880784285	handicap_adultes	Centre d'Aide par le Travail de Neufchateau	Reseau Accomp Adultes Deficients Intel	2 R 5eme Regiment des Hussards	88303	Neufchateau Cedex	48.35489	5.69439	03 29 94 03 75		26880116400099
+finess:880784285	handicap_adultes	Centre d'Aide par le Travail de Neufchateau	Reseau Accomp Adultes Deficients Intel	2 R 5eme Regiment des Hussards	88303	Neufchateau	48.35489	5.69439	03 29 94 03 75		26880116400099
 finess:880784319	domicile	Service de Soins Infirmiers a Domicile Utml  Contrex	VYV 3 Est	25 All Georges Guynemer	88140	Contrexeville	48.19024	5.88228	03 29 08 53 46		77561553700492
 finess:880785282	handicap_adultes	Foyer d'Accueil Medicalise Episome	Episome	85 R de Seuilly	88410	Monthureux sur Saone	48.02293	5.96335	03 29 09 03 53		26880120600056
 finess:880785423	hopital	Hopital de Jour pour Adultes a Neufchateau	Centre Hospitalier de Ravenel	8 Pl Carriere	88300	Neufchateau	48.35518	5.69775	03 29 06 13 33		26880084400147

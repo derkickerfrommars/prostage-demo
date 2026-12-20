@@ -106,6 +106,9 @@ export const phase = (p, jour = aujourdhui()) => (jour < p.debut ? 'avant' : jou
 
 /* ---------- Distance à vol d'oiseau ---------- */
 
+// Durée acceptable en transports en commun, en minutes.
+export const TRAJET_MAX = 75;
+
 export function distance(a, b) {
   if (a?.lat == null || b?.lat == null) return null;
   const r = Math.PI / 180;

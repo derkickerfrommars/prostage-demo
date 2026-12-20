@@ -1,5 +1,5 @@
-finess:220000012	hopital	Centre Hospitalier Yves le Foll	CH de Saint Brieuc Paimpol Treguier	10 R Marcel Proust	22023	St Brieuc Cedex 1	48.49278	-2.74891	02 96 01 71 23		26220009000013
-finess:220000095	hopital	Ghre- Site Dinan Rene Pleven	Groupe Hospitalier Rance Emeraude	74 R Chateaubriand	22101	Dinan Cedex	48.44446	-2.04732	02 99 21 21 21		26350005000210
+finess:220000012	hopital	Centre Hospitalier Yves le Foll	CH de Saint Brieuc Paimpol Treguier	10 R Marcel Proust	22023	St Brieuc	48.49278	-2.74891	02 96 01 71 23		26220009000013
+finess:220000095	hopital	Ghre- Site Dinan Rene Pleven	Groupe Hospitalier Rance Emeraude	74 R Chateaubriand	22101	Dinan	48.44446	-2.04732	02 99 21 21 21		26350005000210
 finess:220000145	handicap_enfants	Centre d'Action Medico Sociale Precoce	Epsms Ar Goued	20 R du Vau Meno	22000	St Brieuc	48.52350	-2.78658	02 96 76 77 77		20007681800059
 finess:220000194	hopital	Centre de Readaptation de Reeducation Fonctionnelle Plemet	CH du Centre Bretagne	49 R de Bodiffe	22210	Plemet	48.17165	-2.59656	02 96 66 31 31		26561343000114
 finess:220000319	hopital	Clinique la Cerisaie	Clinique la Cerisaie	53 R de l'Atlantique	22950	Tregueux	48.47660	-2.73331	02 96 71 31 00		33468638300012
@@ -8,24 +8,24 @@ finess:220000335	handicap_enfants	Dispositirf d'Accompagnement Medico Social  le
 finess:220000350	handicap_adultes	Foyer Bel Orient	ADAPEI Nouelles Cotes d'Armor	13 R Pierre Lemaitre	22600	Hemonstoir	48.15631	-2.83310	02 96 25 03 18		77556888400487
 finess:220000384	handicap_enfants	Dispositif Integre Medico-Educatif les Mauriers	Epsms Ar Goued	Saint Quihouet	22940	Plaintel	48.43100	-2.79129	02 96 32 16 03		20007681800075
 finess:220000392	handicap_enfants	Dispositif Medico Educatif Belna	Epms Belna	119 Bel Air	22210	Plemet	48.16002	-2.58767	02 96 25 76 23		26220509900019
-finess:220000418	handicap_enfants	Dispositif Enfance Saint Brieuc - IME Guy Corlay	ADAPEI Nouelles Cotes d'Armor	24 R Francois Menez	22001	St Brieuc Cedex 1	48.50558	-2.76877	02 96 78 86 40		77556888400446
+finess:220000418	handicap_enfants	Dispositif Enfance Saint Brieuc - IME Guy Corlay	ADAPEI Nouelles Cotes d'Armor	24 R Francois Menez	22001	St Brieuc	48.50558	-2.76877	02 96 78 86 40		77556888400446
 finess:220000426	handicap_enfants	Dispositif d'Accompagnement Medico-Educatif du Valais	Ozea	3 R des Champs au Duc	22000	St Brieuc	48.52187	-2.72602	02 96 68 10 50		98912936600021
 finess:220000434	handicap_enfants	Dispositif Integre Sensoriel  Jacques Cartier	Epsms Ar Goued	20 R du Vau Meno	22000	St Brieuc	48.52350	-2.78658	02 96 58 58 49		20007681800018
 finess:220000442	handicap_enfants	Ditep 22 - Site Saint Brieuc	Association Pep Bretill'Armor	66 Bd Pasteur	22000	St Brieuc	48.52043	-2.75005	02 96 78 19 00		84514164700238
 finess:220000467	hopital	Institut Medicalisé de Plancoet	SAS Emeis Cliniques	12 R Marie Paule Salonne	22130	Plancoet	48.52394	-2.23216	02 96 84 37 37		30116075000339
 finess:220000475	hopital	Centre Soins de Suite les Chatelets	Mutualite Bretagne Sanitaire et Social	6 R du Bois Joli	22440	Ploufragan	48.47040	-2.80427	02 96 76 11 00		77786382000562
-finess:220000483	hopital	Chcb Site Loudeac	CH du Centre Bretagne	R de la Chesnaie	22606	Loudeac Cedex	48.17974	-2.75272	02 96 25 32 25		26561343000023
+finess:220000483	hopital	Chcb Site Loudeac	CH du Centre Bretagne	R de la Chesnaie	22606	Loudeac	48.17974	-2.75272	02 96 25 32 25		26561343000023
 finess:220000491	handicap_enfants	Centre pour Deficients Visuels	Association Voir Ensemble	13 Rue du Jeu de Paume	22400	Lamballe-Armor	48.46949	-2.51991	02 96 31 82 87		77566441000583
 finess:220000525	ehpad	EHPAD la Residence du Fougeray	Maison de Retraite Pub. Aut. Caulnes	Che de Corseul	22350	Caulnes	48.29828	-2.15660	02 96 83 92 27		26220003300021
 finess:220000533	ehpad	EHPAD Saint Thomas de Villeneuve	Hospitalite Saint Thomas de Villeneuve	1 le Chauchix St Leonard	22510	Moncontour de Bretagne	48.35846	-2.63454	02 96 69 30 30	contact@moncontour.hstv.fr	77738078300079
-finess:220000566	hopital	Centre Hospitalier du Penthievre et du Poudouvre Site Lambal	CH du Penthievre et du Poudouvre	13 R du Jeu de Paume	22405	Lamballe Cedex	48.46949	-2.51991	02 96 50 15 07		20003476700018
+finess:220000566	hopital	Centre Hospitalier du Penthievre et du Poudouvre Site Lambal	CH du Penthievre et du Poudouvre	13 R du Jeu de Paume	22405	Lamballe	48.46949	-2.51991	02 96 50 15 07		20003476700018
 finess:220000574	hopital	Centre Hospitalier du Penthievre et du Poudouvre Sitequintin	CH du Penthievre et du Poudouvre	8 R de la Corderie	22800	Quintin	48.40727	-2.91682	02 96 79 66 66		20003476700133
-finess:220000590	hopital	Centre Helio Marin	Altygo	17 R du Docteur Abel Violette	22193	Plerin Cedex	48.54543	-2.72623	02 96 73 21 02		77741755100044
-finess:220000616	hopital	Centre Hospitalier St Jean de Dieu	Fondation Saint Jean de Dieu	Av Saint Jean de Dieu	22101	Dinan Cedex	48.45097	-2.05564	02 96 87 18 00		33843952400012
+finess:220000590	hopital	Centre Helio Marin	Altygo	17 R du Docteur Abel Violette	22193	Plerin	48.54543	-2.72623	02 96 73 21 02		77741755100044
+finess:220000616	hopital	Centre Hospitalier St Jean de Dieu	Fondation Saint Jean de Dieu	Av Saint Jean de Dieu	22101	Dinan	48.45097	-2.05564	02 96 87 18 00		33843952400012
 finess:220002398	ehpad	EHPAD Giblaine	CH du Penthievre et du Poudouvre	R Abbe Giblaine	22130	Crehen	48.54460	-2.21690	02 96 50 15 00		20003476700091
 finess:220002547	ehpad	Résidence le Connétable	Association le Connetable	Ville Goudelin	22100	Dinan	48.44657	-2.05392	02 96 87 64 64		77736476100026
-finess:220002612	handicap_adultes	Esatco Site du Pays de Loudeac	ADAPEI Nouelles Cotes d'Armor	R Chateaubriand	22604	Loudeac Cedex	48.18594	-2.77123	02 96 66 83 20		77556888400206
-finess:220002687	handicap_enfants	Institut Medico Educatif Saint Bugan	ADAPEI Nouelles Cotes d'Armor	R de la Rabine	22604	Loudeac Cedex	48.18756	-2.77039	02 96 66 81 20		77556888400065
+finess:220002612	handicap_adultes	Esatco Site du Pays de Loudeac	ADAPEI Nouelles Cotes d'Armor	R Chateaubriand	22604	Loudeac	48.18594	-2.77123	02 96 66 83 20		77556888400206
+finess:220002687	handicap_enfants	Institut Medico Educatif Saint Bugan	ADAPEI Nouelles Cotes d'Armor	R de la Rabine	22604	Loudeac	48.18756	-2.77039	02 96 66 81 20		77556888400065
 finess:220002737	protection	L'Envol - la Gentilhommière	Association  l'Envol	9 R Saint Vincent de Paul	22440	Ploufragan	48.49549	-2.78475	02 96 94 05 48		77745909000026
 finess:220002745	handicap_adultes	Foyer de Vie les Grands Rochers	ADAPEI Nouelles Cotes d'Armor	Le Grand Clos	22100	Quevert	48.46380	-2.07394	02 96 87 33 77		77556888400461
 finess:220003842	protection	MECS Beauvallon - Service Exterieur	Association Beauvallon	19 R du Sergent le Mee	22000	St Brieuc	48.50746	-2.74785	02 96 94 52 96		30591742900030
@@ -43,12 +43,12 @@ finess:220004121	residence	Residence le Pavillon	CCAS Quintin	9 R des 14 Portes	
 finess:220004139	ehpad	Maison de Retraite Montbareil a Saint-Brieuc	Hospitalite Saint Thomas de Villeneuve	16 R Notre-Dame	22000	St Brieuc	48.51573	-2.76726	02 96 62 73 00		77738078300236
 finess:220004154	ehpad	Maison de Retraite le Cosquer a le Quillio	Association Jean Marie de la Mennais		22460	Le Quillio	48.24092	-2.88432	02 96 56 33 88		44441154000016
 finess:220004162	handicap_adultes	Foyer l'Albatros	ADAPEI Nouelles Cotes d'Armor	4 Av du Havre	22000	St Brieuc	48.51888	-2.73404	02 96 61 91 10		77556888400164
-finess:220004170	handicap_adultes	Foyer Residence Cadelac	ADAPEI Nouelles Cotes d'Armor	8 R des Romains	22603	Loudeac Cedex	48.17353	-2.76555	02 96 28 60 48		77556888400495
+finess:220004170	handicap_adultes	Foyer Residence Cadelac	ADAPEI Nouelles Cotes d'Armor	8 R des Romains	22603	Loudeac	48.17353	-2.76555	02 96 28 60 48		77556888400495
 finess:220004196	handicap_adultes	Esatco Site du Pays de Saint Brieuc	ADAPEI Nouelles Cotes d'Armor	25 R des Chatelets	22440	Ploufragan	48.46825	-2.79514	02 96 94 12 06		77556888400156
 finess:220004204	handicap_adultes	Esatco Site du Pays de Dinan	ADAPEI Nouelles Cotes d'Armor	Ld les Pifaudais	22100	Quévert	48.46474	-2.08406	02 96 87 33 33		77556888400115
 finess:220004238	protection	Cdef 22 Sava	Conseil Departemental Cotes d'Armor	105 R Bagot	22000	St Brieuc	48.51408	-2.78446	02 96 01 54 50		22220001600277
 finess:220004253	handicap_enfants	Centre Adaptpation Psycho Motrice Institut Medico Educatif	Association Quatre Vaulx les Mouettes	R des 4 Vaulx	22380	St Cast le Guildo	48.59409	-2.22894	02 96 41 04 61		37791974100019
-finess:220004261	handicap_enfants	Centre d'Action Medico-Sociale Precoce	Epsms Ar Goued	23 R du Vau Meno	22070	St Brieuc Cedex 3	48.52382	-2.78731	02 96 01 51 51		20007681800042
+finess:220004261	handicap_enfants	Centre d'Action Medico-Sociale Precoce	Epsms Ar Goued	23 R du Vau Meno	22070	St Brieuc	48.52382	-2.78731	02 96 01 51 51		20007681800042
 finess:220004287	handicap_adultes	Foyer de Vie Ty Coat	ADAPEI Nouelles Cotes d'Armor	10 R Alphonse Daudet	22000	St Brieuc	48.50989	-2.74762	02 96 61 25 71		77556888400453
 finess:220004345	protection	Cdef 22 Centre Parental	Conseil Departemental Cotes d'Armor	105 R Bagot	22000	St Brieuc	48.51408	-2.78446	02 96 01 55 34		22220001600194
 finess:220004352	ehpad	Residence du Petit Bily	CCAS Plancoet	13 R Francis Cade	22130	Plancoet	48.52468	-2.23451	02 96 84 39 50		26220062900026
@@ -77,15 +77,15 @@ finess:220005227	domicile	SAD Aide et Soins CIAS Saint Brieuc Armor Agglomeratio
 finess:220005268	ehpad	EHPAD Ma Maison Petites Soeurs des Pauvres	Ma Maison Petites Soeurs des Pauvres	56 R de Brest	22100	Dinan	48.45267	-2.05832	02 96 39 85 44		34007859100013
 finess:220005417	ehpad	Maison de Retraite le Cedre	Hospitalite Saint Thomas de Villeneuve	4 R de la Corderie	22000	St Brieuc	48.51516	-2.77101	02 96 33 08 20		77738078300244
 finess:220005474	ehpad	Residence Saint Joseph	Mutualite Bretagne Retraite	R du Chanoine Dagorn	22580	Plouha	48.67498	-2.92996	02 96 22 55 00		39760780500181
-finess:220005524	ehpad	Maison de Retraite Pax	Association Coallia	16 R de Lehon	22108	Dinan Cedex	48.45211	-2.04277	02 96 39 25 35		77568030901718
+finess:220005524	ehpad	Maison de Retraite Pax	Association Coallia	16 R de Lehon	22108	Dinan	48.45211	-2.04277	02 96 39 25 35		77568030901718
 finess:220005581	ehpad	Maison de Retraite Joachim Fleury	Association Joachim Fleury	27 R de la Barriere	22250	Broons	48.31959	-2.26354	02 96 84 78 09		45403852200016
 finess:220005797	handicap_adultes	MAS les Sorbiers	ADAPEI Nouelles Cotes d'Armor	4 Imp des Sorbiers	22120	Hillion	48.49758	-2.66094	02 96 32 31 30		77556888400073
-finess:220006456	hopital	USLD Site CH Lamballe	CH du Penthievre et du Poudouvre	13 R du Jeu de Paume	22405	Lamballe Cedex	48.46949	-2.51991	02 96 50 15 07		20003476700026
+finess:220006456	hopital	USLD Site CH Lamballe	CH du Penthievre et du Poudouvre	13 R du Jeu de Paume	22405	Lamballe	48.46949	-2.51991	02 96 50 15 07		20003476700026
 finess:220006464	ehpad	EHPAD de Quintin	CH du Penthievre et du Poudouvre	8 R de la Corderie	22800	Quintin	48.40727	-2.91682	02 96 79 66 66		20003476700141
-finess:220006472	hopital	Ghre - USLD les Malorines	Groupe Hospitalier Rance Emeraude	R Chateaubriand	22101	Dinan Cedex	48.45049	-2.04732	02 99 21 21 21		26350005000236
-finess:220006498	ehpad	EHPAD de Lamballe	CH du Penthievre et du Poudouvre	13 R du Jeu de Paume	22405	Lamballe Cedex	48.46949	-2.51991	02 96 50 15 07		20003476700034
-finess:220006506	ehpad	Chcb Site EHPAD Loudeac	CH du Centre Bretagne	R de la Chesnaie	22606	Loudeac Cedex	48.17974	-2.75272	02 96 25 32 10		26561343000080
-finess:220006597	ehpad	EHPAD les Capucins Centre Hospitalier de Saint-Brieuc	CH de Saint Brieuc Paimpol Treguier	17 R des Capucins	22027	St Brieuc Cedex 1	48.51236	-2.77190	02 96 01 74 46		26220009000104
+finess:220006472	hopital	Ghre - USLD les Malorines	Groupe Hospitalier Rance Emeraude	R Chateaubriand	22101	Dinan	48.45049	-2.04732	02 99 21 21 21		26350005000236
+finess:220006498	ehpad	EHPAD de Lamballe	CH du Penthievre et du Poudouvre	13 R du Jeu de Paume	22405	Lamballe	48.46949	-2.51991	02 96 50 15 07		20003476700034
+finess:220006506	ehpad	Chcb Site EHPAD Loudeac	CH du Centre Bretagne	R de la Chesnaie	22606	Loudeac	48.17974	-2.75272	02 96 25 32 10		26561343000080
+finess:220006597	ehpad	EHPAD les Capucins Centre Hospitalier de Saint-Brieuc	CH de Saint Brieuc Paimpol Treguier	17 R des Capucins	22027	St Brieuc	48.51236	-2.77190	02 96 01 74 46		26220009000104
 finess:220006696	ehpad	Maison Jeanne Guernion	Association Jeanne Guernion	22 R des Capucins	22000	St Brieuc	48.51246	-2.77037	02 96 68 52 52		31651361300018
 finess:220006712	ehpad	EHPAD l'Emeraude	CCAS St Cast le Guildo	65 Bd la Cote d'Emeraude	22380	St Cast le Guildo	48.63628	-2.26384	02 96 41 93 37		26220065200028
 finess:220006738	ehpad	EHPAD Residence la Clairiere le Mene	CCAS le Mene	R des Musiciens	22330	Le Mene	48.29825	-2.51896	02 96 34 94 22		20005436900026
@@ -104,7 +104,7 @@ finess:220007686	ehpad	Maison de Retraite Jeanne d Arc a Saint-Quay-Portrieux	Fr
 finess:220007744	ehpad	EHPAD Mutualiste les Tamaris	Mutualite Bretagne Retraite	25 R de la Noe	22750	St Jacut de la Mer	48.59595	-2.18797	02 96 27 77 97		39760780500082
 finess:220007884	ehpad	EHPAD Roger Jouan	CCAS la Motte	18 R de la Poste	22600	La Motte	48.23709	-2.73412	02 56 41 35 00		26220145200022
 finess:220008486	handicap_adultes	Esatco Site du Pays de Lamballe	ADAPEI Nouelles Cotes d'Armor	4 R la  Jeannaie	22400	Lamballe Armor	48.46729	-2.54102	02 96 50 15 50		77556888400545
-finess:220008940	domicile	SAD Aide et Soins Bretagne Centre	CH du Centre Bretagne	R de la Chesnaie	22606	Loudeac Cedex	48.17974	-2.75272	02 96 25 32 03		26561343000106
+finess:220008940	domicile	SAD Aide et Soins Bretagne Centre	CH du Centre Bretagne	R de la Chesnaie	22606	Loudeac	48.17974	-2.75272	02 96 25 32 03		26561343000106
 finess:220008999	handicap_adultes	Foyer les Quatre Vaulx	Association Quatre Vaulx les Mouettes	23 R Marie Paule Salonne	22130	Plancoet	48.52608	-2.23446	02 96 89 40 20		37791974100092
 finess:220009005	handicap_adultes	Foyer les Mauriers	Epsms Ar Goued	R de la Cote des Claies	22440	Ploufragan	48.49986	-2.77644	02 96 32 16 03		20007681800091
 finess:220009187	domicile	SAAD CIAS Leff Armor Communaute	CIAS Leff Armor Communaute	31 R de la Gare Chatelaudren	22170	Chatelaudren Plouagat	48.53772	-2.97196	02 96 79 77 77		20003172200024
@@ -113,7 +113,7 @@ finess:220009609	domicile	Service d'Aide et d'Accompagnement a Domicile	CIAS St 
 finess:220010094	protection	Centre Educ. Ker Goat Villa Printania	Association Arass	21 R des Grands Jardins	22100	Dinan	48.45540	-2.05002	02 99 88 73 80		33333790500157
 finess:220012892	ehpad	Residence les Jardins d'Erquy	SAS les Jardins d'Erquy	37 R Saint-Michel	22430	Erquy	48.63737	-2.43419	02 96 72 05 88		82349157600026
 finess:220012900	hopital	Hopital de Jour	Association Hospitaliere de Bretagne	38 R de Moncontour	22600	Loudeac	48.17904	-2.75643	02 96 25 33 44		40094447600235
-finess:220012975	handicap_enfants	Dispositif d'Education Motrice Plerin	Altygo	17 R du Docteur Abel Violette	22193	Plerin Cedex	48.54543	-2.72623	02 96 73 16 50		77741755100036
+finess:220012975	handicap_enfants	Dispositif d'Education Motrice Plerin	Altygo	17 R du Docteur Abel Violette	22193	Plerin	48.54543	-2.72623	02 96 73 16 50		77741755100036
 finess:220013205	handicap_adultes	Etablissement d'Accueil Non Medicalise le Kornog	Hospitalite Saint Thomas de Villeneuve	1 le Chauchix St Leonard	22510	Moncontour de Bretagne	48.35846	-2.63454	02 96 69 30 30		77738078300079
 finess:220013247	handicap_adultes	Etablissement d’Accueil Non Medicalise	ADAPEI Nouelles Cotes d'Armor	25 R des Chatelets	22440	Ploufragan	48.46825	-2.79514	02 96 94 12 06		77556888400347
 finess:220013262	handicap_adultes	EANM Satra Loudeac	ADAPEI Nouelles Cotes d'Armor	8 R Beaumanoir	22600	Loudeac	48.17048	-2.74529	02 96 66 83 20		77556888400503
@@ -126,16 +126,16 @@ finess:220013593	handicap_adultes	ESAT les Ateliers de la Baie	Ozea	1 Imp des Al
 finess:220013627	ehpad	Edilys Saint Brieuc	Association Argo	8 R St Benoit	22000	St Brieuc	48.51458	-2.75943	02 96 33 69 70		35266190400131
 finess:220013643	handicap_adultes	Foyer d'Hebergement Belna	Epms Belna	R des Champs Gautier	22210	Plemet	48.17411	-2.59369	02 96 25 76 29		26220509900076
 finess:220013668	hopital	Cattp Pédopsychiatrie Armor Park	Fondation Saint Jean de Dieu	Amor Park	22400	Lamballe Armor	48.46870	-2.51715	02 96 34 71 33		75331332900025
-finess:220013718	handicap_adultes	FAM les Nouelles	ADAPEI Nouelles Cotes d'Armor	31 R des Nouelles	22194	Plerin Cedex	48.54153	-2.72183	02 96 73 29 00		77556888400917
+finess:220013718	handicap_adultes	FAM les Nouelles	ADAPEI Nouelles Cotes d'Armor	31 R des Nouelles	22194	Plerin	48.54153	-2.72183	02 96 73 29 00		77556888400917
 finess:220013734	handicap_enfants	Pmo Specialisees Deficience Visuelle (Pmo Sdv)	Association Pep Bretill'Armor	16 R de Brest	22000	St Brieuc	48.51308	-2.76845	02 96 52 12 70		84514164700170
 finess:220013742	handicap_enfants	Etablissement pour Enfans Ou Adolescents Polyhandicapes	Association Quatre Vaulx les Mouettes	Notre Dame du Guildo	22380	St Cast le Guildo	48.58000	-2.22265	02 96 41 04 61		37791974100019
-finess:220013767	handicap_enfants	Dispositif d'Accompagnement Polyhandicap	Altygo	17 R du Docteur Abel Violette	22193	Plerin Cedex	48.54543	-2.72623	02 96 73 16 50		77741755100044
+finess:220013767	handicap_enfants	Dispositif d'Accompagnement Polyhandicap	Altygo	17 R du Docteur Abel Violette	22193	Plerin	48.54543	-2.72623	02 96 73 16 50		77741755100044
 finess:220013874	residence	Residence d'Accueil Temporaire de la Sncf	Societe Nationale Sncf	1 R de Dinan	22750	St Jacut de la Mer	48.59141	-2.19159	02 96 82 53 00		55204944736638
 finess:220013890	ehpad	Residence les Chenes	CIAS Dinan Agglomeration	R des Chenes	22980	Plelan le Petit	48.43302	-2.22073	02 96 27 06 00		20001496700034
 finess:220013957	ehpad	EHPAD Bel Orient	CCAS Pledran	10 R Bel Orient	22960	Pledran	48.44477	-2.74314	02 96 64 33 76		26220077700023
 finess:220014229	handicap_adultes	EAM Residence du Coadou	Epsms Ar Goued	R des Pres Morin	22150	Ploeuc l Hermitage	48.34425	-2.76223	02 96 64 26 42		20007681800174
 finess:220014237	handicap_adultes	EANM Residence du Coadou	Epsms Ar Goued	R des Pres Morin	22150	Ploeuc l Hermitage	48.34425	-2.76223	02 96 64 26 42		20007681800174
-finess:220014245	handicap_adultes	Foyer de Vie les Nouelles	ADAPEI Nouelles Cotes d'Armor	31 R des Nouelles	22194	Plerin Cedex	48.54153	-2.72183	02 96 73 19 73		77556888400917
+finess:220014245	handicap_adultes	Foyer de Vie les Nouelles	ADAPEI Nouelles Cotes d'Armor	31 R des Nouelles	22194	Plerin	48.54153	-2.72183	02 96 73 19 73		77556888400917
 finess:220014351	hopital	Centre Medico Psychologique Infanto Juvenile	Fondation Saint Jean de Dieu	117 R de Brest	22100	Dinan	48.45086	-2.06542	02 96 39 93 81		75331332900215
 finess:220014484	handicap_enfants	Aide Acquisition de l Autonomie et Integration Scolaire	Association Voir Ensemble	La  Villeneuve Sainte Odile	22640	Plenee Jugon	48.38710	-2.37460	02 96 31 82 87		77566441000484
 finess:220014617	handicap_adultes	MAS Roc Bihan	ADAPEI Nouelles Cotes d'Armor	26 Bd Hoche	22000	St Brieuc	48.50404	-2.76412	02 96 94 25 57		77556888400412
@@ -158,7 +158,7 @@ finess:220016174	ehpad	EHPAD Eugene Gueno	CH du Penthievre et du Poudouvre	5 All
 finess:220016182	ehpad	EHPAD le Lac	CH du Penthievre et du Poudouvre	R Terre aux Morels	22440	La Meaugon	48.49885	-2.84496	02 96 76 76 90		20003476700059
 finess:220016232	handicap_adultes	MAS le Petit Clos	Association Hospitaliere de Bretagne	R de la Gare	22150	Ploeuc l Hermitage	48.34565	-2.76363	02 96 64 23 23		40094447600128
 finess:220016240	ehpad	EHPAD la Roseraie Pleneuf Val Andre	CH du Penthievre et du Poudouvre	9 All la Roseraie	22370	Pleneuf Val Andre	48.58678	-2.53454	02 96 63 17 31		20003476700109
-finess:220016539	domicile	SAD Aide et Soins ADMR 22	Federation Departementale ADMR 22	2 R Claude Bernard	22192	Plerin Cedex	48.52826	-2.76739	02 96 61 42 56		
+finess:220016539	domicile	SAD Aide et Soins ADMR 22	Federation Departementale ADMR 22	2 R Claude Bernard	22192	Plerin	48.52826	-2.76739	02 96 61 42 56		
 finess:220016828	hopital	Hopital de Jour Enfants	Association Hospitaliere de Bretagne	11 R de la Chesnaie	22600	Loudeac	48.18108	-2.75343	02 96 28 60 15		40094447600250
 finess:220017149	ehpad	EHPAD l'Horizon Bleu	CCAS Erquy	2 All Horizon Bleu	22430	Erquy	48.62969	-2.45595	02 96 63 68 58		26220091800023
 finess:220017925	handicap_adultes	MAS Ker Dihun	Association Hospitaliere de Bretagne	2 All Dulcie September	22000	St Brieuc	48.49808	-2.75742	02 96 01 21 00		40094447600136
@@ -174,9 +174,9 @@ finess:220018584	hopital	Centre Medico Psychologique  Cattp Enfants Ados Adultes
 finess:220018592	hopital	Centre Medico Psychologique Enfants et Adolescents	Fondation Saint Jean de Dieu	11 R de la Gare	22250	Broons	48.31905	-2.25528	02 96 84 65 67		
 finess:220018683	handicap_adultes	Eanmval Quiloury	Association Quatre Vaulx les Mouettes	2 R de la Fontaine	22640	Plenee Jugon	48.36368	-2.39821	02 96 31 80 80		37791974100100
 finess:220018774	handicap_adultes	EAM le Courtil de l'Ic	Altygo	19 R de la Croix Rouge	22590	Pordic	48.57474	-2.81568	02 96 32 35 32		77741755100069
-finess:220018808	handicap_enfants	Maison d'Accueil Temporaire d'Enfants Handicapes	Association Atheol	15 R des Olympiades	22403	Lamballe Cedex	48.47406	-2.49619	02 96 50 70 54		43497718700021
-finess:220018816	handicap_adultes	Accueil Temporaire Atheol MAS	Association Atheol	15 R des Olympiades	22403	Lamballe Cedex	48.47406	-2.49619	02 96 50 70 54		43497718700021
-finess:220018824	handicap_adultes	Accueil Temporaire Atheol EAM	Association Atheol	15 R des Olympiades	22403	Lamballe Cedex	48.47406	-2.49619	02 96 50 70 54		43497718700021
+finess:220018808	handicap_enfants	Maison d'Accueil Temporaire d'Enfants Handicapes	Association Atheol	15 R des Olympiades	22403	Lamballe	48.47406	-2.49619	02 96 50 70 54		43497718700021
+finess:220018816	handicap_adultes	Accueil Temporaire Atheol MAS	Association Atheol	15 R des Olympiades	22403	Lamballe	48.47406	-2.49619	02 96 50 70 54		43497718700021
+finess:220018824	handicap_adultes	Accueil Temporaire Atheol EAM	Association Atheol	15 R des Olympiades	22403	Lamballe	48.47406	-2.49619	02 96 50 70 54		43497718700021
 finess:220018832	hopital	Cmpea Cmp Lamballe	Fondation Saint Jean de Dieu	20 Pl du Champ de Foire	22400	Lamballe Armor	48.47049	-2.51691	02 96 31 20 64		
 finess:220018873	hopital	Service de Psychiatrie d'Accueil et de Liaison	Fondation Saint Jean de Dieu	10 R Marcel Proust	22000	St Brieuc	48.49278	-2.74891	02 96 01 75 04		75331332900116
 finess:220019061	hopital	SSR Geriatrique	CH de Saint Brieuc Paimpol Treguier	17 R des Capucins	22000	St Brieuc	48.51236	-2.77190	02 96 01 71 23		26220009000187
@@ -210,7 +210,7 @@ finess:220022156	handicap_adultes	EANM Satra Quatre Vaulx les Mouettes	Associati
 finess:220022321	ehpad	Accueil de Jour le Bourgneuf	Association Maison du Bourgneuf	R de Broceliande	22230	Merdrignac	48.18933	-2.41203	02 96 28 41 75		
 finess:220022388	protection	Le Samida 22	Association Coallia	6 R de la Poissonnerie	22000	St Brieuc	48.51396	-2.76216	02 96 94 52 12		
 finess:220022404	residence	EHPA Jean Marie de la Mennais	Association Montbareil	92 R de la Republique	22000	St Brieuc	48.52224	-2.72813	02 96 68 56 08		39393032600029
-finess:220022412	residence	EHPA Centre Hospitalier Lamballe	CH du Penthievre et du Poudouvre	13 R du Jeu de Paume	22405	Lamballe Cedex	48.46949	-2.51991	02 96 50 15 00		20003476700034
+finess:220022412	residence	EHPA Centre Hospitalier Lamballe	CH du Penthievre et du Poudouvre	13 R du Jeu de Paume	22405	Lamballe	48.46949	-2.51991	02 96 50 15 00		20003476700034
 finess:220022461	domicile	SAD Association Domicile Action Armor	Association Domicile Action Armor	66 Bd Arago	22000	St Brieuc	48.51923	-2.76674	02 96 94 01 49		77746149200053
 finess:220022685	handicap_enfants	Ditep 22 - Site Mermoz	Association Pep Bretill'Armor	8 R Mermoz	22000	St Brieuc	48.50705	-2.74515	02 96 78 19 09		
 finess:220022701	handicap_enfants	Ditep 22 - Site Dinan	Association Pep Bretill'Armor	12 R du Pressoir	22100	Dinan	48.45308	-2.05003	02 96 78 19 00		
@@ -242,7 +242,7 @@ finess:220023824	domicile	SAAD l'Escale	SAS l'Escale	2 Pl de la Mairie	22130	Pla
 finess:220023840	domicile	SAAD Je Vous Souhaite Bon Voyage	Je Vous Souhaite Bon Voyage	6 R du Vieux Moulin	22400	Lamballe Armor	48.46433	-2.52731	06 78 37 01 43		80880982600015
 finess:220023865	domicile	SAAD Vivre a Dom Cote de Penthievre	Vivre a Dom Cote de Penthievre	8 R de l'Eglise	22430	Erquy	48.62841	-2.46501	02 96 70 67 46		82519012700027
 finess:220024012	domicile	SAAD Eleade Plus	SAS Thara	4 Av des Combattants	22600	Loudeac	48.17655	-2.75386	02 96 28 11 22		50930416800024
-finess:220024046	protection	Cdef 22 Courteline	Conseil Departemental Cotes d'Armor	105 R Bagot	22035	St Brieuc Cedex 1	48.51408	-2.78446	02 96 62 85 57		
+finess:220024046	protection	Cdef 22 Courteline	Conseil Departemental Cotes d'Armor	105 R Bagot	22035	St Brieuc	48.51408	-2.78446	02 96 62 85 57		
 finess:220024137	residence	Residence la Clairiere	CCAS le Mene	R des Musiciens	22330	Le Mene	48.29825	-2.51896			
 finess:220024152	domicile	SAD Aide et Soins Bretagne Centre	CIAS Loudeac Bretagne Centre	4 Bd de la Gare	22600	Loudeac	48.17764	-2.75918	02 96 66 09 06		20007706300044
 finess:220024178	protection	Services Accueil le Sentier et l'Oasis	Ass Visages d'Espoir	4 R de Sevigne	22600	Loudeac	48.17397	-2.75486	09 86 71 69 68		
@@ -275,7 +275,7 @@ finess:220025902	domicile	SAAD ADMR Goelo Argoat Tregor	Federation Departemental
 finess:220025910	protection	Cent. Educ. Ker Goat - Mais. Lanvallay	Association Arass	22 R des Rochettes	22100	Lanvallay	48.44569	-2.03133			
 finess:220025944	domicile	SAAD A2micile Azae - Iffiniac	A2micile Azae	3 R de la Mousson	22100	Taden	48.46324	-2.05768			49019491700053
 finess:220025951	handicap_adultes	EAM Clair Soleil	Association Coallia	Rte des Granits	22100	Le Hingle	48.41078	-2.08266	02 96 88 08 00		77568030901700
-finess:220025969	handicap_adultes	EAM Clair Soleil - Site Dinan Pax	Association Coallia	16 R de Lehon	22108	Dinan Cedex	48.45211	-2.04277	02 96 88 08 00		77568030901718
+finess:220025969	handicap_adultes	EAM Clair Soleil - Site Dinan Pax	Association Coallia	16 R de Lehon	22108	Dinan	48.45211	-2.04277	02 96 88 08 00		77568030901718
 finess:220026017	protection	MECS Beauvallon - Tempo	Association Beauvallon	11 R Romain Rolland	22000	St Brieuc	48.49467	-2.74857			
 finess:220026025	domicile	Domitys les Jardins d'Ahna	SARL Domitys Nord Ouest	24 R du Bas Bourgneuf	22100	Dinan	48.44359	-2.04236	02 57 69 03 00		53182369800356
 finess:220026074	domicile	Saadf Domicile Action Armor	Association Domicile Action Armor	66 Bd Arago	22000	St Brieuc	48.51923	-2.76674	02 96 94 01 49		77746149200053
@@ -305,16 +305,16 @@ finess:220026892	protection	Service d'Aemo-Ih Lamballe - Dinan	Association  l'En
 finess:220026900	hopital	Crp Lamballe Cattg Adolescents et Cattg Adultes	Fondation Saint Jean de Dieu	8 R de la Garde	22400	Lamballe Armor	48.46798	-2.51880			
 finess:220026934	protection	Service d'Aemo-R	Association  l'Envol	5 Rue des Capucins	22000	Saint-Brieuc	48.51242	-2.76937			77745909000117
 finess:350000071	hopital	Hopital Arthur Gardiner Dinard	Fondation Partage et Vie	1 R Henri Dunant	35800	Dinard	48.63263	-2.06586	02 99 16 88 88		
-finess:350000147	hopital	Ghre - Site Saint Malo Broussais	Groupe Hospitalier Rance Emeraude	1 R de la Marne	35403	St Malo Cedex	48.63851	-2.00838	02 99 21 21 21		26350005000012
+finess:350000147	hopital	Ghre - Site Saint Malo Broussais	Groupe Hospitalier Rance Emeraude	1 R de la Marne	35403	St Malo	48.63851	-2.00838	02 99 21 21 21		26350005000012
 finess:350000261	ehpad	EHPAD Residence les Grands Jardins	EHPAD Residence les Grands Jardins	40 R de Romille	35360	Montauban de Bretagne	48.19934	-2.04287	02 99 06 41 32		26350026600014
-finess:350000279	hopital	Ghre - Site Rosais Cmp Cattg	Groupe Hospitalier Rance Emeraude	78 Bd du Rosais	35403	St Malo Cedex	48.62529	-2.01184	02 99 21 21 21		26350005000053
+finess:350000279	hopital	Ghre - Site Rosais Cmp Cattg	Groupe Hospitalier Rance Emeraude	78 Bd du Rosais	35403	St Malo	48.62529	-2.01184	02 99 21 21 21		26350005000053
 finess:350000451	hopital	CH Brocéliande Site St Meen le Grand	Centre Hospitalier de Broceliande	R de la Croix Duval	35290	St Meen le Grand	48.18719	-2.20256	02 99 09 88 88		20009598200076
-finess:350002044	protection	Maison d'Enfant Notre-Dame du Roc	Ass. les Amis de N.d. du Roc	Av du Chateau Hebert	35802	Dinard Cedex	48.63726	-2.07398	02 99 46 70 24		77767327800019
+finess:350002044	protection	Maison d'Enfant Notre-Dame du Roc	Ass. les Amis de N.d. du Roc	Av du Chateau Hebert	35802	Dinard	48.63726	-2.07398	02 99 46 70 24		77767327800019
 finess:350002424	ehpad	Maison de Retraite Publique Autonome	EHPAD Thomas Boursin	11 R Angele Belair	35870	Le Minihic sur Rance	48.57664	-2.00869	02 99 88 56 44		26350018300011
 finess:350002515	ehpad	Maison de Retraite Privee Conventionnee la Sagesse	Association Pleurtuit Sagesse 35	2 R de la Sagesse	35730	Pleurtuit	48.58051	-2.06219	02 99 88 41 23		77771874300027
-finess:350002697	handicap_enfants	IME la Passagere	ADAPEI les Papillons Blancs 35	Rte de la Passagere	35417	St Malo Cedex	48.60396	-2.00444	02 99 21 11 30		77559092000036
+finess:350002697	handicap_enfants	IME la Passagere	ADAPEI les Papillons Blancs 35	Rte de la Passagere	35417	St Malo	48.60396	-2.00444	02 99 21 11 30		77559092000036
 finess:350005005	protection	Foyer la Passerelle	Association Pep Bretill'Armor	10 R Jacques II	35400	St Malo	48.63465	-2.00557	02 99 81 84 25		
-finess:350005070	hopital	CH Saint Malo Hdj E Renan	Groupe Hospitalier Rance Emeraude	7 R Ernest Renan	35403	St Malo Cedex	48.64932	-2.00767	02 99 21 21 21		26350005000046
+finess:350005070	hopital	CH Saint Malo Hdj E Renan	Groupe Hospitalier Rance Emeraude	7 R Ernest Renan	35403	St Malo	48.64932	-2.00767	02 99 21 21 21		26350005000046
 finess:350005088	protection	Ker Goat Maison des Moulinais	Association Arass	14 R Brindejonc des Moulinais	35730	Pleurtuit	48.57931	-2.06290	02 99 88 85 80		33333790500124
 finess:350006599	ehpad	EHPAD Ma Maison	Petites Soeurs des Pauvres	32 R Jeanne Jugan	35400	St Malo	48.63280	-2.01734	02 99 81 96 31		34007890600013
 finess:350006623	ehpad	Residence de Broceliande	CCAS Paimpont	6 R de l'Enchanteur Merlin	35380	Paimpont	48.02260	-2.17055	02 99 07 81 22		26350198300047
@@ -322,7 +322,7 @@ finess:350006714	residence	Residence Autonomie Dupuy	CCAS Dinard	73 Av Edouard V
 finess:350006813	ehpad	EHPAD CH Broceliande la Fontaine Costard Saint Meen le Grand	Centre Hospitalier de Broceliande	10 R Louison Bobet	35290	St Meen le Grand	48.18755	-2.19122	02 99 09 88 88		
 finess:350007001	residence	Residence le Clos Breton	CCAS Pleurtuit	2 R Constant Colmay	35730	Pleurtuit	48.57701	-2.05775	02 99 88 44 63		26350214800020
 finess:350007423	handicap_adultes	ESAT Utopi Catarmor Dinard	ADAPEI les Papillons Blancs 35	72 Bd Jules Verger	35800	Dinard	48.61366	-2.07025	02 99 46 91 96		77559092000804
-finess:350007753	protection	Ker Goat - Sap - Escale Nevez Hent Mna	Association Arass	18 Av Jean Jaures	35409	St Malo Cedex	48.64837	-2.00622	02 99 40 20 51		33333790500165
+finess:350007753	protection	Ker Goat - Sap - Escale Nevez Hent Mna	Association Arass	18 Av Jean Jaures	35409	St Malo	48.64837	-2.00622	02 99 40 20 51		33333790500165
 finess:350007795	domicile	SAD Ads Cote d'Emeraude	Ads Cote d'Emeraude Dinard	6 R de la Ville Biais	35780	La Richardais	48.61434	-2.04801	02 99 16 16 16		32728356000024
 finess:350008108	protection	Maison des Bas-Sablons  Ker-Goat	Association Arass	9 Pl Bouvet	35400	St Malo	48.63707	-2.01687	02 99 81 71 12		33333790500140
 finess:350012472	residence	Residence Ernest Renan	CCAS Saint Malo	24 R Ernest Renan	35400	St Malo	48.64964	-2.00539	02 99 40 06 73		26350270000101
@@ -330,7 +330,7 @@ finess:350013181	residence	Residence les Bruyeres	CCAS Saint Meen le Grand	38 R 
 finess:350013223	domicile	Service Autonomie Plélan le Grand/Val d’Anast	Association Vivons Chez Nous	2 R Simone Veil	35380	Plelan le Grand	48.00536	-2.09658	02 99 06 90 44		37842132500036
 finess:350013454	residence	Residence Jean Xxiii	CCAS Saint Malo	50 R Jean Xxiii	35400	St Malo	48.63372	-2.01456	02 99 81 93 38	accueil-j23@monsieurvincent.asso.fr	26350270000044
 finess:350013629	hopital	Ghre - USLD la Briantais	Groupe Hospitalier Rance Emeraude	7 Che du Vau Garni	35400	St Malo	48.62310	-2.00975	02 99 21 21 21		26350005000061
-finess:350013637	ehpad	EHPAD la Briantais Ghre	Groupe Hospitalier Rance Emeraude	7 Che du Vau Garni	35403	St Malo Cedex	48.62310	-2.00975	02 99 81 60 40		26350005000079
+finess:350013637	ehpad	EHPAD la Briantais Ghre	Groupe Hospitalier Rance Emeraude	7 Che du Vau Garni	35403	St Malo	48.62310	-2.00975	02 99 81 60 40		26350005000079
 finess:350029963	handicap_adultes	Residence le Phare	ADAPEI les Papillons Blancs 35	28 Rue de l'Etrier	35400	Saint-Malo	48.63865	-2.00040	02 99 19 55 65		77559092000879
 finess:350030987	ehpad	EHPAD au Bon Accueil	CCAS Iffendic	1 R de l'Hippodrome	35750	Iffendic	48.12994	-2.03814	02 99 09 76 30		26350347600024
 finess:350031761	ehpad	Residence Arthur Gardiner	Fondation Partage et Vie	55 R des Vergers	35800	Dinard	48.63162	-2.06729	02 99 16 88 50		43997564000426
@@ -341,10 +341,10 @@ finess:350034955	domicile	Service d'Aide et d'Accompagnement a Domicile	CCAS la 
 finess:350035077	domicile	SAAD CCAS Pleurtuit	CCAS Pleurtuit	8 R de Dinan	35730	Pleurtuit	48.57900	-2.05890	02 99 88 41 13		26350214800038
 finess:350039426	handicap_adultes	Foyer de Vie Argoat	ADAPEI les Papillons Blancs 35	11 Pl du Roi St Judicael	35380	Paimpont	48.01893	-2.17447	02 99 07 81 17		77559092000390
 finess:350039442	ehpad	KORIAN Villa la Balneaire	SAS Medica France	Pl Paul Crolard	35800	Dinard	48.63168	-2.05753	02 99 16 95 50		34117411801253
-finess:350039590	handicap_enfants	Etablissement pour Enfants Polyhandicapes	ADAPEI les Papillons Blancs 35	Rte de la Passagere	35417	St Malo Cedex	48.60396	-2.00444	02 99 21 11 30		77559092000036
+finess:350039590	handicap_enfants	Etablissement pour Enfants Polyhandicapes	ADAPEI les Papillons Blancs 35	Rte de la Passagere	35417	St Malo	48.60396	-2.00444	02 99 21 11 30		77559092000036
 finess:350040127	handicap_adultes	EAM Goanag	Etablissement Public Autonome Goanag	R de la Croix Duval	35290	St Meen le Grand	48.18719	-2.20256	02 99 09 84 00		20000733400010
 finess:350042123	ehpad	KORIAN le Solidor	SAS Medica France	2 All des Jardins de Ste Anne	35400	St Malo	48.63263	-2.01530	02 99 19 56 00		34117411801261
-finess:350042255	protection	Centre Parental le Goeland	Association le Goéland	22 Av Jean Jaures	35417	St Malo Cedex	48.64842	-2.00443	02 99 56 72 07		77777429000046
+finess:350042255	protection	Centre Parental le Goeland	Association le Goéland	22 Av Jean Jaures	35417	St Malo	48.64842	-2.00443	02 99 56 72 07		77777429000046
 finess:350043204	domicile	SAD Broceliande	Federation Departementale ADMR	19 R Beaudouin	35360	Montauban de Bretagne	48.19884	-2.04963	02 99 06 60 26		31368104100031
 finess:350043477	domicile	Service Autonomie Plélan le Grand/Val d’Anast	Federation Departementale ADMR	2 R Simone Veil	35380	Plelan le Grand	48.00536	-2.09658	02 99 06 96 97		37887150300066
 finess:350043642	domicile	SAD Broceliande	Federation Departementale ADMR	4 R de Merdrignac	35290	St Meen le Grand	48.18978	-2.19305	02 99 09 55 02		77777661800061
@@ -371,7 +371,7 @@ finess:560000143	hopital	Chcb Site Kerio	CH du Centre Bretagne	Kerio	56920	Noyal
 finess:560002255	ehpad	EHPAD Ty Mem Bro	Maison de Retraite Ty Mem Bro	20 R de la Jouanne	56580	Credin	48.03401	-2.77283	02 97 51 51 89		26560031200028
 finess:560002297	ehpad	EHPAD Residence Papillon d'Or	Maison de Retraite Mauron	6 R du Pont du Gue	56430	Mauron	48.08699	-2.27620	02 97 22 63 86		26560009800031
 finess:560002313	ehpad	Residence Ty Noal	Residence Ty Noal	Rue du Coguen	56920	Noyal Pontivy	48.06776	-2.88696	02 97 38 31 62		26560010600032
-finess:560002461	handicap_adultes	Etabt et Service d'Aide par le Travail du Pigeon Blanc	ADAPEI du Morbihan	90 R du Pigeon Blanc	56304	Pontivy Cedex	48.08459	-2.93851	02 97 25 99 88		77561767300063
+finess:560002461	handicap_adultes	Etabt et Service d'Aide par le Travail du Pigeon Blanc	ADAPEI du Morbihan	90 R du Pigeon Blanc	56304	Pontivy	48.08459	-2.93851	02 97 25 99 88		77561767300063
 finess:560002685	hopital	Etablissement Specialise Ker Joie	Association Notre Dame de Joie		56580	Brehan	48.06134	-2.68649	02 97 38 82 34		30057025600051
 finess:560002727	handicap_enfants	Centre les Enfants de Kervihan	Association Kervihan	R du President Pompidou	56580	Brehan	48.05766	-2.69051	02 97 38 85 16		77780125900014
 finess:560002867	handicap_enfants	IME de Treleau	Epsms Ar Ster	18 R de la Plage	56300	Pontivy	48.07129	-2.97465	02 97 27 89 30		26561336400040
@@ -392,7 +392,7 @@ finess:560007221	handicap_adultes	Etabt et Service d'Aide par le Travail la Viei
 finess:560007510	hopital	Polyclinique de Kerio	Polyclinique de Kerio	Kerio	56920	Noyal Pontivy	48.09135	-2.91324	02 97 28 30 00		53862992400027
 finess:560009359	domicile	SAD Aide et Soins Mauron-la Trinité Porhoët	Acs Canton Trinite Porhoet	1 Pl de la Garaudiere	56490	La Trinite Porhoet	48.09278	-2.54553	02 97 93 91 38		31430563200023
 finess:560009573	ehpad	Residence Liot	CCAS Pontivy	118 R Nationale	56300	Pontivy	48.06056	-2.96774	02 97 25 28 75		26560061900034
-finess:560009615	hopital	Centre de Long Sejour - CH de Pontivy	CH du Centre Bretagne	10 Av des Otages	56306	Pontivy Cedex	48.07010	-2.97605	02 97 28 40 21		26561343000072
+finess:560009615	hopital	Centre de Long Sejour - CH de Pontivy	CH du Centre Bretagne	10 Av des Otages	56306	Pontivy	48.07010	-2.97605	02 97 28 40 21		26561343000072
 finess:560009987	handicap_adultes	EAM Kervihan - Ker-Sioul	Association Kervihan	85 R Jean de Beaumanoir	56580	Brehan	48.05073	-2.68419	02 97 38 82 51		77780125900048
 finess:560011629	domicile	Service Aide et Soins de Pontivy Communauté	CIAS Pontivy Communaute	1 Pl Ernest Jan	56300	Pontivy	48.06970	-2.96786	02 97 25 18 83		20009883800028
 finess:560011694	ehpad	Residence de la Rigole d'Hilvern	CCAS Saint Gonnery	18 R des Deux Ponts	56920	St Gonnery	48.12413	-2.82018	02 97 38 43 23		26560236700020
@@ -442,7 +442,7 @@ mairie:0b2d344e-87ab-47cb-b583-fa57c6f74162	mairie	Mairie de Fréhel		Place de C
 mairie:0dc129af-a2b5-4996-8f67-f90de781086b	mairie	Mairie de Vildé-Guingalan		16 rue des Templiers	22980	Vildé-Guingalan	48.43957	-2.15430	02 96 27 61 57	contact@vilde-guingalan.fr	21220388900010
 mairie:0df272c6-fa15-49b5-b5d3-79abbcecd2d2	mairie	Mairie de Plumaudan		1 rue Cassiopée	22350	Plumaudan	48.35766	-2.12464	02 96 86 00 64	mairie.plumaudan@wanadoo.fr	21220239400012
 mairie:0f3f7015-096c-4329-82ad-d578761d9e9c	mairie	Mairie de Tréguidel		10 rue du Bourg	22290	Tréguidel	48.60205	-2.94312	02 96 70 02 98	mairie-treguidel@wanadoo.fr	21220361600017
-mairie:0f8cf445-02dc-4cd1-9c6d-662899bb5700	mairie	Mairie de Lamballe-Armor		5 rue Simone-Veil	22402	Lamballe-Armor Cedex	48.46884	-2.51718	02 96 50 13 50	meslin@lamballe-armor.bzh	20008417600011
+mairie:0f8cf445-02dc-4cd1-9c6d-662899bb5700	mairie	Mairie de Lamballe-Armor		5 rue Simone-Veil	22402	Lamballe-Armor	48.46884	-2.51718	02 96 50 13 50	meslin@lamballe-armor.bzh	20008417600011
 mairie:1008db3e-a33b-4e69-89bb-e186402badb3	mairie	Mairie de Tramain		4 rue de la République	22640	Tramain	48.40012	-2.40327	02 96 31 82 24	commune-de-tramain@orange.fr	21220341800018
 mairie:11a46aa1-990d-4791-992f-7a7f824ec435	mairie	Mairie de Tressignaux		1 rue de la Mairie	22290	Tressignaux	48.61569	-2.98413	02 96 70 03 00	mairie.tressignaux@wanadoo.fr	21220375600011
 mairie:11d38dd0-a82c-48ca-b616-62c6f0dd564d	mairie	Mairie de Étables-sur-Mer		1 Place Jean Heurtel	22680	Binic-Étables-sur-Mer	48.62681	-2.83490	02 96 70 64 18	mairie@besurmer.fr	20006146300010
@@ -645,7 +645,7 @@ mairie:fbece50c-dfc4-47db-9089-c14c48862839	mairie	Mairie de Saint-Thélo		6 pla
 mairie:fc65a8a3-579d-447f-9101-80bb2a385c1f	mairie	Mairie de Plaintel		Place du Général-de-Gaulle	22940	Plaintel	48.40770	-2.81804	02 96 32 52 52	mairie@mairie-plaintel.fr	21220171900011
 mairie:fca3c7d6-72fd-4af1-b62b-5a7d48cc47f3	mairie	Mairie de Calorguen		1 place de la Mairie	22100	Calorguen	48.40835	-2.02991	02 96 83 58 03	mairie@calorguen.fr	21220026500016
 mairie:fe4f51c8-5e17-4617-bc6c-0707fe715b46	mairie	Mairie de Lanloup		1 rue Alain-le-Nerrant	22580	Lanloup	48.71371	-2.96433	02 96 22 33 45	mairie.lanloup@orange.fr	21220109900018
-mairie:fe714d1f-f8df-45df-9d9e-c8a3ec51c6ea	mairie	Mairie de Plérin		Rue de l'Espérance	22193	Plérin Cedex	48.53479	-2.77038	02 96 79 82 00	contact@ville-plerin.fr	21220187500011
+mairie:fe714d1f-f8df-45df-9d9e-c8a3ec51c6ea	mairie	Mairie de Plérin		Rue de l'Espérance	22193	Plérin	48.53479	-2.77038	02 96 79 82 00	contact@ville-plerin.fr	21220187500011
 mairie:fea27a30-6b4a-40e2-9022-74441ae04500	mairie	Mairie de Plumieux		9 rue du Porhoët	22210	Plumieux	48.10161	-2.58073	02 96 25 55 11	mairie@plumieux.fr	93347807500015
 uai:0220199X	ecole	Ecole primaire publique de Plaine Haute		1 route de la Porte Champagne	22800	Plaine-Haute	48.44317	-2.85597	02 96 42 93 45	ce.0220199X@ac-rennes.fr	
 uai:0220200Y	ecole	Ecole élémentaire publique Le Blé en Herbe		Rue du Beau Chemin	22940	Plaintel	48.40565	-2.81480	02 96 32 16 36	ecole.0220200y@ac-rennes.fr	

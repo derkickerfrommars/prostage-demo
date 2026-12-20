@@ -1,4 +1,4 @@
-finess:2B0000012	hopital	Centre Hospitalier - Falconaja - Bastia	Centre Hospitalier de Bastia	Bp 680	20604	Bastia Cedex	42.68149	9.43350	04 95 59 11 11		26200009400017
+finess:2B0000012	hopital	Centre Hospitalier - Falconaja - Bastia	Centre Hospitalier de Bastia	Bp 680	20604	Bastia	42.68149	9.43350	04 95 59 11 11		26200009400017
 finess:2B0000038	hopital	Hopital Local de Corte	CH Intercommunal de Corte Tattone	Av 9 Septembre	20250	Corte	42.30160	9.15536	04 95 45 05 00		26202077900019
 finess:2B0000145	hopital	Polyclinique Maymard  la Residence	Societe d'Exploitation	13 R Marcel Paul	20200	Bastia	42.70089	9.44706	04 95 55 39 39		47825320600013
 finess:2B0000210	handicap_enfants	Institut Medico Educatif Centre Flori	ADAPEI l Eveil	Rte du Lancone	20620	Biguglia	42.61875	9.42468	04 95 30 02 80		38929386100032
@@ -22,7 +22,7 @@ finess:2B0003107	ehpad	Etabliss Heberg Personnes Agees Dependantes  U Serenu	Ass
 finess:2B0003446	hopital	Hopital de Jour de Sante Mentale	Centre Hospitalier de Bastia	Qua Toga	20200	Bastia	42.70824	9.45181	04 95 55 68 98		26200009400058
 finess:2B0003537	handicap_adultes	ESAT Stella Matutina	Federation des APAJH	Morta Bp 41	20243	Prunelli Di Fiumorbo	42.01060	9.32542	04 95 56 27 00		78457968200625
 finess:2B0003594	handicap_adultes	Foyers - Saj  Stella Matutina	Federation des APAJH	Bp 41 Morta-Di-Fiumorbo	20243	Prunelli Di Fiumorbo	42.01060	9.32542	04 95 56 27 00		78457968200625
-finess:2B0003628	ehpad	EHPAD CH Bastia	Centre Hospitalier de Bastia	Bp 680	20604	Bastia Cedex	42.70453	9.44725	04 95 59 11 24		26200009400207
+finess:2B0003628	ehpad	EHPAD CH Bastia	Centre Hospitalier de Bastia	Bp 680	20604	Bastia	42.70453	9.44725	04 95 59 11 24		26200009400207
 finess:2B0003651	handicap_adultes	ESAT l Atelier	ADAPEI l Eveil	Rte d'Agliani	20600	Bastia	42.67063	9.42999	04 95 30 54 13		38929386100131
 finess:2B0003669	handicap_adultes	E.a.N.M a Sulana	ADAPEI l Eveil	Che d'Agliani	20600	Bastia	42.67347	9.42910	04 95 32 08 78		38929386100073
 finess:2B0003701	ehpad	Etabliss Heberg Personnes Agees Dependantes Ste Therese	Association Sainte Therese	Paese Novu	20600	Bastia	42.70231	9.45189	04 95 30 16 40		33931302500019
@@ -47,7 +47,7 @@ finess:2B0004907	hopital	Site Annexe Corte	Centre Hospitalier de Bastia	All du 9
 finess:2B0005045	handicap_adultes	Foyer d'Accueil Medicalise Residence Carlina	ADAPEI l Eveil	Strada Vecchia	20290	Borgo	42.58922	9.43503	04 95 58 43 50		38929386100065
 finess:2B0005318	handicap_enfants	SESSAD Autisme et Ted	Association Espoir Autisme Corse	Rpt de Ceppe Chemin Zucculana	20620	Biguglia	42.62889	9.44047	04 95 57 15 87		43242690600033
 finess:2B0005409	hopital	Antenne Smur Ghisonaccia	Centre Hospitalier de Bastia		20240	Ghisonaccia	42.01676	9.40385			26200009400223
-finess:2B0005508	protection	Centre Maternel Maria Stella	Association Stellaria	Bp 16 Ville Di Pietrabugno	20416	Bastia Cedex	42.70628	9.44983	04 95 32 86 40		33038493400023
+finess:2B0005508	protection	Centre Maternel Maria Stella	Association Stellaria	Bp 16 Ville Di Pietrabugno	20416	Bastia	42.70628	9.44983	04 95 32 86 40		33038493400023
 finess:2B0005516	protection	Pouponniere a Ciucciarella	Union des Mutuelles de Corse Sante	R des Turquines	20200	Bastia	42.69297	9.45227	04 95 31 07 84		82750059600214
 finess:2B0005573	hopital	Ecole de Formation des Cadres de Sante de Bastia	Centre Hospitalier de Bastia	Bp 680	20200	Bastia	42.70231	9.45189			
 finess:2B0005664	hopital	SSR Clinique Toga	Clinique de Toga	Quartier Toga	20200	Ville Di Pietrabugno	42.70925	9.45284	04 95 32 99 99		80162444600028

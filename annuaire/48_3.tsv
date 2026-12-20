@@ -6,7 +6,7 @@ finess:020009247	ehpad	Château de la Source	Nogent l'Artaud	7 R Porteneuve	0231
 finess:020010013	domicile	SAD Pole Aide et Soins	Communaute de Communes	2 Voi Andre Rossi	02310	Charly sur Marne	48.97868	3.28851	03 23 82 58 32		24020058400029
 finess:020013868	jour	Saaj Renaissance Villiers-Saint-Denis	Fondation la Renaissance Sanitaire	1 R Victor et Louise Montfort	02310	Villiers St Denis	48.99503	3.26751	03 23 70 75 05		77566179600109
 finess:100000066	ehpad	EHPAD  l'Ile Olive et les Moulins de Nogent	Groupement Hospitalier Aube Marne	5 Pl Aristide Briand	10400	Nogent sur Seine	48.49276	3.50190	03 25 39 87 08		20001123700076
-finess:100000199	hopital	Centre Hospitalier de Romilly sur Seine	Groupement Hospitalier Aube Marne	Av Paul V Couturier	10105	Romilly sur Seine Cedex	48.51925	3.72664	03 25 21 96 00		20001123700043
+finess:100000199	hopital	Centre Hospitalier de Romilly sur Seine	Groupement Hospitalier Aube Marne	Av Paul V Couturier	10105	Romilly sur Seine	48.51925	3.72664	03 25 21 96 00		20001123700043
 finess:100000207	handicap_enfants	IME Verger Fleuri	APEI Aube	21 R Achille Flaubert	10510	Maizieres la Grande Parois	48.50328	3.77746	03 25 24 72 26		77555526100061
 finess:100000223	handicap_enfants	Impro l'Accueil	APEI Aube	8 R des Fosses	10190	Mesnil St Loup	48.30262	3.76540	03 25 40 42 64		77555526100046
 finess:100000801	hopital	Hopital Local de Nogent-sur-Seine	Groupement Hospitalier Aube Marne	5 Pl Aristide Briand	10400	Nogent sur Seine	48.49276	3.50190	03 25 39 87 08		20001123700027
@@ -19,7 +19,7 @@ finess:100002187	ehpad	Établissement d'Hébergement pour Personnes Âgées Dép
 finess:100002203	ehpad	EHPAD Residence les Flots de l'Orvin	EHPAD de Trainel	32 R Saint Antoine	10400	Trainel	48.41630	3.43900	03 25 39 10 38		26100022800013
 finess:100002211	ehpad	Établissement d'Hébergement pour Personnes Âgées Dépendantes	EHPAD de Villenauxe-la-Grande	1 R Guillemot	10370	Villenauxe la Grande	48.58913	3.55265	03 25 21 33 75		26100021000011
 finess:100002468	hopital	Centre de Jour	Epsma	R Arago	10100	Romilly sur Seine	48.51913	3.72455	03 25 21 95 28		26100001200359
-finess:100005941	ehpad	EHPAD le Clos des Platanes Rattaché au Centre Hospitalier	Groupement Hospitalier Aube Marne	R Paul-Vaillant Couturier	10105	Romilly sur Seine Cedex	48.51516	3.72076	03 25 21 96 00		20001123700084
+finess:100005941	ehpad	EHPAD le Clos des Platanes Rattaché au Centre Hospitalier	Groupement Hospitalier Aube Marne	R Paul-Vaillant Couturier	10105	Romilly sur Seine	48.51516	3.72076	03 25 21 96 00		20001123700084
 finess:100006006	domicile	Service de Soins Infirmiers a Domicile	Groupement Hospitalier Aube Marne	79 Av Jean Jaures	10100	Romilly sur Seine	48.51690	3.71730	03 25 21 96 17		20001123700100
 finess:100006451	hopital	Hdj- Centre Pc - Uatp de Romilly/Seine	Epsma	27 R des Champs Elysees	10100	Romilly sur Seine	48.51810	3.72343	03 25 24 22 08		26100001200185
 finess:100006691	ehpad	Établissement d'Hébergement pour Personnes Âgées Dépendantes	SA Emeis - Siege Social	66 Av de la Liberte	10100	Romilly sur Seine	48.51293	3.72123	03 25 24 25 24		40125156601780
@@ -48,12 +48,12 @@ finess:450012117	domicile	SAAD Adapa de Courtenay	Adapa de Courtenay	22 Pl Honor
 finess:450016308	ehpad	EHPAD Residence les Patureaux	Colisee France	55 R des Patureaux	45320	Courtenay	48.03653	3.04289	02 38 07 26 26		48008096900110
 finess:510000177	hopital	Centre Hospitalier de Sezanne	Groupement Hospitalier Aube Marne	16 R des Recollets	51120	Sezanne	48.72265	3.72643	03 26 81 79 79		20001123700035
 finess:510000359	hopital	Hopital Local de Montmirail	Centre Hospitalier de Montmirail	R de la Troisieme Avenue	51210	Montmirail	48.87717	3.54540	03 26 81 20 36		26510004000012
-finess:510002082	handicap_enfants	Institut Medico Educatif de Sezanne	Asompaei de Sezanne	12 R des Recollets	51121	Sezanne Cedex	48.72259	3.72703	03 26 80 71 87		34246635600017
+finess:510002082	handicap_enfants	Institut Medico Educatif de Sezanne	Asompaei de Sezanne	12 R des Recollets	51121	Sezanne	48.72259	3.72703	03 26 80 71 87		34246635600017
 finess:510003866	ehpad	EHPAD Foyer Francoise de Sales Aviat	Association Francoise de Sales Aviat	11 R Aristide Briand	51120	Sezanne	48.72147	3.72518	03 26 81 42 87		30131174200011
 finess:510010317	ehpad	CH - Maison de Retraite de Montmirail	Centre Hospitalier de Montmirail	3 R de la Troisieme Avenue	51210	Montmirail	48.87746	3.54531	03 26 81 20 36		26510004000061
 finess:510010432	domicile	SAD CIAS Coteaux Sezannais	CIAS Coteaux Sezannais	6 R du Capitaine Faucon	51120	Sezanne	48.72286	3.72191	03 26 80 68 45		26510974400028
 finess:510010614	hopital	Cmp Cattp Sezanne Adultes - Epsm Marne	Etabt Public Sante Mentale Marne	394 Bd d'Holbeach	51120	Sezanne	48.72334	3.73424	03 26 80 73 46		26510915700262
-finess:510010630	ehpad	EHPAD de Sezanne - Gham	Groupement Hospitalier Aube Marne	16 R des Recollets	51122	Sezanne Cedex	48.72265	3.72643	03 26 81 79 79		20001123700050
+finess:510010630	ehpad	EHPAD de Sezanne - Gham	Groupement Hospitalier Aube Marne	16 R des Recollets	51122	Sezanne	48.72265	3.72643	03 26 81 79 79		20001123700050
 finess:510011406	domicile	Service de Soins Infirmiers a Domicile	Assoc de Gestion du SSIAD	120 R de la Gare	51120	Sezanne	48.71503	3.72899	03 26 81 40 41		34321858200066
 finess:510011992	handicap_adultes	ESAT de l'Asompaei	Asompaei de Sezanne	R Orleans	51120	Sezanne	48.70926	3.72834	03 26 80 63 12		34246635600025
 finess:510012354	domicile	SSIAD Familles Rurales Centre Ouest Marnais	Ass Familles Rurales Federation Marne	Place Oberweir	51270	Etoges	48.87998	3.85506	03 26 59 23 40		78037137300033
@@ -67,16 +67,16 @@ finess:510027766	domicile	Residence Services Ages & Vie de Connantre	SAS Avs Bes
 finess:510027774	domicile	SAAD Age et Vie de Fere Champenoise	SAS Avs Besancon (Ages & Vie)	330 R de Lettre de Tassigny	51230	Fere Champenoise	48.75677	3.99443	03 81 25 08 23		
 finess:510028822	domicile	Service Autonomie Aide Azae Sezanne	Azae Reims	72 Place de la Republique	51120	Sézanne	48.72351	3.72198	03 52 79 02 82	resp-sezanne@azae.com	48866290900057
 finess:770000065	domicile	Service de Soins Infirmiers a Domicile pour Pers Ag	ADMR de l'Auxence	3 R Radepont	77520	Donnemarie Dontilly	48.47805	3.13088	01 60 67 30 87		43028714400033
-finess:770000131	hopital	Centre Hospitalier Rene Arbeltier de Coulommiers	Grand Hopital de l'Est Francilien	4 R Gabriel Peri	77527	Coulommiers Cedex	48.82561	3.09613	01 64 65 36 30		20006347700026
-finess:770000172	hopital	Centre Hospitalier Leon Binet de Provins	Centre Hospitalier Leon Binet Provins	Rte de Chalautre	77488	Provins Cedex	48.55259	3.30316	01 64 60 40 94		26770008600023
+finess:770000131	hopital	Centre Hospitalier Rene Arbeltier de Coulommiers	Grand Hopital de l'Est Francilien	4 R Gabriel Peri	77527	Coulommiers	48.82561	3.09613	01 64 65 36 30		20006347700026
+finess:770000172	hopital	Centre Hospitalier Leon Binet de Provins	Centre Hospitalier Leon Binet Provins	Rte de Chalautre	77488	Provins	48.55259	3.30316	01 64 60 40 94		26770008600023
 finess:770001279	hopital	Unite Psychiatrique des Moulins	Grand Hopital de l'Est Francilien	4 R des Moulins	77120	Coulommiers	48.81415	3.08286	01 64 65 73 27		
 finess:770001345	ehpad	Ets Hebgt des Pers Ag Dependantes Maison Familiale Baccara	SAS Baccara	6 Rte de Mirvaux	77970	Pecy	48.65319	3.07958	01 64 01 51 00		35002545800026
 finess:770001444	hopital	Hopital de Jour Infanto Juvenile	Grand Hopital de l'Est Francilien	11 R du Palais de Justice	77120	Coulommiers	48.81323	3.08595	01 64 03 37 98		
 finess:770004398	domicile	Service de Soins Infirmiers a Domicile  de la Ferte Gaucher	EHPAD le Marais	3 R Andre Maginot	77320	La Ferte Gaucher	48.78301	3.30516	01 64 03 38 61		26770014400012
 finess:770005619	handicap_adultes	EAM le Ginkgo Biloba	ADAPEI 77	2 R Cassine	77260	Sammeron	48.94709	3.07386	01 60 22 20 14		78497191300354
-finess:770006328	handicap_adultes	Maison d Accueil Specialisee Secondaire Hdj Meaux	Grand Hopital de l'Est Francilien	4 R Gabriel Peri	77527	Coulommiers Cedex	48.82561	3.09613	01 75 99 70 16		
+finess:770006328	handicap_adultes	Maison d Accueil Specialisee Secondaire Hdj Meaux	Grand Hopital de l'Est Francilien	4 R Gabriel Peri	77527	Coulommiers	48.82561	3.09613	01 75 99 70 16		
 finess:770006369	handicap_adultes	Maison d Accueil Specialisee	Aede	53 R du General Leclerc	77120	Coulommiers	48.81178	3.07698	01 64 75 55 00		77572284600125
-finess:770006468	handicap_adultes	Etablissement et Service d Aide par le Travail du Provinois	Epms du Provinois	Rte des Grattons	77487	Provins Cedex	48.54410	3.29845	01 64 00 10 95		26770958200048
+finess:770006468	handicap_adultes	Etablissement et Service d Aide par le Travail du Provinois	Epms du Provinois	Rte des Grattons	77487	Provins	48.54410	3.29845	01 64 00 10 95		26770958200048
 finess:770006518	handicap_adultes	Foyer d'Accueil Medicalise Residence Simeon	Aede	12 Av Gastellier	77120	Coulommiers	48.81702	3.08520	01 64 75 84 30		77572284600059
 finess:770007458	protection	Centre Maternel Accueil Samarie	Fondation Apprentis d'Auteuil	86 R Jehan de Brie	77120	Coulommiers	48.82323	3.08850	01 64 65 89 30		77568879901266
 finess:770010049	handicap_enfants	SESSAD APAJH la Tour  Siege Social	Federation des APAJH	30 R Rue d Orient	77320	La Ferte Gaucher	48.78160	3.30789	01 64 03 74 18		
@@ -163,7 +163,7 @@ finess:770813905	ehpad	Ets Hebgt des Personnes Agees Dependantes la Table Ronde	
 finess:770814085	residence	Residence pour Personnes Agees la Colombiere - Arpavie	Association Arpavie	9 R de Vaux	77120	Coulommiers	48.80511	3.07631	01 64 65 71 00		81779709500483
 finess:770814416	domicile	Service d'Aide Menagere a Domicile pour Personnes Agees	C.C.a.S de Verdelot		77510	Verdelot	48.87473	3.36812	01 64 04 81 72		26770422900017
 finess:770814440	domicile	SSIAD Instance Coord Locale Sanitaire Sociale de Provins	Association Icl Sanitaire et Sociale	2 Av Renier Acorre	77160	Provins	48.54652	3.30779	01 60 67 67 15		39061352900036
-finess:770814762	handicap_enfants	Plateforme Enfants Epms du Provinois	Epms du Provinois	Rte des Grattons	77487	Provins Cedex	48.54410	3.29845	01 64 00 10 68		26770958200014
+finess:770814762	handicap_enfants	Plateforme Enfants Epms du Provinois	Epms du Provinois	Rte des Grattons	77487	Provins	48.54410	3.29845	01 64 00 10 68		26770958200014
 finess:770815207	handicap_adultes	Etablissement d Accueil Medicalise	Fondation Ellen Poidatz	2 All des Lilas	77370	Nangis	48.55536	3.02468	01 64 60 91 73		78500313800241
 finess:770815306	ehpad	Ets Heberg. des Pers. Ag. Dependantes Residence le Chateau	SARL la Residence le Chateau	5 R de Provins	77148	Salins	48.42199	3.02152	01 64 70 54 00		38277714200011
 finess:770815330	residence	Residence Autonomie le Champ d Alouettes	Centre Communal d'Action Sociale	27 R des Mesanges	77160	Chenoise Cucharmoy	48.61696	3.19022	01 64 00 96 22		26770142300027
@@ -177,7 +177,7 @@ finess:890000169	hopital	Clinique Paul Picquet a Sens	Societe Exploitation Clini
 finess:890000292	hopital	Clinique du Senonais	SAS KORIAN Sante	7 Bd Marechal Foch	89100	Sens	48.19668	3.29324	03 86 95 84 00		65552024500326
 finess:890000359	handicap_enfants	Dame les Fontenottes	Reconnaissances	5 R du Four	89330	St Julien du Sault	48.03081	3.29417	03 86 63 21 87		82978774600033
 finess:890000375	handicap_enfants	Institut Medico Educatif le Mail a Sens	Federation des APAJH	39 Bd du Mail	89100	Sens	48.19977	3.28800	03 86 65 26 90		78457968200641
-finess:890000425	ehpad	EHPAD Batiment St Jean	CH Sens	7 Bd Marechal Foch	89106	Sens Cedex	48.19668	3.29324	03 86 86 15 15		26890023000049
+finess:890000425	ehpad	EHPAD Batiment St Jean	CH Sens	7 Bd Marechal Foch	89106	Sens	48.19668	3.29324	03 86 86 15 15		26890023000049
 finess:890000516	handicap_adultes	Foyer de Vie les Pinocchios Marsangy	APEI les Pinocchios	6 R Commanderie	89500	Marsangy	48.11428	3.23436	03 86 96 96 31		77867281600015
 finess:890000524	protection	Maison Blanche des Cadets	Alefpa	7 R Louise Thenard	89500	Chaumot	48.08073	3.21583	03 86 96 48 30		77562407500047
 finess:890001779	hopital	Unité d'Hospitalisation Psychiatrique Adultes Henri Ey	Ctre Hospitalier Specialise d'Auxerre	5 Bd Marechal Foch	89100	Sens	48.19686	3.29216			
@@ -186,7 +186,7 @@ finess:890002090	ehpad	EHPAD les Hortensias St Florentin	Mr St Florentin	3 Imp G
 finess:890002173	ehpad	EHPAD Residence Sophie Lamy Delettrez	EHPAD Residence Sophie Lamy Delettrez	27 R du Fond du Ravillon	89140	Pont sur Yonne	48.27925	3.19856	03 86 67 13 10	contact@residencepontvilleblevin.fr	26890017200019
 finess:890002272	ehpad	Maison de Retraite de Saint Julien du Sault	EHPAD Saint Julien du Sault	2 Av Wilson	89330	St Julien du Sault	48.03305	3.29643	03 86 63 21 27		26890022200012
 finess:890002348	protection	Maison d'Enfants Theodore de Beze	Association Ecole Theodore de Beze	55 Av de la Liberte	89100	Paron	48.17879	3.25344	03 86 65 21 71		77867744300013
-finess:890002355	handicap_enfants	Dame Pole Sis Epnak 89 IME St Beate	Etab Public Nat Antoine Koenigswarter	20 R de Sainte Beate	89101	Sens Cedex	48.20558	3.30195	03 86 65 44 24		18003606300394
+finess:890002355	handicap_enfants	Dame Pole Sis Epnak 89 IME St Beate	Etab Public Nat Antoine Koenigswarter	20 R de Sainte Beate	89101	Sens	48.20558	3.30195	03 86 65 44 24		18003606300394
 finess:890002371	hopital	Clinique Ker Yonnec Champigny-sur-Yonne	Clinique Ker Yonnec	Rte Departementale 70	89340	Champigny	48.31967	3.12762	03 86 66 66 66		31045756900013
 finess:890002538	handicap_adultes	Etablissement d'Aide par le Travail de Sens	Federation des APAJH	67 R Carnot	89100	Sens	48.20475	3.27781	03 86 83 79 60		78457968200633
 finess:890002728	ehpad	EHPAD  Residence Vermiglio	SAS Groupe Pavonis Sante	53 R Bellocier	89100	Sens	48.20034	3.26995	03 86 83 23 00		45343243700037
@@ -225,11 +225,11 @@ finess:890010499	domicile	Service d'Aide & Accompagnement a Domicile Sosm la Pro
 finess:890010689	domicile	Service d'Aide & Accompagnement a Domicile Avec Coeur	SAS Avec Coeur	5 R de l'Hermitage	89260	La Chapelle sur Oreuse	48.28731	3.30834	03 73 56 03 11		90478342000014
 finess:890010853	domicile	Service d'Aide & Accomp. a Domicile Sofrasad-Vivartis Sens	Sofrasad Vivartis	17 R de Sancey	89100	Sens	48.20183	3.32223	06 13 28 57 22		48083665900072
 finess:890011000	domicile	SA Domitys l'Orangerie	SARL Domitys Est	9 R Amedee Guerard	89100	Sens	48.19594	3.29661	03 73 61 10 00		
-finess:890011117	handicap_adultes	EANM les Chênes Bertins	Etab Public Nat Antoine Koenigswarter	22 R de Sainte Beate	89101	Sens Cedex	48.20614	3.30300	03 86 65 84 90		
+finess:890011117	handicap_adultes	EANM les Chênes Bertins	Etab Public Nat Antoine Koenigswarter	22 R de Sainte Beate	89101	Sens	48.20614	3.30300	03 86 65 84 90		
 finess:890011190	ehpad	EHPAD Résidence du Senonais	CH Sens	7 Bd Marechal Foch	89100	Sens	48.19668	3.29324			
-finess:890011463	hopital	CH Sens Site Bd Marechal Foch	CH Sens	7 Bd Marechal Foch	89108	Sens Cedex	48.19668	3.29324	03 86 86 15 15		
+finess:890011463	hopital	CH Sens Site Bd Marechal Foch	CH Sens	7 Bd Marechal Foch	89108	Sens	48.19668	3.29324	03 86 86 15 15		
 finess:890970064	ehpad	EHPAD Residence Saint Charles	SARL Residence Saint Charles	10 R de la Halle	89600	St Florentin	48.00248	3.73141	03 86 35 06 66		53852819100017
-finess:890970577	ehpad	EHPAD Residence de l Etoile	CH Sens	9 Bd Marechal Foch	89106	Sens Cedex	48.19606	3.29464	03 86 86 15 15		
+finess:890970577	ehpad	EHPAD Residence de l Etoile	CH Sens	9 Bd Marechal Foch	89106	Sens	48.19606	3.29464	03 86 86 15 15		
 finess:890971104	domicile	Service d'Aide & Accompagnement À Domicile ADMR Chailley	Federation ADMR de l'Yonne	26 Av du General Leclerc	89600	St Florentin	48.00052	3.72733	03 86 35 08 83		
 finess:890971120	domicile	Service d'Aide & Accompagnement ADMR Gron et Environs	Federation ADMR de l'Yonne	3 R du Puits de Vau	89100	Gron	48.15977	3.26274	03 86 64 30 66		
 finess:890971195	domicile	Service d'Aide & Accompagnement a Domicile ADMR St Florentin	Federation ADMR de l'Yonne	26 Av du General Leclerc	89600	St Florentin	48.00052	3.72733	03 86 35 08 83		
@@ -241,12 +241,12 @@ finess:890972383	domicile	SSIAD Yonne Nord	SSIAD Yonne Nord	52 Fg de Villeperrot
 finess:890972433	ehpad	EHPAD Orpea	SA Emeis - Siege Social	1 Ham des Dornets	89150	Savigny sur Clairis	48.06225	3.09418	03 86 86 42 48		40125156600998
 finess:890972441	ehpad	MAPA Residence les Platanes	Ass les Platanes	51 R General de Gaulle	89340	Villeneuve la Guyard	48.33834	3.07019	03 86 66 02 65		35023018100017
 finess:890972698	domicile	ADMR - Ssiadpah	Federation ADMR de l'Yonne	36 R du Faubourg Saint-Martin	89600	St Florentin	48.00304	3.73320	03 86 43 43 84		38355832700037
-finess:890972748	handicap_adultes	EAM les Chênes Bertins	Etab Public Nat Antoine Koenigswarter	22 R de Sainte Beate	89101	Sens Cedex	48.20614	3.30300	03 86 65 84 90		18003606300436
+finess:890972748	handicap_adultes	EAM les Chênes Bertins	Etab Public Nat Antoine Koenigswarter	22 R de Sainte Beate	89101	Sens	48.20614	3.30300	03 86 65 84 90		18003606300436
 finess:890972920	ehpad	EHPAD Cmls	CH Sens	5 Av Pierre de Coubertin	89100	Sens	48.19447	3.30080	03 86 86 15 15		26890023000015
 finess:890973019	ehpad	Hepad Residence les Champs Blancs	Fondation Partage et Vie	R de la Couee	89140	Sergines	48.33679	3.26246	03 86 66 38 16		43997564000723
 finess:890973035	ehpad	Les Cedres de Paron	SA Emeis - Siege Social	63 Mail Richelieu	89100	Paron	48.19138	3.25398	03 86 95 23 33		40125156600477
 finess:890973118	ehpad	EHPAD Residence Bois Lancy	Associat Riches Hommes Entraide	6 Rle Pierrate	89190	St Maurice aux Riches Homm	48.34628	3.50906	03 86 88 94 94		39381840600018
-finess:890973258	hopital	Moyen Sejour Centre Hospitalier Sens	CH Sens	5 Av Pierre de Coubertin	89106	Sens Cedex	48.19447	3.30080	03 86 86 15 15		26890023000015
+finess:890973258	hopital	Moyen Sejour Centre Hospitalier Sens	CH Sens	5 Av Pierre de Coubertin	89106	Sens	48.19447	3.30080	03 86 86 15 15		26890023000015
 finess:890974058	domicile	SSIAD Villeneuve l'Archeveque	Federation ADMR de l'Yonne	1 Pl de la Liberte	89190	Villeneuve l Archeveque	48.23394	3.55712	03 86 86 77 10		77867574400057
 finess:890974090	handicap_adultes	EAM Philippe Guillemant pour Traumatises Craniens	As Centre de l'Orval Lixy	2 Pl de la Mairie	89140	Lixy	48.23877	3.09679	03 86 66 18 18		40255960300012
 finess:890974116	ehpad	EHPAD Villa d Azon	Villa d'Azon	18 R Jean Mermoz	89100	St Clement	48.21408	3.28066	03 86 65 18 29		35164912400010
@@ -255,7 +255,7 @@ finess:890974686	ehpad	EHPAD le Manoir de la Pommeraie	SAS Groupe Pavonis Sante	
 finess:890974868	domicile	Service de Travailleuses Familiales	Association ADMR - Mme Cokelaer		89100	Collemiers	48.15760	3.23480	03 86 65 17 72		
 finess:890975055	domicile	Service de Travailleuses Familiales	Association ADMR - M Moreau J		89600	St Florentin	48.00175	3.72772	03 86 35 03 96		
 finess:890975501	hopital	HL R Bonnion  Villeneuve-sur-Yonne	CH Sens	87 R Carnot	89500	Villeneuve sur Yonne	48.08435	3.29476	03 86 87 19 67		
-finess:890975550	hopital	CH Sens	CH Sens	1 Av Pierre de Coubertin	89108	Sens Cedex	48.19219	3.29925	03 86 86 15 15		26890023000015
+finess:890975550	hopital	CH Sens	CH Sens	1 Av Pierre de Coubertin	89108	Sens	48.19219	3.29925	03 86 86 15 15		26890023000015
 finess:890975683	ehpad	EHPAD Notre Dame de la Providence	Association Habitat et Humanisme Soin	78 R Victor Guichard	89100	Sens	48.20630	3.28526	03 86 65 39 71		42157582000384
 mairie:00aec56c-9824-4584-aa56-ff207289d1e2	mairie	Mairie de Saint-Sauveur-lès-Bray		17 rue de la Mairie	77480	Saint-Sauveur-lès-Bray	48.43959	3.20980	01 64 01 18 26	mairie.stsauveurlesbray@wanadoo.fr	21770434500016
 mairie:0176b91a-ca97-461c-9c02-3daf67ed7817	mairie	Mairie du Vézier		14 rue du Village	51210	Le Vézier	48.79543	3.45862	09 60 00 20 44	mairie.levezier@orange.fr	21510571900011
@@ -825,6 +825,33 @@ mairie:fe751009-ae72-4397-b476-5ae1ae5c191e	mairie	Mairie de Saint-Martin-du-Bos
 mairie:fed2bfb8-9af3-4b27-bd94-89e323bf8ab5	mairie	Mairie de Vanvillé		5 rue du Verger	77370	Vanvillé	48.55607	3.10743	01 60 67 42 55	mairie-de-vanville77@orange.fr	21770481600016
 mairie:ff3aa28f-e960-4eed-bb26-78ccfbbed6ad	mairie	Mairie de Nanteuil-sur-Marne		1 place Lafayette	77730	Nanteuil-sur-Marne	48.97856	3.21952	01 60 23 63 41	nanteuil-sur-marne@wanadoo.fr	21770331300015
 mairie:ff5c5aa1-7026-4b78-b492-1525e26d5f68	mairie	Mairie de Brugny-Vaudancourt		8 rue de la Mairie	51530	Brugny-Vaudancourt	48.99982	3.88662	03 26 59 93 55	mairiedebrugnyvaudancourt@wanadoo.fr	21510087600014
+osm:n5776929612	social	Maison de Quartier			77160	Poigny	48.54688	3.29368			
+sirene:10742340200026	creche	Bray-sur-Seine l'Envol des Libellules	Lpcr Dsp Bray-sur-Seine	75 Rue Simone Veil	77480	Bray-sur-Seine	48.41240	3.24294			10742340200026
+sirene:49414999000330	creche	Les Petits Chaprons Rouges	Lpcr Collectivites Publiques (les Petits Chaperons Rouges)	1 B Impasse Saint Martin	77520	Donnemarie-Dontilly	48.47755	3.14013			49414999000330
+sirene:51493047800037	creche	Createur d'Eveil	Createur d Eveil	57 Rue Vieille Notre Dame	77160	Provins	48.56106	3.30335			51493047800037
+sirene:75067542300016	creche	O Clairdelune		12 Route de Nanteuil	77730	Mery-sur-Marne	48.97315	3.20985			75067542300016
+sirene:75067542300024	creche	O Clairdelune		Rue Georges Jacquet	77260	Sammeron	48.94928	3.08670			75067542300024
+sirene:75067542300040	creche	O Clairdelune		4 Rue des Bouviers	77640	Jouarre	48.92626	3.13357			75067542300040
+sirene:78493801100011	creche	Ass Anc Eleves Ecole Laique		59 Rue Pierre Marx	77260	La Ferte-sous-Jouarre	48.94862	3.12401			78493801100011
+sirene:80292467000028	creche	Association Micro-Creche les P'Tits Loups		Residence Berry	77120	Coulommiers	48.80744	3.07761			80292467000028
+sirene:80292467000036	creche	Association Micro-Creche les P'Tits Loups		18 Place de la Mairie	77169	Saint-Simeon	48.79830	3.20201			80292467000036
+sirene:82767486200020	creche	Les Creches de la Brie - Mauperthuis	Macalou (la Petite Chaumiere)	26 Rue de Montesquiou	77120	Mauperthuis	48.76918	3.04092			82767486200020
+sirene:82767486200038	creche	Les Creches de la Brie	Macalou (la Petite Chaumiere)	313 Rue Abel Leblanc	77120	Mouroux	48.82435	3.03708			82767486200038
+sirene:83137476400023	creche	Les Mille & Une Roses		48 Avenue Franklin Roosevelt	77260	La Ferte-sous-Jouarre	48.94428	3.11919			83137476400023
+sirene:83752417200025	creche	Montessori Neokids	Neokids Mc 77 (Neokids Mc 77)	26 Avenue de Champabon	77520	Donnemarie-Dontilly	48.48107	3.11788			83752417200025
+sirene:84313169900012	creche	Association la Piste aux Etoiles		77 Rue de Conde	77260	La Ferte-sous-Jouarre	48.94418	3.12949			84313169900012
+sirene:85177352300010	creche	Mes Premiers Copains		56 Rue du General Leclerc	77120	Coulommiers	48.81159	3.07911			85177352300010
+sirene:88292043200029	creche	Les P'Tits Babadins	Creches Expansion Blc 77	17 B Zac des 18 Arpents	77169	Boissy-le-Chatel	48.82592	3.14085			88292043200029
+sirene:89276116400011	creche	Mes Premiers Petits Pas (Mppp)		11 Rue des Praillons	77970	Pecy	48.65477	3.07978			89276116400011
+sirene:89326066100028	creche	Les Petits Ouistitis	Les Petits Ouistitis (les Petits Ouistitis)	2 B Rue des Marionnettes	77260	Ussy-sur-Marne	48.95484	3.07090			89326066100028
+sirene:89908581500020	creche	Notre Nid Douillet		17 B Grande Rue	77480	Grisy-sur-Seine	48.43885	3.31693			89908581500020
+sirene:91231023200018	creche	La Casa Del Bambinos		Rue du Durteint	77160	Poigny	48.54874	3.28520			91231023200018
+sirene:91290972800012	creche	Pomme d'Happy		7 Rue Mederic Charot	77320	Chevru	48.73536	3.19361			91290972800012
+sirene:91303641400021	creche	Les P'Tits Bouts de Nous		2 Avenue Charles de Gaulle	77169	Boissy-le-Chatel	48.82295	3.13665			91303641400021
+sirene:91972002900025	creche	Choupinous & Choupinettes		4 Rue du Faubourg Saint Nicolas	77510	Rebais	48.84887	3.23282			91972002900025
+sirene:92906287500018	creche	Angel'S Niños	Angelique Lopez (Angel'S Niños)	45 Rue de la Mairie	77750	Bassevelle	48.92131	3.26787			92906287500018
+sirene:95353470800011	creche	A Chacun Son Histoire Chailly en Brie (Acsh Ceb)		17 B Rue du Chateau	77120	Chailly-en-Brie	48.78927	3.12278			95353470800011
+sirene:97773087800013	creche	Les Soupes aux Cailloux		1 Rue du Bois aux Dames	77650	Soisy-Bouy	48.51168	3.29478			97773087800013
 uai:0020221E	ecole	Ecole élémentaire		18 rue Leviel Petel	02310	Charly-sur-Marne	48.97536	3.28671	03 64 13 02 18	ce.0020221E@ac-amiens.fr	
 uai:0020773E	ecole	Ecole primaire		33 route Nationale	02310	Romeny-sur-Marne	48.97513	3.33366	03 23 70 66 46	ce.0020773E@ac-amiens.fr	
 uai:0020895M	ecole	Ecole primaire		9 place du Général de Gaulle	02310	Pavant	48.95379	3.28552	03 23 70 19 19	ce.0020895M@ac-amiens.fr	

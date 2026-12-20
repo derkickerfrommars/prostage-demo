@@ -1,7 +1,7 @@
-finess:170000087	hopital	Hopital Saint-Louis - la Rochelle	Groupe Hospitalier la Rochelle-Re-Auni	R du Dr Schweitzer	17019	La Rochelle Cedex 1	46.15825	-1.14399	05 46 45 50 50		20004783500018
+finess:170000087	hopital	Hopital Saint-Louis - la Rochelle	Groupe Hospitalier la Rochelle-Re-Auni	R du Dr Schweitzer	17019	La Rochelle	46.15825	-1.14399	05 46 45 50 50		20004783500018
 finess:170000111	hopital	CH St Honore - St-Martin-de-Re	Groupe Hospitalier la Rochelle-Re-Auni	53 R de l Hopital	17410	St Martin de Re	46.20141	-1.36632	05 46 09 20 01		20004783500331
-finess:170009484	handicap_enfants	SESSAD de l'Ocean	Adei 17	Che des Reaux	17442	Aytre Cedex	46.13079	-1.11235	05 46 30 67 17		78134357900020
-finess:170009674	ehpad	EHPAD Residence de Beaulieu	Residence de Beaulieu	15 R Eugene Delacroix	17285	Puilboreau Cedex	46.18264	-1.11419	05 46 01 76 76		40109861100015
+finess:170009484	handicap_enfants	SESSAD de l'Ocean	Adei 17	Che des Reaux	17442	Aytre	46.13079	-1.11235	05 46 30 67 17		78134357900020
+finess:170009674	ehpad	EHPAD Residence de Beaulieu	Residence de Beaulieu	15 R Eugene Delacroix	17285	Puilboreau	46.18264	-1.11419	05 46 01 76 76		40109861100015
 finess:170012710	handicap_adultes	ESAT du Marouillet	Unapei 17	3 R des Mouettes	17340	Yves	46.04202	-1.04497	05 46 56 30 04		77556469300296
 finess:170014799	ehpad	EHPAD des Boucholeurs	SAS des Sages	1 All du Comte de Dunois	17340	Chatelaillon Plage	46.05877	-1.08319	05 46 42 72 36		48212022700012
 finess:170014898	handicap_enfants	IME de l'Ocean Site les Boucholeurs	Adei 17	40 Av Abbe Guichard	17340	Chatelaillon Plage	46.05545	-1.08929	05 46 51 52 10		78134357900491
@@ -9,20 +9,20 @@ finess:170015499	ehpad	EHPAD Residence les Petites Vignes	SAS les Petites Vignes
 finess:170015978	ehpad	EHPAD - Residence du Champ de Mars	CCAS la Rochelle	Av du Champ de Mars	17000	La Rochelle	46.16930	-1.14849	05 46 00 21 76		26170010800176
 finess:170016778	handicap_adultes	FAM Pierre Garnier - APF	APF France Handicap	10 R Barbedette	17440	Aytre	46.13193	-1.11636	05 46 52 53 50		77568873209039
 finess:170016992	handicap_enfants	SESSAD Unapei 17 la Rochelle	Unapei 17	17 All de Lattre de Tassigny	17000	La Rochelle	46.15703	-1.17968	05 46 67 81 08		77556469300379
-finess:170017586	hopital	Appartements Therapeutiques	Groupe Hospitalier la Rochelle-Re-Auni	R du Docteur Schweitzer	17019	La Rochelle Cedex 1	46.15846	-1.14492	05 46 45 50 50		20004783500240
+finess:170017586	hopital	Appartements Therapeutiques	Groupe Hospitalier la Rochelle-Re-Auni	R du Docteur Schweitzer	17019	La Rochelle	46.15846	-1.14492	05 46 45 50 50		20004783500240
 finess:170017594	hopital	Hopital de Jour l'Embellie	Groupe Hospitalier la Rochelle-Re-Auni	22 R des Sauniers	17000	La Rochelle	46.15957	-1.13951	05 46 28 10 66		20004783500034
 finess:170017644	hopital	Centre de Crise Hopital St Louis	Groupe Hospitalier la Rochelle-Re-Auni	R du Docteur Schweitzer	17000	La Rochelle	46.15846	-1.14492	05 46 45 50 50		20004783500067
-finess:170017651	hopital	Hopital de Jour Psychogeriatrie	Groupe Hospitalier la Rochelle-Re-Auni	R Moulin des Justices	17022	La Rochelle Cedex 1	46.17424	-1.12881	05 46 45 50 50		20004783500349
-finess:170017685	hopital	Hopital de Jour Pedo-Psy la Rochelle	Groupe Hospitalier la Rochelle-Re-Auni	208 R Marius Lacroix	17022	La Rochelle Cedex 1	46.17444	-1.13678	05 46 45 50 50		20004783500075
+finess:170017651	hopital	Hopital de Jour Psychogeriatrie	Groupe Hospitalier la Rochelle-Re-Auni	R Moulin des Justices	17022	La Rochelle	46.17424	-1.12881	05 46 45 50 50		20004783500349
+finess:170017685	hopital	Hopital de Jour Pedo-Psy la Rochelle	Groupe Hospitalier la Rochelle-Re-Auni	208 R Marius Lacroix	17022	La Rochelle	46.17444	-1.13678	05 46 45 50 50		20004783500075
 finess:170018170	jour	Accueil de Jour Alzheimer - Escale	Association l'Escale	18 All du Bois d Hure	17140	Lagord	46.19059	-1.14085	05 46 41 66 97		78134041900022
 finess:170018196	handicap_adultes	MAS le Perthuis	Ass pour Adul & Jeunes Hand 17 - APAJH	R Jean Bouche	17000	La Rochelle	46.14995	-1.14323	05 46 45 29 19		42251244200035
 finess:170018501	ehpad	EHPAD Residence la Claire Fontaine	SA Emeis - Siege Social	6 R du Gue	17000	La Rochelle	46.17762	-1.14079	05 46 00 57 00		40125156600659
-finess:170018857	handicap_enfants	CAMSP la Rochelle	Groupe Hospitalier la Rochelle-Re-Auni	R du Docteur Schweitzer	17019	La Rochelle Cedex 1	46.15846	-1.14492	05 46 45 69 72		20004783500414
+finess:170018857	handicap_enfants	CAMSP la Rochelle	Groupe Hospitalier la Rochelle-Re-Auni	R du Docteur Schweitzer	17019	La Rochelle	46.15846	-1.14492	05 46 45 69 72		20004783500414
 finess:170019301	handicap_adultes	MAS la Fontaine du Roc	Groupe Hospitalier la Rochelle-Re-Auni	R du Moulin des Justices	17138	Puilboreau	46.17378	-1.12775	05 16 49 40 74		20004783500554
 finess:170019343	handicap_adultes	EANM du Bonnodeau	Unapei 17	Che du Rouge Gorge	17140	Lagord	46.18064	-1.17293	05 46 67 13 33		77556469300312
 finess:170019426	residence	Mr Specialisee	Ctre Dep d'Accueil d'Ile de Re	40 Av Charles de Gaulle	17410	St Martin de Re	46.19720	-1.35584	05 46 09 19 90		26171015600033
 finess:170019541	handicap_adultes	Foyer d'Hebergement - ESAT d'Yves	Unapei 17	Ld le Marouillet	17340	Yves	46.04109	-1.04444	05 46 56 30 04		77556469300296
-finess:170019921	hopital	Cdag - Ctre Depist. Anon. & Grat.	Groupe Hospitalier la Rochelle-Re-Auni	R du Docteur Schweitzer	17019	La Rochelle Cedex 1	46.15846	-1.14492	05 46 45 52 40		20004783500083
+finess:170019921	hopital	Cdag - Ctre Depist. Anon. & Grat.	Groupe Hospitalier la Rochelle-Re-Auni	R du Docteur Schweitzer	17019	La Rochelle	46.15846	-1.14492	05 46 45 52 40		20004783500083
 finess:170020119	handicap_adultes	Maison d'Accueil Specialise Ma Vie	Association Emmanuelle	Imp Georges Clemenceau	17340	Chatelaillon Plage	46.06898	-1.08144	05 46 29 21 68		43391243300078
 finess:170020242	domicile	SSIAD Mutualite Francaise Centre Atlantique	Mut Francaise Centre Atlantique	215 Av Denfert Rochereau	17000	La Rochelle	46.16390	-1.20712	05 46 01 02 50		78145392300422
 finess:170020457	domicile	Spasad Escale	Association l'Escale	68 R des Voiliers	17000	La Rochelle	46.16424	-1.14457	05 46 42 48 09		78134041900071
@@ -42,7 +42,7 @@ finess:170021935	domicile	Saa CCAS de Nieul-sur-Mer	GCSMS Part'Age	Av du Parc	17
 finess:170021992	domicile	SAAD Hestia	Hestia	83 Av de Rompsay	17000	La Rochelle	46.16130	-1.13412	05 46 01 48 37		84913708800019
 finess:170022073	handicap_adultes	MAS le Perthuis - Acc Temporaire	Ass pour Adul & Jeunes Hand 17 - APAJH	R Jean Bouche	17000	La Rochelle	46.14995	-1.14323	05 46 45 29 19		42251244200035
 finess:170022446	domicile	Saa Adhap	Adequat Service	148 Av du Cimetiere	17000	La Rochelle	46.16384	-1.12691	05 46 07 37 22		49963955700036
-finess:170022834	ehpad	EHPAD la Maison de Baillac	Groupe Hospitalier la Rochelle-Re-Auni	R Moulin des Justices	17022	La Rochelle Cedex 1	46.17424	-1.12881	05 46 45 61 40		20004783500166
+finess:170022834	ehpad	EHPAD la Maison de Baillac	Groupe Hospitalier la Rochelle-Re-Auni	R Moulin des Justices	17022	La Rochelle	46.17424	-1.12881	05 46 45 61 40		20004783500166
 finess:170023006	ehpad	EHPAD la Villa Amelie	SAS la Villa Amelie	32 R de Nice	17220	St Rogatien	46.14680	-1.07287	05 17 83 40 40		53210710900037
 finess:170023014	ehpad	EHPAD Residence Rieux-Coudreau	Association Trema	7 R Sainte Cecile	17139	Dompierre sur Mer	46.19028	-1.07661	05 46 68 44 00		78134367800384
 finess:170023675	domicile	SAAD O2 la Rochelle	O2 la Rochelle	126 Bd Emile Delmas	17000	La Rochelle	46.16084	-1.21676	02 43 72 02 02		49127102900028
@@ -80,7 +80,7 @@ finess:170027536	domicile	Saa ADMR la Rochelle	ADMR la Rochelle	39 R Emile Norma
 finess:170027973	domicile	Saadf ADMR Ile de Re	ADMR Ile de Re	3 R du Vieux Puits	17410	St Martin de Re	46.20492	-1.37183	05 46 09 47 55		78128736200037
 finess:170027981	domicile	Saadf ADMR la Rochelle	ADMR la Rochelle	39 R Emile Normadin	17000	La Rochelle	46.14874	-1.14392	05 46 07 49 62		
 finess:170028641	protection	Himaya - l'Escale	Association l'Escale	23 R Pascal	17440	Aytre	46.13307	-1.09944	05 17 83 46 57		
-finess:170780043	hopital	Centre Richelieu - SSR Specialises	Croix Rouge Francaise	37 R Philippe Vincent	17028	La Rochelle Cedex 1	46.15387	-1.17522	05 46 43 12 05		77567227210503
+finess:170780043	hopital	Centre Richelieu - SSR Specialises	Croix Rouge Francaise	37 R Philippe Vincent	17028	La Rochelle	46.15387	-1.17522	05 46 43 12 05		77567227210503
 finess:170780092	handicap_enfants	ITEP Trema - Site de l'Aunis	Association Trema	25 R Villeneuve	17000	La Rochelle	46.16208	-1.14660	05 46 29 40 18		78134367800376
 finess:170780100	hopital	Clinique d'Angoulins sur Mer	Clinique Conv Chateau de Clavette	9 Av des Ormeaux	17690	Angoulins	46.10166	-1.09702	05 16 59 08 00		63178014500035
 finess:170780662	hopital	Clinique de l'Atlantique	Clinique de l'Atlantique	26 R du Moulin des Justices	17138	Puilboreau	46.17360	-1.12668	05 36 28 85 00		31453833100039
@@ -97,7 +97,7 @@ finess:170782692	ehpad	EHPAD - Residence Massiou	CCAS la Rochelle	4 R Massiou	17
 finess:170782767	handicap_adultes	ESAT Oeuvre d'Emmanuelle	Association Emmanuelle	15 Che du Marais Blanc	17340	Chatelaillon Plage	46.08220	-1.08646	05 46 56 26 61		43391243300102
 finess:170782833	handicap_adultes	ESAT de Marlonges	Adei 17	4 R le Chatelier	17180	Perigny	46.16754	-1.10038	05 46 27 64 64		78134357900566
 finess:170782874	residence	Residence les Cedres	CCAS Aytre	3 R Barbedette	17440	Aytre	46.13154	-1.11578	05 46 31 15 47		26170089200027
-finess:170782981	hopital	Quartier Psychiatrique de Lafond	Groupe Hospitalier la Rochelle-Re-Auni	208 R Marius Lacroix	17022	La Rochelle Cedex 1	46.17444	-1.13678	05 46 45 50 50		20004783500091
+finess:170782981	hopital	Quartier Psychiatrique de Lafond	Groupe Hospitalier la Rochelle-Re-Auni	208 R Marius Lacroix	17022	La Rochelle	46.17444	-1.13678	05 46 45 50 50		20004783500091
 finess:170783591	handicap_adultes	ESAT Saint Ouen	Unapei 17	1 R de la Chapelle	17230	St Ouen d Aunis	46.22896	-1.01329	05 46 37 07 50		77556469300114
 finess:170783625	ehpad	EHPAD de Saint-Martin de Rê	Groupe Hospitalier la Rochelle-Re-Auni	53 R de l Hopital	17410	St Martin de Re	46.20141	-1.36632	05 46 09 20 01		20004783500174
 finess:170783682	residence	Residence Autonomie l'Age d'Or	CCAS Chatelaillon Plage	43 Av Marechal Foch	17340	Chatelaillon Plage	46.07003	-1.08538	05 46 56 25 56		26170003300028
@@ -105,11 +105,11 @@ finess:170784052	handicap_adultes	ESAT le Treuil Moulinier - Ateliers	Groupe Hos
 finess:170784110	hopital	Smr - Fief de la Mare	Groupe Hospitalier la Rochelle-Re-Auni	Rue du Moulin des Justices	17138	Puilboreau	46.17378	-1.12775	05 46 45 50 50		20004783500109
 finess:170784185	ehpad	EHPAD Domaine de Rompsay	Arvi	8 R des Ecoles	17180	Perigny	46.16811	-1.11447	05 46 44 15 03		50148040400026
 finess:170784268	handicap_adultes	Foyer d'Hebergement - ESAT Breuil	Unapei 17	214 Av du Cimetiere Prolonge	17180	Perigny	46.16492	-1.12136	05 46 37 51 26		77556469300403
-finess:170784276	handicap_adultes	EANM le Treuil Moulinier - Foyer Hebergement	Groupe Hospitalier la Rochelle-Re-Auni	R Moulin des Justices	17022	La Rochelle Cedex 1	46.17424	-1.12881	05 46 45 61 62		20004783500208
+finess:170784276	handicap_adultes	EANM le Treuil Moulinier - Foyer Hebergement	Groupe Hospitalier la Rochelle-Re-Auni	R Moulin des Justices	17022	La Rochelle	46.17424	-1.12881	05 46 45 61 62		20004783500208
 finess:170784458	domicile	SSIAD Aunis Saintonge Sante	Aunis Saintonge Sante	1 R du Docteur Schweitzer	17000	La Rochelle	46.15862	-1.14577	05 46 41 99 16		50916274900063
 finess:170784466	domicile	SSIAD CCAS la Rochelle	CCAS la Rochelle	17 Av du General Mangin	17000	La Rochelle	46.16553	-1.18327	05 46 31 34 20		26170010800291
 finess:170791321	hopital	USLD - Fief de la Mare	Groupe Hospitalier la Rochelle-Re-Auni	Rue du Moulin des Justices	17138	Puilboreau	46.17378	-1.12775	05 46 45 50 50		20004783500232
-finess:170791339	ehpad	EHPAD Residence les Minimes	CCAS la Rochelle	2 R Lucile	17042	La Rochelle Cedex 1	46.13958	-1.16510	05 46 45 84 70		26170010800150
+finess:170791339	ehpad	EHPAD Residence les Minimes	CCAS la Rochelle	2 R Lucile	17042	La Rochelle	46.13958	-1.16510	05 46 45 84 70		26170010800150
 finess:170795017	ehpad	EHPAD - Residence la Pommeraie	Centre Communal d'Action Sociale	5 R de Valencay	17180	Perigny	46.15550	-1.09580	05 46 45 41 47		26170044700020
 finess:170800866	handicap_adultes	Foyer de Vie Centre Departemental d'Accueil de l'Ile de Re	Ctre Dep d'Accueil d'Ile de Re	40 Av du General de Gaulle	17410	St Martin de Re	46.19720	-1.35584	05 46 09 19 90		26171015600017
 finess:170801021	ehpad	EHPAD - les Brises Marines	Arvi	7 R de la Pree de Sion	17137	Esnandes	46.24927	-1.11776	05 46 01 30 03		50148040400034
@@ -152,18 +152,18 @@ finess:440058394	domicile	SAAD ADMR Vieillevigne la Planche	ADMR Vieillevigne la
 finess:440058485	domicile	Saa Adt 44 Machecoul	Adt 44	411 Bd des Docteurs Menagers	44270	Machecoul St Meme	46.99556	-1.81746	02 40 02 37 07		
 finess:440058683	domicile	SAAD Adar Machecoul	Adar 44	411 Bd des Docteurs Menager	44270	Machecoul St Meme	46.99556	-1.81746	02 40 31 48 13		30122243600125
 finess:440060606	domicile	SAAD Bien Dans SA Maison Loire Atlantique	Bien Dans SA Maison Loire Atlantique	30 R du Marche	44270	Machecoul St Meme	46.99272	-1.82090	07 72 50 67 11		91809280000021
-finess:850000118	hopital	Clinique Saint Charles	Clinique Saint Charles	11 Bd Rene Levesque	85016	La Roche sur Yon Cedex	46.65874	-1.41321	02 51 44 44 44		33836135500021
+finess:850000118	hopital	Clinique Saint Charles	Clinique Saint Charles	11 Bd Rene Levesque	85016	La Roche sur Yon	46.65874	-1.41321	02 51 44 44 44		33836135500021
 finess:850000134	hopital	Clinique Chirurgicale Porte Oceane	SA Clinique Chirurgicale Porte Oceane	R Jacques Monod	85340	Les Sables d Olonne	46.51551	-1.75121	02 51 21 15 15		31153357400035
-finess:850000142	hopital	Chd Site la Roche sur Yon	Chd Vendee	Bd Stephane Moreau	85925	La Roche sur Yon Cedex 9	46.66200	-1.41123	02 51 44 61 61		26850242400016
+finess:850000142	hopital	Chd Site la Roche sur Yon	Chd Vendee	Bd Stephane Moreau	85925	La Roche sur Yon	46.66200	-1.41123	02 51 44 61 61		26850242400016
 finess:850000159	handicap_enfants	IME Areams Site Principal Rives de l'Yon	Areams	825 Rte de la Roche sur Yon	85310	Rives de l Yon	46.62436	-1.37220	02 51 47 85 00		75009331200130
 finess:850000167	handicap_enfants	IME Areams Antenne Lrsy	Areams	73 Imp Jean Mouillade	85000	La Roche sur Yon	46.68342	-1.45420	02 28 97 79 01		75009331200122
-finess:850000175	hopital	Centre Hospitalier Loire Vendee Ocean Site de Challans	CH Loire Vendee Ocean	Bd Guerin	85302	Challans Cedex	46.84729	-1.87163	02 51 49 50 00		26850445300013
-finess:850000209	hopital	Centre Hospitalier -Site de Lucon	Chd Vendee	41 R Henry Renaud	85407	Lucon Cedex	46.45161	-1.17160	02 51 28 33 33		26850242400180
-finess:850000217	handicap_enfants	IME Aa85 Site Principal Lrsy	ADAPEI Aria de Vendee	Rte de Mouilleron	85018	La Roche sur Yon Cedex	46.70052	-1.44369	02 51 47 33 33		77571510500034
-finess:850000225	hopital	Chd - Site de Montaigu	Chd Vendee	54 R Saint Jacques	85602	Montaigu Cedex	46.97104	-1.31082	02 51 45 40 00		26850242400131
+finess:850000175	hopital	Centre Hospitalier Loire Vendee Ocean Site de Challans	CH Loire Vendee Ocean	Bd Guerin	85302	Challans	46.84729	-1.87163	02 51 49 50 00		26850445300013
+finess:850000209	hopital	Centre Hospitalier -Site de Lucon	Chd Vendee	41 R Henry Renaud	85407	Lucon	46.45161	-1.17160	02 51 28 33 33		26850242400180
+finess:850000217	handicap_enfants	IME Aa85 Site Principal Lrsy	ADAPEI Aria de Vendee	Rte de Mouilleron	85018	La Roche sur Yon	46.70052	-1.44369	02 51 47 33 33		77571510500034
+finess:850000225	hopital	Chd - Site de Montaigu	Chd Vendee	54 R Saint Jacques	85602	Montaigu	46.97104	-1.31082	02 51 45 40 00		26850242400131
 finess:850000233	hopital	Hopital de St-Gilles- Croix- de- Vie	CH Loire Vendee Ocean	20 R Laennec	85800	St Gilles Croix de Vie	46.69535	-1.92390	02 51 60 83 00		26850445300278
 finess:850000241	hopital	Centre Hospitalier Cote de Lumière	CH Cote de Lumiere	4 R Jacques Monod	85340	Les Sables d Olonne	46.51549	-1.75177	02 51 21 85 80		26850030300212
-finess:850000258	hopital	Centre Hospitalier G. Mazurelle	CH Georges Mazurelle	Rte d'Aubigny	85925	La Roche sur Yon Cedex 9	46.65179	-1.43359	02 51 09 72 72		26850241600012
+finess:850000258	hopital	Centre Hospitalier G. Mazurelle	CH Georges Mazurelle	Rte d'Aubigny	85925	La Roche sur Yon	46.65179	-1.43359	02 51 09 72 72		26850241600012
 finess:850000282	handicap_adultes	ESAT Aa85 Antenne Montaigu	ADAPEI Aria de Vendee	Bd Louis Pasteur	85600	Montaigu Vendee	46.97778	-1.31423	02 51 48 83 83		77571510500273
 finess:850000290	handicap_adultes	ESAT Aa85 Antenne Coty Lrsy	ADAPEI Aria de Vendee	6 R Rene Coty	85000	La Roche sur Yon	46.65946	-1.44314	02 51 37 28 59		77571510500620
 finess:850000332	handicap_enfants	Ditep Ugecam l'Alouette Lrsy	Ugecam Bretagne et Pays de la Loire	9 Av Jean Etoubleau	85000	La Roche sur Yon	46.65736	-1.41350	02 51 24 14 00		42869200800116
@@ -215,7 +215,7 @@ finess:850003856	ehpad	EHPAD les Glycines	Association les Glycines	1 Av de l'Abb
 finess:850003906	ehpad	EHPAD Charles Marguerite	Association du Ruleau	2 Rte de Nantes	85190	Aizenay	46.74262	-1.61093	02 51 94 60 79	accueil@leruleau.fr	78637514700018
 finess:850003930	ehpad	EHPAD Sainte Anne	Association Maison Ste Anne	3 R du Boisdet	85520	Jard sur Mer	46.41725	-1.57806	02 51 33 40 55		78641603200013
 finess:850003955	ehpad	EHPAD Sainte Marie	Association Maisons Sainte Marie	412 Av Pierre de Coubertin	85440	Talmont St Hilaire	46.46763	-1.63436	02 51 90 60 76		78647763800021
-finess:850004029	protection	Foyer Departemental de l Enfance Gilbert de Guerry	Departement de Vendee	La Brossardiere	85016	La Roche sur Yon Cedex	46.67410	-1.45055	02 51 36 02 62		22850001300716
+finess:850004029	protection	Foyer Departemental de l Enfance Gilbert de Guerry	Departement de Vendee	La Brossardiere	85016	La Roche sur Yon	46.67410	-1.45055	02 51 36 02 62		22850001300716
 finess:850004417	hopital	Hopital de Jour Jean Itard - Enfants / Ados	CH Georges Mazurelle	39 R Printaniere	85100	Les Sables d Olonne	46.49665	-1.76971	02 51 32 00 81		26850241600046
 finess:850004870	residence	Residence Autonomie Bernadette	CCAS de Ste Flaive des Loups	8 R du Stade	85150	Ste Flaive des Loups	46.61063	-1.58001	02 51 34 02 38		26850054300023
 finess:850004888	handicap_adultes	Etablissement d'Accueil Médicalisé Orghandi	Melioris	R de Chateaubriant	85110	St Germain de Princay	46.72254	-1.02613	02 51 40 45 25		78134323100218
@@ -227,7 +227,7 @@ finess:850005422	domicile	SAAD ADMR Bois de Cene Chateauneuf	ADMR Bois de Cene C
 finess:850005497	domicile	SAAD ADMR Bouffere-St Georges	ADMR Bouffere-St Georges	2 R du Vieux Chateau	85600	Montaigu Vendee	46.96581	-1.33707	02 51 42 44 61		32642214400054
 finess:850005513	domicile	SAAD ADMR Bretignolles sur Mer	ADMR Bretignolles sur Mer	3 R de l'Aubraie	85470	Bretignolles sur Mer	46.63128	-1.85701	02 51 54 43 73		78638504700018
 finess:850005596	domicile	SAAD ADMR la Chaize le Vicomte	ADMR SAAD la Chaize le Vicomte	Imp des Poetes	85310	La Chaize le Vicomte	46.67162	-1.29816	02 51 24 31 81		78638428900058
-finess:850005612	domicile	SAAD ADMR  Challans Riviere	ADMR Challans Riviere	18 R de Nantes	85301	Challans Cedex	46.85035	-1.87612	02 22 06 89 50		33269270600010
+finess:850005612	domicile	SAAD ADMR  Challans Riviere	ADMR Challans Riviere	18 R de Nantes	85301	Challans	46.85035	-1.87612	02 22 06 89 50		33269270600010
 finess:850005620	domicile	SAAD ADMR de Chantonnay	ADMR de Chantonnay	20 R Nationale	85110	Chantonnay	46.68914	-1.05178	02 51 94 32 03		78639254800081
 finess:850005687	domicile	SAAD ADMR Entre Maine et Grasla	ADMR Entre Maine et Grasla	4 Pl des Arcades	85250	Chavagnes en Paillers	46.89122	-1.25072	02 52 61 47 46		78643924000064
 finess:850005703	domicile	SAAD ADMR Coex	ADMR Coex	6 R de la Clergerie	85220	Coex	46.69846	-1.75707	02 51 54 43 73		78639798400059
@@ -260,7 +260,7 @@ finess:850008947	ehpad	EHPAD le Colombier	CIAS de Vie et Boulogne	2 R de la Viol
 finess:850009044	ehpad	EHPAD les Boutons d'Or	CCAS de l'Aiguillon sur Vie	15 R Mal de Lattre de Tassigny	85220	L Aiguillon sur Vie	46.66955	-1.82700	02 51 22 85 59		26850372900025
 finess:850009127	handicap_adultes	Section Occupationnell la Mothe Achard	ADAPEI Aria de Vendee	2 R de la Tour	85150	Les Achards	46.60373	-1.65544	02 51 05 65 79		77571510500638
 finess:850009135	handicap_adultes	Section Occupationnelle ESAT la Roche	ADAPEI Aria de Vendee	6 R Rene Coty	85000	La Roche sur Yon	46.65946	-1.44314	02 51 37 28 59		77571510500620
-finess:850009168	handicap_adultes	Maison d'Accueil Specialisee Chs Georges Mazurelle	CH Georges Mazurelle	27 Che de la Pairette	85026	La Roche sur Yon Cedex	46.64279	-1.42435	02 51 36 94 10		26850241600616
+finess:850009168	handicap_adultes	Maison d'Accueil Specialisee Chs Georges Mazurelle	CH Georges Mazurelle	27 Che de la Pairette	85026	La Roche sur Yon	46.64279	-1.42435	02 51 36 94 10		26850241600616
 finess:850009176	domicile	SAAD Amad	Amad du Littoral Talmont - les Sables	2 R Jean Bernard	85100	Les Sables d Olonne	46.51335	-1.75485	02 51 22 33 02		34018470400039
 finess:850009192	domicile	Saa Adamad Pays St Gilles Croix Vie	Adamad	1 All de la Caillaude	85800	St Gilles Croix de Vie	46.69628	-1.92213	02 51 54 33 33		50827746400071
 finess:850009267	domicile	Service Autonomie a Domicile Aide et Soins ADMR de Bouin	Federation ADMR Vendee	8 R du Pays de Retz	85230	Bouin	46.97398	-1.99527	02 51 68 04 04		92407777900016
@@ -271,7 +271,7 @@ finess:850009465	handicap_adultes	EANM la Maisonnee	Federation ADMR Vendee	27 R 
 finess:850009523	handicap_adultes	Foyer de Vie Perce Neige	Fondation Perce Neige	1 R de Bel Air	85800	Givrand	46.66989	-1.88992	02 28 12 95 30		78504100500154
 finess:850009606	domicile	Service Autonomie a Domicile Aide et Soins ADMR Challans	Federation ADMR Vendee	18 R de Nantes	85300	Challans	46.85035	-1.87612	02 51 35 32 05		92407779500012
 finess:850009754	handicap_enfants	SESSAD Areams Antenne les Herbiers	Areams	45 R de la Demoiselle	85500	Les Herbiers	46.86273	-1.02057	02 51 92 99 52		75009331200155
-finess:850009796	domicile	SSIAD pour Personnes Handicapees ADMR	Federation ADMR Vendee	119 Bd des Etats Unis	85001	La Roche sur Yon Cedex	46.66376	-1.42671	02 51 44 11 57		30477444100055
+finess:850009796	domicile	SSIAD pour Personnes Handicapees ADMR	Federation ADMR Vendee	119 Bd des Etats Unis	85001	La Roche sur Yon	46.66376	-1.42671	02 51 44 11 57		30477444100055
 finess:850010612	handicap_adultes	Foyer Hand Vieillissants Chantonnay	ADAPEI Aria de Vendee	Av de la Mine	85110	Chantonnay	46.67618	-1.04917	02 28 15 05 70		77571510500711
 finess:850010984	handicap_adultes	EAM Aa85 Site Principal le Poiré sur Vie	ADAPEI Aria de Vendee	6 Imp Saint Joseph	85170	Le Poire sur Vie	46.76422	-1.50433	02 51 06 96 30		77571510500661
 finess:850010992	handicap_adultes	EAM Perce Meige Chauche	Fondation Perce Neige	Voi Lino Ventura	85140	Chauche	46.83458	-1.27351	02 51 24 86 68		78504100500261
@@ -291,7 +291,7 @@ finess:850011909	ehpad	EHPAD KORIAN le Richelieu	SAS Medica France	96 Bd des Bel
 finess:850011958	ehpad	EHPAD Residence Simonne Moreau	Federation ADMR Vendee	1 R du Moulin de la Jarrie	85430	Aubigny les Clouzeaux	46.60260	-1.44938	02 51 31 16 00		53505014000032
 finess:850011990	handicap_adultes	ESAT Aa85 Antenne Challans	ADAPEI Aria de Vendee	15 R de Villeneuve	85300	Challans	46.84419	-1.86978	02 51 35 18 73		77571510500703
 finess:850012006	handicap_adultes	ESAT Aa85 Antenne Chantonnay	ADAPEI Aria de Vendee	R des Minees	85110	Chantonnay	46.70432	-1.05755	02 51 48 58 00		77571510500240
-finess:850012048	residence	Residence les Genets d'Or	CCAS des Sables d'Olonne	39 R de la Bauduere	85103	Les Sables d Olonne Cedex	46.50271	-1.78370	02 51 95 99 03		20008215400044
+finess:850012048	residence	Residence les Genets d'Or	CCAS des Sables d'Olonne	39 R de la Bauduere	85103	Les Sables d Olonne	46.50271	-1.78370	02 51 95 99 03		20008215400044
 finess:850012121	domicile	SAD Adamad Centre Vendee	Adamad	61 R Proudhon	85000	La Roche sur Yon	46.66233	-1.41534	02 51 36 12 29		50827746400162
 finess:850012311	handicap_adultes	Foyer d'Hebergement les Muguets	ADAPEI Aria de Vendee	6 Pl Sapinaud	85130	La Gaubretiere	46.94336	-1.06488	02 51 66 60 25		77571510500265
 finess:850012360	handicap_adultes	Etablissement d'Accueil Medicalise Henry Murail	Epsms du Pays de Challans	46 R Maryse Bastie	85300	Challans	46.83793	-1.84952	02 51 68 89 80		26850276200035
@@ -304,10 +304,10 @@ finess:850016569	ehpad	EHPAD Residence l'Agaret	CCAS de Brem sur Mer	6 R de la F
 finess:850016585	ehpad	EHPAD la Clergerie	CCAS Coex	8 R de la Clergerie	85220	Coex	46.69857	-1.75698	02 51 54 15 97		26850064200023
 finess:850016601	ehpad	EHPAD Residence les Vallees	CCAS des Sables d'Olonne	16 Av du Pas du Bois	85180	Les Sables d Olonne	46.50173	-1.74157	02 51 95 64 32		20008215400028
 finess:850016627	ehpad	EHPAD les Chataigniers	CCAS	R de l'Egalite	85300	Soullans	46.79668	-1.89755	02 51 49 08 30		26850048500027
-finess:850016643	ehpad	EHPAD le Moulin Rouge	CIAS la Roche sur Yon Agglomeration	11 R Proudhon	85035	La Roche sur Yon Cedex	46.66266	-1.41590	02 51 37 34 44		20009665900046
+finess:850016643	ehpad	EHPAD le Moulin Rouge	CIAS la Roche sur Yon Agglomeration	11 R Proudhon	85035	La Roche sur Yon	46.66266	-1.41590	02 51 37 34 44		20009665900046
 finess:850016650	handicap_adultes	ESAT Aa85 Antenne Aizenay	ADAPEI Aria de Vendee	19 Rte du Poire sur Vie	85190	Aizenay	46.74586	-1.59919	02 51 37 28 59		
 finess:850016676	ehpad	EHPAD le Septier d'Or	CCAS	12 R de la Sainte Famille	85600	Treize Septiers	46.98281	-1.23024	02 51 41 52 10		26850259800033
-finess:850016718	protection	Residence Maternelle	Association Vista	27 R de la Concorde	85009	La Roche sur Yon Cedex	46.66658	-1.43948	02 51 47 82 00		31031106300088
+finess:850016718	protection	Residence Maternelle	Association Vista	27 R de la Concorde	85009	La Roche sur Yon	46.66658	-1.43948	02 51 47 82 00		31031106300088
 finess:850016734	handicap_enfants	IME Aa85 Antenne Challans	ADAPEI Aria de Vendee	13 R Saint-Dominique	85300	Challans	46.84256	-1.87383	02 51 35 35 53		77571510500760
 finess:850016841	hopital	Hdj Adulte la Simbrandiere	CH Georges Mazurelle	84 R de la Simbrandiere	85000	La Roche sur Yon	46.66046	-1.42700	02 51 44 83 69		26850241600442
 finess:850016973	handicap_adultes	MAS la Fragonnette	Areams	791 Rte de la Roche sur Yon	85310	Rives de l Yon	46.62323	-1.37049	02 51 08 89 79		75009331200189
@@ -319,7 +319,7 @@ finess:850017302	ehpad	EHPAD Residence les Maisons de l'Harmonie	Federation ADMR
 finess:850017401	handicap_adultes	Etablissement d'Accueil Non Medicalise les Mouettes	Association Handi Espoir	100 R du 8 Mai 1945	85440	Talmont St Hilaire	46.46424	-1.60465	09 60 45 39 34		
 finess:850017575	residence	Residence les Coteaux du Lac (Marpa)	CCAS de Poiroux	185 R de la Bureliere	85440	Poiroux	46.50287	-1.53665	02 51 90 53 36		26850368700025
 finess:850017583	handicap_adultes	EAM Aa85 Antenne les Herbiers	ADAPEI Aria de Vendee	21 R Marcel Cerdan	85500	Les Herbiers	46.86372	-1.01732	02 51 65 59 10		77571510500745
-finess:850017658	ehpad	EHPAD Centre Hospitalier Specialise Georges Mazurelle	CH Georges Mazurelle	R d'Aubigny	85026	La Roche sur Yon Cedex	46.65476	-1.43262	02 51 09 72 72		26850241600699
+finess:850017658	ehpad	EHPAD Centre Hospitalier Specialise Georges Mazurelle	CH Georges Mazurelle	R d'Aubigny	85026	La Roche sur Yon	46.65476	-1.43262	02 51 09 72 72		26850241600699
 finess:850017906	handicap_adultes	MAS Chs Mazurelle Site Longeville	CH Georges Mazurelle	751 Av Docteur Mathevet	85560	Longeville sur Mer	46.40545	-1.50146	02 51 90 62 13		26850241600715
 finess:850017914	handicap_enfants	SESSAD Areams Boufféré Montaigu	Areams	9 R Rene Descartes	85600	Montaigu Vendee	46.97657	-1.33624	02 51 94 10 76		
 finess:850017948	handicap_enfants	SESSAD Aa85 Antenne Lucon	ADAPEI Aria de Vendee	26 Imp du Pre des Mauves	85400	Lucon	46.45314	-1.15048	02 28 14 04 78		
@@ -339,19 +339,19 @@ finess:850020322	domicile	SAD Adamad Littoral	Adamad	1 All de la Caillaude	85800
 finess:850020348	domicile	Service Autonomie a Domicile Aide et Soins Amad du Littoral - Talmont les Sables	Amad du Littoral Talmont - les Sables	2 R Jean Bernard	85100	Les Sables d Olonne	46.51335	-1.75485	02 51 22 33 02	accueil@amaddulittoral.fr	34018470400062
 finess:850020405	ehpad	EHPAD Chd Henry Renaud	Chd Vendee	41 R Henry Renaud	85400	Lucon	46.45161	-1.17160	02 51 56 03 03		26850242400198
 finess:850020421	handicap_enfants	SESSAD Galilee Ove Challans	Fondation Ove	16 R Gallieni	85300	Challans	46.84954	-1.87687	06 86 56 69 72		80125271900944
-finess:850020454	ehpad	EHPAD les Maisonnees de Lumiere	CH Cote de Lumiere	6 Bd Laplace	85109	Les Sables d Olonne Cedex	46.49329	-1.76857	02 51 21 85 85		26850030300063
+finess:850020454	ehpad	EHPAD les Maisonnees de Lumiere	CH Cote de Lumiere	6 Bd Laplace	85109	Les Sables d Olonne	46.49329	-1.76857	02 51 21 85 85		26850030300063
 finess:850020488	ehpad	EHPAD CH Loire Vendee Ocean Saint Gilles Croix de Vie	CH Loire Vendee Ocean	20 R Laennec	85800	St Gilles Croix de Vie	46.69535	-1.92390	02 51 60 83 00		26850445300286
 finess:850020504	hopital	Unite Soins de Longue Duree CH Loire Vendee Ocean St Gilles	CH Loire Vendee Ocean	20 R Laennec	85800	St Gilles Croix de Vie	46.69535	-1.92390	02 51 60 83 00		26850445300294
 finess:850020546	hopital	Unite de Soins Longue Duree Ctre Hosp la Roche S/Yon	Chd Vendee	Le Pont Rouge	85000	La Roche sur Yon	46.67000	-1.42793	02 51 44 63 05		26850242400099
 finess:850020603	handicap_adultes	ESAT Aa85 Antenne Ste Gemme la Plaine	ADAPEI Aria de Vendee	Rte de Lucon	85400	Ste Gemme la Plaine	46.48120	-1.11394	02 51 27 01 00		77571510500299
 finess:850020611	hopital	Hopital de Jour Adultes le Val Fleuri	CH Georges Mazurelle	7 R Flandres Dunkerque	85000	La Roche sur Yon	46.66250	-1.42918	02 51 37 14 21		26850241600434
 finess:850021023	domicile	Service Autonomie a Dom Aide et Soins Chaille les Marais	Federation ADMR Vendee	6 R de l'An Vi	85450	Chaille les Marais	46.39323	-1.02301	02 51 56 71 74		32746986200053
-finess:850021049	hopital	USLD les Maisonnees de Lumiere	CH Cote de Lumiere	6 Bd Laplace	85109	Les Sables d Olonne Cedex	46.49329	-1.76857	02 51 21 89 10		26850030300071
+finess:850021049	hopital	USLD les Maisonnees de Lumiere	CH Cote de Lumiere	6 Bd Laplace	85109	Les Sables d Olonne	46.49329	-1.76857	02 51 21 89 10		26850030300071
 finess:850021064	domicile	Service Autonomie a Domicile Aide et Soins ADMR de Vie et Boulogne	Federation ADMR Vendee	8 R du Moulin du Terrier	85670	Palluau	46.80717	-1.61943	02 51 98 57 63		31395622900055
 finess:850021122	hopital	Hdj Adulte Georges Millandy	CH Georges Mazurelle	4 Pl Richelieu	85400	Lucon	46.45490	-1.16735	02 51 29 00 17		26850241600384
-finess:850021270	ehpad	EHPAD Chd la Roche Lucon Montaigu	Chd Vendee	54 R Saint Jacques	85602	Montaigu Cedex	46.97104	-1.31082	02 51 45 40 00		26850242400149
+finess:850021270	ehpad	EHPAD Chd la Roche Lucon Montaigu	Chd Vendee	54 R Saint Jacques	85602	Montaigu	46.97104	-1.31082	02 51 45 40 00		26850242400149
 finess:850021312	handicap_adultes	MAS la Madeleine	Epsms la Madeleine	7 R du Pays de Retz	85230	Bouin	46.97390	-1.99560	02 51 68 74 08		26850262200015
-finess:850021353	ehpad	EHPAD Chd Vendee la Roche sur Yon	Chd Vendee	Bd Stephane Moreau	85925	La Roche sur Yon Cedex 9	46.66200	-1.41123	02 51 44 63 05		26850242400107
+finess:850021353	ehpad	EHPAD Chd Vendee la Roche sur Yon	Chd Vendee	Bd Stephane Moreau	85925	La Roche sur Yon	46.66200	-1.41123	02 51 44 63 05		26850242400107
 finess:850021379	ehpad	EHPAD Multisites Pays de Chantonnay - les Humeaux	CIAS Pays Chantonnay	12 R des Humeaux	85480	Bournezeau	46.64008	-1.17336	02 51 40 77 49		26850446100040
 finess:850021528	residence	Residence la Vallee Verte (Marpa)	CCAS de Sainte Foy	147 R Maurice Raimbaud	85150	Ste Foy	46.54675	-1.67289	02 51 22 55 30		26850157400027
 finess:850021544	ehpad	EHPAD la Bonne Etoile	CCAS St Hilaire de Riez	16 Av de la Faye	85270	St Hilaire de Riez	46.72420	-1.95186	02 51 54 00 00		26850067500049
@@ -360,7 +360,7 @@ finess:850021643	handicap_adultes	Fv les Herbiers	ADAPEI Aria de Vendee	7 R de l
 finess:850021742	handicap_adultes	ESAT Aa85 Lebon Lrsy	ADAPEI Aria de Vendee	63 R Philippe Lebon	85000	La Roche sur Yon	46.69206	-1.43302	02 51 47 88 16		77571510500893
 finess:850021775	domicile	SAD ADMR Pays des Achards et des Sables Olonne Agglo	Federation ADMR Vendee	12 Pl Michel Vrignon	85150	Les Achards	46.61727	-1.66024	02 51 94 79 19		31422729900059
 finess:850021809	domicile	Service Autonomie a Dom Aide et Soins ADMR Pays de Chantonnay	Federation ADMR Vendee	20 R Nationale	85110	Chantonnay	46.68914	-1.05178	02 51 05 83 49		40271784700030
-finess:850021866	hopital	Unite Soins Longue Duree du Chs Georges Mazurelle	CH Georges Mazurelle	R d'Aubigny	85026	La Roche sur Yon Cedex	46.65476	-1.43262	02 51 09 72 72		26850241600707
+finess:850021866	hopital	Unite Soins Longue Duree du Chs Georges Mazurelle	CH Georges Mazurelle	R d'Aubigny	85026	La Roche sur Yon	46.65476	-1.43262	02 51 09 72 72		26850241600707
 finess:850021999	residence	Residence Autonomie de l'Herm	CCAS de St Michel en l Herm	20 R des Moulins	85580	St Michel en l Herm	46.35346	-1.25442	02 51 97 36 36		26850236600035
 finess:850022385	ehpad	EHPAD la Berthomiere	SARL la Berthomiere	Bd du 8 Mai 1945	85560	Longeville sur Mer	46.42121	-1.48985	02 51 33 34 28		84425355900026
 finess:850022419	ehpad	EHPAD les Tulipes	CCAS la Tranche sur Mer	15 R des Campeurs	85360	La Tranche sur Mer	46.34621	-1.44523	02 51 27 72 25		26850264800028
@@ -381,7 +381,7 @@ finess:850023102	ehpad	EHPAD le Chene Vert	CIAS Sud Vendee Littoral	R du Chene V
 finess:850023425	ehpad	EHPAD Martial Caillaud Multisites	CIAS Terres de Montaigu	31 R du Val de Loire	85260	L Herbergement	46.91181	-1.38110	02 51 42 89 07		20007392200110
 finess:850023441	domicile	Service Autonomie a Domicile Aide et Soins ADMR Terres de Montaigu	Federation ADMR Vendee	35 R Jean Xxiii	85260	Montreverd	46.90541	-1.44456	02 51 43 91 20		38095595500048
 finess:850023482	handicap_adultes	Section Occupationnelle Annexe de l'ESAT de Challans	ADAPEI Aria de Vendee	15 R de Villeneuve	85300	Challans	46.84419	-1.86978	02 51 35 18 73		77571510500356
-finess:850023672	handicap_enfants	CAMSP Polyvalent	Avdipe	18 R Jacques Coeur	85925	La Roche sur Yon Cedex 9	46.65477	-1.44467	02 51 47 35 00		38420201600018
+finess:850023672	handicap_enfants	CAMSP Polyvalent	Avdipe	18 R Jacques Coeur	85925	La Roche sur Yon	46.65477	-1.44467	02 51 47 35 00		38420201600018
 finess:850023714	handicap_adultes	Foyer Occupationnel Chantonnay	ADAPEI Aria de Vendee	26 Av de la Mine	85110	Chantonnay	46.67775	-1.04920	02 28 15 05 70		77571510500588
 finess:850023771	handicap_adultes	Foyer de Semaine le Patenit	ADAPEI Aria de Vendee	32 R de la Poctiere	85300	Challans	46.84457	-1.86577	02 28 10 42 00		77571510500398
 finess:850023797	handicap_adultes	ESAT Util'85	Areams	16 R Pierre Latecoere	85000	La Roche sur Yon	46.64194	-1.41169	02 51 46 27 67		75009331200064
@@ -405,7 +405,7 @@ finess:850025008	handicap_adultes	Etablissement d'Accueil Non Medicalise l'Ocean
 finess:850025016	handicap_adultes	Etablissement d'Accueil Non Medicalise la Plaine	Association Handi Espoir	16 R de l Aumonerie	85400	Lucon	46.45473	-1.17166	02 51 28 45 31		
 finess:850025040	handicap_adultes	Etablissement d'Accueil Non Medicalise Graines des Vents	Association Handi Espoir	2 Pl des Oiseaux	85000	Mouilleron le Captif	46.72029	-1.46040	02 28 97 96 31		
 finess:850025057	handicap_adultes	FAM Georges Godet Ctre Hospitalier des Sables d'Olonne	CH Cote de Lumiere	7 R des Douaniers	85340	Les Sables d Olonne	46.50877	-1.78764	02 51 21 89 10		26850030300139
-finess:850025081	handicap_adultes	Residence le Bois Mocqua	Chd Vendee	Che du Bois Mocqua	85407	Lucon Cedex	46.44900	-1.15860	02 51 28 33 94		26850242400214
+finess:850025081	handicap_adultes	Residence le Bois Mocqua	Chd Vendee	Che du Bois Mocqua	85407	Lucon	46.44900	-1.15860	02 51 28 33 94		26850242400214
 finess:850025172	ehpad	EHPAD les Hirondelles	Sivu Real Gestion Logement Foyer	14 R de l Esperance	85500	Beaurepaire	46.90917	-1.08678	02 51 66 68 14		25850268100020
 finess:850025198	handicap_enfants	IEM Aa85 Site Antenne Lrsy	ADAPEI Aria de Vendee	6 R des Puys	85000	La Roche sur Yon	46.65164	-1.44326	02 51 41 46 36		
 finess:850025214	ehpad	EHPAD Residence les Glycines	CCAS St Denis la Chevasse	1 R Gaston Chaissac	85170	St Denis la Chevasse	46.82217	-1.36057	02 51 41 43 02		26850109500023
@@ -503,7 +503,7 @@ finess:850028200	domicile	Saa Domaliance Challans	Dom'Essentiel	24 Place Galilé
 finess:850028226	domicile	SAAD Asap	Autisme Service a la Personne (Asap)	13 Che des Poiriers	85000	La Roche sur Yon	46.69962	-1.42164	07 66 82 67 07		81511092900032
 finess:850028242	domicile	SAAD Asap Challans	Asapchallans	20 Bd Guerin	85300	Challans	46.84776	-1.87196	02 51 55 16 58		81446722100044
 finess:850028309	domicile	SAAD O2	Services Vendeens a la Personne	2 Pl du Minage	85400	Lucon	46.45484	-1.16521	02 43 72 02 02		84070787100041
-finess:850028317	domicile	SAAD Residence les Grands Parents	CIAS Pays Chantonnay	65 Av General de Gaulle	85111	Chantonnay Cedex	46.69750	-1.04443	02 51 40 28 52		26850446100123
+finess:850028317	domicile	SAAD Residence les Grands Parents	CIAS Pays Chantonnay	65 Av General de Gaulle	85111	Chantonnay	46.69750	-1.04443	02 51 40 28 52		26850446100123
 finess:850028325	domicile	SAAD Residence le Coteau du Lac	CCAS de Poiroux	116 R Payre	85440	Poiroux	46.50513	-1.53450	02 51 90 53 36		26850368700033
 finess:850028333	domicile	SAAD la Josinette	CCAS de Saint Gervais	66 R de Villebon	85230	St Gervais	46.90238	-1.99877	02 51 93 03 63		26850043600046
 finess:850028341	domicile	SAAD Residence Bernadette	CCAS de Ste Flaive des Loups	8 R du Stade	85150	Ste Flaive des Loups	46.61063	-1.58001	02 51 34 02 38		26850054300031
@@ -682,7 +682,7 @@ mairie:30def44d-7c37-46b6-bce9-ceefd03de530	mairie	Mairie de Givrand		5 rue du B
 mairie:3410ec81-a9d4-436b-b0c3-4550699a7841	mairie	Mairie de Vieillevigne		1 place de la Mairie	44116	Vieillevigne	46.97180	-1.43485	02 40 26 50 21	accueil@vieillevigne44.com	21440216600018
 mairie:3580c87b-a712-4af2-ac3f-8d490406510c	mairie	Mairie de Saint-Hilaire-le-Vouhis		1 place de la Mairie	85480	Saint-Hilaire-le-Vouhis	46.68790	-1.13109	02 51 46 84 93	mairie@sthilaire-levouhis.fr	21850232600018
 mairie:37a12d77-2e84-46df-ac21-0d2f84b3f1bb	mairie	Mairie de L'Aiguillon-la-Presqu'île		2 place du Docteur-Giraudet	85460	L'Aiguillon-la-Presqu'île	46.33450	-1.30723	02 51 97 19 29	mairie@laiguillonlapresquile.fr	20009683200015
-mairie:399a222f-d239-4cc8-b17b-6da4dc375608	mairie	Mairie de Aytré		Place des Charmilles	17442	Aytré Cedex	46.13245	-1.11426	05 46 30 19 19		21170028100010
+mairie:399a222f-d239-4cc8-b17b-6da4dc375608	mairie	Mairie de Aytré		Place des Charmilles	17442	Aytré	46.13245	-1.11426	05 46 30 19 19		21170028100010
 mairie:39c91709-53ee-4f01-bf12-52563faa9eb0	mairie	Mairie de Thorigny		1 place de l'Église	85480	Thorigny	46.61211	-1.24078	02 51 07 23 64	mairie.accueil@thorigny-vendee.fr	21850291200015
 mairie:3d0d9672-b009-4382-848d-d523a336eeb3	mairie	Mairie des Sables-d'Olonne		21 place du Poilu-de-France	85110	Les Sables-d'Olonne	46.49719	-1.78412	02 51 23 16 00	contact@lessablesdolonne.fr	20008213900011
 mairie:3ee5afe0-fe82-417b-b02f-8dfea19533a7	mairie	Mairie de L'Houmeau		26 rue de la République	17137	L'Houmeau	46.19220	-1.18708	05 46 50 91 91	accueil@lhoumeau.fr	21170190900015
@@ -692,7 +692,7 @@ mairie:41bc4301-c34b-44fd-98cf-f91c3f3a8edd	mairie	Mairie de Puyravault		Impasse
 mairie:42c9c0eb-7de3-443f-91a4-718dd6328096	mairie	Mairie de Péault		1 rue Cavoleau	85320	Péault	46.50118	-1.22189	02 51 97 70 12	mairie@peault.fr	21850171600045
 mairie:44fb36a8-e14a-4167-ae4f-1c5cca1c6fef	mairie	Mairie des Herbiers		6 rue du Tourniquet	85502	Les Herbiers	46.86940	-1.01282	02 51 91 07 67	mairie@lesherbiers.fr	21850109600018
 mairie:4509c434-f558-4a1c-8ab5-4e65a8f35327	mairie	Mairie de La Chaize-Giraud		3 rue de la Grotte	85220	La Chaize-Giraud	46.64835	-1.81825	02 51 22 96 37	accueil@lachaizegiraud.fr	21850045200014
-mairie:47081bf1-431a-4fc6-b62e-86690b280405	mairie	Mairie de Chantonnay		Place de l'Hôtel-de-Ville	85111	Chantonnay Cedex	46.68664	-1.05012	02 51 94 30 36	accueil@ville-chantonnay.fr	21850051000019
+mairie:47081bf1-431a-4fc6-b62e-86690b280405	mairie	Mairie de Chantonnay		Place de l'Hôtel-de-Ville	85111	Chantonnay	46.68664	-1.05012	02 51 94 30 36	accueil@ville-chantonnay.fr	21850051000019
 mairie:470ff358-e1c4-476d-8b46-cbe247fc5ae1	mairie	Mairie de Paulx		47 Grand'rue	44270	Paulx	46.96271	-1.75359	02 40 26 02 18	mairiedepaulx@wanadoo.fr	21440119200015
 mairie:48b3ff43-3387-429c-86d5-607ffb857580	mairie	Mairie de Angoulins		Avenue du Commandant-Lisiack	17690	Angoulins	46.10530	-1.10980	05 46 56 80 25	contact@angoulins.fr	21170010900013
 mairie:48c8036e-e0f5-45c7-96d9-d0fe1c4080bc	mairie	Mairie de La Couarde-sur-Mer		9 Grande-Rue	17670	La Couarde-sur-Mer	46.19408	-1.42628	05 46 29 82 89	accueil@lacouardesurmer.fr	21170121400010
@@ -714,7 +714,7 @@ mairie:5a9dd441-33f1-4de7-ace7-af5774db47b3	mairie	Mairie de Rocheservière		Pla
 mairie:5ba784ec-71ef-4ef3-96fd-14678fb47074	mairie	Mairie de La Chaize-le-Vicomte		4 rue des Noyers	85310	La Chaize-le-Vicomte	46.67043	-1.29962	02 51 05 70 21	mairie@lachaizelevicomte.com	21850046000017
 mairie:5bcb6285-058a-45c4-9619-3f0338afdfde	mairie	Mairie de Périgny		3 rue du Château	17180	Périgny	46.15178	-1.09387	05 46 44 16 22	mairie@ville-perigny.fr	21170274100011
 mairie:5d9a112b-7875-4c65-ab07-35f5dcf35923	mairie	Mairie de Triaize		1 place Georges-Clemenceau	85580	Triaize	46.39359	-1.20107	02 51 56 11 53	accueil@triaize.fr	21850297900014
-mairie:5e1847cb-b6a1-4437-aa03-c5885d64260f	mairie	Mairie de Puilboreau		29 rue de la République	17138	Puilboreau Cedex	46.20358	-1.10246	05 46 68 01 88	contact@ville-puilboreau.fr	21170291500011
+mairie:5e1847cb-b6a1-4437-aa03-c5885d64260f	mairie	Mairie de Puilboreau		29 rue de la République	17138	Puilboreau	46.20358	-1.10246	05 46 68 01 88	contact@ville-puilboreau.fr	21170291500011
 mairie:5f908582-b9c0-40a5-8d33-7ad23017b66d	mairie	Mairie de La Flotte		25 cours Félix-Faure	17630	La Flotte	46.18850	-1.32524	05 46 09 60 13	mairie@laflotte.fr	21170161000019
 mairie:60746ce8-339d-47ac-b5b9-d1a0974fc825	mairie	Mairie du Tablier		20 rue Principale	85310	Le Tablier	46.57276	-1.34133	02 51 31 70 53	mairie@letablier.fr	21850285400019
 mairie:60eaae82-bef6-42ff-89d9-9df33d528b8f	mairie	Mairie de La Garnache		Place de la Mairie	85710	La Garnache	46.84410	-1.88046	02 51 93 11 08	contact@lagarnache.fr	21850096500015

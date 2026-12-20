@@ -1,7 +1,7 @@
-finess:290000025	hopital	Centre Hospitalier Intercommunal de Cornouaille Quimper	CH Intercommunal Cornouaille Quimper	14 Av Yves Thepot	29107	Quimper Cedex	47.98774	-4.09500	02 98 52 60 60		26290361000018
+finess:290000025	hopital	Centre Hospitalier Intercommunal de Cornouaille Quimper	CH Intercommunal Cornouaille Quimper	14 Av Yves Thepot	29107	Quimper	47.98774	-4.09500	02 98 52 60 60		26290361000018
 finess:290000371	hopital	Clinique les Glenan	SAS Emeis Cliniques	Chv de Kersale	29950	Benodet	47.87570	-4.10339	02 29 40 20 20		30116075000347
 finess:290000439	handicap_enfants	Institut Medico-Educatif la Clarte	Association Championnet	23 All Louis Bouguennec	29000	Quimper	47.99434	-4.13736	02 98 92 41 12		77569336900263
-finess:290000785	hopital	Hopital Prive Hotel-Dieu les Augustines de Pont-l'Abbe	Hospitalite Saint Thomas de Villeneuve	R Roger Signor	29123	Pont l Abbe Cedex	47.86261	-4.22311	02 98 82 40 10		77738078300095
+finess:290000785	hopital	Hopital Prive Hotel-Dieu les Augustines de Pont-l'Abbe	Hospitalite Saint Thomas de Villeneuve	R Roger Signor	29123	Pont l Abbe	47.86261	-4.22311	02 98 82 40 10		77738078300095
 finess:290000918	hopital	Etablissement Public de Sante Mentale E. Gourmelen	Epsm du Finistere Sud	18 R Hent Glaz	29000	Quimper	47.99762	-4.08401	02 98 98 66 00		26290002000013
 finess:290002138	ehpad	EHPAD Ty Pors Moro	Maison de Retraite Pont-l'Abbe	32 R de Lambour	29120	Pont l Abbe	47.86877	-4.21836	02 98 87 02 13		26290024400019
 finess:290002187	ehpad	EHPAD Pierre Goenvic	Maison de Retraite Ploneour Lanvern	Rte de Kersonis	29720	Ploneour Lanvern	47.90979	-4.27987	02 98 82 65 00		26290021000010
@@ -26,7 +26,7 @@ finess:290014661	handicap_adultes	Etablissement et Serivce d'Aide par le Travail
 finess:290014711	handicap_adultes	Foyer d'Accueil pour Infirmes Moteurs Cerebraux Pen-Ar-Prat	Mutualite Bretagne Sante Social	43 R Charles le Bastard	29120	Pont l Abbe	47.86787	-4.23247	02 98 82 30 31		41524564600104
 finess:290016765	hopital	Hdj Psychotrauma  - Santé Physique	Epsm du Finistere Sud	26 R Paul Borrossi	29000	Quimper	47.98747	-4.12916	02 98 53 81 82		26290002000179
 finess:290016773	hopital	Hdj - Centre de Reabilitation Psychosociale - Creps	Epsm du Finistere Sud	60 Av de la Liberation	29000	Quimper	47.99255	-4.08344	02 98 64 76 02		26290002000187
-finess:290016781	hopital	Epsm Finistere Sud Site Chic Quimper	Epsm du Finistere Sud	16 Av Yves Thepot	29107	Quimper Cedex	47.98653	-4.09230	02 98 52 60 60		26290002000195
+finess:290016781	hopital	Epsm Finistere Sud Site Chic Quimper	Epsm du Finistere Sud	16 Av Yves Thepot	29107	Quimper	47.98653	-4.09230	02 98 52 60 60		26290002000195
 finess:290016914	hopital	Hopital de Jour Kerhaleg	Epsm du Finistere Sud	48 R Jean Lautredou	29120	Pont l Abbe	47.86020	-4.21551	02 98 87 39 07		26290002000146
 finess:290017920	hopital	Centre de Long Sejour Hotel-Dieu de Pont-l'Abbe	Hospitalite Saint Thomas de Villeneuve	R Roger Signor	29120	Pont l Abbe	47.86261	-4.22311	02 98 82 40 10		77738078300095
 finess:290018282	hopital	Clinique de l'Odet - Alcoologie	Epsm du Finistere Sud	89 R de Benodet	29000	Quimper	47.98264	-4.10339	02 98 52 17 70		26290002000013
@@ -43,15 +43,15 @@ finess:290020627	ehpad	EHPAD Pen Alle	Fondation Masse Trevidy	R du General de Pe
 finess:290021088	handicap_adultes	ESAT Ty Varlen	Mutualite Bretagne Sante Social	Za de Ty Varlen	29710	Landudec	47.98665	-4.34218	02 98 91 57 59		41524564600047
 finess:290021187	ehpad	Residence Ti Ar C'Hoad	CIAS du Pays  Fouesnantais	9 Res de Ti Ar C'Hoad	29170	Pleuven	47.90304	-4.04348	02 98 51 70 40		26290412100049
 finess:290021807	domicile	SAAD CCAS Pont l'Abbe	CCAS Pont l'Abbe	Sq de l'Europe	29120	Pont l Abbe	47.86680	-4.22221	02 98 87 24 44		26290047500043
-finess:290023381	domicile	SAAD CCAS Quimper	CCAS de Quimper	8 R Verdelet	29107	Quimper Cedex	47.99661	-4.10123	02 98 64 51 00		26290034300191
-finess:290023829	handicap_enfants	CAMSP du Chic Cornouaille	CH Intercommunal Cornouaille Quimper	14 R Yves Thepot	29107	Quimper Cedex	47.98774	-4.09500	02 98 52 62 28		26290361000257
+finess:290023381	domicile	SAAD CCAS Quimper	CCAS de Quimper	8 R Verdelet	29107	Quimper	47.99661	-4.10123	02 98 64 51 00		26290034300191
+finess:290023829	handicap_enfants	CAMSP du Chic Cornouaille	CH Intercommunal Cornouaille Quimper	14 R Yves Thepot	29107	Quimper	47.98774	-4.09500	02 98 52 62 28		26290361000257
 finess:290024298	handicap_adultes	ESAT le Caillou Blanc	Association le Caillou Blanc	5 Rte de la Chapelle	29950	Clohars Fouesnant	47.90180	-4.06969	02 23 63 26 87		32590736800048
 finess:290024843	handicap_adultes	EANM Keraman Quimper APF France Hand.	APF France Handicap	24 Av de Limerick	29000	Quimper	47.98726	-4.09082	02 98 65 11 11		77568873206282
-finess:290025113	hopital	Residence de Long Sejour Ty Creac'H	CH Intercommunal Cornouaille Quimper	10 R Robert Schumann	29107	Quimper Cedex	47.97671	-4.12873	02 90 26 45 78		26290361000208
+finess:290025113	hopital	Residence de Long Sejour Ty Creac'H	CH Intercommunal Cornouaille Quimper	10 R Robert Schumann	29107	Quimper	47.97671	-4.12873	02 90 26 45 78		26290361000208
 finess:290025147	hopital	Residence  de Long Sejour Ty Glazik	CH Intercommunal Cornouaille Quimper	1 Av des Sports	29000	Quimper	47.99584	-4.08871	02 90 26 45 87		26290361000224
-finess:290025352	ehpad	Residence Ker Radenneg Chic Quimper	CH Intercommunal Cornouaille Quimper	20 All Claude Derven	29107	Quimper Cedex	47.97828	-4.08429	02 90 26 45 94		26290361000216
+finess:290025352	ehpad	Residence Ker Radenneg Chic Quimper	CH Intercommunal Cornouaille Quimper	20 All Claude Derven	29107	Quimper	47.97828	-4.08429	02 90 26 45 94		26290361000216
 finess:290025360	ehpad	Residence Ti Glazig	CH Intercommunal Cornouaille Quimper	1 Av des Sports	29000	Quimper	47.99584	-4.08871	02 90 26 45 87		26290361000224
-finess:290025386	ehpad	Residence Ty Creac'H	CH Intercommunal Cornouaille Quimper	10 R Robert Schumann	29107	Quimper Cedex	47.97671	-4.12873	02 98 52 60 01		26290361000208
+finess:290025386	ehpad	Residence Ty Creac'H	CH Intercommunal Cornouaille Quimper	10 R Robert Schumann	29107	Quimper	47.97671	-4.12873	02 98 52 60 01		26290361000208
 finess:290025527	domicile	SAAD CCAS Ploneour Lanvern	CCAS Ploneour Lanvern	Pl Charles de Gaulle	29720	Ploneour Lanvern	47.90314	-4.28561	02 98 82 70 18		26290257000023
 finess:290026285	domicile	SAD Aide et Soins Pont-Croix Cap Sizun Pays Bigouden	GCSMS Cap Sizun Pays Bigouden	25 R de Cornouaille	29950	Benodet	47.87744	-4.10312	02 98 66 22 83		31868468500056
 finess:290026855	domicile	SAAD ADMR de l'Odet	ADMR de l'Odet	5 All du Rouillen	29500	Ergue Gaberic	47.99879	-4.05449	02 98 52 13 64		31868467700038

@@ -15,9 +15,9 @@ finess:110783289	ehpad	EHPAD Asm Durban II Costes 1	Ussap	3 R du Stade	11360	Dur
 finess:110786233	domicile	SSIAD Pa Asm Durban Corbieres	Ussap	3 R du Stade	11360	Durban Corbieres	42.99636	2.81539	04 68 45 59 17		32086181800393
 finess:110787579	ehpad	EHPAD les Estamounets	CIAS de la Cdc du Limouxin	Che du Pech	11190	Couiza	42.94448	2.25854	04 68 74 10 50		26110546400026
 finess:110791654	domicile	Service Soins Infirmiers a Domicile les Hauts de Bon Accueil	EHPAD Autonome Chalabre	Les Hauts de Bon Accueil	11230	Chalabre	42.98220	2.00660	04 68 69 34 20		20004510200031
-finess:660000084	hopital	Centre Hospitalier Saint Jean Perpignan	CH Perpignan	20 Av du Languedoc	66046	Perpignan Cedex	42.72339	2.88957	04 68 61 66 33		26660002200013
-finess:660000092	hopital	Centre Hospitalier Specialise Leon Jean Gregory Thuir	Chs Leon Jean Gregory	Av du Roussillon	66301	Thuir Cedex	42.62917	2.74920	04 68 84 66 10		26660001400010
-finess:660000167	hopital	Centre Hospitalier de Prades (Hop Proximite)	CH Prades	8 Rte de Catllar	66501	Prades Cedex	42.62824	2.42158	04 68 05 44 00		26660007100010
+finess:660000084	hopital	Centre Hospitalier Saint Jean Perpignan	CH Perpignan	20 Av du Languedoc	66046	Perpignan	42.72339	2.88957	04 68 61 66 33		26660002200013
+finess:660000092	hopital	Centre Hospitalier Specialise Leon Jean Gregory Thuir	Chs Leon Jean Gregory	Av du Roussillon	66301	Thuir	42.62917	2.74920	04 68 84 66 10		26660001400010
+finess:660000167	hopital	Centre Hospitalier de Prades (Hop Proximite)	CH Prades	8 Rte de Catllar	66501	Prades	42.62824	2.42158	04 68 05 44 00		26660007100010
 finess:660003542	domicile	SSIAD Pa Pi66 Côte Radieuse	Assoc Presence Infirmiere 66	1 R des Mimosas	66280	Saleilles	42.65335	2.95247	04 68 66 85 65		38303849400050
 finess:660003567	handicap_enfants	Dime APF Symphonie Pollestres	APF France Handicap	3 R des Pyrenees	66450	Pollestres	42.64031	2.86887	04 68 54 82 49		77568873209807
 finess:660003880	ehpad	EHPAD les Camelias (Mr Privee a But Lucratif Non HAS)	SAS Residence les Camelias	8 R Ambroise Croizat	66330	Cabestany	42.69249	2.93187	04 68 66 16 16		33866254700029
@@ -29,7 +29,7 @@ finess:660004383	domicile	Service Prestataire Aide Domicile a Domicile Agly	A Do
 finess:660004557	domicile	Service aux Personnes	Assoc Presence 66	19 All Aime Giral	66000	Perpignan	42.71554	2.89413	04 68 66 52 25		40040093300026
 finess:660004573	domicile	SAAD Vivre et Sourire	Association Vivre et Sourire	74 Av Jean Jaures	66170	Millas	42.69239	2.69457	04 48 22 10 70		30124003200013
 finess:660004706	domicile	Ex Appellation SSIAD Pa Mr la Clapere	EHPAD El Cant Del Ocells	Rte de la Preste	66230	Prats de Mollo la Preste	42.40910	2.45693	04 68 39 78 53		26660006300025
-finess:660004714	domicile	SSIAD Pa Centre Hospitalier de Prades	CH Prades	Rte de Catllar	66501	Prades Cedex	42.62886	2.42204	04 68 05 47 92		26660007100044
+finess:660004714	domicile	SSIAD Pa Centre Hospitalier de Prades	CH Prades	Rte de Catllar	66501	Prades	42.62886	2.42204	04 68 05 47 92		26660007100044
 finess:660004763	ehpad	EHPAD Via Monestir (Mr Privee Associative Non HAS)	Assoc Via Senior	10 Av Declaration Droits l'Homme	66240	St Esteve	42.71129	2.85371	04 68 38 76 00		44999244500022
 finess:660004797	handicap_adultes	ESAT le Mona Sesame Autisme Languedoc Roussillon	Sesame Autisme Occitanie Est	Rte de Fourques	66300	Torderes	42.56178	2.75656	04 68 38 82 71		
 finess:660004821	handicap_adultes	MAS la Desix de Sournia	Assoc le Val de Sournia	12 Rte de Prades	66730	Sournia	42.72627	2.44284	04 68 97 79 30		32385664100010
@@ -74,7 +74,7 @@ finess:660007287	ehpad	EHPAD Residence la Llevantina	Etab Public Autonome Res la
 finess:660007329	ehpad	EHPAD Residence Mutualiste Saint Jean Pla Corts Maureillas	Residences Catalanes Solidarite Senior	5 Rte de la Foret	66490	St Jean Pla de Corts	42.49819	2.79741	04 68 36 36 66		50741273200046
 finess:660007360	handicap_adultes	EANM-  le Riberal	Unapei 66	1-2 Rue de la Moselle	66240	St Esteve	42.70707	2.83861	04 68 92 93 45		77619094400053
 finess:660007527	residence	Petite Unite de Vie le Chateau de Nyer	Association  Joseph Sauvy	R du Chateau	66360	Nyer	42.53331	2.27766	04 68 96 50 35		77619095100363
-finess:660008947	hopital	Plate Forme Samu Sdis 66	CH Perpignan	1 R du Lieutenant Gourbault	66962	Perpignan Cedex 9	42.70741	2.88509	04 68 29 97 32		28660001000016
+finess:660008947	hopital	Plate Forme Samu Sdis 66	CH Perpignan	1 R du Lieutenant Gourbault	66962	Perpignan	42.70741	2.88509	04 68 29 97 32		28660001000016
 finess:660009002	ehpad	EHPAD Pierre Laroque	Adpep 66	R Professeur Jean Sabrazes	66220	St Paul de Fenouillet	42.80810	2.49790	04 11 64 32 40		77564026100506
 finess:660009051	jour	Centre d'Accueil de Jour Autonome Prades	CH Prades	Rte de Catlar	66500	Prades	42.62886	2.42204	04 68 05 44 00		26660007100069
 finess:660009234	domicile	SAAD Joseph Sauvy Perpignan	Association  Joseph Sauvy	23 R Francois Broussais	66000	Perpignan	42.66941	2.88914	04 68 98 39 11		77619095100249
@@ -82,15 +82,15 @@ finess:660009341	hopital	USLD les Patios d'Argent Arles sur Tech	Ussap	4 R Rene 
 finess:660009424	hopital	Soins a Dom Adult-Ssc Wilson Perpignan	Chs Leon Jean Gregory	16 Bd Wilson	66000	Perpignan	42.70212	2.89784	04 68 35 32 78		26660001400044
 finess:660009812	hopital	Hj Ea Avicenne Cabestany	Chs Leon Jean Gregory	1012 R Ibn Sinai Dit Avicenne	66330	Cabestany	42.69142	2.93694	04 68 84 66 00		26660001400424
 finess:660009820	hopital	Hj Adult-Ssc Moulin a Vent Perpignan	Chs Leon Jean Gregory	41 R de l'Occitanie	66000	Perpignan	42.68031	2.90976	04 68 84 66 00		40369967100018
-finess:660009838	hopital	Hopital de Jour MAS Nou Chs Thuir	Chs Leon Jean Gregory	Av du Roussillon	66301	Thuir Cedex	42.62917	2.74920	04 68 84 66 00		
+finess:660009838	hopital	Hopital de Jour MAS Nou Chs Thuir	Chs Leon Jean Gregory	Av du Roussillon	66301	Thuir	42.62917	2.74920	04 68 84 66 00		
 finess:660009861	hopital	CH Perpignan Smur Antenne Err	CH Perpignan	R de Cal Joanet	66800	Err	42.44241	2.03125			
 finess:660009879	handicap_adultes	Etablissement d'Accueil Medicalise les Mouettes	Assoc le Val de Sournia	17 Che du MAS Bordas	66530	Claira	42.76736	2.95342	04 68 86 15 05		32385664100101
 finess:660009895	handicap_enfants	SESSAD Esperanza	Unapei 66	3 Bd de Clairfont	66350	Toulouges	42.66283	2.83737	04 68 95 18 79		77619094400236
 finess:660009960	ehpad	EHPAD Dina Verny <<GCSMS Cgr>>	GCSMS Centre Geronto du Roussillon	39 Av General Guillau	66300	Thuir	42.62983	2.75919	04 68 08 08 10		81456755800022
 finess:660009994	jour	Centre d'Accueil de Jour le Boulou	Residences Catalanes Solidarite Senior	19 R Del Puig Sangli	66160	Le Boulou	42.52711	2.83136	04 68 51 91 27		50741273200053
-finess:660010117	hopital	CH Perpignan Antenne Smur CH Puigcerda	CH Perpignan	12 Bd Mercader	66020	Perpignan Cedex	42.69418	2.88962	04 68 81 78 00		26660002200013
+finess:660010117	hopital	CH Perpignan Antenne Smur CH Puigcerda	CH Perpignan	12 Bd Mercader	66020	Perpignan	42.69418	2.88962	04 68 81 78 00		26660002200013
 finess:660010158	hopital	SSR Pediatrique la Perle Cerdagne Site du CH Perpignan	Alefpa	20 Av du Languedoc	66000	Perpignan	42.72339	2.88957	04 68 61 66 33		
-finess:660010174	hopital	Pole Sante du Roussillon Site Bouffard Vercelli Perpignan	Ussap	334 R Diego Velasquez	66962	Perpignan Cedex 9	42.72746	2.89073	04 68 61 87 41		32086181800682
+finess:660010174	hopital	Pole Sante du Roussillon Site Bouffard Vercelli Perpignan	Ussap	334 R Diego Velasquez	66962	Perpignan	42.72746	2.89073	04 68 61 87 41		32086181800682
 finess:660010224	domicile	SAD Domicil +	SAS Domicil Plus	424 Av Eole	66000	Perpignan	42.66011	2.91092	04 68 50 48 44		49494253500571
 finess:660010265	handicap_enfants	Uema du Dame Al Casal	Association  Joseph Sauvy	27 Rue Pierre Semard	66270	Le Soler	42.67959	2.79636	04 68 34 12 10		77619095100256
 finess:660010364	protection	Maison d'Enfants a Caractere Social Sant Jordi	Fondation Apprentis d'Auteuil	Vieux Chemin d'Alenya	66330	Cabestany	42.67674	2.92996	04 68 62 94 71		77568879901639
@@ -177,10 +177,10 @@ finess:660780669	hopital	Polyclinique Mediterranee (Ex Cl Notre Dame d'Esperance
 finess:660780735	hopital	Cl Psy du Roussillon Adulte-Ea Perpignan	SAS Emeis Cliniques	289 Av du Marechal Joffre	66000	Perpignan	42.72048	2.88610	04 68 34 64 63		30116075000925
 finess:660780743	hopital	Clinique Medicale Maison de Repos St Joseph de Supervaltech	SAS Cl St Joseph Supervaltech	4 R Arnaud de Villeneuve	66240	St Esteve	42.72549	2.84712	04 68 87 90 90		62420026700026
 finess:660780776	hopital	Clinique Saint Michel	Cl St Michel	25 Av Louis Prat	66500	Prades	42.61728	2.41734	04 68 96 62 05		33102324200018
-finess:660780784	hopital	Clinique Saint Pierre	Cl St Pierre	169 Av de Prades	66012	Perpignan Cedex	42.69651	2.86482	04 68 56 21 34		57420191900028
+finess:660780784	hopital	Clinique Saint Pierre	Cl St Pierre	169 Av de Prades	66012	Perpignan	42.69651	2.86482	04 68 56 21 34		57420191900028
 finess:660780842	hopital	Clinique Val Pyrene	SAS Val Pyrene	51 Bd Francois Arago	66120	Font Romeu Odeillo Via	42.50090	2.03355	04 68 30 79 44		39886165800027
 finess:660780941	protection	Maison d'Enfants a Caractere Social	Alefpa	R des Thermes	66820	Vernet les Bains	42.54649	2.39011	04 68 05 54 72		77562407500062
-finess:660780958	ehpad	EHPAD Simon Violet Pere	EHPAD Simon Violet Pere	1 Rte de Castelnou	66301	Thuir Cedex	42.62805	2.73914	04 68 53 09 53		26660003000024
+finess:660780958	ehpad	EHPAD Simon Violet Pere	EHPAD Simon Violet Pere	1 Rte de Castelnou	66301	Thuir	42.62805	2.73914	04 68 53 09 53		26660003000024
 finess:660781097	hopital	Clinique Soins de Suite et de Readaptation Sunny Cottage	SAS Sunny Cottage	28 Av de la Riviera	66110	Amelie les Bains Palalda	42.47633	2.66457	04 68 39 05 50		44051592200019
 finess:660781105	handicap_adultes	Foyer de Vie les Mouettes le Barcares	Assoc le Val de Sournia	17 Che du MAS Bordas	66530	Claira	42.76736	2.95342	04 68 86 15 05		32385664100101
 finess:660781121	ehpad	EHPAD Baptiste Pams Arles sur Tech	Etab Social Communal Baptiste Pams	Bd de Las Indis	66150	Arles sur Tech	42.45930	2.63665	04 68 39 10 17		26660013900015
@@ -194,11 +194,11 @@ finess:660781279	ehpad	EHPAD Odette Ribeil	Adpep 66	120 Av Paul Alduy	66000	Perp
 finess:660781311	handicap_adultes	ESAT Charles de Menditte Bompas	Association  Joseph Sauvy	Av de Lamans	66430	Bompas	42.72558	2.93189	04 68 63 31 55		77619095100058
 finess:660781352	ehpad	EHPAD les Cedres	Assoc le Val de Sournia	1 R du Rial	66730	Sournia	42.72713	2.44434	04 68 97 79 00		32385664100028
 finess:660781360	ehpad	EHPAD Rose de Montella	Association  Joseph Sauvy	9 Cami de la Ribereta	66800	Err	42.44195	2.02736	04 68 30 79 00		77619095100041
-finess:660781378	ehpad	EHPAD Coste Baills	Mr Coste Baills	2 Bd des Evades de France	66202	Elne Cedex	42.59598	2.97677	04 68 37 34 34		26660011300010
+finess:660781378	ehpad	EHPAD Coste Baills	Mr Coste Baills	2 Bd des Evades de France	66202	Elne	42.59598	2.97677	04 68 37 34 34		26660011300010
 finess:660781428	handicap_adultes	ESAT l'Envol Perpignan	Unapei 66	2094 Che de Mailloles	66000	Perpignan	42.67802	2.86435	04 68 85 04 14		77619094400061
 finess:660781485	ehpad	EHPAD Guy Male	CH Prades	1 R de la Basse	66500	Prades	42.61838	2.42454	04 68 96 00 88		26660007100028
 finess:660782525	ehpad	EHPAD Fondation Dantjou Villaros (Mr Privee Assoc Non HAS)	Croix Rouge Francaise	2384 Che de la Fossella	66100	Perpignan	42.66842	2.91192	04 68 50 27 53		77567227202617
-finess:660782533	protection	Institut Departemental de l'Enfance et de l'Adolescence	Cd Pyrenees Orientales	27 Av Alfred Sauvy	66050	Perpignan Cedex	42.67943	2.89823	04 30 19 26 50		22660001300297
+finess:660782533	protection	Institut Departemental de l'Enfance et de l'Adolescence	Cd Pyrenees Orientales	27 Av Alfred Sauvy	66050	Perpignan	42.67943	2.89823	04 30 19 26 50		22660001300297
 finess:660782541	handicap_enfants	SESSAD Service d'Education Motrice	Adpep 66	11 R des Dahlias	66000	Perpignan	42.70592	2.90527	04 68 51 49 10		77564026100332
 finess:660782558	handicap_enfants	SESSAD Service d'Education Auditive Paul Eluard	Adpep 66	19 All Aime Giral	66000	Perpignan	42.71554	2.89413	04 68 29 35 40		77564026100456
 finess:660782566	ehpad	EHPAD Villa St Francois (Mr Privee a But Lucratif Non HAS)	SARL St Francois	115 Av Victor Dalbiez	66000	Perpignan	42.67732	2.88309	04 68 56 66 12		39179031800029
@@ -240,7 +240,7 @@ finess:660786468	handicap_adultes	ESAT la Roseliere	Association  Joseph Sauvy	10
 finess:660786823	hopital	Laboratoire de Biochimie du Centre Hospitalier	CH Perpignan	20 Av du Languedoc	66000	Perpignan	42.72339	2.88957	04 68 61 66 33		26660002200062
 finess:660786849	hopital	Laboratoire du Centre Departemental de Transfusion Sanguine	CH Perpignan	55 Av de la Salanque	66000	Perpignan	42.72436	2.89376	04 68 61 41 00		26660002200062
 finess:660786856	hopital	Laboratoire d'Anatomie Pathologique du Centre Hospitalier	CH Perpignan	Av du Languedoc	66000	Perpignan	42.73079	2.88898	04 68 61 66 33		26660002200062
-finess:660786906	hopital	Long Sejour du Centre Hospitalier de Prades	CH Prades	8 Rte de Catllar	66501	Prades Cedex	42.62824	2.42158	04 68 05 44 00		26660007100036
+finess:660786906	hopital	Long Sejour du Centre Hospitalier de Prades	CH Prades	8 Rte de Catllar	66501	Prades	42.62824	2.42158	04 68 05 44 00		26660007100036
 finess:660787003	handicap_adultes	EAM  APF le Val d'Agly	APF France Handicap	29 Av de l'Agly	66600	Rivesaltes	42.77869	2.87505	04 68 64 62 22		77568873209260
 finess:660787052	domicile	Asso Presence Infirmiere 66	Assoc Presence Infirmiere 66	19 All Aime Giral	66000	Perpignan	42.71554	2.89413	04 68 66 85 65		38303849400134
 finess:660787086	handicap_adultes	Foyer de Vie la Salanque	Association  Joseph Sauvy	Av de la Salanque	66410	Villelongue de la Salanque	42.73004	2.98707	04 68 73 53 77		77619095100082

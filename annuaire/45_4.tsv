@@ -1,4 +1,4 @@
-finess:010000065	hopital	Centre Hospitalier de Trevoux - Montpensier	CH de Trevoux	14 R de l'Hopital	01606	Trevoux Cedex	45.94107	4.77196	04 74 10 50 00		26010028400017
+finess:010000065	hopital	Centre Hospitalier de Trevoux - Montpensier	CH de Trevoux	14 R de l'Hopital	01606	Trevoux	45.94107	4.77196	04 74 10 50 00		26010028400017
 finess:010002269	domicile	Service Autonomie Aide et Soins	Ass Adapa	4 R Tony Ferret	01700	Miribel	45.82879	4.95575	04 78 55 25 53		77931144800053
 finess:010003978	jour	Accueil de Jour aux Lucioles	Association de Gestion Accueil de Jour	R du College	01600	Reyrieux	45.93059	4.81450	04 74 00 85 01		49202003700023
 finess:010006641	domicile	SAAD ADMR Porte de la Dombes	Federation ADMR de l Ain	70 R Gombette	01330	Amberieux en Dombes	45.99787	4.90276	04 74 30 09 22		
@@ -16,7 +16,7 @@ finess:010780641	handicap_enfants	Ditep les Moineaux	Association la Sauvegarde 6
 finess:010784098	residence	Residence Autonomie les Marronniers	Groupe Acppa	432 R de la Mairie	01480	Jassans Riottier	45.98248	4.75835	04 26 72 97 42		32735516000505
 finess:010784262	handicap_enfants	Ditep l'Arc en Ciel	Orsac	445 All du Roquet	01600	Trevoux	45.94077	4.76274	04 74 00 36 66		77554456200611
 finess:010784353	ehpad	EHPAD Clairval	CH de Trevoux	941 Che de Veissieux-le-Haut	01600	Reyrieux	45.92673	4.82971	04 74 10 53 00		26010028400025
-finess:010784593	residence	Residendence le Cedre- le Coteau	Institution Josephine Guillon	80 Av Josephine Guillon	01705	Miribel Cedex	45.82699	4.95405	04 78 55 76 20		77934678200013
+finess:010784593	residence	Residendence le Cedre- le Coteau	Institution Josephine Guillon	80 Av Josephine Guillon	01705	Miribel	45.82699	4.95405	04 78 55 76 20		77934678200013
 finess:010784601	residence	Residence la Roseraie	Institution Josephine Guillon	7 Av de la Gare	01700	St Maurice de Beynost	45.82779	4.97872	04 78 55 17 87		
 finess:010784692	ehpad	EHPAD Residence Bon Sejour Miribel	Institution Josephine Guillon	80 Av Josephine Guillon	01700	Miribel	45.82699	4.95405	04 78 55 75 75		77934678200039
 finess:010785681	ehpad	EHPAD Residence les Mimosas St Maurice de Beynost	Institution Josephine Guillon	2 Mte de la Paroche	01700	St Maurice de Beynost	45.83198	4.97848	04 37 85 51 51		77934678200021
@@ -25,8 +25,8 @@ finess:010788230	ehpad	EHPAD Chateau de Vernange St-Andre-de-Corcy	SA Chateau de
 finess:010789030	ehpad	EHPAD Utrillo Saint-Bernard	SAS Utrillo	750 Che de la Mulati	01600	St Bernard	45.94976	4.73917	04 74 00 17 17		38335463600029
 finess:010789576	hopital	USLD	CH de Trevoux	941 Che de Veissieux le Haut	01600	Reyrieux	45.92673	4.82971	04 74 10 55 10		26010028400033
 finess:070000096	hopital	Hopital Prive de Saint Agreve	Association Hospitaliere de Moze	295 R Docteur Tourasse	07320	St Agreve	45.00823	4.39931	04 75 30 39 00		77626171100019
-finess:070000179	hopital	Centre Hospitalier Ardeche Nord	CH Ardeche Nord	R du Bon Pasteur	07103	Annonay Cedex	45.24197	4.66561	04 75 67 35 00		26070001800013
-finess:070000195	hopital	Centre Hospitalier de Tournon sur Rhone	CH de Tournon sur Rhone	50 R des Alpes	07301	Tournon sur Rhone Cedex	45.05494	4.85458	04 75 07 75 07		26070019000010
+finess:070000179	hopital	Centre Hospitalier Ardeche Nord	CH Ardeche Nord	R du Bon Pasteur	07103	Annonay	45.24197	4.66561	04 75 67 35 00		26070001800013
+finess:070000195	hopital	Centre Hospitalier de Tournon sur Rhone	CH de Tournon sur Rhone	50 R des Alpes	07301	Tournon sur Rhone	45.05494	4.85458	04 75 07 75 07		26070019000010
 finess:070000203	hopital	Centre Hospitalier de Saint-Felicien	CH de Saint Felicien	2 R du Pont Vieux	07410	St Felicien	45.08684	4.62924	04 75 06 02 00		26070015800017
 finess:070001318	domicile	SAAD Camad Tournon sur Rhone	Camad	14 R Pasteur	07300	Tournon sur Rhone	45.06430	4.83940	04 75 08 44 80		77627792300053
 finess:070001508	handicap_enfants	CAMSP de Tournon	Federation des APAJH	48 R Antoine Sartorio	07300	Tournon sur Rhone	45.05142	4.83238	04 75 07 00 54		78457968203298
@@ -59,13 +59,13 @@ finess:070009857	domicile	SAD Domaliance Annonay	A. Domi	15 Bd de la Republique	
 finess:070780390	hopital	Centre Hospitalier de Serrieres	CH de Serrieres	25 Av Helvetia	07340	Serrieres	45.31955	4.76395	04 75 69 42 00		26070018200017
 finess:070780457	handicap_enfants	Instiut Medico Educatif	ADAPEI de l'Ardeche	79 Av Rhin et Danube	07100	Annonay	45.24686	4.68780	04 75 67 92 33		77622955100234
 finess:070780531	ehpad	EHPAD le Balcon des Alpes	EHPAD le Balcon des Alpes	18 R de la Fontaine	07520	Lalouvesc	45.12154	4.53551	04 75 67 81 22		26070009100010
-finess:070783097	protection	Maison d'Enfants a Caractere  Social Maison pour Vivre	Association Maison pour Vivre	3 All Pierre de Coubertin	07305	Tournon sur Rhone Cedex	45.07347	4.81720	04 75 07 70 70		38894451400040
+finess:070783097	protection	Maison d'Enfants a Caractere  Social Maison pour Vivre	Association Maison pour Vivre	3 All Pierre de Coubertin	07305	Tournon sur Rhone	45.07347	4.81720	04 75 07 70 70		38894451400040
 finess:070783220	handicap_adultes	ESAT du Haut Vivarais - ADAPEI 07	ADAPEI de l'Ardeche	863 Rte de la Chomotte	07100	Roiffieux	45.22222	4.64807	04 75 69 26 40		77622955100085
 finess:070783253	handicap_adultes	Foyer Hebergement Haut Vivarais	ADAPEI de l'Ardeche	86 Rte de la Chomotte	07100	Roiffieux	45.22240	4.64804	04 75 69 26 43		77622955100044
-finess:070783287	domicile	Association du Vivarais pour l Aide aux Meres de Famille	Ass Vivarais Pr Aide aux Meres	22 Bd de la Republique	07103	Annonay Cedex	45.24341	4.67411	04 75 33 50 18		32196840600108
+finess:070783287	domicile	Association du Vivarais pour l Aide aux Meres de Famille	Ass Vivarais Pr Aide aux Meres	22 Bd de la Republique	07103	Annonay	45.24341	4.67411	04 75 33 50 18		32196840600108
 finess:070783477	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	EHPAD les Charmes	365 R de l'Enclos	07290	Satillieu	45.15059	4.60868	04 75 34 94 64		26070017400014
 finess:070783493	ehpad	EHPAD Residence Mon Foyer	Association Adef Residences Mon Foyer	8 R du Bon Pasteur	07100	Annonay	45.24151	4.66462	04 75 33 43 99		
-finess:070783501	ehpad	EHPAD Maison de Retraite St Joseph	Association Habitat et Humanisme Soin	51 Che de la Convalescence	07103	Annonay Cedex	45.25677	4.66821	04 75 32 42 32		
+finess:070783501	ehpad	EHPAD Maison de Retraite St Joseph	Association Habitat et Humanisme Soin	51 Che de la Convalescence	07103	Annonay	45.25677	4.66821	04 75 32 42 32		
 finess:070783527	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Ass Bienfaisance Protestants	17 Che de la Muette	07100	Annonay	45.24283	4.67977	04 75 33 42 64		77622866000010
 finess:070783592	residence	Residence Autonomie l'Europe	CIAS Bassin Annonay	38 Av de l Europe	07100	Annonay	45.24322	4.66989	04 75 33 07 37		20002339800023
 finess:070783675	ehpad	EHPAD Roche de France	Mutualite Francaise Sud Rhone-Alpes	3 R Louis Arnaud	07300	Tournon sur Rhone	45.05756	4.83555	04 75 08 34 80		77622946000048
@@ -74,8 +74,8 @@ finess:070783998	domicile	SAD Daphne Aide et Soins Tournon	Mutualite Francaise S
 finess:070784020	domicile	SAD Daphne Aide et Soins Annonay	Mutualite Francaise Sud Rhone-Alpes	912 Rte de Lyon	07430	Davezieux	45.25531	4.69377	04 75 67 73 45		
 finess:070784046	ehpad	EHPAD la Maison Tournonaise	SAS Sgmr	35 R Louise Michel	07300	Tournon sur Rhone	45.05365	4.83351	04 75 09 20 00		
 finess:070784426	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CIAS Bassin Annonay	R du Parc d la Lomabardiere	07430	Davezieux	45.25301	4.69646	04 75 33 75 27		20002339800098
-finess:070784467	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH de Tournon sur Rhone	50 R des Alpes	07301	Tournon sur Rhone Cedex	45.05494	4.85458	04 75 07 75 07		26070019000028
-finess:070784483	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH Ardeche Nord	R du Bon Pasteur	07103	Annonay Cedex	45.24197	4.66561	04 75 67 35 68		26070001800047
+finess:070784467	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH de Tournon sur Rhone	50 R des Alpes	07301	Tournon sur Rhone	45.05494	4.85458	04 75 07 75 07		26070019000028
+finess:070784483	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH Ardeche Nord	R du Bon Pasteur	07103	Annonay	45.24197	4.66561	04 75 67 35 68		26070001800047
 finess:070784608	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH de Serrieres	25 Av Helvetia	07340	Serrieres	45.31955	4.76395	04 75 69 42 00		26070018200025
 finess:070784665	ehpad	EHPAD de l'Hopital Prive de St-Agreve	Association Hospitaliere de Moze	295 R du Docteur Tourasse	07320	St Agreve	45.00823	4.39931	04 75 30 39 00		77626171100027
 finess:070785035	handicap_enfants	Centre Action Medico Sociale Precoce	Federation des APAJH	5 R Saint Prix Barou	07100	Annonay	45.24187	4.66748	04 75 67 76 20		78457968202241
@@ -84,11 +84,11 @@ finess:070785779	handicap_enfants	SESSAD la Lombardiere	Federation des APAJH	5 R
 finess:070786355	hopital	Clinique Joseph Chiron	Association Hospitaliere Sainte Marie	19 R Saint Prix Barou	07100	Annonay	45.24386	4.66404	04 75 69 22 99		77563330800603
 finess:070786363	hopital	Hopital de Jour Adultes Annonay	Association Hospitaliere Sainte Marie	16 R Saint Prix Barou	07100	Annonay	45.24350	4.66506	04 75 67 87 30		77563330800611
 finess:070786579	residence	Residence Autonomie/Logement Foyer	Mutualite Sociale Agricole	R de Pailhares	07410	St Felicien	45.08128	4.61083	04 75 06 12 76		40250435100014
-finess:260000203	hopital	Hopitaux Drome Nord - Saint-Vallier	CH Hopitaux Drome Nord	R Pierre Valette	26241	St Vallier Cedex	45.17555	4.82038	04 75 23 80 00		26261109800084
+finess:260000203	hopital	Hopitaux Drome Nord - Saint-Vallier	CH Hopitaux Drome Nord	R Pierre Valette	26241	St Vallier	45.17555	4.82038	04 75 23 80 00		26261109800084
 finess:260000302	hopital	Etablissement Medical la Teppe	Etablissement Medical de la Teppe	25 Av de la Bouterne	26600	Tain l Hermitage	45.06470	4.86639	04 75 07 59 59		77945636700126
 finess:260000476	handicap_enfants	IME ADAPEI 26 - Saint Uze	ADAPEI de la Drome	6 All des Platanes	26240	St Uze	45.18573	4.86439	04 75 03 22 64		77557345400052
 finess:260003314	handicap_enfants	SESSAD ADAPEI 26 Saint Vallier	ADAPEI de la Drome	1 R des Fabriques	26240	St Vallier	45.17763	4.81541	04 75 03 22 64		77557345400052
-finess:260003389	domicile	Service d'Aide et d'Accompagnement a Domicile	Association Aide Services a Domicile	15 R Diane de Poitiers	26241	St Vallier Cedex	45.18248	4.81585	04 75 23 11 22		31521206800037
+finess:260003389	domicile	Service d'Aide et d'Accompagnement a Domicile	Association Aide Services a Domicile	15 R Diane de Poitiers	26241	St Vallier	45.18248	4.81585	04 75 23 11 22		31521206800037
 finess:260004668	handicap_adultes	ESAT de Saint Donat	Mutualite Francaise Sud Rhone-Alpes	Za les Sables	26260	St Donat sur l Herbasse	45.12221	4.98260	04 75 45 06 50		
 finess:260006010	handicap_adultes	ESAT ADAPEI 26 Saint Vallier	ADAPEI de la Drome	3 R Antoine Lavoisier	26240	St Vallier	45.16645	4.81947	04 75 03 91 50		77557345400250
 finess:260006234	ehpad	EHPAD Saint Joseph	Association Habitat et Humanisme Soin	8 Pl Hotel de Ville	26240	St Vallier	45.17859	4.81473	04 75 23 30 04		42157582000020
@@ -96,21 +96,21 @@ finess:260006309	handicap_adultes	Foyer Hebergement le Sagittaire	Mutualite Fran
 finess:260006721	domicile	SSIAD pour Personnes Agees de Saint Vallier Tain	Federation ADMR de la Drome	15 R Diane de Poitiers	26240	St Vallier	45.18248	4.81585	04 75 68 72 03		
 finess:260007687	handicap_adultes	ESAT de la Teppe	Etablissement Medical de la Teppe	Za les Lots	26600	Tain l Hermitage	45.06704	4.86643	04 75 07 59 59		77945636700027
 finess:260007695	handicap_adultes	Foyer d'Hebergement la Teppe	Etablissement Medical de la Teppe	25 Av de la Bouterne	26600	Tain l Hermitage	45.06470	4.86639	04 75 07 59 59		77945636700050
-finess:260007703	handicap_adultes	Maison d'Accueil Specialisee la Teppe	Etablissement Medical de la Teppe	25 Av de la Bouterne	26602	Tain l Hermitage Cedex	45.06470	4.86639	04 75 07 59 59		77945636700068
+finess:260007703	handicap_adultes	Maison d'Accueil Specialisee la Teppe	Etablissement Medical de la Teppe	25 Av de la Bouterne	26602	Tain l Hermitage	45.06470	4.86639	04 75 07 59 59		77945636700068
 finess:260009493	domicile	Assistance Tele-Alarme	Sivom du Canton de Saint Vallier	7 Av des Buissonnets	26240	St Vallier	45.17391	4.81840	04 75 23 30 23		
 finess:260009600	domicile	Service d'Aide Menagere	CCAS Tain l'Hermitage	2 Av President Roosevelt	26600	Tain l Hermitage	45.06869	4.84345	04 75 08 90 53		
 finess:260009964	handicap_adultes	Foyer Maranatha	L'Arche de la Vallee	40 R Geoffroy de Moirans	26330	Chateauneuf de Galaure	45.23331	4.95648	04 75 68 65 62		31004802000021
 finess:260010467	ehpad	EHPAD la Voie Romaine	Hesperis	Che de Milan	26140	St Rambert d Albon	45.28319	4.81802	04 75 31 39 00		
 finess:260010574	ehpad	EHPAD l'Ile Fleurie	Etablissement Medical de la Teppe	33 Rte de Valence	26600	La Roche de Glun	45.00946	4.85387	04 75 07 59 59		77945636700076
 finess:260011044	ehpad	EHPAD les Vallees	CH Hopitaux Drome Nord	R Pierre Valette	26240	St Vallier	45.17555	4.82038	04 75 23 81 72		26261109800134
-finess:260011051	ehpad	EHPAD les Jardins de Diane	CH Hopitaux Drome Nord	8 R des Malles	26241	St Vallier Cedex	45.17553	4.81567	04 75 23 81 60		26261109800035
-finess:260011184	ehpad	EHPAD de l Hermitage	Etablissement Medical de la Teppe	25 Av de la Bouterne	26602	Tain l Hermitage Cedex	45.06470	4.86639	04 75 07 59 59		77945636700084
+finess:260011051	ehpad	EHPAD les Jardins de Diane	CH Hopitaux Drome Nord	8 R des Malles	26241	St Vallier	45.17553	4.81567	04 75 23 81 60		26261109800035
+finess:260011184	ehpad	EHPAD de l Hermitage	Etablissement Medical de la Teppe	25 Av de la Bouterne	26602	Tain l Hermitage	45.06470	4.86639	04 75 07 59 59		77945636700084
 finess:260011754	ehpad	EHPAD les Platanes	Ma Reverdy	1230 Route du Dauphine	26600	La Roche de Glun	45.03635	4.87033	04 75 84 71 70		37858942800010
 finess:260012257	ehpad	EHPAD les Collines	Mutualite Francaise Sud Rhone-Alpes	Qua le Pendillon	26260	St Donat sur l Herbasse	45.12509	4.97645	04 75 45 05 00		
 finess:260012513	handicap_adultes	Foyer Appartement le Sagittaire	Mutualite Francaise Sud Rhone-Alpes	R du 19 Mars	26260	St Donat sur l Herbasse	45.11951	4.98287	04 75 45 06 50		
 finess:260013057	domicile	SSIAD de Saint-Sorlin-en-Valloire	Mutualite Francaise Sud Rhone-Alpes	150 Rte de la Valloire	26210	St Sorlin en Valloire	45.28925	4.94922	04 75 31 59 78		
 finess:260013073	ehpad	EHPAD les Glycines	Ma Reverdy	3 R Marcel Clachet	26600	Tain l Hermitage	45.06726	4.85200	04 75 84 70 70		37858942800036
-finess:260013370	handicap_adultes	Foyer d'Accueil Medicalise de la Teppe	Etablissement Medical de la Teppe	25 Av de la Bouterne	26602	Tain l Hermitage Cedex	45.06470	4.86639	04 75 07 59 59		77945636700092
+finess:260013370	handicap_adultes	Foyer d'Accueil Medicalise de la Teppe	Etablissement Medical de la Teppe	25 Av de la Bouterne	26602	Tain l Hermitage	45.06470	4.86639	04 75 07 59 59		77945636700092
 finess:260014188	ehpad	EHPAD Vallis Aurea	Association Arpavie	135 Rte de Chateauneuf de Galaure	26210	St Sorlin en Valloire	45.28774	4.95200	04 75 31 65 31		81779709500137
 finess:260014238	residence	Logement Foyer Vallis Aurea	Association Arpavie	135 Rte de Chateauneuf de Galaure	26210	St Sorlin en Valloire	45.28774	4.95200	04 75 31 65 32		81779709500137
 finess:260015847	domicile	ADMR de l'Hermitage	Federation ADMR de la Drome	5 Av du Rhone	26600	Pont de l Isere	45.00314	4.86473			
@@ -149,13 +149,13 @@ finess:380019778	domicile	Saa Bien a la Maison Vienne - Onela	SAS Bien a la Mais
 finess:380019786	ehpad	EHPAD les Terrasses du Rhone	CH Lucien Hussel de Vienne	Rte de la Moille	38670	Chasse sur Rhone	45.58252	4.82100	04 74 31 33 33		26380032800258
 finess:380020123	hopital	Clinique des Cotes du Rhone	Clinique des Cotes du Rhone	R Fernand Leger	38150	Roussillon	45.37156	4.81297	04 74 29 28 28		82176801700021
 finess:380020503	domicile	SAAD A2micile Europe Grenoble	SA A2micile Europe	30 Av du General Leclerc	38200	Vienne	45.51321	4.86576	04 76 17 07 58		84967710900019
-finess:380020537	hopital	Esmpi Site Vienne	Fondation Georges Boissel	Mte du Docteur Chapuis	38217	Vienne Cedex	45.52615	4.87523	04 74 31 33 93		
+finess:380020537	hopital	Esmpi Site Vienne	Fondation Georges Boissel	Mte du Docteur Chapuis	38217	Vienne	45.52615	4.87523	04 74 31 33 93		
 finess:380021063	residence	Logement-Foyer Cantedor les Roches de Condrieu	CCAS les Roches de Condrieu	Av Emile Romanet	38370	Les Roches de Condrieu	45.45134	4.76454	07 74 56 40 83		26381029300021
 finess:380021121	residence	Residence Autonomie l'Argentiere a Vienne	SAS Alph Age Gestion	R Pierre et Marie Curie	38200	Vienne	45.54173	4.86242			34918573600098
 finess:380022368	domicile	SAAD Mamie Paulette	Mamie Paulette	90 R Docteur Jean Paul Cayot	38150	Roussillon	45.36229	4.80417			84856045400029
 finess:380023028	domicile	SAAD Vivre Chez Soi / Adhap Services Vienne	Vivre Chez Soi	49 Av Marcellin Berthelot	38200	Vienne	45.53513	4.87369	04 74 57 11 56		44932230400030
 finess:380023283	domicile	SAAD Adheo Services Vienne	Adheo Services Vienne	94 Av Gabriel Peri	38150	Roussillon	45.36253	4.80064			53229723100047
-finess:380023564	domicile	SAD Adpah Vienne	Adpah Vienne	14 R Emile Romanet	38217	Vienne Cedex	45.52051	4.87230	04 74 85 11 18		77963920200026
+finess:380023564	domicile	SAD Adpah Vienne	Adpah Vienne	14 R Emile Romanet	38217	Vienne	45.52051	4.87230	04 74 85 11 18		77963920200026
 finess:380023648	domicile	SAAD Amarylis Service a la Personne	Amaryllis Service a la Personne	22 R de la Republique	38550	Le Peage de Roussillon	45.37583	4.79826	09 83 22 55 25		80144339100025
 finess:380024299	domicile	SAAD ADMR du Viennois et du Roussillon	ADMR de Vienne	25 R Joseph Brenier	38200	Vienne	45.52512	4.87392	04 74 85 62 73		52296299200015
 finess:380024356	domicile	SAAD ADMR le Dolon	ADMR le Dolon	371 Rue du Bourg	38270	Bellegarde-Poussieu	45.37367	4.95036	04 74 87 03 45		37852581000024
@@ -199,7 +199,7 @@ finess:380796896	domicile	Sce d'Aides Menageres (ADMR) Mossieu-sur-Dolon	Federat
 finess:380797498	handicap_enfants	C.a.M.S.P. la P'Tite Cabane Vienne APAJH	APAJH de l'Isere	2 Pl des Allobroges	38200	Vienne	45.52060	4.87086	04 74 85 48 18		78805937600210
 finess:380801233	domicile	SSIAD Roussillon	Centre de Soins des Cites	4 R Gaston Monmousseau	38150	Roussillon	45.36201	4.80034	04 74 86 25 03		30483983000037
 finess:380801241	domicile	SSIAD Saint Clair du Rhone	Association Centre de Soins	1036 Rte de Condrieu	38370	St Clair du Rhone	45.44925	4.76764	04 74 56 42 26		32575141000045
-finess:380801258	domicile	Sce Soins a Domic.P/Personnes Agees des Cantons de Vienne	CCAS Vienne	1 Pas St Antoine	38209	Vienne Cedex	45.52508	4.87667	04 74 78 31 51		26381017800149
+finess:380801258	domicile	Sce Soins a Domic.P/Personnes Agees des Cantons de Vienne	CCAS Vienne	1 Pas St Antoine	38209	Vienne	45.52508	4.87667	04 74 78 31 51		26381017800149
 finess:380801365	handicap_adultes	Apppartements les Alizes (Foyers Isere Rhodanienne)	Afiph	Allee 8	38550	Le Peage de Roussillon	45.37518	4.79614	04 74 29 63 80		77559590300680
 finess:380802520	handicap_adultes	Appartements Crs Brillier Vienne (Foyers Isere Rhodanienne)	Afiph	25 Crs Brillier	38200	Vienne	45.52207	4.87188	04 74 29 63 80		77559590300680
 finess:380802538	handicap_adultes	Foyer Prevert Peage-Roussillon (Foyers Isere Rhodanienne)	Afiph	20 R de la Republique	38550	Le Peage de Roussillon	45.37604	4.79823	04 74 29 63 80		77559590300680
@@ -210,7 +210,7 @@ finess:380805408	residence	Residence Autonomie les Sages	Association Habitat et 
 finess:420000028	hopital	Centre Hospitalier de Saint Just la Pendue	CH de Saint Just la Pendue	63 Av Bellevue	42540	St Just la Pendue	45.89207	4.23533	04 77 63 20 41		26420039500012
 finess:420000093	handicap_enfants	IME Transverse	Mutualite Francaise 42 - 43 - 63 Ssam	50 R Paul Langevin	42500	Le Chambon Feugerolles	45.38911	4.32273	04 77 34 46 22		77560243600864
 finess:420000192	hopital	Clinique Medicale la Buissonniere	Btp Residences Medico-Sociales	Res la Buissonniere	42350	La Talaudiere	45.46933	4.41284	04 77 01 31 99		48841184400076
-finess:420000226	hopital	CH du Forez Site de Montbrison	CH du Forez	Av des Monts du Soir	42605	Montbrison Cedex	45.61288	4.04697	04 77 96 78 00		20003493200018
+finess:420000226	hopital	CH du Forez Site de Montbrison	CH du Forez	Av des Monts du Soir	42605	Montbrison	45.61288	4.04697	04 77 96 78 00		20003493200018
 finess:420000234	hopital	Centre Hospitalier de Firminy	CH le Corbusier	2 R Robert Ploton	42700	Firminy	45.38776	4.29008	04 77 40 41 42		26420013000013
 finess:420000242	hopital	CH Georges Claudinon	CH Georges Claudinon	R Paul Langevin	42501	Le Chambon Feugerolles Ced	45.39162	4.32204	04 77 40 11 11		26420006400014
 finess:420000267	hopital	CH du Forez Site de Feurs	CH du Forez	26 R Camille Pariat	42110	Feurs	45.74572	4.22120	04 77 27 54 54		20003493200026
@@ -240,7 +240,7 @@ finess:420006009	domicile	SAD Mixte ADMR Saint Genest Malifaux	Federation ADMR L
 finess:420006108	ehpad	Residence Mutualiste la Cerisaie	Mutualite Francaise 42 - 43 - 63 Ssam	40 R Bel Air	42000	St Etienne	45.45930	4.37492	04 77 74 28 44		77560243600641
 finess:420006249	ehpad	EHPAD Balay	CCAS Saint Etienne	36 R Balay	42000	St Etienne	45.44492	4.38637	04 77 46 54 54		26421014700247
 finess:420006298	handicap_adultes	Foyer de Vie du Pilat	ADAPEI de la Loire	Les Grands Champs	42220	St Julien Molin Molette	45.31986	4.62994	04 77 51 58 58		
-finess:420006918	handicap_enfants	Sce d'Aide et de Soutien pour l'Integration a la Vie Active	Association les Deux Collines	12 Bd Joseph Bethenod	42013	St Etienne Cedex 2	45.42682	4.38599	04 77 49 70 50		77639320900023
+finess:420006918	handicap_enfants	Sce d'Aide et de Soutien pour l'Integration a la Vie Active	Association les Deux Collines	12 Bd Joseph Bethenod	42013	St Etienne	45.42682	4.38599	04 77 49 70 50		77639320900023
 finess:420007288	ehpad	EHPAD du CH Georges Claudinon Chambon Feugerolles	CH Georges Claudinon	19 R Paul Langevin	42500	Le Chambon Feugerolles	45.39156	4.32203	04 77 40 11 11		26420006400022
 finess:420007338	jour	Accueil de Jour Volubilis Montbrison	Soins et Accompagnement du Forez	33 R du Faubourg de la Croix	42600	Montbrison	45.61067	4.06067	04 77 58 95 03		31608440900036
 finess:420007528	domicile	Aide au Developpement des Emplois Familiaux Adef	Association Adef	All Henry Purcell	42000	St Etienne	45.47234	4.39736	04 77 38 64 84		
@@ -257,14 +257,14 @@ finess:420009649	handicap_adultes	FAM Foyer l'Olivier	Adimcp de la Loire	18 R Ga
 finess:420009839	ehpad	Residence les Rives d'Or	SAS Sgmr	1 R Rivoire Villemagne	42420	Lorette	45.51256	4.58134	04 77 20 01 28		
 finess:420009938	ehpad	EHPAD  la Maison d'Annie	Caefpa	All Francois Fleury	42230	St Etienne	45.43267	4.30638	04 77 01 15 60		77640253900022
 finess:420010019	handicap_adultes	EAM du Chateau d'Aix	Association le Chateau d'Aix	242 Che du Riou	42210	Montrond les Bains	45.64760	4.23715	04 77 02 08 18		77560232900069
-finess:420010050	hopital	Clinique Mutualiste Mfl Ssam	Mutualite Francaise 42 - 43 - 63 Ssam	3 R le Verrier	42013	St Etienne Cedex 2	45.41458	4.39408	04 77 12 12 12		77560243600369
+finess:420010050	hopital	Clinique Mutualiste Mfl Ssam	Mutualite Francaise 42 - 43 - 63 Ssam	3 R le Verrier	42013	St Etienne	45.41458	4.39408	04 77 12 12 12		77560243600369
 finess:420010159	handicap_adultes	ESAT Hors les Murs Trisomie 21 Loire	Prisme 21 Loire	40 R Desire Claude	42100	St Etienne	45.42726	4.38937	04 77 38 18 18		30192036900065
 finess:420010225	ehpad	EHPAD l'Hermitage	SA Emeis - Siege Social	4 R Claudius Buard	42100	St Etienne	45.42226	4.39553	04 77 80 00 44		40125156600543
-finess:420010241	hopital	Institut de Cancerologie et d'Hematologie - Chu42	CHU de Saint Etienne	108 Av Albert Raimond	42271	St Priest en Jarez Cedex	45.47965	4.36305	04 77 91 70 00		26420030400857
+finess:420010241	hopital	Institut de Cancerologie et d'Hematologie - Chu42	CHU de Saint Etienne	108 Av Albert Raimond	42271	St Priest en Jarez	45.47965	4.36305	04 77 91 70 00		26420030400857
 finess:420010266	protection	Foyer Dombasle (Ex. Arc-en-Ciel)	Anef Loire	1 R Dombasle	42000	St Etienne	45.42197	4.39100	04 77 57 02 10		50138296400028
 finess:420010506	handicap_enfants	Dime Saint-Etienne	ADAPEI de la Loire	13 R Grangeneuve	42000	St Etienne	45.45180	4.41841	04 77 34 34 15		77560248500671
 finess:420010639	handicap_adultes	Section d'Activite de Jour	ADAPEI de la Loire	6 Imp Lamberton	42000	St Etienne	45.45478	4.41595	04 77 01 19 06		
-finess:420010688	ehpad	EHPAD du CH le Corbusier Firminy	CH le Corbusier	2 R Benaud	42704	Firminy Cedex	45.38723	4.28995	04 77 40 41 42		26420013000054
+finess:420010688	ehpad	EHPAD du CH le Corbusier Firminy	CH le Corbusier	2 R Benaud	42704	Firminy	45.38723	4.28995	04 77 40 41 42		26420013000054
 finess:420010910	domicile	SAD Elea	Elea	46 R de la Telematique	42000	St Etienne	45.45731	4.39634	04 77 63 01 91		77635569500060
 finess:420011017	domicile	SAAD Amad Aide et Accompagnement	Amad Aide et Accompagnement	18 Rue Clément Ader	42160	Andrézieux-Bouthéon	45.53781	4.28865	04 77 36 48 29		
 finess:420011033	domicile	SAAD Adef Saint-Etienne	Association Adef	All Henry Purcell	42000	St Etienne	45.47234	4.39736	04 77 38 64 84		40753377700022
@@ -343,13 +343,13 @@ finess:420015216	hopital	Unite Penitentiaire - CHU de Saint-Etienne	CHU de Saint
 finess:420015232	protection	Pôle Spécifique pour Ado. - Escale	Sauvegarde42	21 R de la Talaudiere	42000	St Etienne	45.45176	4.40738	04 77 49 37 60		77560251900123
 finess:420015299	handicap_adultes	Foyer de Vie de Saint Marcel de Felines	Association la Roche	Che du Chateau Gaillard	42122	St Marcel de Felines	45.86405	4.18808			
 finess:420015380	domicile	Spasad Croix Rouge Francaise	Croix Rouge Francaise	24 R Michel Rondet	42000	St Etienne	45.43788	4.38363			
-finess:420015398	domicile	Spasad Aimv	Agir Innover Mieux Vivre (Aimv)	30 R de la Resistance	42001	St Etienne Cedex 1	45.43804	4.38619			
+finess:420015398	domicile	Spasad Aimv	Agir Innover Mieux Vivre (Aimv)	30 R de la Resistance	42001	St Etienne	45.43804	4.38619			
 finess:420015414	domicile	Spasad de Domisoins	Domisoins	2 R Hector Berlioz	42100	St Etienne	45.41316	4.39854			
 finess:420015422	domicile	Spasad ADMR	Federation ADMR Loire	554 R Adamas	42210	Montrond les Bains	45.65418	4.22969			
 finess:420015430	domicile	Spasad Elea Saint-Chamond	Elea	17 Bd Waldeck Rousseau	42400	St Chamond	45.47672	4.50700			77635569500037
 finess:420015455	domicile	Spasad Pci Maintien a Domicile	Pci Maintien a Domicile	2 Pl du General Valluy	42800	Rive de Gier	45.52855	4.61710			
 finess:420015562	protection	Foyer Ados de Rive de Gier	Anef Loire	39 Av Marechal Juin	42800	Rive de Gier	45.53325	4.62975	04 77 83 22 45		50138296400044
-finess:420015596	protection	Unité Éducative Acc.d'Urgence Entracte	Sauvegarde42	21 R de la Talaudiere	42041	St Etienne Cedex 1	45.45176	4.40738	04 77 49 37 60		77560251900123
+finess:420015596	protection	Unité Éducative Acc.d'Urgence Entracte	Sauvegarde42	21 R de la Talaudiere	42041	St Etienne	45.45176	4.40738	04 77 49 37 60		77560251900123
 finess:420015687	handicap_enfants	SESSAD Pole Inclusion Sociale et Professionnelle	Les Pep Loire Domes Allier	26 R Puits Lacroix	42650	St Jean Bonnefonds	45.46751	4.43295	04 77 92 99 94		77641832900681
 finess:420015745	domicile	Service a Domicile Esprit Libre	SAS Esprit Libre	79 Che du Canal	42130	Montverdun	45.70880	4.06648	06 30 97 89 76		83120421900016
 finess:420015802	domicile	SAAD Un Pas Vers l'Autisme - Atypic Formation	Un Pas Vers l'Autisme Atypic Formation	11 R Rene Cassin	42100	St Etienne	45.42076	4.38586	04 77 28 23 14		38184188100042
@@ -421,7 +421,7 @@ finess:420019192	protection	Fdef - Dispositif Mna les Lauriers	Foyer Departement
 finess:420019242	domicile	SAD Destia Saint-Etienne	Adheo Services Loire	1 R de la Presse	42100	St Etienne	45.45886	4.39603			53180896200074
 finess:420019259	domicile	SAAD Bien Vivre Saint-Genest-Malifaux	Residence Bien Vivre Exploitation	R du Forez	42660	St Genest Malifaux	45.34379	4.42067			53364248400059
 finess:420019267	domicile	SAD Horizonia Villa Lestra	Horizonia Services Ambierle	107 Che de l'Etang	42110	St Martin Lestra	45.72017	4.35168			81958139800032
-finess:420019309	handicap_enfants	Ditep Chantespoir	Association les Deux Collines	12 Bd Joseph Bethenod	42013	St Etienne Cedex 2	45.42682	4.38599			
+finess:420019309	handicap_enfants	Ditep Chantespoir	Association les Deux Collines	12 Bd Joseph Bethenod	42013	St Etienne	45.42682	4.38599			
 finess:420019572	handicap_adultes	EAM Cdp Henry'S	Adimcp de la Loire	33 R des Combes	42500	Le Chambon Feugerolles	45.40384	4.34776			
 finess:420019580	domicile	SAD O2 Feurs	Agence Premium Sap	7 Pl du Puits de l'Aulne	42110	Feurs	45.74394	4.22342			79531190100024
 finess:420019655	hopital	Cmp Adultes Saint Symphorien de Lay	CH de Roanne	58 Rte Nationale 7	42470	St Symphorien de Lay	45.94809	4.21238			26420027000371
@@ -446,9 +446,9 @@ finess:420020281	domicile	SAD Arcadie	Arcadie	1 R du Lieutenant Morin	42000	St E
 finess:420020398	domicile	SAAD Abc Services - Chamboeuf	Abc Services a la Personne	Za la Mare	42330	Chamboeuf	45.58154	4.31533	04 77 55 07 34		51239257200131
 finess:420020406	handicap_adultes	MAS Alpha	Mutualite Francaise 42 - 43 - 63 Ssam	67 Che des Charives	42600	Champdieu	45.64518	4.04212			
 finess:420020471	domicile	SAD O Petit Truc en Plus	SAS O Petit Truc en Plus	7 Imp de la Deome	42220	Bourg Argental	45.29574	4.56034	07 88 88 39 36		99479772800015
-finess:420780504	hopital	Clinique du Parc	SA Clinique du Parc	9 R de la Piot	42276	St Priest en Jarez Cedex	45.47804	4.36939	04 77 92 22 22		35178110900027
+finess:420780504	hopital	Clinique du Parc	SA Clinique du Parc	9 R de la Piot	42276	St Priest en Jarez	45.47804	4.36939	04 77 92 22 22		35178110900027
 finess:420780546	hopital	USLD Sainte Elisabeth	Caefpa	61 R Franklin	42000	St Etienne	45.43161	4.38537	04 77 49 56 56		
-finess:420780637	hopital	Hopital du Gier - Mco	CH du Gier	19 R Victor Hugo	42403	St Chamond Cedex	45.47557	4.51589	04 77 31 19 19		26420396900037
+finess:420780637	hopital	Hopital du Gier - Mco	CH du Gier	19 R Victor Hugo	42403	St Chamond	45.47557	4.51589	04 77 31 19 19		26420396900037
 finess:420780678	hopital	Hopital du Gier - Site Marrel SSR	CH du Gier	62 R Leon Marrel	42800	Rive de Gier	45.52716	4.61957	04 77 75 25 42		26420396900011
 finess:420780728	ehpad	EHPAD de Bourg Argental	EHPAD de Bourg Argental	5 R Docteur Moulin	42220	Bourg Argental	45.29520	4.55923	04 77 39 62 32		26420004900015
 finess:420780744	hopital	Centre Hospitalier de Saint Pierre de Boeuf	CH du Pilat Rhodanien	2 Rte de la Dame	42520	St Pierre de Boeuf	45.38094	4.74831	04 74 87 90 00		20009375500029
@@ -458,9 +458,9 @@ finess:420780785	handicap_enfants	Ditep Rene Char	Fondation Ove	17 R Paul Grouss
 finess:420780793	handicap_enfants	Dispositif d'Accompagnements et d'Inclusion ITEP	Les Pep Loire Domes Allier	356 Imp des Bergeres	42210	Montrond les Bains	45.65309	4.23231	04 77 54 43 63		77641832900699
 finess:420780801	handicap_enfants	ITEP Fernand Deligny	Les Pep Loire Domes Allier	108 R de l'Avenir	42350	La Talaudiere	45.46129	4.42291	04 77 51 20 57		77641832900343
 finess:420780827	handicap_enfants	Dime du Gier	ADAPEI de la Loire	49 Avenue Berthelot	42152	L'Horme	45.49364	4.55941	04 77 19 01 50		77560248500770
-finess:420780843	handicap_enfants	IME Chantalouette	Fondation Chantelise	16 Pas du Pre des Soeurs	42013	St Etienne Cedex 2	45.42286	4.40220	04 77 49 40 70		77639319100023
+finess:420780843	handicap_enfants	IME Chantalouette	Fondation Chantelise	16 Pas du Pre des Soeurs	42013	St Etienne	45.42286	4.40220	04 77 49 40 70		77639319100023
 finess:420780868	handicap_enfants	Dime les Quatre Vents	Les Pep Loire Domes Allier	10 Che des Quatre Vents	42700	Firminy	45.38205	4.29456	04 77 10 11 50		77641832900038
-finess:420780876	handicap_enfants	Dime Chantespoir	Association les Deux Collines	12 Bd Joseph Bethenod	42013	St Etienne Cedex 2	45.42682	4.38599	04 77 49 70 50		77639320900023
+finess:420780876	handicap_enfants	Dime Chantespoir	Association les Deux Collines	12 Bd Joseph Bethenod	42013	St Etienne	45.42682	4.38599	04 77 49 70 50		77639320900023
 finess:420780892	handicap_enfants	IME la Maison de Sesame	Association Sesame Autisme Rhone Alpes	50 R des Heures des Pres	42800	Genilac	45.53298	4.58274	04 77 75 22 60		40881470500062
 finess:420780900	handicap_enfants	Institut de Jeunes Sourds Plein Vent	Association les Deux Collines	40 R Franklin	42000	St Etienne	45.43273	4.38553	04 77 43 23 23		77639320900056
 finess:420780926	handicap_enfants	IEM la Grande Terre	Adimcp de la Loire	8 All de la Bibliotheque	42340	Veauche	45.56030	4.28072	04 77 52 74 77		77560256800088
@@ -471,7 +471,7 @@ finess:420780983	handicap_enfants	Dispositif d'Accompagnements et d'Inclusion Lo
 finess:420781007	handicap_enfants	Dime la Croisee	Les Pep Loire Domes Allier	235 R de la Peronniere	42320	La Grand Croix	45.50501	4.56512	04 77 02 28 05		77641832900046
 finess:420781759	protection	Appartements Anef (Ex. Arc-en-Ciel)	Anef Loire	675 Rte des Bourdonnes	42800	Genilac	45.53466	4.58399	04 77 75 06 62		50138296400028
 finess:420781767	hopital	Clinique Neuro-Psychiatrique des Monts du Forez	Clinique des Monts du Forez	Chassignol	42120	Commelle Vernay	45.97893	4.06009	04 77 44 86 86		39189065400018
-finess:420781775	ehpad	EHPAD les Terrasses	Maison de Retraite Andrezieux	3 R Blaise Pascal	42161	Andrezieux Boutheon Cedex	45.52322	4.27254	04 77 55 02 77		26420001500024
+finess:420781775	ehpad	EHPAD les Terrasses	Maison de Retraite Andrezieux	3 R Blaise Pascal	42161	Andrezieux Boutheon	45.52322	4.27254	04 77 55 02 77		26420001500024
 finess:420781809	ehpad	EHPAD Alpha	Mutualite Francaise 42 - 43 - 63 Ssam	57 R de l Hospice	42600	Champdieu	45.64377	4.04496	04 77 97 11 16		
 finess:420781833	ehpad	EHPAD la Praniere	EHPAD la Praniere	19 Che du Coin	42480	La Fouillouse	45.50548	4.32213	04 77 30 10 24		26420014800031
 finess:420781858	ehpad	EHPAD Entre Champs et Forets	M.R. de Marlhes	7 Rte de Riotord	42660	Marlhes	45.28162	4.39527	04 77 40 16 00		26420016300014
@@ -482,7 +482,7 @@ finess:420781932	ehpad	EHPAD les Genets d'Or	EHPAD les Genets d'Or	3 R de la Fon
 finess:420781940	ehpad	Maison de Retraite de St Germain Laval	M.R. St Germain Laval	108 R Jean Boyer	42260	St Germain Laval	45.82861	4.01481	04 77 65 40 49		26420034600015
 finess:420781957	ehpad	Maison de Retraite de Saint Heand	M.R. de St Heand	11 Av Louis Thiollier	42570	St Heand	45.52536	4.37367	04 77 30 41 14		26420035300011
 finess:420781965	ehpad	Maison de Retraite le Val du Ternay	Mr le Val Ternay	13 R de la Modure	42220	St Julien Molin Molette	45.31897	4.61308	04 77 51 50 64		26420037900016
-finess:420782005	ehpad	Maison de Retraite de Saint Just-Saint Rambert	Mr St Just-St Rambert	31 Che des Danses	42174	St Just St Rambert Cedex	45.50071	4.23730	04 77 52 48 45		26420043700020
+finess:420782005	ehpad	Maison de Retraite de Saint Just-Saint Rambert	Mr St Just-St Rambert	31 Che des Danses	42174	St Just St Rambert	45.50071	4.23730	04 77 52 48 45		26420043700020
 finess:420782021	ehpad	EHPAD le Cloitre	EHPAD des Tilleuls	21 R du Cloitre	42470	St Symphorien de Lay	45.94720	4.20922	04 77 64 70 23		
 finess:420782062	residence	Foyer Residence Personnes Agees la Terrasse St Etienne	CCAS Saint Etienne	21 R Leon Lamaiziere	42000	St Etienne	45.46764	4.38098	04 77 74 09 98		26421014700197
 finess:420782088	handicap_enfants	Eeap Sainte-Mathilde	Croix Rouge Francaise	52 R Marcellin Champagnat	42400	St Chamond	45.44238	4.50861	04 77 29 87 00		77567227209091
@@ -492,7 +492,7 @@ finess:420782559	hopital	Hopital de Bellevue - CHU de Saint-Etienne	CHU de Saint
 finess:420782567	hopital	Hopital de la Charite - CHU de Saint-Etienne	CHU de Saint Etienne	40 R Pointe Cadet	42000	St Etienne	45.43356	4.39181	04 77 12 70 36		26420030400063
 finess:420782591	hopital	Clinique Nouvelle du Forez et Sainte Genevieve	SA Clinique Nouvelle du Forez	Rte Nouvelle	42600	Montbrison	45.60635	4.04780	04 77 96 86 00		88645021200016
 finess:420782617	ehpad	EHPAD Marie Romier	Assoc Notre Dame du Foyer	27 R Raoul Follereau	42350	La Talaudiere	45.46697	4.41652	04 77 53 66 57		77560258400044
-finess:420782625	ehpad	Maison de Retraite Privee la Sarraziniere	Fondation de l'Armee du Salut	All Amilcar Cipriani	42028	St Etienne Cedex 1	45.46037	4.40458	04 77 92 17 92		43196860100622
+finess:420782625	ehpad	Maison de Retraite Privee la Sarraziniere	Fondation de l'Armee du Salut	All Amilcar Cipriani	42028	St Etienne	45.46037	4.40458	04 77 92 17 92		43196860100622
 finess:420782633	ehpad	EHPAD Saint Vincent de Paul	Assoc Notre Dame du Foyer	1 Av Jacquemond	42000	St Etienne	45.44848	4.37841	04 77 74 23 15		77560258400028
 finess:420782658	ehpad	Residence de Retraite la Tour des Cedres	Association Habitat et Humanisme Soin	16 R de la Vialle	42220	St Sauveur en Rue	45.26963	4.49647	04 77 39 21 61		42157582000194
 finess:420783664	ehpad	Maison de Retraite l'Etoile du Soir St Jean Soleymieux	M.R.l'Etoile du Soir	Le Bourg	42560	St Jean Soleymieux	45.50325	4.03989	04 77 76 71 66		26420069200012
@@ -500,7 +500,7 @@ finess:420783680	handicap_enfants	IME de Saint-Cyr-les-Vignes	ADAPEI de la Loire
 finess:420783698	protection	Foyer Scolaire de Jeunes Apprentis de Bel Air	Sauvegarde42	54 R Pierre Magdinier	42000	St Etienne	45.44016	4.38729	04 77 74 41 34		77560251900040
 finess:420783714	protection	Maison d'Enfants la Clairiere	Itinova	8 R Condorcet	42240	Unieux	45.39765	4.28094	04 77 61 02 20		77564661500432
 finess:420783722	protection	Maison d'Enfants J.B.d'Allard	Mais d'Enfants J B d'Allard	4 R du 8 Mai 1945	42600	Montbrison	45.60334	4.06276	04 77 96 33 30		77632241400017
-finess:420783730	protection	Maison d'Enfants du Mollard	Anef Loire	37 R Ferdinand Buisson	42801	Rive de Gier Cedex	45.52312	4.61654	04 77 75 03 31		50138296400044
+finess:420783730	protection	Maison d'Enfants du Mollard	Anef Loire	37 R Ferdinand Buisson	42801	Rive de Gier	45.52312	4.61654	04 77 75 03 31		50138296400044
 finess:420783748	protection	MECS les Marmousets	Ass. pour l'Enfant et SA Famille	2 R Ferdinand Gambon	42100	St Etienne	45.42218	4.41437	04 77 25 34 02		77639342300038
 finess:420783813	handicap_adultes	ESAT les Ateliers Centre Forez	ADAPEI de la Loire	Zi de Vaure	42600	Montbrison	45.60626	4.07219	04 77 58 18 18		77560248500416
 finess:420783854	handicap_adultes	ESAT ADAPEI 42 Bel Air - Molina	ADAPEI de la Loire	17 R Caussidiere	42000	St Etienne	45.45752	4.37632	04 77 74 32 02		77560248500051
@@ -515,9 +515,9 @@ finess:420784001	ehpad	EHPAD  Notre Dame Lay	Ove Plenior	Che de Ronde	42470	Lay	
 finess:420784019	ehpad	Residence Mutualiste Bernadette	Mutualite Francaise 42 - 43 - 63 Ssam	4 R de Champagne	42100	St Etienne	45.41980	4.39858	04 77 57 28 62		77560243600427
 finess:420784043	ehpad	Maison de Retraite la Verrerie	Mutualite Francaise 42 - 43 - 63 Ssam	38 R de la Loire	42700	Firminy	45.38903	4.28272	04 77 56 26 26		
 finess:420784092	ehpad	EHPAD Lamartine	Caefpa	25 R Lamartine	42000	St Etienne	45.44897	4.38084	04 77 91 41 00		77640253900030
-finess:420784100	ehpad	Residence Croix de l'Orme	CCAS Saint Etienne	20 R de la Croix de l'Orme	42031	St Etienne Cedex 2	45.40819	4.37980	04 77 57 31 71		26421014700171
-finess:420784175	ehpad	Residence les Cedres	CCAS Saint Etienne	17 R Antoine Poyet	42031	St Etienne Cedex 2	45.42837	4.43346	04 77 95 74 93		26421014700221
-finess:420784282	ehpad	Residence le Buisson	CCAS Saint Etienne	8 R Etienne Dolet	42028	St Etienne Cedex 1	45.44078	4.38003	04 77 32 60 53		26421014700239
+finess:420784100	ehpad	Residence Croix de l'Orme	CCAS Saint Etienne	20 R de la Croix de l'Orme	42031	St Etienne	45.40819	4.37980	04 77 57 31 71		26421014700171
+finess:420784175	ehpad	Residence les Cedres	CCAS Saint Etienne	17 R Antoine Poyet	42031	St Etienne	45.42837	4.43346	04 77 95 74 93		26421014700221
+finess:420784282	ehpad	Residence le Buisson	CCAS Saint Etienne	8 R Etienne Dolet	42028	St Etienne	45.44078	4.38003	04 77 32 60 53		26421014700239
 finess:420784340	handicap_adultes	Foyer de Vie le Jareizo	ADAPEI de la Loire	45 Imp Am Poidebard	42740	St Paul en Jarez	45.47840	4.58322	04 77 31 02 90		77560248500028
 finess:420784365	ehpad	Maison de Retraite au Fil de Soie	Maison de Retraite Privee de Jonzieux	6 R de la Semene	42660	Jonzieux	45.31372	4.36158	04 77 39 91 43		77631566500013
 finess:420784373	ehpad	EHPAD les Bleuets	Assoc. ADMR St Marcellin en Forez	R Soeur Florine	42680	St Marcellin en Forez	45.50045	4.17173	04 77 52 93 18		42869624900021
@@ -544,10 +544,10 @@ finess:420785107	hopital	Hdj Adultes Montbrison	CH du Forez	25 Bd de la Prefectu
 finess:420785123	handicap_adultes	Foyer d'Accueil Medicalise du Pilat	ADAPEI de la Loire	745 R de la Condamine	42220	St Julien Molin Molette	45.31949	4.62947	04 77 51 58 58		
 finess:420785289	ehpad	EHPAD CH du Forez	CH du Forez	26 R Camille Pariat	42110	Feurs	45.74572	4.22120	04 77 27 64 20		20003493200042
 finess:420785347	handicap_adultes	ESAT du Cdat	Cdat	34 R du Huit Mai 1945	42270	St Priest en Jarez	45.47050	4.37816	04 77 92 23 92		26420084100015
-finess:420785354	hopital	Hopital Nord - CHU de Saint-Etienne	CHU de Saint Etienne	Av Albert Raimond	42277	St Priest en Jarez Cedex	45.47446	4.36919	04 77 82 80 02		26420030400030
+finess:420785354	hopital	Hopital Nord - CHU de Saint-Etienne	CHU de Saint Etienne	Av Albert Raimond	42277	St Priest en Jarez	45.47446	4.36919	04 77 82 80 02		26420030400030
 finess:420785388	ehpad	EHPAD Ma Maison	Petites Soeurs des Pauvres	28 R Denis Epitalon	42000	St Etienne	45.43006	4.38010	04 77 32 20 40		34155367500016
 finess:420785412	domicile	Service de Soins Infirmiers a Domicile Croix Rouge Francaise	Croix Rouge Francaise	24 R Michel Rondet	42000	St Etienne	45.43788	4.38363	04 77 43 54 90		77567227210875
-finess:420785420	domicile	Aimv Amaelles Service Autonomie Aide et Soins Saint-Etienne	Agir Innover Mieux Vivre (Aimv)	30 R de la Resistance	42004	St Etienne Cedex 1	45.43804	4.38619	04 77 33 12 94		77560252700092
+finess:420785420	domicile	Aimv Amaelles Service Autonomie Aide et Soins Saint-Etienne	Agir Innover Mieux Vivre (Aimv)	30 R de la Resistance	42004	St Etienne	45.43804	4.38619	04 77 33 12 94		77560252700092
 finess:420785461	domicile	SAD Mixte Elea	Elea	17 Bd Waldeck Rousseau	42400	St Chamond	45.47672	4.50700	04 77 29 23 00		77635569500110
 finess:420786212	residence	Petite Unité de Vie Chantepierre	Federation ADMR Loire	R des Lunieres	42122	St Marcel de Felines	45.86842	4.19081	04 77 63 24 64		77640976500018
 finess:420786220	handicap_adultes	Section Specialisee du C.a.T. de Bel-Air	ADAPEI de la Loire	17 R Caussidiere	42000	St Etienne	45.45752	4.37632	04 77 74 32 02		
@@ -567,8 +567,8 @@ finess:420786931	residence	Foyer Residence Personnes Agees de Montbrison	Mairie 
 finess:420786998	handicap_adultes	ESAT la Plume Verte	Association la Plume Verte	586 Rte du Colombier	42260	Bussy Albieux	45.79293	4.04554	04 77 97 75 30		33447499600017
 finess:420787004	handicap_adultes	ESAT Adhama Creations Bussieres	Adhama	421 Che de Montagne	42510	Balbigny	45.82485	4.18469	04 77 27 37 11		33376255700010
 finess:420787178	ehpad	Au Chapeau des Jours Heureux	CH des Monts du Lyonnais	10 R de la Charite	42140	Chazelles sur Lyon	45.64094	4.39331	04 77 36 80 00		20009390400130
-finess:420787186	hopital	Unite de Long Sejour CH de Firminy	CH le Corbusier	2 R Robert Ploton	42704	Firminy Cedex	45.38776	4.29008	04 77 40 41 42		26420013000021
-finess:420787210	hopital	Centre de Planification Ou Education Familiale	CH du Gier	19 R Victor Hugo	42403	St Chamond Cedex	45.47557	4.51589	04 77 31 19 19		26420396900078
+finess:420787186	hopital	Unite de Long Sejour CH de Firminy	CH le Corbusier	2 R Robert Ploton	42704	Firminy	45.38776	4.29008	04 77 40 41 42		26420013000021
+finess:420787210	hopital	Centre de Planification Ou Education Familiale	CH du Gier	19 R Victor Hugo	42403	St Chamond	45.47557	4.51589	04 77 31 19 19		26420396900078
 finess:420787301	domicile	SAD Mixte ADMR de la Plaine	Federation ADMR Loire	446 R du Riou	42210	Montrond les Bains	45.64739	4.24064	04 77 06 90 43		38948763800022
 finess:420787392	domicile	Service d'Aide Menagere aux   Personnes Agees	Agir Innover Mieux Vivre (Aimv)	30 R de la Resistance	42000	St Etienne	45.43804	4.38619			77560252700035
 finess:420787442	ehpad	EHPAD la Clairiere du Lignon	EHPAD la Clairiere du Lignon	Za de Champbayard	42130	Boen sur Lignon	45.74416	4.01764	04 77 97 75 25		93974414000020
@@ -595,7 +595,7 @@ finess:420788986	domicile	Service de Soins Infirmiers a Domicile de Boen	EHPAD l
 finess:420788994	protection	Fao les Hellebores	Foyer Departemental de l'Enfance	2 R du Pialon	42530	St Genest Lerpt	45.45983	4.32639	04 77 90 21 67		26420401700067
 finess:420789018	protection	MECS l'Angelus	Ass. pour l'Enfant et SA Famille	1 R Docteur Michelon	42100	St Etienne	45.42553	4.42192	04 77 25 37 15		77639342300046
 finess:420789067	hopital	USLD CH Maurice Andre	CH Maurice Andre	Rte de Cuzieu	42330	St Galmier	45.59605	4.30467	04 77 36 05 00		26420032000085
-finess:420789091	ehpad	EHPAD de la Buissonniere	Btp Residences Medico-Sociales	R Jean de la Fontaine	42351	La Talaudiere Cedex	45.48404	4.41734	04 77 01 31 99		
+finess:420789091	ehpad	EHPAD de la Buissonniere	Btp Residences Medico-Sociales	R Jean de la Fontaine	42351	La Talaudiere	45.48404	4.41734	04 77 01 31 99		
 finess:420789109	handicap_adultes	Maison d'Accueil Specialisee les Tulipiers	ADAPEI de la Loire	7 R de l'Ecole des Noyers	42700	Firminy	45.38156	4.28749	04 77 56 05 21		77560248500838
 finess:420789133	handicap_enfants	Internat la Petite Terre	Adimcp de la Loire	10 All de la Bibliotheque	42340	Veauche	45.55982	4.28088	04 77 93 17 17		77560256800047
 finess:420789174	ehpad	EHPAD le Village du Matin Calme	Mr Privee Matin Calme	Le Pre de l'Ane	42130	Montverdun	45.70893	4.06426	04 77 97 72 50		34537880600011
@@ -609,7 +609,7 @@ finess:420789398	ehpad	EHPAD Saint-Priest-en-Jarez	SA Emeis - Siege Social	2 Av 
 finess:420789406	ehpad	EHPAD la Talaudiere	SA Emeis - Siege Social	2 Sen des Ecureuils	42350	La Talaudiere	45.48638	4.42891	04 77 53 88 57		40125156600089
 finess:420789414	ehpad	EHPAD Balbigny	SA Emeis - Siege Social	33 R du Huit Mai 1945	42510	Balbigny	45.81914	4.18318	04 77 27 28 54		40125156600295
 finess:420789539	ehpad	EHPAD la Peronniere Grand Croix	Developpement des Foyers de Province	La Peronniere	42320	La Grand Croix	45.50202	4.56189	04 77 73 33 69		
-finess:420789588	domicile	SSIAD CH du Forez	CH du Forez	22 R du Fg de la Croix	42605	Montbrison Cedex	45.61025	4.06113	04 77 96 72 20		20003493200125
+finess:420789588	domicile	SSIAD CH du Forez	CH du Forez	22 R du Fg de la Croix	42605	Montbrison	45.61025	4.06113	04 77 96 72 20		20003493200125
 finess:420789604	residence	Residence les Jardins d'Arcadie Saint Etienne	SAS les Jardins d Arcadie Exploitation	17 R Raisin	42000	St Etienne	45.44144	4.39020	04 77 41 86 70		42813070200023
 finess:420789620	residence	Residence St Charles	CH de Saint Bonnet le Chateau	Gr	42380	St Bonnet le Chateau	45.42341	4.06670	04 77 50 55 00		26420028800043
 finess:420789646	handicap_enfants	Safep - Ssefs Saint Etienne (Fol)	Ligue de l'Enseignement de la Loire	26 R des Passementiers	42100	St Etienne	45.42086	4.39681	04 77 41 29 05		30064302000070
@@ -619,7 +619,7 @@ finess:420790768	handicap_enfants	Centre d'Action Medico-Sociale Precoce de Mont
 finess:420790867	handicap_adultes	Etablissement Specialise de la Grand-Croix	ADAPEI de la Loire	1290 R de la Peronniere	42320	La Grand Croix	45.49834	4.55770	04 77 73 71 00		
 finess:420790891	handicap_adultes	Foyer de Vie a Double Tarification Village St Exupery	Croix Rouge Francaise	52 R Marcellin Champagnat	42400	St Chamond	45.44238	4.50861	04 77 29 87 30		77567227213309
 finess:420790917	ehpad	EHPAD le Grillon	SAS Noe	11 R Pompailler	42410	Pelussin	45.42266	4.67778	04 74 87 62 32		43884338500016
-finess:420791337	ehpad	EHPAD Fauriel	SA Emeis - Siege Social	29 Crs Fauriel	42031	St Etienne Cedex 2	45.42844	4.39978	04 77 47 80 80		40125156600105
+finess:420791337	ehpad	EHPAD Fauriel	SA Emeis - Siege Social	29 Crs Fauriel	42031	St Etienne	45.42844	4.39978	04 77 47 80 80		40125156600105
 finess:420792368	handicap_adultes	ESAT ADAPEI 42 Saint Etienne	ADAPEI de la Loire	5 R Moisson-Desroches	42000	St Etienne	45.44538	4.39686	04 77 43 82 50		77560248500911
 finess:420792376	handicap_adultes	Foyer pour Adultes Handicapes	ADAPEI de la Loire	2 R du Treyve	42000	St Etienne	45.44782	4.38858	04 77 92 14 92		
 finess:420792442	ehpad	Residence Mutualiste Automne	Mutualite Francaise 42 - 43 - 63 Ssam	All du Val de Loire	42240	St Paul en Cornillon	45.39903	4.22812	04 77 35 77 67		77560243600583
@@ -650,7 +650,7 @@ finess:420792830	domicile	ADMR SAD Aide Usson en Forez	Federation ADMR Loire	25 
 finess:420792871	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Federation ADMR Loire	52 Rte Nationale 7	42470	St Symphorien de Lay	45.94810	4.21186	04 77 62 71 35		39098175100022
 finess:420793028	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes	ADAPEI de la Loire	12 R Edouard Michot	42500	Le Chambon Feugerolles	45.39805	4.32548	04 77 61 54 46		77560248500572
 finess:420793275	ehpad	EHPAD le Clos de Champirol	Le Clos Champirol	81 Av Albert Raimond	42270	St Priest en Jarez	45.47872	4.36491	04 77 92 19 19		41866003100026
-finess:420793424	ehpad	Residence Mutualiste le Soleil	Mutualite Francaise 42 - 43 - 63 Ssam	32 R du Soleil	42041	St Etienne Cedex 1	45.45224	4.40073	04 77 43 89 69		77560243600252
+finess:420793424	ehpad	Residence Mutualiste le Soleil	Mutualite Francaise 42 - 43 - 63 Ssam	32 R du Soleil	42041	St Etienne	45.45224	4.40073	04 77 43 89 69		77560243600252
 finess:420793457	domicile	SSIAD CH Firminy - SAD Mixte SAD Aide et Soins du CH de Firminy	CH le Corbusier	40 R Victor Hugo	42700	Firminy	45.38542	4.28267	04 77 61 62 23		26420013000070
 finess:420793499	residence	MAPA les Petites Bruyeres	Federation ADMR Loire	R la Petite Bruyere	42810	Rozier en Donzy	45.80315	4.27656	04 77 28 08 68		77632947600019
 finess:420793572	residence	Lieu de Vie pour Personnes Agees les Thuyas	S.a.R.l les Thuyas	125 R du Chevalard	42110	Mizerieux	45.79473	4.16350	04 77 28 12 65		47959398000028
@@ -743,17 +743,17 @@ finess:690000039	hopital	CH des Monts du Lyonnais - St Symphorien sur Coise	CH d
 finess:690000047	hopital	Centre Hospitalier de Condrieu Gabriel Montcharmont	CH de Condrieu Gabriel Montcharmont	10 R de la Pavie	69420	Condrieu	45.45969	4.76122	04 74 78 74 00		26690009100064
 finess:690000054	hopital	Centre Hospitalier de Neuville sur Saone	CH de Neuville et Fontaines sur Saone	53 Che de Parenty	69250	Neuville sur Saone	45.86765	4.84688	04 72 00 10 35		26690018200087
 finess:690000062	hopital	CH des Monts du Lyonnais - Saint Laurent de Chamousset	CH des Monts du Lyonnais	270 Che de l'Hopital	69930	St Laurent de Chamousset	45.74047	4.46711	04 74 01 66 66		20009390400049
-finess:690000088	hopital	Le Vinatier Psychiatrie Universitaire Lyon Metropole	CH le Vinatier	95 Bd Pinel	69678	Bron Cedex	45.74205	4.89414	04 37 91 55 55		26690008300012
+finess:690000088	hopital	Le Vinatier Psychiatrie Universitaire Lyon Metropole	CH le Vinatier	95 Bd Pinel	69678	Bron	45.74205	4.89414	04 37 91 55 55		26690008300012
 finess:690000096	hopital	Centre Hospitalier Specialise de Saint Cyr au Mont d'Or	Chs de Saint Cyr au Mont d'Or	R Jean-Baptiste Perret	69450	St Cyr au Mont d Or	45.81737	4.83517	04 72 42 19 19		26690019000015
 finess:690000245	hopital	Hopital de Fourviere	Hopital de Fourviere	10 R Roger Radisson	69005	Lyon	45.76091	4.82039	04 72 57 30 00		37983669500054
 finess:690000336	hopital	Clinique de l'Ouest Lyonnais	Clinique de l'Ouest Lyonnais	Pl de l'Eglise	69670	Vaugneray	45.73826	4.65738	04 78 16 80 80		77975102300010
 finess:690000393	handicap_enfants	Dispositif Integre ITEP (Ditep) la Paviere	Acolea  Amph - Medico Social	160 Che de l'Aerium	69440	Mornant	45.60685	4.67925	04 78 44 00 15		77971034200170
 finess:690000401	hopital	Centre Medical de l'Argentiere	Fondation Partage et Vie		69610	Aveize	45.68319	4.47655	04 74 26 41 41		43997564001218
-finess:690000427	hopital	Centre Medico-Chirurgical Readaptation les Massues	Croix Rouge Francaise	92 R Edmond Locard	69322	Lyon Cedex 05	45.75993	4.79666	04 72 38 48 58		77567227229842
+finess:690000427	hopital	Centre Medico-Chirurgical Readaptation les Massues	Croix Rouge Francaise	92 R Edmond Locard	69322	Lyon	45.75993	4.79666	04 72 38 48 58		77567227229842
 finess:690000625	hopital	Hopitaux Nord-Ouest de Tarare	CH de Tarare Grandris	6 Bd Garibaldi	69170	Tarare	45.88994	4.43712	04 74 05 46 46		26690023200080
 finess:690000773	hopital	Centre Hospitalier du Mont d'Or	CH du Mont d'Or	6 Che Notre Dame	69250	Albigny sur Saone	45.85944	4.83336	04 72 08 15 15		26690001800018
 finess:690001524	hopital	Centre Medical Germaine Revel	Fondation Germaine Revel	707 Rte de la Condamine	69440	Chabaniere	45.57953	4.64161	04 78 81 57 57		31625137000011
-finess:690002092	hopital	Clinique Notre Dame	Orsac	4 Pl Grandclement	69628	Villeurbanne Cedex	45.75813	4.88558	04 78 54 75 19		77554456201254
+finess:690002092	hopital	Clinique Notre Dame	Orsac	4 Pl Grandclement	69628	Villeurbanne	45.75813	4.88558	04 78 54 75 19		77554456201254
 finess:690003702	ehpad	EHPAD Irenee	SAS le Calme de l'Etang	28 R Saint Irenee	69690	Bessenay	45.78094	4.54586	04 74 70 88 67		39810366300017
 finess:690003777	ehpad	EHPAD Sergent Berthet	Omeris Reseau France	65 R Gorge de Loup	69009	Lyon	45.76885	4.80230	04 72 53 37 00		35322654100020
 finess:690003959	handicap_adultes	Foyer de Vie Henri Thomas	ADAPEI 69	3 Che Vieux	69500	Bron	45.73158	4.91900	04 72 37 03 28		77564828000284
@@ -784,8 +784,8 @@ finess:690007364	hopital	Long Sejour Hcl - Frederic Dugoujon	Hospices Civils de 
 finess:690007380	hopital	Long Sejour Hcl - Charpennes	Hospices Civils de Lyon	27 R Gabriel Peri	69100	Villeurbanne	45.77145	4.86448	04 72 43 20 00		26690027300779
 finess:690007422	ehpad	EHPAD les Archets	CH Nord Ouest Villefranche	30 Rte du Vieux Chateau	69380	Charnay	45.87482	4.66158	04 72 54 19 00		26690025700145
 finess:690007455	hopital	Long Sejour Hcl - Pierre Garraud	Hospices Civils de Lyon	136 R Commandant Charcot	69005	Lyon	45.74719	4.78964	04 72 16 80 01		26690027300795
-finess:690007539	hopital	Hopital Femme Mere Enfant - Hospices Civils de Lyon	Hospices Civils de Lyon	59 Bd Pinel	69677	Bron Cedex	45.74789	4.89720	08 25 08 25 69		26690027300969
-finess:690007679	domicile	Rhone Emplois Familiaux	Association  Rhone Emplois Familiaux	4 R des Bains	69263	Lyon Cedex 09	45.77348	4.80617	04 72 77 92 28		44399832300028
+finess:690007539	hopital	Hopital Femme Mere Enfant - Hospices Civils de Lyon	Hospices Civils de Lyon	59 Bd Pinel	69677	Bron	45.74789	4.89720	08 25 08 25 69		26690027300969
+finess:690007679	domicile	Rhone Emplois Familiaux	Association  Rhone Emplois Familiaux	4 R des Bains	69263	Lyon	45.77348	4.80617	04 72 77 92 28		44399832300028
 finess:690007729	domicile	Service de Soins Infirmiers a Domicile du Sud Ouest Lyonnais	Federation ADMR Rhone - Metropole Lyon	2 Rte de Lyon (au 2a)	69530	Brignais	45.67514	4.75875	04 78 37 80 45		45042081500026
 finess:690007869	hopital	Hj Adulte Champagne	Chs de Saint Cyr au Mont d'Or	1 Av de Montlouis	69410	Champagne au Mont d Or	45.79965	4.78662			
 finess:690007919	hopital	Cmp-Cattg-Hj Tassin	Fondation Arhm	3 Av General Brosset	69160	Tassin la Demi Lune	45.75780	4.77663			77986872800642
@@ -805,7 +805,7 @@ finess:690011499	handicap_adultes	Etablissement Accueil Medicalise les Cabornes	
 finess:690011978	ehpad	EHPAD Marcellin Champagnat- le Montet	Le Montet	9 R Francisque Darcieux	69230	St Genis Laval	45.69706	4.79784	04 78 56 31 53		39169939400014
 finess:690012489	domicile	SSIAD Irigny Pierre-Benite - SAD Aide Soin Sud-Ouest Metropole	Fondation Dispensaire General de Lyon	2 All de la Fibre Francaise	69540	Irigny	45.68839	4.82715	04 72 66 90 16		77986611000074
 finess:690012539	handicap_adultes	Foyer de Vie Claude Bernard	SAS Medica France	22 Gr Rue	69600	Oullins	45.71970	4.81050	04 72 98 90 16		34117411800826
-finess:690012828	handicap_enfants	S3as Cite Pellet	Adpep 69 Metropole de Lyon	32 R de France	69602	Villeurbanne Cedex	45.76542	4.88679	04 37 43 38 18		77990467100228
+finess:690012828	handicap_enfants	S3as Cite Pellet	Adpep 69 Metropole de Lyon	32 R de France	69602	Villeurbanne	45.76542	4.88679	04 37 43 38 18		77990467100228
 finess:690012869	handicap_enfants	S3as de Villeurbanne	Adpep 69 Metropole de Lyon	26 R de la Baisse	69100	Villeurbanne	45.76366	4.89260	04 37 43 39 19		77990467100244
 finess:690012968	ehpad	EHPAD Marius Bertrand	CCAS Lyon	14 R Hermann Sabran	69004	Lyon	45.78422	4.82313	04 72 00 35 70		26691006600700
 finess:690013339	handicap_enfants	SESSAD - Pole Autisme Emile Zola	Afg Autisme	2 Petite Rue de la Rize	69100	Villeurbanne	45.75977	4.88563	04 78 85 13 66		48390292000030
@@ -823,7 +823,7 @@ finess:690016118	handicap_adultes	Foyer de Vie la Cheneraie	CH des Monts du Lyon
 finess:690016159	handicap_adultes	Foyer de Vie Sans Souci	SAS les Jardins d Arcadie Exploitation	86 R du Dauphine	69003	Lyon	45.75292	4.87007	04 78 53 36 61		42813070200080
 finess:690016548	handicap_enfants	CAMSP - Arhm	Fondation Arhm	50 R de Marseille	69007	Lyon	45.75144	4.83964	04 37 28 60 65		77986872801038
 finess:690016589	handicap_adultes	EAM Adelaide Perrin	Association Hospitaliere Sainte Marie	16 R Guillaume Paradin	69002	Lyon	45.74833	4.82568	04 72 77 83 00		
-finess:690017488	handicap_adultes	Foyer d'Accueil Medicalise Maison des Aveugles	Fondation Gabriel-Francois Richard	1 R du Docteur Rafin	69337	Lyon Cedex 09	45.76526	4.81363	04 78 64 08 98		77992555100094
+finess:690017488	handicap_adultes	Foyer d'Accueil Medicalise Maison des Aveugles	Fondation Gabriel-Francois Richard	1 R du Docteur Rafin	69337	Lyon	45.76526	4.81363	04 78 64 08 98		77992555100094
 finess:690017538	handicap_adultes	Etablissement d'Accueil Medicalise Michel Eyssette	Alged	3 R du Repos	69360	St Symphorien d Ozon	45.62821	4.85392	04 78 02 52 02		77564323200132
 finess:690017629	handicap_adultes	Etablissement d'Accueil Médicalisé la Rose des Sables	ADAPEI 69	362 Av Jean Goujon	69620	Val d Oingt	45.92327	4.58866	04 78 25 98 00		77564828000607
 finess:690017868	handicap_adultes	Accueil de Jour de Villefranche	Agivr	216 R Francois Giraud	69400	Villefranche sur Saone	45.98575	4.71199	04 74 07 87 55		77564500500155
@@ -846,7 +846,7 @@ finess:690022769	handicap_enfants	SESSAD Prelude	Itinova	2 Av Galline	69100	Vill
 finess:690022835	ehpad	EHPAD Camille Claudel	CCAS Villeurbanne	12 R Charles Montaland	69100	Villeurbanne	45.76395	4.88173	04 72 65 94 23		26691018100244
 finess:690022868	handicap_enfants	Centre Action Médico-Sociale Précoce Polyvalent Champvert	ADAPEI 69	231 Av Barthelemy Buyer	69005	Lyon	45.76406	4.78794	04 78 57 56 55		77564828000656
 finess:690022959	hopital	Hopital Prive Natecia	Hopital Prive Natecia	22 Av Rockefeller	69008	Lyon	45.74153	4.88364	08 26 96 99 99		34838433000034
-finess:690023015	ehpad	EHPAD la Solidage	Hopital les Portes du Sud	Av du 11 Novembre 1918	69694	Venissieux Cedex	45.68859	4.86332	04 72 89 80 25		
+finess:690023015	ehpad	EHPAD la Solidage	Hopital les Portes du Sud	Av du 11 Novembre 1918	69694	Venissieux	45.68859	4.86332	04 72 89 80 25		
 finess:690023049	handicap_adultes	Foyer d'Accueil Medicalise le Village de Sesame	Association Sesame Autisme Rhone Alpes	11 Che la Font	69510	Messimy	45.69768	4.67896	04 72 98 31 81		40881470500070
 finess:690023072	hopital	Pharmacie Centrale - Hospices Civils de Lyon	Hospices Civils de Lyon	57 R F Darcieux	69230	St Genis Laval	45.69904	4.80555	04 78 86 33 90		26690027300720
 finess:690023411	hopital	Hopital Prive Jean Mermoz	Hopital Prive Jean Mermoz	55 Av Jean Mermoz	69008	Lyon	45.73446	4.87588	08 26 30 69 69		77813787700081
@@ -998,7 +998,7 @@ finess:690030549	handicap_adultes	FAM l'Oree des Balmes	ADAPEI 69	106 Che de la 
 finess:690030598	handicap_adultes	Etablissement d'Accueil Médicalisé la Providence	Alged	49 R du 18 Mars 1852	69009	Lyon	45.78045	4.80573	04 72 53 62 80		77564323200116
 finess:690030630	hopital	Hj Adulte Tarare	Chs de Saint Cyr au Mont d'Or	46 R Gaston Salet	69170	Tarare	45.89718	4.43064	04 74 63 01 11		26690019000395
 finess:690030648	hopital	Cmp Hdj Enfant - Jean Dechaume - Arhm	Fondation Arhm	165 Che du Grand Revoyet	69310	Oullins Pierre Benite	45.70348	4.80523			77986872800733
-finess:690030663	handicap_adultes	Etablissement d'Accueil Medicalise  Saint-Alban	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon Cedex 08	45.73526	4.88901	04 78 77 89 89		
+finess:690030663	handicap_adultes	Etablissement d'Accueil Medicalise  Saint-Alban	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon	45.73526	4.88901	04 78 77 89 89		
 finess:690030705	residence	Residence d'Accueil pour Personnes Agees les 4 Saisons	CCAS Bron	43 Av Pierre Brossolette	69500	Bron	45.74493	4.91895	04 72 81 69 90		26691023100080
 finess:690030838	hopital	Centre Gerontopsychiatrique de l'Ouest Lyonnais Cg-Ol	Clinique Mon Repos	206 Che du Ravatel	69210	L Arbresle	45.84128	4.61592	04 69 16 32 22		95650646300036
 finess:690030861	handicap_adultes	Foyer de Vie la Charmille	Odyneo	R Clair Logis	69390	Vernaison	45.65305	4.81665	08 21 20 42 05		
@@ -1035,12 +1035,12 @@ finess:690033758	hopital	Cemado	Fondation Arhm	22 R Victor Hugo	69200	Venissieux
 finess:690033824	protection	Accueil Familial Sai et Spi	Itinova	1 R des Mariniers	69420	Condrieu	45.45860	4.76898	04 74 56 82 60		77564661500283
 finess:690033865	handicap_enfants	SESSAD Anne-Marie Studle	Fondation Ove	50 R Pierre Morin	69400	Villefranche sur Saone	45.98718	4.71601	04 69 17 90 18		80125271900209
 finess:690033964	ehpad	EHPAD la Castellane	Groupe Acppa	9 R de la Republique	69140	Rillieux la Pape	45.82201	4.89879	04 72 88 78 10		32735516000430
-finess:690034103	handicap_adultes	Maison d'Accueil Specialise le Bosphore - Arhm	Fondation Arhm	310 Rte de Vienne	69356	Lyon Cedex 08	45.72138	4.85413	04 37 90 11 21		77986872800964
+finess:690034103	handicap_adultes	Maison d'Accueil Specialise le Bosphore - Arhm	Fondation Arhm	310 Rte de Vienne	69356	Lyon	45.72138	4.85413	04 37 90 11 21		77986872800964
 finess:690034228	handicap_enfants	Dispositif Integre ITEP Georges Seguin	Fondation Ove	9 R de la Republique	69330	Meyzieu	45.76743	4.99372	04 72 07 42 00		80125271900134
 finess:690034251	ehpad	EHPAD les Magnolias	Groupe Acppa	306 R Bointon	69400	Villefranche sur Saone	45.99715	4.72097	04 74 02 36 90		32735516000554
 finess:690034293	handicap_enfants	Centre Action Médico-Sociale Précoce Tarare	Agivr	26 R de Belfort	69170	Tarare	45.89519	4.43802	04 74 63 33 32		77564500500171
 finess:690034335	handicap_adultes	Foyer de Vie les Tourrais de Craponne	Odyneo	2 R des Tourrais Parc Indiana	69290	Craponne	45.74353	4.72332	04 37 41 22 58		77564325700253
-finess:690034376	hopital	Hospices Civils de Lyon - Site Centre Leon Berard	Hospices Civils de Lyon	28 R Laennec	69373	Lyon Cedex 08	45.74140	4.87886			26690027300993
+finess:690034376	hopital	Hospices Civils de Lyon - Site Centre Leon Berard	Hospices Civils de Lyon	28 R Laennec	69373	Lyon	45.74140	4.87886			26690027300993
 finess:690034491	ehpad	EHPAD Paul Eluard	SAS les Jardins de Crecy	3 Che des Esses	69370	St Didier au Mont d Or	45.80160	4.80352	04 26 20 68 01		48231105700038
 finess:690034640	handicap_adultes	Grim Petit Caillou	Association Grim	20 R des Pierres Plantees	69001	Lyon	45.77325	4.83202	04 72 10 17 90		34086762100138
 finess:690034665	handicap_adultes	Foyer de Vie et Accueil de Jour - l'Arche a Lyon	L'Arche a Lyon	24 R du Professeur Sisley	69003	Lyon	45.75031	4.86842	04 37 91 21 15		35370711000030
@@ -1062,7 +1062,7 @@ finess:690036512	hopital	Hdj Adultes Boileau	CH le Vinatier	98 R Boileau	69006	L
 finess:690036918	handicap_adultes	Foyer Site Confluence	Association Hospitaliere Sainte Marie	55 R Denuziere	69002	Lyon	45.74313	4.81840	04 72 16 70 40		
 finess:690036926	handicap_enfants	Dime Teranga	Fondation Chantelise	7 Av Georges Clemenceau	69160	Tassin la Demi Lune	45.76285	4.77702	04 37 50 33 53		77639319100064
 finess:690036942	residence	Les Jardins des Vercheres	Sathonay les Vercheres	11 All des Maraichers	69580	Sathonay Village	45.83546	4.88021	04 37 64 73 00		51912093500027
-finess:690037171	hopital	Unite pour Malade Difficile	CH le Vinatier	95 Bd Pinel	69678	Bron Cedex	45.74205	4.89414			26690008300806
+finess:690037171	hopital	Unite pour Malade Difficile	CH le Vinatier	95 Bd Pinel	69678	Bron	45.74205	4.89414			26690008300806
 finess:690037247	hopital	Sterilisation Centrale des Dispositifs Medicaux - Hcl	Hospices Civils de Lyon	1060 R Nicephore Niepce	69800	St Priest	45.68058	4.96528			26690027301033
 finess:690038328	handicap_enfants	Ditep Clair'Joie	Itinova	128 Rte de Lozanne	69380	Dommartin	45.82683	4.69593	04 87 65 47 41		77564661500549
 finess:690038989	protection	Foyer A2	Prado Education	6 Av de la Gare	69660	Collonges au Mont d Or	45.83008	4.84626	04 72 29 24 39		77564974200449
@@ -1099,7 +1099,7 @@ finess:690041595	domicile	SAD O2 Lyon Monts d'Or	SARL O2 Lyon Monts d'Or	52 Av V
 finess:690041629	protection	Appartements Éducatifs Pomme d'Api	Fondation Ajd Maurice Gounon	14 R Richan	69004	Lyon	45.78018	4.83563			52247989800093
 finess:690041660	domicile	Age d'Or Services	Apc Services SARL	61 Av Garibaldi	69120	Vaulx en Velin	45.76786	4.93609	04 26 07 31 91		53140501700025
 finess:690041694	residence	Residence Seniors Chausse - Martel	CCAS Chaponost	14 R Jules Chausse	69630	Chaponost	45.70896	4.74392			
-finess:690041744	handicap_adultes	Accueil Temporaire la Providence	Alged	14 R de la Claire	69257	Lyon Cedex 09	45.78011	4.80647	04 72 53 62 80		
+finess:690041744	handicap_adultes	Accueil Temporaire la Providence	Alged	14 R de la Claire	69257	Lyon	45.78011	4.80647	04 72 53 62 80		
 finess:690041769	handicap_adultes	Club de Vaise	Amahc	15 Av Sidoine Apollinaire	69009	Lyon	45.77402	4.79506	04 78 83 49 55		
 finess:690041777	domicile	Saa Azae Villeurbanne	A2micile Lyon 2	41 R Francis de Pressense	69100	Villeurbanne	45.77186	4.87087	04 72 33 30 27		49005060600048
 finess:690041785	domicile	Saa Azae Lyon Ouest	A2micile Lyon 2	56 R Marietton	69009	Lyon	45.77587	4.80162	09 70 95 43 45		49005060600063
@@ -1120,7 +1120,7 @@ finess:690042148	domicile	SAAD Azae Mions - A2micile	Azae Lyon Centre - A2micile
 finess:690042163	handicap_adultes	Foyer l'Avant Scene Ste Foy les Lyon	Association la Sauvegarde 69	39 Av du General de Gaulle	69110	Ste Foy les Lyon	45.74161	4.79325	04 72 57 15 97		
 finess:690042171	ehpad	EHPAD les Jasmins	Groupe Acppa	28 Rue Guynemer	69500	Bron	45.74409	4.92177			32735516000737
 finess:690042262	handicap_enfants	SESSAD Simone Veil	Odyneo	19 R Emile Zola	69200	Venissieux	45.70260	4.88540	04 78 43 10 23		77564325700352
-finess:690042387	hopital	Eml Tep Cermep - Hospices Civils de Lyon	Hospices Civils de Lyon	59 Bd Pinel	69677	Bron Cedex	45.74789	4.89720			
+finess:690042387	hopital	Eml Tep Cermep - Hospices Civils de Lyon	Hospices Civils de Lyon	59 Bd Pinel	69677	Bron	45.74789	4.89720			
 finess:690042445	handicap_adultes	Domicile Collectif	Acolea  Amph - Medico Social	1 R de Bonnefond	69700	Givors	45.59358	4.77245	04 72 24 38 56		77971034200154
 finess:690042486	domicile	SAAD la Vie Plus Facile	SAS la Vie Plus Facile	84 Crs Gambetta	69007	Lyon	45.75214	4.85176	09 83 59 69 90		82132217900010
 finess:690042502	domicile	SAD les Fees Bleues	SAS les Fees Bleues	250 R Garibaldi	69003	Lyon	45.75533	4.85285			82795934700010
@@ -1145,7 +1145,7 @@ finess:690043609	protection	Acc. de Jour le Chalet des Enfants	Entr'Aide aux Iso
 finess:690043617	protection	Accueil de Jour St Vincent	Orsac	34 R Francisque Jomard	69600	Oullins	45.71572	4.79865	04 72 66 34 00		77554456200603
 finess:690043633	protection	St Vincent Service Majeurs	Orsac	34 R Francisque Jomard	69600	Oullins	45.71572	4.79865	04 72 66 34 00		77554456200603
 finess:690043641	protection	St Vincent Appartements Mineurs	Orsac	34 R Francisque Jomard	69600	Oullins	45.71572	4.79865	04 72 66 34 00		77554456200603
-finess:690043658	protection	Foyer les Cerisiers	Fondation Acolea	Che de Bernicot	69564	St Genis Laval Cedex	45.69379	4.77346	04 78 56 74 00		77564914800845
+finess:690043658	protection	Foyer les Cerisiers	Fondation Acolea	Che de Bernicot	69564	St Genis Laval	45.69379	4.77346	04 78 56 74 00		77564914800845
 finess:690043666	protection	Accueil de Jour Laurenfance	Association le Valdocco	55 Av du 8 Mai 1945	69160	Tassin la Demi Lune	45.76090	4.76483	04 78 25 29 19		40394455600014
 finess:690043674	protection	Placement Externalisé Jules Verne	Rayon Soleil de l'Enfance du Lyonnais	83-85 Rue Jules Verne	69800	St Priest	45.70288	4.97067	04 78 40 19 15		42160279800033
 finess:690043682	protection	Siaje Jeunes	Capso	14 Crs Lafayette	69003	Lyon	45.76350	4.84326	04 78 62 98 48		77564829800195
@@ -1371,7 +1371,7 @@ finess:690054424	domicile	SAAD Ovelia 69 Tassin	Sasu Ovelia 69	64 Av de la Repub
 finess:690054432	domicile	SAAD Ovelia 69 Lyon 8	Sasu Ovelia 69	24 R Chantal Sandrin	69008	Lyon	45.73368	4.85269			83039644600056
 finess:690054440	handicap_adultes	Ariane 2	Agivr	98 Bd Salengro	69400	Villefranche sur Saone	45.99672	4.71614			
 finess:690054473	domicile	Youcare Villefranche	Youcare Villefranche (02)	119 R Michel Aulas	69400	Limas	45.97538	4.71623			82467024400014
-finess:690054523	handicap_adultes	Urtsa Gaia	Fondation Arhm	310 Rte de Vienne	69355	Lyon Cedex 08	45.72138	4.85413			77986872801293
+finess:690054523	handicap_adultes	Urtsa Gaia	Fondation Arhm	310 Rte de Vienne	69355	Lyon	45.72138	4.85413			77986872801293
 finess:690054572	domicile	SAAD Vdt Services	SARL Vdt Services	1 R Jean Courjon	69330	Meyzieu	45.77840	4.99448			95356688200015
 finess:690054606	protection	Appartements Foyer Tempo	Capso	13 R Emile Decorps	69100	Villeurbanne	45.75840	4.90007	04 78 62 96 25		77564829800252
 finess:690054648	domicile	SAAD les Templitudes Villeurbanne	SAS les Templitudes Villeurbanne	80 Av Galline	69100	Villeurbanne	45.77609	4.86994	06 07 62 91 96		91540832200021
@@ -1385,7 +1385,7 @@ finess:690054994	protection	Service Éducatif pour Majeurs Etrangers Isolés	Ent
 finess:690055009	protection	Accomp. & Hébergement Jeunes Majeurs	Entraide Protestante de Lyon	191 Av Saint Exupery	69007	Lyon	45.74843	4.84246	04 72 71 00 31		77986866000118
 finess:690055017	protection	Dispositif d'Hébergement et d'Accompagnement Jeunes Majeurs	Association le Valdocco	123 Mte de Choulans	69005	Lyon	45.75175	4.81665	06 80 99 43 48		40394455600154
 finess:690055025	domicile	Ain Domicile Services	Ain Domicile Services	64 R des Ecoles	69730	Genay	45.89784	4.84043			34419368500056
-finess:690055033	protection	Dispositifs d'Accueil et Relais	Fondation Acolea	12 R Montbrillant	69416	Lyon Cedex 03	45.74992	4.87024	04 78 74 00 56		77564914800753
+finess:690055033	protection	Dispositifs d'Accueil et Relais	Fondation Acolea	12 R Montbrillant	69416	Lyon	45.74992	4.87024	04 78 74 00 56		77564914800753
 finess:690055223	protection	Service Mna 69	Entraide Pierre Valdo Siege	100 R des Fougeres	69009	Lyon	45.77983	4.79497			
 finess:690055231	protection	Dispositif Hbgt et Acc. Jeunes Majeurs	Entraide Pierre Valdo Siege	100 R des Fougeres	69009	Lyon	45.77983	4.79497			
 finess:690055496	domicile	O2 Brignais	SARL O2 Brignais	99 Av Marechal de Saxe	69003	Lyon	45.75968	4.84595			49758974700045
@@ -1430,18 +1430,18 @@ finess:690058037	domicile	SAS Amelis Domicile Services	SAS Amelis Domicile Servi
 finess:690058045	domicile	Alterite Aide Home	Alterite Aide Home	40 R du Dauphine	69003	Lyon	45.75207	4.86576	06 15 16 07 77		50889372400049
 finess:690058052	domicile	L'As de Coeur Lyon Est	SARL l'As de Coeur Lyon Est	33 R du 11 Novembre 1918	69800	St Priest	45.69804	4.92757	06 23 33 22 38		89372408800032
 finess:690780028	protection	Hameau d'Enfants les Angelieres	Btp Residences Medico-Sociales	34 Rte de Saint-Romain	69450	St Cyr au Mont d Or	45.81372	4.82680	04 72 53 22 90		48841184400035
-finess:690780143	hopital	Centre Hospitalier Saint Jean de Dieu - Arhm	Fondation Arhm	290 Rte de Vienne	69373	Lyon Cedex 08	45.72466	4.85387	04 37 90 10 10		77986872800030
+finess:690780143	hopital	Centre Hospitalier Saint Jean de Dieu - Arhm	Fondation Arhm	290 Rte de Vienne	69373	Lyon	45.72466	4.85387	04 37 90 10 10		77986872800030
 finess:690780150	hopital	Hopital de l'Arbresle le Ravatel	Hopital de l'Arbresle le Ravatel	206 Che du Ravatel	69210	L Arbresle	45.84128	4.61592	04 74 01 68 68		77965598400010
 finess:690780358	hopital	Clinique du Val d'Ouest Vendome	SA Clinique du Val d'Ouest-Vendome	39 Che de la Vernique	69130	Ecully	45.76928	4.78444	04 72 19 32 00		39272120500012
 finess:690780366	hopital	Clinique Medico-Chirurgicale Charcot	Clinique Medico-Chirurgicale Charcot	51 R Commandant Charcot	69110	Ste Foy les Lyon	45.75014	4.79757	04 72 32 68 68		96250383500010
 finess:690780390	hopital	Polyclinique Lyon Nord	Polyclinique Lyon Nord	65 R des Contamines	69140	Rillieux la Pape	45.82015	4.88718	04 72 01 42 29		84475067900020
-finess:690780416	hopital	Groupement Hospitalier Mutualiste les Portes du Sud	Umg des Etablissements du Grand Lyon	2 Av du 11 Novembre 1918	69694	Venissieux Cedex	45.68867	4.86549	04 72 89 80 00		43778830000055
+finess:690780416	hopital	Groupement Hospitalier Mutualiste les Portes du Sud	Umg des Etablissements du Grand Lyon	2 Av du 11 Novembre 1918	69694	Venissieux	45.68867	4.86549	04 72 89 80 00		43778830000055
 finess:690780481	hopital	Clinique le Balcon Lyonnais	SAS KORIAN Sante	1 Che des Hauts du Bois	69110	Ste Foy les Lyon	45.73850	4.78695	09 86 00 24 10		65552024500128
 finess:690780507	hopital	Clinique Medicale de Champvert	SAS Clinique de Champvert	71 R Benoist Mary	69005	Lyon	45.75916	4.80520	04 72 57 20 00		95750314700010
 finess:690780515	hopital	Clinique Villa des Roses	Clinique Villa des Roses	62 R Commandant Charcot	69005	Lyon	45.75280	4.80372	04 78 15 00 00		31219351900013
 finess:690780523	hopital	Clinique la Chavannerie	SAS Clinique la Chavannerie	19 R Favre Garin	69630	Chaponost	45.71197	4.74948	04 78 16 00 30		95550430300012
 finess:690780531	hopital	Clinique Medicale Mon Repos	Clinique Mon Repos	11 Che de la Vernique	69130	Ecully	45.77134	4.78385	04 72 18 72 90		95650646300010
-finess:690780648	hopital	Clinique de la Sauvegarde	Clinique de la Sauvegarde	480 Av David Ben Gourion	69337	Lyon Cedex 09	45.78793	4.78761	04 72 17 26 26		50967400800024
+finess:690780648	hopital	Clinique de la Sauvegarde	Clinique de la Sauvegarde	480 Av David Ben Gourion	69337	Lyon	45.78793	4.78761	04 72 17 26 26		50967400800024
 finess:690780655	hopital	Hopital Prive de l'Est Lyonnais (Hpel)	Hopital Prive de l'Est Lyonnais (Hpel)	140 R Andre Lwoff	69800	St Priest	45.71722	4.92596	04 37 54 40 75		97150259600028
 finess:690780663	hopital	Clinique Trenel	SA Clinique Trenel	575 R du Docteur Trenel	69560	Ste Colombe	45.51957	4.86187	08 26 28 72 72		77972575300015
 finess:690781026	hopital	SSR Val Rosay	Ugecam Rhone-Alpes	37 Che Ferrand	69370	St Didier au Mont d Or	45.79966	4.80941	04 72 53 20 20		42462022700191
@@ -1451,11 +1451,11 @@ finess:690781083	handicap_enfants	IME Edouard Seguin	Itinova	2 Pl Sainte-Anne	69
 finess:690781109	handicap_enfants	Dispositif Institut Medico-Educatif l'Esperelle	ADAPEI 69	82 R Coste	69300	Caluire et Cuire	45.78847	4.83490	04 78 29 22 76		77564828000789
 finess:690781125	handicap_enfants	Institut de Reeducation Psychotherapique la Cristallerie	Adpep 69 Metropole de Lyon	1 R Delaune	69700	Givors	45.59721	4.77234	04 72 49 26 99		77990467100350
 finess:690781133	handicap_enfants	Dispositif Integre du Centre d'Education Motrice Jean-Marie Arnion	Odyneo	2023 Rte des Bois	69380	Dommartin	45.83726	4.71095	04 78 43 58 00		77564325700048
-finess:690781141	handicap_enfants	Centre d'Education Motrice F.Gabriel-Francois Richard	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon Cedex 08	45.73526	4.88901	04 78 77 89 89		77992555100011
+finess:690781141	handicap_enfants	Centre d'Education Motrice F.Gabriel-Francois Richard	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon	45.73526	4.88901	04 78 77 89 89		77992555100011
 finess:690781166	handicap_enfants	Diem Judith Surgot	Odyneo	3 Che des Cytises	69340	Francheville	45.75106	4.77071	04 78 34 32 83		77564325700170
 finess:690781190	handicap_enfants	Dime la Cerisaie	Association la Sauvegarde 69	5 Che de la Cerisaie	69690	Bessenay	45.78046	4.55037	04 74 72 88 00		77564749800283
 finess:690781224	handicap_enfants	Dime le Bouquet	ADAPEI 69	2 R Louis Bouquet	69009	Lyon	45.79400	4.82056	04 72 19 89 40		77564828000029
-finess:690781240	handicap_adultes	ESAT Denis Cordonnier - Arhm	Fondation Arhm	16 Che des Cuers	69572	Dardilly Cedex	45.79818	4.76772	04 78 66 43 80		77986872800055
+finess:690781240	handicap_adultes	ESAT Denis Cordonnier - Arhm	Fondation Arhm	16 Che des Cuers	69572	Dardilly	45.79818	4.76772	04 78 66 43 80		77986872800055
 finess:690781257	handicap_enfants	Institut Medico-Educatif l'Oiseau Blanc	ADAPEI 69	50 R Nungesser	69150	Decines Charpieu	45.77127	4.94461	04 78 49 06 75		77564828000037
 finess:690781265	handicap_enfants	Diem Henri Gormand	Itinova	95 Bd Pinel	69500	Bron	45.74205	4.89414	04 37 91 53 40		77564661500069
 finess:690781273	handicap_enfants	Dispositif Integre (Ditep les Eaux Vives)	Acolea  Amph - Medico Social	13 R Pierre Semard	69520	Grigny	45.61383	4.79875	04 78 73 05 69		77971034200188
@@ -1467,7 +1467,7 @@ finess:690781521	ehpad	EHPAD du Bon Secours de Troyes	Asso. Notre Dame Bon Secou
 finess:690781604	ehpad	EHPAD Ma Demeure	Assoc. Ma Demeure, Philomene Magnin	14 R Maurice Flandin	69003	Lyon	45.76262	4.86282	04 72 91 25 00		81054752100015
 finess:690781745	hopital	Clinique Saint Vincent de Paul Lyon	Clinique Saint Vincent de Paul	69 Bd Pinel	69500	Bron	45.74636	4.89643	04 78 00 86 13		97050034400019
 finess:690781786	ehpad	EHPAD de la Salette-Bully	Maison de la Salette-Bully	Che du Pilon	69210	Bully	45.85478	4.57227	04 74 01 00 59		77966932400013
-finess:690782081	hopital	Centre de Sante Mentale Hj Mgen	Vyv3 Auvergne-Rhone-Alpes	44 R Feuillat	69424	Lyon Cedex 03	45.74947	4.87554	04 72 11 30 11		
+finess:690782081	hopital	Centre de Sante Mentale Hj Mgen	Vyv3 Auvergne-Rhone-Alpes	44 R Feuillat	69424	Lyon	45.74947	4.87554	04 72 11 30 11		
 finess:690782305	handicap_enfants	Dime les Grillons	Agivr	126 R Gantillon	69400	Villefranche sur Saone	45.99217	4.72150	04 74 68 06 74		77564500500015
 finess:690782313	handicap_enfants	Dime Jean Fayard	Fondation Ove	257 R Route de Montclair	69480	Pommiers	45.95583	4.69607	04 74 71 22 38		80125271900282
 finess:690782545	handicap_enfants	Dime Jean Jacques Rousseau	Fondation Ove	99 Av Martyrs de la Resistance	69200	Venissieux	45.69047	4.86665	04 78 70 11 55		80125271900324
@@ -1483,14 +1483,14 @@ finess:690782982	ehpad	EHPAD Public de Mornant	EHPAD Public de Mornant	12 Av de 
 finess:690782990	ehpad	EHPAD Jean Villard	Maison de Retraite Jean Villard	229 Che des Presles	69290	Pollionnay	45.76221	4.65879	04 78 48 11 75		26690028100038
 finess:690783071	protection	Maison d'Enfants Plein Soleil	Rayon Soleil de l'Enfance du Lyonnais	1 Av des Avoraux	69250	Albigny sur Saone	45.87455	4.83024	04 78 91 32 29		42160279800025
 finess:690783105	protection	Maison d'Enfants Clair Matin	Rayon Soleil de l'Enfance du Lyonnais	79 Rte de Bordeaux	69670	Vaugneray	45.73062	4.66717	04 78 45 80 09		42160279800017
-finess:690783154	hopital	Hopital Edouard Herriot - Hospices Civils de Lyon	Hospices Civils de Lyon	5 Pl d'Arsonval	69437	Lyon Cedex 03	45.74340	4.87997	04 72 11 73 11		26690027300217
+finess:690783154	hopital	Hopital Edouard Herriot - Hospices Civils de Lyon	Hospices Civils de Lyon	5 Pl d'Arsonval	69437	Lyon	45.74340	4.87997	04 72 11 73 11		26690027300217
 finess:690783162	handicap_adultes	ESAT Odyneo Henri Castilla	Odyneo	275 R Victor Schoelcher	69009	Lyon	45.78883	4.79662	04 78 35 11 01		77564325700121
 finess:690784079	protection	Foyer-Chalets a.J.d.	Fondation Ajd Maurice Gounon	3 Mte du Petit Versailles	69300	Caluire et Cuire	45.78890	4.85284	04 78 23 96 56		52247989800028
 finess:690784137	hopital	Hopital Lyon Sud - Hospices Civils de Lyon	Hospices Civils de Lyon	165 Che du Grand Revoyet	69310	Oullins Pierre Benite	45.70348	4.80523	04 78 86 18 01		26690027300324
-finess:690784152	hopital	Hopital Croix-Rousse - Hospices Civils de Lyon	Hospices Civils de Lyon	103 Gr de la Croix Rousse	69317	Lyon Cedex 04	45.78181	4.83269	04 72 07 15 07		26690027300100
-finess:690784178	hopital	Hopital Pierre Wertheimer - Hospices Civils de Lyon	Hospices Civils de Lyon	59 Bd Pinel	69677	Bron Cedex	45.74789	4.89720	08 25 08 25 69		26690027300910
-finess:690784186	hopital	Hopital Louis Pradel - Hospices Civils de Lyon	Hospices Civils de Lyon	28 Av Doyen Lepine	69677	Bron Cedex	45.74831	4.90325	04 72 11 80 17		26690027300977
-finess:690784194	hopital	Hopital des Charpennes - Hospices Civils de Lyon	Hospices Civils de Lyon	27 R Gabriel Peri	69603	Villeurbanne Cedex	45.77145	4.86448	04 72 43 20 05		26690027300159
+finess:690784152	hopital	Hopital Croix-Rousse - Hospices Civils de Lyon	Hospices Civils de Lyon	103 Gr de la Croix Rousse	69317	Lyon	45.78181	4.83269	04 72 07 15 07		26690027300100
+finess:690784178	hopital	Hopital Pierre Wertheimer - Hospices Civils de Lyon	Hospices Civils de Lyon	59 Bd Pinel	69677	Bron	45.74789	4.89720	08 25 08 25 69		26690027300910
+finess:690784186	hopital	Hopital Louis Pradel - Hospices Civils de Lyon	Hospices Civils de Lyon	28 Av Doyen Lepine	69677	Bron	45.74831	4.90325	04 72 11 80 17		26690027300977
+finess:690784194	hopital	Hopital des Charpennes - Hospices Civils de Lyon	Hospices Civils de Lyon	27 R Gabriel Peri	69603	Villeurbanne	45.77145	4.86448	04 72 43 20 05		26690027300159
 finess:690784202	hopital	Hopital Henry Gabrielle - Hospices Civils de Lyon	Hospices Civils de Lyon	20 Rte de Vourles	69230	St Genis Laval	45.68979	4.79274	04 78 86 50 01		26690027300365
 finess:690784392	handicap_enfants	Ditep les Liserons	Fondation Chantelise	78 Grande Rue	69440	St Laurent d Agny	45.64173	4.68662	04 78 48 38 90		77639319100049
 finess:690784400	handicap_enfants	Dime Denise Clere	Acolea  Amph - Medico Social	81 Che de la Marconniere	69440	Mornant	45.60767	4.67806	04 78 44 14 22		77971034200014
@@ -1498,7 +1498,7 @@ finess:690785423	ehpad	EHPAD Chateau de Messimieux	EHPAD Michel Lamy	12 Pl des F
 finess:690785431	ehpad	EHPAD le Manoir	Foyer des Tilleuls	19 R Capitaine Ferber	69300	Caluire et Cuire	45.79023	4.82698	04 78 29 34 98		77564873600038
 finess:690785449	ehpad	EHPAD de la Rochette	Groupe Acppa	71 R de la Saone	69300	Caluire et Cuire	45.78943	4.82677	04 78 29 35 21		
 finess:690785464	ehpad	EHPAD Dorothee Petit	Itinova	44 R de la Fondation	69540	Irigny	45.66879	4.81646	04 72 30 81 00		77564661500671
-finess:690785498	ehpad	EHPAD Saint-Camille	Assoc. Hosp. de Saint-Camille	96 R du Cdt Charcot	69322	Lyon Cedex 05	45.75005	4.79682	04 78 25 19 54		77988284400011
+finess:690785498	ehpad	EHPAD Saint-Camille	Assoc. Hosp. de Saint-Camille	96 R du Cdt Charcot	69322	Lyon	45.75005	4.79682	04 78 25 19 54		77988284400011
 finess:690785514	ehpad	EHPAD les Girondines	Foyer-Residence Rhodanien des Aveugles	16 All Eugenie Niboyet	69007	Lyon	45.73956	4.83446	04 72 76 85 20		77991782200032
 finess:690785522	ehpad	EHPAD Albert Morlot	Association Protestante Dethel	2 R Copernic	69150	Decines Charpieu	45.76764	4.94094	04 78 83 68 17		77974748400037
 finess:690785548	ehpad	EHPAD St-Francois-d'Assise	M. de R. St-Francois-d'Assise	Le Trouilly	69170	St Clement sur Valsonne	45.92478	4.45373	04 74 05 12 02		77972540700018
@@ -1513,9 +1513,9 @@ finess:690785647	ehpad	EHPAD Saint-Raphael	Association Habitat et Humanisme Soin
 finess:690785662	ehpad	Etablissement pour Personnes Âgees Dépendanteslouise-Thérèse	Itinova	10 R Edouard Payen	69130	Ecully	45.77524	4.77679	04 72 86 15 86		77564661500705
 finess:690785670	ehpad	EHPAD la Passerelle	Agmrl	15 Pas des Rameaux	69590	Larajasse	45.61447	4.49962	04 78 44 38 44		32572202300018
 finess:690785688	ehpad	EHPAD Saint-Charles	Association Habitat et Humanisme Soin	14 R Maisiat	69001	Lyon	45.77099	4.81932	04 72 10 98 50		42157582000053
-finess:690785712	ehpad	EHPAD Maison de Jeanne	Association la Compassion	10 R Gandoliere	69425	Lyon Cedex 03	45.76043	4.86539	04 78 54 21 60		38286437900435
+finess:690785712	ehpad	EHPAD Maison de Jeanne	Association la Compassion	10 R Gandoliere	69425	Lyon	45.76043	4.86539	04 78 54 21 60		38286437900435
 finess:690785720	residence	Maison d'Accueil la Providence	Assoc. Maison d'Accueil la Providence	13 R Bony	69004	Lyon	45.77362	4.81905	04 78 29 89 17		51902713000011
-finess:690785738	ehpad	EHPAD Ma Maison Lyon 4	Ass.Petites Soeurs des Pauvres Lyon 4	83 R Jacques-Louis Henon	69316	Lyon Cedex 04	45.77951	4.82249	04 72 10 60 80		34101758000018
+finess:690785738	ehpad	EHPAD Ma Maison Lyon 4	Ass.Petites Soeurs des Pauvres Lyon 4	83 R Jacques-Louis Henon	69316	Lyon	45.77951	4.82249	04 72 10 60 80		34101758000018
 finess:690785779	ehpad	EHPAD Cardinal Maurin	Itinova	45 R Fleury	69600	Oullins	45.71385	4.81090	04 78 51 31 50		77564661500697
 finess:690785787	ehpad	EHPAD Bon Secours	Association Habitat et Humanisme Soin	15 R du General Brosset	69140	Rillieux la Pape	45.81996	4.89650	04 72 01 43 43		42157582000319
 finess:690785811	ehpad	EHPAD Saint-Joseph	Maison Saint-Joseph de Vernaison	26 Pl du Bourg	69390	Vernaison	45.64542	4.81138	04 72 30 50 10		39881128100011
@@ -1527,7 +1527,7 @@ finess:690785886	protection	L'Auvent	Alynea	7 Crs Verdun Gensoul	69002	Lyon	45.7
 finess:690786165	protection	Les Tilleuls - Lieu Accueil	Capso	41 R Carnot	69200	Venissieux	45.70232	4.88120	04 72 50 44 17		77564829800062
 finess:690786173	protection	MECS les Peupliers	Fondation Acolea	156 Crs Tolstoi	69100	Villeurbanne	45.75989	4.88629	04 78 84 56 87		77564914800118
 finess:690786215	handicap_enfants	Ditep le Prado	Prado Education	109 R Joliot Curie	69005	Lyon	45.75439	4.78496	04 72 38 83 70		77564974200340
-finess:690786264	protection	Centre d'Enseignement Prof. et d'Accueil des Jeunes	Fondation Acolea	Che de Bernicot	69564	St Genis Laval Cedex	45.69379	4.77346	04 78 56 74 00		77564914800100
+finess:690786264	protection	Centre d'Enseignement Prof. et d'Accueil des Jeunes	Fondation Acolea	Che de Bernicot	69564	St Genis Laval	45.69379	4.77346	04 78 56 74 00		77564914800100
 finess:690786298	protection	MECS les Alizes	Prado Education	3 Rte Neuve	69270	St Romain au Mont d Or	45.83894	4.82664	04 72 42 11 60		77564974200142
 finess:690786314	protection	Foyer de Jeunes Filles les Glycines	Prado Education	21 Che de la Pomme	69160	Tassin la Demi Lune	45.76012	4.78187	04 78 25 09 78		77564974200167
 finess:690786330	handicap_adultes	ESAT Saint Leonard	Oeuvre de Saint Leonard	3 R Aristide Briand	69270	Couzon au Mont d Or	45.85272	4.83064	04 78 22 25 51		77968627800085
@@ -1537,12 +1537,12 @@ finess:690786389	handicap_adultes	Sol'Act ESAT de l'Agivr	Agivr	56 Imp Edison	69
 finess:690786397	handicap_adultes	Residence Vauxrenard (Fh)	Agivr	495 R Vauxrenard	69400	Villefranche sur Saone	45.99794	4.71279	04 74 65 40 43		77564500500031
 finess:690786405	handicap_adultes	Foyer d'Hebergement Ile Barbe	Alged	14 Mte des Forts	69300	Caluire et Cuire	45.79439	4.83063	04 72 98 20 40		77564323200033
 finess:690786413	handicap_adultes	Foyer d'Hebergement le Verger	ADAPEI 69	84 R Coste	69300	Caluire et Cuire	45.78860	4.83497	04 78 29 23 95		77564828000052
-finess:690786421	handicap_adultes	Foyer le Grand Large	ADAPEI 69	216 R Simonetti	69154	Decines Charpieu Cedex	45.76835	4.95697	04 78 49 01 09		77564828000300
+finess:690786421	handicap_adultes	Foyer le Grand Large	ADAPEI 69	216 R Simonetti	69154	Decines Charpieu	45.76835	4.95697	04 78 49 01 09		77564828000300
 finess:690786447	handicap_adultes	Plateforme Via-Psy Ouest Rhodanien	Association la Roche	59 R Etienne Thomassin	69170	Tarare	45.90013	4.43354	04 74 13 87 00		77972302200017
 finess:690786454	handicap_adultes	Foyer Site Ainay	Association Hospitaliere Sainte Marie	6 R Jarente	69002	Lyon	45.75426	4.82781	04 72 77 83 00		
 finess:690786470	handicap_adultes	Foyer Occupationnel la Providence Sainte-Elisabeth	Alged	49 R du 24 Mars 1852	69009	Lyon	45.78045	4.80573	04 72 53 62 80		77564323200116
-finess:690786488	handicap_adultes	Foyer de Vie Fondation Gabriel-Francois Richard	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon Cedex 08	45.73526	4.88901	04 78 77 89 89		
-finess:690786496	handicap_adultes	Etablissement d'Accueil Non Medicalise Villa Saint-Raphaël	Fondation Gabriel-Francois Richard	1 R du Docteur Raffin	69337	Lyon Cedex 09	45.76526	4.81363	04 72 20 54 06		
+finess:690786488	handicap_adultes	Foyer de Vie Fondation Gabriel-Francois Richard	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon	45.73526	4.88901	04 78 77 89 89		
+finess:690786496	handicap_adultes	Etablissement d'Accueil Non Medicalise Villa Saint-Raphaël	Fondation Gabriel-Francois Richard	1 R du Docteur Raffin	69337	Lyon	45.76526	4.81363	04 72 20 54 06		
 finess:690786520	handicap_adultes	Foyer d'Hebergement l'Etape	ADAPEI 69	35 Av Jean Jaures	69200	Venissieux	45.70128	4.88159	04 72 50 02 19		77564828000441
 finess:690786546	protection	Pôle Rhône /  le Mont du Lyonnais	Capso	15 Rte de Rontalon	69850	St Martin en Haut	45.65820	4.56582	04 78 48 63 10		77564829800112
 finess:690786561	protection	Maison d'Enfants la Croix du Sud	Assoc. du Centre Saint-Exupery	715 Che de Boulogne	69210	Bully	45.85938	4.57823	04 74 01 01 53		77564667200078
@@ -1560,7 +1560,7 @@ finess:690786769	protection	Maison d'Enfants Marie-Dominique	Fondation Acolea	86
 finess:690787213	handicap_adultes	Foyer d'Hebergement Odette Witkowska	Association Valentin Hauy	10 R Simon Jallade	69110	Ste Foy les Lyon	45.74686	4.77965	04 72 16 23 16		77566654800075
 finess:690787346	ehpad	EHPAD la Clairiere	CH de Tarare Grandris	Che du Vert Galant	69170	Tarare	45.89168	4.44041	04 74 05 46 46		26690023200072
 finess:690787429	hopital	Hopital Docteur Frederic Dugoujon - Hospices Civils de Lyon	Hospices Civils de Lyon	14 R Pasteur	69300	Caluire et Cuire	45.78669	4.83809	04 72 07 15 07		26690027300357
-finess:690787478	hopital	Hopital Pierre Garraud - Hospices Civils de Lyon	Hospices Civils de Lyon	136 R Commandant Charcot	69322	Lyon Cedex 05	45.74719	4.78964	04 72 16 80 02		26690027300316
+finess:690787478	hopital	Hopital Pierre Garraud - Hospices Civils de Lyon	Hospices Civils de Lyon	136 R Commandant Charcot	69322	Lyon	45.74719	4.78964	04 72 16 80 02		26690027300316
 finess:690787494	hopital	Service de Traitements Dentaires - Hospices Civils de Lyon	Hospices Civils de Lyon	6 Pl Deperet	69007	Lyon	45.75103	4.83909	04 72 41 39 54		26690027300274
 finess:690787536	protection	Etablissement du Port	Itinova	1 R des Mariniers	69420	Condrieu	45.45860	4.76898	04 74 56 82 60		77564661500143
 finess:690787627	handicap_enfants	Institut Medico-Educatif de Fourviere	Alged	3 R Roger Radisson	69005	Lyon	45.76086	4.82065	04 78 25 59 18		77564323200066
@@ -1615,7 +1615,7 @@ finess:690788922	residence	Residence la Californie	CCAS Oullins	37 Av de la Cali
 finess:690790332	ehpad	EHPAD Jean Borel	Groupe Acppa	244 R Mirwart	69620	Val d Oingt	45.91760	4.58300	04 74 71 63 37		32735516000513
 finess:690790340	ehpad	EHPAD Saint-Anne - Lyon 9eme	S.a. Residence Sainte-Anne	3 Av Douaumont	69009	Lyon	45.79169	4.81150	04 78 64 05 05		31837842900019
 finess:690790357	ehpad	Sainte-Marie la Colline - Centre de la Roseraie	Croix Rouge Francaise	45 R Edmond Locard	69005	Lyon	45.75961	4.80129	04 72 38 84 38		77567227230816
-finess:690790381	ehpad	EHPAD Monplaisir la Plaine	Association Habitat et Humanisme Soin	119 Av Paul Santy	69371	Lyon Cedex 08	45.72702	4.87923	04 78 78 17 17		42157582000350
+finess:690790381	ehpad	EHPAD Monplaisir la Plaine	Association Habitat et Humanisme Soin	119 Av Paul Santy	69371	Lyon	45.72702	4.87923	04 78 78 17 17		42157582000350
 finess:690790472	hopital	SSR la Maisonnee	Ugecam Rhone-Alpes	68 Av du Chater	69340	Francheville	45.74007	4.77267	04 72 16 22 00		42462022700068
 finess:690790563	handicap_enfants	SESSAD Alliance	ADAPEI 69	231 Av Barthelemy Buyer	69005	Lyon	45.76406	4.78794	04 78 25 16 39		77564828000482
 finess:690790571	handicap_enfants	Inst. d'Education Sensorielle les Primeveres	Inst Reg Sourds Aveugles de Marseille	6 Imp des Jardins	69009	Lyon	45.77986	4.79770	04 78 83 71 41		77555989100152
@@ -1634,7 +1634,7 @@ finess:690791207	handicap_adultes	Foyer d'Hebergement la Goutte d'Or	ADAPEI 69	2
 finess:690791272	handicap_adultes	Foyer d'Hebergement Anne Floriet	Odyneo	1 R Neyrard	69009	Lyon	45.77581	4.80281	04 72 17 10 00		77564325700121
 finess:690791306	handicap_adultes	Accueil de Jour Non Medicalise les Cedres	Agivr	124 R de la Cressonniere	69480	Anse	45.93390	4.71146	04 74 62 88 33		77564500500080
 finess:690791314	handicap_adultes	ESAT Alged Helene Rivet	Alged	81 R Gorge de Loup	69009	Lyon	45.76924	4.80028	04 78 47 18 03		77564323200140
-finess:690791322	handicap_adultes	Foyer d'Hebergement la Providence	Alged	14 R de la Claire	69257	Lyon Cedex 09	45.78011	4.80647	04 72 53 62 80		77564323200116
+finess:690791322	handicap_adultes	Foyer d'Hebergement la Providence	Alged	14 R de la Claire	69257	Lyon	45.78011	4.80647	04 72 53 62 80		77564323200116
 finess:690791330	handicap_adultes	ESAT Odette Witkowska	Association Valentin Hauy	12 R Simon Jallade	69110	Ste Foy les Lyon	45.74613	4.77962	04 72 16 23 16		77566654800075
 finess:690791348	handicap_adultes	ESAT Alged Robert Lafon	Alged	11 R Poizat	69100	Villeurbanne	45.75856	4.89331	04 72 91 23 30		77564323200082
 finess:690791355	handicap_adultes	Foyer d'Hebergement le Tremplin	Alged	20 Che de Beaunant	69230	St Genis Laval	45.70464	4.78255	04 78 56 52 65		77564323200074
@@ -1642,7 +1642,7 @@ finess:690791371	handicap_adultes	Foyer d'Hebergement Saint-Leonard	Oeuvre de Sa
 finess:690791389	handicap_adultes	Foyer de Lerine - Arhm	Fondation Arhm	16 Che des Cuers	69570	Dardilly	45.79818	4.76772	04 78 66 43 99		77986872800865
 finess:690791397	handicap_adultes	ESAT Gallieni Villeurbanne	S.a.P.a.R.	18 R Antonin Perrin	69100	Villeurbanne	45.75930	4.88488	04 72 65 55 00		77978614400047
 finess:690791413	handicap_adultes	Ecole Gallieni-Foyer d'Heberg.	S.a.P.a.R.	18 R Antonin Perrin	69100	Villeurbanne	45.75930	4.88488	04 72 65 55 00		77978614400039
-finess:690791421	handicap_adultes	Accueil de Jour Fondation Gabriel Francois Richard	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon Cedex 08	45.73526	4.88901	04 78 77 89 89		
+finess:690791421	handicap_adultes	Accueil de Jour Fondation Gabriel Francois Richard	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon	45.73526	4.88901	04 78 77 89 89		
 finess:690791751	residence	Residence Rinck	CCAS Lyon	21 R Delandine	69002	Lyon	45.74536	4.82616	04 78 42 77 82		26691006600718
 finess:690791801	domicile	Service Aide Accompagnement Éducatif et Social a Domicile - Adiham Cap Autonomie	Adiham	31 Crs Emile Zola	69100	Villeurbanne	45.77082	4.86537	04 72 43 96 79		77984790400033
 finess:690791934	handicap_adultes	ESAT Moulin a Vent	Fondation Gabriel-Francois Richard	22 R de Bourrelier	69190	St Fons	45.71080	4.85225	04 78 01 45 36		77992555100078
@@ -1660,7 +1660,7 @@ finess:690792866	domicile	Service d'Aide Menagere a Domicile pour Personnes Agee
 finess:690792890	domicile	Service de Repas a Domicile pour Personnes Agees	CCAS Givors	1 Pl Henri Barbusse	69700	Givors	45.58189	4.77392	04 72 49 18 90		26691005800012
 finess:690793294	handicap_adultes	Maison d'Accueil Specialise de Revolat Feyzin - Arhm	Fondation Arhm	3 Che sous le Fort	69320	Feyzin	45.67043	4.86154	04 78 70 66 03		77986872800063
 finess:690793336	protection	Foyer les Trois Planches	Fondation Ajd Maurice Gounon	St-Jean-la-Bussiere	69550	Amplepuis	45.97316	4.33146	04 74 89 05 03		52247989800069
-finess:690793468	hopital	Infirmerie Protestante	Ass.Hospitaliere Protestante  de Lyon	1 Che du Penthod	69641	Caluire et Cuire Cedex	45.78632	4.83445	04 72 00 72 00		43176808400011
+finess:690793468	hopital	Infirmerie Protestante	Ass.Hospitaliere Protestante  de Lyon	1 Che du Penthod	69641	Caluire et Cuire	45.78632	4.83445	04 72 00 72 00		43176808400011
 finess:690793583	ehpad	EHPAD Saint-Joseph	Clinique de l'Ouest Lyonnais	Pl de l'Eglise	69670	Vaugneray	45.73826	4.65738	04 78 16 81 81		77975102300036
 finess:690794508	domicile	SSIAD de Villefranche-sur-Saone	A.S.S.a.d. de Villefranche-sur-Saone	114 R de Belleville	69400	Villefranche sur Saone	45.99641	4.71919	04 74 62 04 38		32874620100040
 finess:690794771	handicap_enfants	CAMSP Defficience Sensorielle	Adpep 69 Metropole de Lyon	158 R du 4 Aout 1789	69100	Villeurbanne	45.76424	4.89188	04 78 37 57 47		77990467100293
@@ -1674,15 +1674,15 @@ finess:690794987	domicile	Publicadom - SAD Aide et Soins	GCSMS Publicadom	5 Av A
 finess:690794995	domicile	SAD Arcades Sante	Arcades Sante	17 R Rast Maupas	69001	Lyon	45.77312	4.83064	04 78 29 68 20		42201527100030
 finess:690795034	domicile	Service de Soins Infirmiers À Domicile Fdgl	Fondation Dispensaire General de Lyon	305 R Paul Bert	69003	Lyon	45.75635	4.87135	04 78 14 14 10		77986611000025
 finess:690795059	domicile	Service de Soins Infirmiers a Domicile le Parc	Cgcms	16 R d'Inkermann	69100	Villeurbanne	45.76887	4.86570	04 78 89 41 35		32437058400033
-finess:690795067	domicile	SSIAD de Villeurbanne CCAS - SAD Papavl Aide et Soins - CCAS Villeurbanne - Ovpar	CCAS Villeurbanne	56 R du 1er Mars 1943	69601	Villeurbanne Cedex	45.76604	4.88947	04 78 68 03 00		26691018100012
+finess:690795067	domicile	SSIAD de Villeurbanne CCAS - SAD Papavl Aide et Soins - CCAS Villeurbanne - Ovpar	CCAS Villeurbanne	56 R du 1er Mars 1943	69601	Villeurbanne	45.76604	4.88947	04 78 68 03 00		26691018100012
 finess:690795091	domicile	SSIAD Assi Lyon 8eme - Adiham Cap Autonomie	Services et Soins Infirmiers	121 R Professeur Beauvisage	69008	Lyon	45.72996	4.86975	04 78 00 14 16		40777141900030
 finess:690795265	domicile	SAD Oullins Entr'Aide	Oullins Entr'Aide	7 R Pierre-Joseph Martin	69600	Oullins	45.71397	4.80430	04 78 86 90 62		38314926700031
-finess:690795273	domicile	SAD Papavl Aide et Soins - CCAS Villeurbanne - Ovpar	P.a.P.a.V.l. Aide et Soins	325 R Maryse Bastie	69141	Rillieux la Pape Cedex	45.82743	4.91109	04 78 23 36 36		
+finess:690795273	domicile	SAD Papavl Aide et Soins - CCAS Villeurbanne - Ovpar	P.a.P.a.V.l. Aide et Soins	325 R Maryse Bastie	69141	Rillieux la Pape	45.82743	4.91109	04 78 23 36 36		
 finess:690795281	handicap_adultes	Foyer Therapeutique Bel Air	Acolea  Amph - Medico Social	28 Av Marcel Merieux	69290	St Genis les Ollieres	45.75952	4.72595	04 78 34 62 16		77971034200097
 finess:690795661	domicile	Service de Repas a Domicile pour Personnes Agees	Mairie de Saint Priest	Bd Edouard Herriot	69800	St Priest	45.69441	4.93799	04 78 20 81 50		
 finess:690795786	hopital	Hdj Adultes Lyon 8 Quadrille	CH le Vinatier	30 R Edouard Nieuport	69008	Lyon	45.73380	4.87623			26690008300988
 finess:690795810	ehpad	EHPAD Acppa Taluyers	Groupe Acppa	10 R Saint-Marc	69440	Taluyers	45.63668	4.72699	04 78 19 92 92		32735516000364
-finess:690795885	handicap_adultes	ESAT Industrie Service	Association Industrie-Service	645 R des Mercieres	69142	Rillieux la Pape Cedex	45.81573	4.87822	04 72 01 96 00		32020325000032
+finess:690795885	handicap_adultes	ESAT Industrie Service	Association Industrie-Service	645 R des Mercieres	69142	Rillieux la Pape	45.81573	4.87822	04 72 01 96 00		32020325000032
 finess:690795901	residence	Residence Chantegrillet	CCAS Francheville	7 Che de Chantegrillet	69340	Francheville	45.73839	4.77561	04 78 59 14 26		26691014000034
 finess:690795927	residence	Residence le Cep	Arcav	95 Av du Beaujolais	69400	Gleize	45.99556	4.70704	04 74 60 36 34		77976505600022
 finess:690795935	residence	Foyer-Residence la Madeleine	CCAS l'Arbresle	2 R de Lyon	69210	L Arbresle	45.83485	4.61892	04 74 26 93 93		26690040600031
@@ -1694,7 +1694,7 @@ finess:690796156	handicap_adultes	Domicile Collectif Tremplin	Sante Mentale et C
 finess:690796297	handicap_adultes	Pole Ouvert Accueil de Jour Henri Castilla	Odyneo	1 Che du Fort	69130	Ecully	45.78570	4.78655	04 72 17 10 00		77564325700121
 finess:690796305	protection	Pôle Rhône/ MECS Tournesol	Capso	217 R des Grillons	69400	Gleize	45.99761	4.70368	04 74 62 04 65		77564829800138
 finess:690796313	handicap_enfants	Centre d'Action Medico-Sociale Precoce pour Polyhandicapes	Federation des APAJH	18 R Ampere	69270	Fontaines sur Saone	45.82222	4.86409	04 78 23 60 68		78457968202001
-finess:690796537	handicap_enfants	Service de Soins et d'Education Specialisee a Domicile	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon Cedex 08	45.73526	4.88901	04 72 68 77 66		77992555100029
+finess:690796537	handicap_enfants	Service de Soins et d'Education Specialisee a Domicile	Fondation Gabriel-Francois Richard	104 R Laennec	69371	Lyon	45.73526	4.88901	04 72 68 77 66		77992555100029
 finess:690797527	ehpad	Residence les Collines Dorees	SAS Sgmr	2105 Rte de Bayere	69380	Charnay	45.87388	4.66376	04 78 47 96 60		42873621900323
 finess:690797618	ehpad	EHPAD Henri Vincenot	CCAS Villeurbanne	16 Av Dutrievoz	69100	Villeurbanne	45.77173	4.86166	04 78 03 67 67		26691018100210
 finess:690797790	residence	Residence le Clos Beausoleil	CCAS Sainte Foy les Lyon	10 R du Vingtain	69110	Ste Foy les Lyon	45.73709	4.80360	04 72 32 97 47		26691008200012
@@ -1706,7 +1706,7 @@ finess:690797964	handicap_adultes	Foyer le Reynard	Association la Sauvegarde 69	
 finess:690797972	ehpad	EHPAD CH Mdl - Saint Symphorien sur Coise	CH des Monts du Lyonnais	257 Av de la Liberation	69590	St Symphorien sur Coise	45.63428	4.45882	04 78 19 07 00		20009390400023
 finess:690798103	residence	Foyer-Soleil la Madeleine	CCAS l'Arbresle	9 R de Lyon	69210	L Arbresle	45.83482	4.61925	04 74 26 93 93		26690040600023
 finess:690798152	residence	Residence les Tamaris	CCAS Meyzieu	9 R de la Verpillere	69330	Meyzieu	45.76151	4.99692	04 78 31 61 55		26691019900097
-finess:690798186	residence	Residence Autonomie Maison de Jeanne	Association la Compassion	10 R Gandoliere	69425	Lyon Cedex 03	45.76043	4.86539	04 78 54 21 60		
+finess:690798186	residence	Residence Autonomie Maison de Jeanne	Association la Compassion	10 R Gandoliere	69425	Lyon	45.76043	4.86539	04 78 54 21 60		
 finess:690798202	domicile	SSIAD Anse Limonest	Federation ADMR Rhone - Metropole Lyon	18 Pl des Freres Fournet	69480	Anse	45.93516	4.72115	04 37 55 20 25		
 finess:690798285	residence	Residence les Oliviers	CCAS Saint Genis Laval	13 R Professeur Dufour	69230	St Genis Laval	45.68690	4.78787	04 72 39 93 51		26691013200049
 finess:690798301	handicap_adultes	Foyer d'Hebergement et de Readaptation Bellecombe	Association Sesame Autisme Rhone Alpes	75 R F Chanvillard	69630	Chaponost	45.70889	4.76093	04 78 16 01 60		40881470500047
@@ -1738,7 +1738,7 @@ finess:690801089	ehpad	EHPAD la Grande Charriere	SAS Grande Charriere	2 Rte de B
 finess:690801139	ehpad	EHPAD Vilanova	Acsh	310 R Nungesser et Coli	69960	Corbas	45.65626	4.90795	04 72 51 09 86		34794753300050
 finess:690801154	residence	Residence d'Hebergement Temporaire Charmanon	Petits Freres des Pauvres - Age	3 Grande Rue	69290	Grezieu la Varenne	45.74713	4.69329	04 78 44 83 33		44139367500083
 finess:690801196	handicap_adultes	Foyer le Pre Vert APAJH	Federation des APAJH	50 R Courteline	69100	Villeurbanne	45.77946	4.87976	04 72 44 05 66		78457968202845
-finess:690801402	ehpad	EHPAD Montvenoux	Association Residence Montvenoux	Rte de Saint-Clement	69173	Tarare Cedex	45.89970	4.43770	04 74 63 51 66		35027028600015
+finess:690801402	ehpad	EHPAD Montvenoux	Association Residence Montvenoux	Rte de Saint-Clement	69173	Tarare	45.89970	4.43770	04 74 63 51 66		35027028600015
 finess:690801428	ehpad	EHPAD Colline de la Soie	Groupe Acppa	107 R Henon	69004	Lyon	45.77900	4.82379	04 78 27 14 01		32735516000257
 finess:690801436	ehpad	EHPAD Blanqui	SCIC les Sinoplies	38 R Auguste Blanqui	69100	Villeurbanne	45.76166	4.88462	04 78 85 86 87		39246926800057
 finess:690801451	ehpad	EHPAD les Emeraudes	Agepa les Emeraudes	20 Av Docteur Serrulaz	69670	Vaugneray	45.73675	4.65998	04 78 45 90 00		38245355300010
@@ -1756,7 +1756,7 @@ finess:690801907	residence	EANM Residence Autonomie les Tilleuls	CCAS Pontcharra
 finess:690801923	handicap_adultes	Foyer de Vie pour Personnes Handicapées Vieillissantes et Ag	Association Residence Montvenoux	Le Bourg	69170	St Appolinaire	45.97594	4.42429	04 74 05 11 82		35027028600015
 finess:690801964	handicap_adultes	Pole Ouvert Fh Sphere	Odyneo	215 Av Charles de Gaulle	69160	Tassin la Demi Lune	45.75504	4.77119	04 72 04 51 36		77564325700444
 finess:690802046	ehpad	EHPAD le Charme des Sources	S.a.S. le Charme des Sources	41 R Andre Sabatier	69520	Grigny	45.61018	4.77870	04 72 24 16 56		35120594300019
-finess:690802061	hopital	Long Sejour de l'Hopital de l'Arbresle le Ravatel	Hopital de l'Arbresle le Ravatel	206 Che Ravatel	69593	L Arbresle Cedex	45.84201	4.61512	04 74 01 68 68		77965598400028
+finess:690802061	hopital	Long Sejour de l'Hopital de l'Arbresle le Ravatel	Hopital de l'Arbresle le Ravatel	206 Che Ravatel	69593	L Arbresle	45.84201	4.61512	04 74 01 68 68		77965598400028
 finess:690802111	ehpad	EHPAD Louise Coucheroux	CCAS Ecully	15 Rte de Champagne	69130	Ecully	45.78452	4.78209	04 78 33 56 42		26691003300064
 finess:690802137	handicap_adultes	Foyer de Vie pour Adultes Handicapes la Grande Maison	Odyneo	914 Rte de Lyon	69390	Vernaison	45.65469	4.81776	08 21 20 42 05		
 finess:690802160	ehpad	EHPAD Gambetta	SA Emeis - Siege Social	348 R Andre Philip	69007	Lyon	45.75091	4.85215	04 72 72 39 39		40125156600410
@@ -1790,9 +1790,9 @@ finess:690804273	handicap_adultes	Foyer Richard Lafont	Agivr	440 R Vauxrenard	69
 finess:690804463	handicap_adultes	Foyer d'Hebergement	Oeuvre de Saint Leonard	13 R Aristide Briand	69270	Couzon au Mont d Or	45.85093	4.83044	04 78 22 16 39		77968627800044
 finess:690804471	handicap_adultes	Foyer d'Hebergement de Neuville-sur-Saone	Oeuvre de Saint Leonard	16 Av Auguste Wissel	69250	Neuville sur Saone	45.87795	4.84467	04 72 08 93 44		77968627800051
 finess:690804497	handicap_adultes	Accueil de Jour Saint-Leonard	Oeuvre de Saint Leonard	1 R Chanoine Villion	69270	Couzon au Mont d Or	45.85206	4.82995	04 78 22 19 21		77968627800010
-finess:690805361	hopital	Centre Hospitalier Saint Joseph Saint Luc	Hopital St-Joseph St-Luc	20 Qu Claude Bernard	69365	Lyon Cedex 07	45.74979	4.83549	04 78 61 81 81		39055507600012
+finess:690805361	hopital	Centre Hospitalier Saint Joseph Saint Luc	Hopital St-Joseph St-Luc	20 Qu Claude Bernard	69365	Lyon	45.74979	4.83549	04 78 61 81 81		39055507600012
 finess:690805429	residence	Residence le Colombier	Assoc. Residence le Colombier	5 Pl Nicolas	69210	St Pierre la Palud	45.79183	4.61217	04 74 70 32 00		39850950500010
-finess:690805544	handicap_adultes	Maison d'Accueil Specialisee Maurice Beaujard	CH le Vinatier	95 Bd Pinel	69678	Bron Cedex	45.74205	4.89414	04 37 91 51 15		26690008300137
+finess:690805544	handicap_adultes	Maison d'Accueil Specialisee Maurice Beaujard	CH le Vinatier	95 Bd Pinel	69678	Bron	45.74205	4.89414	04 37 91 51 15		26690008300137
 finess:690805833	handicap_enfants	Dispositif Surdite	Fondation Ove	20 R Ducroize	69100	Villeurbanne	45.75849	4.89529	04 72 78 71 00		
 finess:690805841	domicile	SSIAD Decines Sante Plus - Adiham Cap Autonomie	Association Decines Sante Plus	19 R de la Republique	69150	Decines Charpieu	45.76973	4.95957	04 78 49 72 30		40799144700027
 finess:690805866	domicile	SAD Smd Lyon	Smd Lyon (Service Maintien a Domicile	18 R Enghien	69002	Lyon	45.75174	4.82606	04 72 07 60 09		77982738500054
@@ -1845,7 +1845,7 @@ mairie:06acc912-be6a-4722-ad09-f1fd1160ab0e	mairie	Mairie de Éveux		52 rue de l
 mairie:06f64036-ed29-420e-ae6f-75829bb7722d	mairie	Mairie de Saint-Julien-du-Pinet		25 place Étienne-Charbonnier	43200	Saint-Julien-du-Pinet	45.15131	4.03932	04 71 59 08 76	mairie.saintjuliendupinet@orange.fr	21430203600014
 mairie:07bf444e-2124-41f3-89cd-3a14a70cf7bd	mairie	Mairie de Bathernay		75 route de Saint-Donat	26260	Bathernay	45.18047	4.99570	04 75 45 64 14	accueil-mairie@bathernay.fr	21260028200017
 mairie:085753e9-a783-4305-9fa5-8f4456c33606	mairie	Mairie de Lozanne		15 route de Lyon	69380	Lozanne	45.85980	4.68198	04 78 43 71 74	contact@mairielozanne.fr	21690121500014
-mairie:085f6325-b25d-42fe-94a9-3dd950075d9c	mairie	Mairie de Vaulx-en-Velin		Place de la Nation	69120	Vaulx-en-Velin Cedex	45.77810	4.92071	04 72 04 80 80	communication@ville-vaulx-en-velin.fr	21690256900013
+mairie:085f6325-b25d-42fe-94a9-3dd950075d9c	mairie	Mairie de Vaulx-en-Velin		Place de la Nation	69120	Vaulx-en-Velin	45.77810	4.92071	04 72 04 80 80	communication@ville-vaulx-en-velin.fr	21690256900013
 mairie:09649fdc-6b87-4d13-9a55-22a5f6db2c77	mairie	Mairie de Chuyer		1 place de la Mairie	42410	Chuyer	45.45321	4.70387	04 74 87 84 71	mairie.chuyer@wanadoo.fr	21420064400018
 mairie:09cd643e-0aad-40b7-a53e-c2607dc5519c	mairie	Mairie de Saint-Just-la-Pendue		52 rue du 11-Novembre	42540	Saint-Just-la-Pendue	45.89270	4.24082	04 77 63 20 12	mairie@saintjustlapendue.fr	21420249100012
 mairie:0a1778cf-06d8-4df7-b11e-e9794ad85d14	mairie	Mairie de La Chapelle-de-Surieu		1 place de la Mairie	38150	La Chapelle-de-Surieu	45.39111	4.90959	04 74 84 44 40	mairie.lachapelledesurieu@entre-bievreetrhone.fr	21380077400019
@@ -1903,7 +1903,7 @@ mairie:1c16d015-02e6-41de-b26e-2234d34a41c6	mairie	Mairie de Arras-sur-Rhône		8
 mairie:1c253a16-0089-47f1-87c7-48883ae83584	mairie	Mairie de Lyon - 9e arrondissement		6 place du Marché	69009	Lyon	45.77400	4.80597	04 72 19 81 81	mairie9@mairie-lyon.fr	21690123102595
 mairie:1c2a7e13-61b6-4b15-9d9e-7fe8df25e237	mairie	Mairie de Limonest		225 avenue Général-de-Gaulle	69760	Limonest	45.83679	4.77178	04 72 52 57 00	contact@limonest.fr	21690116500011
 mairie:1ca16a79-cd1c-4f18-80fe-ad6c64593750	mairie	Mairie de Bussières		10 rue Thimonier	42510	Bussières	45.83704	4.26881	04 77 27 32 33	mairie@bussieres.fr	21420029700015
-mairie:1ca39e9a-dd27-490b-830e-16d7a265918f	mairie	Mairie de Villeurbanne		Place du Docteur-Lazare-Goujon	69601	Villeurbanne Cedex	45.76630	4.87966	04 78 03 67 67		21690266800013
+mairie:1ca39e9a-dd27-490b-830e-16d7a265918f	mairie	Mairie de Villeurbanne		Place du Docteur-Lazare-Goujon	69601	Villeurbanne	45.76630	4.87966	04 78 03 67 67		21690266800013
 mairie:1ca91cce-46e3-4a93-9abd-224f5402bfad	mairie	Mairie de Champagne		8 Place de la Mairie	07340	Champagne	45.27290	4.80010	04 75 34 20 49	mairie@champagne-ardeche.fr	21070051400016
 mairie:1cdfa991-59df-486c-83cb-c756fc35d2b0	mairie	Mairie de Charnas		70 place de la Mairie	07340	Charnas	45.33612	4.74487	04 75 34 06 90	mairie.charnas@wanadoo.fr	21070056300013
 mairie:1d2cbcdb-7ff0-477b-83bf-41e8fa191fd5	mairie	Mairie de Chagnon		72 place de la Fontaine-Disparue	42800	Chagnon	45.53448	4.55411	04 77 75 44 10	mairie@chagnon-42.fr	21420036200017
@@ -1936,7 +1936,7 @@ mairie:26c5edd8-073f-430b-9757-c4c2bac94587	mairie	Mairie de Chevinay		42 route 
 mairie:270d4760-d722-4105-8414-4a59c1fb08c0	mairie	Mairie de Saint-Sorlin-de-Vienne		90 montée de l'Église	38200	Saint-Sorlin-de-Vienne	45.46723	4.94276	04 74 57 80 15	mairie@stsorlindevienne.fr	21380459400017
 mairie:27cf9d5f-7ec8-450d-b2ae-5960d6da76ed	mairie	Mairie de Thurins		2 place Dugas	69510	Thurins	45.68220	4.63986	04 78 81 99 90	mairie@mairie-thurins.fr	21690249400014
 mairie:27fc5aa4-1795-41b8-ac94-9258dc6ba696	mairie	Mairie de Dième		10 route de Pepy	69170	Dième	45.91557	4.48781	04 74 05 12 90	mairie@dieme.com	21690075300015
-mairie:28123e1b-72b1-41cf-a4ad-959a1c3c12aa	mairie	Mairie de Lyon - 3e arrondissement		215 rue Duguesclin	69423	Lyon Cedex 3	45.76029	4.84902	04 78 95 83 50	mairie3@mairie-lyon.fr	21690123102520
+mairie:28123e1b-72b1-41cf-a4ad-959a1c3c12aa	mairie	Mairie de Lyon - 3e arrondissement		215 rue Duguesclin	69423	Lyon	45.76029	4.84902	04 78 95 83 50	mairie3@mairie-lyon.fr	21690123102520
 mairie:29b7dfe0-9b57-44de-b9ea-acaa655d556d	mairie	Mairie de Misérieux		Place Danielle-Comtet	01600	Misérieux	45.98340	4.80221	04 74 00 09 92	mairie@miserieux.fr	21010250500018
 mairie:29d18de7-b13a-461f-b865-91893b8d4413	mairie	Mairie de La Chapelle-Villars		40 place de la Mairie	42410	La Chapelle-Villars	45.47274	4.71753	04 74 87 83 65	mairie@lachapellevillars.fr	21420051100019
 mairie:2a517439-8536-467e-9318-05c30b1c53df	mairie	Mairie de Bellegarde-en-Forez		29 rue des Écoles	42210	Bellegarde-en-Forez	45.64831	4.29966	04 77 54 48 11	mairie@bellegarde42.fr	21420013100016
@@ -1982,7 +1982,7 @@ mairie:3ee560ad-175e-47c5-8293-7d87704c7ab2	mairie	Mairie de Fraisses		12 rue Je
 mairie:3f7877b8-6e4a-47b5-abf4-5729a0db5759	mairie	Mairie de Ambérieux-en-Dombes		289 rue Gombette	01330	Ambérieux-en-Dombes	45.99579	4.90284	04 74 00 84 15	mairie@amberieux-en-dombes.fr	21010005300011
 mairie:3f83a022-dc42-4ed3-94ea-5bb4027d4e6f	mairie	Mairie de Alix		16 place de la Mairie	69380	Alix	45.91643	4.65351	04 78 43 91 68	mairie@alix-village.fr	21690004300011
 mairie:4010a151-6a0f-45fd-b4d2-f77f01d7a71b	mairie	Mairie de Chalain-le-Comtal		1 place de la Mairie	42600	Chalain-le-Comtal	45.64550	4.16975	04 77 76 11 69	mairie.chalain.le.comtal@wanadoo.fr	21420038800012
-mairie:408f82ca-d323-4f55-b2b7-08c300d5fae1	mairie	Mairie de Écully		Place de la Libération	69134	Écully Cedex	45.77530	4.77822	04 72 18 10 00	mairie@ville-ecully.fr	21690081100011
+mairie:408f82ca-d323-4f55-b2b7-08c300d5fae1	mairie	Mairie de Écully		Place de la Libération	69134	Écully	45.77530	4.77822	04 72 18 10 00	mairie@ville-ecully.fr	21690081100011
 mairie:40b05c1d-2f9a-48c7-912e-26d73c7cc46c	mairie	Mairie de Saint-Marcel-lès-Annonay		2 place de l'Église	07100	Saint-Marcel-lès-Annonay	45.28520	4.62711	04 75 67 12 50	mairie@stmarcel.fr	21070265000016
 mairie:40e211f5-afe5-496f-b891-bb6f84d500b5	mairie	Mairie de Lucenay		103 Ancienne-Grand'rue	69480	Lucenay	45.91160	4.70139	04 74 09 96 50	mairie@lucenay.fr	21690122300018
 mairie:42114f1b-a297-4773-9d1b-8795152724a3	mairie	Mairie de Genilac		45-85 rue René-Mahinc	42800	Genilac	45.53137	4.58105	04 77 75 08 58	mairie@genilac.fr	21420225100085
@@ -1992,7 +1992,7 @@ mairie:430345c7-56e9-41c9-8e8d-a350461c56f1	mairie	Mairie de Saint-Priest-en-Jar
 mairie:434e6b1c-3a41-4846-a5e3-487a279f508f	mairie	Mairie de Charnay		1 place du Château	69380	Charnay	45.89109	4.66841	04 78 43 90 69	mairie@charnay-en-beaujolais.fr	21690047200012
 mairie:437997be-05c4-4867-874b-39926f489378	mairie	Mairie de Saint-Georges-Haute-Ville		19 rue Centrale	42610	Saint-Georges-Haute-Ville	45.55340	4.09688	04 77 76 03 67	mairie@saintgeorgeshauteville.fr	21420228500018
 mairie:44187189-3733-4fa4-af05-96a48679f94a	mairie	Mairie de Grézieu-le-Marché		19 rue des Surs	69610	Grézieu-le-Marché	45.62730	4.47582	04 78 48 41 30	mairie@grezieulemarche.fr	21690095100015
-mairie:4433fe20-1570-41b8-8630-5bdab75b4b6c	mairie	Mairie de Lyon - 7e arrondissement		16 place Jean-Macé	69361	Lyon Cedex 7	45.74605	4.84175	04 72 73 68 00	mairie7.messagerie@mairie-lyon.fr	21690123102579
+mairie:4433fe20-1570-41b8-8630-5bdab75b4b6c	mairie	Mairie de Lyon - 7e arrondissement		16 place Jean-Macé	69361	Lyon	45.74605	4.84175	04 72 73 68 00	mairie7.messagerie@mairie-lyon.fr	21690123102579
 mairie:460e4797-af89-4baa-bc7e-7c8291ff833c	mairie	Mairie de Vocance		23 montée de l'Église	07690	Vocance	45.20196	4.55406	04 75 34 62 45	mairie@vocance.fr	21070347600015
 mairie:46b20daf-6445-48d0-a5e8-f15e453d0afb	mairie	Mairie de Néronde		1 place de la Liberté	42510	Néronde	45.83881	4.23642	04 77 27 30 44	mairie.neronde@orange.fr	21420154300011
 mairie:46d2eace-0223-4431-8460-f8209f7db911	mairie	Mairie de Saint-Julien-Vocance		1 Chemin du champ	07690	Saint-Julien-Vocance	45.17491	4.50387	04 75 34 60 45	mairie@saint-julien-vocance.fr	21070258500014
@@ -2030,7 +2030,7 @@ mairie:538071d5-2268-4f31-965f-41c99027447d	mairie	Mairie de Vinzieux		Le Villag
 mairie:53a8a9ae-0e74-4d45-a97e-f3d4958d73a1	mairie	Mairie de Reventin-Vaugris		85 rue de la Mairie	38121	Reventin-Vaugris	45.46785	4.84075	04 74 58 80 17	secretariat@mairiereventinvaugris.fr	21380336400016
 mairie:54d050fd-c12c-4734-bb55-48385e1b30b2	mairie	Mairie de Peyraud		1 rue de la Mairie	07340	Peyraud	45.30274	4.78818	04 75 34 01 10	commune.peyraud@wanadoo.fr	21070174400018
 mairie:54ef6d48-3026-4106-bd4c-18424bffa908	mairie	Mairie de Riverie		40 impasse du Château	69440	Riverie	45.59920	4.58820	04 78 81 82 42	mairie.riverie@cc-paysmornantais.fr	21690166000011
-mairie:551e8d55-9947-4dc1-a32b-3ce82fb9af24	mairie	Mairie de Tassin-la-Demi-Lune		Place Hippolyte-Péragut	69812	Tassin-la-Demi-Lune Cedex	45.76110	4.77801	04 72 59 22 11	accueil@villetassinlademilune.fr	21690244500016
+mairie:551e8d55-9947-4dc1-a32b-3ce82fb9af24	mairie	Mairie de Tassin-la-Demi-Lune		Place Hippolyte-Péragut	69812	Tassin-la-Demi-Lune	45.76110	4.77801	04 72 59 22 11	accueil@villetassinlademilune.fr	21690244500016
 mairie:554e43dd-ee54-43d3-a59b-19657fa4bb07	mairie	Mairie de Brussieu		6 place de la Mairie	69690	Brussieu	45.74749	4.52498	04 74 70 85 19	mairie@brussieu.com	21690031600011
 mairie:559a82c7-b933-414d-8e17-64d9b17aaef7	mairie	Mairie de Machézal		28 place de la Mairie	42114	Machézal	45.92234	4.30243	04 77 62 40 35	mairie.machezal@copler.fr	21420128700015
 mairie:55c37ae4-ca03-4b8e-a7ae-0092b6abd6f3	mairie	Mairie de Nozières		60 place de la Fontaine	07270	Nozières	45.02782	4.54297	04 75 06 42 64	mairie.nozieres@inforoutes-ardeche.fr	21070166000016
@@ -2084,7 +2084,7 @@ mairie:6966fed7-ccb2-42c2-96c5-cabfc524cf96	mairie	Mairie de Saint-Genis-les-Oll
 mairie:69aa6518-7b22-403e-b4e2-c2411e9cc877	mairie	Mairie de Saint-Jeures		2 rue du Sabotier	43200	Saint-Jeures	45.09620	4.20428	04 71 59 60 76	mairie@saintjeures.fr	21430199600010
 mairie:6ae333dd-bd5f-475c-8718-e4d26fefc1a4	mairie	Mairie de Saint-Donat-sur-l'Herbasse		11 rue Pasteur	26260	Saint-Donat-sur-l'Herbasse	45.12240	4.98230	04 75 45 10 32	contact@ville-st-donat.fr	21260301300013
 mairie:6bfc92bb-ec51-4d11-a7df-7ccd6ac1ef80	mairie	Mairie de Civrieux		7 rue du Château	01390	Civrieux	45.92104	4.88059	04 78 98 01 61	accueil@mairie-civrieux01.fr	21010105100014
-mairie:6d143f8e-ac97-4643-b246-2e07f0a2ef7c	mairie	Mairie de Feyzin		18 rue de la Mairie	69552	Feyzin Cedex	45.66947	4.85643	04 72 21 46 00	accueil@ville-feyzin.fr	21690276700013
+mairie:6d143f8e-ac97-4643-b246-2e07f0a2ef7c	mairie	Mairie de Feyzin		18 rue de la Mairie	69552	Feyzin	45.66947	4.85643	04 72 21 46 00	accueil@ville-feyzin.fr	21690276700013
 mairie:6da36d7c-883d-4362-b2de-007f37602857	mairie	Mairie de Vindry-sur-Turdine		5 place Jean-XXIII	69490	Vindry-sur-Turdine	45.87563	4.49371	04 74 05 61 03	mairie@vindrysurturdine.fr	20008707000013
 mairie:6e463db9-34a0-48b6-a459-cc35dfe07c10	mairie	Mairie de Villevocance		60 rue de la Libération	07690	Villevocance	45.22428	4.58866	04 75 34 60 05	mairie@villevocance.fr	21070342700018
 mairie:6e6860be-3390-4373-86a7-e40516230390	mairie	Mairie de Saint-Didier-en-Velay		2 boulevard Pélissac	43140	Saint-Didier-en-Velay	45.30230	4.27377	04 71 61 14 07	accueil@saint-didier.com	21430177200015
@@ -2396,10 +2396,10 @@ mairie:e26df18c-b97f-44b4-8b66-97895d89c7a6	mairie	Mairie de Coise		3 impasse de
 mairie:e28fc339-c7ef-410a-b896-b912af8116c4	mairie	Mairie de Unias		61 centre Bourg	42210	Unias	45.60541	4.22670	04 77 54 43 59	mairie-unias@wanadoo.fr	21420315000013
 mairie:e2b090d7-a1aa-4cb5-961a-c297ee7e0055	mairie	Mairie de Arthun		30 place du 19-Mars-1962	42130	Arthun	45.77361	4.03199	04 77 24 60 21	mairie.darthun@wanadoo.fr	21420009900015
 mairie:e3a4c838-a74a-4c67-9843-82f8e809ab02	mairie	Mairie de Vaugneray		1 place de la Mairie	69670	Vaugneray	45.73808	4.65760	04 78 45 80 48	mairie@vaugneray.com	20004778500015
-mairie:e3bbbabc-b37e-49a2-90a2-bedc9cb23449	mairie	Mairie de Bron		Place Weingarten	69671	Bron Cedex	45.73366	4.90920	04 72 36 13 13	accueil-mairie@ville-bron.fr	21690029000018
+mairie:e3bbbabc-b37e-49a2-90a2-bedc9cb23449	mairie	Mairie de Bron		Place Weingarten	69671	Bron	45.73366	4.90920	04 72 36 13 13	accueil-mairie@ville-bron.fr	21690029000018
 mairie:e4f26f1d-df90-478a-9991-09946331558b	mairie	Mairie de Saint-Clair		2 rue du Souvenir	07430	Saint-Clair	45.27822	4.68014	04 75 33 40 26	mairie@saintclair07430.fr	21070225400017
 mairie:e52f53c8-3482-4314-bc61-098ea922f0ba	mairie	Mairie de La Valla-en-Gier		5 rue de l'Andéolaise	42131	La Valla-en-Gier	45.41655	4.51629	04 77 36 08 58	mairie@la-valla-en-gier.fr	21420322600011
-mairie:e5abe13b-5150-4bae-9375-ad3b49bb4b38	mairie	Mairie de Saint-Fons		1 place Roger-Salengro	69190	Saint-Fons Cedex	45.70923	4.85275	04 72 09 20 20	accueil@saint-fons.fr	21690199100010
+mairie:e5abe13b-5150-4bae-9375-ad3b49bb4b38	mairie	Mairie de Saint-Fons		1 place Roger-Salengro	69190	Saint-Fons	45.70923	4.85275	04 72 09 20 20	accueil@saint-fons.fr	21690199100010
 mairie:e654775e-cf96-46bd-8d69-4bdf3c3b5f6b	mairie	Mairie de Saint-Pierre-Eynac		20 route des Crouzettes	43260	Saint-Pierre-Eynac	45.04672	4.03252	04 71 03 00 56	commune@saint-pierre-eynac.fr	21430218400012
 mairie:e67cd025-303b-439c-89e0-3e66f19d8bb8	mairie	Mairie de Saint-Étienne		Place de l'Hôtel-de-Ville	42000	Saint-Étienne	45.43959	4.38748	04 77 48 77 48	courriermairie@saint-etienne.fr	21420218600018
 mairie:e69328ec-ea7d-4430-8857-f13cd5600309	mairie	Mairie de Miribel		1 place de l'Hôtel-de-Ville	01700	Miribel	45.82300	4.95274	04 78 55 84 00	mairie@miribel.fr	21010249700018
@@ -2407,7 +2407,7 @@ mairie:e6f746da-fe86-43b7-b794-897d02213276	mairie	Mairie de Chazay-d'Azergues		
 mairie:e733a081-96c6-4c3e-8369-2afceab80dc0	mairie	Mairie de Saint-André-le-Puy		Place Michel-Gachet	42210	Saint-André-le-Puy	45.64536	4.25838	04 77 54 40 24	mairie@saintandrelepuy.fr	21420200400013
 mairie:e7829068-008d-44ca-b4bf-c13520cd91c3	mairie	Mairie de La Mulatière		1 place Jean-Moulin	69350	La Mulatière	45.72869	4.80974	04 78 86 62 00	mairie@lamulatiere.fr	21690142100091
 mairie:e7de12df-3a7a-4592-99ae-8676c5203b40	mairie	Mairie de Chonas-l'Amballan		4 place de la Mairie	38121	Chonas-l'Amballan	45.46340	4.76909	04 74 58 81 48	secretariat@chonaslamballan.fr	21380107900012
-mairie:e7e93417-d558-4547-b6bf-f37d0eb19716	mairie	Mairie de L'Arbresle		Place Pierre-Marie-Durand	69592	L'Arbresle Cedex	45.83550	4.61510	04 74 71 00 00	contactmairie@mairie-larbresle.fr	21690010000019
+mairie:e7e93417-d558-4547-b6bf-f37d0eb19716	mairie	Mairie de L'Arbresle		Place Pierre-Marie-Durand	69592	L'Arbresle	45.83550	4.61510	04 74 71 00 00	contactmairie@mairie-larbresle.fr	21690010000019
 mairie:e7fff02c-3f59-4673-bd7e-72cc9f816499	mairie	Mairie de Mars		15 allée de la Mairie	07320	Mars	45.02153	4.32088	04 75 30 24 98	mairie@mairie-mars.fr	21070151200019
 mairie:e85c8495-29ab-45c6-9d7f-18b548794a9c	mairie	Mairie de Saint-Nizier-de-Fornas		8 rue de la Mairie	42380	Saint-Nizier-de-Fornas	45.40302	4.08056	04 77 50 08 97	mairie.sndf42@wanadoo.fr	21420266500011
 mairie:e8aabe18-7f16-4c85-ad75-35881bf29f7a	mairie	Mairie de Saint-Romain-en-Gal		1 place de Denys-Levard	69560	Saint-Romain-en-Gal	45.53634	4.85849	04 74 31 43 80	accueilmairie@saintromainengal.fr	21690235300012
@@ -2452,7 +2452,7 @@ mairie:f41404c9-fd24-411a-a786-76cc450341df	mairie	Mairie de Genas		Place du Gé
 mairie:f4757d19-9a0d-487e-8af3-90ab42b783fa	mairie	Mairie de Cordelle		154 route de Roanne	42123	Cordelle	45.94474	4.06064	04 77 64 90 12	mairie.cordelle@copler.fr	21420070100016
 mairie:f54263ac-0421-487a-ab32-a3852faf3109	mairie	Mairie de Charly		86 place de la Mairie	69390	Charly	45.64913	4.79438	04 78 46 07 45	accueil@mairie-charly.fr	21690046400019
 mairie:f59d7ec1-5fe7-45ff-afc8-57666e294e1d	mairie	Mairie de Saint-Ferréol-d'Auroure		10 place de l'Église	43330	Saint-Ferréol-d'Auroure	45.35546	4.25506	04 77 35 50 25	commune.saint.ferreol@orange.fr	21430184800013
-mairie:f5d6957f-a22d-47bf-94e4-b06acd2e30ab	mairie	Mairie de Vienne		17 place de l'Hôtel-de-Ville	38209	Vienne Cedex	45.52560	4.87524	04 74 78 30 00	accueil@mairie-vienne.fr	21380544300016
+mairie:f5d6957f-a22d-47bf-94e4-b06acd2e30ab	mairie	Mairie de Vienne		17 place de l'Hôtel-de-Ville	38209	Vienne	45.52560	4.87524	04 74 78 30 00	accueil@mairie-vienne.fr	21380544300016
 mairie:f6504cca-705b-4139-a416-8d77a9b6610b	mairie	Mairie de Sainte-Agathe-en-Donzy		Le Bourg	42510	Sainte-Agathe-en-Donzy	45.83790	4.30709	04 77 27 36 09	ste.agathe.en.donzy@wanadoo.fr	21420196400019
 mairie:f6da90d5-b789-44b4-a73d-811698bdd146	mairie	Mairie de Reyrieux		105 Grande-Rue	01600	Reyrieux	45.93575	4.81523	04 74 08 95 20	accueil@reyrieux.fr	21010322200019
 mairie:f740ba4a-f488-4f18-8c6e-26c1b4f63d49	mairie	Mairie de Salvizinet		2 route des Montagnes-du-Matin	42110	Salvizinet	45.75985	4.27308	04 77 26 20 12	mairie.salvizinet@wanadoo.fr	21420297000015

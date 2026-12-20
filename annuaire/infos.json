@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "total": 125411,
+  "total": 129978,
   "types": {
     "hopital": {
       "total": 5505,
@@ -51,6 +51,39 @@
       "total": 48114,
       "tel": 47661,
       "email": 48015
+    },
+    "creche": {
+      "total": 3826,
+      "tel": 1171,
+      "email": 19
+    },
+    "acm": {
+      "total": 408,
+      "tel": 25,
+      "email": 15
+    },
+    "social": {
+      "total": 333,
+      "tel": 68,
+      "email": 31
     }
+  },
+  "version": 2,
+  "complets": {
+    "departements": [
+      "75",
+      "77",
+      "78",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95"
+    ],
+    "types": [
+      "creche",
+      "acm",
+      "social"
+    ]
   }
 }

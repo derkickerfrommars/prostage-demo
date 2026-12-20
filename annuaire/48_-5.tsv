@@ -1,7 +1,7 @@
-finess:290000058	hopital	CHRU Brest Site Hopital Morvan	CHRU Brest	5 Av Foch	29609	Brest Cedex 2	48.39272	-4.48782	02 98 22 33 33		20002305900021
-finess:290000140	hopital	Clinique Pasteur Lanroze	SAS Clinique Pasteur Lanroze	32 R Auguste Kervern	29229	Brest Cedex 2	48.40079	-4.48907	02 98 31 32 33		63582045900041
-finess:290000173	hopital	Centre Hospitalier Ferdinand Grall Landerneau	CH Ferdinand Grall Landerneau	1 Rte de Pencran	29207	Landerneau Cedex	48.44782	-4.23479	02 98 21 80 00		26290003800015
-finess:290000181	hopital	Centre Hospitalier de Douarnenez	Centre Hospitalier Douarnenez	83 R Laennec	29177	Douarnenez Cedex	48.08392	-4.31814	02 98 75 10 10		26290006100017
+finess:290000058	hopital	CHRU Brest Site Hopital Morvan	CHRU Brest	5 Av Foch	29609	Brest	48.39272	-4.48782	02 98 22 33 33		20002305900021
+finess:290000140	hopital	Clinique Pasteur Lanroze	SAS Clinique Pasteur Lanroze	32 R Auguste Kervern	29229	Brest	48.40079	-4.48907	02 98 31 32 33		63582045900041
+finess:290000173	hopital	Centre Hospitalier Ferdinand Grall Landerneau	CH Ferdinand Grall Landerneau	1 Rte de Pencran	29207	Landerneau	48.44782	-4.23479	02 98 21 80 00		26290003800015
+finess:290000181	hopital	Centre Hospitalier de Douarnenez	Centre Hospitalier Douarnenez	83 R Laennec	29177	Douarnenez	48.08392	-4.31814	02 98 75 10 10		26290006100017
 finess:290000272	hopital	Centre Hospitalier Crozon	Centre Hospitalier Crozon	6 R Theodore Botrel	29160	Crozon	48.24642	-4.48572	02 98 26 28 00		26290010300017
 finess:290000322	hopital	Centre Hospitalier Lesneven	Centre Hospitalier Lesneven	R Barbier de Lescoat	29260	Lesneven	48.57143	-4.31981	02 98 21 29 00		26290012900012
 finess:290000363	hopital	Clinique de Kerfriden	SAS Emeis Cliniques	24 Grand'Rue	29150	Chateaulin	48.19541	-4.09068	02 98 86 82 00		30116075000362
@@ -12,12 +12,12 @@ finess:290000686	hopital	Centre de Soins de Suite de la Residence de Kerampir	Ug
 finess:290000736	hopital	Clinique de l'Iroise	S.a.S Clinique de l'Iroise	Rte de Ploudalmezeau	29820	Bohars	48.44120	-4.51065	02 98 01 85 20		63642051500018
 finess:290000744	hopital	Societe Nouvelle Clinique Pen-An-Dalar	S.a. Clinique de Pen-Ar-Dalar	147 R de Paris	29490	Guipavas	48.43579	-4.38853	02 98 84 76 25		32061047000017
 finess:290000801	handicap_enfants	Etablissement pour Enfants et Adolescents Polyhandicapes	Association Don Bosco	21 R Saint Ernel	29800	Landerneau	48.44288	-4.26487	02 98 21 28 60		77557795000097
-finess:290000827	hopital	Fondation Ildys Site de Ty-Yann	Fondation Ildys	Alain Colas	29218	Brest Cedex 2	48.39006	-4.43781	02 98 02 85 00		77762928800138
+finess:290000827	hopital	Fondation Ildys Site de Ty-Yann	Fondation Ildys	Alain Colas	29218	Brest	48.39006	-4.43781	02 98 02 85 00		77762928800138
 finess:290000892	ehpad	Etablissement Hebergement Personnes Agees Dependantes	Hospitalite Saint Thomas de Villeneuve	40 R Francois Guivarch	29470	Plougastel Daoulas	48.37758	-4.36435	02 98 37 87 87		77738078300020
 finess:290000926	handicap_enfants	ITEP Marguerite le Maitre	Fondation Masse Trevidy	4 R des Saules	29500	Ergue Gaberic	48.00220	-4.05613	02 98 55 58 42		77758274300285
-finess:290000975	hopital	Fondation Ildys Site de Perharidy	Fondation Ildys	Presqu'Ile de Perharidy	29684	Roscoff Cedex	48.71587	-4.00816	02 98 29 39 39		
+finess:290000975	hopital	Fondation Ildys Site de Perharidy	Fondation Ildys	Presqu'Ile de Perharidy	29684	Roscoff	48.71587	-4.00816	02 98 29 39 39		
 finess:290001015	hopital	Centre Hospitalier Saint-Renan	Centre Hospitalier St Renan	17 R de Brest	29290	St Renan	48.42912	-4.61914	02 98 84 20 18		26290011100028
-finess:290002013	protection	Centre Avel Mor	Association Avel Mor	46 All de Kergolvez	29106	Quimper Cedex	48.01213	-4.11832	02 98 55 74 12		77762028700022
+finess:290002013	protection	Centre Avel Mor	Association Avel Mor	46 All de Kergolvez	29106	Quimper	48.01213	-4.11832	02 98 55 74 12		77762028700022
 finess:290002047	ehpad	EHPAD la Vallee du Goyen - Site d'Audierne	EHPAD la Vallee du Goyen	63 R Jean Jacques Rousseau	29770	Audierne	48.01437	-4.54164	02 98 70 26 10		20009679000023
 finess:290002054	ehpad	Etablissement Hebergement Personnes Agees Dependantes	EHPAD les Collines Bleues	30 Ven Notre-Dame	29150	Chateaulin	48.19565	-4.09807	02 98 86 01 21		26290016000017
 finess:290002070	ehpad	EHPAD les Abers Residence de la Presqu'Ile	EHPAD Intercommunal les Abers	R de Kerivin	29870	Landeda	48.58940	-4.57094	02 98 04 93 13	contact@ehpadabers.fr	26290344600033
@@ -34,7 +34,7 @@ finess:290002336	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:290002674	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Fondation de Plouescat	50 Bd de l'Europe	29430	Plouescat	48.65324	-4.17232	02 98 69 60 52		77759043100014
 finess:290002708	handicap_adultes	EANM Amezeg	Association Don Bosco	25 R Saint Ermel	29800	Landerneau	48.44241	-4.26668	02 98 85 24 59		77557795000790
 finess:290002724	ehpad	Etablissement Hebergement Personnes Agees	Association Maison Saint Joseph	14 Pl Ste Barbe	29860	Bourg Blanc	48.49909	-4.50374	02 98 84 55 90		77749039200043
-finess:290002757	ehpad	Etablissement Hebergement Personnes Agees Dependantes	Fondation Ildys	40 R Clemenceau	29403	Landivisiau Cedex	48.50513	-4.06686	02 98 68 06 55		77762928800195
+finess:290002757	ehpad	Etablissement Hebergement Personnes Agees Dependantes	Fondation Ildys	40 R Clemenceau	29403	Landivisiau	48.50513	-4.06686	02 98 68 06 55		77762928800195
 finess:290002914	handicap_enfants	Ditep Jean Louis Etienne	Association Sauvegarde de l'Enfance	9 R de Pen Ar Creac'H	29200	Brest	48.40596	-4.46509	02 98 41 84 11		77557657200538
 finess:290002930	ehpad	EHPAD Residence Kerampir	Ugecam Bretagne et Pays de la Loire	70 R de Park Ar Roz	29820	Bohars	48.42856	-4.51704	02 98 34 58 58		42869200800058
 finess:290003953	hopital	Centre de Reeducation Fonctionnelle Detreboul	SAS Emeis Cliniques	65 Av Ar Veret	29100	Douarnenez	48.09055	-4.33725	02 98 11 10 10		30116075000594
@@ -43,7 +43,7 @@ finess:290004027	handicap_enfants	Institut d'Education Motrice Kerdelune	Mutuali
 finess:290004118	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Centre Hospitalier St Renan	17 R de Brest	29290	St Renan	48.42912	-4.61914	02 98 32 33 33		26290011100069
 finess:290004142	hopital	Clinique du Grand Large	SA Keraudren Grand Large	37 R St Vincent de Paul	29200	Brest	48.42034	-4.49213	02 98 34 36 38		37886031600074
 finess:290004209	ehpad	EHPAD les Jardins du Clos	Centre Hospitalier Douarnenez	21 R Monte au Ciel	29100	Douarnenez	48.09199	-4.32562	02 98 75 15 03		26290006100033
-finess:290004324	hopital	CHRU Brest Site Hopital la Cavale Blanche	CHRU Brest	Bd Tanguy Prigent	29609	Brest Cedex 2	48.39630	-4.53421	02 98 22 33 33		20002305900112
+finess:290004324	hopital	CHRU Brest Site Hopital la Cavale Blanche	CHRU Brest	Bd Tanguy Prigent	29609	Brest	48.39630	-4.53421	02 98 22 33 33		20002305900112
 finess:290004340	hopital	CHRU Brest Site Hopital Bohars	CHRU Brest	Rte de Ploudalmezeau	29820	Bohars	48.44120	-4.51065	02 98 01 51 76		20002305900054
 finess:290004365	hopital	Centre de Cure Medicale & de Convalescence -Annexe du C.H.R	CHRU Brest	R Alexandre Lemonier	29820	Guilers	48.42225	-4.55852	02 98 07 54 83		20002305900047
 finess:290004571	ehpad	EHPAD les Abers Residence de la Cote	EHPAD Intercommunal les Abers	9 Kroaz Kenan	29880	Plouguerneau	48.60992	-4.51013	02 98 04 72 93	contact@ehpadabers.fr	26290344600025
@@ -60,12 +60,12 @@ finess:290004795	ehpad	EHPAD Ker Val	CCAS Pont de Buis les Quimerch	2 Imp des So
 finess:290004803	protection	MECS Mesdoun	Association Don Bosco	5 R de Keroudot	29200	Brest	48.37910	-4.52587	02 98 05 23 85		77557795000113
 finess:290004811	protection	MECS Kerbonne	Association Don Bosco	10 R Rabelais	29200	Brest	48.38188	-4.51284	02 98 38 37 87		77557795000188
 finess:290004837	protection	MECS Elorn	Association Don Bosco	22 R Romain Desfosses	29800	Landerneau	48.45054	-4.25159	02 98 85 01 14		77557795000147
-finess:290004910	protection	Unité Enfance du Stangalard	Conseil Departemental Finistere	R de l'Ile Longue	29229	Brest Cedex 2	48.40424	-4.45209	02 98 41 66 76		22290001100156
+finess:290004910	protection	Unité Enfance du Stangalard	Conseil Departemental Finistere	R de l'Ile Longue	29229	Brest	48.40424	-4.45209	02 98 41 66 76		22290001100156
 finess:290005149	handicap_adultes	Etablt et Service d'Aide par le Travail les Genets d'Or	Association les Genets d'Or	Za de Callac	29860	Plabennec	48.50925	-4.41394	02 98 40 44 29		77757176100074
 finess:290005156	handicap_adultes	Etablt et Service d'Aide par le Travail de Ploudalmezeau	Association les Genets d'Or	R du Leon	29830	Ploudalmezeau	48.54195	-4.64920	02 98 48 15 06		77757176100371
 finess:290005180	handicap_adultes	Etablissement Service d'Aide par le Travail les Genets d'Or	Association les Genets d'Or	Le Vieux Bourg	29150	Chateaulin	48.19421	-4.09923	02 98 16 10 97		77757176100082
 finess:290005206	handicap_adultes	Etablissement et Service d'Aide par le Travail de Briec	Association les Genets d'Or	97 R Gal de Gaulle	29510	Briec	48.10456	-4.00177	02 98 57 91 88		77757176100066
-finess:290005214	handicap_adultes	ESAT les Genets d'Or  Landivisiau	Association les Genets d'Or	Za du Vern	29402	Landivisiau Cedex	48.52068	-4.06966	02 98 68 23 42		77757176100322
+finess:290005214	handicap_adultes	ESAT les Genets d'Or  Landivisiau	Association les Genets d'Or	Za du Vern	29402	Landivisiau	48.52068	-4.06966	02 98 68 23 42		77757176100322
 finess:290005255	handicap_enfants	Centre d'Action Medico-Social Precoce	Ass les Papillons Blancs du Finistere	R Baudelaire	29200	Brest	48.41078	-4.48477	02 98 47 75 88		77557785100303
 finess:290005362	protection	MECS Ty-Ar-Gwenan	Association Sauvegarde de l'Enfance	48 R du General de Gaulle	29260	Lesneven	48.57115	-4.32953	02 98 83 09 77		
 finess:290005412	handicap_adultes	EANM de Lantel	Association les Genets d'Or	13 R du Crann	29850	Gouesnou	48.45594	-4.47092	02 98 40 76 10		77757176100025
@@ -94,8 +94,8 @@ finess:290007905	hopital	Aide Jeunes Diabetiques SSR Pédiatrique Polyvalent	Aid
 finess:290008598	domicile	SSIAD des Amities d'Armor	Association les Amities d'Armor	10 R des Trois Freres Cozian	29490	Guipavas	48.43303	-4.40212	02 98 84 61 44		32948955300217
 finess:290008796	hopital	Centre Psychotherapique Winnicott	CHRU Brest	34 R Duchesse Anne	29200	Brest	48.40022	-4.45987	02 98 41 54 55		20002305900088
 finess:290008846	ehpad	EHPAD Ker Astel	Association les Amities d'Armor	10 R des Trois Freres Cozian	29490	Guipavas	48.43303	-4.40212	02 98 84 68 76		32948955300183
-finess:290008853	hopital	Centre de Long Sejour du Centre Hospitalier de Douarnenez	Centre Hospitalier Douarnenez	83 R Laennec	29177	Douarnenez Cedex	48.08392	-4.31814	02 98 75 10 10		26290006100066
-finess:290008861	ehpad	Residence Delcourt Ponchelet	CHRU Brest	55 R Jules Guesde	29609	Brest Cedex 2	48.39388	-4.47115	02 98 33 49 49		20002305900062
+finess:290008853	hopital	Centre de Long Sejour du Centre Hospitalier de Douarnenez	Centre Hospitalier Douarnenez	83 R Laennec	29177	Douarnenez	48.08392	-4.31814	02 98 75 10 10		26290006100066
+finess:290008861	ehpad	Residence Delcourt Ponchelet	CHRU Brest	55 R Jules Guesde	29609	Brest	48.39388	-4.47115	02 98 33 49 49		20002305900062
 finess:290009125	domicile	SAD Aide et Soins Amadeus	Association Amadeus Aide et Soins	2 R Amedee Belhommet	29800	Landerneau	48.44896	-4.24421	02 98 21 12 40		33016008600089
 finess:290009281	domicile	SAD Aide et Soins Pont-Croix Cap Sizun Pays Bigouden	Ass pour le Maintien a Domicile	3 R aux Oeufs	29790	Pont Croix	48.04063	-4.48754	02 98 70 55 69		32864240000027
 finess:290009356	protection	Foyer Educatif de Plougastel	Fondation Ildys	1 R Camille Claudel	29470	Plougastel Daoulas	48.38048	-4.37590	02 98 40 53 81		
@@ -111,7 +111,7 @@ finess:290014752	handicap_adultes	FAM Kan Ar Mor Audierne	Association Kan Ar Mor
 finess:290014935	hopital	Hopital de Jour Cmp Sterheol	Epsm du Finistere Sud	30 R Penn Ar Yeun	29100	Poullan sur Mer	48.07763	-4.41359	02 98 75 15 62		26290002000377
 finess:290014943	hopital	Centre d'Aide Medico-Psychologique Infanto-Juvenile	Epsm du Finistere Sud	6 Qu Anatole France	29770	Audierne	48.02376	-4.53775	02 98 75 04 94		26290002000385
 finess:290014950	protection	Établissement Semo	Association Sauvegarde de l'Enfance	15 R Alexis Clairaut	29200	Brest	48.41628	-4.46045	02 98 41 42 21		77557657200157
-finess:290015189	protection	Serv. Departement d'Accueil Accompagnement Familial (Sdaaf)	Conseil Departemental Finistere	12 R de la Tunisie	29229	Brest Cedex 2	48.39742	-4.45604	02 98 02 82 17		22290001100669
+finess:290015189	protection	Serv. Departement d'Accueil Accompagnement Familial (Sdaaf)	Conseil Departemental Finistere	12 R de la Tunisie	29229	Brest	48.39742	-4.45604	02 98 02 82 17		22290001100669
 finess:290016278	protection	Reseau Educatif pour l'Insertion Sociale	Association Sauvegarde de l'Enfance	6 R Pierre Mocaer	29000	Quimper	48.01145	-4.09735	02 98 95 74 87		77557657200173
 finess:290016708	hopital	Hopital de Jour pour Enfants le Folgoet	Centre Hospitalier des Pays de Morlaix	R de la Gare	29260	Le Folgoet	48.56075	-4.34100	02 98 21 04 43		26290009500072
 finess:290016740	hopital	Hopital de Jour Landivisiau	Centre Hospitalier des Pays de Morlaix	6 R Douaumont	29400	Landivisiau	48.50657	-4.06968	02 98 68 40 50		26290009500098
@@ -128,7 +128,7 @@ finess:290018597	ehpad	EHPAD Ty Braz	Mutualite Bretagne Seniors	2 R de Ty Braz	2
 finess:290019322	ehpad	EHPAD Ker Bleuniou	Association les Amities d'Armor	6 R du Chateau d'Eau	29850	Gouesnou	48.45148	-4.46351	02 98 07 70 69		32948955300035
 finess:290019454	handicap_adultes	EAM Menez Roual	Mutualite Bretagne Sante Social	Le Stum	29460	Dirinon	48.40781	-4.25016	02 98 07 17 43		41524564600070
 finess:290019488	handicap_adultes	Etablissement et Service d'Aide par le Travail de l'Iroise	Ass les Papillons Blancs du Finistere	175 R Florence Arthaud	29490	Guipavas	48.42656	-4.43054	02 98 41 43 45		77557785100360
-finess:290019777	hopital	Polyclinique de Keraudren	SA Keraudren Grand Large	R Ernestine de Tremaudan	29220	Brest Cedex 2	48.42881	-4.47739	02 98 34 29 29		37886031600058
+finess:290019777	hopital	Polyclinique de Keraudren	SA Keraudren Grand Large	R Ernestine de Tremaudan	29220	Brest	48.42881	-4.47739	02 98 34 29 29		37886031600058
 finess:290019793	ehpad	EHPAD de Kerallan	Association les Genets d'Or	41 R Jean Jaures	29280	Plouzane	48.37149	-4.58837	02 98 05 56 05		77757176100181
 finess:290019942	ehpad	EHPAD Branda	Association les Amities d'Armor	55 R Branda	29200	Brest	48.39308	-4.48038	02 98 46 14 26		32948955300167
 finess:290019991	handicap_enfants	Institut pour Deficients Auditifs Anvols Guipavas	Association Anvol	175 R Jean Monnet	29490	Guipavas	48.44003	-4.40702	02 98 32 82 30		43420555500049
@@ -204,7 +204,7 @@ finess:290030212	hopital	Centre de Consultation Infanto-Juvenile	Epsm du Finiste
 finess:290030220	hopital	Hopital de Jour Banine	Epsm du Finistere Sud	16 Cite Jean Jaures	29150	Chateaulin	48.19059	-4.09455	02 98 86 50 50		26290002000013
 finess:290030329	hopital	Hopital de Jour pour Personnes Agees l'Hermine	Epsm du Finistere Sud	2 R Gustave Eiffel	29000	Quimper	48.00043	-4.07949	02 98 64 44 80		26290002000013
 finess:290030337	hopital	Hopital de Jour Atelier Therapeutique	Epsm du Finistere Sud	31 R Nicolas Appert	29000	Quimper	48.01036	-4.11883	02 98 53 62 63		26290002000435
-finess:290030345	hopital	La Canopee	Epsm du Finistere Sud	3 R de Kerfily	29107	Quimper Cedex	48.00201	-4.08093	02 98 90 20 36		26290002000013
+finess:290030345	hopital	La Canopee	Epsm du Finistere Sud	3 R de Kerfily	29107	Quimper	48.00201	-4.08093	02 98 90 20 36		26290002000013
 finess:290030436	hopital	Centre Ambulatoire Psychiatrique des Hauts de Provence	CHRU Brest	40 Av de Provence	29200	Brest	48.40771	-4.51478	02 98 47 07 55		20002305900294
 finess:290030444	handicap_adultes	EANM Arvor	Fondation de Plouescat	50 Bd de l'Europe	29430	Plouescat	48.65324	-4.17232	02 98 69 60 52		
 finess:290030469	handicap_adultes	Etablissement d'Accueil Medicalise	Epsm du Finistere Sud	8 R du Stade	29000	Quimper	48.00181	-4.08337	02 98 98 66 48		26290002000658
@@ -265,15 +265,15 @@ finess:290035658	protection	Ue de Roz Maria - Evora	Conseil Departemental Finist
 finess:290035674	protection	Dispositif d'Accueil de Mineurs Isolés Étrangers	Association Don Bosco	15 R Sebastopol	29200	Brest	48.39726	-4.47327	02 98 46 58 85		
 finess:290035682	protection	Saea Don Bosco	Association Don Bosco	2 R Jean Cite Assolant	29200	Brest	48.39145	-4.50669	02 98 33 63 52		
 finess:290035716	protection	Foyer du Pont-Neuf	Fondation Ildys	6 R Maurice Denis	29200	Brest	48.40919	-4.45420	02 98 02 60 66		
-finess:290035724	protection	Service d’Aemoh et Aemor	Fondation Ildys	R Alain Colas	29218	Brest Cedex 2	48.39062	-4.44389	02 98 02 05 57		
-finess:290035732	protection	Defi	Fondation Ildys	R Alain Colas	29218	Brest Cedex 2	48.39062	-4.44389	02 98 02 64 22		
+finess:290035724	protection	Service d’Aemoh et Aemor	Fondation Ildys	R Alain Colas	29218	Brest	48.39062	-4.44389	02 98 02 05 57		
+finess:290035732	protection	Defi	Fondation Ildys	R Alain Colas	29218	Brest	48.39062	-4.44389	02 98 02 64 22		
 finess:290035757	protection	Service d'Aemo H et Aemo R	Association Sauvegarde de l'Enfance	3 R Surcouf	29150	Chateaulin	48.19278	-4.08278	02 98 86 31 37		
 finess:290035799	jour	Accueil de Jour Ty Deiz	EHPAD les Collines Bleues	340 Ven de Notre Dame	29150	Chateaulin	48.19617	-4.09680	02 98 86 01 21		
 finess:290035815	ehpad	Residence le Dorguen	Centre Hospitalier Lesneven	R Alexandre Marson	29260	Lesneven	48.57206	-4.32209	02 98 21 29 00		26290012900038
 finess:290035823	ehpad	Residence le Cleusmeur	Centre Hospitalier Lesneven	R Chamoine Calvez	29260	Lesneven	48.57605	-4.32184	02 98 21 29 00		26290012900053
 finess:290035856	jour	Accueil de Jour les Genets d'Or	Association les Genets d'Or	30 R Louis Pidoux	29200	Brest	48.39637	-4.46962	02 29 63 46 40		77757176100173
 finess:290035872	ehpad	EHPAD Ti Degemer	Centre Hospitalier Douarnenez	9 R des Plomarc'H	29100	Douarnenez	48.09255	-4.32756	02 98 92 13 62		
-finess:290035880	ehpad	EHPAD Ty Marhic	Centre Hospitalier Douarnenez	83 R Laennec	29177	Douarnenez Cedex	48.08392	-4.31814	02 98 75 15 03		
+finess:290035880	ehpad	EHPAD Ty Marhic	Centre Hospitalier Douarnenez	83 R Laennec	29177	Douarnenez	48.08392	-4.31814	02 98 75 15 03		
 finess:290035955	domicile	SAAD Azae Brest	SAS A2micile Region Nord	5 R de Kervezennec	29200	Brest	48.41842	-4.46146	02 98 36 01 45		50008813300276
 finess:290036045	handicap_adultes	EANM du Coadic	Association les Genets d'Or	1 Rte du Coadic	29860	Plabennec	48.50919	-4.43025	02 98 38 75 18		77757176100470
 finess:290036078	protection	Service d'Accompagnement pour Mineurs Non Accompagnés	A.I.l.E.S. Ass Iroi Logt Empl Solidart	8 R Michelet	29200	Brest	48.38832	-4.49220	02 98 44 45 18		

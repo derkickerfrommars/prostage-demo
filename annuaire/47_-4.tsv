@@ -1,9 +1,9 @@
 finess:290000066	hopital	Centre Hospitalier Concarneau	CH Intercommunal Cornouaille Quimper	61 Rte de Tregunc	29900	Concarneau	47.86618	-3.90233	02 98 52 60 00		26290361000042
 finess:290000454	handicap_enfants	Dime les Primeveres	Ass les Papillons Blancs du Finistere	580 R Lucien Picard	29900	Concarneau	47.86228	-3.87879	02 98 97 11 95		77557785100063
-finess:290000934	hopital	Ghbs - Hopital la Villeneuve	Groupe Hospitalier Bretagne Sud	20 Av General Leclerc	29391	Quimperle Cedex	47.86878	-3.55755	02 98 96 60 00		26561334900199
+finess:290000934	hopital	Ghbs - Hopital la Villeneuve	Groupe Hospitalier Bretagne Sud	20 Av General Leclerc	29391	Quimperle	47.86878	-3.55755	02 98 96 60 00		26561334900199
 finess:290002195	ehpad	EHPAD Ty An Dud Coz	Residence Ty An Dud Coz	86 Rte de Pont Aven	29140	Rosporden	47.94612	-3.82307	02 98 59 23 77		26290026900016
-finess:290002682	handicap_enfants	Dispositif d'Accompagnement Medico-Social Francois Huon	Ozea	142 R de Moelan	29391	Quimperle Cedex	47.86024	-3.56327	02 98 96 26 02		98912936600096
-finess:290003979	ehpad	Ghbs EHPAD Bois Joly	Groupe Hospitalier Bretagne Sud	Rte d'Arzano	29391	Quimperle Cedex	47.87364	-3.52835	02 97 06 90 90		26561334900207
+finess:290002682	handicap_enfants	Dispositif d'Accompagnement Medico-Social Francois Huon	Ozea	142 R de Moelan	29391	Quimperle	47.86024	-3.56327	02 98 96 26 02		98912936600096
+finess:290003979	ehpad	Ghbs EHPAD Bois Joly	Groupe Hospitalier Bretagne Sud	Rte d'Arzano	29391	Quimperle	47.87364	-3.52835	02 97 06 90 90		26561334900207
 finess:290003987	ehpad	Ghbs EHPAD Moelan sur Mer	Groupe Hospitalier Bretagne Sud	R St Melaine	29350	Moelan sur Mer	47.81521	-3.63196	02 98 96 53 13		26561334900215
 finess:290003995	hopital	Ghbs - Hopital Kerglanchard	Groupe Hospitalier Bretagne Sud	Kerglanchard	29300	Quimperle	47.87645	-3.56306	02 98 96 64 14		26561334900231
 finess:290004514	ehpad	EHPAD de Concarneau	CH Intercommunal Cornouaille Quimper	61 Rte de Tregunc	29900	Concarneau	47.86618	-3.90233	02 98 50 30 30		26290361000059
@@ -16,13 +16,13 @@ finess:290006345	domicile	SAD Aide et Soins Quimperlé	Groupe Hospitalier Bretag
 finess:290006360	domicile	SSIAD de Rosporden	Mutualite Bretagne Domicile	3 R Ernest Renan	29140	Rosporden	47.96093	-3.83169	02 98 66 98 02		39517122600255
 finess:290006378	residence	Residence les Filets Bleus	CCAS Concarneau	2 R Jean Bart	29900	Concarneau	47.87003	-3.91934	02 98 50 65 60		26290051700034
 finess:290010487	ehpad	EHPAD des Genets	CCAS Bannalec	31 R de Saint-Thurien	29380	Bannalec	47.93433	-3.69603	02 98 39 48 40		26290342000020
-finess:290014687	hopital	Ghbs USLD Bois Joly	Groupe Hospitalier Bretagne Sud	135 Route d'Arzano	29391	Quimperle Cedex	47.87592	-3.52016	02 97 06 90 90		26561334900249
+finess:290014687	hopital	Ghbs USLD Bois Joly	Groupe Hospitalier Bretagne Sud	135 Route d'Arzano	29391	Quimperle	47.87592	-3.52016	02 97 06 90 90		26561334900249
 finess:290016864	hopital	Hopital de Jour - Cmp - Cattp le Lidaps de Concarneau	Epsm du Finistere Sud	20 R Lamartine	29900	Concarneau	47.88558	-3.92399	02 98 50 74 10		26290002000096
 finess:290016922	hopital	Cmp-Cattg-Infanto-Juvenile Quimperle	Epsm du Finistere Sud	52 R du Couedic	29300	Quimperle	47.87630	-3.55145	02 98 96 32 46		26290002000294
 finess:290017599	hopital	Centre de Long Sejour  Concarneau - Chic Quimper	CH Intercommunal Cornouaille Quimper	61 Rte de Tregunc	29900	Concarneau	47.86618	-3.90233	02 98 52 68 05		26290361000091
 finess:290018258	hopital	Hopital de Jour Infanto-Juvenile Quimperle	Epsm du Finistere Sud	2 R Vauban	29300	Quimperle	47.87750	-3.55449	02 98 96 28 70		26290002000302
 finess:290018571	ehpad	EHPAD Amzer Zo Petite Unite de Vie	Mutualite Bretagne Seniors	7 R de Moelan	29360	Clohars Carnoet	47.79740	-3.58740	02 98 71 59 38		39144758800164
-finess:290019223	domicile	SSIAD du CH de Concarneau	CH Intercommunal Cornouaille Quimper	61 Rte de Tregunc	29187	Concarneau Cedex	47.86537	-3.90172	02 98 52 68 37		26290361000166
+finess:290019223	domicile	SSIAD du CH de Concarneau	CH Intercommunal Cornouaille Quimper	61 Rte de Tregunc	29187	Concarneau	47.86537	-3.90172	02 98 52 68 37		26290361000166
 finess:290019660	handicap_adultes	Foyer de Vie les Etangs	Association Kan Ar Mor	11 R de la Liberation	29140	Rosporden	47.96318	-3.83984	02 98 66 93 40		77753688900424
 finess:290019850	ehpad	EHPAD de la Vallee de Penanros	Fondation Masse Trevidy	Kerentrech	29930	Pont Aven	47.85740	-3.76012	02 98 06 18 88		77758274300020
 finess:290019876	ehpad	EHPAD les Fontaines	CCAS d'Elliant	2 R Chalonic	29370	Elliant	47.99847	-3.89010	02 98 94 16 26		26290331300027
@@ -38,12 +38,12 @@ finess:290025972	domicile	SAAD Aven Laïta	Alds de Quimperle	2 Av du Coat Kaer	2
 finess:290026152	domicile	SAD Aide et Soins Quimperlé	ADMR du Pays de Qumperlé	3 R de la Farandole	29380	Bannalec	47.93086	-3.69889	02 98 39 40 03		31868489100035
 finess:290026228	jour	Centre d'Accueil de Jour pour Personnes Agees Desorientees	GCSMS des Rias	11 R Marcel Cado	29310	Querrien	47.95829	-3.53757	02 98 71 34 85		
 finess:290027887	domicile	SAAD ADMR Concarneau Tregunc	ADMR Concarneau Cornouaille	16 R de Penzance	29900	Concarneau	47.87808	-3.90270	02 98 60 56 11		44285744700035
-finess:290030352	handicap_adultes	Foyer de Vie pour Adultes Handicapes	Ass les Papillons Blancs du Finistere	4 Imp Nadia Boulanger	29181	Concarneau Cedex	47.89214	-3.92601	02 98 50 60 35		77557785100402
+finess:290030352	handicap_adultes	Foyer de Vie pour Adultes Handicapes	Ass les Papillons Blancs du Finistere	4 Imp Nadia Boulanger	29181	Concarneau	47.89214	-3.92601	02 98 50 60 35		77557785100402
 finess:290030543	hopital	Hopital de Jour - Cmp - Cattp l'Estran de Concarneau	Epsm du Finistere Sud	61 R de Tregunc	29900	Concarneau	47.86618	-3.90232	02 98 52 60 60		26290002000468
 finess:290030964	handicap_adultes	Etablissement d'Accueil Medicalise	Ass les Papillons Blancs du Finistere	8 R Robert le Mao	29140	St Yvi	47.96540	-3.93136	02 98 94 70 26		77557785100428
 finess:290031806	handicap_adultes	Maison d'Accueil Specialise Ty Aven	Mutualite Bretagne Sanitaire et Social	R des Peupliers	29140	Rosporden	47.96464	-3.83668	02 98 59 86 29		77786382000307
 finess:290031988	handicap_adultes	Foyer du Rumain	Ozea	Ld Rumain	29380	Bannalec	47.93939	-3.68596	02 98 06 29 80		98912936600104
-finess:290034610	hopital	Ghbs Hopital Bois Joly	Groupe Hospitalier Bretagne Sud	Rte d'Arzano	29391	Quimperle Cedex	47.87364	-3.52835	02 98 96 60 00		26561334900272
+finess:290034610	hopital	Ghbs Hopital Bois Joly	Groupe Hospitalier Bretagne Sud	Rte d'Arzano	29391	Quimperle	47.87364	-3.52835	02 98 96 60 00		26561334900272
 finess:290034909	hopital	Ghbs Site Hopital de Jour Jean Batiste Pussin	Groupe Hospitalier Bretagne Sud	14 R Lulli	29300	Quimperle	47.87448	-3.56208	02 98 96 60 00		26561334900264
 finess:290035500	domicile	SAAD Ty Mamgouz	Ty Mamgouz	32 R des Glenan	29170	Fouesnant	47.86094	-3.98597	09 67 42 23 08		81830174900011
 finess:290035781	protection	Samie Kalon Ar Bed	GCSMS Tri Liamm	Av de Bielfeld Senne	29900	Concarneau	47.87790	-3.90910	02 29 40 41 66		
@@ -61,11 +61,11 @@ finess:290040104	residence	Résidence Autonomie de Bannalec	CCAS Bannalec	31 R d
 finess:290040237	handicap_adultes	Accueil de Jour de Concarneau	Ass les Papillons Blancs du Finistere	23 R des Chenes	29900	Concarneau	47.88101	-3.91532	02 98 60 63 63		
 finess:290986108	handicap_adultes	MAS le Hameau de l’Estran	Ass les Papillons Blancs du Finistere	8 Rue Robert le Mao	29140	Saint-Yvi	47.96540	-3.93136			
 finess:560000093	handicap_enfants	SESSAD a Denn Askell	Mutualite Bretagne Sanitaire et Social	41 R Jean-Baptiste Chaigneau	56100	Lorient	47.75654	-3.35651	02 97 84 18 90		77786382000505
-finess:560000135	hopital	Ghbs-Site Hôpital du Scorff	Groupe Hospitalier Bretagne Sud	5 Av de Choiseul	56322	Lorient Cedex	47.75407	-3.35442	02 97 06 90 90		26561334900140
+finess:560000135	hopital	Ghbs-Site Hôpital du Scorff	Groupe Hospitalier Bretagne Sud	5 Av de Choiseul	56322	Lorient	47.75407	-3.35442	02 97 06 90 90		26561334900140
 finess:560000275	hopital	Ghbs - Hopital de Kerlivio	Groupe Hospitalier Bretagne Sud	R Francois le Vouedec	56700	Hennebont	47.80092	-3.29900	02 97 06 90 90		26561334900157
 finess:560000291	hopital	Centre Hospitalier de Belle Ile en Mer	Hopital de Belle Ile en Mer	271 R Madeleine de Castille	56360	Le Palais	47.34503	-3.16110	02 97 31 48 13		26560034600091
-finess:560000697	hopital	Établissement Public de Santé Mentale	Epsm Jean-Martin Charcot	Rte de Pont Scorff	56854	Caudan Cedex	47.81334	-3.34619	02 97 02 39 39		26560026200017
-finess:560002024	hopital	Centre de Reeducation Fonctionnelle de Kerpape	Mutualite Bretagne Sanitaire et Social	Ld Kerpape	56275	Ploemeur Cedex	47.72268	-3.40952	02 97 82 62 01		77786382000018
+finess:560000697	hopital	Établissement Public de Santé Mentale	Epsm Jean-Martin Charcot	Rte de Pont Scorff	56854	Caudan	47.81334	-3.34619	02 97 02 39 39		26560026200017
+finess:560002024	hopital	Centre de Reeducation Fonctionnelle de Kerpape	Mutualite Bretagne Sanitaire et Social	Ld Kerpape	56275	Ploemeur	47.72268	-3.40952	02 97 82 62 01		77786382000018
 finess:560002123	hopital	Clinique Neuro-Psychiatrique  Saint Vincent	SAS Emeis Cliniques	7 R des Bruyeres	56260	Larmor Plage	47.72438	-3.38063	02 97 88 70 60		30116075000511
 finess:560002230	ehpad	Residence le Clos des Grands Chenes	Maison de Retraite Baud	Rte de Pont-Augan	56150	Baud	47.87772	-3.04528	02 97 51 03 73		26560028800012
 finess:560002248	ehpad	EHPAD Ti Aieul	Maison de Retraite Ti Aieul	R Claude Pompidou	56850	Caudan	47.80870	-3.35196	02 97 05 71 21		26560020500016
@@ -73,10 +73,10 @@ finess:560002263	ehpad	EHPAD Men Glaz	Maison de Retraite Etel	33 R Brizeux	56410
 finess:560002339	ehpad	Maison de Retraite	Maison de Retraite Quiberon	2 R de la Bonne Fontaine	56170	Quiberon	47.47764	-3.11350	02 97 50 14 18		26560200300013
 finess:560002743	handicap_enfants	Institut Medico Educatif de Kerdiret	ADAPEI du Morbihan	9 R Dupuy de Lome	56270	Ploemeur	47.74317	-3.40137	02 97 37 26 80		77561767300055
 finess:560002784	handicap_enfants	Institut Medico Pedagogique Louis le Moenic	Association Departementale Pep 56	31 Rue Guy Ropartz	56600	Lanester	47.77003	-3.35204	02 97 32 08 26		32013079200460
-finess:560002974	hopital	Etablissement de Sante le Divit	Association Jean Lachenaud	18 R du Divit	56274	Ploemeur Cedex	47.74620	-3.41008	02 97 87 30 00		31121005800013
+finess:560002974	hopital	Etablissement de Sante le Divit	Association Jean Lachenaud	18 R du Divit	56274	Ploemeur	47.74620	-3.41008	02 97 87 30 00		31121005800013
 finess:560003170	handicap_adultes	MAS les Villas d'Orient	Mutualite Bretagne Sanitaire et Social	44 R Emile Combes	56600	Lanester	47.77134	-3.34266	02 97 83 74 35		77786382000356
 finess:560003576	handicap_enfants	SESSAD de Kerdiret	ADAPEI du Morbihan	10 R Emile Eudes	56100	Lorient	47.73974	-3.39273	02 97 37 26 80		
-finess:560003709	handicap_enfants	Institut d'Education Motrice Ar Men	Mutualite Bretagne Sanitaire et Social	Ld Kerpape	56275	Ploemeur Cedex	47.72268	-3.40952	02 97 98 61 93		77786382000414
+finess:560003709	handicap_enfants	Institut d'Education Motrice Ar Men	Mutualite Bretagne Sanitaire et Social	Ld Kerpape	56275	Ploemeur	47.72268	-3.40952	02 97 98 61 93		77786382000414
 finess:560003840	protection	MECS Saint-Yves - Lorient	Association Saint Yves	13 R Blanqui	56100	Lorient	47.75363	-3.36473	02 97 24 04 95		77779507100086
 finess:560003915	ehpad	MAPA Residence des Fontaines	CCAS Melrand	5 R Saint-Laurent	56310	Melrand	47.97932	-3.10927	02 97 39 59 68		26560140100036
 finess:560003931	ehpad	Residence la Lorientine	Mutualite Bretagne Seniors	21 R Etienne Dollet	56100	Lorient	47.76056	-3.37207	02 97 84 41 00		39144758800057
@@ -168,7 +168,7 @@ finess:560022741	handicap_enfants	CAMSP Eclore	Association Eclore	41 R Chaigneau
 finess:560023111	domicile	Saas Auray-Belz-Carnac-Locmariaquer-Pluvigner-Quiberon	Maison de Retraite Quiberon	2 R de la Bonne Fontaine	56170	Quiberon	47.47764	-3.11350	02 97 50 14 18		26560200300021
 finess:560023137	hopital	Hop de Jour Cmp Cattg Reso Rehab	Epsm Jean-Martin Charcot	Av de Prat Er Mor	56600	Lanester	47.76917	-3.35896	02 97 81 19 22		
 finess:560023145	hopital	Hop de Jour Cmp Cattg Ti Ar Vro	Epsm Jean-Martin Charcot	R Francois le Vouedec	56700	Hennebont	47.80092	-3.29900			
-finess:560023186	ehpad	Residence pour Personnes Agees Dependantes le Divit	Association Jean Lachenaud	18 R du Divit	56274	Ploemeur Cedex	47.74620	-3.41008	02 97 87 30 00		31121005800013
+finess:560023186	ehpad	Residence pour Personnes Agees Dependantes le Divit	Association Jean Lachenaud	18 R du Divit	56274	Ploemeur	47.74620	-3.41008	02 97 87 30 00		31121005800013
 finess:560023384	ehpad	Residence Kerelys le Vallon	Association Kerelys	R Nelson Mandela	56100	Lorient	47.74737	-3.38329	02 97 37 20 10		45320400000013
 finess:560023400	handicap_adultes	Etabt et Service d'Aide par le Travail de l'Armor a l'Argoat	ADAPEI du Morbihan	819 Rte de Caudan	56850	Caudan	47.78862	-3.35282	02 97 76 44 50		77561767300402
 finess:560023608	handicap_enfants	SESSAD de Belle Ile	ADAPEI du Morbihan	R Pierre Cadre	56360	Bangor	47.31472	-3.19039	02 97 31 21 47		
@@ -314,7 +314,7 @@ mairie:858f0d6f-9193-4d7a-b208-d39084ef80f3	mairie	Mairie de Riantec		Place de l
 mairie:8683abdc-cf3a-4dc5-bad1-d48caa853bb1	mairie	Mairie de Kervignac		Esplanade de la Mairie	56700	Kervignac	47.76443	-3.24002	02 97 65 77 06	mairie@kervignac.com	21560094100011
 mairie:8ac13aea-3099-4d25-ba6d-fabba0f0685b	mairie	Mairie de Saint-Barthélémy		Rue de la Mairie	56150	Saint-Barthélémy	47.92666	-3.04099	02 97 27 10 88	contact@saint-barthelemy56.fr	21560207900018
 mairie:8e092e20-4c71-4ab0-bfc3-49c262d64593	mairie	Mairie de Étel		3 place de la République	56410	Étel	47.65714	-3.20183	02 97 55 35 19	accueil@mairie-etel.fr	21560055200016
-mairie:94a6634d-e7c7-4865-afb0-a36bd26d1f0e	mairie	Mairie de Quiberon		7 rue de Verdun	56178	Quiberon Cedex	47.48635	-3.11926	02 97 30 24 00	quiberon@ville-quiberon.fr	21560186500011
+mairie:94a6634d-e7c7-4865-afb0-a36bd26d1f0e	mairie	Mairie de Quiberon		7 rue de Verdun	56178	Quiberon	47.48635	-3.11926	02 97 30 24 00	quiberon@ville-quiberon.fr	21560186500011
 mairie:988ecebd-1f46-4da6-b7b8-86e15e47d152	mairie	Mairie de Locunolé		2 rue Beg-Ar-Roz	29310	Locunolé	47.93691	-3.47820	02 98 06 30 82	accueil@locunole.fr	21290136700012
 mairie:99d2402e-a486-42d9-b586-238fb01cebcb	mairie	Mairie de Groix		13 place Joseph-Yvon	56590	Groix	47.63940	-3.45360	02 97 86 80 15	mairie@groix.fr	21560069300018
 mairie:9d95a980-f2ab-44b8-9b7f-f00a21d4f1cf	mairie	Mairie de Berné		5 place de la Mairie	56240	Berné	47.99540	-3.39275	02 97 34 21 65	mairie.berne@wanadoo.fr	21560014900011

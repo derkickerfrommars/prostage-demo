@@ -1,6 +1,6 @@
-finess:150000032	hopital	Centre Hospitalier de Saint-Flour	CH de Saint Flour	Av Docteur Mallet	15102	St Flour Cedex	45.03363	3.08281	04 71 60 64 64		26150013600013
+finess:150000032	hopital	Centre Hospitalier de Saint-Flour	CH de Saint Flour	Av Docteur Mallet	15102	St Flour	45.03363	3.08281	04 71 60 64 64		26150013600013
 finess:150000768	domicile	SSIAD - Saas ADMR Massiac-Blesle	ADMR du Cantal	87 Av du General de Gaulle	15500	Massiac	45.25734	3.19885	04 71 23 18 70		49308283800043
-finess:150002228	handicap_adultes	Service d'Accueil de Jour	ADAPEI du Cantal	Z.I de Montplain	15101	St Flour Cedex	45.03618	3.07579	04 71 60 40 92		
+finess:150002228	handicap_adultes	Service d'Accueil de Jour	ADAPEI du Cantal	Z.I de Montplain	15101	St Flour	45.03618	3.07579	04 71 60 40 92		
 finess:150002459	ehpad	EHPAD du CH de Saint-Flour	CH de Saint Flour	Volzac	15100	St Flour	45.03301	3.09482	04 71 60 64 64		26150013600054
 finess:150002467	ehpad	EHPAD Haut Mallet	Cites Cantaliennes de l'Automne	R Rene Paulhan	15500	Massiac	45.24910	3.18892	04 71 23 18 18		77556256400127
 finess:150003077	handicap_enfants	Ditep du Cantal Site de Saint-Flour	Adsea du Cantal	2 R Blaise Pascal	15100	St Flour	45.03596	3.09005	04 71 20 43 53		
@@ -16,9 +16,9 @@ finess:150780641	ehpad	EHPAD Jean Meyronneinc	Cites Cantaliennes de l'Automne	R 
 finess:150780773	hopital	Service de Psychiatrie - CH St Flour	CH de Saint Flour	Volzac	15100	St Flour	45.03301	3.09482	04 71 60 64 64		
 finess:150782118	ehpad	EHPAD la Vigiere	Cites Cantaliennes de l'Automne	R Vigiere	15100	St Flour	45.03300	3.10376	04 71 60 24 24		77556256400077
 finess:150782324	hopital	USLD du CH de Saint-Flour	CH de Saint Flour	Volzac	15100	St Flour	45.03301	3.09482	04 71 60 64 64		26150013600047
-finess:150782951	handicap_adultes	ESAT de Montplain ADAPEI 15	ADAPEI du Cantal	R Henri Rassemusse	15101	St Flour Cedex	45.04115	3.07408	04 71 60 40 92		32198413000211
-finess:150783280	handicap_adultes	Foyer d'Hebergement les Orgues	ADAPEI du Cantal	R Etienne Mallet	15101	St Flour Cedex	45.04010	3.07920	04 71 60 44 26		32198413000245
-finess:150783363	domicile	SSIAD CH Saint-Flour - SAD Mixte CH St Flour	CH de Saint Flour	Av Docteur Mallet	15102	St Flour Cedex	45.03363	3.08281	04 71 60 64 64		26150013600062
+finess:150782951	handicap_adultes	ESAT de Montplain ADAPEI 15	ADAPEI du Cantal	R Henri Rassemusse	15101	St Flour	45.04115	3.07408	04 71 60 40 92		32198413000211
+finess:150783280	handicap_adultes	Foyer d'Hebergement les Orgues	ADAPEI du Cantal	R Etienne Mallet	15101	St Flour	45.04010	3.07920	04 71 60 44 26		32198413000245
+finess:150783363	domicile	SSIAD CH Saint-Flour - SAD Mixte CH St Flour	CH de Saint Flour	Av Docteur Mallet	15102	St Flour	45.03363	3.08281	04 71 60 64 64		26150013600062
 finess:420004509	residence	Maison de Retraite le Domaine de Marie	Le Domaine de Marie	Le Bourg	42111	La Valla sur Rochefort	45.75872	3.85191	04 77 97 95 33		33453215700016
 finess:420005969	domicile	SAD Mixte ADMR Aix-Urfe-Forez	Federation ADMR Loire	96 Bd de l'Astree	42430	St Just en Chevalet	45.91398	3.84730	04 77 65 11 75		48085162500016
 finess:420009698	handicap_adultes	FAM les Salles	Association Departementale APAJH Loire	Le College	42440	Les Salles	45.84810	3.79353	04 77 97 69 69		40862860000038
@@ -40,10 +40,10 @@ finess:420792780	domicile	ADMR SAD Aide Saint Just en Chevalet	Federation ADMR L
 finess:420793291	residence	Maison d'Accueil Rurale pour Personnes Agees	CCAS de Martin la Sauvete	Le Bourg	42260	St Martin la Sauvete	45.83262	3.92091	04 77 62 24 58		26420134400019
 finess:420793523	ehpad	EHPAD Saint Joseph	Association St Joseph	Le Bourg	42111	St Didier sur Rochefort	45.79306	3.84287	04 77 97 91 37		38125987800019
 finess:420794588	handicap_adultes	ESAT le Colombier - la Blegniere Cremeaux	Association la Plume Verte	18 Che de la Blegniere	42260	Cremeaux	45.90889	3.92794	04 77 66 44 20		33447499600058
-finess:430000026	hopital	Centre Hospitalier Sainte Marie le Puy	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43009	Le Puy en Velay Cedex	45.05175	3.90166	04 71 07 55 55		77563330800033
+finess:430000026	hopital	Centre Hospitalier Sainte Marie le Puy	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43009	Le Puy en Velay	45.05175	3.90166	04 71 07 55 55		77563330800033
 finess:430000042	ehpad	EHPAD Residence les 2 Volcans d'Allegre	Maison de Retraite	7 R Grellet de Deyte	43270	Allegre	45.20233	3.71795	04 71 00 70 06		26430001300010
 finess:430000109	hopital	Clinique Bon Secours	Clinique Bon Secours	67 Av Marechal Foch	43000	Le Puy en Velay	45.03499	3.88724	04 71 09 05 84		38948303300012
-finess:430000117	hopital	Centre Hospitalier du Puy en Velay	CH Emile Roux le Puy	12 Bd du Dr Chantemesse	43012	Le Puy en Velay Cedex	45.04307	3.88354	04 71 04 32 10		26430284500013
+finess:430000117	hopital	Centre Hospitalier du Puy en Velay	CH Emile Roux le Puy	12 Bd du Dr Chantemesse	43012	Le Puy en Velay	45.04307	3.88354	04 71 04 32 10		26430284500013
 finess:430000133	ehpad	EHPAD Saint Dominique - Craponne	Association Hospitaliere Sainte Marie	1 Av de la Gare	43500	Craponne sur Arzon	45.33360	3.85072	04 71 01 12 00		
 finess:430000158	hopital	Clinique du Velay	Clinique le Clos de Beauregard	1 Che de Bouthezard	43000	Le Puy en Velay	45.05263	3.88016	04 71 07 22 22		58655013900024
 finess:430000166	hopital	Centre SSR Jalavoux	Association Hospitaliere Saint-Joseph	1 Che du Coteau	43000	Aiguilhe	45.05191	3.88762	04 71 05 35 00		77911429700012
@@ -89,7 +89,7 @@ finess:430005538	protection	Foyer Departemental de l'Enfance	Departement de la H
 finess:430005579	handicap_adultes	ESAT les Horizons	ADAPEI de la Haute Loire	210 Av des Estelles	43000	Le Puy en Velay	45.01655	3.90651	04 71 03 11 44		77560376400066
 finess:430005629	ehpad	EHPAD le Verger de Lea	CCAS le Puy en Velay	R Bonnassieu	43000	Le Puy en Velay	45.04307	3.88354	04 71 02 16 99		26430025200063
 finess:430005868	handicap_enfants	CAMSP APAJH 43 Espaly Saint Marcel	APAJH Haute-Loire	Imp des Gravieres	43750	Vals Pres le Puy	45.03281	3.88083	04 71 04 10 20		33841058200062
-finess:430005983	hopital	Centre de Soins de Longue Duree	CH Emile Roux le Puy	12 Bd du Dr Chantemesse	43012	Le Puy en Velay Cedex	45.04307	3.88354	04 71 04 32 10		26430284500104
+finess:430005983	hopital	Centre de Soins de Longue Duree	CH Emile Roux le Puy	12 Bd du Dr Chantemesse	43012	Le Puy en Velay	45.04307	3.88354	04 71 04 32 10		26430284500104
 finess:430005991	domicile	SSIAD Mutualite Sante Haute-Loire	Mutualite Francaise 42 - 43 - 63 Ssam	21 R des Moulins	43000	Le Puy en Velay	45.03787	3.88469	04 71 05 39 30		77560243600807
 finess:430006106	handicap_adultes	EAM Saint Nicolas Rosieres	Assoc Résidence St Nicolas	56 Pl des Noyers	43800	Rosieres	45.13249	3.98861	04 71 57 61 25		
 finess:430006148	hopital	Hopital de Jour Adultes l'Etrier	Association Hospitaliere Sainte Marie	15 R de Corsac	43700	Brives Charensac	45.05204	3.91570	04 71 07 55 55		
@@ -108,13 +108,13 @@ finess:430007047	ehpad	EHPAD Residence la Roseraie	Association Hospitaliere Sain
 finess:430007088	hopital	Hopital de Jour Adultes Brioude	Association Hospitaliere Sainte Marie	R Veysseyre	43100	Brioude	45.29764	3.38007	04 71 74 98 16		77563330800348
 finess:430007161	domicile	SSIAD de Brioude	CH de Brioude	2 R Michel de l'Hospital	43100	Brioude	45.29619	3.38212	04 71 50 99 99		26430003900064
 finess:430007377	hopital	USLD CH Pierre Gallice	CH de Langeac	19 R du 19 Mars 1962	43300	Langeac	45.09477	3.49375	04 71 74 59 00		26430006200058
-finess:430007419	hopital	Service de Long Sejour	Association Hospitaliere Sainte Marie	Rte de Montredon	43009	Le Puy en Velay Cedex	45.05016	3.89775	04 71 07 55 55		77563330800678
+finess:430007419	hopital	Service de Long Sejour	Association Hospitaliere Sainte Marie	Rte de Montredon	43009	Le Puy en Velay	45.05016	3.89775	04 71 07 55 55		77563330800678
 finess:430007567	residence	Maison de Retraite pour Personnes Agees la Musette	CIAS Loudes	Rte de Collanges	43320	Loudes	45.08844	3.74483	04 71 08 04 45		26430396700022
 finess:430007609	ehpad	Maison d'Accueil Pr Personnes Agees Dependantes	Mais.d'Accueil Pers.Agees Dep.	R Jeanne d'Arc	43230	Paulhaguet	45.20598	3.51684	04 71 76 89 00		26430013800023
-finess:430007617	ehpad	Maison d'Accueil pour Personnes Agees Dependantes	CCAS le Puy en Velay	R Dunkerque	43006	Le Puy en Velay Cedex	45.03845	3.90158	04 71 09 89 89		26430025200022
+finess:430007617	ehpad	Maison d'Accueil pour Personnes Agees Dependantes	CCAS le Puy en Velay	R Dunkerque	43006	Le Puy en Velay	45.03845	3.90158	04 71 09 89 89		26430025200022
 finess:430007658	domicile	SSIAD CH Langeac	CH de Langeac	R du 19 Mars 1962	43300	Langeac	45.09477	3.49375	04 71 77 06 50		26430006200108
-finess:430007856	ehpad	EHPAD les Patios du Velay	CH Emile Roux le Puy	Bd du Docteur Chantemesse	43012	Le Puy en Velay Cedex	45.04307	3.88354	04 71 04 35 30		26430284500146
-finess:430007864	ehpad	EHPAD Sainte-Anne du Chs Sainte-Marie	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43009	Le Puy en Velay Cedex	45.05175	3.90166	04 71 07 55 35		77563330801700
+finess:430007856	ehpad	EHPAD les Patios du Velay	CH Emile Roux le Puy	Bd du Docteur Chantemesse	43012	Le Puy en Velay	45.04307	3.88354	04 71 04 35 30		26430284500146
+finess:430007864	ehpad	EHPAD Sainte-Anne du Chs Sainte-Marie	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43009	Le Puy en Velay	45.05175	3.90166	04 71 07 55 35		77563330801700
 finess:430007872	ehpad	EHPAD Marie Pia	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43000	Le Puy en Velay	45.05175	3.90166	04 73 19 84 50		77563330801692
 finess:430008052	handicap_enfants	CAMSP Rezocamsp - APAJH 43	APAJH Haute-Loire	5 R de la Chauniere	43100	Brioude	45.29522	3.37650	04 71 50 54 01		33841058200120
 finess:430008227	handicap_adultes	Foyer de Vie la Chaumine	ADAPEI de la Haute Loire	R Jacques Viscomte	43750	Vals Pres le Puy	45.02982	3.87376	04 71 05 73 43		77560376400074
@@ -126,7 +126,7 @@ finess:430008862	domicile	SAD Junior Senior	SARL Mieux Vivre	3 R des Remparts	43
 finess:430008912	protection	Service d'Activite de Jour Defi	Asea 43	14 Che des Mauves	43000	Le Puy en Velay	45.03757	3.91082	04 71 05 65 32		77560377200176
 finess:430008920	hopital	Hopital de Jour Enfants Brioude	Association Hospitaliere Sainte Marie	R Veysseyre	43100	Brioude	45.29764	3.38007			
 finess:430008979	domicile	Spasad ADMR 43	Fed.Dep.Associations ADMR Haute Loire	13 Av Pierre et Marie Curie	43770	Chadrac	45.05988	3.90203	04 71 09 26 31		77914573900040
-finess:430009134	hopital	Icln Site Emile Roux - Chu42	CHU de Saint Etienne	12 Bd du Dr Chantemesse	43012	Le Puy en Velay Cedex	45.04307	3.88354			26420030400865
+finess:430009134	hopital	Icln Site Emile Roux - Chu42	CHU de Saint Etienne	12 Bd du Dr Chantemesse	43012	Le Puy en Velay	45.04307	3.88354			26420030400865
 finess:430009266	domicile	SAAD 3s Serenite	3s Serenite	6 R du Pensionnat de Notre Dame	43000	Le Puy en Velay	45.04175	3.87992	07 71 57 86 14		83168160600024
 finess:430009423	handicap_adultes	EAM le Compostelle	Association Abbe de l'Epee	14 R Antoine de Saint-Nectaire	43000	Le Puy en Velay	45.03943	3.89371	04 71 04 58 58		35218409700074
 finess:430009449	domicile	SAAD Esprit d'Familles	Esprit d'Familles		43320	Sanssac l Eglise	45.05108	3.78034			84079236000017
@@ -148,19 +148,19 @@ finess:430009936	domicile	ADMR le Puy en Velay	Fed.Dep.Associations ADMR Haute L
 finess:430010041	domicile	ADMR St Paulien	Fed.Dep.Associations ADMR Haute Loire	16 Che de l'Usine Bongiraud	43350	St Paulien	45.13330	3.80899	04 71 00 47 51		30382929500037
 finess:430010074	domicile	ADMR Ste Florine	Fed.Dep.Associations ADMR Haute Loire	1 R Pasteur	43250	Ste Florine	45.40658	3.32022	04 73 54 06 23		32407717100027
 finess:430010108	domicile	ADMR Tirange Boisset St Pal en Chalenc	Fed.Dep.Associations ADMR Haute Loire	1 Pl de la Cooperative	43500	St Pal de Chalencon	45.35674	3.95691	04 71 75 20 36		77915445900019
-finess:430010223	hopital	Hopital de Jour Adultes Montredon le Puy	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43009	Le Puy en Velay Cedex	45.05175	3.90166			
-finess:430010231	hopital	Hopital de Jour Enfants le Puy	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43009	Le Puy en Velay Cedex	45.05175	3.90166			
+finess:430010223	hopital	Hopital de Jour Adultes Montredon le Puy	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43009	Le Puy en Velay	45.05175	3.90166			
+finess:430010231	hopital	Hopital de Jour Enfants le Puy	Association Hospitaliere Sainte Marie	50 Rte de Montredon	43009	Le Puy en Velay	45.05175	3.90166			
 finess:430010298	domicile	Service a Domicile - ADMR Tisf 43	Fed.Dep.Associations ADMR Haute Loire	1 Imp de la Tour	43000	Polignac	45.07044	3.88975	04 71 09 78 05		77914573900040
 finess:430010454	domicile	SAAD Select Service 43	Castanet Ludovic	Rte de Monteil	43700	Brives Charensac	45.05254	3.92026			89512263800011
 finess:430010603	handicap_enfants	IME Maurice Chantelauze Annexe Brioude	Adpep 43	15 R Lous Coudeyre	43100	Fontannes	45.28804	3.42726			
 finess:630000131	hopital	Clinique Medicale de  Cardio- Pneumologie de Durtol	Asso Clinique Med Cardio Pneumo Durtol	8 Av de la Paix	63830	Durtol	45.79428	3.05270	04 73 43 29 29		44466845300012
 finess:630000149	hopital	Centre Medical Etienne Clementel	CH Etienne Clementel	25 Rte du Ctre Medical E Clementel	63530	Enval	45.90551	3.04318	04 73 33 75 55		26630781800010
-finess:630000404	hopital	Hopital Gabriel Montpied - CHU Clermont-Ferrand	CHU de Clermont-Ferrand	58 R Montalembert	63003	Clermont Ferrand Cedex 1	45.75691	3.09437	04 73 75 07 50		26630746100019
+finess:630000404	hopital	Hopital Gabriel Montpied - CHU Clermont-Ferrand	CHU de Clermont-Ferrand	58 R Montalembert	63003	Clermont Ferrand	45.75691	3.09437	04 73 75 07 50		26630746100019
 finess:630000412	hopital	Centre Hospitalier d'Ambert	CH d'Ambert	14 Av Georges Clemenceau	63600	Ambert	45.55271	3.74093	04 73 82 73 82		26630783400017
-finess:630000420	hopital	Centre Hospitalier Paul Ardier Issoire	CH Paul Ardier d'Issoire	13 R du Dr Sauvat	63503	Issoire Cedex	45.54113	3.25131	04 73 89 72 06		26630784200010
+finess:630000420	hopital	Centre Hospitalier Paul Ardier Issoire	CH Paul Ardier d'Issoire	13 R du Dr Sauvat	63503	Issoire	45.54113	3.25131	04 73 89 72 06		26630784200010
 finess:630000438	hopital	Centre Hospitalier de Riom	CH de Riom	79 Bd Etienne Clementel	63200	Riom	45.89021	3.11263	04 73 67 80 00		26630786700017
-finess:630000446	hopital	Centre Hospitalier de Thiers	CH de Thiers	Rte de Fau	63307	Thiers Cedex	45.85426	3.51631	04 73 51 10 00		26630785900071
-finess:630000487	hopital	Centre de Reeducation Fonctionnelle Notre-Dame	Assoc Hospitaliere Notre Dame	4 Av Joseph Claussat	63404	Chamalieres Cedex	45.77734	3.07199	04 73 19 58 58		77918774900014
+finess:630000446	hopital	Centre Hospitalier de Thiers	CH de Thiers	Rte de Fau	63307	Thiers	45.85426	3.51631	04 73 51 10 00		26630785900071
+finess:630000487	hopital	Centre de Reeducation Fonctionnelle Notre-Dame	Assoc Hospitaliere Notre Dame	4 Av Joseph Claussat	63404	Chamalieres	45.77734	3.07199	04 73 19 58 58		77918774900014
 finess:630000560	hopital	Centre Hospitalier de Billom	CH de Billom	3 Bd Saint Roch	63160	Billom	45.72043	3.34259	04 73 60 48 48		26630778400014
 finess:630001865	handicap_adultes	ESAT le Ceyran	C.a.P.P.a.	Dom de Ceyran	63450	St Sandoux	45.63839	3.10234	04 73 39 04 77		31961836900080
 finess:630001956	handicap_enfants	Service de Soins et d'Education Specialises a Domicile	ADAPEI du Puy-de-Dome	R de la Calandre	63600	Ambert	45.55196	3.73684	04 73 82 14 14		77563435500397
@@ -168,7 +168,7 @@ finess:630002111	ehpad	EHPAD de Ceyrat	CCAS Ceyrat	28 R Vercingetorix	63122	Ceyr
 finess:630002137	handicap_enfants	SESSAD du Marthuret	Fondation Chantelise	10 Rte de Gimeaux	63200	St Bonnet Pres Riom	45.93425	3.10840	04 73 64 10 72		77639319100098
 finess:630002475	residence	Marpa	CCAS Perignat sur Allier	R de la Resistance & du 8 Mai	63800	Perignat sur Allier	45.72917	3.23284	04 73 77 38 58		26630284300021
 finess:630002608	ehpad	EHPAD Chandalon	CIAS de Thiers Dore et Montagne	Rte d'Arconsat	63250	Chabreloche	45.88101	3.69688	04 73 94 49 30		26630927700041
-finess:630003218	ehpad	EHPAD Saint Joseph	Association Saint Joseph Chamalieres	20 Av de Villars	63407	Chamalieres Cedex	45.77554	3.05514	04 73 36 06 55		78827701000013
+finess:630003218	ehpad	EHPAD Saint Joseph	Association Saint Joseph Chamalieres	20 Av de Villars	63407	Chamalieres	45.77554	3.05514	04 73 36 06 55		78827701000013
 finess:630003549	handicap_adultes	Umsp Fap (Safi)	Alteris	31 Av Max Dormoy	63000	Clermont Ferrand	45.76822	3.08172	04 73 98 48 90		53504905000441
 finess:630003598	ehpad	EHPAD George Sand	CCAS Cournon d'Auvergne	48 Av de la Liberte	63800	Cournon d Auvergne	45.73871	3.20328	04 73 77 29 30		26630793300041
 finess:630004059	handicap_adultes	Service d'Accueil de Jour - Annexe de Cat	Association l'Espoir	15 R de la Boussadet	63118	Cebazat	45.83433	3.10772	04 73 24 75 32		40249087400037
@@ -194,7 +194,7 @@ finess:630007169	ehpad	EHPAD Residence les Oliviers	Quiedom 63	11 Av de Clermont
 finess:630008159	ehpad	EHPAD les Chenevis	Sispa Vivre Ensemble	R Leon Manier	63510	Aulnat	45.79925	3.16579	04 73 73 47 30		25630345400043
 finess:630008258	ehpad	EHPAD les Hortensias	CCAS Clermont Ferrand	3 R Berteaux	63000	Clermont Ferrand	45.76534	3.09480	04 73 23 67 50		26630007800075
 finess:630008639	domicile	SSIAD de Chamalieres	Si Soins a Domicile Chamalieres Royat	19 Av des Thermes	63400	Chamalieres	45.77418	3.06549	04 73 40 01 62		20000279800029
-finess:630008738	domicile	SAD Ca Agglo Pays d'Issoire	Cte Agglo Pays d'Issoire	7 Bd Andre Malraux	63504	Issoire Cedex	45.54528	3.24324	04 15 62 20 01		20007040700057
+finess:630008738	domicile	SAD Ca Agglo Pays d'Issoire	Cte Agglo Pays d'Issoire	7 Bd Andre Malraux	63504	Issoire	45.54528	3.24324	04 15 62 20 01		20007040700057
 finess:630008829	domicile	Service Prestataire Maintien a Domicile Pers Agees et Hand.	CCAS Beaumont	21 R Rene Brut	63110	Beaumont	45.75261	3.08734	04 43 86 50 30		26630222300026
 finess:630009165	handicap_enfants	SESSAD Mozac	ADAPEI du Puy-de-Dome	31 Av Jean Jaures	63200	Mozac	45.89126	3.08372	04 73 38 45 25		
 finess:630009173	ehpad	EHPAD le Gonfalon	CCAS Saint Antheme	29 Rte de Saint Clement	63660	St Antheme	45.52480	3.91764	04 73 95 83 46		26630199300033
@@ -230,7 +230,7 @@ finess:630010122	ehpad	EHPAD les Rives d'Artiere	Mutualite Francaise 42 - 43 - 6
 finess:630010163	ehpad	EHPAD les Jardins de la Charme	CCAS Clermont Ferrand	26 R Jacques Magnier	63100	Clermont Ferrand	45.79632	3.11970	04 73 74 91 00		26630007800158
 finess:630010171	handicap_enfants	IME Centre Pedro Poutignat	ADAPEI du Puy-de-Dome	R de la Calandre	63600	Ambert	45.55196	3.73684	04 73 82 14 14		77563435500454
 finess:630010189	domicile	Service Prestataire Maintien Domicile	CCAS Clermont Ferrand	1 R Saint Vincent	63000	Clermont Ferrand	45.77542	3.08528	04 73 98 07 80		26630007800208
-finess:630010221	handicap_enfants	Safep et Saaais (Crdv) Site Clermont	Itinova	30 R Sainte Rose	63038	Clermont Ferrand Cedex 1	45.78006	3.07913	04 73 31 80 00		
+finess:630010221	handicap_enfants	Safep et Saaais (Crdv) Site Clermont	Itinova	30 R Sainte Rose	63038	Clermont Ferrand	45.78006	3.07913	04 73 31 80 00		
 finess:630010338	domicile	Service Prestataire Maintien Domicile	Assoc.des Vieux Travailleurs	48 R de Clermont	63300	Thiers	45.85007	3.53883	04 73 80 06 16		77928352200042
 finess:630010502	protection	Complexe Éduc. Dôme-Dore-la Parenthese	Alteris	13 R de la Garde	63000	Clermont Ferrand	45.78256	3.08071	04 73 36 19 50		53504905000342
 finess:630010510	hopital	Clinique des 6 Lacs	SAS Emeis Cliniques	R Garnaudes	63400	Chamalieres	45.77315	3.05994			
@@ -268,8 +268,8 @@ finess:630012672	domicile	Service d'Aide a Domicile Sispa	Sispa Vivre Ensemble	1
 finess:630012698	handicap_adultes	Foyer de Vie de Perignat-sur-Allier	Croix Marine Auvergne Rhone Alpes	21 R sous le Torre	63800	Perignat sur Allier	45.72603	3.22582	04 73 60 45 20		77563430600234
 finess:630012714	handicap_adultes	Service d'Accueil de Jour et d'Hebergement Richelieu	C.a.P.P.a.	16 R Delarbre	63000	Clermont Ferrand	45.77743	3.09242	04 73 19 85 00		31961836900098
 finess:630013019	domicile	Spasad Lezoux Maringues Vertaizon	Siasd Lezoux Maringues Vertaizon	29 Av de Verdun	63190	Lezoux	45.83141	3.38691	04 73 73 18 86		
-finess:630013027	domicile	Spasad Clermont Dom'	CCAS Clermont Ferrand	19 R Georges Clemenceau	63033	Clermont Ferrand Cedex 1	45.77508	3.08484	04 73 98 07 80		26630007800323
-finess:630013035	domicile	Spasad Paas' Dom	Cte Agglo Pays d'Issoire	7 Bd Andre Malraux	63504	Issoire Cedex	45.54528	3.24324			
+finess:630013027	domicile	Spasad Clermont Dom'	CCAS Clermont Ferrand	19 R Georges Clemenceau	63033	Clermont Ferrand	45.77508	3.08484	04 73 98 07 80		26630007800323
+finess:630013035	domicile	Spasad Paas' Dom	Cte Agglo Pays d'Issoire	7 Bd Andre Malraux	63504	Issoire	45.54528	3.24324			
 finess:630013266	protection	Complexe Educ.Dôme-Dore-Preformation	Alteris	8 Av de la Republique	63100	Clermont Ferrand	45.78274	3.09653	04 73 36 19 50		53504905000326
 finess:630013340	protection	Service d'Accompagnements Diversifiés	Alteris	87 R Fontgieve	63000	Clermont Ferrand	45.78076	3.07598	04 73 16 25 10		53504905000292
 finess:630013555	handicap_adultes	Foyer de Vie Chandalon	CIAS de Thiers Dore et Montagne	Rte d Arconsat	63250	Chabreloche	45.88101	3.69688	04 73 94 49 30		
@@ -320,7 +320,7 @@ finess:630016020	handicap_adultes	Foyer les Granges Fah	ADAPEI du Puy-de-Dome		6
 finess:630016038	handicap_adultes	SA ESAT Pierre Doussinet	Croix Marine Auvergne Rhone Alpes	53 R Ferdinand Forest	63540	Romagnat	45.73945	3.10258			77563430600374
 finess:630016061	domicile	SAAD les Jardins d’Arcadie	SAS les Jardins d Arcadie Exploitation	9 Av du General de Gaulle	63140	Chatel Guyon	45.92235	3.06497	04 73 97 66 19		42813070200528
 finess:630016236	hopital	CH Sainte Marie 63 Htc Enfant Clermont Ferrand	Association Hospitaliere Sainte Marie	2 Av Franklin Roosevelt	63000	Clermont Ferrand	45.77706	3.07461			
-finess:630016244	hopital	CH Sainte Marie 63 Hdj Adulte Clermont Ferrand	Association Hospitaliere Sainte Marie	33 R Gabriel Peri	63037	Clermont Ferrand Cedex 1	45.77988	3.07737			
+finess:630016244	hopital	CH Sainte Marie 63 Hdj Adulte Clermont Ferrand	Association Hospitaliere Sainte Marie	33 R Gabriel Peri	63037	Clermont Ferrand	45.77988	3.07737			
 finess:630016293	hopital	Pole Ambulatoire Psy/SSR Clinea	SAS Emeis Cliniques	33 R de Rivaly	63100	Clermont Ferrand	45.79016	3.05700			
 finess:630016319	handicap_adultes	EANM Croix-Marine Aura le Cendre	Croix Marine Auvergne Rhone Alpes	19 Av du Puy Marnant	63670	Le Cendre	45.71518	3.19135			77563430600408
 finess:630016343	handicap_adultes	Foyer-Residence Roger Brechard Fah	Association Roger Brechard	45 R Diderot	63100	Clermont Ferrand	45.80471	3.11323	04 73 16 29 70		48970228200034
@@ -348,15 +348,15 @@ finess:630017440	protection	MECS Multisites Anef 03-63	Anef 03 - 63	5 Av de Jume
 finess:630017531	protection	MECS la Peyrouse - Site Issoire	Alteris	7 R Camille Chastrette	63500	Issoire	45.53371	3.24394	04 73 96 88 62		53504905000185
 finess:630017549	protection	MECS la Peyrouse	Alteris	R Francoise Sagan	63800	Cournon d Auvergne	45.73572	3.19064	04 73 68 60 75		53504905000573
 finess:630017572	hopital	Clinique Neuro-Psy des Queyriaux - Hdj Blatin	Clinique Neuro-Psy des Queyriaux	28 R Blatin	63000	Clermont Ferrand	45.77686	3.07845			38838741700016
-finess:630017713	protection	Cdef - Foyer l'Escale	Centre Enfance et Famille	22 Bd Gambetta	63403	Chamalieres Cedex	45.76842	3.07195	04 73 17 63 01		26630803000011
-finess:630017739	protection	Cdef-Foyer 11-15 Ans-Villa Orangeraie	Centre Enfance et Famille	22 Bd Gambetta	63403	Chamalieres Cedex	45.76842	3.07195	04 73 17 63 01		26630803000011
-finess:630017770	protection	Cdef Centre Parental	Centre Enfance et Famille	22 Bd Gambetta	63403	Chamalieres Cedex	45.76842	3.07195	04 73 17 63 01		26630803000011
+finess:630017713	protection	Cdef - Foyer l'Escale	Centre Enfance et Famille	22 Bd Gambetta	63403	Chamalieres	45.76842	3.07195	04 73 17 63 01		26630803000011
+finess:630017739	protection	Cdef-Foyer 11-15 Ans-Villa Orangeraie	Centre Enfance et Famille	22 Bd Gambetta	63403	Chamalieres	45.76842	3.07195	04 73 17 63 01		26630803000011
+finess:630017770	protection	Cdef Centre Parental	Centre Enfance et Famille	22 Bd Gambetta	63403	Chamalieres	45.76842	3.07195	04 73 17 63 01		26630803000011
 finess:630017796	protection	Service Educatif Polyvalent d'Accompagnements Diversifies	Centre Enfance et Famille	22 Bd Gambetta	63400	Chamalieres	45.76842	3.07195	04 73 17 63 01		26630803000011
 finess:630180040	ehpad	EHPAD le Castel Bristol	Association Hospitaliere Sainte Marie	2 Pl Allard	63130	Royat	45.76804	3.05612	04 73 29 50 00		
-finess:630780112	protection	Centre Departemental de l'Enfance et de la Famille	Centre Enfance et Famille	22 Bd Gambetta	63403	Chamalieres Cedex	45.76842	3.07195	04 73 17 63 00		26630803000011
+finess:630780112	protection	Centre Departemental de l'Enfance et de la Famille	Centre Enfance et Famille	22 Bd Gambetta	63403	Chamalieres	45.76842	3.07195	04 73 17 63 00		26630803000011
 finess:630780179	hopital	Smr Centre d'Hospitalisation de Chanat	Asso Clinique Med Cardio Pneumo Durtol	Rte du Sanatorium	63530	Chanat la Mouteyre	45.81885	3.02615	04 73 62 77 00		44466845300012
-finess:630780195	hopital	CH Sainte Marie 63 Htc Adulte Clermont Ferrand	Association Hospitaliere Sainte Marie	33 R Gabriel Peri	63037	Clermont Ferrand Cedex 1	45.77988	3.07737	04 73 43 55 10		77563330801585
-finess:630780211	hopital	Pole Sante Republique	Ste Gestion Etabl.de Soins	105 Av de la Republique	63050	Clermont Ferrand Cedex 2	45.78733	3.10514	08 26 30 44 99		86720055200026
+finess:630780195	hopital	CH Sainte Marie 63 Htc Adulte Clermont Ferrand	Association Hospitaliere Sainte Marie	33 R Gabriel Peri	63037	Clermont Ferrand	45.77988	3.07737	04 73 43 55 10		77563330801585
+finess:630780211	hopital	Pole Sante Republique	Ste Gestion Etabl.de Soins	105 Av de la Republique	63050	Clermont Ferrand	45.78733	3.10514	08 26 30 44 99		86720055200026
 finess:630780252	handicap_enfants	Institut les Gravouses (Ilg)	Institut les Gravouses	4 R de Barante	63100	Clermont Ferrand	45.78641	3.06921	04 73 31 70 80		26630800600011
 finess:630780260	handicap_enfants	Dime Um Centre (IME Farandole)	Alteris	12 R du Bon Pasteur	63000	Clermont Ferrand	45.77927	3.08866	04 73 98 48 90		53504905000458
 finess:630780278	handicap_enfants	Ditep Jean Laporte	Alteris	10 R de l'Enclos	63800	Cournon d Auvergne	45.74038	3.19992	04 73 77 61 00		53504905000276
@@ -366,7 +366,7 @@ finess:630780377	handicap_enfants	Ditep Montferrand	Fondation Ove	1 R du Franc R
 finess:630780401	hopital	Clinique Psychiatrique de l Auzon	Clinique de l'Auzon	R de la Prairie	63670	La Roche Blanche	45.70115	3.13898	04 73 79 49 49		87020098700010
 finess:630780476	handicap_enfants	Dime de Theix	Les Pep Loire Domes Allier	14 Rte du Mont-Dore	63122	St Genes Champanelle	45.70463	3.04166	04 73 87 35 17		
 finess:630780526	hopital	Centre Médical de Ceyrat	Asso les Sapins Centre Medical	27 Av des Cottages	63122	Ceyrat	45.73068	3.06315	04 73 60 81 81		42943397200016
-finess:630780542	handicap_enfants	Centre de Reeducation pour Deficients Visuels	Itinova	30 R Sainte Rose	63038	Clermont Ferrand Cedex 1	45.78006	3.07913	04 73 31 80 00		77564661500176
+finess:630780542	handicap_enfants	Centre de Reeducation pour Deficients Visuels	Itinova	30 R Sainte Rose	63038	Clermont Ferrand	45.78006	3.07913	04 73 31 80 00		77564661500176
 finess:630780930	handicap_enfants	IME de Chaudier	ADAPEI du Puy-de-Dome		63920	Peschadoires	45.82763	3.49294	04 73 80 75 11		77563435500058
 finess:630780948	handicap_adultes	ESAT ADAPEI la Plaigne	ADAPEI du Puy-de-Dome	2 R de la Plaigne	63570	Brassac les Mines	45.41595	3.33855	04 73 54 15 34		77563435500140
 finess:630780955	handicap_enfants	IME de Mozac	ADAPEI du Puy-de-Dome	61 Av Jean Moulin	63200	Mozac	45.89478	3.08346	04 73 38 02 22		77563435500272
@@ -378,11 +378,11 @@ finess:630781144	handicap_adultes	FAM le Viaduc	A.G.d. le Viaduc	32 R de l'Europ
 finess:630781151	ehpad	EHPAD les Savarounes	EHPAD les Savarounes	1 R du Roc Blanc	63400	Chamalieres	45.77762	3.06007	04 73 31 76 00		26630005200013
 finess:630781193	handicap_adultes	Fo de Scourdois	Association le Nid d'Auvergne	Scourdois	63340	St Gervazy	45.40788	3.20486	04 73 96 43 31		77927252500014
 finess:630781227	ehpad	EHPAD Mon Repos	EHPAD  Mon Repos Lezoux	5 Pl Jean Rimbert	63190	Lezoux	45.82793	3.38072	04 73 73 28 28		26630755200015
-finess:630781268	hopital	Hopital Estaing - CHU Clermont-Ferrand	CHU de Clermont-Ferrand	1 Pl Lucie Aubrac	63003	Clermont Ferrand Cedex 1	45.78146	3.11649	04 73 75 07 50		26630746100308
+finess:630781268	hopital	Hopital Estaing - CHU Clermont-Ferrand	CHU de Clermont-Ferrand	1 Pl Lucie Aubrac	63003	Clermont Ferrand	45.78146	3.11649	04 73 75 07 50		26630746100308
 finess:630781284	handicap_enfants	Ditep Montferrand Acc de Nuit Riom	Fondation Ove	42 R des Hauts de Madargue	63200	Riom	45.90870	3.09768	04 73 33 50 74		
 finess:630781375	handicap_adultes	Maison d'Accueil Specialisee les Biches	CH de Billom	9 R du Tennis	63160	Billom	45.72875	3.34388	04 73 60 48 48		26630778400022
 finess:630781409	protection	Foyer Educ.la Caravelle-Foyer Breschet	Alteris	18 R Breschet	63000	Clermont Ferrand	45.77535	3.08833	04 73 92 38 31		53504905000037
-finess:630781417	hopital	Clinique Psychiatrique les Queyriaux	Clinique Neuro-Psy des Queyriaux	R du Moutier	63801	Cournon d Auvergne Cedex	45.72828	3.20561	04 73 84 81 36		38838741700016
+finess:630781417	hopital	Clinique Psychiatrique les Queyriaux	Clinique Neuro-Psy des Queyriaux	R du Moutier	63801	Cournon d Auvergne	45.72828	3.20561	04 73 84 81 36		38838741700016
 finess:630781441	ehpad	EHPAD la Roseraie	EHPAD la Roseraie	Teyde	63420	Ardes	45.40307	3.12674	04 73 71 83 54		26630769300033
 finess:630781458	ehpad	EHPAD d'Arlanc	Maison de Retraite d'Arlanc	13 Pl l'Ouche	63220	Arlanc	45.41978	3.72531	04 73 95 88 88		26630775000015
 finess:630781474	ehpad	EHPAD les Papillons d'Or	EHPAD de Courpiere	32 Av de Thiers	63120	Courpiere	45.75678	3.53892	04 73 53 29 60		26630774300010
@@ -399,7 +399,7 @@ finess:630781623	ehpad	EHPAD Pierre Herbecq	EHPAD de Viverols	Le Chambon	63840	V
 finess:630781631	ehpad	EHPAD au Fil de l'Eau	Maison de Retraite de Volvic	4 Rte de Riom	63530	Volvic	45.87735	3.04372	04 73 33 43 83		26630771900028
 finess:630781706	handicap_enfants	IME la Roussille	ADAPEI du Puy-de-Dome	Rte de Billom	63910	Vertaizon	45.77076	3.28801	04 73 68 10 90		77563435500181
 finess:630781755	hopital	Centre Medical Infantile de Romagnat	Association Enfants Cheminots	3 R de la Prugne	63540	Romagnat	45.72741	3.09530	04 73 62 76 00		77567822000036
-finess:630781771	hopital	CHU Psychiatrie	CHU de Clermont-Ferrand	R Montalembert	63003	Clermont Ferrand Cedex 1	45.75851	3.09416			26630746100084
+finess:630781771	hopital	CHU Psychiatrie	CHU de Clermont-Ferrand	R Montalembert	63003	Clermont Ferrand	45.75851	3.09416			26630746100084
 finess:630781789	handicap_adultes	ESAT du Marand	C.a.P.P.a.	Dom du Marand	63450	St Amant Tallende	45.65962	3.10216	04 73 39 40 40		31961836900031
 finess:630781805	protection	Maison Accueil-Administratif	Alteris	24 All des Abricotiers	63100	Clermont Ferrand	45.79595	3.10413	04 73 14 10 00		53504905000029
 finess:630781821	hopital	Clinique Psychiatrique le Grand Pre	SAS Emeis Cliniques	Bp 90780 les Chaves	63830	Durtol	45.79493	3.05323	04 73 60 79 70		
@@ -412,7 +412,7 @@ finess:630783355	ehpad	EHPAD Docteur Reynaud	CIAS Riom Limagne et Volcans	8 R du
 finess:630783371	residence	Logement-Foyer M. et Mme Viple	CCAS Clermont Ferrand	37 R a Bellet	63100	Clermont Ferrand	45.79046	3.11359	04 73 25 60 61		26630007800059
 finess:630783397	handicap_adultes	ESAT le Brezet Mermoz	ADAPEI du Puy-de-Dome	132 Av Jean Mermoz	63100	Clermont Ferrand	45.78997	3.13031	04 73 98 21 41		77563435500280
 finess:630783405	handicap_adultes	Fah Rue de Blanzat	ADAPEI du Puy-de-Dome	249 R de Blanzat	63000	Clermont Ferrand	45.80241	3.08665	04 73 37 80 79		
-finess:630783470	ehpad	Mr du Chg de Riom	CH de Riom	79 Bd Etienne Clementel	63204	Riom Cedex	45.89021	3.11263	04 73 67 80 00		26630786700041
+finess:630783470	ehpad	Mr du Chg de Riom	CH de Riom	79 Bd Etienne Clementel	63204	Riom	45.89021	3.11263	04 73 67 80 00		26630786700041
 finess:630783488	hopital	Centre de Long Sejour de Prebayle	CH d'Ambert	14 Av Georges Clemenceau	63600	Ambert	45.55271	3.74093	04 73 82 08 23		26630783400025
 finess:630783504	ehpad	Mr du CH de Secteur de Thiers	CH de Thiers	Les Belins	63300	Thiers	45.84601	3.54968	04 73 51 12 80		26630785900022
 finess:630783538	hopital	Hopital Louise Michel - CHU Clermont-Ferrand	CHU de Clermont-Ferrand	Rte de Chateaugay	63118	Cebazat	45.84230	3.11537	04 73 75 07 50		26630746100076
@@ -430,15 +430,15 @@ finess:630784650	ehpad	EHPAD Michele Agenon	Mutualite Francaise 42 - 43 - 63 Ssa
 finess:630784676	ehpad	EHPAD Maison Saint Joseph	Chemins d'Esperance	52 R des Aizes	63190	Lezoux	45.83293	3.37914	04 73 68 27 27		
 finess:630784775	ehpad	EHPAD la Providence	Association la Providence	9 R de la Safourniere	63500	Issoire	45.53954	3.24706	04 73 89 19 81		77923516700011
 finess:630784783	ehpad	Et pour Personnes Agees Dependantes la Sainte Famille	Association la Vie	6 R Claussmann	63000	Clermont Ferrand	45.78090	3.08718	04 73 92 36 44		38139393300019
-finess:630784833	ehpad	EHPAD la Maison des Champs Fleuris	Adef Residences	21 Bd Jean-Baptiste Dumas	63038	Clermont Ferrand Cedex 1	45.78708	3.08705	04 73 36 06 06		32364952500744
+finess:630784833	ehpad	EHPAD la Maison des Champs Fleuris	Adef Residences	21 Bd Jean-Baptiste Dumas	63038	Clermont Ferrand	45.78708	3.08705	04 73 36 06 06		32364952500744
 finess:630784890	handicap_adultes	ESAT ADAPEI Mozac	ADAPEI du Puy-de-Dome	61 Av Jean Moulin	63200	Mozac	45.89478	3.08346	04 73 33 49 50		77563435500074
 finess:630784908	handicap_adultes	ESAT du CCAS de Clermont-Ferrand	CCAS Clermont Ferrand	14 R d'Enfer	63000	Clermont Ferrand	45.77486	3.08751	04 73 90 20 48		26630007800117
 finess:630784916	handicap_adultes	ESAT ADAPEI Issoire	ADAPEI du Puy-de-Dome	Pit Lavaur la Bechade	63500	Issoire	45.54509	3.25140	04 73 89 03 53		77563435500488
 finess:630784924	handicap_adultes	Fah le Pre Rond	ADAPEI du Puy-de-Dome	1001 R J B Muratore	63500	Issoire	45.54509	3.25140	04 73 89 41 16		77563435500298
 finess:630784965	handicap_adultes	Foyer les Granges Sajh	ADAPEI du Puy-de-Dome		63190	St Jean d Heurs	45.81797	3.44601	04 73 68 22 96		77563435500157
 finess:630785277	residence	Logement-Foyer le Cornonet	CCAS Cournon d'Auvergne	4 Av Livradois	63800	Cournon d Auvergne	45.73509	3.20111	04 73 84 89 17		26630793300025
-finess:630785475	handicap_adultes	ESAT le Brezet Saint Jean	ADAPEI du Puy-de-Dome	62 Bd Saint Jean	63016	Clermont Ferrand Cedex 2	45.78678	3.11994	04 73 36 48 25		77563435500355
-finess:630785657	handicap_enfants	IME les Roches Fleuries	E.M.S.P. des Galoubies	2 R des Galoubies	63406	Chamalieres Cedex	45.77116	3.06932	04 73 43 00 90		26630799000017
+finess:630785475	handicap_adultes	ESAT le Brezet Saint Jean	ADAPEI du Puy-de-Dome	62 Bd Saint Jean	63016	Clermont Ferrand	45.78678	3.11994	04 73 36 48 25		77563435500355
+finess:630785657	handicap_enfants	IME les Roches Fleuries	E.M.S.P. des Galoubies	2 R des Galoubies	63406	Chamalieres	45.77116	3.06932	04 73 43 00 90		26630799000017
 finess:630785673	handicap_adultes	ESAT ADAPEI les Cardamines	ADAPEI du Puy-de-Dome	30 Av du Val Marie	63960	Veyre Monton	45.67425	3.17654	04 73 69 95 00		77563435500306
 finess:630785731	residence	Foyer-Logement le Colombier	CIAS de Thiers Dore et Montagne	3 R Pasteur	63290	Puy Guillaume	45.96492	3.47611	04 73 94 10 22		
 finess:630785756	hopital	Ctre Reeducation Fonctionnelle Pers.Agees M.Barbat	Agessa	449 Av du Parc	63110	Beaumont	45.75549	3.09512	04 73 44 11 00		32159228900011
@@ -446,7 +446,7 @@ finess:630785798	handicap_adultes	ESAT d'Escolore	Association Valentin Hauy	Les 
 finess:630785806	handicap_adultes	Foyer d'Accueil et d'Accompagnement Richelieu	C.a.P.P.a.	16 R Delarbre	63000	Clermont Ferrand	45.77743	3.09242	04 73 19 85 00		31961836900098
 finess:630785814	ehpad	EHPAD Villa Saint Jean	Itinova	Le Bourg	63520	St Jean des Ollieres	45.64403	3.43403	04 73 70 93 86		77564661500804
 finess:630785822	handicap_adultes	Foyer de Vie Alcih	A.l.C.I.H.	5 Rte de la Tissonniere	63600	Champetieres	45.51993	3.69690	04 73 82 13 15		33532341600016
-finess:630785921	domicile	SSIAD CCAS Clermont-Ferrand	CCAS Clermont Ferrand	1 R St Vincent de Paul	63013	Clermont Ferrand Cedex 1	45.77515	3.08514	04 73 98 07 98		26630007800042
+finess:630785921	domicile	SSIAD CCAS Clermont-Ferrand	CCAS Clermont Ferrand	1 R St Vincent de Paul	63013	Clermont Ferrand	45.77515	3.08514	04 73 98 07 98		26630007800042
 finess:630786093	domicile	Service de Soins Infirmiers a Domicile de Cunlhat	EHPAD Cunlhat	Pl Lamothe	63590	Cunlhat	45.63306	3.55785	04 73 72 70 08		26630747900029
 finess:630786119	residence	Residence Autonomie la Cascade	CCAS Issoire	9 R Raoul Bardy	63500	Issoire	45.54221	3.25322	04 73 89 47 29		26630008600045
 finess:630786150	domicile	SAD Aura Santé	Aura-Airra Sante	380 R Marie Marvingt	63118	Cebazat	45.83000	3.11884	04 73 98 00 85		30537704600209
@@ -459,16 +459,16 @@ finess:630786671	domicile	Saas Billom	S.I.V.O.S.de Billom	35 Avenue de la Gare	6
 finess:630786721	handicap_enfants	Sce Soins et Soutien Specialises Pr Enf.Deficients Visuels	Les Pep Loire Domes Allier	20 R de Strasbourg	63000	Clermont Ferrand	45.78115	3.09862	04 73 90 18 39		
 finess:630787000	handicap_adultes	Auperas ESAT Commercial	A.U.P.E.R.a.S.	5 Rte de Tours sur Meymont	63590	Cunlhat	45.63670	3.55847	04 73 72 20 50		26630801400072
 finess:630787018	handicap_adultes	Fah - Foyer pour Adultes Handicapes	A.U.P.E.R.a.S.	5 Rte de Tours sur Meymont	63590	Cunlhat	45.63670	3.55847	04 73 72 20 50		
-finess:630787026	hopital	Centre de Soins de Longue Duree Issoire	CH Paul Ardier d'Issoire	13 R du Dr Sauvat	63501	Issoire Cedex	45.54113	3.25131	04 73 89 72 72		26630784200036
+finess:630787026	hopital	Centre de Soins de Longue Duree Issoire	CH Paul Ardier d'Issoire	13 R du Dr Sauvat	63501	Issoire	45.54113	3.25131	04 73 89 72 72		26630784200036
 finess:630787034	hopital	Etablissement de Soins de Longue Duree Cebazat	CHU de Clermont-Ferrand	Rte de Chateaugay	63118	Cebazat	45.84230	3.11537	04 73 75 09 16		26630746100233
-finess:630787059	hopital	Unite de Soins de Longue Duree -  CH de Thiers	CH de Thiers	Rte du Fau	63307	Thiers Cedex	45.85515	3.51580	04 73 51 10 00		26630785900089
+finess:630787059	hopital	Unite de Soins de Longue Duree -  CH de Thiers	CH de Thiers	Rte du Fau	63307	Thiers	45.85515	3.51580	04 73 51 10 00		26630785900089
 finess:630787067	ehpad	Residence Medicalisee les Melezes	CCAS Clermont Ferrand	120 R Abbe Prevost	63100	Clermont Ferrand	45.79359	3.08055	04 73 36 88 47		26630007800083
 finess:630787109	handicap_adultes	Service Plact Familial Croix Marine	Croix Marine Auvergne Rhone Alpes	17 R Pierre Doussinet	63000	Clermont Ferrand	45.76761	3.11826	04 73 45 19 19		77563430600200
 finess:630787117	domicile	SSIAD Livradois Forez	S.I.a.d. Livradois Forez	3 Av du Onze Novembre	63600	Ambert	45.54923	3.73874	04 73 82 49 14		33430203100045
 finess:630787513	ehpad	EHPAD Vimal-Chabrier	CH d'Ambert	R Anna Rodier	63600	Ambert	45.55382	3.73922	04 73 82 73 82		26630783400033
 finess:630787539	hopital	CH Sainte Marie 63 Hdj Adulte Riom	Association Hospitaliere Sainte Marie	5 Av Antoine Caux	63200	Riom	45.88932	3.11027	04 73 38 36 27		77563330800702
 finess:630787604	ehpad	EHPAD CH de Secteur d'Issoire	CH Paul Ardier d'Issoire	13 R du Docteur Sauvat	63500	Issoire	45.54125	3.25246	04 73 89 72 72		26630784200044
-finess:630787612	domicile	SAAD pour Handicapes et Personnes Agees	Mutualite du Puy-de-Dome	1 Pl du Premier Mai	63043	Clermont Ferrand Cedex 2	45.78725	3.09925	04 73 92 24 76		77563390200439
+finess:630787612	domicile	SAAD pour Handicapes et Personnes Agees	Mutualite du Puy-de-Dome	1 Pl du Premier Mai	63043	Clermont Ferrand	45.78725	3.09925	04 73 92 24 76		77563390200439
 finess:630787646	domicile	Service d'Auxiliaires de Vie pour Handicapes	CCAS Clermont Ferrand	18 R Marechal de Lattre	63000	Clermont Ferrand	45.77972	3.08653	04 73 92 80 80		26630007800091
 finess:630787679	residence	Residence Autonomie les Tilleuls	CH d'Ambert	27 Rte de Saint Clement	63660	St Antheme	45.52511	3.91762	04 73 95 48 65		
 finess:630787737	protection	Association les Amis Jeudi Dimanche	Fondation Ajd Maurice Gounon	772 Rte de l'Ance	63660	St Clement de Valorgue	45.50576	3.91569	04 73 95 41 94		52247989800143
@@ -498,7 +498,7 @@ finess:630790301	ehpad	EHPAD les Candelies	Colisee France	49 R Antoine Faucher	6
 finess:630790384	hopital	Centre de Long Sejour	Association Hospitaliere Sainte Marie	33 R Gabriel Peri	63000	Clermont Ferrand	45.77988	3.07737	04 73 37 00 99		77563330800322
 finess:630790459	handicap_adultes	EAM Vertaizon le Cedre	ADAPEI du Puy-de-Dome	24 All du Chateau de la Roussille	63910	Vertaizon	45.76972	3.29677	04 73 62 90 09		77563435500348
 finess:630790467	ehpad	EHPAD les Sources	CCAS Clermont Ferrand	11 R Saint-Rames	63000	Clermont Ferrand	45.77392	3.10208	04 73 92 94 33		26630007800133
-finess:630790483	domicile	SSIAD Ca Agglo Pays d'Issoire	Cte Agglo Pays d'Issoire	96 R de Lavaur	63504	Issoire Cedex	45.53502	3.25583	04 15 62 20 01		20007040700040
+finess:630790483	domicile	SSIAD Ca Agglo Pays d'Issoire	Cte Agglo Pays d'Issoire	96 R de Lavaur	63504	Issoire	45.53502	3.25583	04 15 62 20 01		20007040700040
 finess:630790699	handicap_enfants	Centre d'Action Medico-Social Precoce de Clermont Ferrand	APF France Handicap	112 Av de la Republique	63000	Clermont Ferrand	45.78830	3.10840	04 73 36 10 10		77568873211977
 finess:630790731	ehpad	EHPAD Ambroise Croizat	CCAS Cendre	5 R Maryse Bastie	63670	Le Cendre	45.72572	3.18630	04 73 69 91 00		26630235500026
 finess:630790780	ehpad	EHPAD les Rives d'Allier	Les Rives d'Allier	Che de Paulhat	63430	Pont du Chateau	45.79074	3.23493	04 73 83 44 31		
@@ -529,7 +529,7 @@ mairie:061c1d49-894c-4f14-b104-a9eb6b9675d8	mairie	Mairie de Villeneuve		14 rout
 mairie:072942a3-d4b2-4ca1-afb4-8a8f5c23f225	mairie	Mairie de Vergongheon		1 rue Marcel-Ustachon	43360	Vergongheon	45.37056	3.31877	04 71 76 03 62	mairie.vergongheon43@vergongheon.fr	21430258000011
 mairie:07b14bc9-570e-44cc-8e61-bf580d436e1b	mairie	Mairie de Pont-du-Château		Place de l'Hôtel-de-Ville	63430	Pont-du-Château	45.79851	3.24839	04 73 83 73 70	mairie@pontduchateau.fr	21630284400016
 mairie:07d95e47-5f57-4fb4-9b32-cfa286619e1a	mairie	Mairie de La Chapelle-Geneste		20 route des Prunus	43160	La Chapelle-Geneste	45.34979	3.66663	04 71 00 02 34	mairie.lachapellegeneste@gmail.com	21430059200018
-mairie:087d875f-d900-4c9f-828d-d3726eb242c0	mairie	Mairie de Brioude		2 place Lafayette	43101	Brioude Cedex	45.29381	3.38604	04 71 74 56 00	accueil@ville-brioude.fr	21430040200010
+mairie:087d875f-d900-4c9f-828d-d3726eb242c0	mairie	Mairie de Brioude		2 place Lafayette	43101	Brioude	45.29381	3.38604	04 71 74 56 00	accueil@ville-brioude.fr	21430040200010
 mairie:08bff354-a5f4-4b17-aede-27d493ebcaac	mairie	Mairie de La Chaulme		1 rue de la Mairie	63660	La Chaulme	45.46546	3.94533	04 73 95 41 98	la-chaulme.mairie@wanadoo.fr	21630104400014
 mairie:08ce6aa1-ca4a-4726-b64b-8baa49d6b0a0	mairie	Mairie de Félines		4 rue Rosalie-Maurin	43160	Félines	45.27105	3.74493	04 71 00 90 64	secretariat43@mairie-felines.fr	21430093100018
 mairie:08db7f36-a5bd-46bf-90f2-b2a5438b4068	mairie	Mairie de Saint-André-de-Chalencon		1 Place de L'Eglise	43130	Saint-André-de-Chalencon	45.27281	3.96909	04 71 58 45 01	mairie.st-andre-de-chalencon@wanadoo.fr	21430166500011
@@ -561,7 +561,7 @@ mairie:10cfb0f0-eeff-44d1-a99f-5719792b32ea	mairie	Mairie de Montarcher		Le Bour
 mairie:10e27528-f45d-4f91-9b69-d59afb928fda	mairie	Mairie de Chazelles		340 route de Rochelongue	43300	Chazelles	45.01942	3.48851	04 71 74 06 06	chazelles.mairie@sfr.fr	21430068300015
 mairie:1272d898-2084-4372-beab-d139604c2826	mairie	Mairie de Saint-Just-près-Brioude		1 Place de la Mairie	43100	Saint-Just-près-Brioude	45.21572	3.30551	04 71 76 72 63	mairie.stjustpresbrioude@orange.fr	21430206900015
 mairie:136c6c4f-10a3-4d3a-b6cb-4ad59e2da87e	mairie	Mairie de Châteldon		14 rue des Sept-Carreaux	63290	Châteldon	45.97782	3.51952	04 73 94 60 65	mairie@chateldon.com	21630102800017
-mairie:13e56e6a-9f0b-40e2-8b3a-c2fd0b6e066a	mairie	Mairie de Mozac		32 quater rue de l'hôtel-de-ville	63208	Mozac Cedex	45.89361	3.09463	04 73 33 71 71	contact@ville-mozac.fr	21630245500011
+mairie:13e56e6a-9f0b-40e2-8b3a-c2fd0b6e066a	mairie	Mairie de Mozac		32 quater rue de l'hôtel-de-ville	63208	Mozac	45.89361	3.09463	04 73 33 71 71	contact@ville-mozac.fr	21630245500011
 mairie:144e85f2-4091-4464-abcd-58fc4c83ebf0	mairie	Mairie de Sauvain		7 place de la Mairie	42990	Sauvain	45.67349	3.90724	04 77 76 81 60	mairie-sauvain@sauvain.fr	21420298800017
 mairie:14f04147-53fa-42e7-a4c7-cd2e62718154	mairie	Mairie de Sardon		7 rue de la Mairie	63260	Sardon	45.96300	3.22238	04 73 97 91 43	mairie.sardon@orange.fr	21630406300011
 mairie:14f0ad7c-ff88-4fe5-9a01-98d8ccad5c36	mairie	Mairie de Saint-Germain-Laprade		1 place de la Mairie	43700	Saint-Germain-Laprade	45.03801	3.96855	04 71 03 00 77	secretariat@saintgermainlaprade.fr	21430190500011
@@ -948,7 +948,7 @@ mairie:bb070dbb-4544-4979-9a7c-fd73074f479c	mairie	Mairie de Grandval		161 Route
 mairie:bb7d8e37-abd7-4e6f-8cd8-ce592b7e5f28	mairie	Mairie de Malrevers		20 Impasse Clément-Charbonnier	43800	Malrevers	45.09820	3.96557	04 71 08 51 88	mairie@malrevers.fr	21430126900012
 mairie:bb95fbfd-8cd2-4f5a-a0c9-c0cb7a74711d	mairie	Mairie de Sauvagnat-Sainte-Marthe		1 place du Creux-de-la-Grave	63500	Sauvagnat-sainte-marthe	45.58892	3.21130	04 73 96 61 06	contact.sauvagnatstemarthe@orange.fr	21630411300014
 mairie:bc2eb42c-6d61-4345-b55d-8c68ddb5df2c	mairie	Mairie de Saint-Beauzire		3 rue de la Mairie	43100	Saint-Beauzire	45.27582	3.26625	04 71 76 80 42	mairiestbeauzire@orange.fr	21430170700011
-mairie:bc3d519f-ce2b-474d-8e0a-b0c2b5d4aade	mairie	Mairie de Cournon-d'Auvergne		Place de la Mairie	63800	Cournon-d'Auvergne Cedex	45.74191	3.19912	04 73 69 90 00	contact@cournon-auvergne.fr	21630124200014
+mairie:bc3d519f-ce2b-474d-8e0a-b0c2b5d4aade	mairie	Mairie de Cournon-d'Auvergne		Place de la Mairie	63800	Cournon-d'Auvergne	45.74191	3.19912	04 73 69 90 00	contact@cournon-auvergne.fr	21630124200014
 mairie:bc616b1a-9f6e-4552-add2-0fcbb99b9ab6	mairie	Mairie de Moriat		12 place Pouget	63340	Moriat	45.40482	3.26217	04 73 96 42 53	mairie-moriat@orange.fr	21630242200011
 mairie:bd2bb918-5a6c-476c-8406-68e2c1b8d8f8	mairie	Mairie de Limons		1 place Paul-Liobat	63290	Limons	45.97124	3.44376	04 73 94 71 54	mairie@limons.fr	21630196000011
 mairie:bd6b3c8a-5c10-4e2f-a025-5908483e9e6a	mairie	Mairie de Grandrif		1 place de la Jarpe	63600	Grandrif	45.50534	3.81753	04 73 82 03 01	grandrif.mairie@wanadoo.fr	21630173900019

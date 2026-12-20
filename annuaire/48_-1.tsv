@@ -1,5 +1,5 @@
 finess:140000233	hopital	CH  Falaise	CH  Falaise	Bd des Bercagnes	14700	Falaise	48.89155	-0.20494	02 31 40 40 40		26140100400013
-finess:140000373	hopital	Centre Hospitalier de Vire	CH Vire	4 R Emile Desvaux	14504	Vire Cedex	48.83727	-0.88551	02 31 67 47 01		26140097200012
+finess:140000373	hopital	Centre Hospitalier de Vire	CH Vire	4 R Emile Desvaux	14504	Vire	48.83727	-0.88551	02 31 67 47 01		26140097200012
 finess:140000548	handicap_enfants	Dame de Falaise	Apaei des Pays d'Auge et de Falaise	33 R Brette	14700	Falaise	48.88938	-0.21032	02 31 90 13 36		77556138400030
 finess:140000597	handicap_enfants	Dame de l'APAJH	Federation des APAJH	10 R du sous Liau	14570	St Remy	48.93740	-0.50568	02 31 69 72 40		
 finess:140000613	handicap_enfants	IME du Bocage	Apaei Bocage Virois & Suisse Normande	21 R des Noes Davy	14500	Vire Normandie	48.84095	-0.87768	02 31 68 10 69		38054370200027
@@ -91,11 +91,11 @@ finess:500026935	domicile	Service d'Aide a Domicile - Secteur Torigny-les-Villes
 finess:530000124	hopital	Clinique Notre Dame de Pritz	Clinique de Change Notre Dame de Pritz	Rte de Niafles	53810	Change	48.10181	-0.76800	02 43 53 67 30		55655008500014
 finess:530000140	hopital	Centre Hospitalier Ernee	CH d'Ernee	20 Av de Paris	53500	Ernee	48.29600	-0.92279	02 43 08 31 31		26530014500017
 finess:530000165	hopital	Hopital Local Evron	CH d'Evron	4 R de la Liberation	53600	Evron	48.15751	-0.40923	02 43 66 66 66		26530015200013
-finess:530000173	hopital	Centre Hospitalier Nord Mayenne	CH du Nord Mayenne	229 Bd Paul Lintier	53103	Mayenne Cedex	48.30446	-0.60977	02 43 08 73 00		26530027700125
-finess:530000199	handicap_enfants	Institut Medico Educatif Jb  Messager	ADAPEI 53	17 R Leonce Malecot	53022	Laval Cedex 9	48.07881	-0.75636	02 43 91 48 00		77561400100144
+finess:530000173	hopital	Centre Hospitalier Nord Mayenne	CH du Nord Mayenne	229 Bd Paul Lintier	53103	Mayenne	48.30446	-0.60977	02 43 08 73 00		26530027700125
+finess:530000199	handicap_enfants	Institut Medico Educatif Jb  Messager	ADAPEI 53	17 R Leonce Malecot	53022	Laval	48.07881	-0.75636	02 43 91 48 00		77561400100144
 finess:530000215	handicap_enfants	Ditep Pro-Andouillé	Association Felix Jean Marchais	22 R Ulphace Benoist	53240	Andouille	48.17359	-0.78329	02 43 69 75 19		
 finess:530000223	handicap_enfants	Cafs Jb Messager Laval	ADAPEI 53	17 R Leonce Malecot	53000	Laval	48.07881	-0.75636	02 43 59 09 33		77561400100045
-finess:530000264	hopital	Centre Hospitalier de Laval	CH de Laval	33 R du Haut Rocher	53015	Laval Cedex	48.06558	-0.78241	02 43 66 50 00		26530023600014
+finess:530000264	hopital	Centre Hospitalier de Laval	CH de Laval	33 R du Haut Rocher	53015	Laval	48.06558	-0.78241	02 43 66 50 00		26530023600014
 finess:530000611	hopital	Hopital Local Villaines la Juhel	CH Jules Doitteau	21 R St Georges	53700	Villaines la Juhel	48.34233	-0.28344	02 43 08 70 00		26530036800015
 finess:530002070	handicap_enfants	Etablissement Medico Educatif Leon Doudard	Ekla	11 R d'Ernee	53220	Montaudin	48.38278	-0.98608	02 43 05 33 26		38305938300018
 finess:530002229	ehpad	EHPAD Maison d'Accueil Pierre Guicheney	Association Pierre Guicheney	11 R du Trianon	53410	Le Bourgneuf la Foret	48.16351	-0.96934	02 43 37 71 31		78623148000017
@@ -116,7 +116,7 @@ finess:530002476	ehpad	EHPAD Residence Bellevue	EHPAD Residence Bellevue	1 R Pas
 finess:530002500	ehpad	EHPAD Maison de Retraite Casteran	Centre Communal d Action Sociale	18 R du Docteur Poirrier	53370	St Pierre des Nids	48.39638	-0.10504	02 43 03 52 01		26530042600029
 finess:530002518	ehpad	EHPAD Marie Fanneau de la Horie	Centre Communal d Action Sociale	2 Pl de la Mairie	53250	Javron les Chapelles	48.41748	-0.33707	02 43 03 41 46		26530082200029
 finess:530002534	ehpad	EHPAD Residence de l'Oriolet	Residence de l'Oriolet	R des Sports	53480	Vaiges	48.03920	-0.47804	02 43 64 12 20		20003262100019
-finess:530002583	handicap_adultes	Foyer de Vie Therese Vohl	APF France Handicap	26 R Jean de Seze	53031	Laval Cedex 9	48.05783	-0.75023	02 43 59 26 26		77568873201317
+finess:530002583	handicap_adultes	Foyer de Vie Therese Vohl	APF France Handicap	26 R Jean de Seze	53031	Laval	48.05783	-0.75023	02 43 59 26 26		77568873201317
 finess:530002609	ehpad	EHPAD St Georges de Lisle Association Monsieur Vincent	Association Monsieur Vincent	St Georges de Lisle	53300	St Fraimbault de Prieres	48.35030	-0.58177	02 43 00 87 64		78566823700163
 finess:530002625	handicap_adultes	Foyer Occupationnel Blanche Neige	Pole Medico-Social Bais/Hambers	R de Normandie	53160	Bais	48.25413	-0.36725	02 43 37 95 07		20004488100049
 finess:530002658	handicap_enfants	Ditep la Perdriere	Association Felix Jean Marchais	91 R de Grenoux	53000	Laval	48.07788	-0.79079	02 43 91 47 30		78622688600053
@@ -133,7 +133,7 @@ finess:530003409	ehpad	EHPAD Residence Hestia	CCAS Laval	56 R de la Croix de Pie
 finess:530003466	hopital	Service Psychiatrie Adulte Lavallois	CH de Laval	40 R St Benoit	53000	Laval	48.05848	-0.78009			26530023600162
 finess:530003508	protection	MECS le Havre Rose de Lima	Fondation Apprentis d'Auteuil	1 R des Boisseliers	53810	Change	48.09699	-0.77259	02 43 56 93 14		77568879901860
 finess:530003532	handicap_adultes	Centre d'Accueil et d'Activites de Jour Beau Soleil	Ekla	Rte du Pas	53300	Ambrieres les Vallees	48.40484	-0.63956	02 43 08 99 25		38305938300158
-finess:530003540	domicile	Service de Soins Infirmiers a  Domicile du CH Nord Mayenne	CH du Nord Mayenne	224 Bd Paul Lintier	53103	Mayenne Cedex	48.30431	-0.60954	02 43 08 76 33		26530027700141
+finess:530003540	domicile	Service de Soins Infirmiers a  Domicile du CH Nord Mayenne	CH du Nord Mayenne	224 Bd Paul Lintier	53103	Mayenne	48.30431	-0.60954	02 43 08 76 33		26530027700141
 finess:530003557	domicile	SSIAD CH Jules Doiteau	CH Jules Doitteau	21 R St Georges	53700	Villaines la Juhel	48.34233	-0.28344	02 43 08 70 00		26530036800056
 finess:530003730	domicile	SAAD ADMR de la Colmont	ADMR de la Colmont	13 R Vauboire	53100	Chatillon sur Colmont	48.33774	-0.74506	02 43 03 65 61		32922477800046
 finess:530003763	domicile	Saa ADMR Pays de Mayenne	ADMR du Pays de Mayenne	38 Bd du General Leclerc	53100	Mayenne	48.29913	-0.61399	02 43 08 07 24		78623771900061
@@ -156,35 +156,35 @@ finess:530004548	hopital	Unite Accueil Therapeutique - Uat Mayenne	CH de Laval	1
 finess:530004662	domicile	Saa ADMR Erve et Charnie	ADMR de Ste Suzanne	6 R du Petit Rocher	53270	Ste Suzanne et Chammes	48.09788	-0.35535	02 43 01 78 17		34441393500042
 finess:530004720	domicile	Saa ADMR Villaines la Juhel	ADMR de Villaines la Juhel	10 R Gervaiseau	53700	Villaines la Juhel	48.34489	-0.28088	02 43 03 45 04		37873104600041
 finess:530004829	protection	MECS la Maison des Alpes	Association Chanteclair	3 R Jules Doitteau	53700	Villaines la Juhel	48.34417	-0.28031	02 43 05 35 14		78627055300120
-finess:530005834	handicap_adultes	Maison d'Accueil Specialisee l'Oceane	Epsms la Filousiere	48 Res de la Filousiere	53104	Mayenne Cedex	48.30083	-0.60284	02 43 32 18 08		26530332100037
+finess:530005834	handicap_adultes	Maison d'Accueil Specialisee l'Oceane	Epsms la Filousiere	48 Res de la Filousiere	53104	Mayenne	48.30083	-0.60284	02 43 32 18 08		26530332100037
 finess:530005883	ehpad	EHPAD la Providence	Association Monsieur Vincent	4 R du Dr Louis Sauve	53100	Mayenne	48.30706	-0.61384	02 43 30 44 32		78566823700288
 finess:530005917	handicap_enfants	Section Autistes et Troubles Envahissants du Developpement	ADAPEI 53	2 R Jacques de la Vignole	53000	Laval	48.07064	-0.77373	02 43 49 59 75		77561400100482
 finess:530005925	handicap_enfants	Service Education Specialisee Soins a Domicile Laval	ADAPEI 53	24 R Albert Einstein	53000	Laval	48.05414	-0.74182	02 43 91 48 06		77561400100623
-finess:530005966	handicap_adultes	Maison d Accueil Specialise Therese Vohl	APF France Handicap	26 R Jean de Seze	53031	Laval Cedex 9	48.05783	-0.75023	02 43 59 26 26		77568873201317
+finess:530005966	handicap_adultes	Maison d Accueil Specialise Therese Vohl	APF France Handicap	26 R Jean de Seze	53031	Laval	48.05783	-0.75023	02 43 59 26 26		77568873201317
 finess:530006048	handicap_adultes	Centre d Accueil et d Activites de Jour Ionesco	Ekla	18 R de Chalons	53950	La Chapelle Anthenaise	48.12506	-0.67497	02 43 01 10 71		38305938300232
 finess:530006709	ehpad	EHPAD Centre Inter Generationnel Multi Accueil de Laval	Cigma de Laval	101 Av des Francais Libres	53000	Laval	48.05743	-0.78669	02 43 66 31 00		52794613100028
-finess:530006758	ehpad	EHPAD Residence Perrine Thulard	Association Perrine Thulard	9 Bd Mal Leclerc	53602	Evron Cedex	48.15874	-0.40631	02 43 26 31 31		51046650100028
+finess:530006758	ehpad	EHPAD Residence Perrine Thulard	Association Perrine Thulard	9 Bd Mal Leclerc	53602	Evron	48.15874	-0.40631	02 43 26 31 31		51046650100028
 finess:530007111	domicile	SAAD ADMR Parentalite +	ADMR Parentalite +	18 R Dr Clamette et Guerin	53000	Laval	48.07064	-0.77373	02 43 59 17 41		34226489200023
 finess:530007194	handicap_enfants	Centre d'Action Medico Sociale Precoce APF	APF France Handicap	13 R Albert Blanchard	53000	Laval	48.07806	-0.79435	02 43 58 00 70		77568873208197
-finess:530007251	handicap_adultes	Foyer d'Accueil Medicalise Therese Vohl	APF France Handicap	26 R Jean de Seze	53031	Laval Cedex 9	48.05783	-0.75023	02 43 59 26 26		77568873201317
+finess:530007251	handicap_adultes	Foyer d'Accueil Medicalise Therese Vohl	APF France Handicap	26 R Jean de Seze	53031	Laval	48.05783	-0.75023	02 43 59 26 26		77568873201317
 finess:530007301	handicap_enfants	Section d'Education Motrice APF	APF France Handicap	46 R de la Fuye	53000	Laval	48.08196	-0.78156	02 43 98 35 41		77568873207066
 finess:530007368	ehpad	EHPAD KORIAN la Villa du Chene d'Or	SAS Medica France	50 R du General de Gaulle	53960	Bonchamp les Laval	48.07658	-0.70681	02 43 91 59 30		34117411801865
 finess:530007418	handicap_adultes	FAM Therese Vohl Site du Tertre	APF France Handicap	R St Bernard de Clairvaux	53000	Laval	48.05579	-0.78300	02 43 91 43 30		77568873210714
 finess:530007590	handicap_enfants	SESSAD Djinh	Geist Mayenne	R Louis de Broglie	53810	Change	48.09068	-0.75266	02 43 49 97 65		32544541900212
 finess:530007947	protection	Dispositif Dae - Ass Chanteclair	Association Chanteclair	Rte de Fougeres	53000	Laval	48.08417	-0.80359	02 43 26 89 90		78627055300203
-finess:530007962	handicap_adultes	FAM la Filousiere	Epsms la Filousiere	48 Res de la Filousiere	53104	Mayenne Cedex	48.30083	-0.60284	02 43 32 18 08		26530332100060
+finess:530007962	handicap_adultes	FAM la Filousiere	Epsms la Filousiere	48 Res de la Filousiere	53104	Mayenne	48.30083	-0.60284	02 43 32 18 08		26530332100060
 finess:530008267	handicap_adultes	Foyer de Vie Robida	Association Robida	Robida	53410	Port Brillet	48.11107	-0.94695	02 43 68 80 16		78626699900014
 finess:530008283	handicap_adultes	Logements Accompagnes Beck	ADAPEI 53	22 R Davout	53000	Laval	48.06321	-0.74995	02 43 67 13 60		77561400100680
 finess:530008291	handicap_adultes	Foyer d Hebergement Kieffer	ADAPEI 53	51 R du Cdt Philippe Kieffer	53000	Laval	48.07941	-0.78983	02 43 90 08 76		77561400100581
 finess:530008358	handicap_adultes	Foyer de Vie la Belle Ouvrage	Association la Belle Ouvrage	89 R de Nantes	53000	Laval	48.06642	-0.77968	02 43 66 04 44		
 finess:530008432	handicap_adultes	MAS Therese Vohl Site du Tertre	APF France Handicap	R Bernard de Clairvaux	53000	Laval	48.05579	-0.78300	02 43 59 26 26		77568873210714
 finess:530008457	handicap_adultes	Foyer de Vie Ionesco Personnes Handicapees Vieillissantes	Ekla	18 R de Chalons	53950	La Chapelle Anthenaise	48.12506	-0.67497	02 43 01 10 71		38305938300281
-finess:530008481	handicap_adultes	Logements Accompagnes Therese Vohl	APF France Handicap	26 R Jean de Seze	53031	Laval Cedex 9	48.05783	-0.75023	02 43 59 26 26		77568873201317
+finess:530008481	handicap_adultes	Logements Accompagnes Therese Vohl	APF France Handicap	26 R Jean de Seze	53031	Laval	48.05783	-0.75023	02 43 59 26 26		77568873201317
 finess:530008499	handicap_adultes	Centre d Activites et d Accueil de Jour la Belle Ouvrage	Association la Belle Ouvrage	89 R de Nantes	53000	Laval	48.06642	-0.77968	02 43 66 04 44		
 finess:530008507	handicap_adultes	Logements Accompagnes la Belle Ouvrage	Association la Belle Ouvrage	89 R de Nantes	53000	Laval	48.06642	-0.77968	02 43 66 04 44		
 finess:530008523	handicap_adultes	Foyer de Vie Ionesco	Ekla	18 R de Chalons	53950	La Chapelle Anthenaise	48.12506	-0.67497	02 43 01 10 71		38305938300224
 finess:530008622	handicap_enfants	Unite Enseignement Maternelle Autisme	ADAPEI 53	17 Pl Augustine Fouillee	53000	Laval	48.06351	-0.79916	02 43 59 20 70		77561400100615
-finess:530008671	hopital	Unité Chimiothérapie CH Laval Site Polyclinique du Maine	CH de Laval	4 Av des Francais Libres	53010	Laval Cedex	48.05828	-0.78700			
+finess:530008671	hopital	Unité Chimiothérapie CH Laval Site Polyclinique du Maine	CH de Laval	4 Av des Francais Libres	53010	Laval	48.05828	-0.78700			
 finess:530008812	domicile	Saa A2micile Region Centre	SARL A2micile Region Centre	37 R Emile Brault	53000	Laval	48.07035	-0.79608	02 43 53 69 44		79148134400566
 finess:530008861	handicap_enfants	SAS Handicaps Rares	Association Voir Ensemble	10 All Louis Vincent	53000	Laval	48.06853	-0.79342	02 43 53 22 11		77566441000534
 finess:530008929	domicile	Spasad Experimental Integre Pays de Loiron	Assmadone	5 Bd des Marronniers	53410	Le Bourgneuf la Foret	48.16229	-0.96795			
@@ -237,29 +237,29 @@ finess:530028604	handicap_adultes	Etablissement et Service d Aide par le Travail
 finess:530028620	handicap_adultes	ESAT Robida	Association Robida	Robida	53410	Port Brillet	48.11321	-0.97279	02 43 68 80 16		78626699900014
 finess:530028968	ehpad	EHPAD le Verger de Jeanne Centre Hospitalier Laval	CH de Laval	19 R Jeanne Jugan	53000	Laval	48.06692	-0.75242	02 43 66 50 54		26530023600022
 finess:530029156	handicap_adultes	Maison d'Accueil Specialisee le Bel Aubepin	Association Perrine Thulard	2 R de la Liberation	53600	Evron	48.15690	-0.40703	02 43 01 62 54		51046650100036
-finess:530029164	ehpad	EHPAD Notre Dame de la Misericorde Laval	Assoc. Therese Rondeau	27 R de Paradis	53013	Laval Cedex	48.06858	-0.76493	02 43 59 04 70		31343567900011
+finess:530029164	ehpad	EHPAD Notre Dame de la Misericorde Laval	Assoc. Therese Rondeau	27 R de Paradis	53013	Laval	48.06858	-0.76493	02 43 59 04 70		31343567900011
 finess:530029180	ehpad	EHPAD Saint Fraimbault	Association Mariale d'Entraide	Rte de Javron	53110	Lassay les Chateaux	48.43761	-0.49162	02 43 04 72 45		77680969100087
 finess:530029198	ehpad	EHPAD Residence de l'Oriolet	Residence de l'Oriolet	12 R du Mans	53210	Soulge sur Ouette	48.05856	-0.56575	02 43 02 31 27		20003262100027
 finess:530029297	ehpad	EHPAD la Residence Paul Laize	Association Anne Boivent	92 R de la Charpenterie	53410	Port Brillet	48.10671	-0.98148	02 43 01 81 16		43447329400206
 finess:530029321	ehpad	EHPAD Residence Eugene Marie	CCAS de Montaudin	28 R de Normandie	53220	Montaudin	48.38789	-0.98866	02 43 05 33 12		26530135800023
 finess:530029339	residence	Residence de Mayenne	CCAS de Mayenne	Imp Parc des Loisirs	53100	Mayenne	48.30354	-0.62489	02 43 04 18 09		26530121800029
 finess:530029347	ehpad	EHPAD Residence Eurolat	Ca EHPAD Eurolat	61 R Jean Cottereau	53940	St Berthevin	48.06487	-0.83045	02 43 69 32 59		26530314900016
-finess:530029792	domicile	SAAD CCAS Laval	CCAS Laval	22 Pl Albert Jacquard	53013	Laval Cedex	48.07790	-0.78542	02 43 49 47 47		26530085500219
+finess:530029792	domicile	SAAD CCAS Laval	CCAS Laval	22 Pl Albert Jacquard	53013	Laval	48.07790	-0.78542	02 43 49 47 47		26530085500219
 finess:530029818	domicile	SAAD CCAS Mayenne	CCAS de Mayenne	10 R de Verdun	53100	Mayenne	48.30614	-0.62082	02 43 30 21 37		26530121800045
 finess:530030121	hopital	Hopital de Jour en Sante Mentale	CH de Laval	45 R Chef Bataillon Henri Geret	53000	Laval	48.08015	-0.78627			26530023600154
-finess:530030139	ehpad	EHPAD le Faubourg St Venerand Centre Hospitalier Laval	CH de Laval	15 R d'Anvers	53006	Laval Cedex	48.06595	-0.76530	02 43 66 51 27		26530023600287
+finess:530030139	ehpad	EHPAD le Faubourg St Venerand Centre Hospitalier Laval	CH de Laval	15 R d'Anvers	53006	Laval	48.06595	-0.76530	02 43 66 51 27		26530023600287
 finess:530030154	handicap_enfants	SESSAD Geist	Geist Mayenne	21 R Ferdinand Buisson	53810	Change	48.09390	-0.75670	02 43 49 89 90		32544541900196
 finess:530030162	handicap_adultes	Foyer d'Accueil Medicalise l'Etape	ADAPEI 53	56 Av du General Patton	53000	Laval	48.08044	-0.78869	02 43 91 43 30		77561400100250
 finess:530030170	residence	Residence Autonomie les Charmes	CH d'Evron	4 R de la Liberation	53600	Evron	48.15751	-0.40923	02 43 66 66 66		26530015200039
 finess:530031301	hopital	Hopital de Jour Pedo Psychiatrie	CH de Laval	R de Nantes	53000	Laval	48.06791	-0.78054	02 43 53 10 14		26530023600279
 finess:530031350	ehpad	EHPAD HL les Couleurs de la Vie	CH Jules Doitteau	21 R St Georges	53700	Villaines la Juhel	48.34233	-0.28344	02 43 08 70 00		26530036800023
 finess:530031368	ehpad	EHPAD le Bois Joli Centre Hospitalier d'Evron	CH d'Evron	4 R de la Liberation	53600	Evron	48.15751	-0.40923	02 43 66 65 07		26530015200021
-finess:530031376	ehpad	EHPAD Paul Lintier  du Centre Hospitalier Nord Mayenne	CH du Nord Mayenne	168 Bd Paul Lintier	53103	Mayenne Cedex	48.30393	-0.60985	02 43 08 73 00		26530027700018
+finess:530031376	ehpad	EHPAD Paul Lintier  du Centre Hospitalier Nord Mayenne	CH du Nord Mayenne	168 Bd Paul Lintier	53103	Mayenne	48.30393	-0.60985	02 43 08 73 00		26530027700018
 finess:530031384	hopital	Unite de Soins de Longue Duree Jardin d'Arcadie	CH du Nord Mayenne	5 R Roullois	53100	Mayenne	48.30390	-0.61339	02 43 08 73 00		26530027700042
-finess:530031590	domicile	Service Autonomie a Domicile du CCAS Laval	CCAS Laval	22 Pl Albert Jacquard	53013	Laval Cedex	48.07790	-0.78542	02 43 49 47 07		26530085500201
+finess:530031590	domicile	Service Autonomie a Domicile du CCAS Laval	CCAS Laval	22 Pl Albert Jacquard	53013	Laval	48.07790	-0.78542	02 43 49 47 07		26530085500201
 finess:530031608	domicile	Service de Soins Infirmiers a Domicile CH Ernee	CH d'Ernee	20 Av de Paris	53500	Ernee	48.29600	-0.92279	02 43 08 31 41		26530014500041
 finess:530031764	residence	Residence Autonomie du Docteur Jacquelin	Centre Communal Action Sociale	22 R de l Hopital	53500	Ernee	48.29509	-0.93285	02 43 05 84 90		26530073100030
-finess:530031962	hopital	Polyclinique du Maine	S.a. Polyclinique du Maine	4 Av des Francais Libres	53010	Laval Cedex	48.05828	-0.78700	02 43 66 36 00		33212568100020
+finess:530031962	hopital	Polyclinique du Maine	S.a. Polyclinique du Maine	4 Av des Francais Libres	53010	Laval	48.05828	-0.78700	02 43 66 36 00		33212568100020
 finess:530031970	domicile	Service de Soins Infirmiers a Domicile CH Evron	CH d'Evron	4 R de la Liberation	53600	Evron	48.15751	-0.40923	02 43 66 65 00		26530015200054
 finess:530032028	handicap_adultes	Foyer d'Hebergement Ionesco	Ekla	18 R de Chalons	53950	La Chapelle Anthenaise	48.12506	-0.67497	02 43 01 10 71		38305938300224
 finess:530032036	handicap_adultes	Foyer d Hebergement la Passerelle	Ekla	Rte de St Etienne	53120	Gorron	48.40487	-0.81126	02 43 08 41 40		38305938300042
@@ -274,8 +274,8 @@ finess:530032838	handicap_adultes	Centre d Accueil et d Activite de Jour pour Ha
 finess:530032978	residence	Residence Autonomie les Rosiers	CCAS Bonchamps les Laval	R des Rosiers	53960	Bonchamp les Laval	48.07324	-0.69842	02 43 90 34 04		26530224000022
 finess:530033026	handicap_adultes	Centre d'Activites de Jour Laval	ADAPEI 53	R des Freres Lumiere	53000	Laval	48.08476	-0.73797	02 43 53 84 97		77561400100599
 finess:530033034	handicap_enfants	Service d'Education et Soins a Domicile pour Malvoyants	Association Voir Ensemble	10 All Louis Vincent	53000	Laval	48.06853	-0.79342	02 43 53 22 11		77566441000534
-finess:530033042	handicap_adultes	ESAT la Madeleine	Epsms la Filousiere	48 Res de la Filousiere	53104	Mayenne Cedex	48.30083	-0.60284	02 43 32 07 54		26530332100029
-finess:530033067	ehpad	EHPAD Carpe Diem	CH du Nord Mayenne	224 Bd Paul Lintier	53103	Mayenne Cedex	48.30431	-0.60954	02 43 08 73 00		26530027700067
+finess:530033042	handicap_adultes	ESAT la Madeleine	Epsms la Filousiere	48 Res de la Filousiere	53104	Mayenne	48.30083	-0.60284	02 43 32 07 54		26530332100029
+finess:530033067	ehpad	EHPAD Carpe Diem	CH du Nord Mayenne	224 Bd Paul Lintier	53103	Mayenne	48.30431	-0.60954	02 43 08 73 00		26530027700067
 finess:530033133	ehpad	EHPAD KORIAN le Castelli	Medotels	R des Lauriers	53970	L Huisserie	48.02438	-0.77149	02 43 91 64 00		42121627600210
 finess:530033216	handicap_adultes	Foyer d'Accueil Medicalise les Bleuets Imc	Pole Medico-Social Bais/Hambers	1 Rte de Bais	53160	Hambers	48.25606	-0.41094	02 43 37 95 12		20004488100023
 finess:530033240	ehpad	EHPAD la Maison du Rocher Centre Hospitalier Laval	CH de Laval	R du Haut-Rocher	53000	Laval	48.06552	-0.78264	02 43 53 84 84		26530023600097
@@ -286,9 +286,9 @@ finess:530033372	protection	MECS le Fosco	Association Chanteclair	12 Imp de la C
 finess:530033398	handicap_adultes	Foyer de Vie Beau Soleil	Ekla	Rte du Pas	53300	Ambrieres les Vallees	48.40484	-0.63956	02 43 08 82 44		38305938300158
 finess:530033406	handicap_enfants	Institut Enfants Adolescents Polyhandicapes Institut Calypso	APF France Handicap	40 R de Picardie	53000	Laval	48.06088	-0.77598	02 43 64 17 77		77568873209476
 finess:530033430	domicile	SAAD Aid a Dom	Aid'a Dom	44 R du Haut Rocher	53000	Laval	48.06556	-0.78310	02 43 66 05 28		78625756800034
-finess:530033547	ehpad	EHPAD l Eau Vive du Centre Hospitalier de Mayenne	CH du Nord Mayenne	5 R Roullois	53103	Mayenne Cedex	48.30390	-0.61339	02 43 08 73 00		26530027700240
-finess:610000069	hopital	Centre Hospitalier Fernand Leger - Argentan	CH Argentan	47 R Aristide Briand	61202	Argentan Cedex	48.74663	-0.01628	02 33 12 33 12		26610050200019
-finess:610000119	hopital	Centre Hospitalier  Jacques Monod - Flers	CH Flers	R Eugene Garnier	61104	Flers Cedex	48.74789	-0.54297	02 33 62 62 00		26610057700011
+finess:530033547	ehpad	EHPAD l Eau Vive du Centre Hospitalier de Mayenne	CH du Nord Mayenne	5 R Roullois	53103	Mayenne	48.30390	-0.61339	02 43 08 73 00		26530027700240
+finess:610000069	hopital	Centre Hospitalier Fernand Leger - Argentan	CH Argentan	47 R Aristide Briand	61202	Argentan	48.74663	-0.01628	02 33 12 33 12		26610050200019
+finess:610000119	hopital	Centre Hospitalier  Jacques Monod - Flers	CH Flers	R Eugene Garnier	61104	Flers	48.74789	-0.54297	02 33 62 62 00		26610057700011
 finess:610002446	residence	Marpa - la Sauvagere	Mairie - la Sauvagere	Rte de Bellou	61600	Les Monts d Andaine	48.62573	-0.41662	02 33 37 99 45		26610156700029
 finess:610002511	handicap_adultes	Foyer la Source de Varenne-Champsecret	Association Vivre en Famille	Les Forges de Varenne	61700	Champsecret	48.60899	-0.55298	02 33 37 76 88		40035037700018
 finess:610002537	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Orneode	R des Sablieres	61600	La Ferte Mace	48.59457	-0.34463	02 33 30 61 61		77562928000378
@@ -303,7 +303,7 @@ finess:610005282	domicile	SAAD Ass Locale ADMR en Bocage	Ass Locale ADMR en Boca
 finess:610005340	domicile	SAD Ass Locale ADMR de Ranes	Ass Locale ADMR de Ranes	7 R de l'Eglise	61150	Ranes	48.64105	-0.21074	02 33 39 09 67		78097267500026
 finess:610005365	domicile	SAD Ass Locale ADMR St-Bomer Ls Forges	Ass Locale ADMR Saint-Bomer les Forges	8 R de la Mairie	61700	St Bomer les Forges	48.64414	-0.63377	02 33 37 17 77		78097401000016
 finess:610005381	domicile	SAD Ass Locale ADMR Tinchebray-Bocage	Association ADMR de Tinchebray Bocage	54 Gr Grande Rue	61800	Tinchebray Bocage	48.76424	-0.73005	02 33 64 80 65		31372194600041
-finess:610005613	domicile	SAD Flers Ass Aide a Domicile Orne	Ass Aide a Domicile de l'Orne	Za les Josnet	61101	Flers Cedex	48.75009	-0.57585	02 33 65 28 32		78095724700080
+finess:610005613	domicile	SAD Flers Ass Aide a Domicile Orne	Ass Aide a Domicile de l'Orne	Za les Josnet	61101	Flers	48.75009	-0.57585	02 33 65 28 32		78095724700080
 finess:610005944	domicile	Service Autonomie a Domicile Aide et Soins Athis Val de Rouvre	Federation ADMR de l'Orne	La Colombee	61100	Athis-Val de Rouvre	48.79477	-0.45881	02 33 96 26 78		
 finess:610006017	handicap_enfants	SESSAD de Flers	Fondation Normandie Generations	58 R Bernard Palissy	61100	Flers	48.74786	-0.54632	02 33 62 25 60		78095665200157
 finess:610006181	residence	Résidence Nouvel Azur	Snc de la Vere	9 R Iberthe Bertoux	61790	St Pierre du Regard	48.84357	-0.54928	02 31 09 17 39		82113589400029
@@ -329,12 +329,12 @@ finess:610009664	domicile	SAD Lonlay l'Abbaye	SAS Avs Besancon (Ages & Vie)	2 Al
 finess:610009805	domicile	SAAD Ages § Vie Saint Denis sur Sarthon	SAS Avs Besancon (Ages & Vie)	Le Pre du Parc	61420	St Denis sur Sarthon	48.45572	-0.04946	09 85 80 45 43		75051007500062
 finess:610780108	hopital	Chic des Andaines - Domfront	Chic  des Andaines	28 R de la Gare	61700	Domfront en Poiraie	48.59060	-0.65828	02 33 30 57 57		26610216900023
 finess:610780116	hopital	Centre Hospitalier les Andaines	Chic  des Andaines	R Soeur Marie Boitier	61600	La Ferte Mace	48.59516	-0.35354	02 33 30 50 50		26610216900015
-finess:610780173	hopital	SSR-Chirurgie Ambulatoire-CH Argentan	CH Argentan	5 R Saint Martin	61202	Argentan Cedex	48.74536	-0.02157	02 33 36 30 00		26610050200084
+finess:610780173	hopital	SSR-Chirurgie Ambulatoire-CH Argentan	CH Argentan	5 R Saint Martin	61202	Argentan	48.74536	-0.02157	02 33 36 30 00		26610050200084
 finess:610780249	handicap_enfants	Ddame Orneode	Orneode	All Goupil de Prefein	61200	Argentan	48.74576	-0.02377	02 33 12 13 20		77562928000048
 finess:610780280	handicap_enfants	Institut Thérapeutique Éducatif et Pédagogique	Fondation Normandie Generations	220 R du Zephyr	61100	Flers	48.73662	-0.57202	02 33 62 25 50		78095665200074
 finess:610780371	hopital	Csmr le Parc	Ugecam de Normandie le Petit Quevilly	32 Av du Docteur Joly	61140	Bagnoles de l Orne Normand	48.55164	-0.41911	02 33 30 30 00		42403791900075
-finess:610780389	hopital	Centre de Medecine Physique et de Readaptation pour Enfants	Fondation Normandie Generations	246 R Jacques Prevert	61101	Flers Cedex	48.74694	-0.54097	02 33 30 77 00		78095665200231
-finess:610780421	handicap_enfants	Ddame Orneode	Orneode	9 R Nationale	61102	Flers Cedex	48.74613	-0.57443	02 33 98 13 00		77562928000311
+finess:610780389	hopital	Centre de Medecine Physique et de Readaptation pour Enfants	Fondation Normandie Generations	246 R Jacques Prevert	61101	Flers	48.74694	-0.54097	02 33 30 77 00		78095665200231
+finess:610780421	handicap_enfants	Ddame Orneode	Orneode	9 R Nationale	61102	Flers	48.74613	-0.57443	02 33 98 13 00		77562928000311
 finess:610780488	ehpad	EHPAD  le Sacre Coeur Athis de l'Orne	Association Marguerite Guerin	17 R Guy Velay	61430	Athis Val de Rouvre	48.80916	-0.49829	02 33 66 40 47		53089035900025
 finess:610780777	ehpad	EHPAD Résidence Notre Dame - Briouze	Association Marguerite Guerin	7 R Saint Gervais	61220	Briouze	48.70566	-0.37055	02 33 66 03 07		
 finess:610780942	ehpad	EHPAD les Myosotis	EHPAD les Myosotis	2 Che de la Ronnerie	61350	Passais Villages	48.51883	-0.76496	02 33 38 70 74		78097065300025
@@ -357,11 +357,11 @@ finess:610784431	handicap_adultes	Etablissement Ou Service d'Aide par le Travail
 finess:610784456	handicap_adultes	EANM Fv Anais de Perrou	Fondation Anais	11 R des Andaines	61700	Perrou	48.57258	-0.55578	02 33 30 12 44		77562927200276
 finess:610784472	ehpad	EHPAD les Epiceas - Tinchebray	EHPAD les Epiceas	14 R Xavier Onfray	61800	Tinchebray Bocage	48.76076	-0.73590	02 33 66 62 75		26610065000016
 finess:610784530	ehpad	EHPAD Saint Vincent de Paul - Occagnes	Association 1901	2 la Grande Rue	61200	Occagnes	48.77970	-0.07062	02 33 39 87 00		78097013300010
-finess:610784639	ehpad	EHPAD - CH Argentan	CH Argentan	47 R Aristide Briand	61203	Argentan Cedex	48.74663	-0.01628	02 33 12 33 12		26610050200027
+finess:610784639	ehpad	EHPAD - CH Argentan	CH Argentan	47 R Aristide Briand	61203	Argentan	48.74663	-0.01628	02 33 12 33 12		26610050200027
 finess:610784654	handicap_adultes	EANM Fh Anais de Domfront-en-Poiraie	Fondation Anais	2 R du Champ au Gue	61700	Domfront en Poiraie	48.58918	-0.64511	02 33 38 99 34		77562927200979
 finess:610784696	domicile	SAD Ass Una du Canton de Messei	Ass Una du Canton de Messei	9 R de Flers	61450	La Ferriere aux Etangs	48.66217	-0.52001	02 33 66 29 60		78095363400026
 finess:610784738	domicile	SAD Flers Ass Una Bocage Ornais	Ass Una du Bocage Ornais	10 R de la Fontaine	61100	Flers	48.74756	-0.56912	02 33 64 31 98		78095720500054
-finess:610785487	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Orneode	25 R du Commerce	61203	Argentan Cedex	48.73526	-0.02992	02 33 67 51 72		77562928000394
+finess:610785487	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Orneode	25 R du Commerce	61203	Argentan	48.73526	-0.02992	02 33 67 51 72		77562928000394
 finess:610785511	residence	Residence le Val Vert	Chic  des Andaines	4 R d'Alencon	61600	La Ferte Mace	48.58726	-0.35790	02 33 37 38 10		26610216900080
 finess:610785586	domicile	SAD Ass Una du Canton de Putanges	Ass Una du Canton de Putanges	Pl de l'Hotel de Ville	61210	Putanges le Lac	48.76409	-0.24527	02 33 35 07 20		78097193300012
 finess:610785693	residence	Residence Autonomie la Hamardiere	SARL la Hamardière	77 R Marechal Foch	61700	Domfront en Poiraie	48.59025	-0.63966	02 33 38 90 33		44138943400016
@@ -772,7 +772,7 @@ mairie:dfae713f-86e5-4290-8fdf-53e7e1dfb89b	mairie	Mairie de Rouperroux		Le Bour
 mairie:e01b827d-ed21-4465-b920-cc8e28864713	mairie	Mairie de Brains-sur-Gée		26 rue du Lavoir	72550	Brains-sur-Gée	48.01497	-0.02675	02 43 88 91 22	mairie@brainssurgee.fr	21720045000013
 mairie:e08ca584-3bf9-49e6-942b-7d0a15afa361	mairie	Mairie de Le-Marais-la-Chapelle		8 route de Crocy	14620	Le Marais-la-Chapelle	48.88493	-0.02471	02 31 90 17 67	mairie.marais@hotmail.fr	21140402500010
 mairie:e0ee5aed-5561-41ea-a17c-bd7d4fb33a02	mairie	Mairie de La Baconnière		13 place de l'Église	53240	La Baconnière	48.18360	-0.89266	02 43 02 71 14	accueil@labaconniere.fr	21530015300016
-mairie:e1202908-b216-44d0-ac66-9f130efec83c	mairie	Mairie de Argentan		Place du Docteur-Couinaud	61201	Argentan Cedex	48.74405	-0.01662	02 33 36 40 00	mairie@argentan.fr	21610006500012
+mairie:e1202908-b216-44d0-ac66-9f130efec83c	mairie	Mairie de Argentan		Place du Docteur-Couinaud	61201	Argentan	48.74405	-0.01662	02 33 36 40 00	mairie@argentan.fr	21610006500012
 mairie:e1dcca72-94f0-4b57-a120-3618601ef2c2	mairie	Mairie de Landigou		32 rue des Écoles	61100	Landigou	48.74632	-0.47102	02 33 66 32 44	landigoumairie@gmail.com	21610221000012
 mairie:e243dfc8-0336-4dde-9955-fd8f440171dd	mairie	Mairie de Thury-Harcourt-le-Hom		1 place du Général-de-Gaulle	14220	Le Hom	48.98582	-0.47858	02 31 79 72 71	mairie@le-hom.fr	20006057200019
 mairie:e2db7e85-a4cc-46f5-9cb2-e20eec6ad164	mairie	Mairie de Saint-Thomas-de-Courceriers		2 rue de la Mairie	53160	Saint-Thomas-de-Courceriers	48.30850	-0.24976	02 43 37 93 05	contact@saintthomasdecourceriers.fr	21530256300014

@@ -1,5 +1,5 @@
 finess:030000012	hopital	Centre Hospitalier de Neris-les-Bains	CH de Montlucon Neris-les-Bains	16 R Voltaire	03310	Neris les Bains	46.28558	2.66245	04 70 08 53 00		26030017300168
-finess:030000079	hopital	Centre Hospitalier de Montlucon	CH de Montlucon Neris-les-Bains	18 Av du 8 Mai 1945	03109	Montlucon Cedex	46.34262	2.60824	04 70 02 30 30		26030017300010
+finess:030000079	hopital	Centre Hospitalier de Montlucon	CH de Montlucon Neris-les-Bains	18 Av du 8 Mai 1945	03109	Montlucon	46.34262	2.60824	04 70 02 30 30		26030017300010
 finess:030000160	hopital	Centre Hospitalier Specialise d'Ainay le Chateau	Chs d'Ainay le Chateau	6 R du Pave	03360	Ainay le Chateau	46.70910	2.69085	04 70 02 26 26		26030493600016
 finess:030001234	hopital	USLD d'Ainay le Chateau	Chs d'Ainay le Chateau	6 R du Pave	03360	Ainay le Chateau	46.70910	2.69085	04 70 02 26 26		26030493600024
 finess:030003248	handicap_enfants	SESSAD les Bosquets	APAJH Comite Departemental de l'Allier	Rte des Sauzes	03100	Lavault Ste Anne	46.31196	2.59403	04 70 08 14 19		40222671600049
@@ -46,7 +46,7 @@ finess:030780993	ehpad	EHPAD Residence Emeraude	EHPAD Residence Emeraude	2 Av Ge
 finess:030781116	hopital	Hopital Prive St Francois - Polyclinique St Antoine	Polyclinique St-Francois St-Antoine	8 R Ambroise Croizat	03630	Desertines	46.34525	2.61971	08 26 39 99 29		91725015100029
 finess:030781181	handicap_enfants	IME Helene Delalande	APAJH Comite Departemental de l'Allier	R des Sauzes	03100	Lavault Ste Anne	46.31196	2.59403	04 70 08 14 80		40222671600064
 finess:030781603	hopital	Centre de Soins Longue Duree Courtais	CH de Montlucon Neris-les-Bains	18 Av du 8 Mai 1945	03100	Montlucon	46.34262	2.60824	04 70 02 30 30		26030017300028
-finess:030781629	ehpad	Maison de Retraite - CH de Montlucon	CH de Montlucon Neris-les-Bains	Av Aristide Briand	03109	Montlucon Cedex	46.32594	2.58967	04 70 29 43 77		26030017300077
+finess:030781629	ehpad	Maison de Retraite - CH de Montlucon	CH de Montlucon Neris-les-Bains	Av Aristide Briand	03109	Montlucon	46.32594	2.58967	04 70 29 43 77		26030017300077
 finess:030781637	hopital	Service de Psychiatrie Chatelard	CH de Montlucon Neris-les-Bains		03170	St Angel	46.35727	2.69776	04 70 02 30 30		26030017300069
 finess:030782544	protection	MECS les Tourelles	Association le Cap	87 Bd de Courtais	03100	Montlucon	46.34060	2.60754	04 70 05 72 34		77903312500138
 finess:030782569	ehpad	EHPAD Residence les Cedres	Ass. Residence les Cedres	5 Rte de Nassigny	03190	Vallon en Sully	46.53384	2.60815	04 70 06 56 22		31884432100014
@@ -58,7 +58,7 @@ finess:030783328	residence	Espace Mozaique	Espace Mosaique	8 R de la Solidarite	
 finess:030783336	residence	Residence d'Hebergement Temporaire pour Personnes Agees	Associat.du Centre Social Rural	Grande Rue	03420	Marcillat en Combraille	46.16725	2.63131	04 70 51 60 80		
 finess:030783344	domicile	SSIAD Montlucon	CH de Montlucon Neris-les-Bains	18 Av du 8 Mai 1945	03100	Montlucon	46.34262	2.60824	04 70 02 30 15		26030017300143
 finess:030783542	handicap_adultes	Foyer Residence les Caravelles	Unapei Pays d'Allier	4 Av Aristide Briand	03100	Montlucon	46.32814	2.58756	04 70 08 09 00		84251286500077
-finess:030783989	hopital	Centre de Pedopsychiatrie Jean Billaud	CH de Montlucon Neris-les-Bains	5 R Jean Billaud	03109	Montlucon Cedex	46.34212	2.58822	04 70 03 60 03		26030017300085
+finess:030783989	hopital	Centre de Pedopsychiatrie Jean Billaud	CH de Montlucon Neris-les-Bains	5 R Jean Billaud	03109	Montlucon	46.34212	2.58822	04 70 03 60 03		26030017300085
 finess:030784284	domicile	SAAD Aad Bassin Aumance	Aad Bassin Aumance	16 R Gabriel Peri	03440	Buxieres les Mines	46.46893	2.96271	04 70 66 12 31		31810070800029
 finess:030784367	domicile	CCAS SAAD Commentry	CCAS Commentry	22 Av Marx Dormoy	03600	Commentry	46.29383	2.74030	04 70 09 70 70		26030108000024
 finess:030784649	domicile	CCAS SAAD Neris les Bains	CCAS Neris les Bains	Bd des Arenes	03310	Neris les Bains	46.28831	2.65989	04 70 03 79 88		26030221100016
@@ -110,7 +110,7 @@ finess:180004848	ehpad	EHPAD du Champ Nadot	CH Saint Amand Montrond	19 R de la S
 finess:180005506	ehpad	EHPAD la Chaume	Association EHPAD la Chaume	R Gilbert de Larocque-Latour	18190	Chateauneuf sur Cher	46.85401	2.32358	02 48 60 45 78		35137907800014
 finess:180005605	domicile	Service de Soins a Domicile pour Personnes Agees	Amasad de Lignieres	1 Rte d'Issoudun	18160	Lignieres	46.75572	2.17013	02 48 60 23 00		34531240900047
 finess:180005944	residence	Marpa le Porte-Mi	Association Gestionnaire de la Marpa	R Neuve	18210	Charenton du Cher	46.73110	2.64213	02 48 60 71 56		38489043000018
-finess:180005951	domicile	Service de Soins Infirmiers a Domicile du CH de St Amand	CH Saint Amand Montrond	44 Av Jean Jaures	18206	St Amand Montrond Cedex	46.72532	2.49569	02 48 63 27 11		26180018900100
+finess:180005951	domicile	Service de Soins Infirmiers a Domicile du CH de St Amand	CH Saint Amand Montrond	44 Av Jean Jaures	18206	St Amand Montrond	46.72532	2.49569	02 48 63 27 11		26180018900100
 finess:180005993	domicile	Service de Soins a Domicile Dun et Ses Environs	Amasad de Lignieres	10 Rte de Bourges	18130	Dun sur Auron	46.88763	2.56891	02 48 59 56 97		
 finess:180006058	domicile	Service de Soins a Domicile pour Personnes Agees	EHPAD Intercommunal du Sud Cher	20 Av de la Gare	18370	Chateaumeillant	46.55743	2.20241	02 48 63 84 06		
 finess:180006272	domicile	Service de Soins a Domicile pour Personnes Agees	EHPAD le Pre Ras d Eau	6 R Mace de la Charite	18600	Sancoins	46.83422	2.92416	02 48 77 70 00		26180022100028
@@ -177,10 +177,10 @@ finess:360002232	hopital	Centre Convalescence-Dietetique-Maison Medicale et Nutr
 finess:360002299	handicap_adultes	FAM de Perassay	Epd Blanche de Fontarce	La Bussiere	36160	Perassay	46.48206	2.13369	02 54 30 53 55	foyerperassay@blanchedefontarce.fr	26360275700084
 finess:360003305	ehpad	EHPAD Bel Air du CH Issoudun	CH la Tour Blanche Issoudun	1 Av du Pere Noir	36100	Issoudun	46.94413	2.00585	02 54 03 54 14		26360009000025
 finess:360003388	domicile	SSIAD Personnes Handicapees	Cspcp	R de la Limoise	36100	Issoudun	46.95688	2.00120	02 54 21 33 23		26360008200071
-finess:360003545	handicap_adultes	Foyer de Vie du Cspcp d'Issoudun	Cspcp	R de la Limoise	36105	Issoudun Cedex	46.95688	2.00120	02 54 21 42 88	accueil@cspcp.fr	26360008200048
+finess:360003545	handicap_adultes	Foyer de Vie du Cspcp d'Issoudun	Cspcp	R de la Limoise	36105	Issoudun	46.95688	2.00120	02 54 21 42 88	accueil@cspcp.fr	26360008200048
 finess:360004345	handicap_adultes	Foyer de Vie de Perassay - Internat	Epd Blanche de Fontarce	La Bussiere	36160	Perassay	46.48206	2.13369	02 54 34 21 96	contact@blanchedefontarce.fr	26360275700076
-finess:360004360	handicap_adultes	Foyer d'Hebergement du Cspcp d'Issoudun	Cspcp	R de la Limoise	36105	Issoudun Cedex	46.95688	2.00120	02 54 21 42 88	accueil@cspcp.fr	26360008200022
-finess:360004386	handicap_adultes	Foyer de Jour-Cspcp-Issoudun	Cspcp	R de la Limoise	36105	Issoudun Cedex	46.95688	2.00120	02 54 21 42 88	accueil@cspcp.fr	26360008200030
+finess:360004360	handicap_adultes	Foyer d'Hebergement du Cspcp d'Issoudun	Cspcp	R de la Limoise	36105	Issoudun	46.95688	2.00120	02 54 21 42 88	accueil@cspcp.fr	26360008200022
+finess:360004386	handicap_adultes	Foyer de Jour-Cspcp-Issoudun	Cspcp	R de la Limoise	36105	Issoudun	46.95688	2.00120	02 54 21 42 88	accueil@cspcp.fr	26360008200030
 finess:360004436	handicap_adultes	Foyer d Accueil Medicalise du Centre de Soins Public Communa	Cspcp	R de la Limoise	36100	Issoudun	46.95688	2.00120	02 54 21 42 88	accueil@cspcp.fr	26360008200048
 finess:360004451	ehpad	EHPAD la Chaume	Chemins d'Esperance	45 Pl de la Chaume	36100	Issoudun	46.94978	2.00184	02 54 21 06 53		80826970800034
 finess:360005540	domicile	Service de Soins a Domicile pour Personnes Agees	Association le Castel	5 R des Gardes	36160	Ste Severe sur Indre	46.48532	2.06594	02 54 30 52 77		77522616000023
@@ -448,7 +448,7 @@ mairie:a9969c0a-ada5-43dd-aa9f-15b402dea7c1	mairie	Mairie de Roches		9 rue du Ma
 mairie:a9ad8b3b-3a54-45c0-9920-757976248628	mairie	Mairie de Saint-Germain-des-Bois		29 place de l'Église	18340	Saint-Germain-des-Bois	46.91275	2.44422	02 48 25 30 98	mairie.stgermaindesbois18@wanadoo.fr	21180212900018
 mairie:aa6eb8da-03c0-4051-b106-0846afdd676a	mairie	Mairie de Ardenais		1 la Font-Yon	18170	Ardenais	46.64733	2.35935	02 48 96 13 24	ardenaismairie@orange.fr	21180010700016
 mairie:ab1528d5-4b54-4e04-b775-a43bad46f28b	mairie	Mairie de Charly		28 route de Nérondes	18350	Charly	46.90240	2.75478	02 48 74 70 92	mairie-charly@orange.fr	21180054500017
-mairie:ac787cfe-1370-4193-a3e6-b5bbb2758926	mairie	Mairie de Montluçon		1 rue des Conches	03106	Montluçon cedex	46.34370	2.60610	04 70 02 55 00	contact@mairie-montlucon.fr	21030185900018
+mairie:ac787cfe-1370-4193-a3e6-b5bbb2758926	mairie	Mairie de Montluçon		1 rue des Conches	03106	Montluçon	46.34370	2.60610	04 70 02 55 00	contact@mairie-montlucon.fr	21030185900018
 mairie:ae7a5160-6598-40fd-8dd7-1af04e979b5f	mairie	Mairie de Servant		2 rue du Presbytère	63560	Servant	46.13880	2.92734	04 73 52 40 14	mairie.servant@orange.fr	21630419600019
 mairie:ae8bbbda-9d81-42ef-a3b4-2604700a505c	mairie	Mairie de Bézenet		8 rue de la Mairie	03170	Bézenet	46.32928	2.84522	04 70 07 72 13	mairie@bezenet03.fr	21030027300013
 mairie:af719c05-ff7e-4ccc-801f-8f213d9dd96a	mairie	Mairie de La Petite-Marche		9 place de la Mairie	03420	La Petite-Marche	46.19214	2.57105	04 70 51 71 03	mairie-la-petite-marche@wanadoo.fr	21030206300016

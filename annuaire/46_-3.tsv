@@ -1,8 +1,8 @@
 finess:850000191	hopital	Hopital Dumonte	Hopital Dumonte	17 Imp du Puits Raymond	85350	L Ile d Yeu	46.72194	-2.35166	02 51 26 08 00		26850028700019
 finess:850002155	ehpad	EHPAD Residence les Mathurins	EHPAD de Beauvoir/Mer	16 R du Puits Pineau	85230	Beauvoir sur Mer	46.91307	-2.04217	02 51 93 88 00	accueil@lesmathurins.com	26850026100014
-finess:850002403	hopital	Centre de Medecine Physique et Readaptation - Croix Rouge	Croix Rouge Francaise	1 R Henri Dunant	85167	St Jean de Monts Cedex	46.79318	-2.03249	02 51 59 91 00		77567227226756
+finess:850002403	hopital	Centre de Medecine Physique et Readaptation - Croix Rouge	Croix Rouge Francaise	1 R Henri Dunant	85167	St Jean de Monts	46.79318	-2.03249	02 51 59 91 00		77567227226756
 finess:850003179	ehpad	EHPAD les Chenes Verts	CCAS de l'Ile d'Yeu	17 Imp du Puits Raymond	85350	L Ile d Yeu	46.72194	-2.35166	02 51 26 04 04		26850051900023
-finess:850003302	ehpad	EHPAD Residence la Foret	CCAS de St Jean de Monts	Av de la Foret	85167	St Jean de Monts Cedex	46.78336	-2.06698	02 51 58 03 82		26850072500026
+finess:850003302	ehpad	EHPAD Residence la Foret	CCAS de St Jean de Monts	Av de la Foret	85167	St Jean de Monts	46.78336	-2.06698	02 51 58 03 82		26850072500026
 finess:850005257	ehpad	EHPAD Residence Gilles-Artus	CCAS Notre Dame de Monts	2 R des Quenouilles	85690	Notre Dame de Monts	46.82653	-2.12912	02 51 59 89 89		26850071700023
 finess:850005364	domicile	SAAD ADMR Beauvoir sur Mer	ADMR Beauvoir sur Mer	2 R des Ecoles	85230	Beauvoir sur Mer	46.91478	-2.04184	02 22 06 89 50		78637981800051
 finess:850006453	domicile	SAAD ADMR Noirmoutier-Noroit	ADMR Service Noirmoutier-Noroit	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 85 29 76 10		41115331500022
@@ -11,7 +11,7 @@ finess:850012261	handicap_adultes	Etablissement Service d'Aide par le Travail le
 finess:850012279	handicap_adultes	Foyer d'Hebergement les Quatre Vents	Association les Quatre Vents	8 R des Eloux	85740	L Epine	46.96942	-2.26318	02 51 35 88 00		
 finess:850012493	ehpad	EHPAD l'Estran	Federation ADMR Vendee	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 28 10 98 16		53505014000065
 finess:850018706	domicile	SAD ADMR de l'Ile d'Yeu	Federation ADMR Vendee	6 R Jules Vernes	85350	L Ile d Yeu	46.72105	-2.35108	02 51 58 38 67	ssiad.yeu.admr@orange.fr	78641574500086
-finess:850020470	ehpad	EHPAD Ernest Guerin	EHPAD Ernest Guerin	Che des Plumets	85167	St Jean de Monts Cedex	46.78696	-2.06292	02 51 59 96 96		26850034500023
+finess:850020470	ehpad	EHPAD Ernest Guerin	EHPAD Ernest Guerin	Che des Plumets	85167	St Jean de Monts	46.78696	-2.06292	02 51 59 96 96		26850034500023
 finess:850021619	domicile	SAD Aide et Soins ADMR de l'Ile de Noirmoutier	Federation ADMR Vendee	19 Av de l'Ocean	85680	La Gueriniere	46.96598	-2.23472	02 51 39 07 88		41115175600045
 finess:850021700	domicile	SAD Adamad Pays de Monts	Adamad	6 R des Essepes	85160	St Jean de Monts	46.79023	-2.02366	02 51 59 16 96		50827746400139
 finess:850023607	protection	Lieu Accueil Caval Cap Horn Familles Monoparentales	Caval	11 Che des Borderies	85350	L Ile d Yeu	46.71053	-2.31009	02 51 58 35 71		31008369600032

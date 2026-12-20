@@ -1,5 +1,5 @@
 finess:170000079	hopital	Ctre Hospitalier St-Pierre d'Oleron	CH St Pierre Oleron	R Carinena	17310	St Pierre d Oleron	45.94265	-1.30501	05 46 76 31 00		26170037100014
-finess:170000129	hopital	Centre Hospitalier Royan-Atlantique	Centre Hospitalier Royan-Atlantique	20 Av de Saint Sordelin	17205	Royan Cedex	45.62290	-1.04317	05 46 39 52 52		26170039700019
+finess:170000129	hopital	Centre Hospitalier Royan-Atlantique	Centre Hospitalier Royan-Atlantique	20 Av de Saint Sordelin	17205	Royan	45.62290	-1.04317	05 46 39 52 52		26170039700019
 finess:170000137	hopital	CH Dubois Meynardie - Marennes	CH Dubois Meynardie Marennes	3 R du Docteur Roux	17320	Marennes Hiers Brouage	45.82160	-1.10021	05 46 85 01 38		26170030600069
 finess:170009351	handicap_adultes	ESAT Dolus/Royan - P	Apagesms	31 R des Chapelles	17550	Dolus d Oleron	45.91549	-1.27041	05 46 94 70 33		78135594600091
 finess:170011019	domicile	SAAD Darcy Brun	Fondation Diaconesses de Reuilly	13 Av Darcy	17750	Etaules	45.73506	-1.10295	05 46 32 42 63		52150496900143
@@ -14,7 +14,7 @@ finess:170017016	handicap_enfants	SESSAD le Manoir Emilie	Fondation Diaconesses 
 finess:170018865	handicap_adultes	MAS les Pastels	Association Atash	R de Treuil Bois	17320	St Just Luzac	45.79967	-1.03853	05 46 36 80 42		78436145300102
 finess:170019954	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hospitalier Royan-Atlantique	20 Av de Saint Sordelin	17640	Vaux sur Mer	45.63474	-1.06144	05 46 39 52 55		26170039700068
 finess:170020341	handicap_adultes	ESAT Claires et Mer	Adei 17	8 R des Pecheurs	17530	Arvert	45.76250	-1.11941	05 46 85 02 16		78134357900624
-finess:170020366	domicile	SAAD CCAS de Royan	CCAS de Royan	61 R Paul Doumer	17208	Royan Cedex	45.62915	-1.02918	05 46 38 66 53		26170011600062
+finess:170020366	domicile	SAAD CCAS de Royan	CCAS de Royan	61 R Paul Doumer	17208	Royan	45.62915	-1.02918	05 46 38 66 53		26170011600062
 finess:170020473	domicile	SAAD CCAS de la Tremblade	CCAS de la Tremblade	37 R de la Seudre	17390	La Tremblade	45.77127	-1.13982	05 46 36 02 45		26170023100036
 finess:170020648	ehpad	EHPAD Residence le Vige	SA Emeis - Siege Social	5 R du Marechal Juin	17780	Soubise	45.92438	-1.01164	05 46 83 55 00		40125156601954
 finess:170021083	handicap_adultes	EAM les Tournesols	Adei 17	3 R du Marechal Juin	17780	Soubise	45.92475	-1.01221	05 46 83 90 17		78134357900517
@@ -41,7 +41,7 @@ finess:170027577	domicile	Saa ADMR Royan	ADMR Royan	9 Pl du Docteur Gantier	1720
 finess:170028047	domicile	Saadf ADMR Presqu'Ile d'Arvert	ADMR Presqu'Ile d'Arvert	2 Rte de l'Eglise	17920	Breuillet	45.69061	-1.05493	05 46 05 46 30		32108845200040
 finess:170028062	domicile	Saadf ADMR Royan	ADMR Royan	9 Pl du Docteur Gantier	17200	Royan	45.62458	-1.01790	05 46 22 43 21		81978882900037
 finess:170780340	ehpad	EHPAD Residence Notre Dame	Ass. Oleron Sagesse	48 R Pierre Wiehn	17480	Le Chateau d Oleron	45.88901	-1.19696	05 46 47 60 66		49034652500010
-finess:170780563	hopital	Etab. de Soins Pasteur - Royan	SA Clinique Pasteur	222 Av de Rochefort	17201	Royan Cedex	45.65329	-1.02348	05 46 22 22 22		71545005200025
+finess:170780563	hopital	Etab. de Soins Pasteur - Royan	SA Clinique Pasteur	222 Av de Rochefort	17201	Royan	45.65329	-1.02348	05 46 22 22 22		71545005200025
 finess:170780803	hopital	Centre de Readaptation d'Oleron	Association Atash	1 Bd Docteur Pineau	17370	St Trojan les Bains	45.82957	-1.19966	05 46 76 95 40		78436145300037
 finess:170780902	handicap_enfants	IME le Manoir d'Emilie	Fondation Diaconesses de Reuilly	2 R du Manoir	17530	Arvert	45.73929	-1.10342	05 46 36 40 55		52150496900275
 finess:170781199	hopital	Centre Alcoologique Alpha - Royan	SAS Alpha	21 Av de Paris	17200	Royan	45.62618	-1.04705	05 46 39 26 69		32453413000020
@@ -61,7 +61,7 @@ finess:170791198	ehpad	EHPAD du CH Marennes	CH Dubois Meynardie Marennes	3 R du 
 finess:170800346	ehpad	EHPAD Saint Georges - CH Saint Pierre d'Oleron	CH St Pierre Oleron	9 R des Dames	17190	St Georges d Oleron	45.97903	-1.33403	05 46 76 31 00		26170037100030
 finess:170801401	ehpad	EHPAD Residence Beausejour	SA Emeis - Siege Social	53 Av de l Etrade	17530	Arvert	45.74782	-1.13370	05 46 36 31 12		40125156601715
 finess:170802383	handicap_adultes	Foyer Departemental Lannelongue	Foyer Departemental Lannelongue	30 Av du Debarquement	17370	St Trojan les Bains	45.81859	-1.21627	05 46 76 22 29		26171011500013
-finess:170802789	hopital	USLD - CH Royan	Centre Hospitalier Royan-Atlantique	20 Av de Saint Sordelin	17205	Royan Cedex	45.62290	-1.04317	05 46 39 52 52		26170039700043
+finess:170802789	hopital	USLD - CH Royan	Centre Hospitalier Royan-Atlantique	20 Av de Saint Sordelin	17205	Royan	45.62290	-1.04317	05 46 39 52 52		26170039700043
 finess:170803118	ehpad	EHPAD - Residence le Louvois	Association Atash	2 R Etienne Tetaud	17560	Bourcefranc le Chapus	45.84870	-1.15487	05 46 85 71 41		78436145300110
 finess:170803647	ehpad	EHPAD Residence Viteal Oleron	Le Nouveau Viteal Oleron	6 R Bonifaud	17310	St Pierre d Oleron	45.94740	-1.30543	05 46 47 15 61		92531862800037
 finess:170803761	protection	MECS Cafic Aplb	Association Pere le Bideau	24 Rte de la Grange	17920	Breuillet	45.68879	-1.06965	05 46 22 66 80		77556319000492

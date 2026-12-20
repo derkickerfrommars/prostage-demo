@@ -12,7 +12,7 @@ finess:240000380	handicap_enfants	IME Roger Nouvel	Fondation  Althea	30 R Jean L
 finess:240000406	handicap_enfants	Institut Medico Professionnel Jean Leclaire	Fondation  Althea	4 R Montaigne	24200	Sarlat la Caneda	44.88910	1.21848	05 53 31 56 66		78173297900013
 finess:240000414	hopital	Centre Hospitalier de Domme	Centre Hospitalier de Domme	3 R de l'Hopital	24250	Domme	44.80336	1.21503	05 53 31 49 49		26240570700015
 finess:240000562	handicap_adultes	EAM le Bercail	APEI de Perigueux	183 Che la Barde	24170	Ste Foy de Belves	44.74278	1.03622	05 53 29 00 53		78170365700200
-finess:240000687	hopital	Centre Hospitalier de Sarlat	Centre Hospitalier Jean Leclaire	Cs 80201 le Pouget	24206	Sarlat la Caneda Cedex	44.89890	1.22153	05 53 31 75 75		26240598800011
+finess:240000687	hopital	Centre Hospitalier de Sarlat	Centre Hospitalier Jean Leclaire	Cs 80201 le Pouget	24206	Sarlat la Caneda	44.89890	1.22153	05 53 31 75 75		26240598800011
 finess:240002162	ehpad	EHPAD Saint- Rome	Maison de Retraite  Saint-Rome	8 R Marius Rossillon	24200	Carsac Aillac	44.82785	1.27463	05 53 28 10 02		26240568100012
 finess:240002279	ehpad	EHPAD Marcel Cantelaube	EHPAD Marcel Cantelaube	6 Av de la Calprenede	24590	Salignac Eyvigues	44.97034	1.32154	05 53 28 80 87		26240589700014
 finess:240003228	handicap_adultes	Foyer de Vie les Clauds de Laly	Maison de Retraite Publique	Bd Charles Maurial	24550	Villefranche du Perigord	44.63069	1.07732	05 53 28 69 00		26240648100016
@@ -22,17 +22,17 @@ finess:240003848	domicile	Saa Proxim'Aide	Proxim'Aide	Pl Jean Ladignac	24220	St 
 finess:240004069	handicap_adultes	Etab. & Service d'Aide par le Travail de Prats de Carlux	Fondation  Althea	2683 Rte des Oiers	24370	Prats de Carlux	44.89625	1.32191	05 53 28 63 20		78173297900047
 finess:240004135	handicap_adultes	EANM Residence de l'Etoile	Fondation  Althea	281 R Guy-Pierre Delluc	24200	Sarlat la Caneda	44.91056	1.21294	05 53 31 17 73		78173297900096
 finess:240005082	residence	Residence Autonomie Paule de Carbonnier	Commune de Saint-Cyprien	2 Pl Jean Ladignac	24220	St Cyprien	44.86933	1.04625	05 53 29 28 22		21240396800051
-finess:240006270	handicap_enfants	Camps de la Dordogne - Sarlat	Conseil Departemental de la Dordogne	23 R Jean Leclaire	24203	Sarlat la Caneda Cedex	44.89777	1.21699			22240001200415
+finess:240006270	handicap_enfants	Camps de la Dordogne - Sarlat	Conseil Departemental de la Dordogne	23 R Jean Leclaire	24203	Sarlat la Caneda	44.89777	1.21699			22240001200415
 finess:240006601	residence	Residence Autonomie les Cedres	Centre Hospitalier de Belves	4 R de Limeuil	24170	Pays de Belves	44.77667	1.00457	05 53 31 42 42		26240562400020
 finess:240006742	domicile	Service de Soins Infirmiers a Domicile de Sarlat	Croix Rouge Francaise	R Gaubert	24200	Sarlat la Caneda	44.89315	1.21490	05 53 31 15 15		77567227208515
 finess:240007609	ehpad	EHPAD du CH de Belves	Centre Hospitalier de Belves	Pl Maurice Biraben	24170	Pays de Belves	44.77610	1.00933	05 53 31 42 42		26240562400046
 finess:240007658	ehpad	EHPAD du CH de Domme	Centre Hospitalier de Domme	R de l'Hopital	24250	Domme	44.80331	1.21493	05 53 31 49 49		26240570700023
-finess:240007716	ehpad	EHPAD du CH  Jean Leclaire	Centre Hospitalier Jean Leclaire	Le Pouget	24206	Sarlat la Caneda Cedex	44.89890	1.22153	05 53 31 75 75		26240598800045
+finess:240007716	ehpad	EHPAD du CH  Jean Leclaire	Centre Hospitalier Jean Leclaire	Le Pouget	24206	Sarlat la Caneda	44.89890	1.22153	05 53 31 75 75		26240598800045
 finess:240008144	handicap_enfants	ITEP Roger Nouvel	Fondation  Althea	30 R Jean Leclaire	24200	Sarlat la Caneda	44.89844	1.21880	05 53 28 62 40		78173297900179
 finess:240008227	handicap_adultes	Foyer  -  Fondation de Selves	Fondation de Selves	300 Che de Loubejac	24200	Sarlat la Caneda	44.90682	1.19827	05 53 31 70 30		26240605100058
 finess:240008243	handicap_adultes	Foyer d'Insertion Professionnelle et Sociale	Fondation de Selves	827 Rte du Perrier	24200	Sarlat la Caneda	44.90380	1.19830	05 53 31 70 30		26240605100041
 finess:240008276	handicap_adultes	EANM Residence les Pechs	Fondation  Althea	31 Rte des Pechs	24200	Sarlat la Caneda	44.88441	1.22864	05 53 29 82 09		78173297900187
-finess:240008557	hopital	EHPAD - Unite de Soins de Longue Duree du CH de Sarlat	Centre Hospitalier Jean Leclaire	Cs 80201	24206	Sarlat la Caneda Cedex	44.88997	1.21707	05 53 31 75 75		26240598800052
+finess:240008557	hopital	EHPAD - Unite de Soins de Longue Duree du CH de Sarlat	Centre Hospitalier Jean Leclaire	Cs 80201	24206	Sarlat la Caneda	44.88997	1.21707	05 53 31 75 75		26240598800052
 finess:240009308	domicile	Service de Soins Infirmiers a Domicile du CH de Belves	Centre Hospitalier de Belves	Pl Maurice Biraben	24170	Pays de Belves	44.77610	1.00933	05 53 31 42 46		26240562400053
 finess:240009316	domicile	Service de Soins Infirmiers a Domicile du CH de Domme	Centre Hospitalier de Domme	R de l'Hopital	24250	Domme	44.80331	1.21493	05 53 31 49 49		26240570700049
 finess:240009860	handicap_enfants	SESSAD Althea	Fondation  Althea	4 R Montaigne	24200	Sarlat la Caneda	44.88910	1.21848	05 53 31 56 66		78173297900229
@@ -51,7 +51,7 @@ finess:240019208	domicile	Saa CIAS Vallee de l'Homme les Eyzies	CIAS Vallee de l
 finess:460000052	hopital	Centre Hospitalier Saint Cere (Hop Proximite)	CH St Jacques St Cere	11 Av Docteur Roux	46400	St Cere	44.86253	1.88897	05 65 10 40 00		26460011500010
 finess:460000060	hopital	Centre de Reeducation Fonctionnnelle la Roseraie	Union Mutualiste la Roseraie	3 Pl de la Mairie	46240	Montfaucon	44.68846	1.56156	05 65 24 10 10		39299380400021
 finess:460000102	hopital	Centre Hospitalier Jean Coulon Gourdon	CH Jean Coulon Gourdon	Av Pasteur	46300	Gourdon	44.73233	1.37337	05 65 27 65 27		26460004000010
-finess:460000110	hopital	Centre Hospitalier Jean Rougier Cahors	CH Jean Rougier Cahors	52 Pl Antonin Bergon	46005	Cahors Cedex 9	44.44466	1.43683	05 65 20 50 50		26460001600010
+finess:460000110	hopital	Centre Hospitalier Jean Rougier Cahors	CH Jean Rougier Cahors	52 Pl Antonin Bergon	46005	Cahors	44.44466	1.43683	05 65 20 50 50		26460001600010
 finess:460000227	hopital	Centre Hospitalier Louis Conte Gramat (Hop Proximite)	C.H.(Ex H.l.)Hopital Local Louis Conte	150 Av Francois Souladie	46500	Gramat	44.78068	1.73487	05 65 38 73 50		26460017200011
 finess:460002447	handicap_adultes	Foyer de Vie la Passerelle	Institut Camille Miret	256 Rte de Lacapelle Marival	46120	Leyme	44.78292	1.89873	05 65 10 20 33		30818675800691
 finess:460002462	ehpad	Residence du Petit Bois	CCAS Pradines	All Francois Mitterrand	46090	Pradines	44.47431	1.40675	05 65 53 26 25		26460332500020
@@ -158,7 +158,7 @@ finess:460782410	domicile	SSIAD Agir pour Mieux Vivre	Ass.Agir pour Mieux Vivre	
 finess:460782584	residence	Residence Autonomie le Galau	CCAS Lacapelle Marival	R Merlival	46120	Lacapelle Marival	44.72941	1.92482	05 65 40 83 00		26460110500036
 finess:460782592	residence	Residence Autonomie Jean Lucien Cabanes	CCAS Gourdon	67 Che des Hermissens	46300	Gourdon	44.73063	1.37134	05 65 41 31 76		26460108900024
 finess:460782600	residence	Residence Autonomie  les Floralies	CCAS Prayssac (Mairie)	3 All des Floralies	46220	Prayssac	44.50180	1.19070	05 65 22 46 20		26460121200022
-finess:460782642	handicap_enfants	Centre d'Action Medico Sociale Precoce Cahors	Arseaa	Av de l'Europe	46005	Cahors Cedex 9	44.46747	1.43020	05 65 53 40 00		77558121800986
+finess:460782642	handicap_enfants	Centre d'Action Medico Sociale Precoce Cahors	Arseaa	Av de l'Europe	46005	Cahors	44.46747	1.43020	05 65 53 40 00		77558121800986
 finess:460784325	hopital	Hj Enf Ado Souillac	Institut Camille Miret	R Edmond Michelet	46200	Souillac	44.89167	1.47930	05 65 10 20 30		30818675800733
 finess:460784374	residence	EHPA la Maison des Coteaux de Glanes	Association Adef Residences Glanes	261 Rte de Bretenoux	46130	Glanes	44.91961	1.87682	05 65 10 14 00		
 finess:460784424	ehpad	EHPAD du Centre Hospitalier Jean Coulon a Gourdon	CH Jean Coulon Gourdon	50 Av Pasteur	46300	Gourdon	44.73381	1.37600	05 65 27 65 27		26460004000028
@@ -206,12 +206,12 @@ finess:810008540	domicile	SAAD ADMR Segalar Cordais	ADMR Segalar Cordais	164 Rte
 finess:810008813	domicile	SAAD ADMR Vaour	Association Locale ADMR - Vaour		81140	Vaour	44.07266	1.80190	05 63 45 17 31		77726564600011
 finess:810013706	domicile	SAD VYV 3 Terres d'Oc Cordes sur Ciel	VYV 3 Terres d'Oc	32 Av du 8 Mai 1945	81170	Cordes sur Ciel	44.05941	1.96560			77571167401171
 finess:810099846	domicile	SSIAD Umt Mutualite Terres d'Oc Louis Barthe Cordes	VYV 3 Terres d'Oc	Rte d'Albi D600	81170	Cordes sur Ciel	44.06357	1.95082	05 63 56 13 43		77571167401197
-finess:820000032	hopital	Centre Hospitalier de Montauban	CH Montauban	100 R Leon Cladel	82013	Montauban Cedex	44.02218	1.35279	05 63 92 82 82		26820007800015
+finess:820000032	hopital	Centre Hospitalier de Montauban	CH Montauban	100 R Leon Cladel	82013	Montauban	44.02218	1.35279	05 63 92 82 82		26820007800015
 finess:820000040	hopital	Clinique Croix Saint Michel du Dr Boye Montauban	SAS Cl Croix St Michel	40 Av Charles de Gaulle	82000	Montauban	44.01041	1.36645	05 63 21 34 34		32547645500010
 finess:820000057	hopital	Clinique du Pont de Chaume	SAS Cl du Pont de Chaume	Avenue Marcel Unal	82000	Montauban	44.00782	1.37736	05 63 68 33 33	clinique@clinique-pontdechaume.fr	84715013300019
 finess:820000107	handicap_enfants	Institut d'Education Motrice Fonneuve Montauban	Asei	2551 Rte de la Vitarelle	82000	Montauban	44.05467	1.39528	05 63 20 35 35		77558122600401
 finess:820000149	protection	Maison d'Enfants a Caractere Social Foyer Educatif Moissac	Groupe Sos Jeunesse	7 R des Religieuses	82200	Moissac	44.10191	1.08378	05 63 04 70 70		77568550600625
-finess:820000198	hopital	CH Intercommunal Castelsarrasin Moissac Site Castelsarrasin	Chi Castelsarrasin Moissac	72 R de la Mouline	82101	Castelsarrasin Cedex	44.03520	1.11244	05 63 32 14 66		26820016900038
+finess:820000198	hopital	CH Intercommunal Castelsarrasin Moissac Site Castelsarrasin	Chi Castelsarrasin Moissac	72 R de la Mouline	82101	Castelsarrasin	44.03520	1.11244	05 63 32 14 66		26820016900038
 finess:820000255	ehpad	EHPAD la Médiévale Argentee	EHPAD la Médiévale Argentée	Che de Bouxac	82110	Lauzerte	44.25146	1.13333	05 63 95 57 00		26820005200010
 finess:820000271	handicap_enfants	Institut Medico Educatif Bellissen	Association Centre Bellissen	317 Rte de Montauban	82290	Montbeton	44.01146	1.28665	05 63 67 40 70		34414699800010
 finess:820000289	handicap_enfants	Institut Medico Educatif Paul Soulie	Association Resilience Occitanie-Reso	7 R Beche	82000	Montauban	44.02129	1.35755	05 63 66 31 11		77558124200168
@@ -223,7 +223,7 @@ finess:820000362	ehpad	EHPAD Résidence de l'Abbaye	Gh Vallee Quercy	21 Bd des T
 finess:820000412	hopital	Cl de Longues Aygues Negrepelisse	SAS Chateau Longues Aygues	Ld Longues Aygues	82800	Negrepelisse	44.06715	1.52578	05 63 64 24 10		84675027100013
 finess:820000420	hopital	Centre Hospitalier Turenne Site Negrepelisse (Hop Proximite)	Gh Vallee Quercy	355 R des Fosses	82800	Negrepelisse	44.07364	1.52168	05 63 25 03 43		26820010200013
 finess:820000438	hopital	Unite Soins Longue Duree de Caussade	Gh Vallee Quercy	5 R du Parc	82300	Caussade	44.16492	1.53865	05 63 26 18 00		26820010200112
-finess:820000883	hopital	CH Intercommunal Castelsarrasin Moissac Site Moissac	Chi Castelsarrasin Moissac	16 Bd Camille Delthil	82201	Moissac Cedex	44.10503	1.08801	05 63 04 67 00		26820016900012
+finess:820000883	hopital	CH Intercommunal Castelsarrasin Moissac Site Moissac	Chi Castelsarrasin Moissac	16 Bd Camille Delthil	82201	Moissac	44.10503	1.08801	05 63 04 67 00		26820016900012
 finess:820001238	handicap_enfants	SESSAD Centre  Bellissen	Association Centre Bellissen	317 Rte de Montauban	82290	Montbeton	44.01146	1.28665	05 63 67 40 70		34414699800036
 finess:820002038	ehpad	EHPAD Residencen Mutualiste Val de Bonnette	Mutualite Francaise	155 Che du Camp Del Bosc	82160	Caylus	44.23617	1.77774	05 63 24 67 60		31221511400140
 finess:820002376	protection	Maison pour Enfants a Caractere Social la Passarela	Anras	1583 Che de Rossignol	82000	Montauban	44.06003	1.35258	05 63 21 44 80		30587411700628
@@ -249,11 +249,11 @@ finess:820004836	domicile	Service de Soins Infirmiers a Domicile de Caylus	Mutua
 finess:820005064	ehpad	EHPAD le Jardin d'Emilie	Gh Vallee Quercy	5 R du Parc	82300	Caussade	44.16492	1.53865	05 63 26 18 00		26820010200104
 finess:820005072	hopital	Centre de Planification et d'Education Familiale	CH Montauban	6 R du Dr Alibert	82000	Montauban	44.02170	1.35089			26820007800163
 finess:820005080	hopital	Centre de Planification et d'Education Familiale	Chi Castelsarrasin Moissac	R Camille Delthil	82200	Moissac	44.10516	1.08465	05 63 04 67 06		26820016900079
-finess:820005171	domicile	SAAD Adom 82	Association Aide Maintien Domicile 82	3 Pl Lamothe Cadillac	82103	Castelsarrasin Cedex	44.03899	1.10589	05 63 32 33 69		77727552000040
-finess:820005189	domicile	SAAD Smad 82	Smad 82	36 R Emile Pouvillon	82008	Montauban Cedex	44.02005	1.35720	05 63 66 65 65		78650457100039
+finess:820005171	domicile	SAAD Adom 82	Association Aide Maintien Domicile 82	3 Pl Lamothe Cadillac	82103	Castelsarrasin	44.03899	1.10589	05 63 32 33 69		77727552000040
+finess:820005189	domicile	SAAD Smad 82	Smad 82	36 R Emile Pouvillon	82008	Montauban	44.02005	1.35720	05 63 66 65 65		78650457100039
 finess:820005254	domicile	SAAD du CCAS de  Moissac	CCAS Moissac	27 R de la Solidarite	82200	Moissac	44.10334	1.08975	05 63 04 63 90		26820107600075
-finess:820005403	hopital	Unite Soins Longue Duree Centre Hospitalier de Montauban	CH Montauban	100 R Leon Cladel	82013	Montauban Cedex	44.02218	1.35279	05 63 92 81 33		26820007800122
-finess:820005437	ehpad	Maison de Retraite  du CH Montauban	CH Montauban	100 R Leon Cladel	82013	Montauban Cedex	44.02218	1.35279	05 63 92 81 33		26820007800205
+finess:820005403	hopital	Unite Soins Longue Duree Centre Hospitalier de Montauban	CH Montauban	100 R Leon Cladel	82013	Montauban	44.02218	1.35279	05 63 92 81 33		26820007800122
+finess:820005437	ehpad	Maison de Retraite  du CH Montauban	CH Montauban	100 R Leon Cladel	82013	Montauban	44.02218	1.35279	05 63 92 81 33		26820007800205
 finess:820005569	residence	Maison d'Accueil Rurale pour Personnes Agees l'Esclarida	Association Sociale Rurale	Peyret	82290	La Ville Dieu du Temple	44.03178	1.20828	05 63 31 57 57		39994262200016
 finess:820005619	handicap_adultes	Foyer d'Hebergement Pole Pousinies Bordeneuve	Arseaa	501 Che de Pousinies	82410	St Etienne de Tulmont	44.03480	1.48038	05 63 27 15 67		77558121800366
 finess:820005668	ehpad	Etablissement d'Hebergement pour Personnes Agees	CCAS Lafrancaise	Pechmeja Bas	82130	Lafrancaise	44.12618	1.24075	05 63 65 92 94		26820105000039
@@ -298,7 +298,7 @@ finess:820008225	ehpad	EHPAD Residence Eugene Aujaleu	CCAS	R de la Piscine	82800
 finess:820008241	handicap_enfants	Service Education et Soins Spécialisés À Domicile	Croix Rouge Francaise	370 Av de Fonneuve	82000	Montauban	44.02654	1.36001	05 63 31 31 10		
 finess:820008266	handicap_enfants	Service Éducation et Soins Spécialisés À Domicile	Fondation Opteo	57 R Lavoisier	82300	Caussade	44.15897	1.54474	05 63 66 84 84		77555638400615
 finess:820008274	protection	MECS Centre Accueil Orientation Jacques Filhouse	Ass Sauvegarde Enfance Haute Occitanie	1550 Av de Fonneuve	82000	Montauban	44.03457	1.36968	05 63 66 26 14		77730654900117
-finess:820008290	domicile	Service de Soins Infirmiers a Domicile	Chi Castelsarrasin Moissac	16 Bd Camille Delthil	82201	Moissac Cedex	44.10503	1.08801	05 63 04 88 70		26820016900111
+finess:820008290	domicile	Service de Soins Infirmiers a Domicile	Chi Castelsarrasin Moissac	16 Bd Camille Delthil	82201	Moissac	44.10503	1.08801	05 63 04 88 70		26820016900111
 finess:820008324	ehpad	Etablissement d'Hébergement pour Personnes Agees Dépendantes	Association Edenis	2 R des Saules	82000	Montauban	44.04054	1.35452	05 63 03 21 65		33479505100252
 finess:820008498	hopital	Hj Ea Psychotique Infanterie Montauban	CH Montauban	84 Av 11eme Regiment d'Infanterie	82000	Montauban	44.02712	1.35773			26820007800361
 finess:820008514	residence	Marpa la Maison du Parc	Agmm la Maison du Parc	30 R Principale	82270	Montalzat	44.20755	1.49933	05 63 66 10 38		50159443600013
@@ -315,7 +315,7 @@ finess:820009462	domicile	SAAD Domaliance Montauban (A2micile Region Centre)	SAR
 finess:820009488	jour	Apas 82 Antenne de Caussade	Apas 82	25 R Lavoisier	82300	Caussade	44.16035	1.54157	05 81 98 64 69		31003709800087
 finess:820009496	hopital	Hj Adult Briqueterie Montauban	CH Montauban	7 R de la Briqueterie	82000	Montauban	44.01581	1.34372			
 finess:820009595	ehpad	EHPAD les Grains Dores Chic Castelsarrasin Moissac	Chi Castelsarrasin Moissac	Che Caillerat	82200	Moissac	44.11511	1.11969	05 63 29 61 70		26820016900129
-finess:820009611	hopital	Unite de Soins de Longue Duree Chi Castelsarrasin Moissac	Chi Castelsarrasin Moissac	Bd Camille Delthil	82201	Moissac Cedex	44.10421	1.08735	05 63 04 67 00		26820016900095
+finess:820009611	hopital	Unite de Soins de Longue Duree Chi Castelsarrasin Moissac	Chi Castelsarrasin Moissac	Bd Camille Delthil	82201	Moissac	44.10421	1.08735	05 63 04 67 00		26820016900095
 finess:820009637	ehpad	EHPAD<< Cantou Ville >>	Gh Vallee Quercy	20 R Clement Marot	82300	Caussade	44.16122	1.53428	05 63 26 18 10		
 finess:820009645	ehpad	EHPAD Résidence de Molieres	Gh Vallee Quercy	La Valade	82220	Molieres	44.19340	1.36379	04 63 26 18 11		
 finess:820009652	ehpad	EHPAD <<Résidence de Montpezat>>	Gh Vallee Quercy	R Olympe de Gouges	82270	Montpezat de Quercy	44.24146	1.47801	05 63 26 18 08		
@@ -339,7 +339,7 @@ finess:820010718	domicile	SAD ADMR Quercy Blanc	Féderation ADMR 82	34 Rte de Sa
 finess:820010726	domicile	SAAD Domconfort 82	Domconfort	Za Lacapnegro	82290	La Ville Dieu du Temple	44.03100	1.22669			75038875300071
 finess:820010775	handicap_adultes	EAM Bordeneuve Centre Pousinies	Arseaa	501 Che de Pousinies	82410	St Etienne de Tulmont	44.03480	1.48038			77558121800754
 finess:820010809	domicile	ADMR Parentalite 82	ADMR Parentalite 82	23 R Alphonse Daudet	82000	Montauban	44.03607	1.37384	05 63 66 20 17		83953873300040
-finess:820010908	domicile	Service de Maintien a Domicile 82	Smad 82	36 R Emile Pouvillon	82008	Montauban Cedex	44.02005	1.35720	05 63 66 65 65		78650457100039
+finess:820010908	domicile	Service de Maintien a Domicile 82	Smad 82	36 R Emile Pouvillon	82008	Montauban	44.02005	1.35720	05 63 66 65 65		78650457100039
 finess:820010924	handicap_enfants	Unite de Repit Ase Handicap -IME du Pech Blanc	Croix Rouge Francaise	1550 Rte du Pech Blanc	82130	Lamothe Capdeville	44.08247	1.35791			77567227210826
 finess:820011021	handicap_enfants	IME Enfances Plurielles Ted - Site de Montauban	Arseaa	2 a Rue Sadi Carnot	82000	Montauban	44.01694	1.36183			77558121800044
 finess:820011161	handicap_enfants	Ditep les Albaredes -Site d'Aussonne	Asei	1445 Rte du Nord	82000	Montauban	44.04775	1.39331			
@@ -592,7 +592,7 @@ mairie:7def5297-ab28-4d96-b4cb-b2d5c1b09221	mairie	Mairie de Saint-Marcel-Campes
 mairie:7e363856-47fa-4a9b-8ee9-ad11df5f68f0	mairie	Mairie de Allas-les-Mines		1 place de l'Église sainte Croix	24220	Allas-les-Mines	44.83318	1.07377	05 53 29 22 57	mairie.allaslesmines@orange.fr	21240006300013
 mairie:7f1a8232-d9a5-4625-ac7c-8fa3c7234d45	mairie	Mairie de Montamel		Le Bourg	46310	Montamel	44.60620	1.44862	05 65 31 08 97	mairie.montamel@orange.fr	21460196500012
 mairie:80199ffb-c3be-4ce4-a37f-5ba323cc87fd	mairie	Mairie de Molières		Le Bourg	46120	Molières	44.79384	1.93478	05 65 38 94 54	commune-de-molieres@wanadoo.fr	21460195700019
-mairie:8024ffa1-8e74-4cc9-bcd6-46ef0d8f0f38	mairie	Mairie de Castelsarrasin		5 place de la Liberté	82103	Castelsarrasin Cedex	44.03970	1.10749	05 63 32 75 00	mairie@ville-castelsarrasin.fr	21820033500014
+mairie:8024ffa1-8e74-4cc9-bcd6-46ef0d8f0f38	mairie	Mairie de Castelsarrasin		5 place de la Liberté	82103	Castelsarrasin	44.03970	1.10749	05 63 32 75 00	mairie@ville-castelsarrasin.fr	21820033500014
 mairie:80539194-1338-4d34-bf6a-25321e6c6a64	mairie	Mairie de La Roque-Gageac		5 Place de Tarde	24250	La Roque-Gageac	44.82552	1.18417	05 53 29 51 52	contact@laroquegageac.fr	21240355400018
 mairie:80972339-f53e-475f-b077-7df418ad4971	mairie	Mairie de Saint-Crépin-et-Carlucet		136 Route du Poujol	24590	Saint-Crépin-et-Carlucet	44.96353	1.27375	05 53 28 81 74	crepin.et.carlucet@orange.fr	21240392700016
 mairie:8214fab6-c924-4839-ac58-b191961e522d	mairie	Mairie de Gintrac		Le Bourg	46130	Gintrac	44.89497	1.76344	05 65 38 58 85	mairie.gintrac@wanadoo.fr	21460122100010
@@ -790,7 +790,7 @@ mairie:ddb5a9f5-7e88-4d9d-a973-27d83572b8e1	mairie	Mairie de Berbiguières		1 pl
 mairie:de7cf06e-df62-4237-9072-deee4101569b	mairie	Mairie de Altillac		26 avenue des Généraux-Marbot	19120	Altillac	44.97586	1.84642	05 55 91 11 16	mairie.altillac@orange.fr	21190070900018
 mairie:df266b50-e7c6-4a9f-a7a1-e39f72a790c3	mairie	Mairie de Sauveterre-la-Lémance		33 rue du Vieux-Bourg	47500	Sauveterre-la-Lémance	44.59052	1.01350	05 53 40 68 81	accueil.mairie@sauveterrelalemance.fr	21470292000015
 mairie:df325a2a-36db-4f90-869f-616f9e4bd718	mairie	Mairie de Rueyres		Le Bourg	46120	Rueyres	44.74834	1.84704	05 65 40 92 29	mairiederueyres@orange.fr	21460243500015
-mairie:e00a13db-1c03-4504-b877-a45a2506ddf9	mairie	Mairie de Sarlat-la-Canéda		Place de la Liberté	24206	Sarlat Cedex	44.89017	1.21671	05 53 31 53 31	info@sarlat.fr	21240520300010
+mairie:e00a13db-1c03-4504-b877-a45a2506ddf9	mairie	Mairie de Sarlat-la-Canéda		Place de la Liberté	24206	Sarlat	44.89017	1.21671	05 53 31 53 31	info@sarlat.fr	21240520300010
 mairie:e0691846-bd97-4ede-b871-ee6194e9b94f	mairie	Mairie de Thézac		6 route de l'Église	47370	Thézac	44.42914	1.01535	05 53 40 79 99	communedethezac@orange.fr	21470307600015
 mairie:e0f33789-925b-4e61-8288-ac2caddb9951	mairie	Mairie de Anglars		7 route de la Mairie	46120	Anglars	44.74010	1.90649	05 65 40 92 91	mairie@anglars46.fr	21460004100013
 mairie:e11d27b2-9f31-4b8a-b26c-5664327948e0	mairie	Mairie de Labastide-de-Penne		8 place Saint-Martin	82240	Labastide-de-Penne	44.28028	1.60287	05 63 64 98 79	mairie@labastide-de-penne.fr	21820078000011

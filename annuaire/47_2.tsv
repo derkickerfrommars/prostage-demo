@@ -1,18 +1,18 @@
-finess:180000010	hopital	CH  Bourges - Jacques Coeur	CH Jacques Coeur  de Bourges	145 Av F Mitterand	18020	Bourges Cedex	47.08363	2.43791	02 48 48 48 48		26180007200124
+finess:180000010	hopital	CH  Bourges - Jacques Coeur	CH Jacques Coeur  de Bourges	145 Av F Mitterand	18020	Bourges	47.08363	2.43791	02 48 48 48 48		26180007200124
 finess:180000101	ehpad	EHPAD les Roses d Argent	EHPAD les Roses d Argent	1 R Mme Ferme-Thomas	18410	Argent sur Sauldre	47.55725	2.44973	02 48 81 51 40		26180002300010
 finess:180000119	ehpad	EHPAD de Boulleret	CH de Sancerre	9 R de la Poste	18240	Boulleret	47.42458	2.87498	02 48 72 32 50		26180020500070
 finess:180000135	ehpad	EHPAD Residence Marie de Seuly	EHPAD Marie de Seuly	53 R de Verdun	18250	Henrichemont	47.30091	2.52010	02 48 26 70 28		26180014800015
 finess:180000150	ehpad	EHPAD les Augustins	EHPAD les Augustins	23 R Sainte Anne	18700	Aubigny sur Nere	47.48575	2.44123	02 48 58 00 69		26180003100013
-finess:180000176	hopital	CH George Sand Bourges	CH George Sand Epsic du Cher	77 R Louis Mallet	18024	Bourges Cedex	47.07990	2.37871	02 48 67 20 00		26180365400019
+finess:180000176	hopital	CH George Sand Bourges	CH George Sand Epsic du Cher	77 R Louis Mallet	18024	Bourges	47.07990	2.37871	02 48 67 20 00		26180365400019
 finess:180000192	ehpad	EHPAD le Rayon de Soleil	EHPAD le Rayon de Soleil	1 Av du General de Gaulle	18500	Mehun sur Yevre	47.14199	2.22253	02 48 57 70 00		26180017100017
-finess:180000200	hopital	CH de Vierzon	CH de Vierzon	33 R Leo Merigot	18102	Vierzon Cedex	47.22767	2.05203	02 48 52 33 33		26180023900012
+finess:180000200	hopital	CH de Vierzon	CH de Vierzon	33 R Leo Merigot	18102	Vierzon	47.22767	2.05203	02 48 52 33 33		26180023900012
 finess:180000218	ehpad	EHPAD Armand Cardeux	EHPAD Armand Cardeux	R des Lilas	18390	Nohant en Gout	47.09788	2.56858	02 48 67 43 18		26180055100010
-finess:180000242	ehpad	EHPAD les Fioretti	Association Isatis	8 R Bethune Charost	18016	Bourges Cedex	47.08134	2.40242	02 48 20 13 51		38324753300185
+finess:180000242	ehpad	EHPAD les Fioretti	Association Isatis	8 R Bethune Charost	18016	Bourges	47.08134	2.40242	02 48 20 13 51		38324753300185
 finess:180000259	ehpad	EHPAD Clos des Benedictins	SA Emeis - Siege Social	6 Enc des Benedictins	18000	Bourges	47.08639	2.38556	02 48 23 49 09		40125156600584
 finess:180000275	ehpad	EHPAD Residence Andre Maginot	Association Residence Andre Maginot	Rte de Bourges	18330	Neuvy sur Barangeon	47.30772	2.26549	02 48 52 95 60		40989616400012
 finess:180000333	hopital	CH Sancerre	CH de Sancerre	Rem des Augustins	18300	Sancerre	47.33341	2.83896	02 48 78 52 00		26180020500013
 finess:180000382	hopital	Maison de Sante pour Maladies Mentales la Gaillardiere	SAS Clinique de la Gaillardiere	Che de la Gaillardiere	18100	Vierzon	47.22642	2.11178	02 48 52 93 33		39479811000018
-finess:180000424	ehpad	EHPAD les Residences de Bellevue	Etablissement Social Dep Ehpadbellevue	R du President Maulmont	18021	Bourges Cedex	47.07181	2.37609	02 48 57 88 00		26180005600010
+finess:180000424	ehpad	EHPAD les Residences de Bellevue	Etablissement Social Dep Ehpadbellevue	R du President Maulmont	18021	Bourges	47.07181	2.37609	02 48 57 88 00		26180005600010
 finess:180000465	handicap_adultes	Etablissement d'Accueil Non Medicalise	Association Cites Caritas	94 R du Colombier	18230	St Doulchard	47.10939	2.37648	02 48 24 17 18		35330523800118
 finess:180000481	handicap_enfants	Dispositif d'Accompagnement Médico-Éducatif Vierzon	Adpep 18	Pl du Tacot	18100	Vierzon	47.22982	2.04381	02 48 83 13 50		77502216300130
 finess:180000515	handicap_enfants	Dame de Trouy	Association Ladapt	Rte de Chateauneuf	18570	Trouy	47.06063	2.38382	02 48 48 01 71	bourges@ladapt.net	
@@ -24,7 +24,7 @@ finess:180001729	handicap_adultes	Etablissement d'Accueil Medicalise la Chataign
 finess:180002032	handicap_enfants	Dame du Ghedif	Gedhif Siege	30 Che de Vouzay	18000	Bourges	47.08226	2.36120	02 48 21 12 03	ime.secretariat@gedhif.fr	77556586400037
 finess:180002206	ehpad	EHPAD Residence Saint Pierre	Association Voir Ensemble	R du Canal de Jonction	18300	St Satur	47.33989	2.86557	02 48 78 51 20		77566441000351
 finess:180002628	ehpad	EHPAD les Terrasses de Bellevue	Etablissement Social Dep Ehpadbellevue	Champ de la Caillere	18230	St Doulchard	47.11557	2.35817	02 48 57 88 00		26180005600028
-finess:180002669	handicap_adultes	Maison d Accueil Specialisee Vierzon Phv	Adpep 18	Chemin Blanc	18102	Vierzon Cedex	47.20497	2.05840	02 48 75 47 78	fammasvierzon@pep18.fr	77502216300668
+finess:180002669	handicap_adultes	Maison d Accueil Specialisee Vierzon Phv	Adpep 18	Chemin Blanc	18102	Vierzon	47.20497	2.05840	02 48 75 47 78	fammasvierzon@pep18.fr	77502216300668
 finess:180002909	residence	Res. Bellevill'Age	Residence Bellevill'Age ADMR	20 R de Beaumont	18240	Belleville sur Loire	47.50400	2.85218	02 48 54 74 74		82151734900014
 finess:180003048	residence	Marpa du Val d'Arnon	Ass Marpa du Val d Arnon	R du Val d'Arnon	18120	Lury sur Arnon	47.12572	2.05978	09 72 99 46 20		49908721100011
 finess:180003287	hopital	Centre Hospitalier de Bourges Site Taillegrain	CH Jacques Coeur  de Bourges	6 R Taillegrain	18000	Bourges	47.09328	2.39522	02 48 48 48 48		26180007200181
@@ -34,7 +34,7 @@ finess:180003444	residence	Residence Autonomie Jacqueline Auriol	Centre Communal
 finess:180003451	residence	Residence Autonomie Hector Bernard	Centre Communal Action Sociale	Che des Bougnoux	18230	St Doulchard	47.10733	2.37439	02 48 24 52 13		26180026200022
 finess:180003469	ehpad	EHPAD Ambroise Croizat	Centre Communal Action Sociale	4 Pl Salvador Allende	18100	Vierzon	47.22599	2.08563	02 48 75 31 85		26180034600072
 finess:180003519	handicap_adultes	ESAT Entre Cher et Loire - Site Principal	Adpep 18	9 R Marcel Paul	18100	Vierzon	47.23450	2.08895	02 48 71 07 38	esatvierzon@pep18.fr	77502216300122
-finess:180003568	handicap_adultes	Etablissement et Service d'Aide par le Travail	Gedhif Siege	All des Bouvreuils	18025	Bourges Cedex	47.11999	2.39829	02 48 23 06 66	esat.accueil@gedhif.fr	77556586400078
+finess:180003568	handicap_adultes	Etablissement et Service d'Aide par le Travail	Gedhif Siege	All des Bouvreuils	18025	Bourges	47.11999	2.39829	02 48 23 06 66	esat.accueil@gedhif.fr	77556586400078
 finess:180003709	handicap_adultes	Foyer d'Hebergement du Val d'Yevre	Gedhif Siege	50 Av Marx Dormoy	18000	Bourges	47.09279	2.40292	02 48 27 67 00	fvy@gedhif.fr	77556586400193
 finess:180004087	residence	Residence Autonomie Ladapt Gite et Amitie	Association Ladapt	Sente des Carrieres	18000	Bourges	47.06376	2.38950	02 48 66 67 67		77569338501820
 finess:180004137	handicap_adultes	Etablissement d'Accueil Non Medicalise	Adpep 18	58 Avenue Edouard Vaillant	18000	Bourges	47.08747	2.39958	02 48 83 16 50	rev@pep18.fr	77502216300601
@@ -49,16 +49,16 @@ finess:180004509	handicap_adultes	Foyer de Vie du Val d'Yevre	Gedhif Siege	1 R G
 finess:180004533	hopital	Hopital de Jour Adultes Augy	CH Pierre Lôo Epsm de la Nièvre	Chateau d'Augy	18140	Sancergues	47.14195	2.91875	03 86 69 40 40		26580003700060
 finess:180004616	ehpad	EHPAD de Sancerre	CH de Sancerre	Rem des Augustins	18300	Sancerre	47.33341	2.83896	02 48 78 52 00		26180020500039
 finess:180004640	hopital	USLD CH Vierzon	CH de Vierzon	83 Av du 14 Juillet	18100	Vierzon	47.21072	2.06281	02 48 52 33 33		26180023900046
-finess:180004657	ehpad	EHPAD la Noue	CH de Vierzon	83 Av du 14 Juillet	18102	Vierzon Cedex	47.21072	2.06281	02 48 52 33 33		26180023900053
+finess:180004657	ehpad	EHPAD la Noue	CH de Vierzon	83 Av du 14 Juillet	18102	Vierzon	47.21072	2.06281	02 48 52 33 33		26180023900053
 finess:180004665	ehpad	EHPAD Taillegrain	CH Jacques Coeur  de Bourges	6 R Taillegrain	18000	Bourges	47.09328	2.39522	02 48 23 72 00		26180007200090
-finess:180004772	domicile	Service Prestataire Aide Domicile	Centre Communal Action Sociale	2 R de la Gaucherie	18104	Vierzon Cedex	47.22163	2.06657	02 48 83 11 80		26180034600106
+finess:180004772	domicile	Service Prestataire Aide Domicile	Centre Communal Action Sociale	2 R de la Gaucherie	18104	Vierzon	47.22163	2.06657	02 48 83 11 80		26180034600106
 finess:180004780	domicile	SAD du CCAS de Vierzon	Centre Communal Action Sociale	Place Aimé Cesaire	18104	Vierzon	47.22140	2.06722	02 48 54 68 42		
 finess:180004889	hopital	Etablissement de Soins de Longue Duree	CH de Sancerre	Rem des Augustins	18300	Sancerre	47.33341	2.83896	02 48 78 52 02		26180020500021
 finess:180004897	domicile	Service Prestataire Aide a Domicile ADMR la Chapelle/Henrich	ADMR la Chapelle Neuvy Henrichemont	11 Grande Rue	18380	Mery Es Bois	47.31359	2.36258	06 72 53 44 79		38839604600020
 finess:180005183	domicile	Service de Soins a Domicile pour Personnes Agees Amasad	Amasad	27 Rte de la Charite	18350	Nerondes	47.00285	2.82562	02 48 74 83 44		33384324100030
 finess:180005415	protection	Centre Maternel Departemental	Departement du Cher	35 R des Fauvettes	18000	Bourges	47.12084	2.39794	02 48 23 21 50		22180001400070
 finess:180005464	ehpad	EHPAD le Blaudy	SA Semar (Bridge)	R du Blaudy	18140	Precy	47.10074	2.93558	02 48 77 21 00		34218773900012
-finess:180005696	hopital	USLD du CH George Sand Site de Bourges	CH George Sand Epsic du Cher	77 R Louis Mallet	18016	Bourges Cedex	47.07990	2.37871	02 48 66 52 52		26180365400100
+finess:180005696	hopital	USLD du CH George Sand Site de Bourges	CH George Sand Epsic du Cher	77 R Louis Mallet	18016	Bourges	47.07990	2.37871	02 48 66 52 52		26180365400100
 finess:180005803	hopital	USLD du CH Jacques Coeur de Bourges	CH Jacques Coeur  de Bourges	6 R Taillegrain	18000	Bourges	47.09328	2.39522	02 48 48 48 48		26180007200041
 finess:180005902	handicap_enfants	Dispositif d'Accompagnement Médico-Éducatif de Bourges	Adpep 18	66 R Barbes	18000	Bourges	47.07613	2.38974	02 48 20 13 37	imebourges@pep18.fr	77502216300452
 finess:180005969	ehpad	EHPAD du Val d Auron	SA Res Val d Auron (Bridge)	8 R Berthelot	18000	Bourges	47.07100	2.39781	02 48 21 22 23		35307167300019
@@ -73,17 +73,17 @@ finess:180006405	handicap_adultes	MAS du Val d'Yevre	Gedhif Siege	1 R Gustave Ei
 finess:180006538	domicile	SSIAD Mehun sur Yevre	EHPAD le Rayon de Soleil	1 Av du General de Gaulle	18500	Mehun sur Yevre	47.14199	2.22253	02 48 57 05 91		26180017100025
 finess:180006546	ehpad	EHPAD KORIAN Villa du Printemps	SAS Medica France	95 R Charlet	18000	Bourges	47.08432	2.41559	02 48 50 91 00		34117411800701
 finess:180006553	handicap_enfants	SESSAD Deficients Sensoriels	Aidaphi	6 R la Fontaine	18000	Bourges	47.07714	2.38896	02 48 65 30 02	safep-ssefis18@aidaphi.asso.fr	33756286200595
-finess:180006587	handicap_adultes	EAM les Grandes Terres	Adpep 18	Che Blanc	18103	Vierzon Cedex	47.20497	2.05840	02 48 75 47 78	fammasvierzon@pep18.fr	77502216300668
+finess:180006587	handicap_adultes	EAM les Grandes Terres	Adpep 18	Che Blanc	18103	Vierzon	47.20497	2.05840	02 48 75 47 78	fammasvierzon@pep18.fr	77502216300668
 finess:180006595	handicap_adultes	Fh Anais d'Aubigny sur Nere	Fondation Anais	12 R Andre Houssemaine	18700	Aubigny sur Nere	47.47424	2.43978	02 48 81 53 70		77562927200425
 finess:180006611	handicap_adultes	Etablissement d'Accueil Medicalise Anais d'Aubigny sur Nere	Fondation Anais	7 R Andre Houssemaine	18700	Aubigny sur Nere	47.47599	2.43946	02 48 81 54 81		77562927200847
 finess:180006637	ehpad	EHPAD de Sury en Vaux	CH de Sancerre	Rte de Maimbray	18300	Sury en Vaux	47.36595	2.80355	02 48 78 50 95		26180020500088
 finess:180007148	ehpad	EHPAD Residence de Boisbelle	Mutuelle du Bien Vieillir	2 All du Buisson Blanc	18110	Fussy	47.15071	2.42604	02 48 27 61 00		44456253200234
 finess:180007239	ehpad	EHPAD les 5 Rivieres	VYV 3 Cvl Mutualite Francaise Cvl Ssam	25 R Gay Lussac	18100	Vierzon	47.22480	2.07813	02 48 52 30 00		77534789101074
 finess:180007288	domicile	Serv Prestataire Aide a Domicile CCAS	Centre Intercommunal Bourges Plus	Pl Jean Manceau	18500	Mehun sur Yevre	47.14532	2.21747	02 48 57 06 16		
-finess:180007429	ehpad	EHPAD Antoine Moreau	Association Antoine Moreau	25 R Antoine Moreau	18023	Bourges Cedex	47.09447	2.40797	02 48 02 58 62		49530475000013
+finess:180007429	ehpad	EHPAD Antoine Moreau	Association Antoine Moreau	25 R Antoine Moreau	18023	Bourges	47.09447	2.40797	02 48 02 58 62		49530475000013
 finess:180007668	residence	Marpa les Marinieres	Association Gestion Marpa Blancafort	6 Rte de Coullons	18410	Blancafort	47.53547	2.52882	02 48 73 98 28		53970564000016
 finess:180007692	handicap_adultes	ESAT Anais d'Aubigny sur Nere	Fondation Anais	1 R Andre Houssemaine	18700	Aubigny sur Nere	47.47739	2.43939	02 48 81 50 74		77562927200433
-finess:180007742	domicile	Humensia	Assad Had Tours	7 R de l'Ile d'Or	18020	Bourges Cedex	47.08450	2.38826	02 48 23 06 70		
+finess:180007742	domicile	Humensia	Assad Had Tours	7 R de l'Ile d'Or	18020	Bourges	47.08450	2.38826	02 48 23 06 70		
 finess:180007783	handicap_enfants	Inst.Soins- Educ.Polyvalent	Adpep 18	Pl du Tacot	18100	Vierzon	47.22982	2.04381	02 48 83 12 50	isep@pep18.fr	77502216300544
 finess:180007874	domicile	Aide et Presence	Association Aide et Presence	31 Rte de Quantilly	18110	St Martin d Auxigny	47.20638	2.42114	02 48 64 16 75		39188011900022
 finess:180007890	domicile	Service Prestataire d'Aide a Domicile ADMR les Aix Angillon	ADMR les Aix d'Angillon	5 R des Ecoles	18220	Les Aix d Angillon	47.19816	2.56894	02 48 64 31 96		77500058100030
@@ -96,7 +96,7 @@ finess:180008294	domicile	Service Prestataire Aide a Domicile ADMR Argent Aubign
 finess:180008336	handicap_adultes	Etablt & Service d'Aide par le Travail	Association Ladapt	31 R Louis Armand	18000	Bourges	47.07721	2.36134	02 48 24 11 32	esat.bourges@ladapt.net	
 finess:180008385	domicile	Ladapt Gite et Amitie	Association Ladapt	Sente des Carrieres	18000	Bourges	47.06376	2.38950	02 48 66 67 67		
 finess:180008633	handicap_adultes	Section d'Activites de Jour	Adpep 18	39 R de la Gare	18300	Veaugues	47.25411	2.75955	02 48 79 23 87		77502216300585
-finess:180008658	ehpad	EHPAD les Amandiers	CH George Sand Epsic du Cher	77 R Louis Mallet	18024	Bourges Cedex	47.07990	2.37871	02 48 66 52 52		26180365400142
+finess:180008658	ehpad	EHPAD les Amandiers	CH George Sand Epsic du Cher	77 R Louis Mallet	18024	Bourges	47.07990	2.37871	02 48 66 52 52		26180365400142
 finess:180008740	handicap_enfants	Ugecam-Ditep du Cher-Pmo	Ugecam Centre	3 R Pierre Semard	18000	Bourges	47.10808	2.41064	02 48 67 01 55	itep.stflorent@ugecam.assurance-maladie.fr	
 finess:180008773	handicap_enfants	Dispositif d'Accompagnement Médico-Éducatif Sologne	Adpep 18	13 Rte de Menetreol	18330	Neuvy sur Barangeon	47.31996	2.25412	02 48 51 81 81	imenancay@pep18.fr	77502216300189
 finess:180009144	handicap_adultes	Fv Anais d'Aubigny sur Nere	Fondation Anais	7 R Andre Houssemaine	18700	Aubigny sur Nere	47.47599	2.43946	02 48 81 58 30	aubigny.fv.secretariat@fondation-anais.org	77562927201092
@@ -124,7 +124,7 @@ finess:180010878	protection	Dispositif Hebergement /Accompagnement Mna et Jeunes
 finess:180010886	domicile	SAAD Domaliance	SARL A2micile Region Centre	56 Av Marcel Haegelen	18000	Bourges	47.07270	2.38005	02 21 00 02 95		79148134400582
 finess:180010910	domicile	Senior Compagnie - Free Dom	Aide a Domicile Bourges	118 R d'Auron	18000	Bourges	47.08004	2.39081			
 finess:180010977	domicile	Service Prestataire a Domicile Atout'Age	Atout'Age	4 R du Bouillet	18000	Bourges	47.08855	2.39448	02 48 24 08 76		77502207200034
-finess:180010985	domicile	Service Prestataire Aide Domicile aux Familles	Centre Communal Action Sociale	Pl Aime Cesaire	18104	Vierzon Cedex	47.22140	2.06722	02 48 83 11 80	spasad.ccas@ville-vierzon.fr	26180034600189
+finess:180010985	domicile	Service Prestataire Aide Domicile aux Familles	Centre Communal Action Sociale	Pl Aime Cesaire	18104	Vierzon	47.22140	2.06722	02 48 83 11 80	spasad.ccas@ville-vierzon.fr	26180034600189
 finess:180010993	domicile	SAAD Familles ADMR de Sancerre	ADMR de Sancerre	41 R Basse des Remparts	18300	Sancerre	47.32992	2.83687	06 72 53 44 79	admr.sancerre@fede18.admr.org	42241549700029
 finess:180011025	domicile	Service Prestataire d'Aide a Domicile ADMR les Aix Angillon	ADMR les Aix d'Angillon	5 R des Ecoles	18220	Les Aix d Angillon	47.19816	2.56894	02 48 64 31 96		77500058100030
 finess:180011033	domicile	Service Prestataire Aide a Domicile ADMR Bourges	Association Fdaadmr	3 Rue Jules Ferry	18000	Bourges	47.09743	2.39431	02 48 24 03 07	admrmdsbourges@fede18.admr.org	77502302100105
@@ -167,11 +167,11 @@ finess:410010441	domicile	SAAD ADMR de Salbris	ADMR Salbris	33 R de la Victoire	
 finess:410011712	domicile	Association Gestionnaire de la Marpa	Ass Gestionnaire de la Marpa	6 R des Peupliers	41600	Nouan le Fuzelier	47.53434	2.03717	02 54 88 21 16		38191828300015
 finess:410012421	handicap_enfants	Dame Joseph Perrin Site Secondaire	APAJH 41	22 R des Fougeres	41600	Lamotte Beuvron	47.60334	2.03524			
 finess:410012439	handicap_enfants	Dame Joseph Perrin Site Secondaire	APAJH 41	28 R des Genets	41600	Lamotte Beuvron	47.60389	2.03617			
-finess:450000047	hopital	Centrehospitalier Pierre Dezarnaulds Gien	CH de Gien	2 Av Jean Villejean	45503	Gien Cedex	47.69113	2.63388	02 38 29 38 01		26450020800014
+finess:450000047	hopital	Centrehospitalier Pierre Dezarnaulds Gien	CH de Gien	2 Av Jean Villejean	45503	Gien	47.69113	2.63388	02 38 29 38 01		26450020800014
 finess:450000062	hopital	Centre Hospitalier de l'Agglomeration Montargoise	CH Agglomeration Montargoise	658 R des Bourgoins	45200	Amilly	47.99851	2.77136	02 38 95 91 11		26450022400102
 finess:450000260	hopital	CH Sully-sur-Loire	CH de Sully sur Loire	15 Av du Petit Parc	45600	Sully sur Loire	47.76533	2.37991	02 38 27 55 00		26450025700011
 finess:450000401	handicap_adultes	EAM le Clos Roy	Association les Clos du Loiret	Rte de Bellegarde	45260	Lorris	47.89387	2.50779	02 38 89 85 85	foyerdevie-closroy@foyerdevie-closroy.org	37985865700024
-finess:450000427	handicap_enfants	Dame Pep Giennois - Site Secondaire (Ex-Chantemerle)	Adpep 45	29 R Chantemerle	45501	Gien Cedex	47.68411	2.64898	02 38 29 53 80	ime.gien@pep45.asso.fr	77551558800116
+finess:450000427	handicap_enfants	Dame Pep Giennois - Site Secondaire (Ex-Chantemerle)	Adpep 45	29 R Chantemerle	45501	Gien	47.68411	2.64898	02 38 29 53 80	ime.gien@pep45.asso.fr	77551558800116
 finess:450000526	hopital	Centre de Medecine Physique & de Readaptation Ladapt Loiret	Association Ladapt	658 R des Bourgoins	45200	Amilly	47.99851	2.77136	02 38 28 17 17		77569338501218
 finess:450000773	handicap_enfants	Dames des Loges (Ex-IME Clos St Martial)	Association les Clos du Loiret	21 R Saint-Martial	45110	Chateauneuf sur Loire	47.86441	2.22372	02 38 46 83 00	imestmartial@ime-stmartial.org	37985865700016
 finess:450000815	ehpad	EHPAD Notre Foyer	Association Notre Foyer	1 Pl des Benedictines	45200	Montargis	47.99825	2.74362	02 38 95 07 60		77548553500014
@@ -182,7 +182,7 @@ finess:450002217	ehpad	EHPAD les Jardins de Sido	EHPAD les Jardins de Sido	Che d
 finess:450002225	ehpad	EHPAD la Chanterelle	EHPAD la Chanterelle	14 R P l Bourassin	45720	Coullons	47.61953	2.49235	02 38 29 57 30		26450019000014
 finess:450002266	ehpad	EHPAD la Residence d Emilie	EHPAD Res d Emilie	5 Rte de la Foret	45260	Lorris	47.88782	2.51529	02 38 92 40 50		26450021600017
 finess:450002308	ehpad	EHPAD Gaston Girard	EHPAD Gaston Girard	2 R de Flandre Dunkerque	45730	St Benoit sur Loire	47.81226	2.30676	02 38 35 72 22		26450024000017
-finess:450002605	domicile	Service de Soins Infirmiers a Domicile du CCAS de Montargis	Centre Communal Action Sociale	30 R du Faubourg de la Chaussee	45205	Montargis Cedex	47.99784	2.74159	02 38 96 76 09		26450023200097
+finess:450002605	domicile	Service de Soins Infirmiers a Domicile du CCAS de Montargis	Centre Communal Action Sociale	30 R du Faubourg de la Chaussee	45205	Montargis	47.99784	2.74159	02 38 96 76 09		26450023200097
 finess:450003389	jour	Centre Accueil Jour Pa	ADMR Val de Loire	5 R des Cigognes	45500	Gien	47.70120	2.61757	02 38 67 02 81		77551413600032
 finess:450003793	handicap_adultes	ESAT Pep Giennois	Adpep 45	Che de la Gravuche	45500	Gien	47.69685	2.63573	02 38 38 24 36	esat.pepgiennois@pep45.asso.fr	
 finess:450003900	handicap_adultes	EANM la Sablonniere	Aefh	220 R de la Gare	45760	Marigny les Usages	47.95825	2.01142	02 38 75 09 71	lasablonniere@aefh.fr	34468909600065
@@ -206,8 +206,8 @@ finess:450009014	domicile	SAD Amapa	Ohsmose	8 Che de la Messe	45230	Chatillon Co
 finess:450009691	ehpad	EHPAD le Relais de la Vallee	SARL EHPAD le Relais de la Vallee	7 Rte de la Chapelle	45530	Seichebrieres	47.96892	2.26964	02 38 59 49 37		42389700800011
 finess:450010137	ehpad	EHPAD du CH de Sully sur Loire	CH de Sully sur Loire	15 Av du Petit Parc	45600	Sully sur Loire	47.76533	2.37991	02 38 27 55 00		26450025700029
 finess:450010145	domicile	Ass. Aide a Domicile aux Personnes Agees Infirmes et Isolees	Adapa de Lorris	7 Rte de la Foret	45260	Lorris	47.88728	2.51461	02 38 94 83 49		31310379800010
-finess:450010434	ehpad	EHPAD au Fil de l Eau du Cham	CH Agglomeration Montargoise	13 R du Port Saint Roch	45207	Montargis Cedex	47.99173	2.73340	02 38 95 16 03		26450022400037
-finess:450010483	ehpad	EHPAD du Centre Hospitalier de Gien	CH de Gien	2 Av Jean Villejean	45503	Gien Cedex	47.69113	2.63388	02 38 29 38 01		26450020800022
+finess:450010434	ehpad	EHPAD au Fil de l Eau du Cham	CH Agglomeration Montargoise	13 R du Port Saint Roch	45207	Montargis	47.99173	2.73340	02 38 95 16 03		26450022400037
+finess:450010483	ehpad	EHPAD du Centre Hospitalier de Gien	CH de Gien	2 Av Jean Villejean	45503	Gien	47.69113	2.63388	02 38 29 38 01		26450020800022
 finess:450010863	hopital	Hopital de Jour(Antenne du Centre Hospitalier Specialise)	CH Departemental Georges Daumezon	16 Che des Boulats	45110	Chateauneuf sur Loire	47.87282	2.20617	02 38 58 65 26		26450004200058
 finess:450011572	domicile	SAAD de Chateau-Renard	Adapage de Chateau-Renard	278 Rte de Gy les Nonains	45220	Chateau Renard	47.92531	2.92247	02 38 95 38 92		77545357400060
 finess:450011689	domicile	SAAD Adapa Briare	Adapa Briare	6 R des Grands Jardins	45250	Briare	47.63739	2.73732	02 38 37 09 38		77544650300028

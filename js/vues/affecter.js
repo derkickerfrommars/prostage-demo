@@ -1,9 +1,23 @@
-import { html, api, poster, essayer, avis, formulaire, pl, km, court } from '../lib.js';
+import { html, api, poster, essayer, avis, formulaire, pl, km, court, duree } from '../lib.js';
 import { E, I, ui, periode, elevesDe, stage, nomE, nomClasse, etatStage, bilanEleve, charger, nomU, actifs, jalon } from '../etat.js';
 import { PUBLICS, TYPES, distance } from '../regles.js';
 import { puce, etiquette } from '../fiches.js';
 
 export const sel = { eleve: null };
+// Temps en transports de l'élève choisi vers les places, depuis sa commune (Île-de-France).
+let tcEleve = { cle: '', temps: new Map() };
+export async function apresAffecter(rendre) {
+  const e = I.eleves.get(sel.eleve), l = [...new Set((I.berPeriode.get(periode()?.id) || []).map((b) => I.structures.get(b.structure_id)).filter((s) => s?.lat != null))];
+  const cle = e?.lat != null ? `${e.id}|${e.lat}|${l.map((s) => s.id)}` : '';
+  if (cle === tcEleve.cle) return;
+  tcEleve = { cle, temps: new Map() };
+  if (!cle || !l.length) return;
+  const r = await poster('transports', { de: { lat: e.lat, lon: e.lon }, vers: l.map((s) => ({ lat: s.lat, lon: s.lon })) }).catch(() => null);
+  if (!r || tcEleve.cle !== cle) return;
+  tcEleve.temps = new Map(l.map((s, i) => [s.id, r.trajets[i]?.minutes]));
+  rendre();
+}
+
 export function affecterVue() {
   const p = periode();
   if (!p) return html`<h1>Affecter les élèves</h1><p class="vide">Créez d'abord une période de stage dans <a href="#reglages">Réglages</a>.</p>`;
@@ -11,7 +25,7 @@ export function affecterVue() {
   if (!e) sel.eleve = null;
   const passe = new Set(e ? (I.affEleve.get(e.id) || []).map((a) => a.structure_id) : []), filiere = e && I.classes.get(e.classe_id)?.filiere;
   const bers = (I.berPeriode.get(p.id) || []).map((b) => ({ b, s: I.structures.get(b.structure_id), occ: I.affBerceau.get(b.id) || [] })).filter((x) => x.s && (!q || `${x.s.nom} ${x.s.ville}`.toLowerCase().includes(q)))
-    .map((x) => ({ ...x, d: distance(e || E.lycee, x.s), ok: !e || ((!x.b.filieres.length || x.b.filieres.includes(filiere)) && x.occ.length < x.b.places) })).sort((a, b) => b.ok - a.ok || (a.d ?? 999) - (b.d ?? 999));
+    .map((x) => ({ ...x, d: distance(e || E.lycee, x.s), tc: e && tcEleve.cle.startsWith(`${e.id}|`) ? tcEleve.temps.get(x.s.id) : undefined, ok: !e || ((!x.b.filieres.length || x.b.filieres.includes(filiere)) && x.occ.length < x.b.places) })).sort((a, b) => b.ok - a.ok || (a.tc ?? 999) - (b.tc ?? 999) || (a.d ?? 999) - (b.d ?? 999));
   const libres = bers.reduce((n, x) => n + Math.max(0, x.b.places - x.occ.length), 0);
   const hors = (I.affPeriode.get(p.id) || []).filter((a) => !a.berceau_id && I.eleves.get(a.eleve_id));
   const fiche = (a, retirer) => { const el = I.eleves.get(a.eleve_id); return html`<div class="fiche-t ${etatStage(a)}"><button data-a="fiche" data-type="affectation" data-id="${a.id}"><b>${nomE(el)}</b><small>${nomClasse(el)}</small></button>${retirer}</div>`; };
@@ -21,7 +35,7 @@ export function affecterVue() {
     <section class="tableau"><div class="tete"><h2>${e ? `Où placer ${nomE(e)} ?` : 'Places de stage'}</h2><input id="af-q" type="search" data-i="filtre" data-n="aq" value="${ui.filtres.aq || ''}" placeholder="Structure ou commune" aria-label="Rechercher une structure"></div>
       ${e ? html`<p class="bandeau">Cliquez sur une place libre. Les plus proches de son domicile sont en premier. <button data-a="affecter-eleve" data-id="${e.id}" data-periode="${p.id}">Choisir une autre structure</button> <button data-a="choisir-eleve" data-id="${e.id}">Annuler</button></p>` : html`<p class="doux">Cliquez sur un élève puis sur une place, ou glissez-le.</p>`}
       ${!bers.length && html`<p class="vide">${q ? 'Aucune structure à ce nom.' : html`Aucune place pour cette période. Les places apparaissent ici quand un collègue note un accord. <a href="#structures">Voir les structures à contacter</a>`}</p>`}
-      <div class="rangees">${bers.map(({ b, s, occ, d, ok }) => html`<div class="rangee ${ok ? '' : 'non'}"><div><button class="lien" data-a="fiche" data-type="structure" data-id="${s.id}">${s.nom}</button><small>${TYPES[s.type].nom}${b.service && `, ${b.service}`}</small><small>${s.ville}${d != null && `, ${km(d)}${e ? '' : ' du lycée'}`} ${b.filieres.map(puce)}${passe.has(s.id) ? html` <b class="manquant">déjà venu(e)</b>` : ''}</small></div><div class="emplacements">${occ.map((a) => fiche(a, oter(a)))}${Array.from({ length: Math.max(0, b.places - occ.length) }, () => html`<button class="libre" data-depot="${b.id}" data-a="placer" data-id="${b.id}" ${e && ok ? '' : html`aria-disabled="true"`}>Place libre</button>`)}</div></div>`)}
+      <div class="rangees">${bers.map(({ b, s, occ, d, ok, tc }) => html`<div class="rangee ${ok ? '' : 'non'}"><div><button class="lien" data-a="fiche" data-type="structure" data-id="${s.id}">${s.nom}</button><small>${TYPES[s.type].nom}${b.service && `, ${b.service}`}</small><small>${s.ville}${tc ? html`, <b>${duree(tc)}</b> en transports` : ''}${d != null && `, ${km(d)}${e ? '' : ' du lycée'}`} ${b.filieres.map(puce)}${passe.has(s.id) ? html` <b class="manquant">déjà venu(e)</b>` : ''}</small></div><div class="emplacements">${occ.map((a) => fiche(a, oter(a)))}${Array.from({ length: Math.max(0, b.places - occ.length) }, () => html`<button class="libre" data-depot="${b.id}" data-a="placer" data-id="${b.id}" ${e && ok ? '' : html`aria-disabled="true"`}>Place libre</button>`)}</div></div>`)}
       ${hors.length > 0 && !q && html`<div class="rangee"><div><b>Trouvés par les élèves</b><small>Hors places enregistrées</small></div><div class="emplacements">${hors.map((a) => html`<div>${fiche(a, oter(a))}<small class="doux">${I.structures.get(a.structure_id)?.nom}</small></div>`)}</div></div>`}</div></section></div>`;
 }
 

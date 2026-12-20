@@ -56,7 +56,7 @@ finess:090783531	handicap_enfants	Service de Soins et d'Education Specialisee a 
 finess:090783846	ehpad	EHPAD Residence de la Vallee du Volp - Ste Croix Volvestre	CCAS de Ste Croix Volvestre	53 R de l'Eglise	09230	Ste Croix Volvestre	43.12729	1.17198	05 61 96 22 00		26090360400023
 finess:090783937	protection	Maison d'Enfants a Caractere Social la Plante	Ass. la Plante	R de Cazeres	09230	Fabas	43.12810	1.10933	05 61 66 26 77		33952478700035
 finess:090783945	ehpad	EHPAD Mrs du Centre Hosp Ariege Couserans - St Girons	CH Ariege Couserans		09190	St Lizier	43.00243	1.13580	05 61 96 20 00		26090016200074
-finess:090784067	residence	Logement Foyer pour Personnes Agees	Adsea 09	7 R de Loumet	09102	Pamiers Cedex	43.11170	1.61128	05 61 67 94 00		77667361800018
+finess:090784067	residence	Logement Foyer pour Personnes Agees	Adsea 09	7 R de Loumet	09102	Pamiers	43.11170	1.61128	05 61 67 94 00		77667361800018
 finess:090784091	handicap_adultes	Etablissement d'Accueil Medicalise de Guilhot	ADAPEI 09	5 Rte de Guilhot	09100	Benagues	43.07070	1.61834	05 61 67 98 11		77668114000245
 finess:090784109	handicap_enfants	Centre d'Action Medico Sociale Precoce	Ad Pep 09	R de la Maternite	09100	Pamiers	43.11183	1.60946	05 61 60 04 90		30524289300074
 finess:090784174	handicap_adultes	Etabl et Serv d'Aide par le Travail Vie Professionnelle	APAJH 09	5 Che de la Plaine	09160	Mercenac	43.03903	1.07397	05 61 96 69 89		32912211300106
@@ -90,9 +90,9 @@ finess:110787314	ehpad	EHPAD Centre Hospitalier Castelnaudary Jean Pierre Cassab
 finess:110787322	hopital	Centre de Long Sejour du Centre Hospitalie de Castelnaudary	CH Castelnaudary	19 Av Monseigneur de Langle	11400	Castelnaudary	43.31548	1.96098	04 68 94 58 80		26110003600050
 finess:110790243	domicile	SSIAD Pa EHPAD le Garnagues	EHPAD Autonome le Garnagues Belpech	1 R de Curtis	11420	Belpech	43.19733	1.75129	04 68 60 68 80		26110001000022
 finess:310000369	hopital	Centre Hospitalier Specialise CH Gerard Marchant	CH Gerard Marchant	134 Rte d'Espagne	31300	Toulouse	43.55963	1.42436	05 61 43 77 77		26310013300010
-finess:310000484	hopital	Hotel Dieu Saint Jacques CHU Toulouse	CHU Toulouse	2 R Viguerie	31059	Toulouse Cedex 9	43.59911	1.43651	05 61 77 82 33		26310012500016
-finess:310001383	hopital	Unite Soins de Longue Duree CH de Muret	CH Muret	116 Av Louis Pasteur	31605	Muret Cedex	43.44273	1.31092	05 67 52 81 00		26310060400093
-finess:310003116	ehpad	EHPAD  Residence Saint Simon	SARL Residence Saint Simon	73 Rte de Saint-Simon	31035	Toulouse Cedex 1	43.56620	1.37444	05 61 86 76 33		39314230200024
+finess:310000484	hopital	Hotel Dieu Saint Jacques CHU Toulouse	CHU Toulouse	2 R Viguerie	31059	Toulouse	43.59911	1.43651	05 61 77 82 33		26310012500016
+finess:310001383	hopital	Unite Soins de Longue Duree CH de Muret	CH Muret	116 Av Louis Pasteur	31605	Muret	43.44273	1.31092	05 67 52 81 00		26310060400093
+finess:310003116	ehpad	EHPAD  Residence Saint Simon	SARL Residence Saint Simon	73 Rte de Saint-Simon	31035	Toulouse	43.56620	1.37444	05 61 86 76 33		39314230200024
 finess:310003215	protection	Maison d'Enfants a Caractere Social le Chene Vert	Anras	3 Che du Chene Vert	31130	Flourens	43.59503	1.55880	05 62 18 80 00		30587411700024
 finess:310003488	handicap_adultes	ESAT du Razes	Assoc Apres	En Randail	31560	Nailloux	43.35669	1.62353	05 34 66 10 66		31491161100031
 finess:310003579	ehpad	EHPAD Residence les Serpolets	SARL Residence les Serpolets	Lot les Serpolets	31620	Cepet	43.75054	1.42883	05 62 22 83 24		38179555800018
@@ -103,7 +103,7 @@ finess:310004858	domicile	SAAD Resilience Occitanie	Association Resilience Occit
 finess:310005558	domicile	SAAD la Vie Est Belle	Assoc la Vie Est Belle	125 Rte de Marquefave	31410	St Sulpice sur Leze	43.32233	1.30724	05 61 98 03 66		44289473900014
 finess:310005848	domicile	SAAD Apsd Adhap	SAS a.P.S.d.	17 R Saint-Laurent	31270	Villeneuve Tolosane	43.52239	1.34102	05 34 63 01 63		43821521200020
 finess:310006218	handicap_adultes	Foyer Hebergement du Razes	Assoc Apres	Ld Enrandail	31560	Nailloux	43.37573	1.62492	05 34 66 10 66		31491161100049
-finess:310006523	ehpad	Maison de Retraite Residence le Bois Vert	SARL le Bois Vert	15 R Poutier	31081	Toulouse Cedex 1	43.59224	1.37585	05 61 15 83 00		41181861000023
+finess:310006523	ehpad	Maison de Retraite Residence le Bois Vert	SARL le Bois Vert	15 R Poutier	31081	Toulouse	43.59224	1.37585	05 61 15 83 00		41181861000023
 finess:310008289	handicap_enfants	SESSAD Toulouse- ITEP Chateau Sage	Aspe2a	3 Pl du Fer a Cheval	31300	Toulouse	43.59241	1.43401	05 61 42 09 10		77558112700054
 finess:310008339	ehpad	EHPAD le Grand Marquisat	Association Edenis	28 Rue Berthelot	31170	Tournefeuille	43.57038	1.33222	05 62 48 20 30		33479505100187
 finess:310008669	domicile	SAD Carpe Diem Premium	Carpe Diem Premium	174 Av des Minimes	31000	Toulouse	43.62605	1.43413	05 62 27 17 17		44873885600047
@@ -117,10 +117,10 @@ finess:310010798	residence	EHPA Coeur Lauragais	C.I.a.S. Terres du Lauragais	Ld 
 finess:310010848	handicap_adultes	EANM Foyer Hebergement Robert Burou	Ajh	357 Che de l'Isle en Dodon	31370	Rieumes	43.40459	1.09193	05 62 14 72 00		77572842100147
 finess:310011028	domicile	Saas Asa l'Union	Association Alliance Sages-Adages	30 Bis Rue du Lac Bleu	31240	L Union	43.65359	1.47877	05 61 35 94 53		
 finess:310011119	handicap_enfants	SESSAD Portes de Garonne-Carbonne	Association Resilience Occitanie-Reso	6 R Georges Brassens	31390	Carbonne	43.30564	1.22689	05 61 98 47 20		77558124200184
-finess:310012018	handicap_enfants	CAMSP - CHU Toulouse	CHU Toulouse	22 Imp de la Flambere	31059	Toulouse Cedex 9	43.61437	1.39003	05 61 77 73 84		26310012500560
+finess:310012018	handicap_enfants	CAMSP - CHU Toulouse	CHU Toulouse	22 Imp de la Flambere	31059	Toulouse	43.61437	1.39003	05 61 77 73 84		26310012500560
 finess:310012158	residence	Residence Autonomie les Buissonnets	Association Edenis	366 Rte de Launaguet	31200	Toulouse	43.66141	1.43927	05 61 37 74 74		72080014300011
 finess:310012729	handicap_adultes	ESAT Saint-Exupery	Ass Parents Enfants Handicapes	15 Av Clement Ader	31770	Colomiers	43.61882	1.34704	05 34 50 41 50		30416636600118
-finess:310012778	domicile	SSIAD CH Muret	CH Muret	116 Av Louis Pasteur	31605	Muret Cedex	43.44273	1.31092	05 67 52 81 31		26310060400101
+finess:310012778	domicile	SSIAD CH Muret	CH Muret	116 Av Louis Pasteur	31605	Muret	43.44273	1.31092	05 67 52 81 31		26310060400101
 finess:310012828	domicile	Saas Asa Blagnac	Association Alliance Sages-Adages	1 R d'Auvergne	31700	Blagnac	43.63263	1.38720	05 61 30 11 89		40248385300063
 finess:310012869	domicile	Saas Asa Lauragais	Association Alliance Sages-Adages	7 Av Saint Leon	31560	Nailloux	43.35969	1.62406	05 34 66 42 15		40248385300063
 finess:310013099	hopital	Hj Psy Adulte Marengo Condeau CH Marchant	CH Gerard Marchant	2 R Condeau	31000	Toulouse	43.61791	1.43707	05 61 43 77 77		
@@ -130,10 +130,10 @@ finess:310013289	hopital	Hj Adulte Soins Sans Consentement Negogousses Toulouse	
 finess:310013388	ehpad	EHPAD le Clos des Amandiers	Association Edenis	27 R Bernard Amiel	31140	St Alban	43.69252	1.42070	05 34 42 14 14		33479505100245
 finess:310013438	ehpad	EHPAD les Fontenelles	EHPAD les Fontenelles	6 Av Germaine Tillion	31520	Ramonville St Agne	43.53568	1.46882	05 34 40 99 84		20002636700017
 finess:310013529	ehpad	EHPAD Arc-en-Ciel	Colisee France	12 R Marie-Louise Dissard	31300	Toulouse	43.60265	1.36794	05 61 16 40 01		48008096900037
-finess:310013628	hopital	Centre Hospitalier de Muret (Hop Proximite)	CH Muret	116 Av Louis Pasteur	31605	Muret Cedex	43.44273	1.31092	05 67 52 81 00		26310060400010
+finess:310013628	hopital	Centre Hospitalier de Muret (Hop Proximite)	CH Muret	116 Av Louis Pasteur	31605	Muret	43.44273	1.31092	05 67 52 81 00		26310060400010
 finess:310014048	domicile	SAAD Bien Vivre Chez Soi	Bien Vivre Chez Soi	85 R des Jardins	31220	Palaminy	43.20184	1.06999	05 61 97 98 73		48869309400010
 finess:310014618	ehpad	EHPAD Residence Saint Jacques	Residence Saint Jacques	Ld en Palanque	31480	Cadours	43.73022	1.05687	05 61 09 63 00		26310008300033
-finess:310014899	hopital	Hj Cmp Adult-Ea la Grave Tlse	CHU Toulouse	Pl Lange	31059	Toulouse Cedex 9	43.60083	1.43409	05 61 77 78 07		81515871200118
+finess:310014899	hopital	Hj Cmp Adult-Ea la Grave Tlse	CHU Toulouse	Pl Lange	31059	Toulouse	43.60083	1.43409	05 61 77 78 07		81515871200118
 finess:310014949	hopital	Hj Adulte Soins Sans Consentement Muret	CH Gerard Marchant	17 R Bernard Sero	31600	Muret	43.46272	1.32387			
 finess:310015219	ehpad	EHPAD - Centre Alzheimer M.Louise	Fondation Marie Louise	10 R Jean Dumont	31140	Pechbonnieu	43.71233	1.46570	05 34 27 20 81		38090579400059
 finess:310015268	handicap_adultes	Maison de Vie Alain Mondon (Ex FAM Maisondevie Marie Louise)	Fondation Marie Louise	10 R Jean Dumont	31140	Pechbonnieu	43.71233	1.46570	05 34 27 20 80		38090579400042
@@ -141,14 +141,14 @@ finess:310015649	domicile	SAAD Adepad	SARL Adepad	2 Che du Raisin	31200	Toulouse
 finess:310015839	domicile	SAAD a Domicile	Association a Domicile	306 Rte de Seysses	31100	Toulouse	43.57501	1.42054	05 82 95 67 53		45342236200021
 finess:310016068	domicile	Saas Ceras	C.E.R.a.S.	17 Chemin de Nicol	31200	Toulouse	43.62664	1.47355	05 61 99 02 33		38191446400023
 finess:310016118	domicile	Saas Asa Empalot/Rangueil	Association Alliance Sages-Adages	12 Imp de la Charbonniere	31400	Toulouse	43.57711	1.44514	05 61 52 76 34		40248385300063
-finess:310016159	jour	Centre d'Accueil de Jour Alzheimer CH Muret	CH Muret	116 Av Louis Pasteur	31605	Muret Cedex	43.44273	1.31092	05 67 52 81 00		26310060400119
+finess:310016159	jour	Centre d'Accueil de Jour Alzheimer CH Muret	CH Muret	116 Av Louis Pasteur	31605	Muret	43.44273	1.31092	05 67 52 81 00		26310060400119
 finess:310016209	residence	Residence Autonomie les Terrasses de Mailheaux	Frouzins les Terrasses de Mailheaux	25 Che de Mailheaux	31270	Frouzins	43.52594	1.32345	05 62 87 29 28		82340548500025
 finess:310016449	domicile	SAD Domicil'Services 31 (Ex Generations Domicile)	Domicil'Services 31	2 All Paul Feuga	31000	Toulouse	43.59213	1.44319	05 31 22 35 52		83379916600016
 finess:310016647	handicap_adultes	ESAT Chantecler	Agapei	8 R des Freres Lumieres	31250	Revel	43.45652	1.97756	05 62 18 61 30		52978422500466
 finess:310016662	handicap_adultes	MAS Azure	Asei	1 Imp de l'Azure	31310	Rieux Volvestre	43.26190	1.18528	05 61 90 86 40		77558122601854
 finess:310016738	ehpad	EHPAD Maurice Garrigou	Association la Compassion	2 R Deville	31000	Toulouse	43.60480	1.44125	05 34 45 45 10		38286437900096
 finess:310016837	residence	Residence Autonomie Rc l'Ormeau	CCAS de Toulouse	5 R Raymond Corraze	31500	Toulouse	43.57984	1.48458	05 62 16 12 20		26310123000344
-finess:310016977	hopital	Hopitaux Mere & Enfants Site Viguier CHU Toulouse	CHU Toulouse	330 Av de Grande Bretagne	31059	Toulouse Cedex 9	43.60624	1.40180	05 61 77 22 33		26310012500511
+finess:310016977	hopital	Hopitaux Mere & Enfants Site Viguier CHU Toulouse	CHU Toulouse	330 Av de Grande Bretagne	31059	Toulouse	43.60624	1.40180	05 61 77 22 33		26310012500511
 finess:310017033	ehpad	EHPAD l'Oree de Bouconne	SAS la Bouconne	240 Rte de Levignac	31820	Pibrac	43.63097	1.23706	05 61 86 56 39		34217693000010
 finess:310017066	ehpad	EHPAD Plenitude St-Michel	SARL Plenitude St Michel	28 All Jules Guesde	31000	Toulouse	43.59447	1.44813	05 61 32 15 15		41298577200018
 finess:310017124	handicap_adultes	Foyer de Vie Chateau Saint-Jean	Asei		31290	Lux	43.43700	1.78359	05 34 66 64 90		77558122600831
@@ -182,22 +182,22 @@ finess:310019104	ehpad	EHPAD KORIAN la Cote Pavee	SAS Medica France	3 R Xavier D
 finess:310019120	ehpad	EHPAD Residence Paul et Lisa	SA Emeis - Siege Social	45 All des Sablettes	31140	Launaguet	43.65479	1.44768	05 34 27 61 00		40125156602770
 finess:310019146	protection	Maison d'Enfants a Caractere Social l'Orangeraie	Aspe2a	27 Imp Destarac	31400	Toulouse	43.54350	1.44609	05 62 88 97 50		77558112700039
 finess:310019344	handicap_adultes	Maison d'Accueil Spécialisée Jean de la Fontaine Site Brax	Asei	2 R de Chateau	31490	Brax	43.61701	1.24134	05 62 13 45 00		
-finess:310019351	hopital	Hopital Larrey CHU Toulouse	CHU Toulouse	24 Che de Pouvourville	31059	Toulouse Cedex 9	43.55300	1.45630	05 61 77 22 33		26310012500529
+finess:310019351	hopital	Hopital Larrey CHU Toulouse	CHU Toulouse	24 Che de Pouvourville	31059	Toulouse	43.55300	1.45630	05 61 77 22 33		26310012500529
 finess:310019385	ehpad	EHPAD Residence la Cocagne	SAS la Cocagne	4 Av Victor Molinier	31570	Ste Foy d Aigrefeuille	43.54257	1.60722	05 34 66 66 00		48099899600023
 finess:310019591	ehpad	EHPAD les Minimes	CCAS de Toulouse	5 R Bobillot	31200	Toulouse	43.61698	1.42823	05 34 40 47 00		26310123000435
-finess:310019617	hopital	Hj Boris Vian des 8 a 12 Ans	CHU Toulouse	Pl du Dr Baylac	31059	Toulouse Cedex 9	43.60460	1.44422	05 34 55 75 11		26310012500065
+finess:310019617	hopital	Hj Boris Vian des 8 a 12 Ans	CHU Toulouse	Pl du Dr Baylac	31059	Toulouse	43.60460	1.44422	05 34 55 75 11		26310012500065
 finess:310019625	hopital	Hj Pij Adolescents Apja Purpan CHU Toulouse	CHU Toulouse	Pl du Dr Baylac	31000	Toulouse	43.60460	1.44422			26310012500065
 finess:310019641	handicap_adultes	Maison d'Accueil Specialisee Al Cantou	Ajh	Che de Moundran	31470	Fonsorbes	43.54383	1.24145	05 61 19 08 00		77572842100170
 finess:310019674	handicap_enfants	SESSAD IME Autan Val  Fleuri Toulouse	Agapei	24 Bd Riquet	31000	Toulouse	43.60609	1.45594	05 61 75 11 40		52978422500029
-finess:310019682	handicap_enfants	SESSAD Public le Colibri	CH Muret	116 Av Louis Pasteur	31605	Muret Cedex	43.44273	1.31092	05 67 52 82 82		26310060400069
+finess:310019682	handicap_enfants	SESSAD Public le Colibri	CH Muret	116 Av Louis Pasteur	31605	Muret	43.44273	1.31092	05 67 52 82 82		26310060400069
 finess:310019716	handicap_enfants	Sessd de l'IME les Troenes	Apeaj Toulouse	31 R de Clausade	31200	Toulouse	43.62871	1.43071	05 34 40 97 62		77689854600044
 finess:310019724	handicap_enfants	SESSAD les Bruyeres -Site Toulouse	Arseaa	14 R Paulin Talabot	31100	Toulouse	43.56411	1.38767	05 61 43 06 04		77558121800465
 finess:310019740	handicap_enfants	SESSAD Enfances Plurielles Di Leg. Moy Muret	Arseaa	80 Bd de Lamasquere	31600	Muret	43.46725	1.31139	05 34 64 06 31		77558121800044
 finess:310019823	handicap_enfants	Pole Rives Garonne SESSAD ITEP - Antenne Colomiers	Arseaa	25 Bd Victor Hugo	31770	Colomiers	43.61364	1.30924	05 61 19 27 00		77558121800127
 finess:310019856	handicap_enfants	Ditep le Home Louis Bives Site du Canada	Apeaj Toulouse	4 Rue du Canada	31200	Toulouse	43.63348	1.43233	05 61 47 46 60		77689854600093
 finess:310019864	handicap_enfants	SESSAD Saint Exupery	Adpep	1 Imp des Saules	31150	Bruguieres	43.72223	1.40666	05 61 37 59 00		77676997800045
-finess:310019906	handicap_enfants	SESSAD Hermes	Asei	3 R Hermes	31522	Ramonville St Agne Cedex	43.55198	1.48493	05 62 19 29 29		77558122600146
-finess:310019930	handicap_enfants	SESSAD Hermes Deficience Motrice	Asei	3 R Hermes	31522	Ramonville St Agne Cedex	43.55198	1.48493	05 61 73 26 54		
+finess:310019906	handicap_enfants	SESSAD Hermes	Asei	3 R Hermes	31522	Ramonville St Agne	43.55198	1.48493	05 62 19 29 29		77558122600146
+finess:310019930	handicap_enfants	SESSAD Hermes Deficience Motrice	Asei	3 R Hermes	31522	Ramonville St Agne	43.55198	1.48493	05 61 73 26 54		
 finess:310020078	handicap_enfants	SESSAD Acces 31 - Site de Toulouse	Association Ceresa	33 R de Lisieux	31300	Toulouse	43.59919	1.39266	05 61 16 53 43		48452986200043
 finess:310020185	domicile	SSIAD la Save au Courbet	Fédération ADMR de la Haute-Garonne	4 Rte de Leguevin	31820	Pibrac	43.60556	1.25740	05 61 85 06 78		31959853800027
 finess:310020268	ehpad	EHPAD Val d'Arize	Association Resilience Occitanie-Reso	5 Av du MAS d'Azil	31310	Montesquieu Volvestre	43.20259	1.22830	05 61 97 76 00		77558124200291
@@ -219,13 +219,13 @@ finess:310021464	ehpad	EHPAD la Vendinelle	Association Edenis	Ld la Bartelle	314
 finess:310021506	domicile	SAAD Loosainfjn (Coup 2 Pouce)	Loosainfjn	40 Av Lucien Servanty	31700	Blagnac	43.62544	1.39394	05 34 39 95 83		84253588200018
 finess:310021514	handicap_adultes	EAM St Orens (Ex FAM)	Agapei	9 R Nazan	31650	St Orens de Gameville	43.55122	1.54231	05 61 00 62 62		52978422500219
 finess:310021571	hopital	Clinique des Minimes Centre Geriatrique (Hop Proximite)	SAS Centre Geriatrique des Minimes	Bd Pierre et Marie Curie	31200	Toulouse	43.62542	1.43989			50741765700024
-finess:310021852	handicap_enfants	SESSAD Interdepartemental Hermes	Asei	3 R Hermes	31522	Ramonville St Agne Cedex	43.55198	1.48493	05 62 19 29 29		77558122600724
+finess:310021852	handicap_enfants	SESSAD Interdepartemental Hermes	Asei	3 R Hermes	31522	Ramonville St Agne	43.55198	1.48493	05 62 19 29 29		77558122600724
 finess:310021910	handicap_adultes	ESAT Maniban	Association Arche en Pays Toulousain	2 R du Docteur Guimbaud	31700	Blagnac	43.63118	1.39759	05 62 87 11 20		50006310200023
 finess:310021985	protection	Centre Parental du May	Association du May	5 R du May	31000	Toulouse	43.60222	1.44300	05 61 21 64 51		77693921700019
 finess:310022207	handicap_adultes	Aj Ferme Vivaldi - FAM Marie Louise	Fondation Marie Louise	Ld les Sudres	31340	Vacquiers	43.77820	1.47860	05 62 22 96 66		38090579400075
 finess:310022215	jour	Accueil de Jour Jean Pierre Cambou	Assoc. Familiale Intercantonale	Imp Rene Delmas	31380	Montastruc la Conseillere	43.72542	1.58153	05 61 84 30 69		31252011700044
 finess:310022256	handicap_enfants	SESSAD Seysses-ITEP Chateau Sage	Aspe2a	22 R Cazeneuve	31600	Seysses	43.49822	1.30919	05 62 23 06 46		77558112700054
-finess:310022298	hopital	Hopital Garonne CHU Toulouse	CHU Toulouse	224 Av de Casselardit	31059	Toulouse Cedex 9	43.61650	1.39937	05 61 77 66 11		26310012500594
+finess:310022298	hopital	Hopital Garonne CHU Toulouse	CHU Toulouse	224 Av de Casselardit	31059	Toulouse	43.61650	1.39937	05 61 77 66 11		26310012500594
 finess:310022884	ehpad	EHPAD KORIAN Coteaux de la Leze	SAS Medica France	7 Av du Grand Vignemale	31410	St Sulpice sur Leze	43.32577	1.32082	05 61 97 86 00		34117411801436
 finess:310023007	hopital	Clinique de la Recouvrance Fronton	SARL la Recouvrance	5 R Derriere la Halle	31620	Fronton	43.84203	1.39010	05 61 37 45 75		39447329200032
 finess:310023064	ehpad	EHPAD Residence Nouvelle Orleans	Toulouse	163 Av des Etats Unis	31200	Toulouse	43.63679	1.43016	05 34 26 57 50		49401049900023
@@ -239,15 +239,15 @@ finess:310024443	handicap_enfants	IME Saint Jean - Unite Tsa	Anras	4 Av des Pyre
 finess:310024450	handicap_enfants	Accueil Temporaire - Autan Val Fleuri	Agapei	12 Che du Moulin	31280	Mons	43.60121	1.59078	05 62 18 80 84		52978422500029
 finess:310024708	protection	Centre Parental Gite de l'Ecluse	Association Espoir	8 All de l'Eglise Bonnefoy	31500	Toulouse	43.61892	1.45703	05 34 40 15 90		31486972800027
 finess:310024989	handicap_enfants	IME Enfances Plurielles Ted Venerque (Ex Guilhem)	Arseaa	1808 Av du Docteur Guilhem	31810	Venerque	43.44614	1.45091	05 62 11 58 11		77558121800044
-finess:310025077	hopital	Hopital Psy Adulte Hc Hj CHU Toulouse (Ex Bourgeois Purpan)	CHU Toulouse	330 Av de Grande Bretagne	31059	Toulouse Cedex 9	43.60624	1.40180	05 34 55 75 00		26310012500610
+finess:310025077	hopital	Hopital Psy Adulte Hc Hj CHU Toulouse (Ex Bourgeois Purpan)	CHU Toulouse	330 Av de Grande Bretagne	31059	Toulouse	43.60624	1.40180	05 34 55 75 00		26310012500610
 finess:310025093	hopital	USLD Centre Geriatrique des Minimes	SAS Centre Geriatrique des Minimes	100 Bd Pierre et Marie Curie	31200	Toulouse	43.62591	1.43851	08 91 78 02 03		50741765700024
 finess:310025275	hopital	Hj Ea Fronton	CHU Toulouse	975 Av de Villaudric	31620	Fronton	43.83517	1.40076			
-finess:310025333	hopital	Oncopole CHU Toulouse	CHU Toulouse	1 Av Irene Joliot Curie	31059	Toulouse Cedex 9	43.55528	1.42637	05 31 15 50 50		26310012500628
+finess:310025333	hopital	Oncopole CHU Toulouse	CHU Toulouse	1 Av Irene Joliot Curie	31059	Toulouse	43.55528	1.42637	05 31 15 50 50		26310012500628
 finess:310025580	handicap_enfants	SESSAD Aapii Inpacts	Association Inpacts	62 Che du Commandant Joel Legoff	31100	Toulouse	43.59503	1.38119	05 34 52 41 54		51481364100040
-finess:310025879	handicap_enfants	Eeap Centre Philiae - Ex Paul Dottin	Asei	5 R du Bac	31522	Ramonville St Agne Cedex	43.54885	1.47589	05 61 75 39 39		77558122601557
+finess:310025879	handicap_enfants	Eeap Centre Philiae - Ex Paul Dottin	Asei	5 R du Bac	31522	Ramonville St Agne	43.54885	1.47589	05 61 75 39 39		77558122601557
 finess:310025887	handicap_enfants	Uema 31tournefeuille (SESSAD Acces 31)	Association Ceresa	Bd Goya - Zone Pahin	31170	Tournefeuille	43.58744	1.31903	05 61 16 53 43		48452986200043
 finess:310025960	domicile	SAAD Bien a la Maison	SAS Bien a la Maison	159 Gr Saint Michel	31400	Toulouse	43.59123	1.44495	05 32 11 07 52		48937569101006
-finess:310026083	hopital	Clinique Rive Gauche	SAS St Cyprien Rive Gauche	49 All Charles de Fitte	31076	Toulouse Cedex 3	43.59651	1.43152	05 61 77 33 33		80823049400011
+finess:310026083	hopital	Clinique Rive Gauche	SAS St Cyprien Rive Gauche	49 All Charles de Fitte	31076	Toulouse	43.59651	1.43152	05 61 77 33 33		80823049400011
 finess:310026158	domicile	SAAD Aide et Reconfort	Aide et Reconfort	3 Av de Castres	31500	Toulouse	43.60078	1.46841	09 81 60 07 60		51153336600023
 finess:310026174	domicile	SAAD le Coup de Pouce a Domicile	Le Coup de Pouce a Domicile	3 Qua St Hubert	31410	Lavernose Lacasse	43.39663	1.25860	05 81 31 43 11		81208397000010
 finess:310026216	domicile	SAAD Jadevie Services	Jadevie Services	1 Pl Pastel	31570	Ste Foy d Aigrefeuille	43.54286	1.60836	05 62 47 08 62		51342245100023
@@ -278,7 +278,7 @@ finess:310028105	domicile	SAAD l'a. Boreale	L' a.Boreale	129 Av Jacques Douzan	3
 finess:310028113	domicile	SAAD Arc en Ciel	Arc en Ciel	13 Av Crampel	31400	Toulouse	43.58438	1.45226	05 61 47 18 84		47917832900047
 finess:310028139	domicile	SAAD Adomicile	Adomicile	1006 Che de Claverie	31370	Labastide Clermont	43.35575	1.13092	05 62 20 14 67		53420438300010
 finess:310028154	domicile	SAD du Coté de Chez Soi	Du Coté de Chez Soi	35 R des Treilles	31410	Noe	43.34781	1.25397	05 61 98 97 16		92854821300018
-finess:310028287	handicap_enfants	IME Centre Philiae	Asei	26 Av Tolosane	31522	Ramonville St Agne Cedex	43.54984	1.47098	05 61 75 39 39		
+finess:310028287	handicap_enfants	IME Centre Philiae	Asei	26 Av Tolosane	31522	Ramonville St Agne	43.54984	1.47098	05 61 75 39 39		
 finess:310028337	domicile	SAAD Ass Services a Dom'	Services a Dom'	6 All de la Liberation	31370	Rieumes	43.41252	1.11906	05 34 48 64 77		79758705200011
 finess:310028352	domicile	SAD Solutia Toulouse Ouest	Solutia Toulouse Ouest	26 Av de Toulouse	31270	Cugnaux	43.53853	1.34556	05 31 54 12 56		50247404200053
 finess:310028410	domicile	SAAD 123 Toulouse Services	123 Toulouse Services	352 Rte de Saint Simon	31100	Toulouse	43.58886	1.41280	05 61 40 64 38		48432255700030
@@ -311,8 +311,8 @@ finess:310029277	domicile	Saa Cappa - Novadom Castelginest	Cappa	45 R Magresolle
 finess:310029293	domicile	SAD Cassioppee	Cassioppee	24 R de l'Adour	31880	La Salvetat St Gilles	43.58346	1.25778	05 82 95 52 90		
 finess:310029319	domicile	SAAD Choix de Vie	Choix de Vie	28 R Adolphe Coll	31300	Toulouse	43.59842	1.42596	05 61 61 55 43		51005963700015
 finess:310029335	domicile	SAAD CIAS du Canton de Montesquieu Volvestre	CIAS du Canton de Montesquieu Volvestr	3 R du College	31310	Montesquieu Volvestre	43.21095	1.22899	05 61 97 08 98		26310908400016
-finess:310029418	domicile	SAAD Cp-Domicile	Cp-Domicile	45 Av de Lombez	31076	Toulouse Cedex 3	43.59524	1.41724	05 61 31 02 88		82957164500011
-finess:310029442	domicile	SAD Domconfort	Domconfort	59 All Jean Jaures	31015	Toulouse Cedex 6	43.60823	1.45188	05 81 04 17 41		75038875300022
+finess:310029418	domicile	SAAD Cp-Domicile	Cp-Domicile	45 Av de Lombez	31076	Toulouse	43.59524	1.41724	05 61 31 02 88		82957164500011
+finess:310029442	domicile	SAD Domconfort	Domconfort	59 All Jean Jaures	31015	Toulouse	43.60823	1.45188	05 81 04 17 41		75038875300022
 finess:310029459	domicile	Saa Domicil +	SAS Amelis Domicile Services	2 R Marcel Doret	31700	Blagnac	43.63322	1.37857	05 34 39 91 41		
 finess:310029525	domicile	SAAD Eiffelia	Eiffelia	7 Av de la Bisto	31180	Rouffiac Tolosan	43.66839	1.51429	05 62 30 81 04		51382861600021
 finess:310029566	domicile	SAAD Family Home Services	Family Home Services	89 Rte d'Espagne	31100	Toulouse	43.57186	1.42453	05 61 71 23 05		45381307300021
@@ -328,7 +328,7 @@ finess:310029848	domicile	SAD SARL M.V.S.	SARL M.V.S.	180 Av de Castelnau	31620	
 finess:310029863	domicile	SAD Marhel Services	Marhel Services	14 R des Platanes	31170	Tournefeuille	43.57688	1.32607	05 31 22 00 21		53485576200033
 finess:310029889	domicile	SAAD Marie Louise	Marie Louise	32 R des Cosmonautes	31400	Toulouse	43.55952	1.49585	05 62 18 55 29		50958239100025
 finess:310029905	domicile	SAAD Menage a Domicile	Menage a Domicile	44 R des Filatiers	31000	Toulouse	43.59921	1.44405	05 62 88 37 31		50349923800023
-finess:310029939	domicile	SAAD Mp3s	Mp3s	61 All de Brienne	31064	Toulouse Cedex 9	43.60731	1.42689	05 61 10 40 09		78942016300014
+finess:310029939	domicile	SAAD Mp3s	Mp3s	61 All de Brienne	31064	Toulouse	43.60731	1.42689	05 61 10 40 09		78942016300014
 finess:310029954	domicile	SAAD Mieux Vivre Chez Vous	Mieux Vivre Chez Vous	Av Salvador Allende	31320	Castanet Tolosan	43.51507	1.50221	05 61 20 86 01		49976568300028
 finess:310029996	domicile	SAAD Mieux Vivre Ensemble	Ass Mieux Vivre Ensemble	1 Pl de la Pradelle	31780	Castelginest	43.69365	1.43196	05 62 75 11 86		49801753200025
 finess:310030028	domicile	SAD Mila Services Toulouse Charles de Fitte	Mila Services SARL	21 All Charles de Fitte	31100	Toulouse	43.59486	1.43272	05 81 60 88 28		49063899600051
@@ -492,12 +492,12 @@ finess:310780119	hopital	Clinique de Montberon Psy Adulte	SAS Cl de Montberon	6 
 finess:310780143	hopital	Clinique du Chateau de Seysses	SAS Emeis Cliniques	Pl de l'Eglise	31600	Seysses	43.49855	1.31085	05 62 23 90 90		30116075001147
 finess:310780226	handicap_enfants	IME Centre Andre Bousquairol	Assoc les Amis de l'Enfance	22 R des Lavandieres	31270	Villeneuve Tolosane	43.52030	1.34379	05 34 51 85 85		77693891200040
 finess:310780234	hopital	Clinique du Cabirol	SAS Clinique de Cabirol	13 R Etienne Collongues	31770	Colomiers	43.59783	1.32871	05 61 31 50 00		69080125300012
-finess:310780259	hopital	Clinique Pasteur	SA Cl Pasteur	45 Av de Lombez	31076	Toulouse Cedex 3	43.59524	1.41724	05 62 21 31 31		55080119500011
+finess:310780259	hopital	Clinique Pasteur	SA Cl Pasteur	45 Av de Lombez	31076	Toulouse	43.59524	1.41724	05 62 21 31 31		55080119500011
 finess:310780283	hopital	Clinique de l'Union	SA Cl de l'Union	Bd de Ratalens	31240	St Jean	43.64968	1.52266	05 61 37 81 81		32015339800021
 finess:310780291	handicap_adultes	Maison d'Accueil Spacialisee Louis Donat	Asei		31220	Sana	43.22773	1.01194	05 61 98 80 42		
 finess:310780358	hopital	Maison Sante Mailhol Labastide Beauvoir	SA Maison de Sante de Mailhol	283 Rte de Mauremont	31450	Labastide Beauvoir	43.47881	1.66590	05 62 71 79 83		67080155400015
 finess:310780374	hopital	Clinique du Chateau de Vernhes	SA Chateau Vernhes	Vernhes	31340	Bondigoux	43.84004	1.53980	05 61 37 27 27		64080135300015
-finess:310780382	hopital	Clinique Ambroise Pare Toulouse	SA Cl Ambroise Pare	387 Rte de Saint Simon	31082	Toulouse Cedex 1	43.58949	1.41395	08 26 30 19 19		30037976500021
+finess:310780382	hopital	Clinique Ambroise Pare Toulouse	SA Cl Ambroise Pare	387 Rte de Saint Simon	31082	Toulouse	43.58949	1.41395	08 26 30 19 19		30037976500021
 finess:310780390	hopital	Clinique de Beaupuy Adult-Ssc	SA Cl de Beaupuy	Dom Artaud	31850	Beaupuy	43.65345	1.57148	05 61 84 56 50		62080085400015
 finess:310780481	hopital	Maison d'Enfants a Caractere Sanitaire Castelnouvel	Ugecam Occitanie	31 All de Castelnouvel	31490	Leguevin	43.59559	1.25411	05 62 13 44 44		42459649200126
 finess:310780515	handicap_enfants	Cesdv - Institut des Jeunes Aveugles Toulouse	Fondation Cesdv - Ija	37 R Montplaisir	31400	Toulouse	43.59235	1.45664	05 61 14 82 22		77694461300012
@@ -507,20 +507,20 @@ finess:310780580	handicap_adultes	Foyer de Vie les Marronniers	Arseaa	57 Av de l
 finess:310780630	handicap_enfants	IME Enfances Plurielles Di Legers Moyens (Ex IME Guilhem)	Arseaa	1808 Av du Docteur Guilhem	31810	Venerque	43.44614	1.45091	05 62 11 58 11		
 finess:310780655	handicap_enfants	Centre Education Specialise Dysphasiques Deficients Auditifs	Cesda Paulin Andrieu	25 R des 36 Ponts	31400	Toulouse	43.59218	1.44672	05 61 14 89 70		77694460500018
 finess:310780663	handicap_enfants	Ditep la Grande Allée	Association l' Essor	1 All Frederic Mistral	31400	Toulouse	43.59095	1.45356	05 62 26 95 55		77565769500497
-finess:310780697	handicap_enfants	Ditep les Ormes -Site de Toulouse	Arseaa	128 Rte de St Simon	31081	Toulouse Cedex 1	43.56921	1.37918	05 61 19 24 40		77558121800556
+finess:310780697	handicap_enfants	Ditep les Ormes -Site de Toulouse	Arseaa	128 Rte de St Simon	31081	Toulouse	43.56921	1.37918	05 61 19 24 40		77558121800556
 finess:310780705	handicap_enfants	Ditep Pole Rives Garonne- Site Cornebarrieu	Arseaa	35 Rte d'Aussonne	31700	Cornebarrieu	43.65684	1.32425	05 34 27 23 00		77558121800135
 finess:310780747	handicap_enfants	IME Autan Val Fleuri Site Castanet	Agapei	7 R Francois Miquel	31320	Castanet Tolosan	43.51399	1.49702	05 34 66 73 00		
 finess:310780770	handicap_enfants	Institut Medico Educatif Arc en Ciel	Apeaj Toulouse	31 R de Clausade	31200	Toulouse	43.62871	1.43071	05 34 40 97 60		77689854600044
 finess:310780796	handicap_adultes	Foyer de Vie les Catalpas	Arseaa	33 Rte de Lacourtensourt	31150	Fenouillet	43.67592	1.39678	05 61 37 73 00		77558121800333
 finess:310780804	handicap_enfants	Dime Montaudran	CCAS de Toulouse	2 All Emile Monso	31400	Toulouse	43.55775	1.50249	05 62 47 50 70		26310123000047
-finess:310780812	handicap_enfants	Institut Medico Educatif le Colibri	CH Muret	116 Av Louis Pasteur	31605	Muret Cedex	43.44273	1.31092	05 67 52 82 82		26310060400028
+finess:310780812	handicap_enfants	Institut Medico Educatif le Colibri	CH Muret	116 Av Louis Pasteur	31605	Muret	43.44273	1.31092	05 67 52 82 82		26310060400028
 finess:310780838	protection	Maison d'Enfants a Caractere Social le Ramel	CCAS de Toulouse	35 Che de Bitet	31400	Toulouse	43.57664	1.49042	05 34 66 36 60		26310123000039
 finess:310780853	handicap_enfants	Ditep Pole Rives Garonne-Site Auzeville	Arseaa	Rte de Rebigue	31320	Castanet Tolosan	43.50907	1.48887	05 61 27 76 84		77558121800143
 finess:310780861	handicap_enfants	Ditep Saint-Francois	Anras	36 Av Maurice Bourges Maunoury	31200	Toulouse	43.63548	1.45298	05 61 80 79 57		30587411700560
 finess:310780895	hopital	Hopital de Jour Enf Ado les Autans Tricou Labege	Arseaa	13 Che du Tricou	31670	Labege	43.53552	1.53584	05 61 62 60 35		77558121800572
 finess:310781000	hopital	Clinique des Cedres Cornebarrieu	SAS Capio Cl des Cedres	Rte de Mondonville	31700	Cornebarrieu	43.65505	1.32249	05 62 13 31 31		49346639500024
-finess:310781059	handicap_enfants	Centre d'Enseignement Specialise Jean Lagarde - Parc St Agne	Asei	1 Av Tolosane	31522	Ramonville St Agne Cedex	43.55174	1.46790	05 61 73 26 54		77558122600138
-finess:310781067	hopital	Hopital Joseph Ducuing	Assoc Amis de la Medecine Sociale	15 R de Varsovie	31076	Toulouse Cedex 3	43.59652	1.43014	05 61 77 34 00		77693859900011
+finess:310781059	handicap_enfants	Centre d'Enseignement Specialise Jean Lagarde - Parc St Agne	Asei	1 Av Tolosane	31522	Ramonville St Agne	43.55174	1.46790	05 61 73 26 54		77558122600138
+finess:310781067	hopital	Hopital Joseph Ducuing	Assoc Amis de la Medecine Sociale	15 R de Varsovie	31076	Toulouse	43.59652	1.43014	05 61 77 34 00		77693859900011
 finess:310781083	hopital	Centre Pierre Hanzel	Agesep31	R de l'Eveche	31310	Rieux Volvestre	43.25793	1.20199	05 61 90 83 83		32655473000019
 finess:310781125	hopital	Clinique Saint Roch	SA Cl St Roch	29 Av Adrien Escudier	31620	Fronton	43.83834	1.38717	05 62 79 96 96		67080224800013
 finess:310781133	hopital	Clinique d'Aufrery Hc Hdj Ambulatoire Adulte Pin Balma	SAS Aufrery	1 Pl du Marechal Niel	31130	Pin Balma	43.61138	1.52741	05 61 24 97 50		61080099700013
@@ -533,15 +533,15 @@ finess:310781240	handicap_enfants	Ditep le Home - Louis Bives - Site Impasse de 
 finess:310781257	handicap_enfants	IME Enfances Plurielles Di Moyens Severes (Ex IME Bruyeres)	Arseaa	14 R Paulin Talabot	31100	Toulouse	43.56411	1.38767	05 61 43 06 04		77558121800465
 finess:310781273	handicap_enfants	Ditep le Home - Louis Bives	Apeaj Toulouse	17 Che de la Glaciere	31200	Toulouse	43.64470	1.41890	05 61 47 46 60		77689854600093
 finess:310781422	hopital	Centre de Readaptation Fonctionnelle Paul Dottin	Asei	26 Av Tolosane	31520	Ramonville St Agne	43.54984	1.47098	05 61 75 39 01		77558122600153
-finess:310781463	handicap_adultes	ESAT les Ateliers de Capitanie	Association Ymca Ucjg	13 Av Edouard Serres	31773	Colomiers Cedex	43.61341	1.35256	05 61 15 98 98		30335618200053
-finess:310781505	hopital	Clinique d'Occitanie	SA Cl d'Occitanie	20 Av Bernard IV	31605	Muret Cedex	43.47175	1.33630	05 61 51 89 96		39338433400016
+finess:310781463	handicap_adultes	ESAT les Ateliers de Capitanie	Association Ymca Ucjg	13 Av Edouard Serres	31773	Colomiers	43.61341	1.35256	05 61 15 98 98		30335618200053
+finess:310781505	hopital	Clinique d'Occitanie	SA Cl d'Occitanie	20 Av Bernard IV	31605	Muret	43.47175	1.33630	05 61 51 89 96		39338433400016
 finess:310781513	hopital	Hj Psy Infanto Juvenile Saint Leon Pgi Arseaa	Arseaa	10 R St Leon	31400	Toulouse	43.58527	1.44524	05 61 52 48 37		77558121800523
 finess:310781539	handicap_enfants	IME des 36 Ponts	Association Resilience Occitanie-Reso	41 R des 36 Ponts	31400	Toulouse	43.59148	1.44752	05 61 14 89 20		77558124200069
-finess:310781703	handicap_enfants	Centre de Lestrade pour Deficients Visuels et Auditifs	Asei	3 R du Bac	31522	Ramonville St Agne Cedex	43.54816	1.47490	05 62 19 29 29		77558122600146
+finess:310781703	handicap_enfants	Centre de Lestrade pour Deficients Visuels et Auditifs	Asei	3 R du Bac	31522	Ramonville St Agne	43.54816	1.47490	05 62 19 29 29		77558122600146
 finess:310781752	ehpad	EHPAD l'Olivier	CCAS de Toulouse	3 R de Varsovie	31000	Toulouse	43.59585	1.43048	05 62 48 54 48		26310123000096
 finess:310781984	hopital	Clinique de Verdaich	SA des Cl du Midi	Cht de Verdaich	31550	Gaillac Toulza	43.27642	1.48920	05 61 50 92 37		30235554000014
 finess:310782008	handicap_enfants	ITEP Portes de Garonne	Association Resilience Occitanie-Reso	7 Esplanade du Muretain	31600	Muret	43.43879	1.31567	05 61 98 47 20		77558124200184
-finess:310782016	hopital	Clinique Nephro St Exupery Centre Domicile Tlse Lecrivain	SAS Cl Nephro St Exupery	29 R Emile Lecrivain	31077	Toulouse Cedex 4	43.57639	1.48357	05 61 17 33 33		37886946500021
+finess:310782016	hopital	Clinique Nephro St Exupery Centre Domicile Tlse Lecrivain	SAS Cl Nephro St Exupery	29 R Emile Lecrivain	31077	Toulouse	43.57639	1.48357	05 61 17 33 33		37886946500021
 finess:310782024	handicap_enfants	Ditep Pole Rives Garonne-Site Cugnaux	Arseaa	135 Rte de Toulouse	31270	Cugnaux	43.55482	1.36215	05 61 07 19 90		77558121800127
 finess:310782107	ehpad	EHPAD Marius Prudhom	Maison de Retraite M.Prudhom	2 Pl Pierre Curie	31190	Auterive	43.35147	1.48018	05 61 50 65 56		26310002600016
 finess:310782115	ehpad	EHPAD Cecile Bousquet	CCAS Bessieres	129 Av Aime Cesaire	31660	Bessieres	43.78275	1.59707	05 34 26 92 69		26310139600061
@@ -561,11 +561,11 @@ finess:310782461	ehpad	EHPAD Domaine du Valier	Colomiers Lasplanes	21 Che de l'A
 finess:310782479	handicap_enfants	Ditep Saint Exupery	Adpep	27 All Charles de Gaulle	31340	Villemur sur Tarn	43.86196	1.50726	05 61 37 59 00		77676997800045
 finess:310782545	handicap_adultes	Foyer de Vie Saint Medard Site Lahage	Ajh		31370	Lahage	43.44051	1.06213	05 61 91 59 80		77572842100022
 finess:310782594	handicap_adultes	ESAT Chateau Blanc	Association Resilience Occitanie-Reso	12 Che de la Glaciere	31200	Toulouse	43.64473	1.41917	05 62 72 77 70		77558124200085
-finess:310782602	handicap_enfants	IEM Centre Philiae - Ex Centre Pierre Froment	Asei	5 Bis Rue du Bac	31522	Ramonville St Agne Cedex	43.54844	1.47570	05 62 88 72 60		77558122600302
+finess:310782602	handicap_enfants	IEM Centre Philiae - Ex Centre Pierre Froment	Asei	5 Bis Rue du Bac	31522	Ramonville St Agne	43.54844	1.47570	05 62 88 72 60		77558122600302
 finess:310783030	hopital	Hj Enf Ado les Bourdettes Toulouse	Arseaa	281 Rte de Narbonne	31400	Toulouse	43.55282	1.46873	05 61 73 06 77		77558121800499
-finess:310783048	hopital	Hopital Purpan CHU Toulouse	CHU Toulouse	Pl du Dr Baylac	31059	Toulouse Cedex 9	43.60460	1.44422	05 61 77 22 33		26310012500040
-finess:310783055	hopital	Hopital de Rangueil CHU Toulouse	CHU Toulouse	1 Av Pr Jean Poulhes	31059	Toulouse Cedex 9	43.55863	1.45377	05 61 32 25 33		26310012500057
-finess:310783063	hopital	Hopital la Grave CHU Toulouse	CHU Toulouse	Pl Lange	31059	Toulouse Cedex 9	43.60083	1.43409	05 61 77 78 33		26310012500065
+finess:310783048	hopital	Hopital Purpan CHU Toulouse	CHU Toulouse	Pl du Dr Baylac	31059	Toulouse	43.60460	1.44422	05 61 77 22 33		26310012500040
+finess:310783055	hopital	Hopital de Rangueil CHU Toulouse	CHU Toulouse	1 Av Pr Jean Poulhes	31059	Toulouse	43.55863	1.45377	05 61 32 25 33		26310012500057
+finess:310783063	hopital	Hopital la Grave CHU Toulouse	CHU Toulouse	Pl Lange	31059	Toulouse	43.60083	1.43409	05 61 77 78 33		26310012500065
 finess:310783113	handicap_enfants	SESSAD Communiquer Apprendre Parler (Cap) Midi-Pyrenees	Arseaa	4 R Georges Courteline	31000	Toulouse	43.59138	1.41547	05 34 51 15 70		77558121800879
 finess:310783121	handicap_adultes	ESAT Camadoc - Site Colomiers	Asei	4 Av Yves Brunaud	31770	Colomiers	43.61504	1.34427	05 34 55 21 50		77558122600443
 finess:310783154	handicap_enfants	IME Autan-Val Fleuri Site Mons	Agapei	12 Che du Moulin	31280	Mons	43.60121	1.59078	05 62 18 80 84		52978422500029
@@ -612,7 +612,7 @@ finess:310784954	handicap_adultes	ESAT Camadoc - Site Aucamville	Asei	1 R du 8 M
 finess:310784970	handicap_adultes	ESAT Camadoc - Site de Toulouse	Asei	41 R Viguerie	31300	Toulouse	43.60063	1.43487	05 62 48 56 10		77558122600120
 finess:310784996	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes le Petit Bois	Asei	116 Bd Deodat de Severac	31300	Toulouse	43.59016	1.42152	05 61 42 58 48		77558122600716
 finess:310785092	handicap_adultes	ESAT les Pins	Ajh	357 Che de l'Isle-en-Dodon	31370	Rieumes	43.40459	1.09193	05 62 14 72 24		77572842100097
-finess:310785100	handicap_adultes	EANM Foyer de Vie les Cascades	APF France Handicap	26 Bd Aristide Briand	31605	Muret Cedex	43.46247	1.32834	05 62 11 62 80		77568873202455
+finess:310785100	handicap_adultes	EANM Foyer de Vie les Cascades	APF France Handicap	26 Bd Aristide Briand	31605	Muret	43.46247	1.32834	05 62 11 62 80		77568873202455
 finess:310785118	handicap_adultes	ESAT Clermont Capelas	Agapei	La Bourdette	31470	Fontenilles	43.56443	1.20310	05 62 14 73 40		52978422500045
 finess:310785126	handicap_adultes	ESAT Occitalis- Site de Saint Orens	Agapei	8 R de la Riviere	31650	St Orens de Gameville	43.56608	1.52156	05 61 00 60 60		52978422500060
 finess:310785134	handicap_adultes	ESAT le Ruisselet	CCAS  Rieux Volvestre	Che de Berdoulet	31310	Rieux Volvestre	43.25719	1.18615	05 61 87 68 34		26310118000028
@@ -621,14 +621,14 @@ finess:310785258	handicap_adultes	Foyer de Vie la Demeure	Agapei	41 R de Ninaret
 finess:310785290	handicap_adultes	Fv Saint Medard Site Bois la Pierre (Ex Fv le Fauron)	Ajh	Lieu Dit le Fauron	31390	Bois de la Pierre	43.34506	1.15152	05 61 87 99 31		77572842100204
 finess:310785308	ehpad	EHPAD les Jardins de Maniban	Association Edenis	7 Che des Soeurs	31700	Blagnac	43.63095	1.39572	05 61 71 44 50		33479505100310
 finess:310785340	ehpad	EHPAD le Prat	Association Edenis	2 Av Lingfield	31830	Plaisance du Touch	43.56386	1.29884	05 61 07 37 37		33479505100062
-finess:310785381	protection	Centre Departemental de l'Enfance et de la Famille	Cd Haute Garonne	425 Rte de Launaguet	31075	Toulouse Cedex 2	43.66657	1.44006	05 61 37 33 11		26310001800013
+finess:310785381	protection	Centre Departemental de l'Enfance et de la Famille	Cd Haute Garonne	425 Rte de Launaguet	31075	Toulouse	43.66657	1.44006	05 61 37 33 11		26310001800013
 finess:310785399	ehpad	Maison de Retraite les Fontaines	CCAS de Toulouse	92 Av de Casselardit	31300	Toulouse	43.60981	1.40585	05 34 50 80 00		26310123000021
 finess:310786108	domicile	Saas le Violet	Ass Soins Domicile Personnes Agees	2 Rue des Fossés	31480	Cadours	43.72752	1.04842	05 61 85 71 60		
-finess:310786264	handicap_adultes	Maison d'Accueil Specialisee des Pyrenees CH Muret	CH Muret	116 Av Louis Pasteur	31605	Muret Cedex	43.44273	1.31092	05 67 52 80 50		26310060400044
+finess:310786264	handicap_adultes	Maison d'Accueil Specialisee des Pyrenees CH Muret	CH Muret	116 Av Louis Pasteur	31605	Muret	43.44273	1.31092	05 67 52 80 50		26310060400044
 finess:310786298	ehpad	Logement Foyer le Pastourel	CCAS Bessieres	310 Av de la Gare	31660	Bessieres	43.79741	1.60573	05 61 84 59 59		26310139600020
 finess:310786306	handicap_adultes	Maison d'Accueil Specialise Concorde	Ass Parents Enfants Handicapes	1057 Rte de Saint Thomas	31470	St Lys	43.51665	1.16229	05 62 14 73 73		30416636600027
 finess:310786314	residence	Residence Autonomie Loubayssens	CCAS de Cugnaux	Bd Leo Lagrange	31270	Cugnaux	43.53639	1.34839	05 61 76 88 88		26310133900020
-finess:310786421	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	CCAS de Toulouse	23 R de la Colombette	31004	Toulouse Cedex 6	43.60445	1.45281	05 61 58 85 60		26310123000187
+finess:310786421	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	CCAS de Toulouse	23 R de la Colombette	31004	Toulouse	43.60445	1.45281	05 61 58 85 60		26310123000187
 finess:310786462	domicile	Saas Afc	Assoc. Familiale Intercantonale	Za de l'Ormiere	31380	Montastruc la Conseillere	43.71873	1.57159	05 61 84 30 69		31252011700036
 finess:310786595	ehpad	EHPAD le Clos d'Eugenie	SAS Clos des Carmes	3 Av James Clerck Maxwell	31100	Toulouse	43.59157	1.36831	05 34 31 21 90		
 finess:310786603	residence	Residence Autonomie Francis Barousse	CCAS de Ramonville	83 Av Tolosane	31520	Ramonville St Agne	43.54568	1.47475	05 62 88 73 10		26310137000033
@@ -654,15 +654,15 @@ finess:310787114	domicile	Service d'Aide aux Personnes - a.d.P.a.M.	A.d.P.a.M	37
 finess:310787213	domicile	Service d'Aide aux Personnes Sivom de Rieux	Sivom des Plaines & Coteaux du Volvest	40 Che de Chantemesse	31310	Rieux Volvestre	43.26270	1.18548	05 61 87 11 44		24310020300146
 finess:310787247	domicile	SAAD Sias Car	Siascar Carbonne		31410	Mauzac	43.37575	1.29078	05 61 87 29 52		25310018400030
 finess:310787288	domicile	SAAD Sias Escaliu	Syndicat Intercommunal Action Sociale	220 Rte d'Ox	31600	Seysses	43.49209	1.31172	05 61 56 18 00		25310184400020
-finess:310787304	hopital	Clinique Adolescence Villa (Ex Casselardit Villa Ancely)	CHU Toulouse	170 Av de Casselardit	31059	Toulouse Cedex 9	43.61332	1.40210	05 61 77 93 30		26310012500180
+finess:310787304	hopital	Clinique Adolescence Villa (Ex Casselardit Villa Ancely)	CHU Toulouse	170 Av de Casselardit	31059	Toulouse	43.61332	1.40210	05 61 77 93 30		26310012500180
 finess:310787320	residence	Residence Autonomie la Pradine	Association Arpavie	9 R du Couderc	31770	Colomiers	43.61511	1.33803	05 61 78 61 25		81779709500186
 finess:310787338	domicile	Service de Soins Infirmiers a Domicile le Sadet-Cadene	Association Notre Dame de Joie	111 Av Jean Rieux	31500	Toulouse	43.59462	1.46479	05 61 80 44 99		30057025600127
 finess:310787932	domicile	Service de Soins Infirmiers a Domicile Personnes Agees Pacom	Fédération ADMR de la Haute-Garonne	90 Av du Languedoc	31470	St Lys	43.51160	1.18923	05 61 91 10 12		
 finess:310787940	domicile	SSIAD de Cazeres	EHPAD Jeanne Penent	6 Av Hector d'Espouy	31220	Cazeres	43.20501	1.08336	05 61 98 40 43		26310006700028
 finess:310787965	hopital	Centre de Reeducation Fonctionnelle du Mirail	Assoc Amis de la Medecine Sociale	3 R du Doyen Lefebvre	31300	Toulouse	43.56641	1.39547	05 61 76 62 87		77693859900011
-finess:310788138	domicile	Saas Asa Basso Cambo	Association Alliance Sages-Adages	3 R du Doyen Lefebvre	31081	Toulouse Cedex 1	43.56641	1.39547	05 61 76 62 12		
+finess:310788138	domicile	Saas Asa Basso Cambo	Association Alliance Sages-Adages	3 R du Doyen Lefebvre	31081	Toulouse	43.56641	1.39547	05 61 76 62 12		
 finess:310788146	domicile	Service de Soins Infirmiers a Domicile Personnes Agees Picon	Fédération ADMR de la Haute-Garonne	2 R des Ecoles	31430	Le Fousseret	43.28166	1.06540	05 61 98 55 16		
-finess:310788369	handicap_adultes	Foyer d'Hebergement Ouvert Ymca Couderc	Association Ymca Ucjg	All de la Pradine	31773	Colomiers Cedex	43.61750	1.33792	05 61 15 45 44		30335618200087
+finess:310788369	handicap_adultes	Foyer d'Hebergement Ouvert Ymca Couderc	Association Ymca Ucjg	All de la Pradine	31773	Colomiers	43.61750	1.33792	05 61 15 45 44		30335618200087
 finess:310788377	handicap_adultes	Foyer d'Hebergement pour Handicapes Cabirol	Association Ymca Ucjg	8 Che de Cournaudis	31770	Colomiers	43.59944	1.33916	05 61 30 14 46		30335618200020
 finess:310788393	handicap_adultes	EANM Foyer d'Hebergement les Pins	Ajh	357 Che de l'Isle en Dodon	31370	Rieumes	43.40459	1.09193	05 62 14 72 00		77572842100063
 finess:310788401	handicap_adultes	EANM le Ruisselet	CCAS  Rieux Volvestre		31310	Rieux Volvestre	43.25796	1.20315	05 61 87 68 34		26310118000036
@@ -676,7 +676,7 @@ finess:310789011	residence	Residence Autonomie les Claires Fontaines	CCAS de Cas
 finess:310789037	handicap_adultes	Foyer de Vie Saint Medard Site Rieumes (Ex Fv les Tilleuls)	Ajh	Rte de Lautignac	31370	Rieumes	43.40415	1.09601	05 62 14 72 14		77572842100089
 finess:310789052	domicile	SSIAD les Lauriers	Fédération ADMR de la Haute-Garonne	7 R du Chateau	31370	Rieumes	43.41288	1.11866	05 61 91 32 65		32373427700045
 finess:310790050	ehpad	EHPAD l'Auta	Association Edenis	3 R du Port	31120	Portet sur Garonne	43.52410	1.41201	05 61 72 30 60		33479505100047
-finess:310790332	hopital	Unite Soins Longue Duree Hopital Garonne CHU Toulouse	CHU Toulouse	224 Av de Casselardit	31059	Toulouse Cedex 9	43.61650	1.39937	05 61 77 66 13		26310012500446
+finess:310790332	hopital	Unite Soins Longue Duree Hopital Garonne CHU Toulouse	CHU Toulouse	224 Av de Casselardit	31059	Toulouse	43.61650	1.39937	05 61 77 66 13		26310012500446
 finess:310790472	hopital	Clinique Saint Orens	SAS Cl St Orens	12 Av de Revel	31650	St Orens de Gameville	43.54314	1.54065	05 61 39 33 33	ore.direction@elsan.care	33261647300028
 finess:310790480	handicap_adultes	ESAT la Ferme	Ajh		31370	Lahage	43.44051	1.06213	05 61 91 59 50		77572842100071
 finess:310790522	ehpad	EHPAD Bastide Medicis	SAS Bastide Medicis	117 Rte de Baziege	31670	Labege	43.52804	1.53789	05 62 24 41 41		32415391500024
@@ -686,7 +686,7 @@ finess:310790720	domicile	SAD ADMR de Saint Lys	Fédération ADMR de la Haute-Ga
 finess:310791405	ehpad	E.H.P.a.d. Maisonneuve	S.a.S. Maisonneuve	Rte de Revel	31290	Villefranche de Lauragais	43.40374	1.72460	05 61 81 13 84		33532151900019
 finess:310791421	ehpad	EHPAD la Houlette	Association Edenis	3 R Albert Camus	31820	Pibrac	43.61581	1.27025	05 61 86 44 99		33479505100088
 finess:310791546	ehpad	EHPAD Residence les Trois Fontaines	Association Edenis	120 Av du Pic de Ger	31600	Muret	43.44082	1.31666	05 61 56 45 15		33479505100336
-finess:310792015	ehpad	EHPAD les Tilleuls	Assoc Amis de la Medecine Sociale	19 R de Varsovie	31024	Toulouse Cedex 3	43.59665	1.43007	05 61 77 35 82		77693859900037
+finess:310792015	ehpad	EHPAD les Tilleuls	Assoc Amis de la Medecine Sociale	19 R de Varsovie	31024	Toulouse	43.59665	1.43007	05 61 77 35 82		77693859900037
 finess:310792031	ehpad	EHPAD la Triade	SA la Triade	3 Av du Chene Vert	31270	Frouzins	43.51485	1.31994	05 61 76 88 00		35271333300016
 finess:310792064	ehpad	EHPAD Residence de Vinci	Blagnac Residence de Vinci	20 R Pablo Picasso	31700	Blagnac	43.64153	1.38157	05 61 16 90 10		82346661000024
 finess:310792130	ehpad	EHPAD KORIAN Villa Lauragais	Résidense les Ainés du Lauragais	13 Che Celestin Anduze	31450	Baziege	43.45453	1.61093	05 61 81 26 24		34217728400029
@@ -726,9 +726,9 @@ finess:310794169	domicile	SAAD CCAS Balma	CCAS de Balma	4 All de l'Appel du 18 J
 finess:310794367	handicap_adultes	Foyer d'Accueil Medicalise le Tourret	Arseaa	Che du Tourret	31330	Grenade	43.77201	1.26840	05 61 82 10 31		77558121800374
 finess:310794615	handicap_adultes	EANM Fdv Vivre Ensemble	Association Vivre Ensemble	6 Imp Pujeau Rabe	31410	Lavernose Lacasse	43.39313	1.26736	05 62 23 08 19		35262700400034
 finess:310794631	ehpad	EHPAD Sainte Monique	Anras	17 R du Tchad	31300	Toulouse	43.59460	1.42463	05 62 13 22 00		30587411700313
-finess:310794680	handicap_adultes	Foyer de Vie Adultes Handicapes Ymca Cabirol	Association Ymca Ucjg	8 Che du Cournaudis	31774	Colomiers Cedex	43.59932	1.33907	05 61 30 32 35		30335618200020
+finess:310794680	handicap_adultes	Foyer de Vie Adultes Handicapes Ymca Cabirol	Association Ymca Ucjg	8 Che du Cournaudis	31774	Colomiers	43.59932	1.33907	05 61 30 32 35		30335618200020
 finess:310794813	handicap_adultes	Foyer d'Accueil Medicalise l'Oustal	Ajh	R de Moundran	31470	Fonsorbes	43.54410	1.24174	05 61 91 55 40		77572842100113
-finess:310794839	handicap_adultes	Foyer d'Accueil Medicalise le Hurguet CH Muret	CH Muret	116 Av Louis Pasteur	31605	Muret Cedex	43.44273	1.31092	05 67 52 80 50		26310060400051
+finess:310794839	handicap_adultes	Foyer d'Accueil Medicalise le Hurguet CH Muret	CH Muret	116 Av Louis Pasteur	31605	Muret	43.44273	1.31092	05 67 52 80 50		26310060400051
 finess:310794920	handicap_adultes	ESAT les Quatre Saisons	Ajh	La Bourdasse	31190	Lagrâce-Dieu	43.31987	1.37915	05 61 87 98 98		77572842100212
 finess:310794953	handicap_adultes	EANM Foyer d'Hebergement les Pins	Ajh	Ld la  Bourdasse	31390	Bois de la Pierre	43.34506	1.15152	05 62 14 72 00		77572842100063
 finess:310795364	ehpad	EHPAD la Chenaie	SAS Resid. Pers. Agees Chenaie	7 Che de Louradou	31180	Rouffiac Tolosan	43.67098	1.51308	05 61 09 11 06		35225640800019
@@ -758,16 +758,16 @@ finess:320780471	ehpad	Maison de Retraite l'Isle Jourdain	Maison de Retraite l'I
 finess:320783533	domicile	SAD CIAS de la Gascogne Toulousaine	CIAS de la Gascogne Toulousaine	Za du Pont Peyrin	32600	L Isle Jourdain	43.60731	1.07205	05 31 83 00 05		20009122100016
 finess:810000026	protection	Maison d'Enfants a Caractere Social la Barthe	Anras	17 Av Marcel Pagnol	81300	Graulhet	43.76669	1.99528	05 63 55 50 01		30587411700552
 finess:810000182	handicap_enfants	Institut Medico Educatif Notre Dame d'Esperance	Ass Nd d'Esperance	28 Av Charles de Gaulle	81500	Lavaur	43.69891	1.81343	05 63 83 12 10		77723430300017
-finess:810000513	hopital	Centre Hospitalier de Gaillac (Hop Proximite)	CH Gaillac	Av Rene Cassin	81601	Gaillac Cedex	43.90237	1.88998	05 63 42 50 50		26810014600011
-finess:810000539	hopital	Centre Hospitalier de Graulhet (Hop Proximite)	CH Graulhet	19 R du Docteur Bastie	81301	Graulhet Cedex	43.76212	1.98605	05 63 42 30 00		26810006200069
+finess:810000513	hopital	Centre Hospitalier de Gaillac (Hop Proximite)	CH Gaillac	Av Rene Cassin	81601	Gaillac	43.90237	1.88998	05 63 42 50 50		26810014600011
+finess:810000539	hopital	Centre Hospitalier de Graulhet (Hop Proximite)	CH Graulhet	19 R du Docteur Bastie	81301	Graulhet	43.76212	1.98605	05 63 42 30 00		26810006200069
 finess:810000562	hopital	Centre Hospitalier de Lavaur Site Guiraud	CH Lavaur	1 Pl Vialas	81500	Lavaur	43.70086	1.81831	05 63 58 81 81		26810008800015
 finess:810001479	ehpad	EHPAD Residence Bellevue Briatexte	Association Ages Sans Frontieres	29 Av Abel Rolland	81390	Briatexte	43.75008	1.91199	05 63 42 19 52		41109795900034
-finess:810001966	handicap_adultes	Maison d'Accueil Specialisee Jacques Besse- Site Lavaur	Federation des APAJH	400 Che Georges Lapierre	81502	Lavaur Cedex	43.71422	1.81473	05 63 83 18 10		78457968202092
+finess:810001966	handicap_adultes	Maison d'Accueil Specialisee Jacques Besse- Site Lavaur	Federation des APAJH	400 Che Georges Lapierre	81502	Lavaur	43.71422	1.81473	05 63 83 18 10		78457968202092
 finess:810002089	ehpad	EHPAD les Terrasses du Tarn Rabastens	Etab Public Com Mais Retrait Rabastens	4 R O'Byrne	81800	Rabastens	43.82335	1.72780	05 63 33 72 30		26810003900018
-finess:810002337	handicap_enfants	Ditep le Naridel- Site de Lavaur	Anras	23 Rte de Belcastel	81501	Lavaur Cedex	43.69599	1.80775	05 63 58 03 84		30587411700206
+finess:810002337	handicap_enfants	Ditep le Naridel- Site de Lavaur	Anras	23 Rte de Belcastel	81501	Lavaur	43.69599	1.80775	05 63 58 03 84		30587411700206
 finess:810003640	ehpad	EHPAD Residence Chez Nous Saint Sulpice	CCAS  Saint Sulpice	4 Av Albert Camus	81370	St Sulpice la Pointe	43.77163	1.68032	05 63 41 80 06		26810115100028
-finess:810003681	handicap_adultes	ESAT - Atelier en Roudil	Federation des APAJH	1 Che d'en Roudil	81502	Lavaur Cedex	43.71158	1.81757	05 63 83 18 10		78457968202134
-finess:810003699	handicap_adultes	Fh Jean Calastreng	Federation des APAJH	445 Che d'en Roudil	81502	Lavaur Cedex	43.70964	1.81299	05 63 83 18 21		78457968202118
+finess:810003681	handicap_adultes	ESAT - Atelier en Roudil	Federation des APAJH	1 Che d'en Roudil	81502	Lavaur	43.71158	1.81757	05 63 83 18 10		78457968202134
+finess:810003699	handicap_adultes	Fh Jean Calastreng	Federation des APAJH	445 Che d'en Roudil	81502	Lavaur	43.70964	1.81299	05 63 83 18 21		78457968202118
 finess:810003855	ehpad	EHPAD Saint Francois Cadalen	Association M.R. Saint Francois	55 Pl de l'Oulmet	81600	Cadalen	43.84888	1.98271	05 63 33 01 80		77719490300012
 finess:810003947	residence	Residence Lagarrigue	CCAS  Lavaur	3 R de Lagarrigue	81500	Lavaur	43.69580	1.81734	05 63 33 60 40		26810108600026
 finess:810004069	handicap_adultes	Maison d'Accueil Specialisee Lucie Nouet	APAJH Tarn	3 Imp Frederic Chopin	81370	St Sulpice la Pointe	43.76583	1.69573	05 63 40 07 71		30169125900057
@@ -778,7 +778,7 @@ finess:810005108	hopital	Chs Jamet Hj Ea Kaleidoscope Gaillac	Fondation Bon Sauv
 finess:810005199	hopital	Chs Jamet Hj Adult Gaillac	Fondation Bon Sauveur d'Alby	11 R Jean Fos de Laborde	81600	Gaillac	43.90490	1.91232	05 63 48 52 35		
 finess:810006999	hopital	Hj Ea Cassaing Lavaur	CH Lavaur	13 R Cassaing	81500	Lavaur	43.70124	1.81758	05 63 58 81 35		26810008800270
 finess:810007229	jour	Centre Accueil de Jour Espace Marie Bermond	Ass ADMR SSIAD du Gaillacois	153 Av Dom Vayssete	81600	Gaillac	43.89067	1.90551	05 63 41 13 72		
-finess:810007526	handicap_adultes	Fdv Jacques Besse	Federation des APAJH	400 Che Georges Lapierre	81502	Lavaur Cedex	43.71422	1.81473	05 63 83 65 67		78457968202159
+finess:810007526	handicap_adultes	Fdv Jacques Besse	Federation des APAJH	400 Che Georges Lapierre	81502	Lavaur	43.71422	1.81473	05 63 83 65 67		78457968202159
 finess:810007708	ehpad	EHPAD Residence les 7 Fontaines Gaillac	Association France Horizon	485 R Francois Mitterrand	81600	Gaillac	43.90488	1.91327	05 63 34 02 00		77566670400777
 finess:810007716	domicile	Service d'Aide aux Personnes- ADMR du Pastel	Association Locale ADMR du Pastel	1 Grand Rue	81600	Brens	43.88922	1.90986	06 30 74 74 21		34360420300038
 finess:810007732	domicile	SAAD ADMR Briatexte	Association Locale ADMR - Briatexte	16 Pl du Monument	81390	Briatexte	43.75057	1.90861	05 63 58 20 72		77719377200020
@@ -794,8 +794,8 @@ finess:810009027	domicile	SAAD Autonomie Services 81	Autonomie Services 81	13 R 
 finess:810009977	handicap_enfants	Ditep le Naridel - Site de Gaillac	Anras	24 Av Charles de Gaulle	81600	Gaillac	43.90253	1.90423	05 63 58 03 84		30587411700206
 finess:810010017	handicap_enfants	Service Education Speciale et Soins a Dom Nd Esperance	Ass Nd d'Esperance	28 Av Charles de Gaulle	81500	Lavaur	43.69891	1.81343	05 63 83 12 10		
 finess:810010488	hopital	Chs Jamet Ea Rosiers Gaillac	Fondation Bon Sauveur d'Alby	3 R des Rosiers	81600	Gaillac	43.90619	1.89943			
-finess:810010538	hopital	Unite Soins Longue Duree Centre Hospitalier Gaillac	CH Gaillac	Av Rene Cassin	81601	Gaillac Cedex	43.90237	1.88998	05 63 81 15 00		26810014600045
-finess:810011205	handicap_adultes	Service d'Accompagnement À l'Integration Sociale J. Besse	Federation des APAJH	400 Che Georges Lapierre	81502	Lavaur Cedex	43.71422	1.81473	05 63 83 18 70		78457968202100
+finess:810010538	hopital	Unite Soins Longue Duree Centre Hospitalier Gaillac	CH Gaillac	Av Rene Cassin	81601	Gaillac	43.90237	1.88998	05 63 81 15 00		26810014600045
+finess:810011205	handicap_adultes	Service d'Accompagnement À l'Integration Sociale J. Besse	Federation des APAJH	400 Che Georges Lapierre	81502	Lavaur	43.71422	1.81473	05 63 83 18 70		78457968202100
 finess:810011643	domicile	SAAD a Domultiservices	A Domultiservices	Av des Terres Noires	81370	St Sulpice la Pointe	43.77049	1.67343	05 63 41 13 20		49981950600027
 finess:810011817	domicile	SAAD Coordination Domicile Sante	Coordination Domicile Sante	87 Av Dom Vaysette	81600	Gaillac	43.89440	1.90209	05 63 42 19 34		42366486100048
 finess:810011866	domicile	SAAD Family Services	Family Services	16 Grand Rue	81500	Lavaur	43.69852	1.81715	05 63 60 82 44		81446549800024
@@ -824,7 +824,7 @@ finess:810100313	hopital	Unite Soins Longue Duree Centre Hospitalier Lavaur	CH L
 finess:810100388	hopital	Centre Sante Sexuelle CH Lavaur	CH Lavaur	1 Pl Vialas	81500	Lavaur	43.70086	1.81831	05 63 58 80 70		26810008800098
 finess:810100420	ehpad	EHPAD Saint Jean	CH Gaillac	Av Rene Cassin	81600	Gaillac	43.90237	1.88998	05 63 42 50 50		26810014600052
 finess:810100693	domicile	SAAD CCAS Gaillac	CCAS Gaillac	72 Pl d'Hautpoul	81600	Gaillac	43.90183	1.89703	05 63 81 20 21		26810104500022
-finess:810101188	handicap_adultes	Foyer Accueil Medicalise Jacques Besse  Lavaur	Federation des APAJH	400 Che Georges Lapierre	81502	Lavaur Cedex	43.71422	1.81473	05 63 83 18 10		78457968202142
+finess:810101188	handicap_adultes	Foyer Accueil Medicalise Jacques Besse  Lavaur	Federation des APAJH	400 Che Georges Lapierre	81502	Lavaur	43.71422	1.81473	05 63 83 18 10		78457968202142
 finess:810101261	ehpad	EHPAD Saint Francois et Residence 4 Saisons - HL Graulhet	CH Graulhet	R Saint Francois	81300	Graulhet	43.76253	1.98681	05 63 42 30 00		26810006200028
 finess:810101279	ehpad	EHPAD le Pre de Millet HL Graulhet	CH Graulhet	Che Geysse	81300	Graulhet	43.75958	1.99857	05 63 42 30 00		26810006200036
 finess:810101360	hopital	Chs Jamet Hj Adult Villebois Graulhet	Fondation Bon Sauveur d'Alby	19 R Villebois Mareuil	81300	Graulhet	43.76454	1.98757	05 63 34 27 40		26810008800148
@@ -1222,7 +1222,7 @@ mairie:8e47b714-6cb8-43fe-b142-9be099f907d3	mairie	Mairie de Gibel		19 Grand'rue
 mairie:8efacd82-e0a5-466d-b918-8a010623ecb0	mairie	Mairie de Mondouzil		48 chemin de la Tuilerie	31850	Mondouzil	43.61330	1.57627	05 61 84 60 16	contact@mairie-mondouzil.fr	21310352600017
 mairie:8efbdfd4-16be-470a-9a12-b60627d7d98c	mairie	Mairie de Prades		1 place de l'Occitanie	81220	Prades	43.61341	1.97433	05 63 70 61 36	commune.de.prades@orange.fr	21810212700014
 mairie:8f66a32c-9e4d-4b01-b779-a440e632595a	mairie	Mairie de Saint-Lieux-lès-Lavaur		2 place Simone-Veil	81500	Saint-Lieux-lès-Lavaur	43.76483	1.76265	05 63 41 62 77	stlieuxleslavaur.mairie@wanadoo.fr	21810261400052
-mairie:90aadfbb-7c89-4f5b-856b-405f405c7b5e	mairie	Mairie de Beauzelle		8 rue du pigeonnier	31700	Beauzelle Cedex	43.66830	1.37926	05 62 21 32 50	contact@mairie-beauzelle.fr	21310056300013
+mairie:90aadfbb-7c89-4f5b-856b-405f405c7b5e	mairie	Mairie de Beauzelle		8 rue du pigeonnier	31700	Beauzelle	43.66830	1.37926	05 62 21 32 50	contact@mairie-beauzelle.fr	21310056300013
 mairie:912489f7-6e63-45c3-b3cd-5928b7fc424f	mairie	Mairie de Mauzac		21 allée des Platanes	31410	Mauzac	43.37578	1.29106	05 61 56 30 46	accueil@mairie-mauzac.fr	21310334400049
 mairie:91377159-8796-4b7e-a8fe-367492e75699	mairie	Mairie de Beaupuy		Route de Lavaur	31850	Beaupuy	43.64620	1.55591	05 61 84 71 42	mairie.beaupuy31@orange.fr	21310053000012
 mairie:91c6bdd7-8a48-4834-aa13-1ead8a86d987	mairie	Mairie de Clermont-Savès		30 Esplanade de la Mairie	32600	Clermont-Savès	43.61741	1.03087	05 62 07 25 80	mairie.clermontsaves@orange.fr	21320105600016
@@ -1412,7 +1412,7 @@ mairie:c7e79cfe-0106-4cef-aa1d-1e7ca59825d7	mairie	Mairie de Préserville		2 pla
 mairie:c99dd4c6-b930-4939-8317-60f6caef63f1	mairie	Mairie de Generville		1 rue de l'École	11270	Generville	43.21269	1.93152	04 68 60 50 12	mairiedegenerville@wanadoo.fr	21110162100012
 mairie:c9b343c6-4cae-4443-9fd1-0ab0d4c5aa33	mairie	Mairie de La Salvetat-Lauragais		40 place de l'Eglise	31460	La Salvetat-Lauragais	43.54110	1.79624	05 61 83 09 12	mairie.lasalvetatlauragais@wanadoo.fr	21310527300014
 mairie:c9fe1543-d21d-4d3f-b73b-338273d18273	mairie	Mairie de Nailloux		1 rue de la République	31560	Nailloux	43.35650	1.62346	05 62 71 96 96	mairie@mairienailloux31.com	21310396300012
-mairie:caa92302-1a71-4449-ba76-7516a90e973c	mairie	Mairie de Blagnac		1 place des Arts	31706	Blagnac Cedex	43.63480	1.39722	05 61 71 72 00	contact@mairie-blagnac.fr	21310069600011
+mairie:caa92302-1a71-4449-ba76-7516a90e973c	mairie	Mairie de Blagnac		1 place des Arts	31706	Blagnac	43.63480	1.39722	05 61 71 72 00	contact@mairie-blagnac.fr	21310069600011
 mairie:caf82368-bec3-467e-b536-41645dbd9189	mairie	Mairie de Lespinasse		Place de l'Occitanie	31150	Lespinasse	43.71090	1.39343	05 61 35 41 66	accueil@ville-lespinasse.fr	21310293200018
 mairie:cb0f0ced-d39a-48d6-85f2-5ac8b80fddd7	mairie	Mairie de Mondavezan		760 rue du Tapiau	31220	Mondavezan	43.23986	1.03596	05 61 97 24 64	mairie@mondavezan.fr	21310349200012
 mairie:cb34fb73-e771-474f-b743-5118ecab4beb	mairie	Mairie de Bessens		6 place de la Fraternité	82170	Bessens	43.87890	1.25240	05 63 02 57 73	mairie@bessens.fr	21820017800018
@@ -1437,7 +1437,7 @@ mairie:d19e6d18-07d8-4691-a5c5-312bc1c01dc2	mairie	Mairie de Andillac		2 place E
 mairie:d1cc20a6-2723-44b2-811a-151a3fcb05dc	mairie	Mairie de Mauvaisin		12 rue de la Mairie	31190	Mauvaisin	43.35486	1.54981	05 61 81 33 92	contact@mairie-mauvaisin.fr	21310332800018
 mairie:d1e6e40b-fa8a-4822-945a-43b78ce3145f	mairie	Mairie de Pailhès		4 route de Pamiers	09130	Pailhès	43.10204	1.44361	05 61 67 55 72	pailhes.mairie@wanadoo.fr	21090224300018
 mairie:d2dc7a46-d111-42ed-aa12-f2103542f839	mairie	Mairie de Ayguesvives		Place du Fort	31450	Ayguesvives	43.43679	1.59585	05 61 81 92 57	mairie@ayguesvives.fr	21310004300016
-mairie:d32f8ab5-c70c-4840-8844-16a436864c01	mairie	Mairie de Graulhet		Place Élie-Théophile	81304	Graulhet Cedex	43.76576	1.98921	05 63 42 85 50	mairie@mairie-graulhet.fr	21810105300013
+mairie:d32f8ab5-c70c-4840-8844-16a436864c01	mairie	Mairie de Graulhet		Place Élie-Théophile	81304	Graulhet	43.76576	1.98921	05 63 42 85 50	mairie@mairie-graulhet.fr	21810105300013
 mairie:d3a8ceec-b06d-4155-bec4-5375cb1ea84b	mairie	Mairie de Bruguières		Place de la République	31150	Bruguières	43.72736	1.41166	05 62 22 99 33	accueil@mairie-bruguieres.fr	21310091000016
 mairie:d3c6d9b8-c000-4274-9bb7-96241060cd84	mairie	Mairie de Besset		7 place du Ferradou	09500	Besset	43.07838	1.83580	05 61 68 85 89	mairie.besset@orange.fr	21090052800014
 mairie:d3f89873-8436-4f9d-97b6-32716e7a74e1	mairie	Mairie de Vaudreuille		25 place de l'Église	31250	Vaudreuille	43.42529	1.98068	05 61 27 63 43	mairie.vaudreuille@wanadoo.fr	21310569500018
@@ -1527,7 +1527,7 @@ mairie:f4592680-7798-49b9-a530-d64272963c99	mairie	Mairie de Cintegabelle		Place
 mairie:f45a418a-7a95-410b-8128-9168a48788d9	mairie	Mairie du Burgaud		1 place de la Mairie	31330	Le Burgaud	43.79460	1.16349	05 61 82 67 26	mairiedeleburgaud@orange.fr	21310093600011
 mairie:f4ced2f8-ea1b-47c3-9d2a-1f12ac9ac35b	mairie	Mairie de Ségreville		4 rue de l'Église	31460	Ségreville	43.49042	1.74235	05 61 83 26 45	mairie.segreville@orange.fr	21310540600010
 mairie:f5628869-7ceb-4099-88bb-7949d45e7bdf	mairie	Mairie de Villebrumier		1 place de la Mairie	82370	Villebrumier	43.90680	1.45419	05 63 68 04 06	mairie-villebrumier@info82.com	21820194500019
-mairie:f58cc559-cc0e-46c2-9b52-1af8c0d479e4	mairie	Mairie de Toulouse		1 place du Capitole	31040	Toulouse Cedex 6	43.60405	1.44305	05 61 22 22 22		21310555400017
+mairie:f58cc559-cc0e-46c2-9b52-1af8c0d479e4	mairie	Mairie de Toulouse		1 place du Capitole	31040	Toulouse	43.60405	1.44305	05 61 22 22 22		21310555400017
 mairie:f688eb43-eebf-4265-9e13-9ecc312c90e9	mairie	Mairie de Molleville		3 chemin des Pyrénées	11410	Molleville	43.31166	1.83450	04 68 60 12 17	mairie.molleville@orange.fr	21110238900015
 mairie:f69473d0-c82f-4906-b73d-f8fcba621f2b	mairie	Mairie de Pompignan		3 rue Bernard-Peyrille	82170	Pompignan	43.81784	1.31136	05 63 67 30 76	mairie@ville-pompignan82.fr	21820142400015
 mairie:f6a3c832-7b4a-4a9a-adde-3f846033f3b2	mairie	Mairie de Salvagnac		1 place de la Mairie	81630	Salvagnac	43.90549	1.68724	05 63 33 50 18	mairie@salvagnac.fr	21810276200018

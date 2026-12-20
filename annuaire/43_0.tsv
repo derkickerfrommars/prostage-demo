@@ -1,4 +1,4 @@
-finess:310000310	hopital	Centre Hospitalier Comminges Pyrenees Site Saint Plancard	CH Comminges Pyrenees	Av Simone Veil	31806	St Gaudens Cedex	43.11521	0.70625	05 62 00 40 02		26310018200017
+finess:310000310	hopital	Centre Hospitalier Comminges Pyrenees Site Saint Plancard	CH Comminges Pyrenees	Av Simone Veil	31806	St Gaudens	43.11521	0.70625	05 62 00 40 02		26310018200017
 finess:310006390	handicap_enfants	SESSAD le Fil d'Ariane- Site Saint Gaudens	Asei	13 R Romain Rolland	31800	St Gaudens	43.11803	0.72914	05 61 98 46 30		77558122600690
 finess:310012679	jour	Centre d'Accueil de Jour	Sicasmir de Saint Gaudens	1 Chemin Ample	31800	Valentine	43.09021	0.70684	05 62 00 15 65		93510666600024
 finess:310014329	hopital	Smr Deficients Visuels et Basse Vision a Mathis	Asei	13 R Romain Rolland	31800	St Gaudens	43.11803	0.72914	05 62 89 28 49		77558122601169
@@ -63,7 +63,7 @@ finess:310789003	handicap_adultes	Foyer d'Accueil Medicalise le Rieutort	Adpep	R
 finess:310790662	domicile	Service d'Aide Menagere a Domicile	Sicasmir de Saint Gaudens	R Robert Schumann	31800	St Gaudens	43.11171	0.71865	05 61 94 54 54		93510666600040
 finess:310792056	hopital	USLD Centre Hospitalier Comminges Pyrenees Site Plancard	CH Comminges Pyrenees	Av de St Plancard	31800	St Gaudens	43.11529	0.70574	05 62 00 43 60		26310018200041
 finess:310792338	handicap_adultes	Foyer d'Hebergement le Comtal	Agapei	35 R du Pradet	31800	St Gaudens	43.11117	0.72518	05 61 94 76 32		52978422500086
-finess:310792353	ehpad	EHPAD Orelia Site St Plancard CH Comminges Pyrenees	CH Comminges Pyrenees	Av de St Plancard	31806	St Gaudens Cedex	43.11529	0.70574	05 62 00 43 70		26310018200033
+finess:310792353	ehpad	EHPAD Orelia Site St Plancard CH Comminges Pyrenees	CH Comminges Pyrenees	Av de St Plancard	31806	St Gaudens	43.11529	0.70574	05 62 00 43 70		26310018200033
 finess:310792890	domicile	Service de Soins Infirmiers a Domicile des 3 Rivieres	Fédération ADMR de la Haute-Garonne	8 Av de Boulogne	31420	Aurignac	43.21775	0.88072	05 61 98 76 74		
 finess:310792916	domicile	Saas Cagire Garonne Salat	CIAS Cagire Garonne Salat	15 Av du Comminges	31260	Mane	43.08385	0.94761	05 61 98 49 35		99353476700013
 finess:310792940	domicile	Service de Soins Infirmiers a Domicile le Mercadier	Fédération ADMR de la Haute-Garonne	Fg du Pre Commun	31230	L Isle en Dodon	43.37869	0.83991	05 61 94 00 63		
@@ -73,11 +73,11 @@ finess:310795471	handicap_adultes	ESAT les Ateliers du Comminges	Agapei	R Philip
 finess:310797790	residence	Residence Autonomie Marpa Cap Soule	Ass.Gestion M a R P a Cap Soule	13 Rte de Boulogne	31580	St Plancard	43.17285	0.57723	05 61 89 07 27		42281483000028
 finess:310990361	domicile	Vitalliance	SAS Vitalliance	2 Rue Marguerites	31800	Saint-Gaudens	43.10493	0.69880			45105338303500
 finess:310990429	domicile	SAD G2l Saint Gaudens	G2l Saint Gaudens	26 Rue de la Residence	31800	Saint-Gaudens	43.10770	0.71506			94016367800029
-finess:320000086	hopital	Centre Hospitalier d'Auch en Gascogne	CH Auch en Gascogne	All Marie Clarac	32008	Auch Cedex	43.63021	0.57877	05 62 61 32 32		26320004000016
-finess:320000094	hopital	Centre Hospitalier du Gers Auch	CH Gers	10 R Michelet	32008	Auch Cedex	43.64511	0.59325	05 62 60 65 00		26320003200013
+finess:320000086	hopital	Centre Hospitalier d'Auch en Gascogne	CH Auch en Gascogne	All Marie Clarac	32008	Auch	43.63021	0.57877	05 62 61 32 32		26320004000016
+finess:320000094	hopital	Centre Hospitalier du Gers Auch	CH Gers	10 R Michelet	32008	Auch	43.64511	0.59325	05 62 60 65 00		26320003200013
 finess:320000102	hopital	Centre Hospitalier de Condom	CH Condom	21 Av Marechal Joffre	32100	Condom	43.95647	0.37944	05 62 28 20 77		26320005700010
 finess:320000110	hopital	Etab Public Sante Lomagne Site de Fleurance (Hop Proximite)	Ets Public de Sante (Ex HL)de Lomagne	R Saint Laurent	32500	Fleurance	43.85593	0.66025	05 62 64 20 00		20002275400010
-finess:320000128	hopital	Centre Hospitalier de Gimont (Hop Proximite)	CH Gimont	19 R Rhin et Danube	32201	Gimont Cedex	43.62621	0.87693	05 62 67 70 31		26320008100010
+finess:320000128	hopital	Centre Hospitalier de Gimont (Hop Proximite)	CH Gimont	19 R Rhin et Danube	32201	Gimont	43.62621	0.87693	05 62 67 70 31		26320008100010
 finess:320000144	hopital	CH Intercommunal de Lombez Samatan (Hop Proximite)	Chi Lombez Samatan	10 Che des Religieuses	32220	Lombez	43.47614	0.91089	05 62 62 07 07		20001324100019
 finess:320000151	hopital	Centre Hospitalier de Mauvezin (Hop Proximite)	CH de Mauvezin	R du Buguet	32120	Mauvezin	43.72900	0.87534	05 62 58 32 00		26320012300010
 finess:320000169	hopital	Centre Hospitalier de Mirande	CH Mirande	8 Av Chanzy	32300	Mirande	43.51093	0.40355	05 62 66 88 00		26320013100013
@@ -109,7 +109,7 @@ finess:320003676	domicile	Saas Bastides et Vallons du Gers et Artagnan en Fezens
 finess:320003692	residence	Residence les Tourterelles Auscitaines	Sgmr Ouest les Jardins d'Iroise  Auch	22 Av de l'Yser	32000	Auch	43.64950	0.59365	05 62 63 56 90		49754022900018
 finess:320003700	handicap_enfants	SESSAD Antenne Locale du SESSAD Regional Arseaa	Arseaa	45 Av Sambre et Meuse	32000	Auch	43.64623	0.59761	05 62 34 01 27		77558121800879
 finess:320003742	handicap_enfants	SESSAD les Hirondelles Auch	Agapei	60 R Jeanne d'Albret	32000	Auch	43.63228	0.59246	05 62 63 74 85		52978422500185
-finess:320003932	domicile	Service d'Aide a Domicile de l'Adaf Auch	Ass Depart des Aides Familiales	9 R Edouard Lartet	32004	Auch Cedex	43.64548	0.58533			77698676200040
+finess:320003932	domicile	Service d'Aide a Domicile de l'Adaf Auch	Ass Depart des Aides Familiales	9 R Edouard Lartet	32004	Auch	43.64548	0.58533			77698676200040
 finess:320003999	domicile	SAAD Adom Trait d'Union	Adom Trait d'Union	16 R des Pyrenees	32160	Plaisance	43.60554	0.04812	05 62 69 16 62		42413506900039
 finess:320004039	domicile	SAD ADMR Beaumarches	Asso, ADMR  Beaumarches	Au Village	32160	Beaumarches	43.59851	0.09303	05 62 08 49 28		49439252500049
 finess:320004054	domicile	SAD ADMR Gers Est	Asso ADMR  Gers Est	5 Che de Mirateau	32100	Condom	43.95382	0.37523	05 62 05 05 31		51066712400026
@@ -167,7 +167,7 @@ finess:320780463	ehpad	EHPAD Residence Elusa Eauze	Maison de Retraite Eauze	26 A
 finess:320780489	ehpad	EHPAD Chi Lombez-Site Samatan	Chi Lombez Samatan	49 R Marcadieu	32130	Samatan	43.49117	0.93195	05 62 62 30 43		20001324100050
 finess:320780497	ehpad	EHPAD Maison de Retraite Las Peyreres Simorre	SAS Residence Colline de Las Peyreres	655 Che de la Jourdiane	32420	Simorre	43.44199	0.72659	05 62 65 31 41		83206343200021
 finess:320780505	ehpad	EHPAD Lavallee Saint-Clar	Établissement Cantoloup Lavallée	36 Av General de Gaulle	32380	St Clar	43.88969	0.76251	05 62 66 40 13		26320015600010
-finess:320781024	protection	Maison d'Enfants Louise de Marillac	Association Louise de Marillac	12 R Fabre d'Eglantine	32003	Auch Cedex	43.64537	0.58595	05 62 63 50 40		77698522800019
+finess:320781024	protection	Maison d'Enfants Louise de Marillac	Association Louise de Marillac	12 R Fabre d'Eglantine	32003	Auch	43.64537	0.58595	05 62 63 50 40		77698522800019
 finess:320781065	handicap_adultes	ESAT Ateliers de Gascogne-Site Auch	Agapei	26 Che de la Caillaouere	32000	Auch	43.62668	0.57417	05 62 61 63 92		52978422500169
 finess:320782097	ehpad	EHPAD CH Gimont-Site Saint Hippolyte	CH Gimont	Cote de la Morue	32200	Gimont	43.63267	0.86012	05 62 67 79 80		26320008100028
 finess:320782105	handicap_enfants	Institut Medico Educatif les Hirondelles Auch	Agapei	60 R Jeanne d'Albret	32000	Auch	43.63228	0.59246	05 62 63 74 85		52978422500185
@@ -180,7 +180,7 @@ finess:320782196	ehpad	EHPAD les Mille Soleils Marciac	Association les Mille Sol
 finess:320782212	ehpad	EHPAD la Tenareze Condom	CIAS de la Tenareze	32 R Aristide Briand	32100	Condom	43.96008	0.36549	05 62 68 44 00		20004932800020
 finess:320782253	ehpad	EHPAD le Chateau Fleuri Vic-Fezensac	Assoc Vicoise de Gestion	Av du Chateau Fleuri	32190	Vic Fezensac	43.75439	0.30026	05 62 06 38 84		31018767900017
 finess:320782733	hopital	Centre de Planification et d'Education Familiale	CH Auch en Gascogne	Rte de Tarbes	32000	Auch	43.62565	0.57756	05 62 05 11 10		26320004000057
-finess:320782758	ehpad	EHPAD Robert Barguisseau	CH Auch en Gascogne	All Marie Clarac	32008	Auch Cedex	43.63021	0.57877	05 62 61 48 80		26320004000024
+finess:320782758	ehpad	EHPAD Robert Barguisseau	CH Auch en Gascogne	All Marie Clarac	32008	Auch	43.63021	0.57877	05 62 61 48 80		26320004000024
 finess:320782766	hopital	Annexe Pasteur du Centre Hospitalier de Auch	CH Auch en Gascogne	R Pasteur	32000	Auch	43.64463	0.58930	05 62 05 11 10		26320004000032
 finess:320782782	ehpad	EHPAD la Pepiniere	Ets Public de Sante (Ex HL)de Lomagne	R la Pepiniere	32500	Fleurance	43.84008	0.65890	05 62 06 60 52		20002275400093
 finess:320782816	domicile	Saas Grand Auch Coeur de Gascogne	CIAS du Grand Auch Coeur de Gascogne	R Pasteur	32000	Auch	43.64463	0.58930	05 62 60 61 47		20000011500036
@@ -206,7 +206,7 @@ finess:320783756	domicile	Service d'Aide a Domicile Val de Gers Seissan	CIAS Val
 finess:320783988	domicile	SAAD CCAS Lombez	CCAS Lombez		32220	Lombez	43.47577	0.91209	05 62 06 04 63		26320127900019
 finess:320784010	domicile	Service d'Aide et d'Accompagnement a Domicile	CIAS Coteaux Arrats Gimone	53 Bd du Nord	32200	Gimont	43.62650	0.87868	05 62 67 10 18		20000156800035
 finess:320784036	hopital	Unite de Soins de Longue Duree Chi de Lombez Samatan	Chi Lombez Samatan	10 Che des Religieuses	32220	Lombez	43.47614	0.91089	05 62 62 07 22		20001324100019
-finess:320784069	hopital	Unite de Soins de Longue Duree la Ribere CH Auch	CH Auch en Gascogne	All Marie Clarac	32008	Auch Cedex	43.63021	0.57877	05 62 61 31 64		26320004000099
+finess:320784069	hopital	Unite de Soins de Longue Duree la Ribere CH Auch	CH Auch en Gascogne	All Marie Clarac	32008	Auch	43.63021	0.57877	05 62 61 31 64		26320004000099
 finess:320784077	handicap_adultes	ESAT Ateliers de Gascogne Site Condom	Agapei	2 Che de la Terrasse	32100	Condom	43.97054	0.36653	05 62 28 25 59		52978422500110
 finess:320784085	handicap_adultes	Maison d'Accueil Specialisee Espagnet Ladeveze Ville	Agapei	37 Che d'Espagnet	32230	Ladeveze Ville	43.52963	0.08660	05 62 69 11 70		52978422500136
 finess:320784176	handicap_adultes	Foyer de Vie du Centre Espagnet	Agapei	37 Che d'Espagnet	32230	Ladeveze Ville	43.52963	0.08660	05 62 69 11 70		52978422500136
@@ -227,7 +227,7 @@ finess:320784937	domicile	SAAD UDAF Tisf	U.d.a.F. du Gers	9 R Edouard Lartet	320
 finess:320784952	hopital	Unite de Soins de Longue Duree CH de Gimont	CH Gimont	19 R Rhin et Danube	32200	Gimont	43.62621	0.87693	05 62 67 25 25		26320008100044
 finess:320784994	domicile	Saas Bastide de Lomagne -Antenne de Mauvezin	CH de Mauvezin	2 R du Buguet	32120	Mauvezin	43.72994	0.87570	05 62 58 32 00		26320012300036
 finess:320785363	ehpad	EHPAD Roger Rambour	Association de la Maison de Retraite	5 R Voltaire	32310	Valence sur Baise	43.88303	0.37949	05 62 28 58 59		40207782000015
-finess:320785470	hopital	Hopital de Jour Enf-Ado la Villa Auch	CH Gers	9 R Bourget	32008	Auch Cedex	43.63752	0.59298	05 62 63 40 84		26320003200211
+finess:320785470	hopital	Hopital de Jour Enf-Ado la Villa Auch	CH Gers	9 R Bourget	32008	Auch	43.63752	0.59298	05 62 63 40 84		26320003200211
 finess:320785512	handicap_adultes	Service d'Hebergement et d'Accompagnement de Condom	Agapei	R des Marronniers	32100	Condom	43.96506	0.36852	05 62 29 10 83		52978422500201
 finess:320785546	protection	Association du Centre du Sarthe	Association Centre du Sarthe	Le Sarthe	32380	Magnas	43.89412	0.72903	05 62 06 26 13		32908544300011
 finess:320785595	handicap_adultes	Foyer d'Accueil Medicalise les Thuyas	CCAS Monferran Saves	27 Rte de Marestaing	32490	Monferran Saves	43.59798	0.98174	05 62 07 89 10		26320108900020
@@ -238,10 +238,10 @@ finess:320785660	domicile	SAD Service a Dom Eauze	Service À Dom	18 Boulevard Sa
 finess:320785678	handicap_enfants	Dime Mathalin - Site d'Engachies	Anras	13 Route d'Engachies	32000	Auch	43.65531	0.61625			
 finess:400780722	ehpad	EHPAD Residence les Ajoncs	Maison de Retraite Publique	174 Av de l'Hopital	40310	Gabarret	43.98555	0.00303	05 58 44 39 39		26400345000014
 finess:400785986	domicile	Service de Soins Infirmiers a Domicile de Gabarret	Maison de Retraite Publique	174 Av de l'Hopital	40310	Gabarret	43.98555	0.00303	05 58 44 39 39		26400345000055
-finess:650000052	hopital	Centre Hospitalier de Bagneres de Bigorre (Hop Proximite)	CH Bagneres de Bigorre	15 R Gambetta	65201	Bagneres de Bigorre Cedex	43.06678	0.14647	05 62 91 41 11		26650005700010
+finess:650000052	hopital	Centre Hospitalier de Bagneres de Bigorre (Hop Proximite)	CH Bagneres de Bigorre	15 R Gambetta	65201	Bagneres de Bigorre	43.06678	0.14647	05 62 91 41 11		26650005700010
 finess:650000060	hopital	Centre Hospitalier Specialise Lannemezan	Hopitaux de Lannemezan	644 Rte de Toulouse	65300	Lannemezan	43.11902	0.41212	05 62 99 55 55		26650009900012
 finess:650000078	hopital	Centre Hospitalier le Montaigu	Hopital le Montaigu	2 R des Pyrenees	65200	Astugue	43.08323	0.07902	05 62 91 49 49		26650004000016
-finess:650000417	hopital	CH Tarbes Lourdes Gespe Site Tarbes (Hop Proximite)	CH Tarbes Lourdes	Bd Mal de Lattre de Tassigny	65013	Tarbes Cedex 9	43.22890	0.05604	05 62 51 51 51		26650018000010
+finess:650000417	hopital	CH Tarbes Lourdes Gespe Site Tarbes (Hop Proximite)	CH Tarbes Lourdes	Bd Mal de Lattre de Tassigny	65013	Tarbes	43.22890	0.05604	05 62 51 51 51		26650018000010
 finess:650001068	hopital	Cmp Cattg Cespa Adulte Camille Claudel Tarbes	Hopitaux de Lannemezan	13 R Nansouty	65000	Tarbes	43.22448	0.07382			26650009900376
 finess:650001118	handicap_enfants	Centre d'Action Medico-Sociale Precoce des Hautes-Pyrenees	Groupement d'Interet Public	13 R de la Chaudronnerie	65000	Tarbes	43.24169	0.07488	05 62 93 42 42		44916332800031
 finess:650001159	handicap_enfants	Centre Jean-Marie Larrieu Imp de l'Echez a Tarbes	Centre Jean-Marie Larrieu	5 R de la Sede	65000	Tarbes	43.23384	0.06673	05 62 93 05 53		26650003200062
@@ -273,7 +273,7 @@ finess:650004914	handicap_enfants	SESSAD  Chateau d'Urac	Amefpa Chateau Urac	24 
 finess:650005036	ehpad	EHPAD KORIAN le Carmel - Anciennement le Doyenne du Carmel	SAS Medica France	10 R Larcher	65000	Tarbes	43.23569	0.07516	05 62 56 38 38		34117411800636
 finess:650005051	domicile	Saas ADMR du Canton d'Ossun	Fd des Associations ADMR des Hautes-Py	11 Rte de Lourdes	65290	Juillan	43.20249	0.03767	05 62 32 74 80		45270032100030
 finess:650005184	domicile	Saa Qualit'Aide	SARL Qualit'Aide	39 R du 11 Novembre	65800	Aureilhan	43.24208	0.09013	05 62 36 80 99		53759888000038
-finess:650005606	hopital	Centre Hospitalier de Bigorre - Antenne CH Bagneres de Bigor	CH Tarbes Lourdes	15 R Gambetta	65201	Bagneres de Bigorre Cedex	43.06678	0.14647			
+finess:650005606	hopital	Centre Hospitalier de Bigorre - Antenne CH Bagneres de Bigor	CH Tarbes Lourdes	15 R Gambetta	65201	Bagneres de Bigorre	43.06678	0.14647			
 finess:650005630	domicile	Saa les Templitudes Tarbes	Les Templitudes Tarbes	75 R Kleber	65000	Tarbes	43.25102	0.07609	05 35 37 99 00		91531626900025
 finess:650005648	residence	Residence Autonomie le Stade	Association Arpavie	1 Av Pierre de Coubertin	65000	Tarbes	43.22150	0.07677	05 82 15 02 00		81779709501358
 finess:650005689	handicap_enfants	Unité d'Enseignement en Maternelle	ADAPEI Hautes-Pyrenees	R des Tilleuls	65690	Barbazan Debat	43.20167	0.11727	05 62 51 78 78		77563900800223
@@ -299,7 +299,7 @@ finess:650006562	domicile	Saa Aide et Services 65-Azaé	Aide et Services 65	70 R
 finess:650006653	domicile	Saa Age et Vie Services	SAS Avs Besancon (Ages & Vie)	184 R de la Cite Scolaire	65300	Lannemezan	43.13037	0.39094			
 finess:650006679	handicap_adultes	Fv la Montjoie	ADAPEI Hautes-Pyrenees		65490	Oursbelille	43.28831	0.03681			
 finess:650006778	domicile	Saa Mp3s	Mp3s	29 R du IV Septembre	65000	Tarbes	43.22904	0.08067			78942016300022
-finess:650006802	ehpad	Accueil de Jour les 4 Vallees	Hopitaux de Lannemezan	644 Rte de Toulouse	65308	Lannemezan Cedex	43.11902	0.41212	05 62 99 74 22		26650009900509
+finess:650006802	ehpad	Accueil de Jour les 4 Vallees	Hopitaux de Lannemezan	644 Rte de Toulouse	65308	Lannemezan	43.11902	0.41212	05 62 99 74 22		26650009900509
 finess:650006869	domicile	Saa a & P	SARL a & P	19 R des Pyrenees	65380	Hibarette	43.16322	0.03590	05 62 94 54 81		90178278900019
 finess:650006927	handicap_enfants	Ueea IME les Hirondelles	ADAPEI Hautes-Pyrenees	6 R Tristan Dereme	65000	Tarbes	43.22364	0.08039	05 62 51 78 78		77563900800165
 finess:650007024	domicile	Saa Marpa des Baronnies	CIAS Intercommunal des Baronnies	Rte d'Escots	65130	Bourg de Bigorre	43.09030	0.25872			26650774800025
@@ -316,7 +316,7 @@ finess:650007644	domicile	Saa Cap'Services Lannemezan	SAS Cap Services	32 R du 1
 finess:650007735	handicap_enfants	Ditep Lagarrigue -Site Tarbes 2	Asei	39 Che de la Sendere	65000	Tarbes	43.23992	0.05295			
 finess:650007743	handicap_enfants	Ditep Lagarrigue -Site Tarbes 3	Asei	49 Ter Rue Larrey	65000	Tarbes	43.23064	0.08083			
 finess:650007768	handicap_enfants	Ueaa -IME Joseph Forgues	Anras	R Jean Zay	65600	Semeac	43.22746	0.10208			
-finess:650007826	hopital	Soins a Domicile Lannemezan	Hopitaux de Lannemezan	644 Rte de Toulouse	65308	Lannemezan Cedex	43.11902	0.41212			
+finess:650007826	hopital	Soins a Domicile Lannemezan	Hopitaux de Lannemezan	644 Rte de Toulouse	65308	Lannemezan	43.11902	0.41212			
 finess:650007842	handicap_enfants	Ditep Astazou-Sitetarbes 1	Anras	34 R Eugene Tenot	65000	Tarbes	43.23470	0.08062			
 finess:650007859	handicap_enfants	Ditep Astazou-Site Tarbes 2	Anras	15 R Miramont	65000	Tarbes	43.22300	0.06161			
 finess:650007867	residence	Ra Grand Age et Habitat	SAS Grand Age et Habitat	R des Moulins	65300	Lannemezan	43.13075	0.39220			
@@ -324,7 +324,7 @@ finess:650007883	domicile	Saa ADMR	Fd des Associations ADMR des Hautes-Py	27 Av 
 finess:650007909	domicile	Saadf Pyrène Plus	Federation Pyrene Plus	31 R Eugene Tenot	65000	Tarbes	43.23479	0.08115			
 finess:650007917	domicile	Saadf ADMR	Fd des Associations ADMR des Hautes-Py	27 Av des Forges	65000	Tarbes	43.24001	0.08374			
 finess:650780141	hopital	CH Tarbes Lourdes Site Ayguerote Tarbes (Hop Proximite)	CH Tarbes Lourdes	2 R de l'Ayguerote	65000	Tarbes	43.23453	0.06735	05 62 54 65 00		26650018000028
-finess:650780182	hopital	CH Tarbes Lourdes Fourcade Site Vic Bigorre (Hop Proximite)	CH Tarbes Lourdes	R Pierre Trouille	65503	Vic en Bigorre Cedex	43.38747	0.05277	05 62 54 70 00		26650018000085
+finess:650780182	hopital	CH Tarbes Lourdes Fourcade Site Vic Bigorre (Hop Proximite)	CH Tarbes Lourdes	R Pierre Trouille	65503	Vic en Bigorre	43.38747	0.05277	05 62 54 70 00		26650018000085
 finess:650780208	handicap_enfants	Centre Jean-Marie Larrieu - Institut Medico-Educatif Campan	Centre Jean-Marie Larrieu	414 R du Layris	65710	Campan	43.02072	0.16969	05 62 91 79 11		26650003200013
 finess:650780232	handicap_enfants	Institut Medico Educatif APF le Clos Fleuri Ordizan	APF France Handicap		65200	Ordizan	43.10830	0.12976	05 62 91 01 20		77568873209781
 finess:650780323	hopital	Maison d'Enfants Dietetique et Thermale Capvern les Bains	Medt Capvern	R de Provence	65130	Capvern les Bains	43.11806	0.31281	05 62 40 90 90		33210873700013
@@ -332,7 +332,7 @@ finess:650780398	hopital	L'Arbizon Smr VYV 3 Bagneres de Bigorre	VYV 3 Terres d'
 finess:650780471	handicap_enfants	Institut Medico Educatif les Hirondelles Tarbes	ADAPEI Hautes-Pyrenees	74 Av d'Azereix	65000	Tarbes	43.22341	0.05233	05 62 51 78 78		77563900800165
 finess:650780562	handicap_enfants	Institut Medico Educatif Joseph Forgues	Anras	12 R des Pyrenees	65000	Tarbes	43.23140	0.07036	05 62 93 16 36		30587411700065
 finess:650780570	handicap_enfants	Ditep Lagarrigue-Site Tarbes 1	Asei	25 R Jean Larcher	65000	Tarbes	43.23573	0.07877	05 62 44 05 70		77558122600088
-finess:650780596	handicap_enfants	Institut Medico Pedagogique et Professionnel Notre Maison	Amefpa Chateau Urac	24 R d'Urac	65321	Borderes sur l Echez Cedex	43.24675	0.04273	05 62 44 22 22		77716667900020
+finess:650780596	handicap_enfants	Institut Medico Pedagogique et Professionnel Notre Maison	Amefpa Chateau Urac	24 R d'Urac	65321	Borderes sur l Echez	43.24675	0.04273	05 62 44 22 22		77716667900020
 finess:650780604	handicap_enfants	Institut d'Education Motrice Adolphe Pedebidou Tournay	Asei	40 R de la Causserie	65190	Tournay	43.18403	0.24977	05 62 35 79 00		77558122600070
 finess:650780679	hopital	Polyclinique de l'Ormeau Site Centre	Polycl de l'Ormeau	12 Che de l'Ormeau	65000	Tarbes	43.22479	0.07726	05 62 56 40 40		40419130600012
 finess:650780729	hopital	Clinique Republique Hc Hdj Ambu Adult (Ex Cl Lampre)	SAS Cl Republique	55 R de la Republique	65600	Semeac	43.22836	0.10639	05 62 37 59 36		38538774100015
@@ -372,10 +372,10 @@ finess:650786981	ehpad	EHPAD le Jonquere	VYV 3 Terres d'Oc	2 B  Rue Margurite de
 finess:650787088	domicile	Saas de Trie sur Baise	Fd des Associations ADMR des Hautes-Py	1 Pl de la Medaille Militaire	65220	Trie sur Baise	43.31810	0.36952	05 62 35 50 90		34930986400024
 finess:650787146	handicap_adultes	Maison d'Accueil Specialisee le Bosquet	ADAPEI Hautes-Pyrenees	Che des Genets	65330	Montastruc	43.22159	0.33991	05 62 43 01 30		77563900800132
 finess:650787195	ehpad	EHPAD la Clairiere et les Acacias a Vic - CH de Bigorre	CH Tarbes Lourdes	16 Av des Acacias	65500	Vic en Bigorre	43.38255	0.04535	05 62 54 70 00		26650018000127
-finess:650787211	hopital	USLD CH Tarbes Lourdes Site Vic en Bigorre	CH Tarbes Lourdes	16 Av des Acacias	65503	Vic en Bigorre Cedex	43.38255	0.04535	05 62 54 70 19		26650018000135
+finess:650787211	hopital	USLD CH Tarbes Lourdes Site Vic en Bigorre	CH Tarbes Lourdes	16 Av des Acacias	65503	Vic en Bigorre	43.38255	0.04535	05 62 54 70 19		26650018000135
 finess:650787229	handicap_adultes	Foyer d'Hebergement pour Travailleurs Handicapes Lannemezan	Epas 65	644 Rte de Toulouse	65300	Lannemezan	43.11902	0.41212	05 62 98 38 38		20006733800125
 finess:650787237	protection	Maison d'Enfants a Caractere Social Alpaje	Alpaje	19 R du Pic du Midi	65000	Tarbes	43.22272	0.08321	05 62 51 02 55		34424258100025
-finess:650787435	domicile	Saas Hopitaux de Lannemezan	Hopitaux de Lannemezan	644 Rte de Toulouse	65308	Lannemezan Cedex	43.11902	0.41212	05 62 99 55 55		26650009900251
+finess:650787435	domicile	Saas Hopitaux de Lannemezan	Hopitaux de Lannemezan	644 Rte de Toulouse	65308	Lannemezan	43.11902	0.41212	05 62 99 55 55		26650009900251
 finess:650787443	handicap_adultes	Maison d'Accueil Specialisee APF le Clos Fleuri Ordizan	APF France Handicap	5 Che de l'Ormeau	65200	Ordizan	43.10649	0.12990	05 62 91 01 20		77568873203099
 finess:650787740	domicile	SAAD ADMR Vic en Bigorre	ADMR Vic en Bigorre	21 Pl du Corps Franc Pommies	65500	Vic en Bigorre	43.38676	0.05488	05 62 96 20 22		31842480100047
 finess:650787773	domicile	SAAD ADMR Tournay	ADMR Tournay	4 Pl d'Astarac	65190	Tournay	43.18462	0.24437	05 62 35 71 95		31587302600019
@@ -383,7 +383,7 @@ finess:650787781	domicile	SAAD ADMR Baronnies Bagneres	ADMR Baronnies Bagneres	1
 finess:650787807	domicile	SAAD ADMR Campan	ADMR Campan	Av du General Leclerc	65710	Campan	43.01614	0.17790	05 62 91 74 37		31440799000014
 finess:650787914	domicile	SAAD ADMR Riviere Basse	ADMR Riviere Basse	126 Pl de la Liberation	65700	Maubourguet	43.46885	0.03377	05 62 96 36 75		31495397700027
 finess:650788052	domicile	Service d'Auxiliaire de Vie de Rabastens	ADMR de Rabastens	17 Av des Pyrenees	65140	Rabastens de Bigorre	43.38658	0.15008	05 62 96 57 26		32817151700035
-finess:650788110	domicile	Saas du Val d'Adour	CH Tarbes Lourdes	16 Av des Acacias	65503	Vic en Bigorre Cedex	43.38255	0.04535	05 62 33 78 88		26650018000143
+finess:650788110	domicile	Saas du Val d'Adour	CH Tarbes Lourdes	16 Av des Acacias	65503	Vic en Bigorre	43.38255	0.04535	05 62 33 78 88		26650018000143
 finess:650788250	handicap_adultes	ESAT du Plateau a Lannemezan	Epas 65	644 Rte de Toulouse	65300	Lannemezan	43.11902	0.41212	05 62 98 07 07		20006733800091
 finess:650788425	domicile	Saas  ADMR de Loures Barousse	Fd des Associations ADMR des Hautes-Py	1 Av de Luchon	65370	Loures Barousse	43.02115	0.60982	05 62 99 27 23		35328508300021
 finess:650788565	hopital	Unite de Soins de Longue Duree Hopitaux Lannemezan	Hopitaux de Lannemezan	644 Rte de Toulouse	65300	Lannemezan	43.11902	0.41212	05 62 99 55 55		26650009900129

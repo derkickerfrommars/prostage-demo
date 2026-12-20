@@ -1,6 +1,6 @@
 finess:570000109	hopital	Centre de Readaptation Specialise Saint Luc - Niderviller	Crs Saint Luc	Rte de Dabo	57565	Niderviller	48.70276	7.12312	03 87 24 55 00		26570008800023
-finess:570000117	hopital	Centre Hospitalier de Sarrebourg - Hôpital St Nicolas	CH de Sarrebourg	25 Av du General de Gaulle	57402	Sarrebourg Cedex	48.73051	7.05093	03 87 23 24 25		26570313200018
-finess:570000182	handicap_enfants	Institut Medico-Educatif les Jonquilles	GCSMS les 3s	77 Rte de Verdun	57401	Sarrebourg Cedex	48.74107	7.03387	03 87 24 50 60		51867626700132
+finess:570000117	hopital	Centre Hospitalier de Sarrebourg - Hôpital St Nicolas	CH de Sarrebourg	25 Av du General de Gaulle	57402	Sarrebourg	48.73051	7.05093	03 87 23 24 25		26570313200018
+finess:570000182	handicap_enfants	Institut Medico-Educatif les Jonquilles	GCSMS les 3s	77 Rte de Verdun	57401	Sarrebourg	48.74107	7.03387	03 87 24 50 60		51867626700132
 finess:570000232	protection	Maison d'Enfants a Caractere Social de Lettenbach	Fondation Vincent de Paul	Lettenbach	57560	St Quirin	48.62454	7.10235	03 87 03 69 70		43842088700020
 finess:570000380	hopital	Centre de Readaptation Specialise Saint Luc - Abreschviller	Crs Saint Luc	8 R du Moulin de France	57560	Abreschviller	48.62991	7.11849	03 87 23 38 00		26570008800015
 finess:570000885	hopital	Centre Hospitalier de Lorquin	CH de Lorquin	5 R du General de Gaulle	57790	Lorquin	48.67336	7.00380	03 87 23 14 15		26570009600018
@@ -42,20 +42,20 @@ finess:570030569	handicap_adultes	Foyer d'Accueil Polyvalent Artemis	GCSMS les 3
 finess:570031096	domicile	SAD Amapa	Ohsmose	2 R de la Division Lelerc	57400	Sarrebourg	48.73262	7.05907			
 finess:570031906	hopital	Hopital de Jour Personnes Agees	CH de Lorquin	40 R de Bellevue	57400	Sarrebourg	48.74363	7.07302			26570009600414
 finess:570032169	domicile	SAD Habitat Inclusif Residence les Myosotis	GCSMS les 3s	42 Av de France	57400	Sarrebourg	48.73505	7.04649			
-finess:670000025	hopital	Hopital Civil / Nouvel Hopital Civil	Hopitaux Universitaires de Strasbourg	1 Pl de l'Hopital	67091	Strasbourg Cedex	48.57725	7.74899	03 88 11 67 68		26670057400012
-finess:670000041	hopital	Hopital la Grafenbourg	Hopital la Grafenbourg	7 R Alexandre Millerand	67171	Brumath Cedex	48.72883	7.72024	03 90 29 16 00		26670006100010
+finess:670000025	hopital	Hopital Civil / Nouvel Hopital Civil	Hopitaux Universitaires de Strasbourg	1 Pl de l'Hopital	67091	Strasbourg	48.57725	7.74899	03 88 11 67 68		26670057400012
+finess:670000041	hopital	Hopital la Grafenbourg	Hopital la Grafenbourg	7 R Alexandre Millerand	67171	Brumath	48.72883	7.72024	03 90 29 16 00		26670006100010
 finess:670000058	hopital	Etablissement Public de Sante Alsace-Nord Brumath	Epsan	141 Av de Strasbourg	67170	Brumath	48.71555	7.70655	03 88 64 61 00	direction@ch-epsan.fr	26670602700015
-finess:670000157	hopital	Centre Hospitalier de Haguenau	Centre Hospitalier de Haguenau	64 Av du Professeur Rene Leriche	67504	Haguenau Cedex	48.79859	7.77911	03 88 06 33 33		26670011100013
-finess:670000165	hopital	Centre Hospitalier Sainte-Catherine de Saverne	CH Sainte Catherine de Saverne	19 Cote de Saverne	67703	Saverne Cedex	48.74720	7.35147	03 88 71 67 67		26670022800015
+finess:670000157	hopital	Centre Hospitalier de Haguenau	Centre Hospitalier de Haguenau	64 Av du Professeur Rene Leriche	67504	Haguenau	48.79859	7.77911	03 88 06 33 33		26670011100013
+finess:670000165	hopital	Centre Hospitalier Sainte-Catherine de Saverne	CH Sainte Catherine de Saverne	19 Cote de Saverne	67703	Saverne	48.74720	7.35147	03 88 71 67 67		26670022800015
 finess:670000215	hopital	Hopital du Neuenberg	Fondation de la Maison du Diaconat	38 R du Pasteur Herrmann	67340	Ingwiller	48.87184	7.48360	03 88 71 70 00		77895055000054
-finess:670000249	hopital	Centre SSR en Addictologie Chateau Walk	Fondation de la Maison du Diaconat	40 R du Depute  Hallez	67503	Haguenau Cedex	48.79388	7.76827	03 88 05 47 20		77895055000104
-finess:670000306	hopital	Centre Hospitalier Départemental de Bischwiller	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller Cedex	48.75957	7.85625	03 88 80 22 22		26670004600011
+finess:670000249	hopital	Centre SSR en Addictologie Chateau Walk	Fondation de la Maison du Diaconat	40 R du Depute  Hallez	67503	Haguenau	48.79388	7.76827	03 88 05 47 20		77895055000104
+finess:670000306	hopital	Centre Hospitalier Départemental de Bischwiller	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller	48.75957	7.85625	03 88 80 22 22		26670004600011
 finess:670000348	hopital	Hopital Local de Molsheim	CH de Molsheim Portes de Rosheim	5 Cour des Chartreux	67120	Molsheim	48.54261	7.48947	03 88 49 70 70		26670015200017
 finess:670000371	hopital	Hopital Local de Rosheim	CH de Molsheim Portes de Rosheim	14 Rue du Général de Gaulle	67560	Rosheim	48.49484	7.46284	03 88 50 40 50		26670015200082
-finess:670000397	hopital	Centre Hospitalier de Selestat	Groupe Hospitalier Selestat Obernai	23 Av Louis Pasteur	67606	Selestat Cedex	48.26263	7.43461	03 88 57 55 55		20005564800022
-finess:670000405	hopital	Nouvel Hopital d'Obernai	Groupe Hospitalier Selestat Obernai	3 Av du Maire Gillmann	67211	Obernai Cedex	48.45530	7.48814	03 88 95 14 00		20005564800089
+finess:670000397	hopital	Centre Hospitalier de Selestat	Groupe Hospitalier Selestat Obernai	23 Av Louis Pasteur	67606	Selestat	48.26263	7.43461	03 88 57 55 55		20005564800022
+finess:670000405	hopital	Nouvel Hopital d'Obernai	Groupe Hospitalier Selestat Obernai	3 Av du Maire Gillmann	67211	Obernai	48.45530	7.48814	03 88 95 14 00		20005564800089
 finess:670000413	hopital	Centre Hospitalier Erstein Ville (Chev)	Centre Hospitalier Erstein Ville(Chev)	12 R Brulee	67150	Erstein	48.42194	7.66052	03 88 64 66 46	direction@hl-erstein.fr	26670010300010
-finess:670000603	hopital	Centre Hospitalier d'Erstein	Centre Hospitalier d'Erstein	13 Rte de Krafft	67152	Erstein Cedex	48.42829	7.68324	03 90 64 20 00		26670031900012
+finess:670000603	hopital	Centre Hospitalier d'Erstein	Centre Hospitalier d'Erstein	13 Rte de Krafft	67152	Erstein	48.42829	7.68324	03 90 64 20 00		26670031900012
 finess:670002146	handicap_adultes	ESAT Anne Cmaire Staubes	Apedi Alsace	12 R Clemenceau	67300	Schiltigheim	48.61217	7.73080	03 88 18 54 00		32091524200202
 finess:670002278	hopital	Clinique du Ried	SAS Emeis Cliniques	1 R du Chateau d'Angleterre	67300	Schiltigheim	48.62228	7.77162	03 88 20 84 20		30116075000321
 finess:670002559	handicap_enfants	Sce Education Speciale et Soins a Domicile le Rosier Blanc	Apedi Alsace	1 R Ruth	67700	Saverne	48.73741	7.36408	03 88 91 25 15		32091524200392
@@ -74,7 +74,7 @@ finess:670004001	handicap_adultes	Foyer d'Accueil Specialise Résidence Tuilerie
 finess:670004589	domicile	SSIAD de la Croix Rouge Francaise de Drulingen	Croix Rouge Francaise	2 All des Hetres	67320	Drulingen	48.86969	7.19107	03 88 00 61 03		77567227235302
 finess:670004969	handicap_enfants	SESSAD du Piemont des Vosges	Federation Charite Caritas Alsace	20 Rte de l'Ecospace	67120	Molsheim	48.53220	7.50452	03 88 95 24 99		
 finess:670005057	handicap_adultes	Foyer d'Accueil Specialise la Licorne	Apedi Alsace	18 R de Haguenau	67700	Saverne	48.73981	7.37784	03 88 02 19 09		
-finess:670005149	domicile	SSIAD de l'Hopital la Grafenbourg de Brumath	Hopital la Grafenbourg	7 R Alexandre Millerand	67171	Brumath Cedex	48.72883	7.72024	03 90 29 17 54		26670006100044
+finess:670005149	domicile	SSIAD de l'Hopital la Grafenbourg de Brumath	Hopital la Grafenbourg	7 R Alexandre Millerand	67171	Brumath	48.72883	7.72024	03 90 29 17 54		26670006100044
 finess:670005198	domicile	SSIAD Abrapa Mundolsheim	Abrapa	12 R Berlioz	67550	Vendenheim	48.66686	7.70930	03 88 69 32 57		77564206900642
 finess:670005248	domicile	SSIAD Abrapa Selestat	Abrapa	6 Rte de Bergheim	67600	Selestat	48.25563	7.43656	03 88 92 08 82		77564206900576
 finess:670005768	handicap_adultes	Foyer d'Accueil Medicalise Résidence du Hochberg	Aph des Vosges du Nord	1 R du Chateau Teusch	67290	Wingen sur Moder	48.92745	7.36203	03 88 89 88 54		77877202000062
@@ -83,7 +83,7 @@ finess:670006048	jour	Accueil de Jour Personnes Agées	Association Ajpa	8 R du V
 finess:670006089	handicap_adultes	Etablissements et Services d'Aide par le Travail	APEI Centre Alsace	1 R du Tabac	67600	Selestat	48.25684	7.45196	03 90 56 90 38		33149835200078
 finess:670006113	handicap_adultes	FAM APEI Chatenois - FAM le Chataigner et FAM le Charme	APEI Centre Alsace	13 R des Moulins	67730	Chatenois	48.28096	7.39820	03 88 58 33 50	fam@apeicentrealsace.fr	33149835200060
 finess:670006162	handicap_adultes	Foyer d'Hebergement Travail et Esperance	Apedi Alsace	139 Rte d'Oberhausbergen	67200	Strasbourg	48.59466	7.71016	03 88 28 83 28		
-finess:670006170	handicap_adultes	Structure d'Accueil de Jour Specialisé	Apedi Alsace	10 R Desaix	67451	Mundolsheim Cedex	48.63227	7.71640	03 90 22 63 05		
+finess:670006170	handicap_adultes	Structure d'Accueil de Jour Specialisé	Apedi Alsace	10 R Desaix	67451	Mundolsheim	48.63227	7.71640	03 90 22 63 05		
 finess:670006279	ehpad	EHPAD Paul Bertololy	Groupe Sos Seniors	15 Lotissement Eichholz	67510	Lembach	48.99717	7.78862	03 88 94 21 05		77561815000467
 finess:670006329	domicile	SSIAD de l'Hopital Local de Molsheim	CH de Molsheim Portes de Rosheim	5 Cour des Chartreux	67120	Molsheim	48.54261	7.48947	03 88 49 71 90		26670015200058
 finess:670006428	ehpad	EHPAD les Mélèzes	Groupe Sos Seniors	22 R du Schurmfeld	67100	Strasbourg	48.56948	7.76143	03 88 44 92 00		77561815000558
@@ -111,12 +111,12 @@ finess:670010818	protection	Maison d'Enfants a Caractere Social Saint Francois d
 finess:670010958	handicap_enfants	Sce Educ Specialise Soins a Domicile Ried Nord Bischwiller	Fondation Protestante Sonnenhof	5 R de la Garnison	67240	Bischwiller	48.77796	7.85221	03 88 80 23 50		77873521700235
 finess:670011089	domicile	SAAD ADMR des Vallees	ADMR des Vallees	2 Av Louis Pasteur	67600	Selestat	48.26293	7.44043	03 88 57 17 96		48773164800027
 finess:670011758	ehpad	EHPAD Residence de l'Alumnat	CCAS de Scherwiller	4 R de l'Alumnat	67750	Scherwiller	48.28569	7.42462	03 88 82 50 00		26670112700026
-finess:670011949	handicap_adultes	FAM pour Personnes Handicapees Vieillissantes	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller Cedex	48.75957	7.85625	03 88 80 22 22		26670004600094
+finess:670011949	handicap_adultes	FAM pour Personnes Handicapees Vieillissantes	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller	48.75957	7.85625	03 88 80 22 22		26670004600094
 finess:670012269	handicap_adultes	Structure d'Activites de Jour et d'Hebergement Aapei Stbg	Apedi Alsace	5 R Jean Monnet	67300	Schiltigheim	48.60640	7.76055	03 88 83 14 09		32091524200236
 finess:670012749	ehpad	EHPAD de Woerth	CH Intercommunal de la Lauter	1 R des Aulnes	67360	Woerth	48.94060	7.74884	03 88 05 22 30		26670058200122
 finess:670013044	handicap_adultes	Foyer d'Hebergement de Diemeringen	Aapeai de l'Alsace Bossue	93 Grand'Rue	67430	Diemeringen	48.94469	7.18621	03 88 00 01 08		78015448000039
 finess:670013051	handicap_enfants	Centre d'Action Medico-Sociale Precoce de Haguenau	APF France Handicap	63 Rte de Marienthal	67500	Haguenau	48.80062	7.80090	03 88 05 48 55		77568873205938
-finess:670013093	handicap_adultes	ESAT de Harthouse	Centre de Harthouse	All des Peintres	67504	Haguenau Cedex	48.78729	7.74012	03 88 90 77 00		26670067300038
+finess:670013093	handicap_adultes	ESAT de Harthouse	Centre de Harthouse	All des Peintres	67504	Haguenau	48.78729	7.74012	03 88 90 77 00		26670067300038
 finess:670013184	domicile	SSIAD de la Croix Rouge Francaise de Saint Pierre	Croix Rouge Francaise	32 R Principale	67140	St Pierre	48.38632	7.47240	03 88 08 59 85		77567227237001
 finess:670013192	handicap_adultes	Foyer d'Hebergement Sarepta	Association Sarepta	4 R Luther	67120	Dorlisheim	48.52639	7.49074	03 88 47 94 30		77874403700038
 finess:670013259	jour	Accueil de Jour Abrapa Oberhausbergen	Abrapa	2 R de Reutenbourg	67205	Oberhausbergen	48.60234	7.70351	03 88 27 25 79		77564206900907
@@ -134,9 +134,9 @@ finess:670013879	handicap_adultes	FAM Personnes Handicapees Vieillissantes Armee
 finess:670013937	handicap_adultes	Foyer Nouveaux Horizons Erstein	Ass Nouveaux Horizons Pays Erstein	10 R Rene Cassin	67150	Erstein	48.42081	7.64637	03 88 59 88 90		39846840500046
 finess:670013945	domicile	SSIAD Abrapa  Bischheim	Abrapa	1 R Jean Monnet	67300	Schiltigheim	48.60683	7.76120	03 88 83 14 33		77564206900824
 finess:670013978	handicap_enfants	Sifas Schiltigheilm - Section Autistes	Apedi Alsace	17 R Kellermann	67300	Schiltigheim	48.60833	7.73305	03 88 81 43 77		32091524200194
-finess:670014034	handicap_adultes	FAM de Harthouse	Centre de Harthouse	All des Peintres	67504	Haguenau Cedex	48.78729	7.74012	03 88 90 77 00		26670067300053
+finess:670014034	handicap_adultes	FAM de Harthouse	Centre de Harthouse	All des Peintres	67504	Haguenau	48.78729	7.74012	03 88 90 77 00		26670067300053
 finess:670014059	handicap_adultes	Etablissement et Service d'Aide par le Travail	Fed Aveugles Alsace Lorraine Grand Est	27 R de la 1ere Armee	67000	Strasbourg	48.57701	7.75209	03 90 22 56 03		77564139200102
-finess:670014109	handicap_adultes	Maison d'Accueil Specialisee les Pleiades	Epsan	141 Av de Strasbourg	67173	Brumath Cedex	48.71555	7.70655	03 88 64 61 00		26670602700684
+finess:670014109	handicap_adultes	Maison d'Accueil Specialisee les Pleiades	Epsan	141 Av de Strasbourg	67173	Brumath	48.71555	7.70655	03 88 64 61 00		26670602700684
 finess:670014190	domicile	SSIAD de Diemeringen	Ass Intercommunale Soins Malades	13 R des Remparts	67430	Diemeringen	48.94117	7.18634	03 88 00 41 25		
 finess:670014257	handicap_adultes	FAM Residence de la Foret	ADAPEI Papillons Blancs d'Alsace	21 R des Chevreuils	67120	Duttlenheim	48.53332	7.56332	03 88 48 21 40		77564261400389
 finess:670014273	hopital	Hopital de Jour Lingolsheim 67 G11 CH Erstein	Centre Hospitalier d'Erstein	161 R du Marechal Foch	67380	Lingolsheim	48.55238	7.67363			26670031900137
@@ -154,11 +154,11 @@ finess:670015072	handicap_adultes	FAM  Phv  le Castel	APEI Centre Alsace	5 R de 
 finess:670015098	protection	Maison d'Enfants Louise de Marillac	Fondation Vincent de Paul	47 R des Malteries	67300	Schiltigheim	48.60386	7.74285	03 88 62 88 50		43842088700228
 finess:670015114	protection	Accueil Parents J- Enfants S-Odile	Federation Charite Caritas Alsace	8 R Arc en Ciel	67000	Strasbourg	48.58387	7.75460	03 88 15 02 60		77564204400173
 finess:670015122	protection	Accueil Jeunes Majeurs	Federation Charite Caritas Alsace	8 R de l'Arc en Ciel	67000	Strasbourg	48.58387	7.75460	03 88 15 02 60		77564204400173
-finess:670015148	ehpad	EHPAD du Centre Hospitalier d'Erstein	Centre Hospitalier d'Erstein	13 Rte de Krafft	67152	Erstein Cedex	48.42829	7.68324	03 90 64 20 00		26670031900210
+finess:670015148	ehpad	EHPAD du Centre Hospitalier d'Erstein	Centre Hospitalier d'Erstein	13 Rte de Krafft	67152	Erstein	48.42829	7.68324	03 90 64 20 00		26670031900210
 finess:670015155	ehpad	EHPAD Residence Docteur Moritz de Val de Moder	EHPAD les Trois Collines	2 Rte de Strasbourg	67350	Val de Moder	48.84311	7.61292	03 90 55 45 35		26670005300066
 finess:670015239	handicap_enfants	Service d'Education Speciale et de Soins a Domicile Selestat	Etablissement Arc-en-Ciel	9 R de la 1ere Armee Francaise	67600	Selestat	48.25920	7.45409	03 88 82 60 20		26670069900025
 finess:670015270	hopital	Hopital de Jour Obernai 67 G11 CH Erstein	Centre Hospitalier d'Erstein	3 Av du Maire Gillmann	67210	Obernai	48.45530	7.48814	03 88 47 03 50		26670031900285
-finess:670015296	ehpad	EHPAD Residence de l'Aar	SA Emeis - Siege Social	1 R du Chateau d'Angleterre	67302	Schiltigheim Cedex	48.62228	7.77162	03 88 20 84 20	direction.laar@orpea.net	40125156601343
+finess:670015296	ehpad	EHPAD Residence de l'Aar	SA Emeis - Siege Social	1 R du Chateau d'Angleterre	67302	Schiltigheim	48.62228	7.77162	03 88 20 84 20	direction.laar@orpea.net	40125156601343
 finess:670015338	handicap_adultes	Maison d'Accueil Specialisee Arsea Strasbourg	Association Arsea	137 R de la Ganzau	67100	Strasbourg	48.53234	7.76179	03 88 22 83 50		77564183000762
 finess:670015809	handicap_enfants	CAMSP Aph Saverne / Ingwiller	Aph des Vosges du Nord	2 R de l'Artisanat	67700	Saverne	48.74421	7.37087	03 88 02 03 06		77877202000153
 finess:670015817	handicap_adultes	FAM Gustave Stricker	Fondation Protestante Sonnenhof	22 R d'Oberhoffen	67240	Bischwiller	48.76994	7.86633	03 88 80 24 20		77873521700334
@@ -255,7 +255,7 @@ finess:670020239	domicile	SAAD Une Aide pour Vous - Millepatte	Une Aide pour Vou
 finess:670020254	domicile	SAAD Une Aide Chaque Jour - Millepatte	Une Aide Chaque Jour - Millepatte	51 R de Rathsamhausen	67100	Strasbourg	48.56600	7.76028	09 81 34 72 59		78929727200021
 finess:670020270	domicile	SAAD Millepatte	Millepatte	16 R de Strasbourg	67230	Benfeld	48.37300	7.59452	03 88 74 08 51		48285538400053
 finess:670020296	domicile	SAAD Aid'Adomi	Aid'Adomi	2 R Principale	67440	Dimbsthal	48.67345	7.36008	03 88 70 32 67		49219725600018
-finess:670020312	domicile	SAAD Sport Initiative et Loisir Bleu	Association Siel Bleu	42 R de la Krutenau	67038	Strasbourg Cedex 2	48.58052	7.75727	03 88 32 48 39		41538198700056
+finess:670020312	domicile	SAAD Sport Initiative et Loisir Bleu	Association Siel Bleu	42 R de la Krutenau	67038	Strasbourg	48.58052	7.75727	03 88 32 48 39		41538198700056
 finess:670020353	domicile	Service Autonomie Aide Amelis Domicile Services Strasbourg	SAS Amelis Domicile Services	12 Rue du Faubourg-de-Pierre	67000	Strasbourg	48.58755	7.74636	03 88 32 03 68	agence.strasbourg@amelis.com	48120950000646
 finess:670020379	domicile	SAAD Ovelia le Jardin des Deux Rives	Ovelia Nord Est	12 All des Chuchotements	67000	Strasbourg	48.57123	7.79830	03 67 07 93 93		80184171900017
 finess:670020387	hopital	Epsan Site Hopital de la Robertsau	Epsan	21 R David Richard	67000	Strasbourg	48.60158	7.78861			
@@ -318,10 +318,10 @@ finess:670023241	handicap_enfants	Institut Medico-Educatif Accueil de Jour Mont 
 finess:670023274	domicile	Service Autonomie Aide Domitys la Licorne	SARL Domitys Est	14 R du Zornhoff	67700	Saverne	48.74406	7.36846	03 67 38 10 00		75018463200214
 finess:670023407	protection	La Maisonnee	Association Foyer Notre-Dame	29 R de Salm	67200	Strasbourg	48.56485	7.71047			
 finess:670023423	handicap_enfants	Dispositif d'Auto Regulation	Association Adele de Glaubitz	11 Rue d'Argenton	67100	Strasbourg	48.55072	7.76997			
-finess:670023431	protection	Vers l'Insertion et l'Autonomie	Association Foyer Notre-Dame	21 R du Dome	67061	Strasbourg Cedex	48.58296	7.75084			
+finess:670023431	protection	Vers l'Insertion et l'Autonomie	Association Foyer Notre-Dame	21 R du Dome	67061	Strasbourg	48.58296	7.75084			
 finess:670023480	domicile	Service Autonomie Aide Mallaurie Aide a Domicile	Dietrich Mallaurie	11 Av du General de Gaulle	67270	Hochfelden	48.75961	7.57101	03 69 37 50 08		81964823900013
-finess:670023498	handicap_adultes	Maison d'Accueil Specialisee les Cigales	Ass Reg Aide Handicapes Moteurs	116 R de la Ganzau	67089	Strasbourg Cedex 1	48.53518	7.75905			77885932200191
-finess:670023571	handicap_adultes	Fas le Colibri	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller Cedex	48.75957	7.85625			26670004600052
+finess:670023498	handicap_adultes	Maison d'Accueil Specialisee les Cigales	Ass Reg Aide Handicapes Moteurs	116 R de la Ganzau	67089	Strasbourg	48.53518	7.75905			77885932200191
+finess:670023571	handicap_adultes	Fas le Colibri	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller	48.75957	7.85625			26670004600052
 finess:670023712	handicap_enfants	Unite d'Enseignement Maternelle Autisme	ADAPEI Papillons Blancs d'Alsace	8 R de l'Alumnat	67750	Scherwiller	48.28623	7.42428			
 finess:670023720	handicap_enfants	Dispositif d'Auto Regulation	ADAPEI Papillons Blancs d'Alsace	9 Av du 23 Novembre	67300	Schiltigheim	48.60898	7.73163			
 finess:670023738	handicap_enfants	Unite d'Enseignement Maternelle Autisme	ADAPEI Papillons Blancs d'Alsace	6 R Langevin	67200	Strasbourg	48.60366	7.71561			
@@ -336,22 +336,22 @@ finess:670024009	residence	Residence Abrapa Selestat	Abrapa	8 R de la Manufactur
 finess:670024017	residence	Residence Autonomie Terre Rouge	Groupe Sos Seniors	36 R du 19 Novembre	67700	Saverne	48.74140	7.35363	06 70 20 54 95		77561815001291
 finess:670024074	domicile	SAD Vitalliance Strasbourg Centre	SAS Vitalliance	4 R de Sarrelouis	67000	Strasbourg	48.58891	7.73810	03 67 95 00 05		45105338303450
 finess:670024116	domicile	SAD Vitalliance Selestat	SAS Vitalliance	1 All Georges Charpak	67600	Selestat	48.25479	7.43234	03 52 15 12 98		45105338303377
-finess:670780113	hopital	Centre Medico-Chirurgical et Obstetrical	Hopitaux Universitaires de Strasbourg	19 R Louis Pasteur	67303	Schiltigheim Cedex	48.60067	7.75133	03 88 62 83 00		26670057400459
-finess:670780121	hopital	Institut Universitaire de Readaptation Clemenceau Strasbourg	Ugecam Alsace	45 Bd Clemenceau	67082	Strasbourg Cedex	48.59217	7.75455	03 88 21 15 00		42481025700024
-finess:670780170	hopital	Clinique de l'Orangerie	SA Clinique de l'Orangerie	29 All de la Robertsau	67010	Strasbourg Cedex	48.58799	7.76493	03 88 56 74 00		57850044900017
-finess:670780188	hopital	Clinique Sainte-Barbe du Groupe Hospitalier Saint-Vincent	Fondation Vincent de Paul	29 R du Faubourg National	67083	Strasbourg Cedex	48.58220	7.73554	03 88 21 70 00		43842088700061
-finess:670780212	hopital	Clinique Sainte-Anne du Groupe Hospitalier Saint-Vincent	Fondation Vincent de Paul	182 Rte de la Wantzenau	67085	Strasbourg Cedex	48.61514	7.78673	03 88 45 81 81		43842088700079
+finess:670780113	hopital	Centre Medico-Chirurgical et Obstetrical	Hopitaux Universitaires de Strasbourg	19 R Louis Pasteur	67303	Schiltigheim	48.60067	7.75133	03 88 62 83 00		26670057400459
+finess:670780121	hopital	Institut Universitaire de Readaptation Clemenceau Strasbourg	Ugecam Alsace	45 Bd Clemenceau	67082	Strasbourg	48.59217	7.75455	03 88 21 15 00		42481025700024
+finess:670780170	hopital	Clinique de l'Orangerie	SA Clinique de l'Orangerie	29 All de la Robertsau	67010	Strasbourg	48.58799	7.76493	03 88 56 74 00		57850044900017
+finess:670780188	hopital	Clinique Sainte-Barbe du Groupe Hospitalier Saint-Vincent	Fondation Vincent de Paul	29 R du Faubourg National	67083	Strasbourg	48.58220	7.73554	03 88 21 70 00		43842088700061
+finess:670780212	hopital	Clinique Sainte-Anne du Groupe Hospitalier Saint-Vincent	Fondation Vincent de Paul	182 Rte de la Wantzenau	67085	Strasbourg	48.61514	7.78673	03 88 45 81 81		43842088700079
 finess:670780238	protection	Etablissement Educatif et Pedagogique Chateau d'Angleterre	Association Arsea	R du Chateau d'Angleterre	67800	Bischheim	48.63101	7.79871	03 88 31 10 29		77564183000200
-finess:670780246	ehpad	EHPAD Saint Charles Schiltigheim	Fondation Vincent de Paul	31 R Saint Charles	67303	Schiltigheim Cedex	48.60500	7.73943	03 88 62 12 12		43842088700103
+finess:670780246	ehpad	EHPAD Saint Charles Schiltigheim	Fondation Vincent de Paul	31 R Saint Charles	67303	Schiltigheim	48.60500	7.73943	03 88 62 12 12		43842088700103
 finess:670780261	handicap_enfants	Ies le Bruckhof	Inst Prot Enf Defic Auditifs Bruckhof	7 R de Soultz	67100	Strasbourg	48.56814	7.77807	03 88 44 24 99		77886335700019
 finess:670780279	handicap_enfants	Centre Auguste Jacoutot - Institut pour Deficients Auditifs	Association Adele de Glaubitz	80 Rte de Neuhof	67100	Strasbourg	48.54480	7.76559	03 88 65 80 00	site.neuhof@glaubitz.fr	38449328400028
 finess:670780287	handicap_enfants	IME Eurometropole Arsea Site Roethig	Association Arsea	12 R Scharrach	67200	Strasbourg	48.56400	7.71072	03 88 30 12 69		77564183000143
 finess:670780295	handicap_enfants	IME Eurometropole Arsea Site Ganzau	Association Arsea	118 Rte de la Ganzau	67100	Strasbourg	48.53449	7.75933	03 88 39 44 48		77564183000150
 finess:670780311	handicap_enfants	IME Arsea Eurometropole Simone Veil	Association Arsea	32 R Maria Callas	67380	Lingolsheim	48.55977	7.70046	03 88 78 28 43		77564183000853
 finess:670780329	handicap_enfants	Institut Therapeutique les Mouettes Strasbourg	Fondation Vincent de Paul	46 R de Gerstheim	67100	Strasbourg	48.56879	7.78026	03 88 61 35 86		43842088700277
-finess:670780378	hopital	Clinique Saint-François	Fondation Saint François	1 R Colome	67502	Haguenau Cedex	48.81946	7.78831	03 88 90 70 70		31112778100111
-finess:670780386	hopital	Clinique Sainte-Odile	Clinique Sainte-Odile Elsan	6 R des Premontres	67501	Haguenau Cedex	48.81874	7.79274	03 88 63 48 48		32728689400024
-finess:670780444	handicap_enfants	Institut Medico-Educatif Sonnenhof Louise Scheppler	Fondation Protestante Sonnenhof	22 R d'Oberhoffen	67242	Bischwiller Cedex	48.76994	7.86633	03 88 80 23 00		77873521700326
+finess:670780378	hopital	Clinique Saint-François	Fondation Saint François	1 R Colome	67502	Haguenau	48.81946	7.78831	03 88 90 70 70		31112778100111
+finess:670780386	hopital	Clinique Sainte-Odile	Clinique Sainte-Odile Elsan	6 R des Premontres	67501	Haguenau	48.81874	7.79274	03 88 63 48 48		32728689400024
+finess:670780444	handicap_enfants	Institut Medico-Educatif Sonnenhof Louise Scheppler	Fondation Protestante Sonnenhof	22 R d'Oberhoffen	67242	Bischwiller	48.76994	7.86633	03 88 80 23 00		77873521700326
 finess:670780469	handicap_enfants	Institut Medico Educatif le Rosier Blanc	Apedi Alsace	1 R Ruth	67700	Saverne	48.73741	7.36408	03 88 91 25 15		32091524200392
 finess:670780477	handicap_enfants	Institut Medico Pedagogique les Glycines a Haguenau	Association Arsea	19 R du Marechal Joffre	67500	Haguenau	48.81780	7.78454	03 88 73 31 40		77564183000192
 finess:670780501	hopital	Centre de Soins de Suite et de Réadap en Addicto Marienbronn	Federation Charite Caritas Alsace	Marienbronn	67250	Lobsann	48.97258	7.82256	03 88 05 68 40	cssra.marienbronn@federationcaritasalsace.org	77564204400058
@@ -371,7 +371,7 @@ finess:670780782	ehpad	EHPAD Elisa	Fondation Elisa	12 Rte de Lyon	67118	Geispols
 finess:670780808	handicap_enfants	Institut Educatif Therapeutique et Pedagogique le Willerhof	Fondation Providence de Ribeauville	65 R d'Ebersmunster	67600	Hilsenheim	48.28831	7.55739	03 88 85 40 12		53329492200117
 finess:670780840	handicap_enfants	Impro du Ried Site Huttenheim	Federation Charite Caritas Alsace	1 R Louis Wiedemann	67230	Huttenheim	48.36215	7.58645	03 88 74 41 92		77564204400108
 finess:670780907	handicap_enfants	Institut Educatif Therapeutique et Pedagogique les Tilleuls	Federation Charite Caritas Alsace	48 R Principale	67310	Scharrachbergheim Irmstett	48.59315	7.49180	03 88 50 69 50		77564204400090
-finess:670780915	hopital	Centre de Réadaptation Fonctionnelle de Schirmeck	Ugecam Alsace	32 R de l'Ancien Sanatorium	67133	Schirmeck Cedex	48.48670	7.21680	03 88 49 62 62		42481025700032
+finess:670780915	hopital	Centre de Réadaptation Fonctionnelle de Schirmeck	Ugecam Alsace	32 R de l'Ancien Sanatorium	67133	Schirmeck	48.48670	7.21680	03 88 49 62 62		42481025700032
 finess:670780949	protection	Maison d'Enfants a Caractere Social le Freihof	Fondation le Refuge le Freihof	45 R des Vignerons	67520	Wangen	48.61831	7.46718	03 88 87 74 11		77887544300013
 finess:670780980	protection	Foyer Departemental de l'Enfance de Strasbourg	Collectivite Europeenne d'Alsace	44 R Stephanie	67100	Strasbourg	48.52793	7.76852	03 68 33 86 86		20009433200067
 finess:670780998	ehpad	EHPAD Maison de Retraite du Stift	Maison de Retraite du Stift	5 All Sainte Famille	67520	Marlenheim	48.62079	7.48749	03 88 04 10 10		26670028500031
@@ -381,23 +381,23 @@ finess:670781053	ehpad	EHPAD du Vignoble - Site de Dambach la Ville	EHPAD du Vig
 finess:670781061	ehpad	EHPAD du Vignoble	EHPAD du Vignoble	1 R de l'Hopital	67680	Epfig	48.36057	7.46429	03 88 85 50 54		26670008700015
 finess:670781079	ehpad	EHPAD le Schauenburg de Hochfelden	EHPAD les Trois Collines	3 R de l'Hopital	67270	Hochfelden	48.75969	7.56910	03 88 91 98 58		26670005300082
 finess:670781087	ehpad	EHPAD Residence du Parc	Fondation Vincent de Paul	145 R du Parc	67130	Schirmeck	48.47933	7.21947	03 88 97 00 54	secretariatschirmeck@orange.fr	43842088700327
-finess:670781129	hopital	Institut Universitaire de Readaptation Clemenceau Illkirch	Ugecam Alsace	10 Av Achille Baumann	67403	Illkirch Cedex	48.53726	7.72283	03 88 55 20 00		42481025700081
+finess:670781129	hopital	Institut Universitaire de Readaptation Clemenceau Illkirch	Ugecam Alsace	10 Av Achille Baumann	67403	Illkirch	48.53726	7.72283	03 88 55 20 00		42481025700081
 finess:670781145	handicap_adultes	Foyer d'Accueil Medicalise de l'Institut des Aveugles Still	Association Adele de Glaubitz	25 Grand Rue	67190	Still	48.54989	7.40445	03 88 48 79 00		38449328400044
-finess:670781665	handicap_enfants	Institut Education Motrice les Soleils	Ass Reg Aide Handicapes Moteurs	116 R de la Ganzau	67089	Strasbourg Cedex 1	48.53518	7.75905	03 88 65 85 00		77885932200035
+finess:670781665	handicap_enfants	Institut Education Motrice les Soleils	Ass Reg Aide Handicapes Moteurs	116 R de la Ganzau	67089	Strasbourg	48.53518	7.75905	03 88 65 85 00		77885932200035
 finess:670781673	handicap_enfants	Centre Louis Braille Strasbourg	Association Adele de Glaubitz	80 Rte du Neuhof	67100	Strasbourg	48.54480	7.76559	03 88 65 80 00		38449328400028
 finess:670781723	ehpad	EHPAD Bethlehem	Association Emmaus-Diaconesses	15 Rte d'Oberhausbergen	67200	Strasbourg	48.59182	7.71850	03 88 27 01 71		41787687700073
-finess:670782085	ehpad	EHPAD  Salem	Ass Dispens Protestant Paroisse Barr	7 R de l'Eglise	67142	Barr Cedex	48.40916	7.44852	03 88 58 55 30		77872885700013
+finess:670782085	ehpad	EHPAD  Salem	Ass Dispens Protestant Paroisse Barr	7 R de l'Eglise	67142	Barr	48.40916	7.44852	03 88 58 55 30		77872885700013
 finess:670782895	protection	Etablissement Protestant pour Enfants le Neuhof	Ass et Prot Enfants le Neuhof	83 Rte d'Altenheim	67100	Strasbourg	48.53708	7.77062	03 88 39 68 63		77885943900011
-finess:670782937	handicap_enfants	Institut Medico Professionnel  de Harthouse	Centre de Harthouse	All des Peintres	67504	Haguenau Cedex	48.78729	7.74012	03 88 90 77 00		26670067300012
+finess:670782937	handicap_enfants	Institut Medico Professionnel  de Harthouse	Centre de Harthouse	All des Peintres	67504	Haguenau	48.78729	7.74012	03 88 90 77 00		26670067300012
 finess:670783133	hopital	Hopital de la Robertsau / Pavillon Schutzenberger	Hopitaux Universitaires de Strasbourg	83 R Himmerich	67000	Strasbourg	48.60176	7.79129	03 88 11 55 11		26670057400079
 finess:670783216	ehpad	EHPAD Sarepta de Dorlisheim	Association Sarepta	4 R Luther	67120	Dorlisheim	48.52639	7.49074	03 88 47 94 30		77874403700012
 finess:670783232	handicap_enfants	Institut Medico Educatif Arc en Ciel	Etablissement Arc-en-Ciel	25 Av Louis Pasteur	67600	Selestat	48.26334	7.43221	03 88 85 07 30		26670069900017
 finess:670783273	hopital	Hopital de Hautepierre	Hopitaux Universitaires de Strasbourg	1 Av Moliere	67200	Strasbourg	48.59273	7.70724	03 88 11 67 68		26670057400095
 finess:670783331	ehpad	EHPAD du Giessen	EHPAD du Giessen	3 R de Breitenau	67220	Ville	48.34058	7.30008	03 88 57 10 65		26670027700020
-finess:670784420	ehpad	EHPAD les Maisons du Dr Oberkirch - Pole Geriatrique	Groupe Hospitalier Selestat Obernai	23 Av Louis Pasteur	67606	Selestat Cedex	48.26263	7.43461	03 88 57 55 55		20005564800048
+finess:670784420	ehpad	EHPAD les Maisons du Dr Oberkirch - Pole Geriatrique	Groupe Hospitalier Selestat Obernai	23 Av Louis Pasteur	67606	Selestat	48.26263	7.43461	03 88 57 55 55		20005564800048
 finess:670784453	protection	Foyer d'Enfants la Providence	Fondation Providence de Ribeauville	7 R de Muttersholtz	67600	Hilsenheim	48.28504	7.56053	03 88 85 40 16		53329492200133
 finess:670784479	ehpad	EHPAD les Tilleuls de Jeanne	Fondation Partage et Vie	4 R Monseigneur Hoch	67200	Strasbourg	48.57623	7.69880	03 88 29 22 64		43997564001671
-finess:670784495	handicap_adultes	Etablissements et Services d'Aide par le Travail	Fondation Protestante Sonnenhof	22 R d'Oberhoffen	67242	Bischwiller Cedex	48.76994	7.86633	03 88 80 23 23		77873521700029
+finess:670784495	handicap_adultes	Etablissements et Services d'Aide par le Travail	Fondation Protestante Sonnenhof	22 R d'Oberhoffen	67242	Bischwiller	48.76994	7.86633	03 88 80 23 23		77873521700029
 finess:670784511	protection	Institution Saint-Joseph	Association Adele de Glaubitz	3 Rte de la Federation	67100	Strasbourg	48.56298	7.74682	03 88 39 04 58		38449328400119
 finess:670784594	handicap_adultes	ESAT APF Illkirch	APF France Handicap	32 R de l'Industrie	67400	Illkirch Graffenstaden	48.53130	7.73187	03 88 66 99 97	esat.illkirch@apf.asso.fr	77568873212686
 finess:670784602	handicap_adultes	ESAT de la Ganzau	Association Arsea	129 R de la Ganzau	67100	Strasbourg	48.53388	7.76061	03 88 79 72 00		77564183000234
@@ -414,14 +414,14 @@ finess:670787852	ehpad	EHPAD Abrapa Koenigshoffen	Abrapa	25 R de l'Engelbreit	67
 finess:670787860	ehpad	EHPAD Abrapa Illkirch	Abrapa	100 Rte d'Eschau	67400	Illkirch Graffenstaden	48.49585	7.71754	03 88 64 02 22		77564206900725
 finess:670787878	ehpad	EHPAD Caritas	Federation Charite Caritas Alsace	21 R Horace	67200	Strasbourg	48.58268	7.69882	03 88 30 27 00		77564204400066
 finess:670787886	residence	Maison de Retraite Saint Leon	Assoc Maison de Retraite Saint Leon	8 R du Canal	67120	Wolxheim	48.56672	7.49986	03 88 47 89 30		50151562100016
-finess:670787894	ehpad	EHPAD Emmaus Koenigshoffen	Association Emmaus-Diaconesses	33 R de la Tour	67087	Strasbourg Cedex 2	48.57801	7.71530	03 90 20 44 88		41787687700024
+finess:670787894	ehpad	EHPAD Emmaus Koenigshoffen	Association Emmaus-Diaconesses	33 R de la Tour	67087	Strasbourg	48.57801	7.71530	03 90 20 44 88		41787687700024
 finess:670787902	handicap_enfants	Ssesd Arahm Illkirch	Ass Reg Aide Handicapes Moteurs	69 Rte du Rhin	67400	Illkirch Graffenstaden	48.53139	7.73303	03 90 40 30 15		77885932200118
 finess:670787910	protection	Foyer d'Action Educative le Relais Bischheim	Association le Relais	1 R du Canal	67800	Bischheim	48.61631	7.75646	03 88 33 20 04		77873344400013
 finess:670787936	protection	Etab.Clair Foyer Strasbourg	Association du Home Protestant	2 R Alfred Picard	67000	Strasbourg	48.57599	7.73790	03 88 36 03 17		48843764100035
 finess:670787969	protection	Foyer de l'Adolescent a Illkirch-Graffenstaden	Fondation de la Maison du Diaconat	114 Rte de Lyon	67400	Illkirch Graffenstaden	48.53167	7.71407	03 88 66 38 50		77895055000120
 finess:670790104	ehpad	Hus EHPAD Bois Fleuri & Unite les Myosotis	Hopitaux Universitaires de Strasbourg	60 R Melanie	67000	Strasbourg	48.60312	7.79005	03 88 11 55 11		26670057400129
 finess:670790112	ehpad	EHPAD Abrapa Stephanie	Abrapa	9 R des Ifs	67100	Strasbourg	48.52643	7.76969	03 88 30 05 04		77564206900741
-finess:670790138	protection	Foyer de la Jeunesse Charles Frey	Foyer Charles Frey	1 Pl Henri Will	67027	Strasbourg Cedex 1	48.56107	7.76007	03 88 44 96 44		26670066500018
+finess:670790138	protection	Foyer de la Jeunesse Charles Frey	Foyer Charles Frey	1 Pl Henri Will	67027	Strasbourg	48.56107	7.76007	03 88 44 96 44		26670066500018
 finess:670790161	hopital	Hopital de l'Elsau	Hopitaux Universitaires de Strasbourg	15 R Cranach	67200	Strasbourg	48.56527	7.71746	03 88 11 59 00		26670057400186
 finess:670790179	hopital	Hus / Centre de Soins Dentaires	Hopitaux Universitaires de Strasbourg	1 Pl de l'Hopital	67000	Strasbourg	48.57725	7.74899	03 90 24 39 01		26670057400202
 finess:670790963	residence	Residence pour Personnes Agees de la Krutenau a Strasbourg	Abrapa	47 R de Zurich	67000	Strasbourg	48.57978	7.75852	03 88 36 27 25		77564206900329
@@ -430,18 +430,18 @@ finess:670791003	residence	Residence pour Personnes Agees Strasbourg / les Halle
 finess:670791011	residence	Residence pour Personnes Agees Charles Huck	CCAS de Bischheim	40 R Nationale	67800	Bischheim	48.61620	7.75590	03 88 33 34 57		26670052500022
 finess:670791045	residence	Residence pour Personnes Agees Docteur Germaine Bord	Abrapa	11 R Saint Guillaume	67000	Strasbourg	48.58219	7.75805	03 88 35 16 93		77564206900303
 finess:670791235	handicap_adultes	Centre d'Accueil pour Adultes Handicapes Mentaux	Association Arsea	133 Rte de la Ganzau	67100	Strasbourg	48.53312	7.76118	03 88 40 04 48		77564183000317
-finess:670791243	handicap_adultes	ESAT Travail et Esperance	Apedi Alsace	10 R Desaix	67451	Mundolsheim Cedex	48.63227	7.71640	03 88 20 92 93		32091524200376
+finess:670791243	handicap_adultes	ESAT Travail et Esperance	Apedi Alsace	10 R Desaix	67451	Mundolsheim	48.63227	7.71640	03 88 20 92 93		32091524200376
 finess:670791250	handicap_adultes	ESAT Route Nouvelle Alsace	Association Route Nouvelle Alsace	34 Rte de la Federation	67100	Strasbourg	48.56353	7.74298	03 88 79 09 40		32286696300034
 finess:670791276	ehpad	EHPAD Bartischgut	Association Bartischgut	7 R Bartisch	67100	Strasbourg	48.55071	7.73890	03 88 79 14 90		49425175400011
 finess:670791284	ehpad	EHPAD Missions Africaines	Assoc Mdr Missions Africaines	32 R Principale	67140	St Pierre	48.38632	7.47240	03 88 58 54 00		41900313200018
-finess:670791292	handicap_adultes	ESAT de Selestat	ADAPEI Papillons Blancs d'Alsace	6 R de Bergheim	67603	Selestat Cedex	48.25490	7.43599	03 88 82 12 22		77564261400363
+finess:670791292	handicap_adultes	ESAT de Selestat	ADAPEI Papillons Blancs d'Alsace	6 R de Bergheim	67603	Selestat	48.25490	7.43599	03 88 82 12 22		77564261400363
 finess:670791300	handicap_adultes	Foyer les Trois Tilleuls	Fondation Protestante Sonnenhof	6 R des Trois Tilleuls	67240	Oberhoffen sur Moder	48.77887	7.86686	03 88 80 23 90		77873521700045
-finess:670791359	handicap_adultes	Fas les Magnolias	Centre Hospitalier Départemental	24 Rte de Strasbourg	67242	Bischwiller Cedex	48.76086	7.85683	03 88 06 27 27		26670004600169
+finess:670791359	handicap_adultes	Fas les Magnolias	Centre Hospitalier Départemental	24 Rte de Strasbourg	67242	Bischwiller	48.76086	7.85683	03 88 06 27 27		26670004600169
 finess:670791375	hopital	Hopital de Jour Strasbourg  67 G08 Epsan	Epsan	5 R de Koenigshoffen	67000	Strasbourg	48.57903	7.72997	03 88 23 02 94		26670602700080
 finess:670791383	hopital	Hopital de Jour Schiltigheim 67 G07 Epsan	Epsan	1 R de Wissembourg	67300	Schiltigheim	48.60778	7.74812	03 88 83 67 36		26670602700098
-finess:670791623	handicap_enfants	Institut Therapeut. Educ. & Pedagogique Saint Charles	Fondation Vincent de Paul	47 R des Malteries	67304	Schiltigheim Cedex	48.60386	7.74285	03 88 62 27 15		43842088700046
+finess:670791623	handicap_enfants	Institut Therapeut. Educ. & Pedagogique Saint Charles	Fondation Vincent de Paul	47 R des Malteries	67304	Schiltigheim	48.60386	7.74285	03 88 62 27 15		43842088700046
 finess:670791664	handicap_adultes	Maison d'Accueil Oberkirch a la Robertsau	APF France Handicap	7 R de l'Ill	67000	Strasbourg	48.61133	7.78062	03 88 31 47 24		77568873202802
-finess:670791706	domicile	Service de Soins Infirmiers a Domicile de Bischwiller	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller Cedex	48.75957	7.85625	03 88 80 22 22		26670004600045
+finess:670791706	domicile	Service de Soins Infirmiers a Domicile de Bischwiller	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller	48.75957	7.85625	03 88 80 22 22		26670004600045
 finess:670792068	hopital	Hopital de Jour Saverne 67 G02 Epsan	Epsan	16 Grand'Rue	67700	Saverne	48.74311	7.35936	03 88 71 28 63		26670602700106
 finess:670792076	hopital	Hopital de Jour Haguenau 67 G03 Epsan	Epsan	1 R du Chateau	67500	Haguenau	48.81578	7.78814	03 88 73 23 93		26670602700114
 finess:670792084	hopital	Hopital de Jour Haguenau les Marmousets B 67 I02 Epsan	Epsan	12 R de l'Aqueduc	67500	Haguenau	48.81040	7.77989	03 88 93 10 23		26670602700122
@@ -452,7 +452,7 @@ finess:670792167	handicap_adultes	Foyer d'Hebergement Travail et Esperance	Apedi
 finess:670792738	residence	Foyer Residence pour Personnes Agees de Benfeld	CCAS de Benfeld	1 R de la Digue	67230	Benfeld	48.36666	7.59529	03 88 74 49 41		26670040000028
 finess:670792837	handicap_adultes	Foyer d'Accueil Specialise de l'Association Arahm	Ass Reg Aide Handicapes Moteurs	30 Route du Neuhof	67400	Illkirch-Graffenstaden	48.53876	7.73955	03 88 66 89 40	secretariat@aipahm.fr	77885932200217
 finess:670792936	domicile	SAAD Aide et Intervention a Domicile	Ass Aide et Intervention a Domicile	46 R Jean Jaures	67300	Schiltigheim	48.60383	7.73820	03 88 33 01 46		77881311300017
-finess:670792977	ehpad	EHPAD du Centre Hospitalier de Saverne	CH Sainte Catherine de Saverne	19 Cote de Saverne	67703	Saverne Cedex	48.74720	7.35147	03 88 71 67 67		26670022800049
+finess:670792977	ehpad	EHPAD du Centre Hospitalier de Saverne	CH Sainte Catherine de Saverne	19 Cote de Saverne	67703	Saverne	48.74720	7.35147	03 88 71 67 67		26670022800049
 finess:670792985	hopital	Centre de Planification du Centre Hospitalier de Saverne	CH Sainte Catherine de Saverne	19 Cote de Saverne	67700	Saverne	48.74720	7.35147	03 88 71 65 17		26670022800056
 finess:670793009	hopital	Hopital de Jour pour Personnes Agees Molsheim 67 G06 Epsan	Epsan	20 R du General Leclerc	67120	Molsheim	48.54034	7.48973	03 88 38 75 31		26670602700148
 finess:670793017	hopital	Hopital de Jour Saverne la Ribambelle 67 I02 Epsan	Epsan	6 R Edmond About	67700	Saverne	48.74602	7.35401	03 88 01 86 08		26670602700460
@@ -465,20 +465,20 @@ finess:670793371	ehpad	EHPAD Sans Souci	Epios	9 R de l'Ecole	67118	Geispolsheim	
 finess:670793520	hopital	Hopital de Jour Illkirch 67 G10 CH Erstein	Centre Hospitalier d'Erstein	2 R des Jardins	67400	Illkirch Graffenstaden	48.53140	7.71860	03 88 67 01 11		26670031900046
 finess:670793546	hopital	Hopital de Jour Selestat 67 G12 CH Erstein	Centre Hospitalier d'Erstein	11 Av de la Liberte	67600	Selestat	48.25842	7.45002	03 88 92 97 17		26670031900194
 finess:670793579	ehpad	EHPAD du Centre Hospitalier de Haguenau	Centre Hospitalier de Haguenau	1 R du Chateau	67500	Haguenau	48.81578	7.78814	03 88 06 33 33		26670011100054
-finess:670793587	hopital	Soins de Longue Duree du Centre Hospitalier de Haguenau	Centre Hospitalier de Haguenau	64 Av du Professeur Rene Leriche	67504	Haguenau Cedex	48.79859	7.77911	03 88 06 33 33		26670011100070
-finess:670793595	hopital	Centre de Planification Familiale du CH de Haguenau	Centre Hospitalier de Haguenau	64 Av du Professeur Rene Leriche	67504	Haguenau Cedex	48.79859	7.77911	03 88 06 33 33		26670011100088
-finess:670793603	hopital	USLD la Maison du Dr Oberkirch - Pole Geriatrique	Groupe Hospitalier Selestat Obernai	23 Av Louis Pasteur	67606	Selestat Cedex	48.26263	7.43461	03 88 57 55 55		20005564800030
-finess:670793652	ehpad	EHPAD les Berges de l'Ehn	Groupe Hospitalier Selestat Obernai	1 Rem Monseigneur Caspar	67211	Obernai Cedex	48.46311	7.48061	03 88 95 14 18		20005564800097
-finess:670793660	ehpad	EHPAD Marcel Krieg	EHPAD Marcel Krieg	11 Av du Dr Marcel Krieg	67142	Barr Cedex	48.40664	7.45496	03 88 08 92 00		26670001200021
-finess:670793686	ehpad	EHPAD Residence de l'Illmatt  Benfeld	Residence et Clos de l'Illmatt Benfeld	1 R de l'Hopital	67231	Benfeld Cedex	48.36881	7.59531	03 88 74 41 00		20000207900016
+finess:670793587	hopital	Soins de Longue Duree du Centre Hospitalier de Haguenau	Centre Hospitalier de Haguenau	64 Av du Professeur Rene Leriche	67504	Haguenau	48.79859	7.77911	03 88 06 33 33		26670011100070
+finess:670793595	hopital	Centre de Planification Familiale du CH de Haguenau	Centre Hospitalier de Haguenau	64 Av du Professeur Rene Leriche	67504	Haguenau	48.79859	7.77911	03 88 06 33 33		26670011100088
+finess:670793603	hopital	USLD la Maison du Dr Oberkirch - Pole Geriatrique	Groupe Hospitalier Selestat Obernai	23 Av Louis Pasteur	67606	Selestat	48.26263	7.43461	03 88 57 55 55		20005564800030
+finess:670793652	ehpad	EHPAD les Berges de l'Ehn	Groupe Hospitalier Selestat Obernai	1 Rem Monseigneur Caspar	67211	Obernai	48.46311	7.48061	03 88 95 14 18		20005564800097
+finess:670793660	ehpad	EHPAD Marcel Krieg	EHPAD Marcel Krieg	11 Av du Dr Marcel Krieg	67142	Barr	48.40664	7.45496	03 88 08 92 00		26670001200021
+finess:670793686	ehpad	EHPAD Residence de l'Illmatt  Benfeld	Residence et Clos de l'Illmatt Benfeld	1 R de l'Hopital	67231	Benfeld	48.36881	7.59531	03 88 74 41 00		20000207900016
 finess:670793694	ehpad	EHPAD Hanau-Lichtenberg de Bouxwiller	EHPAD les Trois Collines	3 R du Canal	67330	Bouxwiller	48.82453	7.48312	03 88 71 54 54		26670005300025
-finess:670793702	ehpad	EHPAD de l'Hopital la Grafenbourg	Hopital la Grafenbourg	7 R Alexandre Millerand	67171	Brumath Cedex	48.72883	7.72024	03 90 29 16 00		26670006100028
+finess:670793702	ehpad	EHPAD de l'Hopital la Grafenbourg	Hopital la Grafenbourg	7 R Alexandre Millerand	67171	Brumath	48.72883	7.72024	03 90 29 16 00		26670006100028
 finess:670793710	ehpad	EHPAD les Jardins d'Irmengard CH Erstein Ville	Centre Hospitalier Erstein Ville(Chev)	12 R Brulee	67150	Erstein	48.42194	7.66052	03 88 64 66 46		26670010300028
 finess:670793728	ehpad	EHPAD Residence le Ried Marckolsheim	EHPAD Residence le Ried	18 R de Franche Comte	67390	Marckolsheim	48.16347	7.53970	03 88 58 63 63		20000197200039
 finess:670793736	ehpad	EHPAD de l'Hopital Local de Molsheim	CH de Molsheim Portes de Rosheim	5 Cour des Chartreux	67120	Molsheim	48.54261	7.48947	03 88 49 70 70		26670015200025
 finess:670793751	ehpad	EHPAD de l'Hopital Local de Rosheim	CH de Molsheim Portes de Rosheim	14 R du General de Gaulle	67560	Rosheim	48.49484	7.46284	03 88 50 40 50		26670015200090
 finess:670793769	ehpad	EHPAD Sarre-Union	EHPAD de Sarre-Union	23 R du Marechal Foch	67260	Sarre Union	48.94142	7.08491	03 88 01 13 13		26670021000021
-finess:670793777	ehpad	EHPAD Residence de la Mossig	Residence de la Mossig	4 R de l'Hopital	67318	Wasselonne Cedex	48.63721	7.43847	03 88 59 12 59		26670029300027
+finess:670793777	ehpad	EHPAD Residence de la Mossig	Residence de la Mossig	4 R de l'Hopital	67318	Wasselonne	48.63721	7.43847	03 88 59 12 59		26670029300027
 finess:670793785	ehpad	EHPAD Marquaire de Mutzig	EHPAD de Mutzig	7 R de l'Hopital	67190	Mutzig	48.53981	7.45912	03 88 38 13 76		26670016000028
 finess:670793843	handicap_adultes	Foyer d'Accueil Specialise pour Femmes Jeanne Marie	Association Adele de Glaubitz	14 Che du Guirbaden	67190	Grendelbruch	48.49470	7.33258	03 88 49 64 64		38449328400341
 finess:670793850	handicap_adultes	Foyer d'Accueil Specialise pour Aveugles	Association Adele de Glaubitz	25 Grand Rue	67190	Still	48.54989	7.40445	03 88 48 79 00		38449328400044
@@ -490,16 +490,16 @@ finess:670793900	domicile	SAAD APF	APF France Handicap	36 R des Petites Fermes	6
 finess:670793926	residence	Residence pour Personnes Agees Strasbourg / Mathis	Abrapa	7 R du Bouclier	67000	Strasbourg	48.58097	7.74400	03 88 32 51 79		77564206900311
 finess:670794361	ehpad	EHPAD Bethesda Arc en Ciel	Association Diaconat Bethesda	1 R General Ducrot	67000	Strasbourg	48.59217	7.76216	03 88 23 80 00	direction-aec@diaconat-bethesda.fr	77564174900061
 finess:670794395	ehpad	EHPAD du Neuenberg	Fondation de la Maison du Diaconat	38 R du Pasteur Herrmann	67340	Ingwiller	48.87184	7.48360	03 88 71 70 00		77895055000054
-finess:670794460	hopital	Soins de Longue Duree du Centre Hospit Dept de Bischwiller	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller Cedex	48.75957	7.85625	03 88 80 22 22		26670004600078
-finess:670794478	ehpad	Residences Paul Kauss Ste Odile les Jardins d'Emeraude	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller Cedex	48.75957	7.85625	03 88 80 22 22		26670004600052
+finess:670794460	hopital	Soins de Longue Duree du Centre Hospit Dept de Bischwiller	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller	48.75957	7.85625	03 88 80 22 22		26670004600078
+finess:670794478	ehpad	Residences Paul Kauss Ste Odile les Jardins d'Emeraude	Centre Hospitalier Départemental	17 Rte de Strasbourg	67241	Bischwiller	48.75957	7.85625	03 88 80 22 22		26670004600052
 finess:670794486	handicap_enfants	Centre Raoul Clainchard	Association Adele de Glaubitz	80 Rte du Neuhof	67100	Strasbourg	48.54480	7.76559	03 88 65 80 00		38449328400028
 finess:670794510	ehpad	EHPAD Abrapa Saint Arbogast	Abrapa	3 Imp des Echasses	67000	Strasbourg	48.58359	7.75085	03 88 75 10 44		77564206900196
 finess:670794593	domicile	Sssiad Abrapa Strasbourg Sud	Abrapa	2 R de Bartish	67100	Strasbourg	48.55204	7.73898	03 88 79 13 40		77564206900394
 finess:670794635	ehpad	EHPAD Maison de Sante Amreso Bethel	Association Amreso-Bethel	18 R de la Victoire	67205	Oberhausbergen	48.60922	7.69032	03 88 56 18 99		31417315400027
 finess:670794668	handicap_adultes	Foyer Stricker	Fondation Protestante Sonnenhof	22 R d'Oberhoffen	67240	Bischwiller	48.76994	7.86633	03 88 80 23 00		77873521700052
-finess:670794676	handicap_adultes	Foyer du Centre de Harthouse	Centre de Harthouse	All des Peintres	67504	Haguenau Cedex	48.78729	7.74012	03 88 90 77 00		26670067300061
+finess:670794676	handicap_adultes	Foyer du Centre de Harthouse	Centre de Harthouse	All des Peintres	67504	Haguenau	48.78729	7.74012	03 88 90 77 00		26670067300061
 finess:670794684	handicap_adultes	ESAT de Haguenau	ADAPEI Papillons Blancs d'Alsace	77 Rte de Weitbruch	67500	Haguenau	48.80299	7.79127	03 88 73 97 73		77564261400371
-finess:670794882	hopital	USLD Hopital la Grafenbourg	Hopital la Grafenbourg	7 R Alexandre Millerand	67171	Brumath Cedex	48.72883	7.72024	03 90 29 16 00		26670006100036
+finess:670794882	hopital	USLD Hopital la Grafenbourg	Hopital la Grafenbourg	7 R Alexandre Millerand	67171	Brumath	48.72883	7.72024	03 90 29 16 00		26670006100036
 finess:670794916	hopital	Service Soins Longue Duree Hopital Local de Molsheim	CH de Molsheim Portes de Rosheim	5 Cour des Chartreux	67120	Molsheim	48.54261	7.48947	03 88 49 70 70		26670015200033
 finess:670795145	ehpad	EHPAD du Centre Medical de Saales	Ugecam Alsace	9 Rte du Centre Medical	67420	Saales	48.36127	7.10461	03 88 47 50 50		42481025700040
 finess:670795210	ehpad	EHPAD les Colombes	Association Gestion EHPAD les Colombes	50 R de la Ville	67460	Souffelweyersheim	48.62760	7.74871	03 88 33 98 89		25670203600029
@@ -509,7 +509,7 @@ finess:670795434	ehpad	EHPAD le Kachelofe	Association Kachelofe Meinau	44 R de l
 finess:670795467	ehpad	EHPAD Residence du Parc	Epios	5 R Alfred Kastler	67380	Lingolsheim	48.54848	7.68460	03 88 28 86 00		20009732700015
 finess:670795475	hopital	Soins de Longue Duree de l'Epsan Brumath	Epsan	141 Av de Strasbourg	67170	Brumath	48.71555	7.70655	03 88 64 61 00		26670602700221
 finess:670795525	ehpad	EHPAD Abrapa Reichshoffen	Abrapa	1 Pl de la Liberte	67110	Reichshoffen	48.93408	7.66572	03 88 05 89 99		77564206900170
-finess:670795558	domicile	Service Soins Infirmiers a Domicile du CH Haguenau	Centre Hospitalier de Haguenau	1 R du Chateau	67504	Haguenau Cedex	48.81578	7.78814	03 88 06 33 86		26670011100096
+finess:670795558	domicile	Service Soins Infirmiers a Domicile du CH Haguenau	Centre Hospitalier de Haguenau	1 R du Chateau	67504	Haguenau	48.81578	7.78814	03 88 06 33 86		26670011100096
 finess:670795574	hopital	Hopital de Jour Haguenau les Marmousets a 67 I02 Epsan	Epsan	38 R de l'Aqueduc	67500	Haguenau	48.80901	7.77649	03 88 93 68 29		26670602700171
 finess:670795590	ehpad	EHPAD Abrapa Montagne Verte	Abrapa	7 R du Docteur Nessmann	67200	Strasbourg	48.57208	7.72114	03 88 30 05 04		77564206900188
 finess:670795616	domicile	SSIAD Abrapa Saverne	Abrapa	41 R Saint Nicolas	67700	Saverne	48.73305	7.37300	03 88 91 82 44		77564206900766
@@ -518,7 +518,7 @@ finess:670795640	ehpad	EHPAD Im Laeusch	Association Aseapa	24 R de la Largue	670
 finess:670795657	handicap_adultes	FAM Résidence de la Grossmatt	ADAPEI Papillons Blancs d'Alsace	34 R Francois Mauriac	67800	Hoenheim	48.62415	7.76077	03 88 62 50 80		77564261400447
 finess:670795699	residence	Residence pour Personnes Agees de l'Abrapa a Haguenau	Abrapa	5 Pl d'Armes	67500	Haguenau	48.81475	7.78851	03 88 73 59 10		77564206900105
 finess:670795772	handicap_enfants	Sce Aide Education Speciale et Soins a Domicile le Tremplin	Apedi Alsace	2 R de Dettwiller	67200	Strasbourg	48.59550	7.72704	03 88 78 93 00		32091524200319
-finess:670795822	hopital	Soins de Longue Duree du Centre Hospitalier d'Erstein	Centre Hospitalier d'Erstein	13 Rte de Krafft	67152	Erstein Cedex	48.42829	7.68324	03 90 64 20 00		26670031900087
+finess:670795822	hopital	Soins de Longue Duree du Centre Hospitalier d'Erstein	Centre Hospitalier d'Erstein	13 Rte de Krafft	67152	Erstein	48.42829	7.68324	03 90 64 20 00		26670031900087
 finess:670795988	ehpad	EHPAD Maison d'Accueil du Kochersberg	Maison d'Accueil du Kochersberg	8 R des Seigneurs	67370	Willgottheim	48.67125	7.50982	03 88 04 03 33		20001678000013
 finess:670796200	handicap_adultes	Foyer Horizons	Fondation Protestante Sonnenhof	26 R des Charrons	67240	Bischwiller	48.76619	7.86093	03 88 80 23 89		77873521700060
 finess:670796218	handicap_adultes	Foyer Bodelschwingh	Fondation Protestante Sonnenhof	56 R Principale	67240	Oberhoffen sur Moder	48.78032	7.86539	03 88 80 23 69		77873521700078
@@ -528,13 +528,13 @@ finess:670796341	ehpad	EHPAD du Kirchberg	Ass Evangeliq Lutherienne Bienfaisance
 finess:670796366	ehpad	EHPAD et Accueil de Jour les Paquerettes	Fondation Partage et Vie	17 Che des Paquerettes	67300	Schiltigheim	48.59999	7.74995	03 88 33 14 13		43997564000707
 finess:670796374	ehpad	EHPAD les Aulnes	CH Intercommunal de la Lauter	27 R du Presbytere	67660	Betschdorf	48.89611	7.91262	03 88 54 11 11		26670058200130
 finess:670796408	ehpad	EHPAD la Roseliere	Hopital la Grafenbourg	1 R du Faubourg	67590	Schweighouse sur Moder	48.81926	7.74205	03 88 72 00 19		26670006100051
-finess:670796416	residence	Instance Coord Secteur Geronto Unite de Vie Eugene Lambling	Centre Hospitalier Départemental	7 R du Chateau	67241	Bischwiller Cedex	48.76851	7.86069	03 88 80 22 22		26670004600136
+finess:670796416	residence	Instance Coord Secteur Geronto Unite de Vie Eugene Lambling	Centre Hospitalier Départemental	7 R du Chateau	67241	Bischwiller	48.76851	7.86069	03 88 80 22 22		26670004600136
 finess:670796556	hopital	Hopital de Jour pour Personnes Agees Haguenau 67 G03 Epsan	Epsan	2 R Colome	67500	Haguenau	48.81970	7.78650	03 88 73 33 40		26670602700197
-finess:670796663	domicile	SSIAD Abrapa Sarre Union	Abrapa	22 R de Phalsbourg	67262	Sarre Union Cedex	48.93773	7.08782	03 88 00 12 96		
+finess:670796663	domicile	SSIAD Abrapa Sarre Union	Abrapa	22 R de Phalsbourg	67262	Sarre Union	48.93773	7.08782	03 88 00 12 96		
 finess:670796671	domicile	Service Soins Infirmiers Domicile Diaconat-Bethesda	Association Diaconat Bethesda	1 R du General Ducrot	67000	Strasbourg	48.59217	7.76216	03 90 23 80 10		77564174900103
 finess:670796739	domicile	Service Autonomie a Domicile Mixte Vivre Chez Moi Obernai	Association Vivre Chez Moi	20 Bd de l'Europe	67210	Obernai	48.46227	7.49434	03 88 30 32 69		37986907600057
 finess:670796838	ehpad	EHPAD la Voute Etoilee	SAS Brume d'Or	15 R du General Leclerc	67800	Bischheim	48.61326	7.75321	03 88 18 94 94		50143691900010
-finess:670796846	hopital	Centre de Planification Familiale du CH de Selestat	Groupe Hospitalier Selestat Obernai	23 Av Louis Pasteur	67604	Selestat Cedex	48.26263	7.43461	03 88 57 56 00		20005564800063
+finess:670796846	hopital	Centre de Planification Familiale du CH de Selestat	Groupe Hospitalier Selestat Obernai	23 Av Louis Pasteur	67604	Selestat	48.26263	7.43461	03 88 57 56 00		20005564800063
 finess:670796879	residence	Maison de Retraite de Plaine Plain'Vie	CCAS de Plaine	28 R du General Tabouis	67420	Plaine	48.41324	7.14796	03 88 47 22 43		26670073100026
 finess:670796895	ehpad	EHPAD KORIAN l'Air du Temps	L'Air du Temps Residence Strasbourg	3 R de la Baronne d'Oberkirch	67000	Strasbourg	48.59933	7.78805	03 88 45 80 45		35280608700024
 finess:670796929	domicile	Service Autonomie Aide et Soins Vivre Chez Moi	Association Vivre Chez Moi	180 Rte des Romains	67200	Strasbourg	48.57884	7.70044	03 88 30 32 69		37986907600024
@@ -550,10 +550,10 @@ finess:670797349	ehpad	EHPAD Saint Martin	CCAS d'Hilsenheim	8 R du Cygne	67600	H
 finess:670797380	domicile	Service Soins Infirmiers a Domicile Abrapa Erstein-Benfeld	Abrapa	35 R de la Digue	67230	Benfeld	48.36612	7.59375	03 88 98 23 11		77564206900691
 finess:670797497	handicap_enfants	Sce Insertion Formation Apprentissage Specialise Aapei	Apedi Alsace	20 R des Veaux	67800	Bischheim	48.61566	7.75824	03 88 81 43 77		32091524200194
 finess:670797604	ehpad	EHPAD Abrapa Neudorf	Abrapa	6 R Sainte-Agnes	67000	Strasbourg	48.56528	7.76122	03 88 44 02 02		77564206900204
-finess:670797612	handicap_adultes	Foyer Oberlin	Fondation Protestante Sonnenhof	22 R d'Oberhoffen	67242	Bischwiller Cedex	48.76994	7.86633	03 88 80 80 23		77873521700086
+finess:670797612	handicap_adultes	Foyer Oberlin	Fondation Protestante Sonnenhof	22 R d'Oberhoffen	67242	Bischwiller	48.76994	7.86633	03 88 80 80 23		77873521700086
 finess:670797687	handicap_adultes	MAS Catherine Zell - Site 3 Tilleuls	Fondation Protestante Sonnenhof	6 R des Trois Tilleuls	67240	Oberhoffen sur Moder	48.77887	7.86686	03 88 80 23 00		77873521700409
-finess:670797711	handicap_adultes	Foyer d'Accueil Medicalisé les Nereides Brumath	Epsan	141 Av de Strasbourg	67173	Brumath Cedex	48.71555	7.70655	03 88 64 61 00		26670602700320
-finess:670797729	hopital	USLD Clinique de l'Ill	SAS Emeis Cliniques	1 R du Chateau d'Angleterre	67302	Schiltigheim Cedex	48.62228	7.77162	03 88 20 84 20		30116075000776
+finess:670797711	handicap_adultes	Foyer d'Accueil Medicalisé les Nereides Brumath	Epsan	141 Av de Strasbourg	67173	Brumath	48.71555	7.70655	03 88 64 61 00		26670602700320
+finess:670797729	hopital	USLD Clinique de l'Ill	SAS Emeis Cliniques	1 R du Chateau d'Angleterre	67302	Schiltigheim	48.62228	7.77162	03 88 20 84 20		30116075000776
 finess:670797752	ehpad	EHPAD Soultzerland	Fondation Partage et Vie	48 R du Docteur Deutsch	67250	Soultz sous Forets	48.93849	7.88459	03 88 54 79 66		43997564000350
 finess:670797778	ehpad	EHPAD les Coquelicots	Asapa	12 R Paul Paray	67430	Diemeringen	48.93960	7.18982	03 88 89 36 07		40035646500023
 finess:670797919	ehpad	EHPAD les Hauts de la Zinsel	CCAS de Mertzwiller	11 R du Docteur Schweitzer	67580	Mertzwiller	48.86471	7.67533	03 88 90 47 47		26670078000023
@@ -569,7 +569,7 @@ finess:670798438	ehpad	EHPAD Abrapa Lutzelhouse	Abrapa	9 R de la Gare	67130	Lutz
 finess:670798636	hopital	Clinique Saint-Luc du Groupe Hospitalier Saint- Vincent	Fondation Vincent de Paul	10 R des Forges	67130	Schirmeck	48.48280	7.22395	03 88 47 41 41		43842088700111
 finess:670798677	handicap_adultes	Foyer d'Hebergement l'Ancienne Cour	APEI Centre Alsace	14 Pl du Marche aux Choux	67600	Selestat	48.25836	7.45637	03 88 58 04 80		33149835200052
 finess:670798800	ehpad	EHPAD l'Arc-en-Ciel	CCAS de Reichstett	2 R Frederic Chopin	67116	Reichstett	48.64679	7.74453	03 88 18 08 00		26670080600026
-finess:670799220	ehpad	Chdb - Maison de Retraite Maison des Aines	Centre Hospitalier Départemental	6 Rte de Strasbourg	67241	Bischwiller Cedex	48.76235	7.85787	03 88 80 22 22		26670004600060
+finess:670799220	ehpad	Chdb - Maison de Retraite Maison des Aines	Centre Hospitalier Départemental	6 Rte de Strasbourg	67241	Bischwiller	48.76235	7.85787	03 88 80 22 22		26670004600060
 finess:670799287	handicap_adultes	ESAT de Rothau	ADAPEI Papillons Blancs d'Alsace	R de la Renardiere	67570	Rothau	48.45542	7.20987	03 88 48 44 66		77564261400348
 finess:670799329	handicap_enfants	IME le Tremplin	Apedi Alsace	2 R de Dettwiller	67200	Strasbourg	48.59550	7.72704	03 88 78 93 00		32091524200293
 finess:670799444	handicap_adultes	Etablissements et Services d'Aide par le Travail Erstein	Ass Nouveaux Horizons Pays Erstein	R Ettore Bugatti	67150	Erstein	48.42160	7.63079	03 88 59 88 90		39846840500020
@@ -581,31 +581,31 @@ finess:670799691	hopital	Soins de Longue Duree Amreso Bethel Oberhausbergen	Asso
 finess:670799949	handicap_enfants	Unite d'Enseignement Elementaire Autisme	Association Arsea	139b Avenue de Colmar	67100	Strasbourg	48.56180	7.75299			
 finess:670799956	handicap_enfants	Dispositif d'Auto-Regulation Lycee Jean Rostand	Association Adele de Glaubitz	5 Rue Edmond Labbé	67000	Strasbourg	48.58226	7.76266			
 finess:670799998	domicile	Service Autonomie d'Aide Destia Selestat	Tenor	3 Rue Dorlan	67600	Sélestat	48.25809	7.45662	03 67 34 17 20	selestat@destia.fr	50121458900050
-finess:680000684	hopital	Centre Hospitalier Louis Pasteur/Hospice Civil	Hopitaux Civils de Colmar	39 Av de la Liberte	68024	Colmar Cedex	48.07685	7.33679	03 89 12 40 00		26680090300012
+finess:680000684	hopital	Centre Hospitalier Louis Pasteur/Hospice Civil	Hopitaux Civils de Colmar	39 Av de la Liberte	68024	Colmar	48.07685	7.33679	03 89 12 40 00		26680090300012
 finess:680000742	hopital	Hopital Intercommunal du Val d'Argent	Hopital Intercommunal du Val d'Argent	17 R Jean Jacques Bock	68160	Ste Marie aux Mines	48.24536	7.17503	03 89 22 42 22		26680200800018
 finess:680000783	hopital	Hopital Loewel de Munster	Centre Hospitalier de Munster	6 R du Moulin	68140	Munster	48.04346	7.13139	03 89 77 30 12		26680097800014
-finess:680000833	hopital	Hopital de Ribeauville	Hopital de Ribeauville	13 R du Chateau	68152	Ribeauville Cedex	48.19720	7.31626	03 89 73 52 00		26680031700015
+finess:680000833	hopital	Hopital de Ribeauville	Hopital de Ribeauville	13 R du Chateau	68152	Ribeauville	48.19720	7.31626	03 89 73 52 00		26680031700015
 finess:680000882	hopital	Clinique du Diaconat de Colmar	Fondation de la Maison du Diaconat	18 Rue Charles Sandherr	68000	Colmar	48.06595	7.34671	03 89 21 22 23		77895055000153
 finess:680000965	ehpad	EHPAD Résidence Medicalisée Canton Vert Phv le Bonhomme	Ems Intercom Canton Vert Orbey	33 R des Bruyeres	68650	Le Bonhomme	48.17112	7.11771	03 89 47 29 00		26680112500110
 finess:680001047	ehpad	EHPAD St Vincent Ste Croix aux Mines	Hopital Intercommunal du Val d'Argent	13 R de l'Hopital	68160	Ste Croix aux Mines	48.26151	7.22251	03 89 58 73 70		26680200800059
-finess:680001195	hopital	Hopital Albert Schweitzer	Fondation de la Maison du Diaconat	201 Av d'Alsace	68003	Colmar Cedex	48.06392	7.36428	03 89 21 28 00		77895055000146
-finess:680001245	hopital	Centre Medical le Parc	Hopitaux Civils de Colmar	46 R du Stauffen	68020	Colmar Cedex	48.08626	7.33567	03 89 12 40 00		26680090300111
+finess:680001195	hopital	Hopital Albert Schweitzer	Fondation de la Maison du Diaconat	201 Av d'Alsace	68003	Colmar	48.06392	7.36428	03 89 21 28 00		77895055000146
+finess:680001245	hopital	Centre Medical le Parc	Hopitaux Civils de Colmar	46 R du Stauffen	68020	Colmar	48.08626	7.33567	03 89 12 40 00		26680090300111
 finess:680001328	hopital	Ets de Soins Médicaux et de Réadaptation 3 Epis - Groupe VYV	VYV 3 Est	Square Marcel Riviere	68410	Ammerschwihr	48.10026	7.23129	03 89 73 54 00		77561553701086
 finess:680001369	handicap_enfants	ITEP la Forge	Federation Charite Caritas Alsace	2 R Principale	68920	Wintzenheim	48.06027	7.23273	03 89 78 06 06		77564204400140
 finess:680001377	handicap_enfants	Institut Medico Educatif Saint Joseph - Colmar	Association Adele de Glaubitz	1 Che de Sainte Croix	68000	Colmar	48.06106	7.35996	03 89 20 12 60		38449328400101
 finess:680001393	handicap_enfants	Institut Medico-Educatif Fond du Champ de la Croix Orbey	Assoc. le Champ de la Croix	Ld les Allagouttes	68370	Orbey	48.13863	7.18672	03 89 71 20 83		77564175600033
 finess:680001435	handicap_enfants	Arsea IME SESSAD Pays de Colmar	Association Arsea	27 R Golbery	68000	Colmar	48.08080	7.35535	03 89 41 01 82		77564183000549
 finess:680001443	handicap_enfants	IME Pays de Colmar Impro les Artisans	Association Arsea	4 R des Artisans	68000	Colmar	48.07896	7.36041	03 89 41 32 23		77564183000549
-finess:680001617	hopital	Maison d'Accueil du Diaconat de Colmar	Fondation de la Maison du Diaconat	18 R Sandherr	68025	Colmar Cedex	48.06612	7.34667	03 89 21 22 23		77895055000153
+finess:680001617	hopital	Maison d'Accueil du Diaconat de Colmar	Fondation de la Maison du Diaconat	18 R Sandherr	68025	Colmar	48.06612	7.34667	03 89 21 22 23		77895055000153
 finess:680002037	handicap_enfants	Institut Med-Educatif le Surcenord Orbey	Assoc. le Champ de la Croix	Ld Surcenord	68370	Orbey	48.14490	7.12949	03 89 71 23 38		77564175600033
 finess:680002086	ehpad	EHPAD Residence de la Weiss Ammerschwihr	Residence de la Weiss	7 R du  Tir	68770	Ammerschwihr	48.12437	7.28319	03 89 78 24 91	direction@residence-weiss.fr	26680208100023
 finess:680002144	ehpad	EHPAD les Magnolias	EHPAD les Magnolias	1 R Clemenceau	68920	Wintzenheim	48.07138	7.29527	03 89 27 04 06		26680025900019
-finess:680003019	ehpad	EHPAD du Centre Departemental de Repos et de Soins Colmar	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar Cedex	48.08648	7.33797	03 89 80 44 00		26680003600011
+finess:680003019	ehpad	EHPAD du Centre Departemental de Repos et de Soins Colmar	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar	48.08648	7.33797	03 89 80 44 00		26680003600011
 finess:680003027	protection	Centre Maternel Resonance	Association Resonance	76 Rte de Neuf-Brisach	68000	Colmar	48.07942	7.37122	03 89 27 04 01		77898667900018
 finess:680003050	ehpad	EHPAD Notre Dame des Apotres Colmar	Fondation de la Maison du Diaconat	34 R Bartholdi	68000	Colmar	48.07143	7.35927	03 89 24 03 09		77895055000203
 finess:680003076	ehpad	EHPAD Petit Chateau	Assoc Maison de Retraite Petit Chateau	32 R du Petit Chateau	68980	Beblenheim	48.15667	7.33324	03 89 47 90 11		77888723200016
 finess:680003084	ehpad	EHPAD Bethesda Caroline	Association Diaconat Bethesda	20 R de Lattre de Tassigny	68140	Munster	48.03918	7.14357	03 89 77 92 50		77564174900079
-finess:680003324	hopital	Soins de Longue Duree du Cdrs de Colmar	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar Cedex	48.08648	7.33797	03 89 80 44 00		26680003600045
+finess:680003324	hopital	Soins de Longue Duree du Cdrs de Colmar	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar	48.08648	7.33797	03 89 80 44 00		26680003600045
 finess:680003670	handicap_adultes	Maison d'Accueil Specialisee les Tournesols	Les Tournesols	R de la Republique	68160	Ste Marie aux Mines	48.24191	7.17554	03 89 58 34 34		26680109100064
 finess:680003878	handicap_adultes	Saj les Tournesols	Les Tournesols	1 R Fertrupt	68160	Ste Marie aux Mines	48.25153	7.19748	03 89 58 56 95		26680109100122
 finess:680004108	handicap_adultes	Fas Foyer Adultes Handicapes Graves les Tournesols	Les Tournesols	Pl du General de Gaulle	68160	Ste Marie aux Mines	48.24329	7.17701	03 89 58 30 70		26680109100023
@@ -615,10 +615,10 @@ finess:680004298	protection	Maison d Enfants a Caractere Social la Nichee Algols
 finess:680004413	ehpad	EHPAD le Foyer du Parc	Association Bienvenue Foyer du Parc	14 R Alfred Hartmann	68140	Munster	48.04124	7.14306	03 89 77 42 21		30469151200020
 finess:680004447	ehpad	EHPAD Home du Florimont Ingersheim	Fondation de la Maison du Diaconat	1 R de la Promenade	68040	Ingersheim	48.09550	7.30221	03 89 27 94 00		77895055000138
 finess:680004520	residence	EHPA Résidence Saint Gilles	Association Saint Gilles	2 R Saint Gilles	68000	Colmar	48.07066	7.33331	03 89 80 79 22		31543052000017
-finess:680004579	hopital	Centre pour Personnes Agees	Hopitaux Civils de Colmar	122 R du Logelbach	68025	Colmar Cedex	48.08285	7.33450	03 89 12 40 00		26680090300020
+finess:680004579	hopital	Centre pour Personnes Agees	Hopitaux Civils de Colmar	122 R du Logelbach	68025	Colmar	48.08285	7.33450	03 89 12 40 00		26680090300020
 finess:680004645	residence	Maison de Retraite Fondation Ostermann	Fondation Ostermann	2 R Jacques Preiss	68000	Colmar	48.07647	7.35160	03 89 41 20 22		77890537200018
 finess:680004678	protection	Cite de l Enfance Colmar	Collectivite Europeenne d'Alsace	7 R des Vignes	68000	Colmar	48.08493	7.34551	03 89 79 12 50		20009433200091
-finess:680004793	ehpad	Hcc Colmar  - EHPAD du Centre pour Personnes Agees	Hopitaux Civils de Colmar	122 R du Logelbach	68020	Colmar Cedex	48.08285	7.33450	03 89 12 40 00		26680090300129
+finess:680004793	ehpad	Hcc Colmar  - EHPAD du Centre pour Personnes Agees	Hopitaux Civils de Colmar	122 R du Logelbach	68020	Colmar	48.08285	7.33450	03 89 12 40 00		26680090300129
 finess:680004819	handicap_enfants	Institut Medico-Educatif de Sainte-Marie-aux-Mines	Les Tournesols	R de la Republique	68160	Ste Marie aux Mines	48.24191	7.17554	03 89 58 34 34		26680109100056
 finess:680005105	ehpad	EHPAD Maison Sainte Famille - Ribeauville	Fondation Providence de Ribeauville	11 R Neuve	68150	Ribeauville	48.19397	7.32388	03 89 73 49 00		53329492200158
 finess:680005162	residence	Residence Bartholdi Apalib	Apalib (Reseau Apa)	17 R Etroite	68000	Colmar	48.07990	7.36032	03 89 54 45 77		77895071700091
@@ -635,29 +635,29 @@ finess:680011301	ehpad	EHPAD Résidence Médicalisée Canton Vert Lapoutroie	Ems
 finess:680011335	ehpad	EHPAD du Centre Hospitalier de Munster	Centre Hospitalier de Munster	6 R du Moulin	68140	Munster	48.04346	7.13139	03 89 77 30 12		26680097800022
 finess:680011343	ehpad	EHPAD Residence Xavier Jourdain	Hop Intercom Ensisheim Neuf-Brisach	6 R Xavier Jourdain	68600	Neuf Brisach	48.01597	7.52723	03 89 72 55 90		26680005100069
 finess:680011350	ehpad	EHPAD Residence Medicalisée Canton Vert Orbey	Ems Intercom Canton Vert Orbey	231 Pairis	68370	Orbey	48.11735	7.12810	03 89 71 76 00		26680112500011
-finess:680011376	ehpad	EHPAD Hopital de Ribeauville	Hopital de Ribeauville	13 R du Chateau	68152	Ribeauville Cedex	48.19720	7.31626	03 89 73 52 00		26680031700023
+finess:680011376	ehpad	EHPAD Hopital de Ribeauville	Hopital de Ribeauville	13 R du Chateau	68152	Ribeauville	48.19720	7.31626	03 89 73 52 00		26680031700023
 finess:680011426	ehpad	EHPAD Hopital Intercommunal du Val d'Argent	Hopital Intercommunal du Val d'Argent	17 R Jean Jacques Bock	68160	Ste Marie aux Mines	48.24536	7.17503	03 89 22 42 22		26680200800034
 finess:680011434	ehpad	EHPAD du Brand Turckheim	EHPAD du Brand Turckheim	1 Imp Roesch	68230	Turckheim	48.08823	7.27752	03 89 27 75 00		26680026700020
 finess:680011590	domicile	Service de Soins Infirmiers a Domicile Liepvre	Apamad	62 Rue Clémenceau	68660	Lièpvre	48.27079	7.27939	03 89 58 73 83	ssiad@apa.asso.fr	50916848000101
 finess:680011822	handicap_adultes	Foyer pour Adultes Handicapes Graves d'Orbey	Association les Sources	236 Pairis	68370	Orbey	48.11548	7.12338	03 89 71 34 72		34259272200025
-finess:680011897	hopital	Long Sejour de l'Hopital de Ribeauville	Hopital de Ribeauville	13 R du Chateau	68152	Ribeauville Cedex	48.19720	7.31626	03 89 73 52 00		26680031700031
+finess:680011897	hopital	Long Sejour de l'Hopital de Ribeauville	Hopital de Ribeauville	13 R du Chateau	68152	Ribeauville	48.19720	7.31626	03 89 73 52 00		26680031700031
 finess:680012549	handicap_adultes	Lieu de Vie Arc en Ciel - Aubure	Assoc. Lieu de Vie Arc en Ciel	1 R de la Poste	68150	Aubure	48.19720	7.22184	03 89 73 93 70		34180338500010
 finess:680012846	handicap_adultes	ESAT Arsea - Site Eguisheim	Association Arsea	6 R de la 1ere Armee	68420	Eguisheim	48.04112	7.31294	03 89 41 76 36		77564183000820
 finess:680012853	handicap_enfants	Service de Soins et d'Education Specialisee a Domicile	Association Arsea	140 R du Logelbach	68000	Colmar	48.08450	7.32667	03 89 80 86 28		77564183000549
 finess:680012994	handicap_enfants	Service de Soins & d'Education Specialisee a Domicile Colmar	Ass Reg Aide Handicapes Moteurs	31 R de la Semm	68000	Colmar	48.06977	7.36699	03 89 29 29 39		77885932200126
 finess:680013000	handicap_adultes	ESAT Saint Andre - Ateliers du Steinkreuz	Association Adele de Glaubitz	23 R Denis Papin	68000	Colmar	48.10907	7.37446	03 89 27 90 04		38449328400390
 finess:680013182	domicile	SSIAD Ems Intercommunal du Canton Vert Orbey	Ems Intercom Canton Vert Orbey	231 Pairis	68370	Orbey	48.11735	7.12810	03 89 71 76 00		26680112500045
-finess:680013208	handicap_adultes	Relais Adelaide Foyer d'Heb.pour Hand.Trav. de Colmar	Association Adele de Glaubitz	1 Che de Sainte Croix	68010	Colmar Cedex	48.06106	7.35996	03 89 20 12 60		38449328400101
-finess:680013240	hopital	Long Sejour de la Maison d'Accueil du Diaconat de Colmar	Fondation de la Maison du Diaconat	18 R Sandherr	68025	Colmar Cedex	48.06612	7.34667	03 89 80 44 00		
+finess:680013208	handicap_adultes	Relais Adelaide Foyer d'Heb.pour Hand.Trav. de Colmar	Association Adele de Glaubitz	1 Che de Sainte Croix	68010	Colmar	48.06106	7.35996	03 89 20 12 60		38449328400101
+finess:680013240	hopital	Long Sejour de la Maison d'Accueil du Diaconat de Colmar	Fondation de la Maison du Diaconat	18 R Sandherr	68025	Colmar	48.06612	7.34667	03 89 80 44 00		
 finess:680013505	domicile	Service de Soins Infirmiers a Domicile Asad Ribeauville	Association Asad	3 R du Traminer	68150	Ribeauville	48.19137	7.33301	03 89 73 32 41		31498922900021
 finess:680013562	domicile	SSIAD Asad Colmar	Association Asad	43 R du Ladhof	68000	Colmar	48.08546	7.36701	03 89 24 59 98		31498922900021
 finess:680013844	domicile	Service de Soins Infirmiers a Domicile Munster	Centre Hospitalier de Munster	6 R du Moulin	68140	Munster	48.04346	7.13139	03 89 77 01 81		26680097800048
 finess:680014107	ehpad	EHPAD la Roselière	A.G.I.M.a.P.a.K.	4 R Jules Verne	68320	Kunheim	48.07731	7.53642	03 89 78 81 81		38823093000017
-finess:680014404	handicap_adultes	MAS Cdrs les Pins	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar Cedex	48.08648	7.33797	03 89 80 44 00		26680003600037
-finess:680014529	handicap_adultes	Cdrs Fas les Peupliers / les Erables	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar Cedex	48.08648	7.33797	03 89 80 44 00		26680003600086
-finess:680014768	handicap_adultes	Foyer d'Accueil Medicalise du Centre Depart. Repos et Soins	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar Cedex	48.08648	7.33797	03 89 80 44 00		26680003600078
-finess:680014818	domicile	Serv Soins Infirmiers a Domicile Cdrs	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar Cedex	48.08648	7.33797	03 89 80 44 00		26680003600060
-finess:680014859	ehpad	EHPAD du Diaconat Colmar	Fondation de la Maison du Diaconat	18 R Sandherr	68003	Colmar Cedex	48.06612	7.34667	03 89 21 25 00		77895055000153
+finess:680014404	handicap_adultes	MAS Cdrs les Pins	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar	48.08648	7.33797	03 89 80 44 00		26680003600037
+finess:680014529	handicap_adultes	Cdrs Fas les Peupliers / les Erables	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar	48.08648	7.33797	03 89 80 44 00		26680003600086
+finess:680014768	handicap_adultes	Foyer d'Accueil Medicalise du Centre Depart. Repos et Soins	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar	48.08648	7.33797	03 89 80 44 00		26680003600078
+finess:680014818	domicile	Serv Soins Infirmiers a Domicile Cdrs	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar	48.08648	7.33797	03 89 80 44 00		26680003600060
+finess:680014859	ehpad	EHPAD du Diaconat Colmar	Fondation de la Maison du Diaconat	18 R Sandherr	68003	Colmar	48.06612	7.34667	03 89 21 25 00		77895055000153
 finess:680015039	handicap_adultes	Etab et Service d'Aide par le Travail	Les Tournesols	19 Av Robert Zeller	68160	Ste Marie aux Mines	48.25014	7.19106	03 89 58 48 55		26680109100080
 finess:680015468	ehpad	EHPAD les Fontaines de Horbourg Wihr	Les Fontaines EHPAD	20 R de Mulhouse	68180	Horbourg Wihr	48.07332	7.40083	03 69 49 43 22		38448199000065
 finess:680015849	handicap_adultes	Service d'Accueil de Jour Evasion Alister Colmar	Association Alister	9 Mittlerweg	68000	Colmar	48.09686	7.35379	03 89 22 18 48		33816479100075
@@ -676,9 +676,9 @@ finess:680019338	handicap_adultes	Centre d'Accueil de Jour Arsea	Association Ars
 finess:680019585	protection	Maison d'Accueil de Jour Pain d'Epices	Association Resonance	10 Che des Confins	68124	Wintzenheim	48.08315	7.32438	03 89 27 04 01		77898667900042
 finess:680019858	hopital	Service Placement Familial Therap 68 G02 et G03 CH Rouffach	Centre Hospitalier de Rouffach	11 Pl du Marche	68140	Munster	48.04050	7.13738	03 89 77 49 57		
 finess:680020005	residence	Residence le Relais de Poste Apalib	Apalib (Reseau Apa)	64 R Clemenceau	68660	Liepvre	48.27080	7.27960	03 89 58 20 01		
-finess:680020039	hopital	Hopital de Jour Colmar 68 I01 Hc Colmar	Hopitaux Civils de Colmar	7 Pl du Capitaine Dreyfus	68024	Colmar Cedex	48.07548	7.34363	03 89 12 59 66		26680090300145
+finess:680020039	hopital	Hopital de Jour Colmar 68 I01 Hc Colmar	Hopitaux Civils de Colmar	7 Pl du Capitaine Dreyfus	68024	Colmar	48.07548	7.34363	03 89 12 59 66		26680090300145
 finess:680020401	handicap_adultes	Fath les Sources Orbey	Association les Sources	236 Pairis	68370	Orbey	48.11548	7.12338	03 89 71 34 72		34259272200025
-finess:680020427	hopital	Centre Departemental de Repos et de Soins Colmar	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar Cedex	48.08648	7.33797	03 89 80 44 00		26680003600102
+finess:680020427	hopital	Centre Departemental de Repos et de Soins Colmar	Centre Depart. de Repos et de Soins	40 R du Stauffen	68020	Colmar	48.08648	7.33797	03 89 80 44 00		26680003600102
 finess:680020476	handicap_adultes	Fath l'Atre de la Vallee	Association  l'Atre de la Vallee	306 Dom du Beubois	68370	Orbey	48.11601	7.11076	03 69 79 65 99		50198164100084
 finess:680020757	handicap_adultes	Fas l'Atre de la Vallee	Association  l'Atre de la Vallee	306 Dom du Beubois	68370	Orbey	48.11601	7.11076	03 69 79 65 99		50198164100084
 finess:680020880	domicile	SAAD Azae Colmar	SAS A2micile Region Nord	2 Av Georges Clemenceau	68000	Colmar	48.06996	7.35371	03 89 24 20 52		50008813300136
@@ -896,7 +896,7 @@ mairie:3924f15e-4e74-44d6-86f7-ccff386caa79	mairie	Mairie de Saessolsheim		27 ru
 mairie:392bfb84-c6d2-4815-8099-1e463b78e4a7	mairie	Mairie de Stotzheim		39 route Romaine	67140	Stotzheim	48.37933	7.48809	03 88 08 94 06	mairie@stotzheim.fr	21670481700016
 mairie:392fd89a-093d-48d3-9bb6-22130ae30108	mairie	Mairie de Schirrhoffen		2 rue du Château	67240	Schirrhoffen	48.80599	7.92192	03 88 63 20 61	secretariat.mairie@schirrhoffen.fr	21670450200014
 mairie:3993b032-09e9-45fa-8041-27ff9b024332	mairie	Mairie de Niedernai		236 rue Principale	67210	Niedernai	48.45170	7.51579	03 88 95 57 47	secretariat@niedernai.fr	21670329800010
-mairie:3b17998e-2400-49d6-9dce-36bba78f0728	mairie	Mairie de Haguenau		1 place Charles-de-Gaulle	67504	Haguenau Cedex	48.81727	7.78707	03 88 90 68 50	ecrire@agglo-haguenau.fr	21670180500014
+mairie:3b17998e-2400-49d6-9dce-36bba78f0728	mairie	Mairie de Haguenau		1 place Charles-de-Gaulle	67504	Haguenau	48.81727	7.78707	03 88 90 68 50	ecrire@agglo-haguenau.fr	21670180500014
 mairie:3be7285a-7e82-4168-9407-bec494c5c31c	mairie	Mairie de Weyersheim		82 rue Baldung-Grien	67720	Weyersheim	48.71790	7.80285	03 88 51 30 12	mairie@weyersheim.fr	21670529300019
 mairie:3c34e875-0007-47ae-a274-110b2164d2b7	mairie	Mairie de Kindwiller		41 rue Principale	67350	Kindwiller	48.86230	7.59595	03 88 07 70 67	mairie@kindwiller.fr	21670238100015
 mairie:3c7572a3-4ba9-4843-ad16-269e024c6f6a	mairie	Mairie de Danne-et-Quatre-Vents		2 rue de l'Église	57370	Danne-et-Quatre-Vents	48.76595	7.29465	03 87 24 10 37	mairie.danne-4-vents.57@orange.fr	21570168100094
@@ -1285,7 +1285,7 @@ mairie:d82af454-267f-4e49-bb20-426219dbc13d	mairie	Mairie de Weinbourg		Place de
 mairie:d888fb55-6518-4085-9974-6d79d200c478	mairie	Mairie de Mulhausen		2 rue de la Mairie	67350	Mulhausen	48.88243	7.55131	03 88 89 32 50	mairie.mulhausen@wanadoo.fr	21670307400015
 mairie:d8d8f8dd-7867-49f1-a66b-abf875d48e3d	mairie	Mairie de Monswiller		4 rue du Général-Leclerc	67700	Monswiller	48.75530	7.37716	03 88 91 19 25	mairie@monswiller.fr	21670302500017
 mairie:d8f9a9f0-a0dd-449e-b5c0-87e5ec32a487	mairie	Mairie de Turquestein-Blancrupt		Route du Donon	57560	Turquestein-Blancrupt	48.56657	7.09748	03 55 16 02 07	mairie@turquestein.fr	21570682100018
-mairie:d92e8311-777f-41a2-addf-d49cd9ecaa97	mairie	Mairie de Ostwald		3 rue Albert-Gérig	67541	Ostwald Cedex	48.55250	7.71350	03 88 66 30 34	mairie@ostwald.fr	21670365200125
+mairie:d92e8311-777f-41a2-addf-d49cd9ecaa97	mairie	Mairie de Ostwald		3 rue Albert-Gérig	67541	Ostwald	48.55250	7.71350	03 88 66 30 34	mairie@ostwald.fr	21670365200125
 mairie:d93af5f2-0e61-493d-adf9-f191319926bb	mairie	Mairie de Littenheim		18 rue Principale	67490	Littenheim	48.72740	7.49396	03 88 91 41 33	mairie@littenheim.fr	21670269600016
 mairie:d9697acc-b5f8-4d05-8d32-324092d41ce5	mairie	Mairie de Ichtratzheim		1 Place du Village	67640	Ichtratzheim	48.47728	7.67757	03 88 64 15 54	mairie@ichtratzheim.fr	21670217500011
 mairie:d9996d04-f6b3-4ed3-afa7-c811ace0b66d	mairie	Mairie de Kurtzenhouse		29 rue Principale	67240	Kurtzenhouse	48.73954	7.80677	03 88 72 46 18	mairie.kurtzenhouse@orange.fr	21670252200014
@@ -1294,10 +1294,10 @@ mairie:d9e9c2b4-dc84-4589-ad71-cfeba4f82d4b	mairie	Mairie de Baltzenheim		20 rue
 mairie:d9fe5e75-79bb-4c20-a0f1-3a5806379381	mairie	Mairie de Ottwiller		2 rue des Lilas	67320	Ottwiller	48.86330	7.22962	03 88 00 60 94	mairie.ottwiller@free.fr	21670369400010
 mairie:dc0e7c73-3b27-4d53-b80c-115a2ecdde12	mairie	Mairie de Dossenheim-sur-Zinsel		188 Grand'rue	67330	Dossenheim-sur-Zinsel	48.80514	7.40235	03 88 70 00 04	mairie@dossenheim-sur-zinsel.eu	21670103700014
 mairie:dc7eecc5-1a4d-4e57-a26c-98cd0d3d354d	mairie	Mairie de Lorentzen		2 rue Principale	67430	Lorentzen	48.92690	7.22147	03 88 00 42 92	commune-de-lorentzen@wanadoo.fr	21670274600019
-mairie:dc88bc8d-fbf9-4942-adc4-27f300dca021	mairie	Mairie de Bischwiller		1-9 place de la Mairie	67241	Bischwiller Cedex	48.76795	7.85980	03 88 53 99 53	infos@bischwiller.com	21670046800012
+mairie:dc88bc8d-fbf9-4942-adc4-27f300dca021	mairie	Mairie de Bischwiller		1-9 place de la Mairie	67241	Bischwiller	48.76795	7.85980	03 88 53 99 53	infos@bischwiller.com	21670046800012
 mairie:dc917bf7-6d53-4dfa-b8dc-c507773e0e80	mairie	Mairie de Ernolsheim-lès-Saverne		85 rue Principale	67330	Ernolsheim-lès-Saverne	48.79141	7.38099	03 88 70 00 08	mairie.ernolsheimlessaverne@orange.fr	21670129200015
 mairie:dd7ff01e-8533-438c-81de-9c23f1e0735c	mairie	Mairie de Lixheim		2 rue Saint-Antoine	57635	Lixheim	48.77502	7.14202	03 87 07 70 16	mairie-lixheim@orange.fr	21570407300018
-mairie:ddca1eac-ad09-43dd-8fb4-52124aff5792	mairie	Mairie de Marlenheim		1 place du Maréchal-Leclerc	67521	Marlenheim Cedex	48.62145	7.49007	03 88 59 29 59	mairie@marlenheim.fr	21670282900013
+mairie:ddca1eac-ad09-43dd-8fb4-52124aff5792	mairie	Mairie de Marlenheim		1 place du Maréchal-Leclerc	67521	Marlenheim	48.62145	7.49007	03 88 59 29 59	mairie@marlenheim.fr	21670282900013
 mairie:de7b4ed9-cc91-486d-9494-0718c5ebc217	mairie	Mairie de Niedersoultzbach		18 rue Principale	67330	Niedersoultzbach	48.80910	7.47783	03 88 04 80 38	mairie.niedersoultzbach@wanadoo.fr	21670333000045
 mairie:df72a0e9-3f6e-4ee8-94b3-8a106b9e5b8c	mairie	Mairie de Goxwiller		64 rue Principale	67210	Goxwiller	48.43292	7.48490	03 88 95 51 05	mairie@goxwiller.fr	21670164900016
 mairie:dfb49f8f-b437-4bc6-b219-3e77d86c8df9	mairie	Mairie de Ribeauvillé		2 place de l'Hôtel-de-Ville	68150	Ribeauvillé	48.19467	7.31909	03 89 73 20 00	mairie@ribeauville.fr	21680269400010
@@ -1317,7 +1317,7 @@ mairie:e4d2dd20-10a1-43b6-a1e6-7f298437be5e	mairie	Mairie de Osthouse		26 rue du
 mairie:e4e45664-be2d-44d3-900d-f34597199922	mairie	Mairie de Hipsheim		12 rue Saint-Ludan	67150	Hipsheim	48.46688	7.67423	03 88 64 17 45	accueil@mairiehipsheim.fr	21670200100019
 mairie:e69c3cbd-a912-4517-9817-26e3df951fb9	mairie	Mairie de Saint-Stail		3 place Royale	88210	Saint-Stail	48.37483	7.07089	03 29 41 03 65	maire.ststail@orange.fr	21880436700017
 mairie:e6aa4264-a276-4f58-a32c-95ef66bb00eb	mairie	Mairie de Wisches		15 Grand'rue	67130	Wisches	48.50080	7.25244	03 88 97 41 04	mairie.wisches@orange.fr	21670543400019
-mairie:e71f7f85-c035-4c2c-8a76-b971b0aad8de	mairie	Mairie de Saverne		78 Grande-Rue	67703	Saverne Cedex	48.74374	7.35681	03 88 71 52 71	info@mairie-saverne.fr	21670437900017
+mairie:e71f7f85-c035-4c2c-8a76-b971b0aad8de	mairie	Mairie de Saverne		78 Grande-Rue	67703	Saverne	48.74374	7.35681	03 88 71 52 71	info@mairie-saverne.fr	21670437900017
 mairie:e73a0b02-2bca-49a1-abdd-582b0d3da37a	mairie	Mairie de Eckwersheim		4 rue du Foyer	67550	Eckwersheim	48.68178	7.69271	03 88 69 41 60	accueil@eckwersheim.fr	21670119300049
 mairie:e744ccd3-c94e-4690-9a40-cb566f59b9de	mairie	Mairie de Boesenbiesen		22 rue Principale	67390	Boesenbiesen	48.22758	7.56305	03 88 85 30 81	mairie@boesenbiesen.fr	21670053400011
 mairie:e753fdae-6ba8-4dcd-9ab9-ba775bcd9f28	mairie	Mairie de Bergheim		3 place du Docteur-Pierre-Walter	68750	Bergheim	48.20509	7.36423	03 89 73 63 01	mairie@bergheim.fr	21680028400012

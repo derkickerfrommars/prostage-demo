@@ -19,7 +19,7 @@ finess:210005948	ehpad	Etablissement d Hebergement pour Personnes Agees Depandan
 finess:210006359	domicile	Service de Soins Infirmiers a Domicile - CH Auxonne	CH d'Auxonne	5 R du Chateau	21130	Auxonne	47.19199	5.38442	03 80 48 34 30		26210002700065
 finess:210006409	ehpad	EHPAD les Vergers	CH la Chartreuse	1 Bd Chanoine Kir	21000	Dijon	47.32172	5.01111	03 80 42 48 01		26210006800176
 finess:210006938	hopital	Pole de Biologie  CHU Dijon	CHU Dijon Bourgogne	2 R Angelique Ducoudray	21000	Dijon	47.32337	5.07017	03 80 29 30 31		
-finess:210007159	ehpad	Etablissement d'Hebergement pour Personnes Agées Dépendantes	Association Notre Dame de Joie	6 R Crebillon	21027	Dijon Cedex	47.31858	5.03473	03 80 50 13 03		30057025600077
+finess:210007159	ehpad	Etablissement d'Hebergement pour Personnes Agées Dépendantes	Association Notre Dame de Joie	6 R Crebillon	21027	Dijon	47.31858	5.03473	03 80 50 13 03		30057025600077
 finess:210007399	hopital	Clinique Jouvence Nutrition	Inicea Jouvence Nutrition	18 R des Alisiers	21380	Messigny et Vantoux	47.41063	5.00941	03 80 60 02 50		84239951100018
 finess:210007431	hopital	Centre Medico Psychologique Centre de Jour Beauce en Vergy	CH la Chartreuse	30 Av Marechal Lyautey	21000	Dijon	47.32692	5.06036	03 80 78 96 96		26210006800069
 finess:210007548	handicap_adultes	Maison d'Accueil Specialisee les Eaux Vives	Ages ADAPEI	4 Rte de Gemeaux	21120	Is sur Tille	47.51390	5.11154	03 80 95 77 60		41203217900043
@@ -70,7 +70,7 @@ finess:210010864	domicile	Saas VYV Domicile la Vingeanne	Vyv3 Bourgogne (Mfb-Ssa
 finess:210010880	handicap_adultes	EAM Jean Baptiste Pussin	CH la Chartreuse	1 Bd Chanoine Kir	21000	Dijon	47.32172	5.01111	03 80 42 48 01		26210006800010
 finess:210010914	domicile	Service d'Actions Tutelaires Geronto	Metropole Dijon	61 R des Godrans	21000	Dijon	47.32263	5.03830	03 80 44 81 39		26210106600237
 finess:210011003	handicap_enfants	Serv. d'Accompagnement À l'Insertion Professionnelle Acodège	Acodege	1 R Antoine de Saint Exupery	21300	Chenove	47.29626	5.00769	03 80 59 94 25		33369592200638
-finess:210011045	jour	Accueil de Jour Itinérant Nord Côte d'Or	Vyv3 Bourgogne (Mfb-Ssam)	15 Av Jean Bertin	21072	Dijon Cedex	47.35640	5.04343			
+finess:210011045	jour	Accueil de Jour Itinérant Nord Côte d'Or	Vyv3 Bourgogne (Mfb-Ssam)	15 Av Jean Bertin	21072	Dijon	47.35640	5.04343			
 finess:210011730	handicap_enfants	CAMSP Pep Gresilles Dijon Secondaire	Les Pep Cbfc	17 Avenue Champollion	21000	Dijon	47.33332	5.06813	03 80 30 30 07		83301201600311
 finess:210011755	handicap_enfants	Dispositif Accompagnement Medico Social	Les Pep Cbfc	7 R des Petits Bois	21120	Is sur Tille	47.51797	5.11443	03 80 95 16 92		
 finess:210011847	hopital	Polyclinique du Parc Drevon	Polyclinique du Parc Drevon	18 Cours General de Gaulle	21000	Dijon	47.31253	5.04409	03 80 29 45 00		79175212400036
@@ -80,7 +80,7 @@ finess:210012670	hopital	Hopital Prive Dijon Bourgogne	SA Hopital Prive Dijon Bo
 finess:210012944	domicile	Service a la Personne O2 Dijon	O2 Dijon	44 Av Francoise Giroud	21000	Dijon	47.36534	5.04962	02 43 72 02 02		48346867400039
 finess:210013058	domicile	Age d'Or Services	Age d'Or Services	8 Che de la Noue	21600	Longvic	47.29291	5.03255	03 80 37 89 14		87809629600024
 finess:210013090	domicile	Service Prestataire d'Aide et d'Accompagnement a Domicile	Sdat	5 R de la Manutention	21000	Dijon	47.31786	5.03295			77820805800017
-finess:210013447	hopital	USLD CHU de Dijon Champmaillot	CHU Dijon Bourgogne	2 R Jules Violle	21079	Dijon Cedex	47.31883	5.05557			26210007600336
+finess:210013447	hopital	USLD CHU de Dijon Champmaillot	CHU Dijon Bourgogne	2 R Jules Violle	21079	Dijon	47.31883	5.05557			26210007600336
 finess:210013462	domicile	SAAD Respir Bourgogne	Respir Bourgogne	14 R Pierre de Coubertin	21000	Dijon	47.31149	5.08079	09 83 51 00 87		50434246000012
 finess:210013496	handicap_adultes	Unité d'Accueil de Jour EAM Mfbssam	Vyv3 Bourgogne (Mfb-Ssam)	70 Av Ter Avenue du Drapeau	21000	Dijon	47.33879	5.04473			77556776102039
 finess:210013587	domicile	Service d'Aide & d'Accompagnement a Domicile de Fontaine	Ages ADAPEI	72 R de la Maladiere	21610	Fontaine Francaise	47.52848	5.37796	03 80 75 21 00		41203217900068
@@ -125,7 +125,7 @@ finess:210015251	domicile	Service Autonomie Aide et Soins ADMR Dijon	ADMR de Cô
 finess:210015269	hopital	Hdj Onco-Hematologie Valmy	Polyclinique du Parc Drevon	R Lounes Matoub	21000	Dijon	47.36340	5.05114			79175212400044
 finess:210780144	hopital	Cos Divio	Fondation Cos Alexandre Glasberg	32 Av de Stalingrad	21000	Dijon	47.34294	5.05841	03 80 42 45 45		77565757000682
 finess:210780276	hopital	Service de Soins de Suite et de Readaptation	SAS Clinique Benigne Joly	27 Av Francoise Giroud	21000	Dijon	47.36113	5.05112	03 80 58 35 00		45136355000034
-finess:210780292	hopital	Clinique SSR les Rosiers	SA les Rosiers	45 Bd Henri Bazin	21002	Dijon Cedex	47.30055	5.01937	03 74 82 50 05		01715053300010
+finess:210780292	hopital	Clinique SSR les Rosiers	SA les Rosiers	45 Bd Henri Bazin	21002	Dijon	47.30055	5.01937	03 74 82 50 05		01715053300010
 finess:210780425	hopital	Hopital de Jour  Pedopsychiatrique les Cigognes  Pepcbfc	Les Pep Cbfc	26 R Elsa Triolet	21000	Dijon	47.36493	5.05146	03 80 51 13 18		83301201600519
 finess:210780458	handicap_enfants	Ditep 21	Ugecam Bfc	22 R de la Fontaine Guidon	21600	Fenay	47.25944	5.05113	03 80 79 25 00		42416376400246
 finess:210780565	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Fondation  Arc en Ciel	101 R de Talant	21000	Dijon	47.33100	5.01546	03 80 57 14 46		
@@ -155,10 +155,10 @@ finess:210981940	handicap_adultes	Foyer d'Hébergt Bezouotte	Groupe Associatif H
 finess:210981999	handicap_enfants	CAMSP Pep Auxonne Secondaire	Les Pep Cbfc	4 R du Jeu de l'Arc	21130	Auxonne	47.19535	5.38498	03 80 31 19 36		83301201600204
 finess:210982039	handicap_adultes	Residence Acodege	Acodege	2 Pl Michel Colucci	21300	Chenove	47.29705	5.00762	03 80 41 01 99		33369592200687
 finess:210982765	domicile	Saas VYV Domicile Grand Dijon	Vyv3 Bourgogne (Mfb-Ssam)	15 Av Jean Bertin	21000	Dijon	47.35640	5.04343	03 80 58 39 00		77556776101791
-finess:210982880	hopital	Centre Antituberculeux et Vaccination	CHU Dijon Bourgogne	10 Bd Marechal de Lattre de Tassi	21079	Dijon Cedex	47.32225	5.07026	03 80 29 30 31		26210007600344
+finess:210982880	hopital	Centre Antituberculeux et Vaccination	CHU Dijon Bourgogne	10 Bd Marechal de Lattre de Tassi	21079	Dijon	47.32225	5.07026	03 80 29 30 31		26210007600344
 finess:210983052	handicap_adultes	ESAT Habilis le Goéland et Intervalle	Les Pep Cbfc	30 R Elsa Triolet	21000	Dijon	47.36546	5.05161	03 80 59 94 40		83301201600469
 finess:210983409	handicap_enfants	Centre d Action Medico Sociale Precoce  Paul Picardet Etab P	Les Pep Cbfc	8 Av Roland Carraz	21300	Chenove	47.29899	5.01969	03 80 68 03 40		83301201600840
-finess:210983532	ehpad	Etablissement d'Hébergement pour Personnes Agées Dépendantes	CHU Dijon Bourgogne	2 R Jules Violle	21079	Dijon Cedex	47.31883	5.05557	03 80 29 30 31		26210007600120
+finess:210983532	ehpad	Etablissement d'Hébergement pour Personnes Agées Dépendantes	CHU Dijon Bourgogne	2 R Jules Violle	21079	Dijon	47.31883	5.05557	03 80 29 30 31		26210007600120
 finess:210984118	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Ugecam Bfc	3 R Georges Bourgoin	21121	Fontaine les Dijon	47.35237	5.02987	03 80 53 92 50		42416376400204
 finess:210984423	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Centre Hospitalier  d'Is-sur-Tille	19 R Victor Hugo	21120	Is sur Tille	47.51908	5.10568	03 80 95 62 62		26210008400025
 finess:210984431	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	CH d'Auxonne	5 R du Chateau	21130	Auxonne	47.19199	5.38442	03 80 48 33 00		26210002700057
@@ -178,7 +178,7 @@ finess:210986279	residence	Residence Autonomie Gabriel Couturier	Ages ADAPEI	45 
 finess:210986584	ehpad	EHPAD la Combe Saint Victor	SAS la Combe Saint Victor	R de la Combe aux Metiers	21800	Neuilly Crimolois	47.27808	5.11473	03 80 47 39 61		
 finess:210986642	ehpad	MAPAD les Tonnelles	Association Arpavie	19 R Meursault	21800	Chevigny St Sauveur	47.29981	5.13335	03 80 71 09 66		81779709500152
 finess:210986741	hopital	SSR Jouvence Readaptation	SAS Maison de Jouvence	20 R des Alisiers	21380	Messigny et Vantoux	47.41214	5.00997	03 80 40 31 31		38351375100024
-finess:210986840	hopital	Soins Palliatifs	CHU Dijon Bourgogne	1 R de la Gouge	21801	Quetigny Cedex	47.30661	5.10794	03 80 29 30 31		26210007600013
+finess:210986840	hopital	Soins Palliatifs	CHU Dijon Bourgogne	1 R de la Gouge	21801	Quetigny	47.30661	5.10794	03 80 29 30 31		26210007600013
 finess:210986881	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Colisee France	R des Sports	21310	Belleneuve	47.36807	5.26600	03 80 31 72 38		
 finess:210986923	ehpad	EHPAD le Home de l'Oucherotte	SAS Medica France	24 Rte de Dijon	21110	Aiserey	47.18045	5.15890	03 80 29 77 21		34117411800776
 finess:210986972	domicile	Service de Travailleuses Familiales À Domicile	Assoc Aide Familiale Populaire Csf	15 R Vaillant	21000	Dijon	47.32123	5.04450	03 80 67 53 60		
@@ -188,15 +188,15 @@ finess:210987046	hopital	Centre de Convalescence Geriatrique Fontaine les Dijon	
 finess:210987145	handicap_enfants	Dispositif Accompagnement Medico Social Pep Cbfc	Les Pep Cbfc	30 R Elsa Triolet	21000	Dijon	47.36546	5.05161	03 80 73 43 18		
 finess:210987228	residence	EHPA la Manutention	Sdat	7 R de la Manutention	21000	Dijon	47.31762	5.03317	03 80 76 22 22		77820805800017
 finess:210987343	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes	Association Icare la Bergerie	5 R Buffon	21800	Chevigny St Sauveur	47.30210	5.12136	03 80 48 94 00		40244825200047
-finess:210987558	hopital	Hopital le Bocage CHRU Dijon	CHU Dijon Bourgogne	1 Bd Jeanne d Arc	21079	Dijon Cedex	47.32181	5.06539	03 80 29 30 31		26210007600013
+finess:210987558	hopital	Hopital le Bocage CHRU Dijon	CHU Dijon Bourgogne	1 Bd Jeanne d Arc	21079	Dijon	47.32181	5.06539	03 80 29 30 31		26210007600013
 finess:210987582	hopital	Centre Hospitalier d'Is-sur-Tille	Centre Hospitalier  d'Is-sur-Tille	21 R Victor Hugo	21120	Is sur Tille	47.51948	5.10681	03 80 95 62 62		26210008400017
-finess:210987632	hopital	CH la Chartreuse Dijon	CH la Chartreuse	1 Bd Chanoine Kir	21033	Dijon Cedex	47.32172	5.01111	03 80 42 48 48		26210006800010
+finess:210987632	hopital	CH la Chartreuse Dijon	CH la Chartreuse	1 Bd Chanoine Kir	21033	Dijon	47.32172	5.01111	03 80 42 48 48		26210006800010
 finess:210987640	hopital	Centre Hospitalier d'Auxonne	CH d'Auxonne	5 R du Chateau	21130	Auxonne	47.19199	5.38442	03 80 48 34 69		26210002700016
-finess:210987772	domicile	Service de Travailleuses Familiales	ADMR de Côte-d'Or	60 Av du 14 Juillet	21302	Chenove Cedex	47.28432	5.00883	03 80 51 95 00		77821418900046
-finess:210987939	hopital	USLD CH la Chartreuse Dijon	CH la Chartreuse	83 R du Fg Raines	21033	Dijon Cedex	47.32105	5.02041	03 80 42 48 48		26210006800051
+finess:210987772	domicile	Service de Travailleuses Familiales	ADMR de Côte-d'Or	60 Av du 14 Juillet	21302	Chenove	47.28432	5.00883	03 80 51 95 00		77821418900046
+finess:210987939	hopital	USLD CH la Chartreuse Dijon	CH la Chartreuse	83 R du Fg Raines	21033	Dijon	47.32105	5.02041	03 80 42 48 48		26210006800051
 finess:250000189	handicap_enfants	Dame Grand Besançon Ahs-Fc	Ahs Fc	R de l Eglise	25440	Le Val	47.05766	5.89889	03 81 63 78 68		77557130000398
-finess:250000270	hopital	Clinique Saint Vincent Besancon	SAS Clinique Saint Vincent	40 Che des Tilleroyes	25004	Besancon Cedex	47.24446	5.98001	03 81 48 28 28		31945006000037
-finess:250000759	hopital	Centre de Soins Tilleroyes	CHU Besancon-Franche-Comte	46 Che du Sanatorium	25030	Besancon Cedex	47.23461	5.96329	03 81 41 60 60		26250176000314
+finess:250000270	hopital	Clinique Saint Vincent Besancon	SAS Clinique Saint Vincent	40 Che des Tilleroyes	25004	Besancon	47.24446	5.98001	03 81 48 28 28		31945006000037
+finess:250000759	hopital	Centre de Soins Tilleroyes	CHU Besancon-Franche-Comte	46 Che du Sanatorium	25030	Besancon	47.23461	5.96329	03 81 41 60 60		26250176000314
 finess:250000882	hopital	Etablissement de Sante de Quingey	Etablissement de Sante Quingey	Rte de Lyon	25440	Quingey	47.10135	5.88592	03 81 54 66 00		26250475600012
 finess:250001252	hopital	USLD Jacques Weinman Avanne	CHU Besancon-Franche-Comte	16 R des Cerisiers	25720	Avanne Aveney	47.21238	5.96324	03 81 41 88 88		26250176000280
 finess:250002003	handicap_adultes	MAS de Besancon Pluriel	Fondation Pluriel	41 Che du Sanatorium (a)	25000	Besancon	47.23592	5.96891	03 81 40 05 70		79174781900435
@@ -211,29 +211,29 @@ finess:250004496	ehpad	EHPAD St Ferjeux	Association Habitat et Humanisme Soin	9 
 finess:250004595	handicap_adultes	Etablissement d'Accueil Non Medicalise Tilleuls - ADAPEI	Fondation Pluriel	41 Che du Sanatorium	25000	Besancon	47.23710	5.96683	03 81 47 29 80		79174781900427
 finess:250004611	handicap_adultes	Fhmo Grand Besançon Site Besançon	Fondation Pluriel	1 Rue Colonel Jean Maurin	25000	Besançon	47.21644	5.96989	03 81 47 27 80		79174781900534
 finess:250004629	handicap_adultes	Etablis. Accueil Non Medicalise Chateau Galland Pluriel	Fondation Pluriel	6 Che de la Chaille	25000	Besancon	47.23845	5.97389			79174781900526
-finess:250004645	handicap_adultes	ESAT Pluriel Besancon Branly	Fondation Pluriel	8 R Branly	25020	Besancon Cedex	47.22787	5.96824	03 81 52 77 49		79174781900377
+finess:250004645	handicap_adultes	ESAT Pluriel Besancon Branly	Fondation Pluriel	8 R Branly	25020	Besancon	47.22787	5.96824	03 81 52 77 49		79174781900377
 finess:250004777	handicap_adultes	ESAT Pluriel Besancon Edison	Fondation Pluriel	2 Rue Thomas Edison	25000	Besançon	47.23530	5.98195	03 81 46 22 41		79174781900823
 finess:250004801	handicap_adultes	ESAT Sdh	Solidarite Doubs Handicap	10 R la Fayette	25000	Besancon	47.21275	5.97046	03 81 63 08 80		20003658000146
-finess:250005774	domicile	Ass. Aide et Maintien a Domicile	Eliad Association	41 R Thomas Edison	25052	Besancon Cedex	47.23045	5.96741	03 81 41 67 30		79217485600049
+finess:250005774	domicile	Ass. Aide et Maintien a Domicile	Eliad Association	41 R Thomas Edison	25052	Besancon	47.23045	5.96741	03 81 41 67 30		79217485600049
 finess:250005840	domicile	Service Aides Menageres aux Personnes Agees	CCAS	9 R Picasso	25000	Besancon	47.21937	5.97343	03 81 41 21 26		26250056400519
-finess:250005899	domicile	Service d'Aide aux Personnes Agees	Eliad Association	41 R Thomas Edison	25052	Besancon Cedex	47.23045	5.96741	03 81 41 67 30		79217485600049
+finess:250005899	domicile	Service d'Aide aux Personnes Agees	Eliad Association	41 R Thomas Edison	25052	Besancon	47.23045	5.96741	03 81 41 67 30		79217485600049
 finess:250005949	domicile	Service de Soins Infirmiers a Domicile	Etablissement de Sante Quingey	7 Rte de Lyon	25440	Quingey	47.10066	5.88617	03 81 54 67 71		26250475600038
-finess:250005964	domicile	Saas CCAS Besancon	CCAS	9 R Picasso	25034	Besancon Cedex	47.21937	5.97343	03 81 87 80 80		26250056400931
+finess:250005964	domicile	Saas CCAS Besancon	CCAS	9 R Picasso	25034	Besancon	47.21937	5.97343	03 81 87 80 80		26250056400931
 finess:250006053	hopital	Centre Medico-Psychologique - Cattp Planoise	Centre Hospitalier de Novillars	5 R Blaise Pascal	25000	Besancon	47.21647	5.97893	03 81 41 85 40		26250429300289
 finess:250006491	domicile	Tele Alarme du CCAS	CCAS	9 R Picasso	25000	Besancon	47.21937	5.97343	03 81 41 21 27		26250056400485
 finess:250006509	domicile	Service de Repas a Domicile   pour Personnes Agees	CCAS	9 R Picasso	25000	Besancon	47.21937	5.97343	03 81 41 21 27		26250056400295
 finess:250006608	protection	Unite d'Accueil	Addsea	3 R de Terre Rouge	25000	Besancon	47.22903	5.98532	03 81 53 39 70		77557132600716
-finess:250006954	hopital	Centre Hospitalier  Universitaire Jean Minjoz Besancon	CHU Besancon-Franche-Comte	3 Bd Fleming	25030	Besancon Cedex	47.22651	5.96392	03 81 66 81 66		26250176000264
+finess:250006954	hopital	Centre Hospitalier  Universitaire Jean Minjoz Besancon	CHU Besancon-Franche-Comte	3 Bd Fleming	25030	Besancon	47.22651	5.96392	03 81 66 81 66		26250176000264
 finess:250007606	hopital	USLD Etablissement de Sante de Quingey	Etablissement de Sante Quingey	Rte de Lyon	25440	Quingey	47.10135	5.88592	03 81 54 66 00		26250475600046
 finess:250009149	handicap_adultes	Etablissement d'Accueil Non Medicalise Pelousey Pluriel	Fondation Pluriel	31 Rue du Séminaire	25170	Pelousey	47.27908	5.91064	03 81 55 46 04		79174781900484
 finess:250010238	domicile	SAAD ADMR Abri Quingey	ADMR Association Secteur Quingey	1 Pl de l'Eglise	25440	Quingey	47.10324	5.88304	03 81 63 58 12		30587509800033
 finess:250010444	handicap_adultes	MAS de Etablissement de Sante Quingey	Etablissement de Sante Quingey	Rte de Lyon	25440	Quingey	47.10135	5.88592	03 81 54 66 00		26250475600079
 finess:250010576	ehpad	EHPAD Marcel Guey Auxon	Mutualite Francaise Comtoise Ssam	2 R de l Eglise	25870	Les Auxons	47.29819	5.94750	03 81 48 22 00		77557127600416
 finess:250011319	handicap_adultes	EAM la Chênaie Pluriel	Fondation Pluriel	41b Chemin du Sanatorium	25000	Besançon	47.23641	5.96518	03 81 50 75 19		79174781900401
-finess:250011848	hopital	Polyclinique de Franche Comte	Polyclinique de Franche-Comte	4 R Auguste Rodin	25052	Besancon Cedex	47.21571	5.97919	03 81 41 81 41		87960530100024
+finess:250011848	hopital	Polyclinique de Franche Comte	Polyclinique de Franche-Comte	4 R Auguste Rodin	25052	Besancon	47.21571	5.97919	03 81 41 81 41		87960530100024
 finess:250011871	ehpad	EHPAD l'Orée du Doubs	Mutualite Francaise Comtoise Ssam	10 R de la Combe du Four	25410	St Vit	47.18592	5.80114	03 81 47 28 00		77557127600382
 finess:250011939	ehpad	EHPAD Laurent Valzer	Acis-France	2 R d'Avanne	25320	Montferrand le Chateau	47.19280	5.91731	03 81 56 51 15		40072026400094
-finess:250011988	domicile	Saas Eliad	Eliad Association	41 R Thomas Edison	25052	Besancon Cedex	47.23045	5.96741	03 81 41 96 96		79217485600049
+finess:250011988	domicile	Saas Eliad	Eliad Association	41 R Thomas Edison	25052	Besancon	47.23045	5.96741	03 81 41 96 96		79217485600049
 finess:250015278	jour	Accueil de Jour Eliad Pirey	Eliad Association	2 R du Moulin	25480	Pirey	47.26209	5.96562	03 81 41 58 16		79217485600056
 finess:250015559	handicap_adultes	MAS Georges Pernot Ahsfc Franois	Ahs Fc	3 Che de Terre Rouge	25770	Franois	47.23348	5.92877	03 81 48 56 00		77557130000661
 finess:250015799	ehpad	EHPAD Residence Granvelle	Granvelle	11 R a M du Coudray le Boursier	25000	Besancon	47.22387	5.95310	03 81 25 40 00		50966895000025
@@ -244,7 +244,7 @@ finess:250017308	hopital	Unite Pere Mere Bebe	Centre Hospitalier de Novillars	8 
 finess:250017795	residence	Marpa d'Ecole Valentin	Pep 21	26 R de la Combe du Puits	25480	Ecole Valentin	47.27477	5.99804	03 81 88 81 75		
 finess:250019205	residence	Marpa du Val de Loue Arc et Senans	Marpa Val de Loue Association Gestion	18 R de la Levee	25610	Arc et Senans	47.03133	5.78259	03 81 50 38 82		80373382300014
 finess:250019544	handicap_adultes	Maison de Vie	APF France Handicap	30 R de l'Oratoire	25000	Besancon	47.23187	5.98826	03 81 82 43 50		77567227230014
-finess:250019734	domicile	Service Repas a Domicile - Eliad	Eliad Association	41 R Thomas Edison	25052	Besancon Cedex	47.23045	5.96741	03 81 41 67 30		79217485600049
+finess:250019734	domicile	Service Repas a Domicile - Eliad	Eliad Association	41 R Thomas Edison	25052	Besancon	47.23045	5.96741	03 81 41 67 30		79217485600049
 finess:250020203	domicile	Age d'Or Services	Age d'Or Services	4 R du Luxembourg	25000	Besancon	47.22202	5.96763	03 81 47 81 48		87809629600016
 finess:250020443	protection	Dispositif Accueil pour Mineurs Non Accompagnes	Addsea	4 R Bertrand Russell	25000	Besancon	47.21638	5.97533	03 70 11 80 63		77557132600724
 finess:250020468	protection	Dispositif d'Accueil pour Mineurs Non Accompagnes	Addsea	4 R Bertrand Russell	25000	Besancon	47.21638	5.97533	03 70 11 80 63		77557132600724
@@ -263,16 +263,16 @@ finess:250023215	domicile	Ages et Vie Service Besançon - Grandfontaine	SAS Avs 
 finess:250023256	domicile	Ages et Vie Besançon - Miserey-Salines	SAS Avs Besancon (Ages & Vie)	6 R d'Ecole	25480	Miserey Salines	47.28509	5.97225	09 85 60 68 51		75051007500062
 finess:250023280	domicile	Ages et Vie Service Besançon - Pouilley les Vignes	SAS Avs Besancon (Ages & Vie)	25 R d'Emagny	25115	Pouilley les Vignes	47.25746	5.92817	09 85 60 68 28		75051007500062
 finess:250023439	domicile	Ages et Vie Service Besançon - Chatillon le Duc	SAS Avs Besancon (Ages & Vie)	16 Che des Tilles	25870	Chatillon le Duc	47.29514	5.99968	09 85 80 63 53		75051007500062
-finess:390000164	hopital	Centre Hospitalier Saint Ylie Jura	Chs Saint Ylie Jura	120 Rte Nationale	39108	Dole Cedex	47.06815	5.46147	03 84 82 97 97		26390014400019
-finess:390000222	hopital	CH Louis Pasteur Dole	Centre Hospitalier l Pasteur Dole	Av Leon Jouhaux	39108	Dole Cedex	47.08707	5.47820	03 84 79 80 80		26390004500018
+finess:390000164	hopital	Centre Hospitalier Saint Ylie Jura	Chs Saint Ylie Jura	120 Rte Nationale	39108	Dole	47.06815	5.46147	03 84 82 97 97		26390014400019
+finess:390000222	hopital	CH Louis Pasteur Dole	Centre Hospitalier l Pasteur Dole	Av Leon Jouhaux	39108	Dole	47.08707	5.47820	03 84 79 80 80		26390004500018
 finess:390001675	domicile	Serv. Portage Repas a Domicile	CCAS Fraisans	1 Pl de la Mairie	39700	Fraisans	47.14860	5.76104	03 84 71 10 88		26390235500027
 finess:390003309	domicile	Sce de Portage de Repas a Domicile	Commune de Saint Aubin		39410	St Aubin	47.03203	5.32983			21390476600085
-finess:390004604	handicap_adultes	Foyer de Vie les 4 Saisons Chs Dole	Chs Saint Ylie Jura	120 Rte Nationale	39108	Dole Cedex	47.06815	5.46147	09 84 82 97 04		26390014400530
+finess:390004604	handicap_adultes	Foyer de Vie les 4 Saisons Chs Dole	Chs Saint Ylie Jura	120 Rte Nationale	39108	Dole	47.06815	5.46147	09 84 82 97 04		26390014400530
 finess:390005148	ehpad	EHPAD les Iris	Chs Saint Ylie Jura	4 R de la Motte	39410	St Aubin	47.03600	5.33051	03 84 82 83 75		26390014400571
 finess:390005189	ehpad	EHPAD P Brantus	Chs Saint Ylie Jura	33 R Alexis Millardet	39290	Montmirey la Ville	47.21753	5.51543	03 84 82 83 82		26390014400589
 finess:390005320	domicile	Alarme Medico Sociale	CCAS Dole	Av Georges Pompidou	39100	Dole	47.09325	5.48169			26390198500063
-finess:390005502	handicap_enfants	CAMSP du Jura	Gip CAMSP du Jura	73 Av Leon Jouhaux	39108	Dole Cedex	47.08363	5.47261	03 84 79 66 30		18390007500015
-finess:390005718	ehpad	Le Jardin de Sequanie	Mutualite Francaise Jura	4 Av de l Europe	39502	Tavaux Cedex	47.04147	5.41158	03 84 80 07 14		77559748700237
+finess:390005502	handicap_enfants	CAMSP du Jura	Gip CAMSP du Jura	73 Av Leon Jouhaux	39108	Dole	47.08363	5.47261	03 84 79 66 30		18390007500015
+finess:390005718	ehpad	Le Jardin de Sequanie	Mutualite Francaise Jura	4 Av de l Europe	39502	Tavaux	47.04147	5.41158	03 84 80 07 14		77559748700237
 finess:390005767	handicap_enfants	Dispositif ITEP	Les Pep Cbfc	138 Av Leon Jouhaux	39100	Dole	47.08259	5.46822			83301201600741
 finess:390006211	ehpad	EHPAD Residence de Courcelles	La Rochefortaine	9 R Jean Francois Thomassin	39700	Rochefort sur Nenon	47.12443	5.55603	03 84 80 08 00		47904409100029
 finess:390006336	ehpad	EHPAD CH Louis Pasteur	Centre Hospitalier l Pasteur Dole	Av C Laurent Thouverey	39100	Dole	47.09092	5.48931	03 84 79 80 80		26390004500117
@@ -285,14 +285,14 @@ finess:390008217	domicile	Service d'Aide & Accompagnement a Domicile Mad Jura	Ma
 finess:390008241	domicile	Service d'Aide & Accompagnement a Domicile Ms2n'Dole	Vi'a Dom Ms2n'Dole	65 R Louis de la Verne	39100	Dole	47.10445	5.49411	03 84 72 79 50		81229142500039
 finess:390008266	domicile	Service d'Aide & Accompagnement a Domicile Senior Compagnie	Senior Compagnie Lctx	21 R Faustin Besson	39100	Dole	47.09749	5.49552	03 84 82 74 01		79270687100029
 finess:390008274	domicile	Sce d'Aide & Accompagnement Cepma Services Generale des Sces	Cepma Services	44 R des Arenes	39100	Dole	47.09083	5.49064	03 84 70 57 70		53886627800020
-finess:390008324	ehpad	EHPAD les Muriers Site Chs St Ylie	Chs Saint Ylie Jura	120 Rte Nationale	39108	Dole Cedex	47.06815	5.46147	03 84 82 97 79		26390014400563
+finess:390008324	ehpad	EHPAD les Muriers Site Chs St Ylie	Chs Saint Ylie Jura	120 Rte Nationale	39108	Dole	47.06815	5.46147	03 84 82 97 79		26390014400563
 finess:390008431	hopital	Maison des Adolescents Dole	Chs Saint Ylie Jura	10 R des Arenes	39100	Dole	47.09250	5.49270			26390014400829
 finess:390008522	domicile	Service d'Aide & Accomp. a Domicile Domaliance Dole	1 Dispensable Service	13 Pl Pointaire	39100	Dole	47.08983	5.49009	03 52 79 28 75		53374455300116
 finess:390780245	ehpad	EHPAD la Mais Ange	Chs Saint Ylie Jura	1 R Saint Pierre	39700	Malange	47.17766	5.61188	03 84 70 73 00	direction.lamaisange@gmail.com	26390014400753
 finess:390780302	ehpad	EHPAD St Joseph Dole	Fondation Saint Charles de Nancy	3 Av Jacques Duhamel	39100	Dole	47.08859	5.48732	03 84 70 72 00		80385008000091
 finess:390780484	handicap_enfants	Dame Etapes	Etapes Dole	174 Av de Verdun	39100	Dole	47.07663	5.46564	03 84 79 70 70		26390024300225
-finess:390780617	handicap_enfants	Dame le Bonlieu	Association Juralliance	28 Av Eisenhower	39104	Dole Cedex	47.09558	5.49890	03 84 82 00 39		81229736400075
-finess:390782274	handicap_adultes	ESAT Etapes	Etapes Dole	9 R Henri Jeanrenaud	39107	Dole Cedex	47.10703	5.50161	03 84 79 44 79		26390024300274
+finess:390780617	handicap_enfants	Dame le Bonlieu	Association Juralliance	28 Av Eisenhower	39104	Dole	47.09558	5.49890	03 84 82 00 39		81229736400075
+finess:390782274	handicap_adultes	ESAT Etapes	Etapes Dole	9 R Henri Jeanrenaud	39107	Dole	47.10703	5.50161	03 84 79 44 79		26390024300274
 finess:390782282	handicap_adultes	Foyer du Gevot Etapes Orchamps	Etapes Dole	37 R de la Republique	39700	Orchamps	47.14717	5.65594	03 84 79 40 19		26390024300068
 finess:390782399	residence	Résidence Autonomie Georges Bourgeois	Sivu du Canton de Dampierre	6 Pl Arthur Gaulard	39700	Dampierre	47.15528	5.74062	03 84 81 30 25		25390266200027
 finess:390782514	ehpad	EHPAD Résidence le Clos de la Foret	SAS Sgmr	8 R de Courtefontaine	39700	Fraisans	47.14715	5.76153	03 84 81 30 13		
@@ -310,7 +310,7 @@ finess:390785608	ehpad	EHPAD Residence les Vergers de la Belaine	SAS Sgmr	37 R d
 finess:390785889	domicile	Service de Portage de Repas a Domicile pour Personnes Agees	CCAS Damparis		39500	Damparis	47.07174	5.41185			26390189400018
 finess:390786036	hopital	Hj Cmp Adultes Dole	Chs Saint Ylie Jura	5 Av Aristide Briand	39100	Dole	47.09457	5.49144	03 84 82 83 61		26390014400381
 finess:390786184	handicap_adultes	MAS Val Fleuri	Etapes Dole	5 R Arthur Rimbaud	39100	Dole	47.08551	5.46818	03 84 82 02 41		26390024300217
-finess:390786200	hopital	Hj Phar'en Dole - Hc Persephone Dole	Chs Saint Ylie Jura	6 R des Aberjoux	39108	Dole Cedex	47.07255	5.46661	03 84 82 86 51		26390014400720
+finess:390786200	hopital	Hj Phar'en Dole - Hc Persephone Dole	Chs Saint Ylie Jura	6 R des Aberjoux	39108	Dole	47.07255	5.46661	03 84 82 86 51		26390014400720
 finess:390786242	domicile	Service de Portage de Repas a Domicile pour Personnes Agees	C. C. a. S.  Tavaux		39500	Tavaux	47.03833	5.41160	03 84 81 14 22		26390526700013
 finess:390786325	domicile	Portage de Repas Dole	CCAS Dole	23 Av Georges Pompidou	39100	Dole	47.08982	5.48707			26390198500063
 finess:390786531	hopital	Hj  Cmp Adultes Tavaux	Chs Saint Ylie Jura	6 Pl de l Europe	39500	Tavaux	47.04192	5.41063	03 84 71 45 12		26390014400605
@@ -347,7 +347,7 @@ finess:520781550	hopital	Centre Georges Heuyer Hj /Cmp Ij	CH de la Haute-Marne	1
 finess:520781592	ehpad	EHPAD du CH de Bourbonne les Bains	Ctre Hospitalier Bourbonne-les-Bains	1 R Terrail Lemoine	52400	Bourbonne les Bains	47.95372	5.74560	03 25 87 70 09		26520002200027
 finess:520781733	ehpad	EHPAD Saint Augustin	Fondation Saint Augustin	R Lausanne	52250	Longeau Percey	47.75811	5.31794	03 25 88 42 27		78047783200015
 finess:520782202	ehpad	Accueil de Jour Alzheimer CH de Langres	Centre Hospitalier de Langres	Avenue de la Résistance	52200	Langres	47.84567	5.32484	03 25 87 88 88	secretariat.direction@ch-langres.fr	26520008900109
-finess:520782772	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Centre Hospitalier de Langres	10 R de la Charite	52206	Langres Cedex	47.86633	5.33684	03 25 87 88 88	s.ssiad@ch-langres.fr	26520008900026
+finess:520782772	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Centre Hospitalier de Langres	10 R de la Charite	52206	Langres	47.86633	5.33684	03 25 87 88 88	s.ssiad@ch-langres.fr	26520008900026
 finess:520782962	hopital	Centre Medical Jeanne Mance	CH de la Haute-Marne	Rte de Nancy	52200	Langres	47.86828	5.32863	03 25 87 49 00		26520512000164
 finess:520783432	ehpad	EHPAD la Providence de Montigny le Roi	C.C.a.S du Val de Meuse	2 R de la Madeleine	52140	Val de Meuse	47.99923	5.50099	03 25 90 70 70		26520403200022
 finess:520783614	hopital	Unite de Soins de Longue Duree CH de Bourbonne les Bains	Ctre Hospitalier Bourbonne-les-Bains	1 R Terrail Lemoine	52400	Bourbonne les Bains	47.95372	5.74560	03 25 87 70 00		26520002200043
@@ -360,7 +360,7 @@ finess:520784059	domicile	Service de Soins Infirmiers a Domicile	Maison de Retra
 finess:520784257	domicile	Service de Soins Infirmiers a Domicile	Ctre Hospitalier Bourbonne-les-Bains	1 R Terrail Lemoine	52400	Bourbonne les Bains	47.95372	5.74560	03 25 87 70 00		26520002200050
 finess:520784497	handicap_adultes	Foyer de Vie Suzanne Sarrasin	APEI Aube	19 R des Chenevieres	52500	Bize	47.83986	5.63171	03 25 84 80 48		77555526100392
 finess:520784695	domicile	Service Autonomie a Domicile Aide Azae Langres	A2micile Region Sud	1 Rue Auguste Laurent	52200	Langres	47.85993	5.33354			52756104700376
-finess:700000011	hopital	Gh Haute Saone Site Gray	Groupe Hospitalier de Haute Saone	5 R de l Arsenal	70104	Gray Cedex	47.44677	5.58718	03 84 64 61 61		26700661700216
+finess:700000011	hopital	Gh Haute Saone Site Gray	Groupe Hospitalier de Haute Saone	5 R de l Arsenal	70104	Gray	47.44677	5.58718	03 84 64 61 61		26700661700216
 finess:700000045	hopital	Clinique Medicale Brugnon Agache	Fondation  Arc en Ciel	14 R des Ecoles	70100	Beaujeu et Quitteur	47.50479	5.67470	03 84 67 77 00		32730845800212
 finess:700001019	ehpad	EHPAD Saint Hilaire	Groupe Hospitalier de Haute Saone	6 R des Capucins	70140	Pesmes	47.28156	5.56292	03 84 31 28 68		
 finess:700001035	hopital	Chs St Remy et Nfc Cpij Gray	Ahbfc	17 R de la Charite	70100	Gray	47.44470	5.59312	03 84 68 25 00		40039525700308
@@ -368,7 +368,7 @@ finess:700001050	residence	Service d'Aide & Accompagnement a Domicile Eliad Marp
 finess:700001738	hopital	Chs St Remy et Nfc Cpg Jussey	Ahbfc	14 R de la Pecherie	70500	Jussey	47.82623	5.90546	03 84 68 25 00		40039525700415
 finess:700003767	domicile	Service Aide & Accompagnement a Domicile ADMR 70 Scey sur SA	ADMR Association	Rte de Port sur Saone	70360	Scey sur Saone et St Albin	47.66735	5.97364	03 84 68 86 87		38863850400018
 finess:700003817	domicile	Service Aide & Accompagnement a Domicile ADMR 70 Charcenne	Fedération ADMR de Haute Saône	20 Rte d'Avrigney	70700	Charcenne	47.36937	5.77862	03 84 32 85 85		
-finess:700004252	hopital	Chs St Remy et Nfc  Hja Gray	Ahbfc	R de l Arsenal	70102	Gray Cedex	47.44601	5.58763	03 84 68 25 00		40039525700324
+finess:700004252	hopital	Chs St Remy et Nfc  Hja Gray	Ahbfc	R de l Arsenal	70102	Gray	47.44601	5.58763	03 84 68 25 00		40039525700324
 finess:700004880	jour	Accueil de Jour Eliad Arc les Gray	Eliad Association	7 R des Fleurs	70100	Arc les Gray	47.46562	5.58324	03 84 65 08 37		
 finess:700006158	domicile	Service d'Aide & Accompagnement a Domicile Champagney-Herico	Fedération ADMR de Haute Saône	9 R des Freres Renaud	70100	Germigney	47.37700	5.54736	03 84 23 22 44		
 finess:700006497	protection	Dmna 70	Ahs Fc	2 R Saint Joseph	70700	Frasne le Chateau	47.46147	5.89797	03 81 65 44 44		77557130000729
@@ -385,10 +385,10 @@ finess:700780570	protection	Centre Educatif et Professionnel Saint Joseph	Ahs Fc
 finess:700781768	ehpad	EHPAD Hotel Dieu	Groupe Hospitalier de Haute Saone	87 Grande Rue	70100	Gray	47.44687	5.58950	03 84 64 61 61		
 finess:700781784	ehpad	EHPAD les Capucins	Groupe Hospitalier de Haute Saone	1 Fg des Capucins	70100	Gray	47.43454	5.59283	03 84 64 81 46		
 finess:700781834	residence	Logement Foyer Scey sur Saone	CCAS Scey sur Saone	15 R Croix de Pierre	70360	Scey sur Saone et St Albin	47.67112	5.96549	03 84 68 86 99		26700482800021
-finess:700781875	ehpad	EHPAD Cournot Changey	Hospices Cournot-Changey	11 R la Vieille Tuilerie	70104	Gray Cedex	47.43975	5.59556	03 84 64 56 00		77851322600010
+finess:700781875	ehpad	EHPAD Cournot Changey	Hospices Cournot-Changey	11 R la Vieille Tuilerie	70104	Gray	47.43975	5.59556	03 84 64 56 00		77851322600010
 finess:700782022	ehpad	EHPAD de Gy Ghhs	Groupe Hospitalier de Haute Saone	90 Grande Rue	70700	Gy	47.40393	5.80885	03 84 32 76 51		26700661700174
 finess:700782170	protection	Centre Educatif le Foyer Comtois	Addsea	Bp 13	70180	Autet	47.54213	5.69549	03 84 67 14 02		77557132600054
-finess:700782188	protection	Foyer Semi Liberte de Jeunes Filles a Gray	Ahssea	Chemin Neuf	70102	Gray Cedex	47.44683	5.58372	03 84 65 06 10		77565048400022
+finess:700782188	protection	Foyer Semi Liberte de Jeunes Filles a Gray	Ahssea	Chemin Neuf	70102	Gray	47.44683	5.58372	03 84 65 06 10		77565048400022
 finess:700783319	handicap_adultes	ESAT Handy Up Clair Joie	Groupe Associatif Handy'Up (ADAPEI 70)	R Montgillard	70500	Gevigney et Mercey	47.80008	5.93326	03 84 68 09 40		77812546800091
 finess:700783327	handicap_adultes	Etablissement d'Accueil Non Medicalise pour Ph	Groupe Associatif Handy'Up (ADAPEI 70)	7 R Montgillard	70500	Gevigney et Mercey	47.79938	5.93220	03 84 68 09 40		77812546800315
 finess:700783434	domicile	SSIAD Dampierre/Salon	Cap'Futur	R du Stade	70180	Dampierre sur Salon	47.56356	5.67179	03 84 67 10 27		
@@ -400,7 +400,7 @@ finess:700784515	domicile	Service Aide & Accompagnement a Domicile ADMR 70 Jusse
 finess:700784697	domicile	Spasad ADMR 70 Charcenne-Scey-sur-Saône	Fedération ADMR de Haute Saône	20 Rte d Avrigney	70700	Charcenne	47.36937	5.77862	03 84 32 82 51		38046067500016
 finess:700784788	ehpad	EHPAD Résidence Chantefontaine	Ahbfc	Pl du Champ de Foire	70500	Jussey	47.82691	5.90295	03 84 68 04 09		40039525700027
 finess:700784929	residence	Logement Foyer Lavoncourt	CIAS du Val Fleuri Lavoncourt	12 R de la Gare	70120	Lavoncourt	47.62604	5.78624	03 84 92 07 91		26700660900031
-finess:700784952	domicile	Saas Eliad Gray	Eliad Association	R des Freres Lumieres	70104	Gray Cedex	47.43757	5.60483	03 84 75 97 50		79217485600023
+finess:700784952	domicile	Saas Eliad Gray	Eliad Association	R des Freres Lumieres	70104	Gray	47.43757	5.60483	03 84 75 97 50		79217485600023
 finess:700785082	residence	Marpa Residence des Sources	Ass Gest Marpa Residence des Sources	14 R de Franche Comte	70120	Combeaufontaine	47.71001	5.88587	03 84 92 13 07		39298191600019
 finess:700785090	handicap_adultes	FAM Village des Hauts Pres	Ahbfc	R Camille Pissaro	70100	Gray	47.43398	5.59976	03 84 64 95 60		40039525700142
 finess:700785231	handicap_adultes	FAM la Maison Bleue	Amis 70	3 R de la Grotte	70140	Valay	47.33681	5.63832	03 84 31 50 47		41325609000015
@@ -516,7 +516,7 @@ mairie:21c7b6e5-6223-467c-a6fa-6a4ee719d319	mairie	Mairie de Remilly-sur-Tille		
 mairie:22825863-f28b-4e11-a177-cf445e0164ec	mairie	Mairie de Onay		28 Grande rue	70100	Onay	47.38547	5.68779	03 84 31 51 32	mairie.onay@gmail.com	21700394600019
 mairie:228aee57-6496-4a5b-9cc7-d9539cdbc56f	mairie	Mairie de Valleroy		2 rue de la Côte	52500	Valleroy	47.69891	5.65884	03 25 88 75 70	mairie.valleroy@gmail.com	21520416500017
 mairie:228f189f-7836-4217-8d70-b850f713c894	mairie	Mairie de Purgerot		2 rue des Bournaux	70160	Purgerot	47.74040	5.92857	03 84 68 72 93	purgerot.mairie@wanadoo.fr	21700427400015
-mairie:239a2612-ea47-4a91-8c94-065c10fd5c3a	mairie	Mairie de Langres		Place de l'Hôtel-de-Ville	52200	Langres Cedex	47.86565	5.33033	03 25 87 77 77	accueil@langres.fr	21520192200014
+mairie:239a2612-ea47-4a91-8c94-065c10fd5c3a	mairie	Mairie de Langres		Place de l'Hôtel-de-Ville	52200	Langres	47.86565	5.33033	03 25 87 77 77	accueil@langres.fr	21520192200014
 mairie:23e87050-41ed-467f-8083-fc1b4ac2f13f	mairie	Mairie de Sornay		5 Grande rue	70150	Sornay	47.27803	5.69744	03 84 32 25 36	mairie.sornay70@orange.fr	21700494400013
 mairie:24bb5f70-2708-4019-9548-c610a1a0bc77	mairie	Mairie de Rans		2 rue des Écoles	39700	Rans	47.14192	5.72778	03 84 71 17 56	mairie@rans.fr	21390452700016
 mairie:24ff9ab0-8655-4feb-81a7-399d75bd2e70	mairie	Mairie de Plesnoy		2 Grande rue	52360	Plesnoy	47.89177	5.49792	03 25 90 63 73	mairie.plesnoy@wanadoo.fr	21520426400018
@@ -900,7 +900,7 @@ mairie:9d1c085b-ca19-4875-bccb-0a851b80f5dd	mairie	Mairie de Saint-Vit		3 place 
 mairie:9db91a38-9d77-44e1-a4e1-0c65ffb6a0ca	mairie	Mairie de Bugnières		12 rue de l'Éolienne	52210	Bugnières	47.94360	5.10003	03 25 32 97 11	mairie.de.bugnieres@wanadoo.fr	21520055100012
 mairie:9df9152f-c65e-408e-8695-68ad82d58969	mairie	Mairie de Berthelange		3 place de l'Église	25410	Berthelange	47.19806	5.77879	03 81 87 70 21	mairieberthelange@wanadoo.fr	21250055700013
 mairie:9e1e62c6-9cb9-4270-9f8e-a32255aa0fcc	mairie	Mairie des Auxons		1 rue de l'Église-Saint-Pierre	25870	Les Auxons	47.30056	5.97074	03 81 58 72 69	mairie@lesauxons.fr	20004843700012
-mairie:9e8ff89c-1ec9-48df-9188-06b667536500	mairie	Mairie de Gray		1 place Charles-de-Gaulle	70103	Gray Cedex	47.44564	5.59225	03 84 65 11 14	mairie@ville-gray.fr	21700279900153
+mairie:9e8ff89c-1ec9-48df-9188-06b667536500	mairie	Mairie de Gray		1 place Charles-de-Gaulle	70103	Gray	47.44564	5.59225	03 84 65 11 14	mairie@ville-gray.fr	21700279900153
 mairie:9e9759c1-09b7-4559-92c0-c49bba0eeab0	mairie	Mairie de Saulxures		2 rue de la Mairie	52140	Saulxures	47.95466	5.58633	03 25 88 11 75	mairie-saulxures52@orange.fr	20003133400010
 mairie:9efadc6e-4897-43ee-af03-723a9a3111a4	mairie	Mairie de Colombine		1 rue de l'Abreuvoir	70700	Colombine	47.39320	5.76007	03 84 32 88 71	mairiecolombine@gmail.com	93861858400016
 mairie:9f0c4e1f-cfa1-47a5-9a01-83ab8320ee2d	mairie	Mairie de Sennecey-lès-Dijon		5 rue de l'Église	21800	Sennecey-lès-Dijon	47.29130	5.10210	03 80 47 00 12	contact-mairie@sennecey-les-dijon.fr	21210605800010

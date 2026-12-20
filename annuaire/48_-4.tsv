@@ -1,9 +1,9 @@
-finess:220000111	hopital	Polyclinique du Tregor	Polyclinique du Tregor	R du Jacques Feuillu	22303	Lannion Cedex	48.72556	-3.44452	02 96 46 65 65		31124247300024
+finess:220000111	hopital	Polyclinique du Tregor	Polyclinique du Tregor	R du Jacques Feuillu	22303	Lannion	48.72556	-3.44452	02 96 46 65 65		31124247300024
 finess:220000236	hopital	Centre Hospitalier de Plouguernevel	Association Hospitaliere de Bretagne	2 Rte de Rostrenen	22110	Plouguernevel	48.24035	-3.25433	02 96 57 10 00		40094447600029
 finess:220000343	hopital	Centre Hospitalier de Guingamp	Centre Hospitalier Guingamp	17 R de l'Armor	22200	Pabu	48.56573	-3.14536	02 96 44 56 56		26220002500019
-finess:220000368	hopital	Centre Hospitalier de Lannion	Centre Hospitalier Lannion	R Kergomar	22303	Lannion Cedex	48.77171	-3.46908	02 96 05 71 11		
+finess:220000368	hopital	Centre Hospitalier de Lannion	Centre Hospitalier Lannion	R Kergomar	22303	Lannion	48.77171	-3.46908	02 96 05 71 11		
 finess:220000459	handicap_enfants	Dispositif Enfance Trégor	ADAPEI Nouelles Cotes d'Armor	2 R Angela Duval	22220	Minihy Treguier	48.78021	-3.24351	02 96 92 33 26		77556888400024
-finess:220000541	hopital	Centre Hospitalier Paimpol	CH de Saint Brieuc Paimpol Treguier	Che de Kerpuns	22501	Paimpol Cedex	48.77466	-3.03607	02 96 55 60 00		
+finess:220000541	hopital	Centre Hospitalier Paimpol	CH de Saint Brieuc Paimpol Treguier	Che de Kerpuns	22501	Paimpol	48.77466	-3.03607	02 96 55 60 00		
 finess:220000608	hopital	Centre Hospitalier Bon Sauveur	Fondation Bon Sauveur	1 R Bon Sauveur	22140	Begard	48.63054	-3.29570	02 96 45 20 10		38794479600011
 finess:220001259	hopital	Centre Hospitalier Treguier	CH de Saint Brieuc Paimpol Treguier	Tour Saint Michel	22220	Treguier	48.78113	-3.23518	02 96 92 30 72		
 finess:220002018	ehpad	EHPAD Monseigneur Bouche	Maison de Retraite Monseigneur Bouche	1 R du Hambout	22110	Rostrenen	48.23531	-3.32496	02 96 29 02 58		26220014000016
@@ -26,27 +26,27 @@ finess:220004535	ehpad	EHPAD les Mouettes	CCAS Lezardrieux	4 Imp Docteur Pierre 
 finess:220004576	ehpad	EHPAD Ti Kerjean	CCAS St Nicolas du Pelem	R Sainte Trephine	22480	St Nicolas du Pelem	48.31386	-3.16072	02 96 29 74 48		26220035500028
 finess:220004626	ehpad	EHPAD Residence du Launay	CCAS Pleubian	58 R de Boisgelin	22610	Pleubian	48.83507	-3.14944	02 96 22 92 75		26220049600061
 finess:220004659	residence	Foyer-Logement pour Personnes Agees	CCAS de Treguier	R du Phare de la Corne	22220	Treguier	48.78130	-3.23852	02 96 92 21 10		26220032200028
-finess:220004725	domicile	SAD Aide et Soins Lannion-Trégor Solidarités	GCSMS Lannion Tregor Solidarites	1 R Gaspard Monge	22307	Lannion Cedex	48.75467	-3.45034	02 96 37 21 79		87977698700023
+finess:220004725	domicile	SAD Aide et Soins Lannion-Trégor Solidarités	GCSMS Lannion Tregor Solidarites	1 R Gaspard Monge	22307	Lannion	48.75467	-3.45034	02 96 37 21 79		87977698700023
 finess:220004881	domicile	SAAD du Corong - Site Mael Carhaix	Services a Domicile du Corong	4 R de la Poste	22340	Mael Carhaix	48.28462	-3.42488	02 96 24 71 61		82902816600017
 finess:220004964	ehpad	EHPAD Residence Ti An Diskuizh	CCAS Bon Repos sur Blavet	4 R du Pontiou	22570	Bon Repos sur Blavet	48.24317	-3.12211	02 96 36 91 22		20006561300024
 finess:220004998	ehpad	EHPAD Kreiz Ker	CCAS Begard	1 R Saint-Yves	22140	Begard	48.62925	-3.30243	02 96 45 25 05		26220059500029
-finess:220005052	ehpad	Residence les Embruns	CH de Saint Brieuc Paimpol Treguier	Pl de Bretagne	22501	Paimpol Cedex	48.77731	-3.05034	02 96 55 60 95		26220009000294
+finess:220005052	ehpad	Residence les Embruns	CH de Saint Brieuc Paimpol Treguier	Pl de Bretagne	22501	Paimpol	48.77731	-3.05034	02 96 55 60 95		26220009000294
 finess:220005383	ehpad	Maison de Retraite Notre Dame Plestin les Greves	Association de Kergus	30 R de Kergus	22310	Plestin les Greves	48.65825	-3.63075	02 96 35 62 16		31782342500010
 finess:220005433	ehpad	EHPAD Residence Paul Hernot	CCAS Lannion	4 R Emmanuel Sieyes	22300	Lannion	48.72696	-3.44850	02 96 37 04 18		26220050400021
-finess:220005540	ehpad	Maison de Retraite CH Lannion	Centre Hospitalier Lannion	R Kergomar	22303	Lannion Cedex	48.72439	-3.46257	02 96 05 71 11		26220007400041
-finess:220005557	hopital	Ctre de Long Sejour CH Lannion	Centre Hospitalier Lannion	R Kergomar	22303	Lannion Cedex	48.72439	-3.46257	02 96 05 71 11		26220007400033
+finess:220005540	ehpad	Maison de Retraite CH Lannion	Centre Hospitalier Lannion	R Kergomar	22303	Lannion	48.72439	-3.46257	02 96 05 71 11		26220007400041
+finess:220005557	hopital	Ctre de Long Sejour CH Lannion	Centre Hospitalier Lannion	R Kergomar	22303	Lannion	48.72439	-3.46257	02 96 05 71 11		26220007400033
 finess:220005631	ehpad	EHPAD les Magnolias	CIAS de Pontrieux	16 R Traou-Meledern	22260	Pontrieux	48.69513	-3.16221	02 96 95 11 50		20002273900029
 finess:220005664	domicile	SAD Aide et Soins du Corong	Services a Domicile du Corong	4 R de la Poste	22340	Mael Carhaix	48.28462	-3.42488	02 96 24 71 61		82902816600017
 finess:220005672	hopital	Hopital de Jour Adultes Cmp Cattg Guingamp	Fondation Bon Sauveur	17 R de l'Armor	22200	Pabu	48.56573	-3.14536	02 96 13 51 10		38794479600110
-finess:220005771	handicap_adultes	ESAT du Tregor	Emeraude Id	17 R Louis de Broglie	22305	Lannion Cedex	48.75856	-3.46714	02 96 48 40 00		33103561800106
+finess:220005771	handicap_adultes	ESAT du Tregor	Emeraude Id	17 R Louis de Broglie	22305	Lannion	48.75856	-3.46714	02 96 48 40 00		33103561800106
 finess:220006407	ehpad	EHPAD CH Treguier	CH de Saint Brieuc Paimpol Treguier	Tour Saint-Michel	22220	Treguier	48.78113	-3.23518	02 96 92 30 72		26220009000260
 finess:220006514	ehpad	Maison de Retraite CH Guingamp	Centre Hospitalier Guingamp	17 R de l 'Armor	22200	Pabu	48.56573	-3.14536	02 96 44 56 56		26220002500027
-finess:220006522	hopital	Centre de Planification et d'Education Familiale	CH de Saint Brieuc Paimpol Treguier	R de Keriagu	22501	Paimpol Cedex	48.77187	-3.02772	02 96 20 86 02		
+finess:220006522	hopital	Centre de Planification et d'Education Familiale	CH de Saint Brieuc Paimpol Treguier	R de Keriagu	22501	Paimpol	48.77187	-3.02772	02 96 20 86 02		
 finess:220006555	handicap_adultes	Esatco Site du Pays Guingamp	ADAPEI Nouelles Cotes d'Armor	2 Imp Pen Duo Bihan	22200	Plouisy	48.57404	-3.17410	02 96 40 11 70		77556888400214
 finess:220006688	ehpad	EHPAD Belle Isle en Terre	CCAS Belle Isle en Terre	5 Pl de l'Eglise	22810	Belle Isle en Terre	48.54515	-3.39721	02 96 43 00 16		26220058700034
 finess:220006811	residence	Residence le Quinic	CCAS Paimpol	9 R du Quinic	22500	Paimpol	48.77768	-3.04829	02 96 22 06 00		26220093400020
 finess:220006910	ehpad	Residence EHPAD de Penvenan	CCAS Penvenan	2 R de Poulpiquet	22710	Penvenan	48.81326	-3.29652	02 96 92 72 14		26220390400020
-finess:220007215	handicap_enfants	CAMSP Lannion	Centre Hospitalier Lannion	R Kergomar	22303	Lannion Cedex	48.72439	-3.46257	02 96 05 71 78		26220007400108
+finess:220007215	handicap_enfants	CAMSP Lannion	Centre Hospitalier Lannion	R Kergomar	22303	Lannion	48.72439	-3.46257	02 96 05 71 78		26220007400108
 finess:220007231	handicap_adultes	Foyer de l'Esatco Pays de Guingamp	ADAPEI Nouelles Cotes d'Armor	17 R du Marechal Foch	22200	Guingamp	48.56108	-3.15990	02 96 44 34 56		77556888400404
 finess:220007462	handicap_enfants	SESSAD de Trestel	Centre Hospitalier Lannion	13 R Trestel	22660	Trevou Treguignec	48.82155	-3.34957	02 96 05 65 65		26220007400140
 finess:220007645	hopital	Ctre de Long Sejour CH Treguier	CH de Saint Brieuc Paimpol Treguier	Tour Saint Michel	22220	Treguier	48.78113	-3.23518	02 96 92 30 72		
@@ -76,7 +76,7 @@ finess:220014385	handicap_adultes	EANM Satra Guingamp	ADAPEI Nouelles Cotes d'Ar
 finess:220014674	ehpad	EHPAD Mutualiste Keravallo	Mutualite Bretagne Retraite	3 R Yves Derriennic	22140	Cavan	48.67162	-3.34441	02 96 35 93 64		39760780500033
 finess:220014690	ehpad	Maison de Retraite de l'Abbaye	Fondation Bon Sauveur	24 R Saint-Bernard	22140	Begard	48.63174	-3.29429	02 96 45 37 60		38794479600045
 finess:220014799	ehpad	EHPAD Mutualiste Ti Ma Zud	Mutualite Bretagne Retraite	4 All Fao	22540	Louargat	48.56758	-3.33634	02 96 43 50 57		39760780500041
-finess:220014815	ehpad	Residence les Terres Neuvas	CH de Saint Brieuc Paimpol Treguier	Che de Kerpuns	22501	Paimpol Cedex	48.77466	-3.03607	02 96 55 60 00		26220009000310
+finess:220014815	ehpad	Residence les Terres Neuvas	CH de Saint Brieuc Paimpol Treguier	Che de Kerpuns	22501	Paimpol	48.77466	-3.03607	02 96 55 60 00		26220009000310
 finess:220014823	ehpad	EHPAD Mutualiste la Colline	Mutualite Bretagne Retraite	5 R du Croisic	22200	Plouisy	48.57935	-3.18649	02 96 21 27 92		39760780500066
 finess:220014831	ehpad	EHPAD Mutualiste Ker Guen	Mutualite Bretagne Retraite	Ker Guen	22700	Louannec	48.79443	-3.41279	02 96 91 25 55		39760780500058
 finess:220014880	handicap_adultes	EAM Maison des Fontaines	Fondation Bon Sauveur	R St Bernard	22140	Begard	48.63264	-3.29679	02 96 45 37 65		38794479600052
@@ -97,12 +97,12 @@ finess:220018659	handicap_adultes	Établissement d'Accueil Non Medicalisé	ADAPE
 finess:220018741	residence	Residence Autonomie les Glycines	Commune de Trevou Treguignec	Pl du 19 Mars 1962	22660	Trevou Treguignec	48.81167	-3.35813	02 96 91 77 58		21220379800088
 finess:220019277	ehpad	Residence du Parc Sainte Anne	CCAS Lannion	6 R Paul Peral	22300	Lannion	48.72991	-3.46349	02 96 46 13 25		26220050400104
 finess:220019335	handicap_adultes	Esatco Site Paimpol	ADAPEI Nouelles Cotes d'Armor	10 Che Louis Armez	22860	Plourivo	48.74484	-3.06624	02 96 55 41 30		77556888400875
-finess:220019640	ehpad	Residence Ty Tud Coz	CH de Saint Brieuc Paimpol Treguier	36 Che de Kerpuns	22501	Paimpol Cedex	48.77330	-3.03680	02 96 55 60 00		26220009000344
-finess:220019806	domicile	SAD GCSMS Lannion Tregor Solidarites Site Lannion	GCSMS Lannion Tregor Solidarites	1 R Gaspard Monge	22307	Lannion Cedex	48.75467	-3.45034	02 96 05 09 00		87977698700114
+finess:220019640	ehpad	Residence Ty Tud Coz	CH de Saint Brieuc Paimpol Treguier	36 Che de Kerpuns	22501	Paimpol	48.77330	-3.03680	02 96 55 60 00		26220009000344
+finess:220019806	domicile	SAD GCSMS Lannion Tregor Solidarites Site Lannion	GCSMS Lannion Tregor Solidarites	1 R Gaspard Monge	22307	Lannion	48.75467	-3.45034	02 96 05 09 00		87977698700114
 finess:220019822	domicile	SAD Gccsms Lannion Trégor Solidarités Site Plouaret Cavan	GCSMS Lannion Tregor Solidarites	5 Hent Bechenneg	22420	Le Vieux Marche	48.60858	-3.45747	02 96 38 85 38		
 finess:220019962	domicile	SAAD GCSMS Lannion Tregor Solidarites	GCSMS Lannion Tregor Solidarites	Kerantour	22740	Pleudaniel	48.78078	-3.14686	02 96 05 09 00		87977698700072
-finess:220020101	hopital	Unite de Dialyse Medicalisee de Lannion	CH de Saint Brieuc Paimpol Treguier	Kergomar	22303	Lannion Cedex	48.77171	-3.46908	02 96 01 71 23		26220007400017
-finess:220020119	hopital	Unite de Dialyse Medicalisee de Paimpol	CH de Saint Brieuc Paimpol Treguier	Che de Malabry	22501	Paimpol Cedex	48.77081	-3.03260	02 96 01 71 23		26220011600016
+finess:220020101	hopital	Unite de Dialyse Medicalisee de Lannion	CH de Saint Brieuc Paimpol Treguier	Kergomar	22303	Lannion	48.77171	-3.46908	02 96 01 71 23		26220007400017
+finess:220020119	hopital	Unite de Dialyse Medicalisee de Paimpol	CH de Saint Brieuc Paimpol Treguier	Che de Malabry	22501	Paimpol	48.77081	-3.03260	02 96 01 71 23		26220011600016
 finess:220020150	residence	EHPA le Verger des Korrigans	CCAS Penvenan	2 R de Poulpiquet	22710	Penvenan	48.81326	-3.29652	02 96 92 72 14		26220390400046
 finess:220020184	ehpad	Residence Keramour a Rostrenen	Association Hospitaliere de Bretagne	R de la Corderie	22110	Rostrenen	48.23155	-3.31348	02 96 57 40 70		40094447600037
 finess:220020473	domicile	SAD GCSMS Lannion Tregor Solidarites Site St Quay Perros	GCSMS Lannion Tregor Solidarites	25 Av de la Mairie	22700	St Quay Perros	48.78946	-3.44650	02 96 05 09 00		87977698700106
@@ -151,8 +151,8 @@ finess:220026397	domicile	Maison Ages et Vie Ploubezre	SAS Avs Besancon (Ages & 
 finess:220026504	domicile	SAD Domaliance Guingamp	SARL A2micile Region Centre	3 R Ernest Renan	22200	Guingamp	48.56297	-3.15530			79148134400947
 finess:220026835	domicile	Saadf ADMR Corlay Rostrenen	Federation Departementale ADMR 22	7 R Sainte-Anne	22320	Corlay	48.31597	-3.05481			33961799500024
 finess:220026926	residence	Résidence Autonomie le Val d'Or	Residence le Val d Or		22170	St Jean Kerdaniel	48.56570	-3.02215			
-finess:290000033	hopital	C.H. des Pays de Morlaix	Centre Hospitalier des Pays de Morlaix	15 R Kersaint Gilly	29672	Morlaix Cedex	48.56988	-3.83061	02 98 62 61 60		26290009500015
-finess:290000256	hopital	CHRU Brest Site Hopital de Carhaix	CHRU Brest	R Dr Menguy	29835	Carhaix Plouguer Cedex	48.27435	-3.57798	02 98 99 20 20		20002305900039
+finess:290000033	hopital	C.H. des Pays de Morlaix	Centre Hospitalier des Pays de Morlaix	15 R Kersaint Gilly	29672	Morlaix	48.56988	-3.83061	02 98 62 61 60		26290009500015
+finess:290000256	hopital	CHRU Brest Site Hopital de Carhaix	CHRU Brest	R Dr Menguy	29835	Carhaix Plouguer	48.27435	-3.57798	02 98 99 20 20		20002305900039
 finess:290000314	ehpad	EHPAD Centre Hospitalier Carhaix	CHRU Brest	1 R du Docteur Menguy	29270	Carhaix Plouguer	48.27509	-3.57581	02 98 99 20 74		20002305900187
 finess:290000389	hopital	Centre Hospitalier Lanmeur	Centre Hospitalier Lanmeur	9 R Traon Bezeden	29620	Lanmeur	48.64761	-3.71019	02 98 78 84 84		26290013700015
 finess:290000470	handicap_enfants	Institut Medico-Educatif Rosbriant de Briec	Association les Genets d'Or	86 Rte de Landudal	29510	Briec	48.09653	-3.99654	02 98 57 90 91		77757176100033
@@ -160,8 +160,8 @@ finess:290000553	hopital	CH Morlaix Site de Plougonven	Centre Hospitalier des Pa
 finess:290000611	handicap_enfants	Institut Medico-Educatif du Velery les Genets d'Or	Association les Genets d'Or	8 R de la Hautiere	29600	Plourin les Morlaix	48.56328	-3.82355	02 98 88 83 32		77757176100256
 finess:290000702	handicap_enfants	Dime de Trevidy	Fondation Masse Trevidy	Rte de Paris	29610	Plouigneau	48.56429	-3.63630	02 98 88 04 61		77758274300152
 finess:290000884	ehpad	EHPAD Saint Francois	Association Yvanne	74 All Saint Francois	29600	St Martin des Champs	48.60057	-3.84670	02 98 88 00 20		90410761200023
-finess:290000983	hopital	Fondation Ildys Site St Luc	Fondation Ildys	Av Victor Hugo	29682	Roscoff Cedex	48.72393	-3.99082	02 98 29 25 25		77762928800039
-finess:290002146	ehpad	Etabt Hebergemt Personnes Agees Dependantes	EHPAD du Haut Leon	31 R Brizeux	29682	Roscoff Cedex	48.72075	-3.98521	02 98 69 72 63		20007364100025
+finess:290000983	hopital	Fondation Ildys Site St Luc	Fondation Ildys	Av Victor Hugo	29682	Roscoff	48.72393	-3.99082	02 98 29 25 25		77762928800039
+finess:290002146	ehpad	Etabt Hebergemt Personnes Agees Dependantes	EHPAD du Haut Leon	31 R Brizeux	29682	Roscoff	48.72075	-3.98521	02 98 69 72 63		20007364100025
 finess:290002153	ehpad	Etablissement Hebergement pour Personnes Agees Dependantes	EHPAD du Haut Leon	82 R du Pont Neuf	29250	St Pol de Leon	48.68447	-3.99554	02 98 69 12 35		20007364100017
 finess:290002161	ehpad	EHPAD au Chene	EHPAD au Chene	2 R Louis Pasteur	29390	Scaer	48.02748	-3.69957	02 98 59 41 83		26290028500012
 finess:290002179	ehpad	Etablissement Hebergement Personnes Agees Dependantes	Maison de Retraite de Taule	4 R du Bel Air	29670	Taule	48.60034	-3.89420	02 98 67 11 24		26290029300016
@@ -182,7 +182,7 @@ finess:290005107	handicap_adultes	Etablissement et Service d'Aide par le Travail
 finess:290005115	handicap_adultes	EANM de Kerozal	Association les Genets d'Or	Rte Kerozal	29670	Taule	48.63321	-3.87864	02 98 72 20 40		77757176100041
 finess:290005511	handicap_adultes	Residence du Rivoal	Ass les Papillons Blancs du Finistere	1 R des Chataigniers	29190	Pleyben	48.22677	-3.97619	02 98 81 46 34		77557785100469
 finess:290005818	domicile	Service Polyvalent d'Aide et de Soins a Domicile	Association As Domicile	33 R de Brest	29600	Morlaix	48.57557	-3.82938	02 98 68 10 36		77757456700023
-finess:290005875	handicap_adultes	Etablissement et Service d'Aide par le Travail Kan Ar Mor	Association Kan Ar Mor	R Malik Oussekine	29833	Carhaix Plouguer Cedex	48.28200	-3.55991	02 98 99 35 35		77753688900127
+finess:290005875	handicap_adultes	Etablissement et Service d'Aide par le Travail Kan Ar Mor	Association Kan Ar Mor	R Malik Oussekine	29833	Carhaix Plouguer	48.28200	-3.55991	02 98 99 35 35		77753688900127
 finess:290005883	handicap_adultes	Foyer Uve Kan Ar Mor Carhaix	Association Kan Ar Mor	22 R Quatre Vents	29270	Carhaix Plouguer	48.28065	-3.57258	02 98 99 35 15		77753688900168
 finess:290005891	ehpad	EHPAD de Kerlizou	CCAS de Carantec	2 Imp les Pres	29660	Carantec	48.66668	-3.91804	02 98 67 91 90		26290086300024
 finess:290006162	domicile	SAD de Morlaix Léon Trégor	Asso Centre Sante Taule-Plouenan	1 R des Genets	29670	Taule	48.60542	-3.89858	02 98 67 14 83		31864911800037
@@ -192,9 +192,9 @@ finess:290007921	domicile	SAD de Morlaix Léon Trégor	Centre Hospitalier Lanmeu
 finess:290008291	hopital	USLD CH de Morlaix	Centre Hospitalier des Pays de Morlaix	Rte de Plourin	29640	Plougonven	48.55882	-3.78310	02 98 62 61 60		26290009500148
 finess:290009117	residence	Residence Keric An Holl	CCAS de Plougasnou	R Charles de Gaulle	29630	Plougasnou	48.69275	-3.78772	02 98 67 30 90		26290161400020
 finess:290009158	domicile	SAD Aide et Soins Adsmn	Association des Montagnes Noires	1 Pl Park de l'Isle	29520	Chateauneuf du Faou	48.18683	-3.81674	02 98 73 43 76		33028439900020
-finess:290009224	ehpad	EHPAD Belizal	Epms Intercommunal Morlaix Plougonven	15 R Kersaint Gilly	29672	Morlaix Cedex	48.56988	-3.83061	02 98 62 61 60	secmedbelizal@ch-morlaix.fr	99241470600018
+finess:290009224	ehpad	EHPAD Belizal	Epms Intercommunal Morlaix Plougonven	15 R Kersaint Gilly	29672	Morlaix	48.56988	-3.83061	02 98 62 61 60	secmedbelizal@ch-morlaix.fr	99241470600018
 finess:290009497	handicap_adultes	Etablt et Service d'Aide par le Travail Claude Martiniere	Ozea	R Paul Langevin	29390	Scaer	48.02312	-3.70166	02 98 59 46 43		98912936600088
-finess:290009919	residence	Residence Autonomie la Salette	CIAS du Poher	32 R Anatole le Braz	29834	Carhaix Plouguer Cedex	48.27574	-3.56799	02 98 93 32 60		20000373900022
+finess:290009919	residence	Residence Autonomie la Salette	CIAS du Poher	32 R Anatole le Braz	29834	Carhaix Plouguer	48.27574	-3.56799	02 98 93 32 60		20000373900022
 finess:290014356	handicap_adultes	Maison d'Accueil Specialisee	Association les Genets d'Or	80 R du Croissant	29600	Morlaix	48.61104	-3.83046	02 98 62 35 32		77757176100405
 finess:290016690	hopital	Hopital de Jour de Carhaix - Psychiatrie Infanto-Juvenile	Centre Hospitalier des Pays de Morlaix	5 R du Guesclin	29270	Carhaix Plouguer	48.27334	-3.58473	02 98 93 24 98		26290009500064
 finess:290016716	hopital	Hopital de Jour du C.H.G de Morlaix - Secteur 7	Centre Hospitalier des Pays de Morlaix	13 R des Cedres	29600	Morlaix	48.58613	-3.81290	02 98 88 08 91		26290009500122
@@ -242,7 +242,7 @@ finess:290032911	handicap_adultes	Foyer de Vie Kan Ar Mor Pleyben	Association Ka
 finess:290033661	ehpad	EHPAD Argoat	Centre Hospitalier des Pays de Morlaix	Rte de Plourin	29640	Plougonven	48.52079	-3.71266	02 98 62 61 60		26290009500478
 finess:290035609	protection	Ue de la Garenne - Maison Chopin	Conseil Departemental Finistere	2 R Chopin	29600	Plourin les Morlaix	48.56697	-3.82102	02 98 15 28 11		
 finess:290035807	ehpad	Residence de Persivien	CHRU Brest	R de Persivien	29270	Carhaix Plouguer	48.27419	-3.55152	02 98 99 31 40		20002305900195
-finess:290036722	hopital	CHRU Brest Site Perharidy Fondation Ildys	CHRU Brest		29684	Roscoff Cedex	48.72621	-3.98552	02 98 22 33 33		
+finess:290036722	hopital	CHRU Brest Site Perharidy Fondation Ildys	CHRU Brest		29684	Roscoff	48.72621	-3.98552	02 98 22 33 33		
 finess:290036847	ehpad	Accueil de Jour EHPAD la Vallee	Centre Hospitalier Lanmeur	1 Pl de l'Eglise	29620	Lanmeur	48.64719	-3.71597	02 98 78 84 84		
 finess:290036920	protection	Accueil Jeunes Majeurs UDAF 29	UDAF du Finistere	12 Rte de Carhaix	29600	St Martin des Champs	48.56960	-3.83752	02 98 33 30 61		
 finess:290037142	domicile	SAAD Junior Senior'S Services Bretagne Morlaix	Junior Senior'S Services Bretagne	9 Bd Rene Fily	29600	St Martin des Champs	48.57306	-3.84954	02 98 63 82 53		48926687400200

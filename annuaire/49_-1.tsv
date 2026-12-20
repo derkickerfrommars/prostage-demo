@@ -1,18 +1,18 @@
-finess:140000019	handicap_enfants	Institut Thérapeutique Éducatif et Pédagogique	Acsea	6 R des Vaux de la Folie	14076	Caen Cedex 5	49.20129	-0.36965	02 31 53 40 20		77556139200140
+finess:140000019	handicap_enfants	Institut Thérapeutique Éducatif et Pédagogique	Acsea	6 R des Vaux de la Folie	14076	Caen	49.20129	-0.36965	02 31 53 40 20		77556139200140
 finess:140000076	hopital	Centre Hospitalier d'Aunay sur Odon	CH Aunay-Bayeux	5 R de l'Hopital	14260	Les Monts d Aunay	49.01899	-0.63257	02 31 71 76 76		26140092300320
-finess:140000209	hopital	Centre Hospitalier Universitaire  Cote de Nacre	CHU Caen	Av Cote de Nacre	14033	Caen Cedex 9	49.20831	-0.36246	02 31 06 31 06		26140093100018
+finess:140000209	hopital	Centre Hospitalier Universitaire  Cote de Nacre	CHU Caen	Av Cote de Nacre	14033	Caen	49.20831	-0.36246	02 31 06 31 06		26140093100018
 finess:140000340	hopital	Fondation la Misericorde - Betharram	Fondation de la Misericorde	881 Bd de la Paix	14200	Herouville St Clair	49.19287	-0.32726	02 31 46 85 85		34325384500022
-finess:140000456	hopital	Etablissement Public de Sante Mentale	Epsm Caen	15 R Saint Ouen	14053	Caen Cedex 4	49.17720	-0.37777	02 31 30 50 50		26140127700015
+finess:140000456	hopital	Etablissement Public de Sante Mentale	Epsm Caen	15 R Saint Ouen	14053	Caen	49.17720	-0.37777	02 31 30 50 50		26140127700015
 finess:140000472	handicap_enfants	IME Bessin	Acsea	24 R de la Drome	14400	Vaucelles	49.28362	-0.72376	02 31 51 66 12		77556139200447
 finess:140000480	handicap_enfants	Centre de Reeducation de l'Ouie et de la Parole	Fondation Abbe Jamet	6 Av de Glattbach	14760	Bretteville sur Odon	49.17003	-0.40819	02 31 29 37 00		78071383000039
 finess:140000522	handicap_enfants	Impro Demouville	Acsea	11 R du Chateau	14840	Demouville	49.17759	-0.27213	02 31 72 37 17		77556139200058
 finess:140000530	handicap_enfants	Ditep Bessin	Acsea	42 Rte de Caen	14400	Bayeux	49.27021	-0.67984	02 31 80 51 06		77556139200041
 finess:140000589	handicap_enfants	Institut Medico Educatif	Apaei de Caen	34 R de Broceliande	14000	Caen	49.18118	-0.40781	02 31 29 13 00		77556144200184
-finess:140000605	handicap_enfants	Dme Pays de Bayeux	Association des Amis de Jean Bosco	6 R de l'Eglise	14403	Bayeux Cedex	49.27952	-0.68869	02 31 92 40 20		78071704700127
+finess:140000605	handicap_enfants	Dme Pays de Bayeux	Association des Amis de Jean Bosco	6 R de l'Eglise	14403	Bayeux	49.27952	-0.68869	02 31 92 40 20		78071704700127
 finess:140001066	ehpad	EHPAD Belle Colombe - Colombelles	Vyv3 Normandie	1 R Victor Hugo	14460	Colombelles	49.20721	-0.29190	02 31 35 87 87		79499427700372
 finess:140001272	ehpad	EHPAD Ma Maison  Caen	Petites Soeurs des Pauvres Ma Maison	7 R Porte-Millet	14000	Caen	49.17092	-0.35682	02 31 35 12 18		34022491400010
 finess:140001298	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Association les Foyers de Cluny	35 R de l Eglise	14730	Giberville	49.17893	-0.30094	02 31 84 28 59		77813459300079
-finess:140001363	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Association les Foyers de Cluny	22 Rte de Caen	14402	Bayeux Cedex	49.27204	-0.68616	02 31 92 40 53		77813459300129
+finess:140001363	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Association les Foyers de Cluny	22 Rte de Caen	14402	Bayeux	49.27204	-0.68616	02 31 92 40 53		77813459300129
 finess:140002015	protection	Service Placement Educatif Martin Luther King Aajb Louvigny	Association des Amis de Jean Bosco	12 R Longue Vue des Architectes	14111	Louvigny	49.16348	-0.40184	02 31 78 18 88		78071704700234
 finess:140002080	protection	Departement des Foyers Educatifs Cormeilles-le-Royal Acsea	Acsea	33 R des Ecoles	14123	Cormelles le Royal	49.15785	-0.33686	02 31 35 24 45		77556139200181
 finess:140002114	ehpad	EHPAD Saint Joseph - CH Falaise	CH  Falaise	All Andre Malraux	14170	St Pierre en Auge	49.01336	-0.03042	02 31 40 41 40		26140100400096
@@ -25,7 +25,7 @@ finess:140002205	handicap_adultes	Etablissement Ou Service d'Aide par le Travail
 finess:140002296	protection	Maison d'Enfants À Caractère Social Ass Ond Troarn	Ass Oeuvre Notre Dame	63 Rte de Rouen	14670	Troarn	49.18067	-0.18485	02 31 23 30 55		77556142600021
 finess:140002320	handicap_enfants	Ditep Vallée de l'Odon	Association des Amis de Jean Bosco	Cht de Tourmauville	14210	Baron sur Odon	49.12813	-0.49484	02 31 71 26 10		78071704700069
 finess:140002411	ehpad	EHPAD  la Mesnie	Alapa Region St Pierre sur Dives	26 R des Peupliers	14170	St Pierre en Auge	49.01400	-0.03498	02 31 20 70 44		78076402300013
-finess:140002445	hopital	Site Henry Dunant - CH Bayeux	CH Aunay-Bayeux	2 R d'Aprigny	14402	Bayeux Cedex	49.28071	-0.70524	02 31 51 30 00		
+finess:140002445	hopital	Site Henry Dunant - CH Bayeux	CH Aunay-Bayeux	2 R d'Aprigny	14402	Bayeux	49.28071	-0.70524	02 31 51 30 00		
 finess:140002452	hopital	Clinique de la Misericorde	Fondation de la Misericorde	15 R des Fosses Saint Julien	14000	Caen	49.18968	-0.36715	02 31 38 50 50		34325384500014
 finess:140002478	protection	MECS Semo Pierre Rayer Villers Bocage	Epcs Pierre Rayer	Bp 46	14310	Villers Bocage	49.08022	-0.65516	02 31 77 03 15		26140132700018
 finess:140002486	protection	Maison Simone Veil Aifst Caen	Aifst	166 R d'Authie	14000	Caen	49.19643	-0.40589	02 31 44 50 89		30256622900092
@@ -42,11 +42,11 @@ finess:140002965	ehpad	EHPAD Madeleine Lamy - Cormelles	Fondation de la Miserico
 finess:140003005	handicap_adultes	Ateliers de la Côte Fleurie ESAT Troarn	Apaei de la Cote Fleurie	R du Bois	14670	Troarn	49.18391	-0.18893	02 31 23 34 06		30005667800026
 finess:140003062	handicap_adultes	Maison d'Accueil Specialisee - Dozule	Apaei de la Cote Fleurie	13 Av Georges Landry	14430	Dozule	49.23026	-0.04147	02 31 79 21 52		30005667800075
 finess:140004110	ehpad	EHPAD Champ Fleury  CH Aunay Bayeux	CH Aunay-Bayeux	37 R Saint Exupere	14400	Bayeux	49.27406	-0.69652	02 31 51 51 25		26140092300262
-finess:140004136	hopital	Unite Psychiatrique - CH Bayeux	CH Aunay-Bayeux	Rte de Vaux sur Aure	14401	Bayeux Cedex	49.28648	-0.70366	02 31 92 19 51		26140092300049
+finess:140004136	hopital	Unite Psychiatrique - CH Bayeux	CH Aunay-Bayeux	Rte de Vaux sur Aure	14401	Bayeux	49.28648	-0.70366	02 31 92 19 51		26140092300049
 finess:140004201	protection	Centre Maternel Caen Cd Calvados	Departement du Calvados	89 R Caponiere	14000	Caen	49.17978	-0.37800	02 31 53 68 80		22140118500444
 finess:140004300	handicap_enfants	ITEP Bassin Caennais	Acsea	6 R du Calvaire	14123	Cormelles le Royal	49.15414	-0.32979	02 31 84 79 23		77556139200140
 finess:140004367	handicap_adultes	Ateliers de la Côte Fleurie ESAT Dozulé	Apaei de la Cote Fleurie	31 Av Georges Landry	14430	Dozule	49.22900	-0.03978	02 31 79 25 07		30005667800158
-finess:140004383	hopital	Centre Hospitalier Regional  Avenue Clemenceau Caen	CHU Caen	Av Georges Clemenceau	14033	Caen Cedex 9	49.18961	-0.34632	02 31 27 27 27		26140093100034
+finess:140004383	hopital	Centre Hospitalier Regional  Avenue Clemenceau Caen	CHU Caen	Av Georges Clemenceau	14033	Caen	49.18961	-0.34632	02 31 27 27 27		26140093100034
 finess:140004516	protection	Placement Educatif a Domicile Acsea Caen	Acsea	7 R Jean-Paul Marat	14120	Mondeville	49.17704	-0.32742	02 31 35 19 79		77556139200181
 finess:140004524	protection	Foyer Educatif Villey Acsea Caen	Acsea	16 R Villey Desmeserets	14000	Caen	49.17226	-0.35147	02 31 35 19 81		77556139200181
 finess:140004532	protection	Foyer Educatif Beausoleil Caen Acsea	Acsea	9 R Beausoleil	14000	Caen	49.16413	-0.34795	02 31 35 19 76		77556139200181
@@ -76,9 +76,9 @@ finess:140006370	domicile	SAD Ass Locale ADMR de Saint Sylvain	Federation ADMR d
 finess:140006412	domicile	SAD Ass Locale ADMR Tilly sur Seulles	Federation ADMR du Calvados	R du Bois d'Orceau	14250	Tilly sur Seulles	49.17300	-0.62601	02 31 80 21 48		
 finess:140006420	domicile	SAD Ass Locale ADMR de Villers-Bocage	Federation ADMR du Calvados	Pl Marechal Leclerc	14310	Villers Bocage	49.08066	-0.65546	02 31 77 33 12		
 finess:140006453	domicile	SAD Ass Locale ADMR Caumont l'Evente	Federation ADMR du Calvados	R de la Mairie	14240	Caumont sur Aure	49.09121	-0.80637	02 31 97 86 03		
-finess:140006461	domicile	SAD Caen Ass Una du Calvados	Ass Una du Calvados	25 Av Capitaine Georges Guynemer	14017	Caen Cedex 2	49.16752	-0.34863	02 31 35 47 57		31351094300050
+finess:140006461	domicile	SAD Caen Ass Una du Calvados	Ass Una du Calvados	25 Av Capitaine Georges Guynemer	14017	Caen	49.16752	-0.34863	02 31 35 47 57		31351094300050
 finess:140006552	domicile	SAD CCAS Cormelles le Royal	CCAS Cormelles le Royal	20 R de l Eglise	14123	Cormelles le Royal	49.15476	-0.33242	02 31 82 12 29		26140134300023
-finess:140006602	domicile	SAD CCAS Dives sur Mer	CCAS Dives sur Mer	8 R du General de Gaulle	14161	Dives sur Mer Cedex	49.28667	-0.09940	02 31 91 04 28		26140030300044
+finess:140006602	domicile	SAD CCAS Dives sur Mer	CCAS Dives sur Mer	8 R du General de Gaulle	14161	Dives sur Mer	49.28667	-0.09940	02 31 91 04 28		26140030300044
 finess:140006636	domicile	SAD CCAS Fleury sur Orne	CCAS Fleury sur Orne	10 R Serge Rouziere	14123	Fleury sur Orne	49.14785	-0.37691	02 31 35 73 01		26140064200037
 finess:140006669	domicile	SAD CCAS Hermanville-sur-Mer	CCAS Hermanville sur Mer	6 Grande Rue	14880	Hermanville sur Mer	49.28389	-0.31485	02 31 36 18 01		26140067500029
 finess:140006677	domicile	SAD CCAS Herouville-St-Clair	CCAS Herouville-St-Clair	504 Qua du Val	14200	Herouville St Clair	49.20499	-0.33378	02 31 46 23 44		26140015400033
@@ -94,7 +94,7 @@ finess:140008046	handicap_enfants	Ctr Action Medico Soc Precoce pour Deficients 
 finess:140008079	handicap_enfants	Centre d'Action Medico Sociale Precoce	Association Gaston Mialaret	24 R Bailey	14000	Caen	49.20040	-0.39206	02 31 93 70 36		78071207100056
 finess:140008095	residence	Résidence les Jours Heureux	CCAS Houlgate	1 Bd des Belges	14510	Houlgate	49.30042	-0.07501	02 31 24 83 52		26140068300015
 finess:140008194	handicap_adultes	Foyer d Hebergement de l'ESAT Philippe de Bourgoing	Association les Foyers de Cluny	35 R de l Eglise	14730	Giberville	49.17893	-0.30094	02 31 84 28 59		77813459300079
-finess:140008202	domicile	Service de Soins Infirmiers a Domicile Croix Rouge Francaise	Croix Rouge Francaise	5 R Saint Vincent de Paul	14054	Caen Cedex 4	49.15737	-0.34160	02 31 86 46 23		77567227224660
+finess:140008202	domicile	Service de Soins Infirmiers a Domicile Croix Rouge Francaise	Croix Rouge Francaise	5 R Saint Vincent de Paul	14054	Caen	49.15737	-0.34160	02 31 86 46 23		77567227224660
 finess:140008228	handicap_adultes	Foyer de l'ESAT Hélène Mac Dougall	Association les Foyers de Cluny	22 Rte Caen	14400	Bayeux	49.27204	-0.68616	02 31 92 40 53		77813459300129
 finess:140008236	ehpad	EHPAD - Douvres la Delivrande	EHPAD - Douvres la Delivrande	6 R de Bourgogne	14440	Douvres la Delivrande	49.29474	-0.37133	02 31 37 29 73		26140108700018
 finess:140008251	domicile	SSIAD - Argences	Fondation Letavernier - Pitrou	17 le Fresne	14370	Argences	49.14053	-0.16360	02 31 23 62 28		26140107900023
@@ -109,15 +109,15 @@ finess:140011826	residence	Residence Jean-Baptiste Chevallier	CCAS Dozule	R d'Oi
 finess:140011859	residence	Residence Guy Travert	CCAS Giberville	22 Rue Voltaire	14730	Giberville	49.18141	-0.28681	02 31 72 32 03		26140024600029
 finess:140011925	residence	Residence la Royale- Port en Bessin	CCAS Port en Bessin Huppain	R Jean Bart	14520	Port en Bessin Huppain	49.34012	-0.75876	02 31 21 07 10		26140001400013
 finess:140011966	residence	Residence des Acacias	CCAS Troarn	R des Acacias	14670	Troarn	49.18236	-0.18536	02 31 23 34 33		26140025300025
-finess:140012188	ehpad	EHPAD la Charité CHRU Caen	CHU Caen	53 Bd de la Charite	14033	Caen Cedex 9	49.15561	-0.34008	02 31 06 55 78		26140093100125
-finess:140012196	hopital	Etablissement Soins Longue Duree du CHRU Caen	CHU Caen	53 Bd de la Charite	14033	Caen Cedex 9	49.15561	-0.34008	02 31 82 32 89		26140093100133
+finess:140012188	ehpad	EHPAD la Charité CHRU Caen	CHU Caen	53 Bd de la Charite	14033	Caen	49.15561	-0.34008	02 31 06 55 78		26140093100125
+finess:140012196	hopital	Etablissement Soins Longue Duree du CHRU Caen	CHU Caen	53 Bd de la Charite	14033	Caen	49.15561	-0.34008	02 31 82 32 89		26140093100133
 finess:140012204	domicile	SSIAD  Bourguebus - Bretteville sur Laize	Ass. pour le Maintien À Dom. des Pa	Pl de la Mairie	14540	Bourguebus	49.12283	-0.30049	02 31 23 15 90		
 finess:140013764	handicap_enfants	Institut Medico-Educatif Chateau de Vaux  Graye sur Mer	Epms Mer et Bocage	Rte de Vallon	14470	Graye sur Mer	49.33194	-0.48899	02 31 36 20 40		20007714700011
 finess:140013822	handicap_enfants	ITEP Bassin Caennais	Acsea	Rte Villons les Buissons	14000	Caen	49.19930	-0.39946	02 31 53 40 36		77556139200140
 finess:140013889	domicile	Service de Soins Infirmiers a Domicile	Association ADMR - Alps	20 R de la Cabottiere	14210	Evrecy	49.10174	-0.50474	02 31 80 47 21		
 finess:140013921	ehpad	EHPAD  CH Aunay Bayeux	CH Aunay-Bayeux	5 R de l'Hopital	14260	Les Monts d Aunay	49.01899	-0.63257	02 31 71 76 76		26140092300338
 finess:140014341	hopital	Hopital de Jour Enf Chemin Vert (14i02) - Epsm Caen	Epsm Caen	31 R Commandant Detouchet	14000	Caen	49.18115	-0.37286	02 31 73 15 36		26140127700031
-finess:140014358	hopital	Hopital de Jour Enfant la Courte Echelle (14i02)	Epsm Caen	15 R Saint Ouen	14053	Caen Cedex 4	49.17720	-0.37777	02 31 83 25 11		26140127700817
+finess:140014358	hopital	Hopital de Jour Enfant la Courte Echelle (14i02)	Epsm Caen	15 R Saint Ouen	14053	Caen	49.17720	-0.37777	02 31 83 25 11		26140127700817
 finess:140014721	handicap_adultes	Foyer de Vie APAJH	Federation des APAJH	47 Rte d'Harcourt	14320	St Martin de Fontenay	49.11388	-0.37417	02 31 79 02 04		
 finess:140015108	ehpad	EHPAD Beau Soleil	SAS Residence du Beau Soleil	Les Castelets	14250	Ellon	49.22005	-0.67708	02 31 51 29 30		34145711700024
 finess:140015199	residence	Residence de la Haie Vigné -  Caen	CCAS Caen	29 R Damozanne	14000	Caen	49.18223	-0.38381	02 31 79 09 26		26140004800383
@@ -148,22 +148,22 @@ finess:140016593	ehpad	EHPAD Residence la Palmeraie - Caen	SAS la Palmeraie	2 R 
 finess:140016601	ehpad	EHPAD le Belvedere	SARL Jetagena	4 R des Marronniers	14540	Le Castelet	49.08150	-0.27430	02 31 23 82 23		43753444900016
 finess:140016718	handicap_adultes	Foyer Insertion Transition Accueil Handicapes Mentaux Lebise	Apaei de Caen	1 R des Eudistes	14200	Herouville St Clair	49.21293	-0.34075	02 31 46 83 46		77556144200143
 finess:140016742	handicap_adultes	Foyer Leone Richet Bellengreville (Ex Cattp)	Association les Foyers de Cluny	7 R Felix Bouffay	14370	Bellengreville	49.12340	-0.20845	02 31 23 64 45		77813459300095
-finess:140016759	hopital	Polyclinique du Parc Caen	Polyclinique du Parc	20 Av Georges Guynemer	14052	Caen Cedex 4	49.16790	-0.34673	02 31 82 82 82		95050546100026
+finess:140016759	hopital	Polyclinique du Parc Caen	Polyclinique du Parc	20 Av Georges Guynemer	14052	Caen	49.16790	-0.34673	02 31 82 82 82		95050546100026
 finess:140016825	ehpad	EHPAD Residence le Clos de Calix	Sasu Résidence la Demi-Lune	21 R des Cultures	14000	Caen	49.18945	-0.34243	02 31 52 26 26		
 finess:140016890	ehpad	EHPAD les Tilleuls - Courseulles	SAS les Tilleuls	Lot les Tilleuls	14470	Courseulles sur Mer	49.32569	-0.45246	02 31 37 24 24		49228203300017
 finess:140016908	ehpad	EHPAD du Val-Herouville-Saint-Clair	CCAS Herouville-St-Clair	504 Qua du Val	14200	Herouville St Clair	49.20499	-0.33378	02 31 45 77 77		26140015400041
 finess:140016916	ehpad	EHPAD les Heliades  Cabourg	Les Sereniales	6 Av des Dunettes	14390	Cabourg	49.28781	-0.11488	02 31 28 21 60		43973946700033
-finess:140016957	ehpad	EHPAD Henry Dunant	Croix Rouge Francaise	15 R Guillaume Trebutien	14054	Caen Cedex 4	49.16464	-0.34675	02 31 34 25 25		77567227214000
+finess:140016957	ehpad	EHPAD Henry Dunant	Croix Rouge Francaise	15 R Guillaume Trebutien	14054	Caen	49.16464	-0.34675	02 31 34 25 25		77567227214000
 finess:140017013	handicap_adultes	Etablissement Ou Service d'Aide par le Travail	Federation des APAJH	8 R des Carriers	14123	Ifs	49.13839	-0.34219	02 31 35 17 82		78457968203439
 finess:140017054	domicile	SSIAD du Pays d'Auge - Dozule	Vyv3 Normandie	5 Pl du Monument	14430	Dozule	49.23133	-0.04532	02 31 27 77 00		79499427700844
 finess:140017096	ehpad	EHPAD Anais de Mézidon Vallée d'Auge	Fondation Anais	21 R de la Fougere	14270	Mezidon Vallee d Auge	49.07690	-0.07481	02 31 20 25 40		77562927200375
 finess:140017187	domicile	SSIAD - Dives/Mer-Houlgate-Cabourg	Vyv3 Normandie	2 R d'Hasting	14160	Dives sur Mer	49.28706	-0.09857	02 31 91 11 00		79499427702402
 finess:140017195	domicile	SSIAD - Bayeux	CH Aunay-Bayeux	2 R Louviere	14400	Bayeux	49.28209	-0.70464	02 31 51 20 02		26140092300353
 finess:140017211	ehpad	EHPAD Gustave Courbet - Caumont	SAS Vallée de l'Aure	5 Imp Boscop	14240	Caumont sur Aure	49.09396	-0.80283	02 31 77 47 47		38766215800014
-finess:140017237	hopital	Hopital Prive St Martin Caen	SAS Hopital Prive St Martin	18 R des Roquemonts	14050	Caen Cedex 4	49.19810	-0.38134	02 31 43 31 43		39821962600015
-finess:140017278	hopital	Institut de Medecine Physique et de Readaptation	Association Pierre Noal	All des Boiselles	14201	Herouville St Clair Cedex	49.21365	-0.33123	02 31 46 36 36		31491218900029
+finess:140017237	hopital	Hopital Prive St Martin Caen	SAS Hopital Prive St Martin	18 R des Roquemonts	14050	Caen	49.19810	-0.38134	02 31 43 31 43		39821962600015
+finess:140017278	hopital	Institut de Medecine Physique et de Readaptation	Association Pierre Noal	All des Boiselles	14201	Herouville St Clair	49.21365	-0.33123	02 31 46 36 36		31491218900029
 finess:140017377	handicap_adultes	Atelier d'Insertion et de Transition	Association les Compagnons - Bayeux	24 Rte de Tilly	14400	Bayeux	49.26644	-0.69562	02 31 21 14 80		78069189500061
-finess:140017401	hopital	Etablissement Soins Longue Duree	CH Aunay-Bayeux	R St Exupere	14401	Bayeux Cedex	49.27397	-0.69570	02 31 51 51 51		26140092300270
+finess:140017401	hopital	Etablissement Soins Longue Duree	CH Aunay-Bayeux	R St Exupere	14401	Bayeux	49.27397	-0.69570	02 31 51 51 51		26140092300270
 finess:140017419	hopital	Hopital de Jour Evrecy (14 G 04)	Epsm Caen	16 R de la Cabottiere	14210	Evrecy	49.10176	-0.50504	02 31 06 70 10		26140127700122
 finess:140017658	handicap_adultes	FAM Foyer Soleil - Fleury sur Orne	APF France Handicap	1 Av du 19 Mars 1962	14123	Fleury sur Orne	49.15861	-0.36019	02 31 83 45 50		77568873203693
 finess:140017682	domicile	SAAD Caen de Fil en Famille	De Fil en Famille	25 R de l'Oratoire	14000	Caen	49.18092	-0.35999	02 31 86 29 27		78071669200014
@@ -207,7 +207,7 @@ finess:140023532	domicile	SAD Ass Locale ADMR de Villers sur Mer	Federation ADMR
 finess:140023540	domicile	SAD Ass Locale ADMR des Deux Rivieres	Federation ADMR du Calvados	20 R de la Resistance	14400	Bayeux	49.26687	-0.69036	02 31 21 83 76		
 finess:140023557	domicile	SAD Ass Locale ADMR la Vallee du Dan Bieville Beuville	Federation ADMR du Calvados	13 R du Tour de Ville	14112	Bieville Beuville	49.23611	-0.32589	02 31 53 06 64		
 finess:140023565	domicile	SAD Ass Locale ADMR de Ryes	Federation ADMR du Calvados	2 R de Bayeux	14480	Creully sur Seulles	49.29073	-0.56702	02 31 51 72 67		
-finess:140023607	domicile	SAD Carpiquet Fed Dep ADMR Calvados	Federation ADMR du Calvados	7 R de Bellevue	14651	Carpiquet Cedex	49.19203	-0.43539	02 31 26 84 84		30631122600113
+finess:140023607	domicile	SAD Carpiquet Fed Dep ADMR Calvados	Federation ADMR du Calvados	7 R de Bellevue	14651	Carpiquet	49.19203	-0.43539	02 31 26 84 84		30631122600113
 finess:140023805	domicile	SAD Ass Caen Familles Services	Ass Caen Familles Services	320 Qua du Val	14200	Herouville St Clair	49.20452	-0.33050	02 31 52 02 03		42081341200038
 finess:140023979	protection	Foyer Accueil Chemin Vert Caen Cd Calvados	Departement du Calvados	2 R du Chemin Vert	14000	Caen	49.18434	-0.38489	02 31 15 64 23		22140118500410
 finess:140024019	protection	Foyer d'Accueil Georges Sand Caen Cd Calvados	Departement du Calvados	9 R George Sand	14000	Caen	49.19030	-0.38713	02 31 53 34 70		22140118500451
@@ -237,7 +237,7 @@ finess:140025560	ehpad	EHPAD le Jardin d'Elsa - Ifs	Vyv3 Normandie	4 R Elsa Trio
 finess:140025594	handicap_adultes	Foyer d'Hébergement - Ifs	Vyv3 Normandie	8 R Anton Tchekhov	14123	Ifs	49.14794	-0.35593	02 31 27 77 00		79499427700851
 finess:140025677	domicile	SAD Lion-sur-Mer Ass Optim'Services	Ass Optim'Services	25 R Edmond Bellin	14780	Lion sur Mer	49.30163	-0.31597	02 31 37 58 66		49823988800015
 finess:140025685	handicap_enfants	SESSAD Vallée de l'Odon	Association des Amis de Jean Bosco	2 Longue Vue des Astronomes	14111	Louvigny	49.16287	-0.40341	02 31 96 52 01		78071704700259
-finess:140025842	handicap_adultes	Établissement et Service d'Aide par le Travail	Acsea	10 R de la Cotonniere	14052	Caen Cedex 4	49.19737	-0.40249	02 31 08 23 21		77556139200678
+finess:140025842	handicap_adultes	Établissement et Service d'Aide par le Travail	Acsea	10 R de la Cotonniere	14052	Caen	49.19737	-0.40249	02 31 08 23 21		77556139200678
 finess:140025933	protection	MECS Ifs Association des Amis de Jean Bosco	Association des Amis de Jean Bosco	993 R du Chemin Vert	14123	Ifs	49.16114	-0.34979	02 31 35 49 80		78071704700234
 finess:140026204	handicap_adultes	FAM de Dozulé	Apaei de la Cote Fleurie	Che de l'Ancienne Briqueterie	14430	Dozule	49.22333	-0.04309	02 31 79 82 85		30005667800208
 finess:140026220	handicap_adultes	Accueil de Jour la Petite Maison	Association Issead	535 Bd de la Paix	14200	Herouville St Clair	49.19511	-0.32441	02 31 54 51 45		39907725400015
@@ -259,8 +259,8 @@ finess:140027053	ehpad	EHPAD Residence Emeraude	SAS Geriance	18 R des Bles d'Or	
 finess:140027079	ehpad	EHPAD Residence Topaze - Dozule	SAS Geriance	2 R Roquepine	14430	Dozule	49.23462	-0.03857	02 61 45 02 00		50171307700078
 finess:140027418	ehpad	EHPAD l'Oree du Golf - Epron	Vyv3 Normandie	R Olympe de Gouges	14610	Epron	49.22162	-0.36520	02 31 53 90 55		79499427702113
 finess:140027442	handicap_enfants	Dame les Coteaux Fleuris	Association des Amis de Jean Bosco	156 All des Tilleuls	14160	Dives sur Mer	49.28385	-0.09078	02 61 53 07 10		78071704700358
-finess:140027681	hopital	Cmpr la Clairiere Herouville St Clair	Fondation Normandie Generations	3 All des Boiselles	14201	Herouville St Clair Cedex	49.21379	-0.33157	02 31 58 32 30		78095665200223
-finess:140027913	hopital	Centre de Recherche Clinique de Bn	CHU Caen	Av Cote de Nacre	14033	Caen Cedex 9	49.20831	-0.36246	02 31 06 31 06		26140093100257
+finess:140027681	hopital	Cmpr la Clairiere Herouville St Clair	Fondation Normandie Generations	3 All des Boiselles	14201	Herouville St Clair	49.21379	-0.33157	02 31 58 32 30		78095665200223
+finess:140027913	hopital	Centre de Recherche Clinique de Bn	CHU Caen	Av Cote de Nacre	14033	Caen	49.20831	-0.36246	02 31 06 31 06		26140093100257
 finess:140028010	ehpad	EHPAD le Florilege - Fleury sur Orne	SAS le Florilege	26 Grande Rue	14123	Fleury sur Orne	49.14076	-0.37717	02 31 78 57 57		53843766600026
 finess:140028044	hopital	CHU - Centre Consultation Dentaire	CHU Caen	Av Cote de Nacre	14000	Caen	49.19998	-0.36077	02 31 06 31 06		
 finess:140028119	handicap_adultes	EAM Teranga	Vyv3 Normandie	3 Pl de la Galumelle	14790	Verson	49.15879	-0.44892	02 31 06 83 30		79499427702170
@@ -269,14 +269,14 @@ finess:140028283	handicap_enfants	Institut Medico-Social - Bretteville sur Odon	
 finess:140028473	residence	Residence la Bruyere - Mezidon Canon	CCAS Mezidon Canon	20 R Edouard Vaillant	14270	Mezidon Vallee d Auge	49.07626	-0.07636	02 31 20 09 70		13002265000027
 finess:140028499	handicap_enfants	SESSAD - Site Secondaire du Ditep Bessin	Acsea	2 Pl de la Lombardie	14400	Bayeux	49.27627	-0.70255	02 31 92 06 00		
 finess:140028507	handicap_adultes	Foa de la Tourneresse - Cairon	Apaei de Caen	R des Noisetiers	14610	Cairon	49.23642	-0.45302	02 61 45 17 94		77556144200267
-finess:140028705	hopital	Art-Therapie (Inters)  Hdj -Epsm Caen	Epsm Caen	15 R Saint Ouen	14053	Caen Cedex 4	49.17720	-0.37777	02 31 30 50 50		
+finess:140028705	hopital	Art-Therapie (Inters)  Hdj -Epsm Caen	Epsm Caen	15 R Saint Ouen	14053	Caen	49.17720	-0.37777	02 31 30 50 50		
 finess:140028770	domicile	SAD Bien a la Maison Caen	SAS Bien a la Maison	34 Av du 6 Juin	14000	Caen	49.17945	-0.35503	02 31 78 05 55		48937569101527
-finess:140028804	domicile	SSIAD Una du Calvados	Ass Una du Calvados	25 Av Guynemer	14017	Caen Cedex 2	49.18115	-0.37286	02 31 35 47 57		31351094300050
+finess:140028804	domicile	SSIAD Una du Calvados	Ass Una du Calvados	25 Av Guynemer	14017	Caen	49.18115	-0.37286	02 31 35 47 57		31351094300050
 finess:140028945	handicap_enfants	SESSAD Pro	Association Ladapt	721 Bd Charles Cros	14123	Ifs	49.14261	-0.33517	02 31 58 46 94		
 finess:140029000	protection	Établissement Accueil Accompagnement Vers Autonomie Mna Caen	France Terre d'Asile	320 Bd du Val	14200	Herouville St Clair	49.20452	-0.33050	02 31 54 54 30		78454750700615
 finess:140029059	domicile	SAAD les Templitudes Caen	Les Templitudes Caen les Allees	321 R de Falaise	14000	Caen	49.15456	-0.34386	02 31 52 78 00		91527168800029
 finess:140029299	protection	Boost' Ado Ifs Acsea	Acsea	42 Rte de Rocquancourt	14123	Ifs	49.14088	-0.34038	02 31 35 29 95		77556139200181
-finess:140029398	domicile	SAD Ass Aide aux Familles du Calvados	Ass Aide aux Familles du Calvados	7 R de Bellevue	14651	Carpiquet Cedex	49.19203	-0.43539	02 31 26 84 84		41095377200010
+finess:140029398	domicile	SAD Ass Aide aux Familles du Calvados	Ass Aide aux Familles du Calvados	7 R de Bellevue	14651	Carpiquet	49.19203	-0.43539	02 31 26 84 84		41095377200010
 finess:140029414	domicile	SAD Caen SARL Ad Sisto	SARL Ad Sisto	4 Pl de Wurzburg	14000	Caen	49.20151	-0.37953	02 31 06 11 95		49064046300025
 finess:140029430	domicile	SAD Eurl Axeo Agence de Caen Nord	Eurl Axeo Caen	9 R de la Pigaciere	14000	Caen	49.18819	-0.35886	02 31 47 92 95		50332139000018
 finess:140029455	domicile	SAAD Caen  Domidom Services	SARL Domidom Services	5 Prom du Fort	14000	Caen	49.17962	-0.36825	02 61 79 00 20		44239603200686
@@ -300,9 +300,9 @@ finess:140030677	protection	Maison Nelson Mandela Aifst Caen	Aifst	14 R Jacques 
 finess:140030685	protection	Service d'Accompagnement et d'Insertion Sociale Aifst Caen	Aifst	166 R d'Authie	14000	Caen	49.19643	-0.40589	02 31 44 50 89		30256622900092
 finess:140030784	protection	Service d'Accompagnement Autonomie Mineurs Non Accompagnes	Departement du Calvados	91 R Caponiere	14000	Caen	49.17979	-0.37819	02 31 53 34 70		22140118500436
 finess:140030792	protection	Foyer les Dauphins Herouville-Saint-Clair Cd Calvados	Departement du Calvados	9 All Jo Trehard	14200	Herouville St Clair	49.21950	-0.34525	02 31 15 64 21		22140118500451
-finess:140030800	protection	Dispositif d'Accueil Diversifié Caen Cd du Calvados	Departement du Calvados	35 Qu de Juillet	14014	Caen Cedex 1	49.17867	-0.35292	02 31 15 64 23		22140118500451
+finess:140030800	protection	Dispositif d'Accueil Diversifié Caen Cd du Calvados	Departement du Calvados	35 Qu de Juillet	14014	Caen	49.17867	-0.35292	02 31 15 64 23		22140118500451
 finess:140030818	protection	Foyer Maison Bleue Graye-sur-Mer Cd du Calvados	Departement du Calvados	Cht de Vaux	14470	Graye sur Mer	49.33469	-0.49240	02 31 15 64 21		22140118500451
-finess:140030826	protection	Service Temps de Jour Caen Cd du Calvados	Departement du Calvados	35 Qu de Juillet	14014	Caen Cedex 1	49.17867	-0.35292	02 31 15 64 23		22140118500451
+finess:140030826	protection	Service Temps de Jour Caen Cd du Calvados	Departement du Calvados	35 Qu de Juillet	14014	Caen	49.17867	-0.35292	02 31 15 64 23		22140118500451
 finess:140030834	protection	Placement Educatif a Domicile Aifst Caen	Aifst	166 R d'Authie	14000	Caen	49.19643	-0.40589	02 31 44 50 89		30256622900092
 finess:140030842	protection	Service Accompagnement Scolaire Educatif et Pre-Pro	Association des Amis de Jean Bosco	12 R Longue Vue des Architectes	14111	Louvigny	49.16348	-0.40184	02 31 80 56 40		78071704700234
 finess:140030859	protection	Internat-Pead-Service de Suite Service Accomp Famille-Enfant	Association des Amis de Jean Bosco	19 R Claude Chappe	14000	Caen	49.18272	-0.39499	02 31 29 52 50		78071704700176
@@ -341,7 +341,7 @@ finess:140034497	handicap_enfants	Dispositif Intégré Ditep	Association des Ami
 finess:140034505	handicap_enfants	Dispositif Intégré Ditep	Association des Amis de Jean Bosco	14 R du Sieur de Bras	14123	Ifs	49.13687	-0.32615	02 31 71 26 10		
 finess:140034513	handicap_enfants	Dispositif Intégré Ditep	Association des Amis de Jean Bosco	2 Av Charlotte Corday	14000	Caen	49.17036	-0.33937	02 31 71 26 10		
 finess:140034539	protection	Pead Aajb	Association des Amis de Jean Bosco	19 R Claude Chappe	14000	Caen	49.18272	-0.39499	02 31 29 18 80		
-finess:140034604	protection	Saint-Vigor-le-Grand	Association des Amis de Jean Bosco	Saint-Vigor-le Grand	14403	Bayeux Cedex	49.27942	-0.68761			
+finess:140034604	protection	Saint-Vigor-le-Grand	Association des Amis de Jean Bosco	Saint-Vigor-le Grand	14403	Bayeux	49.27942	-0.68761			
 finess:140034786	domicile	SAAD Viva Services	Presence Adom Services	3 R Guilbert	14000	Caen	49.18171	-0.35597	02 31 45 55 00		89269893700018
 finess:140034828	domicile	SAAD  SARL M'Aider Services	SARL M'Aider Services	212 R Caponiere	14000	Caen	49.17558	-0.38649	02 58 23 06 40		90868239600027
 finess:140034836	domicile	Domaliance Bayeux	SARL A2micile Region Centre	1 R du Docteur Guillet	14400	Bayeux	49.27980	-0.70965	07 57 76 13 09		79148134400723

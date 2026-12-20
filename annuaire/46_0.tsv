@@ -50,10 +50,10 @@ finess:370104978	residence	Residence Autonomie Saint Vincent	Commune	9 Grande Ru
 finess:790000327	ehpad	EHPAD Residence Fondation Brothier	Maison Retraite Limalonges	1 R du Stade	79190	Limalonges	46.13040	0.17025	05 49 07 63 10		26790045400013
 finess:790009880	residence	Residence Autonomie Henri Minault	CCAS de Sauze-Entre-Bois	28 R du Baron	79190	Sauze Vaussais	46.13261	0.10285	05 49 07 71 69		93432491400027
 finess:860000017	hopital	CH Henri Laborit	Ctre Hospitalier Henri Laborit	370 Avenue Jacques Coeur	86000	Poitiers	46.55550	0.39395	05 49 44 57 57		26860002000013
-finess:860000025	hopital	CHU de Poitiers - Site Chatellerault	Centre Hosp. Universitaire de Poitiers	1 R du Docteur Luc Montagnier	86106	Chatellerault Cedex	46.83315	0.55661	05 49 02 90 90		20005535800218
+finess:860000025	hopital	CHU de Poitiers - Site Chatellerault	Centre Hosp. Universitaire de Poitiers	1 R du Docteur Luc Montagnier	86106	Chatellerault	46.83315	0.55661	05 49 02 90 90		20005535800218
 finess:860000041	hopital	USLD de Lusignan - CHU de Poitiers	Centre Hosp. Universitaire de Poitiers	76 R de Chypre	86600	Lusignan	46.43543	0.12677	05 49 44 34 42		20005535800085
 finess:860000058	hopital	CHU de Poitiers - Site de Montmorillon	Centre Hosp. Universitaire de Poitiers	2 R Henri Dunant	86500	Montmorillon	46.42872	0.86597	05 49 83 83 83		20005535800028
-finess:860000223	hopital	CHU la Miletrie	Centre Hosp. Universitaire de Poitiers	2 R de la Miletrie	86021	Poitiers Cedex	46.55858	0.38396	05 49 44 44 44		20005535800010
+finess:860000223	hopital	CHU la Miletrie	Centre Hosp. Universitaire de Poitiers	2 R de la Miletrie	86021	Poitiers	46.55858	0.38396	05 49 44 44 44		20005535800010
 finess:860005198	handicap_adultes	Centre pour Adultes Avec Autisme en Poitou	GCSMS Autisme France	8 All Jacquard	86580	Vouneuil sous Biard	46.60312	0.30419	05 49 52 63 67		51267423500035
 finess:860005396	hopital	Hj l'Arche	Ctre Hospitalier Henri Laborit	Ld le Cossy	86240	Fontaine le Comte	46.52756	0.24116	05 49 53 69 02		26860002000500
 finess:860005529	handicap_adultes	EAM le Clos du Betin	Apsa	7 R du Cimetiere	86170	Neuville de Poitou	46.68727	0.24849	05 49 18 11 18		32318088500044
@@ -95,9 +95,9 @@ finess:860010339	residence	Residence Autonomie les Feuillants	SARL les Feuillant
 finess:860010354	handicap_adultes	Hameau Service - Hand. Vieillis.	Croix Rouge Francaise	12 Rte de Guidoume	86160	Sommieres du Clain	46.27902	0.36318	05 49 87 68 08		77567227219637
 finess:860010388	ehpad	EHPAD Residence Louis Aragon	Centre Communal d'Action Sociale	25 R Elsa Triolet	86530	Naintre	46.76146	0.48623	05 49 90 04 06		26860049100040
 finess:860010479	ehpad	EHPAD les Jardins de Montplaisir	SAS les Jardins de Montplaisir	1 Imp Colette Besson	86240	Liguge	46.51894	0.31618	05 49 41 36 86		43928829100024
-finess:860010537	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hosp. Universitaire de Poitiers	2 R de la Miletrie	86021	Poitiers Cedex	46.55858	0.38396	05 49 44 39 05		20005535800044
+finess:860010537	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hosp. Universitaire de Poitiers	2 R de la Miletrie	86021	Poitiers	46.55858	0.38396	05 49 44 39 05		20005535800044
 finess:860010552	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hosp. Universitaire de Poitiers	4 All Jean Monnet	86000	Poitiers	46.56410	0.38298	05 49 45 33 54		20005535800069
-finess:860010560	hopital	Cdag - CHU Poitiers	Centre Hosp. Universitaire de Poitiers	1 R du Docteur Luc Montagnier	86106	Chatellerault Cedex	46.83315	0.55661	05 49 02 90 90		20005535800259
+finess:860010560	hopital	Cdag - CHU Poitiers	Centre Hosp. Universitaire de Poitiers	1 R du Docteur Luc Montagnier	86106	Chatellerault	46.83315	0.55661	05 49 02 90 90		20005535800259
 finess:860010578	ehpad	EHPAD le Jardin des Alisiers	Dv l'Isle Jourdain SAS	4 R de Puysebert	86150	L Isle Jourdain	46.23602	0.68861	05 49 84 02 42		79923651800020
 finess:860010586	handicap_enfants	SESSAD Montmorillon	Adpep 86	10 Av de Provence	86500	Montmorillon	46.41703	0.85164	05 49 84 08 08		30053625700086
 finess:860010602	handicap_adultes	Foyer Hebergement de l'ESAT	Cpeas	4 Imp du General Cheminaud	86170	Neuville de Poitou	46.68684	0.24762	05 49 58 47 74		78156416600036
@@ -139,7 +139,7 @@ finess:860012319	ehpad	EHPAD Residence Rene Crozet	CCAS de Poitiers	10 Av George
 finess:860012327	domicile	Saa Aide aux Meres et aux Familles	Aide aux Meres et aux Familles Una 86	62 Av du Plateau des Glieres	86000	Poitiers	46.60135	0.32460	05 49 21 03 85		78151402100067
 finess:860012384	domicile	SAAD  Soleil Lavant	SARL Soleil Lavant	4 R des Libellules	86180	Buxerolles	46.60538	0.36129	05 49 55 16 98		50145581000017
 finess:860012418	domicile	SAAD CCAS Chatellerault	Centre Communal Action Sociale	5 R Madame	86100	Chatellerault	46.81520	0.53610	05 49 02 56 80		26860004600026
-finess:860012426	domicile	Saa CCAS Poitiers	CCAS de Poitiers	68 R du Dolmen	86021	Poitiers Cedex	46.57772	0.36827	05 49 30 23 23		26860017800415
+finess:860012426	domicile	Saa CCAS Poitiers	CCAS de Poitiers	68 R du Dolmen	86021	Poitiers	46.57772	0.36827	05 49 30 23 23		26860017800415
 finess:860012442	domicile	SAAD Familles Rurales Apef	Ramilles Rurales - Apef	1 Cite de la Roche	86160	Gencay	46.36995	0.40342	05 49 53 02 16		39342636600026
 finess:860012459	domicile	Saa ADMR de Montmorillon Ville	Ass Aide a Domicile Personnes Agees	4 R des Recollets	86500	Montmorillon	46.42502	0.86875	05 49 91 56 93		78154356600025
 finess:860012467	domicile	SAAD Mutualite de la Vienne	Mutualite Francaise de la Vienne	68 R Carnot	86000	Poitiers	46.57822	0.33713	05 49 50 02 90		44287526600094
@@ -307,7 +307,7 @@ finess:860780725	ehpad	EHPAD Residence Saint-Andre	Association les Ages	6 Av Lou
 finess:860780733	ehpad	EHPAD Residence Sainte Elisabeth - Bethines	Association les Ages	1 R Sainte Elisabeth	86310	Bethines	46.54797	0.97719	05 49 48 03 14		42012234300023
 finess:860780741	ehpad	EHPAD Residence Ste Elisabeth	Association les Ages	20 Rte de Paizay le Sec	86260	La Puye	46.64156	0.75388	05 49 46 41 23		42012234300015
 finess:860780758	residence	Residence Autonomie les Renardieres	Centre Communal Action Sociale	2 R Bougainville	86100	Chatellerault	46.80140	0.53150	05 49 21 48 80		26860004600067
-finess:860780766	ehpad	EHPAD Grand Maison des Sacres Coeurs	Fondation Partage et Vie	36 R Theophraste Renaudot	86035	Poitiers Cedex	46.57956	0.33539	05 49 41 10 90		43997564000442
+finess:860780766	ehpad	EHPAD Grand Maison des Sacres Coeurs	Fondation Partage et Vie	36 R Theophraste Renaudot	86035	Poitiers	46.57956	0.33539	05 49 41 10 90		43997564000442
 finess:860780774	residence	Foyer Res. les Grands Chenes	Centre Communal Action Sociale	15 Av de Lussac	86150	L Isle Jourdain	46.23689	0.68648	05 49 48 71 61		26860010300025
 finess:860780790	residence	Residence Autonomie le Parc de Gencay	Centre Communal Action Sociale	1 Cite de la Roche	86160	Gencay	46.36995	0.40342	05 49 59 42 74		26860009500023
 finess:860780816	residence	Residence Autonomie Elsa Triolet	Centre Communal d'Action Sociale	25 R Elsa Triolet	86530	Naintre	46.76146	0.48623	05 49 90 04 06		26860049100024
@@ -320,7 +320,7 @@ finess:860780873	protection	MECS de Salvert	Ameshag	21 R de Salvert	86440	Migne 
 finess:860780881	protection	Accueil d'Urgence et d'Observation et Service Petite Enfance	Idef - Inst. Dep. Protec. Enf.	189 R de la Gibauderie	86000	Poitiers	46.55894	0.37750	05 49 38 37 37		26860086300024
 finess:860780923	residence	Residence des Coudrais	Centre Communal d'Action Sociale	2 R Yvonne Buisson	86400	Civray	46.13997	0.29498	05 49 87 14 68		26860008700020
 finess:860780956	hopital	Hj - Cmp Chatellerault	Ctre Hospitalier Henri Laborit	78 Rue Jean Vilar	86100	Châtellerault	46.83050	0.55610	05 49 21 60 87		26860002000708
-finess:860781996	ehpad	EHPAD de Montmorillon - CHU	Centre Hosp. Universitaire de Poitiers	2 R Henri Dunant	86501	Montmorillon Cedex	46.42872	0.86597	05 49 44 34 42		20005535800127
+finess:860781996	ehpad	EHPAD de Montmorillon - CHU	Centre Hosp. Universitaire de Poitiers	2 R Henri Dunant	86501	Montmorillon	46.42872	0.86597	05 49 44 34 42		20005535800127
 finess:860782051	residence	Residence l'Age d'Or	Ass. Gestion Etablissements Sce-Ages	12 R Saint Exupery	86140	Lencloitre	46.81645	0.33184	05 49 90 83 29		82946755400038
 finess:860782069	residence	Residence Autonomie Genevieve Penicault	Centre Communal d'Action Sociale	28 R Genevieve Penicault	86460	Availles Limouzine	46.11796	0.65950	05 49 48 50 62		26860044200027
 finess:860782085	residence	Residence Autonomie Chaunay	CIAS Comm Com Civraisien en Poitou	2 Rte de Civray	86510	Chaunay	46.20678	0.16781	05 49 59 26 68		20004675300022
@@ -345,21 +345,21 @@ finess:860784461	handicap_enfants	SESSAD Apsa	Apsa	116 Av de la Liberation	86000
 finess:860784487	ehpad	EHPAD Residence les Cedres	Residence les Cedres	8 Pl du General de Gaulle	86350	Payroux	46.21581	0.48574	05 49 87 82 18		33091565300027
 finess:860784503	handicap_adultes	ESAT Lavausseau	Unapei 86	8 Rte de Vouille	86470	Boivre la Vallee	46.56496	0.07810	05 49 57 86 89		42262659800276
 finess:860784529	residence	Residence Autonomie l'Oasis	Centre Communal Action Sociale	3 R Chateau Gaillard	86500	Montmorillon	46.42456	0.86489	05 49 91 28 55		26860015200022
-finess:860784552	domicile	Service de Soins Infirmiers a Domicile - CCAS	Centre Communal Action Sociale	5 R Madame	86108	Chatellerault Cedex	46.81514	0.53607	05 49 02 19 41		26860004600091
-finess:860784560	domicile	Service Soins Infirmiers a Domicile ADMR	Federation Departement Ds Associations	6 Bd Pierre et Marie Curie	86962	Futuroscope Cedex	46.65931	0.36089	05 49 30 35 45		78156657500036
-finess:860784578	domicile	SSIAD du CCAS de Poitiers	CCAS de Poitiers	68 R du Dolmens	86021	Poitiers Cedex	46.57772	0.36827	05 49 03 53 33		26860017800407
-finess:860784586	domicile	Service de Soins Infirmiers a Domicile - Mutualite 86	Vyv3 Coeur d'Aquitaine	60 R Carnot	86005	Poitiers Cedex	46.57831	0.33733	05 49 47 79 00		77571667301558
+finess:860784552	domicile	Service de Soins Infirmiers a Domicile - CCAS	Centre Communal Action Sociale	5 R Madame	86108	Chatellerault	46.81514	0.53607	05 49 02 19 41		26860004600091
+finess:860784560	domicile	Service Soins Infirmiers a Domicile ADMR	Federation Departement Ds Associations	6 Bd Pierre et Marie Curie	86962	Futuroscope	46.65931	0.36089	05 49 30 35 45		78156657500036
+finess:860784578	domicile	SSIAD du CCAS de Poitiers	CCAS de Poitiers	68 R du Dolmens	86021	Poitiers	46.57772	0.36827	05 49 03 53 33		26860017800407
+finess:860784586	domicile	Service de Soins Infirmiers a Domicile - Mutualite 86	Vyv3 Coeur d'Aquitaine	60 R Carnot	86005	Poitiers	46.57831	0.33733	05 49 47 79 00		77571667301558
 finess:860784610	handicap_adultes	Foyer Hebergement - ESAT Essor	Ctre Hospitalier Henri Laborit	200 R Tino Rossi	86550	Mignaloux Beauvoir	46.54135	0.40350	05 49 61 03 55		26860002000864
 finess:860784636	handicap_adultes	Foyer pour Adultes Deficientes Sensorielles / Larnay	Ass Larnay Sagesse	5 R Charles Chaubier de Larnay	86580	Biard	46.59715	0.30123	05 49 58 46 99		49139645300012
 finess:860784917	ehpad	EHPAD - Theodore Arnault	Maison de Retraite	10 R Condorcet	86110	Mirebeau	46.78127	0.18009	05 49 50 40 51		26860029300024
 finess:860785112	residence	Residence Autonomie le Floreal	Association Ages	30 R Ludovic Goulier	86220	Dange St Romain	46.93804	0.60211	05 49 86 31 60		82946755400079
 finess:860785120	ehpad	EHPAD les Tilleuls	Colisee France	Rte de Pleumartin	86100	Chatellerault	46.81425	0.56683	05 49 02 30 00		
 finess:860785310	domicile	SAAD CCAS de Bonnes	Centre Communal Action Sociale	Pl Jean Baptiste Guiot	86300	Bonnes	46.60426	0.59726	05 49 56 40 17		26860035000022
-finess:860785542	hopital	USLD de Poitiers - CHU de Poitiers	Centre Hosp. Universitaire de Poitiers	2 R de la Miletrie	86021	Poitiers Cedex	46.55858	0.38396	05 49 44 36 42		20005535800093
-finess:860785559	hopital	USLD de Montmorillon - CHU de Poitiers	Centre Hosp. Universitaire de Poitiers	2 R Henri Dunant	86501	Montmorillon Cedex	46.42872	0.86597	05 49 44 34 42		20005535800101
+finess:860785542	hopital	USLD de Poitiers - CHU de Poitiers	Centre Hosp. Universitaire de Poitiers	2 R de la Miletrie	86021	Poitiers	46.55858	0.38396	05 49 44 36 42		20005535800093
+finess:860785559	hopital	USLD de Montmorillon - CHU de Poitiers	Centre Hosp. Universitaire de Poitiers	2 R Henri Dunant	86501	Montmorillon	46.42872	0.86597	05 49 44 34 42		20005535800101
 finess:860785617	ehpad	EHPAD de Lusignan - CHU	Centre Hosp. Universitaire de Poitiers	76 R de Chypre	86600	Lusignan	46.43543	0.12677	05 49 44 34 42		20005535800119
 finess:860785625	handicap_enfants	SESSAD Centre Vienne	Unapei 86	94 All de la Vervoliere	86000	Poitiers	46.57392	0.38134	05 49 01 68 77		42262659800128
-finess:860785682	hopital	USLD le Village - CHU Poitiers	Centre Hosp. Universitaire de Poitiers	1 R du Dr Luc Montagnier	86106	Chatellerault Cedex	46.83315	0.55661	05 49 02 90 90		20005535800226
+finess:860785682	hopital	USLD le Village - CHU Poitiers	Centre Hosp. Universitaire de Poitiers	1 R du Dr Luc Montagnier	86106	Chatellerault	46.83315	0.55661	05 49 02 90 90		20005535800226
 finess:860785807	residence	Residence la Noiseraie	Centre Communal d'Action Sociale	8 All de la Noiseraie	86320	Lussac les Chateaux	46.40258	0.72010	05 49 84 90 95		26860051700034
 finess:860785914	domicile	SAAD CCAS Buxerolles	Centre Communal Action Sociale	12 R de l'Hotel de Ville	86180	Buxerolles	46.59940	0.35367	05 49 38 38 49		26860047500027
 finess:860786102	ehpad	EHPAD Association Larnay Sagesse	Ass Larnay Sagesse	5 R Charles Chaubier de Larnay	86580	Biard	46.59715	0.30123	05 49 58 46 99		49139645300012
@@ -384,7 +384,7 @@ finess:860790419	hopital	Clinique St Charles - Mais. de Conval.	S.a.R.l. la Giba
 finess:860790443	handicap_adultes	EANM Annexe ESAT Chantejeau	Unapei 86	9 R de Chantejeau	86280	St Benoit	46.54730	0.31578	05 49 55 80 50		42262659800086
 finess:860790450	handicap_adultes	EANM Annexe - ESAT Henri Bucher	Association Artemis	Za de l'Anjouniere	86370	Vivonne	46.45695	0.26831	05 49 18 08 18		49015168500107
 finess:860790476	ehpad	EHPAD Residence la Genolliere	Developpement des Foyers de Province	13 R de la Genolliere	86340	Nieuil l Espoir	46.48461	0.45760	05 49 42 04 03		43951788900168
-finess:860790641	ehpad	EHPAD le Village	Centre Hosp. Universitaire de Poitiers	1 R du Docteur Montagnier	86106	Chatellerault Cedex	46.81794	0.54670	05 49 02 91 10		20005535800275
+finess:860790641	ehpad	EHPAD le Village	Centre Hosp. Universitaire de Poitiers	1 R du Docteur Montagnier	86106	Chatellerault	46.81794	0.54670	05 49 02 91 10		20005535800275
 finess:860791037	ehpad	EHPAD Residence KORIAN Agapanthe	SARL Agapanthe	1 R Georges Bizet	86000	Poitiers	46.56358	0.36445	05 49 38 10 51		50806390600020
 finess:860791128	ehpad	EHPAD les Rousselieres	CCAS Pleumartin	27 R des Acacias	86450	Pleumartin	46.73841	0.76220	05 49 86 51 99		26860080600023
 finess:860791144	ehpad	EHPAD KORIAN la Clairiere aux Chenes	SAS Medica France	6 Pl du Centre	86360	Chasseneuil du Poitou	46.65151	0.37485	05 49 62 35 00		34117411800610
@@ -596,7 +596,7 @@ mairie:86602073-dd82-4d52-a446-d633a67208fe	mairie	Mairie de Néons-sur-Creuse		
 mairie:87cb8eb7-f4bf-47f6-851a-832596ba8f5e	mairie	Mairie de Availles-en-Châtellerault		1 place René-Descartes	86530	Availles-en-Châtellerault	46.75720	0.57941	05 49 93 60 09	contact@availlesenchatellerault.fr	21860014600011
 mairie:8813943d-5f12-440a-b2a5-cc6ad16e6caa	mairie	Mairie de Montrol-Sénard		3 route de la Coulée-Verte	87330	Montrol-Sénard	46.03197	0.95931	05 55 68 12 06	mairie.montrolsenard@wanadoo.fr	21871000200013
 mairie:8852b5be-bf23-4985-ae6d-de0edc6de616	mairie	Mairie de Chaumussay		1 place de la Mairie	37350	Chaumussay	46.87060	0.86216	02 47 94 54 02	contact@mairiechaumussay.fr	21370064400015
-mairie:892a6251-3e35-4221-a1ac-01dda28e1e35	mairie	Mairie de Oyré		11 route de Saint-Sauveur	86220	Oyré Cedex	46.87160	0.62831	05 49 02 60 18	contact@oyre.fr	21860186200012
+mairie:892a6251-3e35-4221-a1ac-01dda28e1e35	mairie	Mairie de Oyré		11 route de Saint-Sauveur	86220	Oyré	46.87160	0.62831	05 49 02 60 18	contact@oyre.fr	21860186200012
 mairie:892d1a5a-b613-4b24-8ee0-d8d55e06b0e7	mairie	Mairie de La Bussière		6 route Saint-Pierre	86310	La Bussière	46.63520	0.82433	05 49 48 03 61	contact@labussiere-vienne.fr	21860040100010
 mairie:8944956e-2017-484b-90be-acb6cee10842	mairie	Mairie de Lesterps		11 rue de la Mairie	16420	Lesterps	46.00992	0.78110	05 45 71 02 92	mairie.lesterps@wanadoo.fr	21160182800018
 mairie:8b4fd29b-9a3e-43fa-9682-83c01c5cf9ce	mairie	Mairie de Rouillé		8 rue de la Libération	86480	Rouillé	46.41815	0.04137	05 49 43 90 28	contact@rouille.fr	21860213400015

@@ -1,4 +1,4 @@
-finess:970400032	handicap_enfants	Institut Medico-Professionnel Gernez Rieux	Alefpa	42 Che Ligne des Bambous	97851	St Pierre Cedex	-21.30215	55.48888	02 62 38 59 59		77562407500302
+finess:970400032	handicap_enfants	Institut Medico-Professionnel Gernez Rieux	Alefpa	42 Che Ligne des Bambous	97851	St Pierre	-21.30215	55.48888	02 62 38 59 59		77562407500302
 finess:970400057	hopital	CHU Site Sud ( Saint Pierre)	CHU de la Reunion	Av Francois Mitterrand	97410	St Pierre	-21.34486	55.48503	02 62 35 90 00		20003001300102
 finess:970400073	hopital	Gher (Saint-Benoit)	Gh Est Reunion	30 Rte Rn 3	97470	St Benoit	-21.05860	55.71137	02 62 98 80 00		26974118700059
 finess:970400081	hopital	CHU Site Sud (Saint Louis)	CHU de la Reunion	Av Principale	97450	St Louis	-21.28729	55.40901	02 62 91 20 30		20003001300037
@@ -18,7 +18,7 @@ finess:970405205	handicap_enfants	SESSAD Ceap les Mimosas (Ravine des Cabris)	Fo
 finess:970405213	handicap_enfants	SESSAD IEM Charles Isautier - Pôle Médico-Social Charles Isautier	Fondation Pere Favron	3 Rue Marius et Ary Leblond	97450	Saint-Louis	-21.28296	55.41246	02 62 91 29 69	accueil.sessad@favron.org	31826574100229
 finess:970405320	domicile	SAD Mixte les Attes	Fondation Pere Favron	48 Rue du Faham	97424	Saint-Leu	-21.18990	55.30218	02 62 34 73 24		31826574100559
 finess:970405601	handicap_adultes	EAM les Cascavelles	Inst Reg Sourds Aveugles de Marseille	91 R de Peindray d'Ambelle	97431	La Plaine des Palmistes	-21.13771	55.63593	02 62 73 11 90		77555989100186
-finess:970405726	hopital	Clinique Bethesda	SAS Bethesda	42 Che Cachalot	97851	St Pierre Cedex	-21.30168	55.42654	06 92 01 17 34		48215151100037
+finess:970405726	hopital	Clinique Bethesda	SAS Bethesda	42 Che Cachalot	97851	St Pierre	-21.30168	55.42654	06 92 01 17 34		48215151100037
 finess:970405734	handicap_enfants	SESSAD Ims Raphaël Babet (St-Joseph)	Fondation Pere Favron	29 Bd Lenepveu	97480	St Joseph	-21.38548	55.61052	02 62 91 83 40		31826574100419
 finess:970405858	handicap_adultes	Etablissement Service Aide par le Travail - ESAT de l'Anse	Association Biotope Grand Anse	13 R des Serres	97429	Petite Ile	-21.35906	55.55127	02 62 31 16 71		45032416500015
 finess:970405882	handicap_adultes	Foyer d'Accueil Occupationnel de Bois d'Olives	Fondation Pere Favron	Che Foyer Albert Barbot	97432	St Pierre	-21.29988	55.45387	02 62 91 74 21		31826574100450
@@ -36,13 +36,13 @@ finess:970406526	handicap_adultes	Foyer d'Accueil Occupationnel Henri Lafay	A.P.
 finess:970406534	handicap_adultes	Foyer d'Accueil Occupationnel de l'Anse	Association Biotope Grand Anse	3 R des Libellules	97429	Petite Ile	-21.35921	55.55042	02 62 31 16 71		45032416500023
 finess:970406542	handicap_enfants	Ditep Antoine Lucas	Alefpa	1 Rle de l'Ocean	97410	St Pierre	-21.33739	55.48667	02 62 33 47 00		77562407501037
 finess:970406567	ehpad	E.H.P.a.d. les Hibiscus (Epsmr St Paul)	Epsmr	31 R des Dahlias	97470	St Benoit	-21.05605	55.70953	02 62 74 00 11		26974214400042
-finess:970406708	domicile	SAAD - CCAS St Pierre	C.C.a.S. Saint Pierre	2 R de la Gendarmerie	97453	St Pierre Cedex	-21.34270	55.47777	02 62 25 31 16		26974016300044
+finess:970406708	domicile	SAAD - CCAS St Pierre	C.C.a.S. Saint Pierre	2 R de la Gendarmerie	97453	St Pierre	-21.34270	55.47777	02 62 25 31 16		26974016300044
 finess:970406765	handicap_adultes	Foyer d'Accueil Medicalise Henri Lafay	A.P.a.J.H.	60 Av du Capricorne	97434	St Paul	-21.06438	55.22752	02 62 55 52 52		42819732100063
 finess:970406807	handicap_adultes	Et & Service d'Aide par le Travail la Confiance (St Benoit)	Alefpa	31 All des Tamarins	97437	St Benoit	-21.08410	55.74272	02 62 63 10 90		77562407500948
 finess:970406880	ehpad	EHPAD Pole Gerontologique Roger Andre de Bras Long	Fondation Pere Favron	120 Rte du Bras Long	97414	Entre Deux	-21.23604	55.47140	02 62 71 71 00		31826574100096
 finess:970406898	ehpad	EHPAD Pole Gerontologique Roger Andre de Ravine Blanche	Fondation Pere Favron	82 Boulevard Hubert Delisle	97410	St Pierre	-21.34285	55.46609	02 62 71 67 00		31826574100096
 finess:970406948	residence	EHPA Maison Notre Dame de la Paix	Association Maison de la Providence	269 R Alexandre Begue	97416	St Leu	-21.17228	55.31186	02 62 68 33 82		53242620200042
-finess:970407003	domicile	SAAD - CCAS St Louis	C.C.a.S. de Saint Louis	1 R Victor Hugo	97899	St Louis Cedex	-21.28205	55.41363	02 62 44 44 92		26974014800029
+finess:970407003	domicile	SAAD - CCAS St Louis	C.C.a.S. de Saint Louis	1 R Victor Hugo	97899	St Louis	-21.28205	55.41363	02 62 44 44 92		26974014800029
 finess:970407011	handicap_adultes	Foyer de Vie (ADAPEI Tampon)	ADAPEI de la Réunion	11 Imp Arthur Rimbaud	97430	Le Tampon	-21.25396	55.49997	02 62 27 08 85		31563514400175
 finess:970407037	hopital	Epsmr-Rue des Dahlias (St Benoit)	Epsmr	31 R des Dahlias	97470	St Benoit	-21.05605	55.70953	02 62 45 35 45		
 finess:970407110	handicap_enfants	Institut Medico Professionnel de la Saline les Bains	Alefpa	70 R des Mouettes	97434	St Paul	-21.09434	55.23612	02 62 24 16 88		77562407501011
@@ -116,7 +116,7 @@ finess:970414256	residence	Residence Autonomie Alefpa St Pierre	Alefpa	219 R Gen
 finess:970414264	residence	Résidence Autonomie les Colombes	Alefpa	R Roland Garros	97430	Le Tampon	-21.27547	55.52027	02 62 44 56 20		
 finess:970430021	protection	Maison d'Enfants les Scalaires	Croix Rouge Francaise	210 R du General de Gaulle	97434	St Paul	-21.05971	55.22307	02 62 24 08 24		77567227208788
 finess:970430039	protection	Foyer Departemental de l'Enfance  -  Saint-Pierre	Conseil Départemental	14 Che Boissy	97410	St Pierre	-21.34535	55.50273	02 62 31 29 29		22974001400324
-finess:970430047	protection	Maison d'Enfants a Caractere Social - Foyer 150	A. E. J. R.	18 R Presbytere	97456	St Pierre Cedex	-21.33614	55.47828	02 62 25 00 28		31548515100015
+finess:970430047	protection	Maison d'Enfants a Caractere Social - Foyer 150	A. E. J. R.	18 R Presbytere	97456	St Pierre	-21.33614	55.47828	02 62 25 00 28		31548515100015
 finess:970430146	protection	Groupement Intervention Educativive Diversifiee F. Sanglier	Asso Aide Protection Enfance & Jeuness	19 R Benjamin Hoarau	97410	St Pierre	-21.31782	55.45373	02 62 25 01 62		31822647900224
 finess:970430153	protection	Centre Educatif Renforce	Asso Aide Protection Enfance & Jeuness	Bp 21 24 Eme Km	97418	Le Tampon	-21.27820	55.51530	02 62 27 50 43		31822647900083
 finess:970430450	handicap_adultes	Ets. & Service d'Aide par le Travail Georges Moy de Lacroix	ADAPEI de la Réunion	90 R du Paille en Queue	97430	Le Tampon	-21.30553	55.53538	02 62 38 90 69		31563514400035
@@ -139,22 +139,22 @@ finess:970463063	ehpad	EHPAD de Saint-Joseph	CHU de la Reunion	R Raphael Babet	9
 finess:970463113	hopital	Clinique les Oliviers	SARL Clinique les Oliviers	29 R Joseph Hubert	97435	St Paul	-21.04781	55.26753	02 62 55 41 41		32389054100010
 finess:970463139	hopital	CHU Site Sud - SSR (Tampon)	CHU de la Reunion	R du Docteur Charriere	97430	Le Tampon	-21.25703	55.51425	02 62 35 92 20		20003001300144
 finess:970463188	handicap_adultes	FAM les Trois Cascades	Fondation Pere Favron	19 R des Dalhias	97470	St Benoit	-21.05608	55.71045	02 62 91 81 00		31826574100377
-finess:970463246	domicile	SAAD - CCAS St Paul	C.C.a.S. St Paul	19 R Evariste de Parny	97862	St Paul Cedex	-21.00825	55.27085	02 62 45 76 45		26974015500024
+finess:970463246	domicile	SAAD - CCAS St Paul	C.C.a.S. St Paul	19 R Evariste de Parny	97862	St Paul	-21.00825	55.27085	02 62 45 76 45		26974015500024
 finess:970463352	domicile	SAAD - CCAS St Joseph	C. C. a. S. de Saint Joseph	2 R Paul Demange	97480	St Joseph	-21.37804	55.62188	02 62 93 17 30		26974012200024
-finess:970463386	domicile	SAAD - CCAS Tampon	C.C.a.S. du Tampon	256 R Hubert Delisle	97839	Le Tampon Cedex	-21.27826	55.51465	06 92 57 86 20		26974022100024
-finess:970463394	handicap_enfants	CAMSP - Pôle Séquentiel et Ambulatoire (St Louis)	Fondation Pere Favron	3 R Marius et Ary Leblond	97899	St Louis Cedex	-21.28296	55.41246	02 62 91 94 95	psa.direction@favron.org	31826574100104
+finess:970463386	domicile	SAAD - CCAS Tampon	C.C.a.S. du Tampon	256 R Hubert Delisle	97839	Le Tampon	-21.27826	55.51465	06 92 57 86 20		26974022100024
+finess:970463394	handicap_enfants	CAMSP - Pôle Séquentiel et Ambulatoire (St Louis)	Fondation Pere Favron	3 R Marius et Ary Leblond	97899	St Louis	-21.28296	55.41246	02 62 91 94 95	psa.direction@favron.org	31826574100104
 finess:970463436	hopital	CHU la Reunion Site Sud (Tampon)	CHU de la Reunion	R du Docteur Charriere	97430	Le Tampon	-21.25703	55.51425	02 62 35 92 20		20003001300052
 finess:970466066	protection	Relais Familial Foyer Marie Poittevin - Saint-Paul	Fondation Pere Favron	38 Bd du Front de Mer	97460	St Paul	-21.00118	55.27738	06 92 91 09 55		31826574100187
 finess:970466090	domicile	SAD Mixte Service Autonomie Grand Sud	C.I.a.S. (de la Civis) Saint-Pierre	17 R Francois de Mahy	97410	St Pierre	-21.34214	55.47473	02 62 25 25 06		26974233400049
 finess:970466199	handicap_adultes	Foyer  d'Hebergement Georges Moy de la Croix	ADAPEI de la Réunion	6 R Rue des Freres Lumiere	97430	Le Tampon	-21.26878	55.51241	02 62 27 09 87		31563514400159
-finess:970466207	handicap_adultes	Foyer Hebergement Gernez Rieux	Alefpa	42 Che Ligne des Bambous	97851	St Pierre Cedex	-21.30215	55.48888	02 62 38 59 59		77562407500732
+finess:970466207	handicap_adultes	Foyer Hebergement Gernez Rieux	Alefpa	42 Che Ligne des Bambous	97851	St Pierre	-21.30215	55.48888	02 62 38 59 59		77562407500732
 finess:970466280	handicap_adultes	ESAT les Ateliers du Pont Neuf	Fondation Pere Favron	Che Foyer Albert Barbot	97432	St Pierre	-21.29988	55.45387	02 62 35 27 78		31826574100278
 finess:970466371	handicap_adultes	FAM les Cytises (Bois d'Olives)	Fondation Pere Favron	Che Albert Barbot	97432	St Pierre	-21.29988	55.45387	02 62 49 93 52		31826574100062
-finess:970466637	handicap_enfants	IME Charles Isautier - Pôle Médico-Social Charles Isautier	Fondation Pere Favron	3 R Marius et Ary Leblond	97899	St Louis Cedex	-21.28296	55.41246	02 62 91 29 69	accueil.imp@favron.org	31826574100112
+finess:970466637	handicap_enfants	IME Charles Isautier - Pôle Médico-Social Charles Isautier	Fondation Pere Favron	3 R Marius et Ary Leblond	97899	St Louis	-21.28296	55.41246	02 62 91 29 69	accueil.imp@favron.org	31826574100112
 finess:970466652	ehpad	Et Pr Personnes Agées Dépendantes le Moutardier	SARL Sgesm	15 Che Manes	97470	St Benoit	-21.03528	55.69803	02 62 50 49 40		41169020900027
 finess:970466678	handicap_enfants	IME - Ims Raphael Babet (St-Joseph)	Fondation Pere Favron	29 Bd Lenepveu	97480	St Joseph	-21.38548	55.61052	02 62 91 83 40		31826574100419
 finess:970466686	handicap_adultes	Ets. et Service d'Aide par le Travail Tidalons (St-Pierre)	Association Frederic Levavasseur	Av Benoite Boulard	97410	St Pierre	-21.31506	55.47356	02 62 34 75 61		31568267400140
-finess:970467114	handicap_enfants	IEM Charles Isautier - Pôle Médico-Social Charles Isautier	Fondation Pere Favron	3 R Marius et Ary Leblond	97899	St Louis Cedex	-21.28296	55.41246	02 62 91 29 69	accueil.iem@favron.org	31826574100229
+finess:970467114	handicap_enfants	IEM Charles Isautier - Pôle Médico-Social Charles Isautier	Fondation Pere Favron	3 R Marius et Ary Leblond	97899	St Louis	-21.28296	55.41246	02 62 91 29 69	accueil.iem@favron.org	31826574100229
 mairie:04ef57f5-87ab-4096-8331-233dde880eae	mairie	Mairie de Saint-Leu		58 rue du Général-Lambert	97436	Saint-Leu	-21.16622	55.28689	02 62 34 80 03	secretariat@mairie-saintleu.fr	21974013100012
 mairie:0cb9fc42-9d72-4d9b-8faf-02ad5742cf29	mairie	Mairie de Saint-Paul		Place du Général-de-Gaulle	97460	Saint-Paul	-21.00968	55.26967	02 62 45 43 45	maire@mairie-saintpaul.fr	21974015600019
 mairie:35ead2b2-8e12-4d88-896d-ab3416a08c34	mairie	Mairie de Petite-Île		192 rue Mahé-de-Labourdonnais	97429	Petite-Île	-21.35669	55.56545	02 62 56 79 79	mairie@petite-ile.re	21974005700019
