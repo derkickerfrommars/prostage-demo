@@ -1,6 +1,6 @@
 // Lycée, élèves, structures et échanges inventés, placés autour d'une vraie ville.
 // Utilisé par « npm run demo » et par la démonstration en ligne.
-import { aujourdhui, plusJours, TYPES } from '../js/regles.js';
+import { aujourdhui, plusJours, versDate, TYPES } from '../js/regles.js';
 
 export const COMPTES = [['Camille', 'Rivière'], ['Nadia', 'Benali'], ['Hugo', 'Lambert']].map(([prenom, nom]) => ({ prenom, nom, email: `${prenom.toLowerCase()}@demo.example` }));
 export const MOT_DE_PASSE = 'demonstration';
@@ -66,10 +66,12 @@ export async function peupler({ db, annuaire, session, portail, code: codeInstal
   });
 
   const ids = (n) => niveau(n).map((c) => c.id);
-  const passee = await a('periodes', { nom: 'PFMP 3 (premières)', debut: plusJours(J, -60), fin: plusJours(J, -34), classes: ids('1') });
-  const cours = await a('periodes', { nom: 'PFMP terminales', debut: plusJours(J, -8), fin: plusJours(J, 12), classes: ids('T') });
-  const avenir = await a('periodes', { nom: 'PFMP 4 (premières)', debut: plusJours(J, 16), fin: plusJours(J, 43), classes: ids('1') });
-  await a('periodes', { nom: 'PFMP 1 (secondes)', debut: plusJours(J, 72), fin: plusJours(J, 92), classes: ids('2') });
+  // Les périodes commencent un lundi et finissent un vendredi, comme au lycée.
+  const lundi = plusJours(J, -((versDate(J).getDay() + 6) % 7)), sem = (n) => plusJours(lundi, 7 * n), fin = (debut, n) => plusJours(debut, 7 * n - 3);
+  const passee = await a('periodes', { nom: 'PFMP 3 (premières)', debut: sem(-9), fin: fin(sem(-9), 4), classes: ids('1') });
+  const cours = await a('periodes', { nom: 'PFMP terminales', debut: sem(-1), fin: fin(sem(-1), 4), classes: ids('T') });
+  const avenir = await a('periodes', { nom: 'PFMP 4 (premières)', debut: sem(3), fin: fin(sem(3), 4), classes: ids('1') });
+  await a('periodes', { nom: 'PFMP 1 (secondes)', debut: sem(10), fin: fin(sem(10), 3), classes: ids('2') });
 
   let n = 0;
   for (const [type, noms] of Object.entries(STRUCTURES)) {
@@ -88,12 +90,12 @@ export async function peupler({ db, annuaire, session, portail, code: codeInstal
   };
   const TOUT = ['accord', 'envoi', 'structure', 'famille', 'lycee'];
   const pa = de('ehpad', 'residence'), enf = de('ecole', 'acm', 'creche', 'handicap_enfants', 'social');
-  for (const [i, e] of E('1', 'ASSP').entries()) await placer(a, e, passee, pa[i % pa.length], [...TOUT, ...(i % 7 ? ['attestation'] : [])], { referent_id: 1 + (i % 3) });
+  for (const [i, e] of E('1', 'ASSP').entries()) await placer([b, c][i % 2], e, passee, pa[i % pa.length], [...TOUT, ...(i % 7 ? ['attestation'] : [])], { referent_id: 1 + (i % 3) });
   for (const [i, e] of E('1', 'AEPA').entries()) await placer(b, e, passee, enf[i % enf.length], [...TOUT, 'attestation'], { referent_id: 2 });
   const adultes = [...de('hopital', 'handicap_adultes'), ...de('ehpad'), ...de('residence', 'domicile')];
   const terminales = [...E('T', 'ASSP').map((e, i) => [e, adultes[i % adultes.length]]), ...E('T', 'AEPA').map((e, i) => [e, enf[i % enf.length]])];
   for (const [i, [e, s]] of terminales.entries()) {
-    const x = await placer(c, e, cours, s, i % 9 === 2 ? TOUT.slice(0, 3) : TOUT, { referent_id: 1 + (i % 3), tuteur_nom: ['Mme Petit', 'M. Roy', 'Mme Fernandes', 'M. Haddou'][i % 4] });
+    const x = await placer(c, e, cours, s, i % 9 === 2 ? TOUT.slice(0, 3) : TOUT, { referent_id: 1 + (i % 3), tuteur_nom: ['Mme Petit', 'M. Roy', 'Mme Fernandes', 'M. Haddou'][i % 4], tuteur_fonction: ['Infirmière coordinatrice', 'Éducateur spécialisé', 'Directrice adjointe', 'Animateur référent'][i % 4], ...(i % 3 ? { tuteur_tel: `06 99 00 20 ${deux(10 + i)}` } : {}) });
     if (i % 6) await c('suivis', { affectation_id: x.id, type: 'appel', fait_le: plusJours(J, -6 + (i % 3)), user_id: 1 + (i % 3), note: 'Bonne intégration.' });
     if (i % 4 === 0) await c('suivis', { affectation_id: x.id, type: 'visite', fait_le: plusJours(J, -2), user_id: 1 + (i % 3) });
     else if (i % 4 !== 3) await c('suivis', { affectation_id: x.id, type: 'visite', prevu_le: plusJours(J, 2 + (i % 5)), user_id: 1 + (i % 3) });
@@ -119,11 +121,20 @@ export async function peupler({ db, annuaire, session, portail, code: codeInstal
   const premieres = E('1', 'ASSP'), animation = E('1', 'AEPA');
   const deja = [[premieres[0], pa[0], ['accord', 'envoi', 'structure', 'famille', 'lycee']], [premieres[11], pa[0], ['accord', 'envoi']], [premieres[5], pa[1], ['accord']], [premieres[14], pa[1], []],
     [premieres[2], pa[2], ['accord', 'envoi', 'structure']], [premieres[17], de('ecole')[0], ['accord']], [animation[1], de('acm')[0], ['accord', 'envoi', 'structure', 'famille', 'lycee']], [animation[6], de('acm')[0], []]];
-  for (const [i, [e, s, j]] of deja.entries()) await placer(a, e, avenir, s, j, { berceau_id: berceaux.find((x) => x.structure_id === s.id)?.id, referent_id: 1 + (i % 3) });
+  for (const [i, [e, s, j]] of deja.entries()) await placer([b, c, a][i % 3], e, avenir, s, j, { berceau_id: berceaux.find((x) => x.structure_id === s.id)?.id, referent_id: 1 + (i % 3) });
   for (const [i, v] of [['enfants'], ['agees'], ['enfants', 'agees']].entries()) await a(`eleves/${animation[i + 2].id}`, { voeux: v });
   await portail(premieres[3].jeton, { action: 'demarche', structure: 'Crèche Les Petits Pas', canal: 'visite', resultat: 'oui', periode_id: avenir.id, note: 'Mme Simon, directrice' });
   await b('taches', { titre: 'Préparer le courrier aux familles', echeance: plusJours(J, 4) });
+  // Fin de terminale : deux semaines de stage pour les élèves qui ne poursuivent pas d'études.
+  const fins = E('T', 'ASSP').filter((_, i) => i % 3 === 0).concat(E('T', 'AEPA').filter((_, i) => i % 3 === 1));
+  await c('periodes', { nom: 'Fin de terminale (insertion)', debut: sem(22), fin: fin(sem(22), 2), classes: ids('T'), eleves: fins.map((e) => e.id) });
   await c('commentaires', { entite: 'structures', entite_id: pa[0].id, texte: 'Se garer derrière le bâtiment, accueil au 1er étage.' });
+  // Tout vient d'être créé : on étale l'activité sur les semaines passées, pour un historique et un « Cette semaine » crédibles.
+  const { n: nj, max } = db.un('SELECT count(*) AS n, max(id) AS max FROM journal');
+  db.exec("UPDATE journal SET le = strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-' || ((? - id) * 50.0 / ?) || ' days') WHERE id < ? - 12", max, nj, max);
+  db.exec("UPDATE jalons SET le = strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-' || (7 + (affectation_id * 13 + length(etape)) % 34) || ' days') WHERE affectation_id % 15 <> 0");
+  db.exec("UPDATE affectations SET cree_le = strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-' || (8 + id % 30) || ' days') WHERE id % 6 <> 0");
+  db.exec("UPDATE demarches SET le = strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-' || (id % 12) || ' days') WHERE le > date('now', '-1 day') AND id % 4 <> 0");
   return { periode: avenir.id };
 }
 const dejaVues = (s, pa, de) => [...pa.slice(0, 6), de('ecole')[0], de('acm')[0], de('handicap_adultes')[0]].includes(s);

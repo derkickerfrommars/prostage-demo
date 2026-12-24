@@ -1,9 +1,9 @@
 // Impression des documents et exports.
 import { html, formulaire, csv, telecharger, avis, num } from './lib.js';
-import { E, I, nomE, nomClasse, nomU, variables, texteModele, etatStage, ETATS, jalon, jAbsence, presence, adresse, prevus } from './etat.js';
-import { ETAPES, PUBLICS, semaines, plusJours } from './regles.js';
+import { E, I, nomE, nomClasse, nomU, variables, texteModele, etatStage, ETATS, jalon, jAbsence, presence, limiteAllocation, adresse, prevus } from './etat.js';
+import { ETAPES, PUBLICS, semaines, plusJours, joursOuvres } from './regles.js';
 
-const DOCS = { convention: 'Fiche pour la convention', attestation: 'Attestation de stage' };
+const DOCS = { convention: 'Fiche pour la convention', famille: 'Lettre aux familles', visite: 'Grille de visite', attestation: 'Attestation de stage' };
 export function imprimer(liste) {
   if (!liste.length) { avis('Aucun stage à imprimer', { erreur: true }); return; }
   formulaire({
@@ -30,11 +30,22 @@ export function exporterStages(p, liste) {
   telecharger(`stages-${p.nom.replace(/[^\w-]+/g, '-')}.csv`, csv([['Nom', 'Prénom', 'Classe', 'Structure', 'Adresse', 'Téléphone', 'Service', 'Public', 'Tuteur', 'Tél. tuteur', 'E-mail tuteur', 'Référent', 'État', ...Object.values(ETAPES), 'Semaines', "Jours d'absence", 'Jours de présence'], ...l]));
 }
 
+// Allocation de PFMP : de quoi remplir ApLyPro, stage par stage (jours effectués d'après l'attestation, ou calculés).
+export function exporterAllocation(p, liste) {
+  const f = (x) => (x == null ? '' : String(x).replace('.', ','));
+  const l = liste.map((a) => {
+    const e = I.eleves.get(a.eleve_id), s = I.structures.get(a.structure_id), att = jalon(a, 'attestation');
+    return [e.nom, e.prenom, nomClasse(e), p.nom, num(p.debut), num(p.fin), s.nom, f(joursOuvres(p.debut, p.fin)), f(jAbsence(a)), f(presence(a)), a.jours_effectues != null ? 'attestation' : 'calcul', att ? num(att.le) : 'non', num(limiteAllocation(p))];
+  });
+  telecharger(`allocation-${p.nom.replace(/[^\w-]+/g, '-')}.csv`, csv([['Nom', 'Prénom', 'Classe', 'Période', 'Début', 'Fin', 'Structure', 'Jours ouvrés', "Jours d'absence", 'Jours effectués', 'Jours : source', 'Attestation reçue le', 'Saisie avant le'], ...l]));
+}
+
 export function exporterVisites() {
   const ech = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\n/g, '\\n');
   const jour = (s) => s.replace(/-/g, '');
   const v = E.affectations.flatMap((a) => prevus(a).filter((x) => (x.user_id || a.referent_id) === E.moi.id).map((x) => ({ a, x })));
-  if (!v.length) { avis('Aucune visite prévue à votre nom', { erreur: true }); return; }
+  if (!v.length) { avis('Aucune visite prévue à votre nom. Prévoyez-en depuis « Mes visites ».', { erreur: true }); return; }
+  avis('Ouvrez le fichier téléchargé : Outlook, Google Agenda ou l’agenda du téléphone l’ajoutent à votre agenda.');
   const maintenant = new Date().toISOString().replace(/[-:]|\.\d+/g, '');
   const corps = v.map(({ a, x }) => {
     const s = I.structures.get(a.structure_id);

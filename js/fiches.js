@@ -1,7 +1,7 @@
 // Panneaux latéraux (structure, élève, stage) et fenêtres de saisie associées.
 import { html, de, poster, api, ErreurApi, avis, essayer, formulaire, confirmer, copier, remplacer, court, num, quand, pl, km, duree } from './lib.js';
-import { E, I, ui, charger, nomU, courtU, nomE, nomClasse, actifs, periode, elevesDe, stage, adresse, jalon, etatStage, ETATS, jAbsence, presence, bilanEleve, reservee, derniere, places, kmLycee, numero, etatContact, variables, texteModele } from './etat.js';
-import { QUAND, ORIGINES, TYPES, PUBLICS, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, FILIERES, CRITERES, NOTES, aujourdhui, plusJours, distance, phase } from './regles.js';
+import { E, I, ui, charger, concerne, nomU, courtU, nomE, nomClasse, actifs, periode, elevesDe, stage, adresse, jalon, etatStage, ETATS, jAbsence, presence, limiteAllocation, bilanEleve, reservee, derniere, places, kmLycee, numero, etatContact, variables, texteModele } from './etat.js';
+import { QUAND, ORIGINES, TYPES, PUBLICS, STATUTS, CANAUX, RESULTATS, ETAPES, TYPES_SUIVI, FILIERES, CRITERES, NOTES, aujourdhui, plusJours, distance, phase, joursOuvres } from './regles.js';
 import { avatar } from './icones.js';
 
 const opt = (o) => Object.entries(o);
@@ -11,6 +11,9 @@ const optPeriodes = () => E.periodes.map((p) => [p.id, `${p.nom} (${court(p.debu
 export const puce = (filiere) => html`<span class="puce ${filiere}">${filiere === 'AEPA' ? 'Animation' : 'ASSP'}</span>`;
 export const etiquette = (etat) => html`<span class="etat ${etat}">${ETATS[etat]}</span>`;
 export const telLien = (t) => t && html`<a class="tel" href="tel:${t.replace(/\s/g, '')}">${t}</a>`;
+// Itinéraire dans l'application de cartes du téléphone ou de l'ordinateur.
+export const itineraire = (s) => `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(s.lat != null ? `${s.lat},${s.lon}` : adresse(s))}`;
+const prevuLe = (x) => (x.type === 'visite' || x.type === 'incident' ? 'prévue' : 'prévu');
 export const chercherTel = (x) => html`<a class="doux" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=${encodeURIComponent(`${x.nom} ${x.ville} téléphone`)}">Chercher le numéro</a>`;
 export const saisirLien = (x, tel) => html`<button class="lien discret" data-a="numero" data-ref="${x.ref || ''}" data-id="${x.s?.id || ''}" data-nom="${x.nom}" data-tel="${tel || ''}" aria-label="${tel ? 'Corriger' : 'Saisir'} le numéro de ${x.nom}">${tel ? 'Corriger' : 'Saisir le numéro'}</button>`;
 export const origineTel = (x) => { const n = numero(x); return n.saisi ? `saisi par ${courtU(n.saisi.user_id)}` : ORIGINES[n.origine] || ''; };
@@ -67,8 +70,8 @@ function discussion(type, l) {
     <details id="histo"><summary>Historique : qui a fait quoi, quand</summary>${ouverte.historique ? html`<ul class="fil">${ouverte.historique.map(ligneJournal)}</ul>` : 'Chargement…'}</details>`;
 }
 export const ligneJournal = (j) => html`<li>${avatar(I.users.get(j.user_id))}<span><b>${j.auteur || ''}</b> ${j.texte} <small>${quand(j.le)}</small>${j.detail && html`<small class="detail">${detail(JSON.parse(j.detail))}</small>`}</span></li>`;
-const LIB = { referent_id: 'référent', structure_id: 'structure', pp_id: 'professeur principal', tuteur_nom: 'tuteur', tuteur_tel: 'tél. tuteur', tuteur_email: 'e-mail tuteur', contact_nom: 'contact', tel: 'téléphone', classe_id: 'classe', pour_id: 'pour' };
-const valeur = (c, v) => (v == null || v === '' || v?.length === 0 ? 'vide' : ['referent_id', 'pp_id', 'pour_id'].includes(c) ? nomU(v) : c === 'structure_id' ? I.structures.get(v)?.nom : c === 'classe_id' ? I.classes.get(v)?.nom : Array.isArray(v) ? v.join(', ') : c === 'statut' ? STATUTS[v] : v);
+const LIB = { voeux: 'vœux', publics: 'publics', public: 'public', jours_effectues: 'jours effectués', tuteur_fonction: 'fonction du tuteur', horaires: 'horaires', service: 'service', rayon: 'distance maximale', semaines_avant: 'semaines déjà faites', autre_periode: 'recontacter une autre période', autre_annee: 'recontacter une autre année', referent_id: 'référent', structure_id: 'structure', pp_id: 'professeur principal', tuteur_nom: 'tuteur', tuteur_tel: 'tél. tuteur', tuteur_email: 'e-mail tuteur', contact_nom: 'contact', tel: 'téléphone', classe_id: 'classe', pour_id: 'pour' };
+const valeur = (c, v) => (v == null || v === '' || v?.length === 0 ? 'vide' : ['referent_id', 'pp_id', 'pour_id'].includes(c) ? nomU(v) : c === 'structure_id' ? I.structures.get(v)?.nom : c === 'classe_id' ? I.classes.get(v)?.nom : Array.isArray(v) ? v.map((x) => PUBLICS[x] || FILIERES[x] || x).join(', ') : c === 'public' ? PUBLICS[v] || v : c === 'statut' ? STATUTS[v] : typeof v === 'boolean' || ['autre_periode', 'autre_annee', 'archive'].includes(c) ? (v ? 'oui' : 'non') : v);
 const detail = (d) => Object.entries(d).map(([c, [a, b]]) => `${LIB[c] || c} : ${valeur(c, a)} → ${valeur(c, b)}`).join(' ; ');
 
 /* ---------- Structure ---------- */
@@ -128,7 +131,7 @@ export async function supprimer(table, id, nom) {
 export function noterDemarche(s, canal = 'tel') {
   const p = periode();
   formulaire({
-    titre: s.id ? `Contact avec ${s.nom}` : `Déjà contactée ? ${s.nom}`, ok: 'Enregistrer',
+    titre: s.id ? `Contact avec ${s.nom}` : `Noter un contact : ${s.nom}`, ok: 'Enregistrer',
     intro: html`${s.tel && html`<p class="gros-tel">${telLien(s.tel)}</p>`}${s.contact_nom && html`<p>Demander ${s.contact_nom}${s.contact_fonction && `, ${s.contact_fonction}`}</p>`}`,
     champs: [
       { n: 'resultat', l: 'Réponse', t: 'boutons', o: opt(RESULTATS), requis: true }, { n: 'quand', l: 'Quand', t: 'boutons', o: opt(QUAND), v: 'jour' },
@@ -138,7 +141,7 @@ export function noterDemarche(s, canal = 'tel') {
       { n: 'relance_le', l: 'Relancer le', t: 'date', v: plusJours(aujourdhui(), 7) },
       { n: 'contact_nom', l: 'Interlocuteur', v: s.contact_nom }, { n: 'tel', l: 'Téléphone direct', t: 'tel', v: s.tel }, { n: 'note', l: 'Notes', t: 'zone', lignes: 3 },
     ],
-    async valider(o) { await poster('demarches', { ...o, structure_id: s.id, ref: s.ref }); await charger(); avis(s.id ? 'Contact enregistré' : `${s.nom} est ajoutée au carnet avec ce contact`); },
+    async valider(o) { await poster('demarches', { ...o, structure_id: s.id, ref: s.ref }); await charger(); avis(s.id ? 'Contact enregistré' : `${s.nom} est ajoutée à nos structures avec ce contact`); },
     apres(f) {
       const voir = () => {
         const r = f.resultat.value, jour = f.quand.value === 'jour';
@@ -167,7 +170,8 @@ export function editerPlaces(b, structureId) {
 export function ecrire(cle, v, { vers, apres, titre }) {
   const m = texteModele(cle, v);
   formulaire({
-    titre: titre || E.modeles[cle].nom.replace('E-mail : ', ''), large: true, ok: 'Ouvrir dans ma messagerie',
+    titre: titre || E.modeles[cle].nom.replace('E-mail : ', ''), large: true, ok: 'Ouvrir ma messagerie',
+    intro: html`<p class="doux">Avec la messagerie académique ou Pronote : copiez le texte, puis collez-le dans un nouveau message.</p>`,
     champs: [{ n: 'vers', l: 'Destinataire', t: 'email', v: vers, large: true }, { n: 'objet', l: 'Objet', v: m.objet, large: true }, { n: 'texte', l: 'Message', t: 'zone', lignes: 14, v: m.texte }],
     async valider(o) {
       location.href = `mailto:${encodeURIComponent(o.vers || '')}?subject=${encodeURIComponent(o.objet)}&body=${encodeURIComponent(o.texte.replace(/\n/g, '\r\n'))}`;
@@ -175,8 +179,8 @@ export function ecrire(cle, v, { vers, apres, titre }) {
     },
     apres(f) {
       const b = document.createElement('button');
-      b.type = 'button'; b.textContent = 'Copier le texte';
-      b.onclick = () => copier(`${f.objet.value}\n\n${f.texte.value}`);
+      b.type = 'button'; b.textContent = 'Copier le texte'; b.className = 'fort';
+      b.onclick = () => { copier(`${f.objet.value}\n\n${f.texte.value}`, 'Texte copié : collez-le dans un nouveau message'); if (apres) avis("L'e-mail est-il parti ?", { libelle: 'Oui, le noter', action: () => essayer(async () => { await apres(); await charger(); }, 'Noté') }); };
       f.querySelector('footer').prepend(b);
     },
   });
@@ -220,10 +224,11 @@ export function barres(b) {
 }
 function ficheEleve(e) {
   const c = I.classes.get(e.classe_id), b = bilanEleve(e);
-  const ps = E.periodes.filter((p) => p.classes.includes(e.classe_id) || stage(e.id, p.id));
+  const ps = E.periodes.filter((p) => concerne(p, e) || stage(e.id, p.id));
+  const sansStage = ps.some((p) => !stage(e.id, p.id) && phase(p) !== 'apres');
   const dem = E.demarches.filter((d) => d.eleve_id === e.id).reverse();
   return html`<header><p class="sur">${c?.nom} ${c && puce(c.filiere)}</p><h2>${nomE(e)}</h2><p>${[e.cp, e.ville].filter(Boolean).join(' ') || 'Commune non renseignée'}${e.rayon && `, se déplace jusqu'à ${e.rayon} km`}</p></header>
-    <div class="boutons"><button data-a="lien-eleve" data-id="${e.id}">Copier son lien personnel</button><button data-a="editer-eleve" data-id="${e.id}">Modifier</button></div>
+    <div class="boutons">${sansStage && html`<button class="fort" data-a="chercher-pour" data-id="${e.id}">Chercher des lieux près de chez ${e.prenom}</button>`}<button data-a="lien-eleve" data-id="${e.id}" title="Un lien sans mot de passe : l'élève y voit son stage et note ses recherches">Copier son lien personnel</button><button data-a="editer-eleve" data-id="${e.id}">Modifier</button></div>
     <dl class="infos"><dt>Téléphone</dt><dd>${telLien(e.tel) || '-'}</dd><dt>E-mail</dt><dd>${e.email || '-'}</dd><dt>Né(e) le</dt><dd>${num(e.naissance) || '-'}</dd><dt>Vœux</dt><dd>${e.voeux.map((v) => PUBLICS[v]).join(', ') || '-'}</dd>${e.notes && html`<dt>Notes</dt><dd class="multi">${e.notes}</dd>`}</dl>
     <section><h3>Parcours de stages</h3>${barres(b)}<small class="doux">Stages prévus compris.</small>
       <ul class="lignes">${ps.map((p) => { const a = stage(e.id, p.id); return html`<li><span><b>${p.nom}</b><br>${a ? html`<button class="lien" data-a="fiche" data-type="affectation" data-id="${a.id}">${I.structures.get(a.structure_id)?.nom}</button>` : phase(p) === 'apres' ? 'Aucun stage enregistré' : html`<button data-a="affecter-eleve" data-id="${e.id}" data-periode="${p.id}">Affecter</button>`}</span>${etiquette(etatStage(a))}</li>`; })}</ul></section>
@@ -257,7 +262,7 @@ export function affecter(e, p, dansStructure) {
     titre: `Affecter ${nomE(e)}`, ok: 'Affecter', intro: html`<p>${p.nom}, du ${court(p.debut)} au ${court(p.fin)}</p>`,
     champs: [
       { n: 'choix', l: 'Place disponible', t: 'liste', vide: options.length ? 'Choisir une place' : 'Aucune place enregistrée pour cette période', o: options.map(poids), v: dansStructure ? '' : options[0] && `b${options[0].b.id}`, large: true, a: 'Les plus proches de l’élève en premier.' },
-      { n: 'structure_id', l: 'Ou une structure du carnet, trouvée par l’élève', t: 'liste', nombre: true, vide: '-', o: autres.map((s) => [s.id, `${s.nom}${s.ville ? `, ${s.ville}` : ''}`]), v: dansStructure, large: true },
+      { n: 'structure_id', l: 'Ou une de nos structures, trouvée par l’élève', t: 'liste', nombre: true, vide: '-', o: autres.map((s) => [s.id, `${s.nom}${s.ville ? `, ${s.ville}` : ''}`]), v: dansStructure, large: true },
       { n: 'public', l: 'Public suivi', t: 'liste', vide: 'Selon la structure', o: opt(PUBLICS) },
       { n: 'accord', l: 'La structure a déjà donné son accord pour cet élève', t: 'case' },
     ],
@@ -280,11 +285,13 @@ function ficheStage(a) {
   return html`<header><p class="sur">${p.nom}, du ${court(p.debut)} au ${court(p.fin)}</p><h2><button class="lien" data-a="fiche" data-type="eleve" data-id="${e.id}">${nomE(e)}</button></h2>
       <p>${c?.nom} à <button class="lien" data-a="fiche" data-type="structure" data-id="${s.id}">${s.nom}</button> ${etiquette(etatStage(a))}</p></header>
     ${a.rappel_tuteur && html`<p class="bandeau alerte">Le tuteur demande : ${a.rappel_tuteur} <button data-a="rappel-fait" data-id="${a.id}">C'est fait</button></p>`}
-    <div class="boutons"><button class="fort" data-a="suivi" data-id="${a.id}">Noter un suivi</button><button data-a="absence" data-id="${a.id}">Absence</button><button data-a="mail-tuteur" data-id="${a.id}">Écrire au tuteur</button><button data-a="lien-tuteur" data-id="${a.id}">Lien du tuteur</button><button data-a="imprimer" data-id="${a.id}">Documents</button><button data-a="editer-stage" data-id="${a.id}">Modifier</button></div>
+    <div class="boutons gros">${a.tuteur_tel ? html`<a class="bouton fort" href="tel:${a.tuteur_tel.replace(/\s/g, '')}">Appeler le tuteur</a>` : s.tel ? html`<a class="bouton fort" href="tel:${s.tel.replace(/\s/g, '')}">Appeler la structure</a>` : ''}<a class="bouton" href="${itineraire(s)}" target="_blank" rel="noopener">Itinéraire</a></div>
+    <div class="boutons"><button class="fort" data-a="suivi" data-id="${a.id}">Noter un appel ou une visite</button><button data-a="prevoir" data-id="${a.id}">Prévoir une visite</button><button data-a="absence" data-id="${a.id}">Absence</button><button data-a="mail-tuteur" data-id="${a.id}">Écrire au tuteur</button><button data-a="lien-tuteur" data-id="${a.id}" title="Un lien sans mot de passe : le tuteur y confirme l'arrivée, signale une absence et remplit le bilan">Lien pour le tuteur</button><button data-a="imprimer" data-id="${a.id}">Documents</button><button data-a="editer-stage" data-id="${a.id}">Modifier</button></div>
     <section><h3>Étapes</h3><ul class="etapes">${opt(ETAPES).map(([k, l]) => { const j = jalon(a, k); return html`<li><label><input type="checkbox" data-c="jalon" data-id="${a.id}" data-etape="${k}" ${j ? html`checked` : ''}> ${l}</label>${j && html`<small>${courtU(j.user_id)}, ${quand(j.le)}</small>`}</li>`; })}</ul></section>
     <dl class="infos"><dt>Enseignant référent</dt><dd>${nomU(a.referent_id) || html`<b class="manquant">à désigner</b>`}</dd><dt>Service</dt><dd>${a.service || '-'}</dd><dt>Tuteur</dt><dd>${[a.tuteur_nom, a.tuteur_fonction].filter(Boolean).join(', ') || '-'}<br>${telLien(a.tuteur_tel)} ${a.tuteur_email}</dd><dt>Téléphone</dt><dd>${telLien(s.tel) || '-'}</dd><dt>Adresse</dt><dd>${adresse(s)}</dd><dt>Horaires</dt><dd>${a.horaires || '-'}</dd><dt>Public</dt><dd>${PUBLICS[a.public] || html`<b class="manquant">à préciser</b>`}</dd><dt>Arrivée</dt><dd>${a.arrive_le ? `confirmée par le tuteur le ${court(a.arrive_le)}` : 'non confirmée'}</dd>${a.notes && html`<dt>Notes</dt><dd class="multi">${a.notes}</dd>`}</dl>
-    <section><h3>Suivi</h3>${suivis.length ? html`<ul class="lignes">${suivis.map((x) => html`<li><span><b>${TYPES_SUIVI[x.type]}</b> ${x.fait_le ? `le ${court(x.fait_le)}` : `prévu le ${court(x.prevu_le)}`}, ${courtU(x.user_id)}${x.note && html`<br>${x.note}`}</span><button data-a="editer-suivi" data-id="${x.id}">${x.fait_le ? 'Modifier' : 'Compléter'}</button></li>`)}</ul>` : html`<p class="doux">Aucun appel ni visite pour le moment.</p>`}</section>
-    <section><h3>Absences</h3><p>${n ? `${pl(n, 'jour')} d'absence, ` : 'Aucune absence, '}${pl(presence(a), 'jour')} de présence sur la période <small class="doux">(lundi à vendredi)</small></p><ul class="lignes">${(I.absences.get(a.id) || []).map((x) => html`<li><span>${court(x.debut)}, ${pl(x.jours, 'jour')}${x.source === 'tuteur' && ' (signalée par le tuteur)'}${x.justifiee ? ', justifiée' : ''}</span><button data-a="editer-absence" data-id="${x.id}">Modifier</button></li>`)}</ul></section>
+    <section><h3>Suivi</h3>${suivis.length ? html`<ul class="lignes">${suivis.map((x) => html`<li><span><b>${TYPES_SUIVI[x.type]}</b> ${x.fait_le ? `le ${court(x.fait_le)}` : `${prevuLe(x)} le ${court(x.prevu_le)}`}, ${courtU(x.user_id)}${x.note && html`<br>${x.note}`}</span><button data-a="editer-suivi" data-id="${x.id}">${x.fait_le ? 'Modifier' : 'Compléter'}</button></li>`)}</ul>` : html`<p class="doux">Aucun appel ni visite pour le moment.</p>`}</section>
+    <section><h3>Absences et allocation</h3><p>${n ? `${pl(n, 'jour')} d'absence, ` : 'Aucune absence, '}${pl(presence(a), 'jour')} de présence${a.jours_effectues != null ? ' (relevés sur l’attestation)' : html` sur la période <small class="doux">(du lundi au vendredi, jours fériés retirés)</small>`}</p>
+      ${phase(p) === 'apres' && html`<p class="${jalon(a, 'attestation') ? 'doux' : 'manquant'}">${jalon(a, 'attestation') ? 'Attestation reçue : les jours peuvent être saisis pour l’allocation.' : `Attestation à récupérer avant le ${court(limiteAllocation(p))} pour l’allocation.`} <button class="lien" data-a="editer-stage" data-id="${a.id}">Jours effectués</button></p>`}<ul class="lignes">${(I.absences.get(a.id) || []).map((x) => html`<li><span>${court(x.debut)}, ${pl(x.jours, 'jour')}${x.source === 'tuteur' && ' (signalée par le tuteur)'}${x.justifiee ? ', justifiée' : ''}</span><button data-a="editer-absence" data-id="${x.id}">Modifier</button></li>`)}</ul></section>
     ${b && html`<section><h3>Bilan du tuteur</h3><dl class="infos">${opt(CRITERES).map(([k, l]) => html`<dt>${l}</dt><dd>${NOTES[b.notes[k]] || '-'}</dd>`)}</dl>${b.commentaire && html`<p class="message">${b.commentaire}</p>`}</section>`}`;
 }
 export function editerStage(a) {
@@ -294,17 +301,27 @@ export function editerStage(a) {
     champs: [
       { n: 'referent_id', l: 'Enseignant référent', t: 'liste', nombre: true, vide: 'À désigner', o: optProfs(), v: a.referent_id }, { n: 'public', l: 'Public suivi', t: 'liste', vide: 'À préciser', o: opt(PUBLICS), v: a.public, a: 'Compte dans les semaines obligatoires' },
       { n: 'service', l: 'Service', v: a.service }, { n: 'horaires', l: 'Horaires', v: a.horaires, p: 'Lun-ven 8 h-12 h, 13 h-16 h' }, { n: 'tuteur_nom', l: 'Tuteur ou tutrice', v: a.tuteur_nom }, { n: 'tuteur_fonction', l: 'Fonction', v: a.tuteur_fonction },
-      { n: 'tuteur_tel', l: 'Téléphone du tuteur', t: 'tel', v: a.tuteur_tel }, { n: 'tuteur_email', l: 'E-mail du tuteur', t: 'email', v: a.tuteur_email }, { n: 'notes', l: "Notes de l'équipe", t: 'zone', v: a.notes },
+      { n: 'tuteur_tel', l: 'Téléphone du tuteur', t: 'tel', v: a.tuteur_tel }, { n: 'tuteur_email', l: 'E-mail du tuteur', t: 'email', v: a.tuteur_email },
+      { n: 'jours_effectues', l: 'Jours effectués, d’après l’attestation', t: 'number', min: 0, v: a.jours_effectues, a: `Vide : calculé (${pl(Math.max(0, joursOuvres(I.periodes.get(a.periode_id).debut, I.periodes.get(a.periode_id).fin) - jAbsence(a)), 'jour')})` },
+      { n: 'notes', l: "Notes de l'équipe", t: 'zone', v: a.notes },
     ],
     async valider(o, force) { await poster(`affectations/${a.id}`, { ...o, rev: a.rev, force }); await charger(); },
   });
   boutonSupprimer(d, 'affectations', a.id, `Stage ${de(nomE(e))} à ${s.nom}`);
 }
-export function editerSuivi(a, x) {
-  const J = aujourdhui();
+// `mode` : « noter » ce qui est fait (aujourd'hui par défaut), « prevoir » une visite ou un appel, « visite » pour noter une visite.
+export function editerSuivi(a, x, mode = 'noter') {
+  const J = aujourdhui(), p = I.periodes.get(a.periode_id), nom = de(nomE(I.eleves.get(a.eleve_id)));
+  const prevoir = !x && mode === 'prevoir';
+  const champs = [{ n: 'type', l: 'Type', t: 'boutons', o: opt(TYPES_SUIVI), v: x?.type || (mode === 'noter' ? 'appel' : 'visite'), requis: true }];
+  if (x) champs.push({ n: 'fait_le', l: 'Fait le', t: 'date', v: x.fait_le || J, a: x.fait_le ? '' : 'Videz si ce n’est pas encore fait' }, { n: 'prevu_le', l: 'Prévu le', t: 'date', v: x.prevu_le });
+  else if (prevoir) champs.push({ n: 'prevu_le', l: 'Le', t: 'date', requis: true, min: J, v: J < p.debut ? plusJours(p.debut, 7) : plusJours(J, 3) });
+  else champs.push({ n: 'fait_le', l: 'Fait le', t: 'date', requis: true, v: J });
+  champs.push({ n: 'user_id', l: 'Par', t: 'liste', nombre: true, o: optProfs(), v: x?.user_id || E.moi.id }, { n: 'note', l: prevoir ? 'Note' : 'Compte rendu', t: 'zone', v: x?.note });
   const d = formulaire({
-    titre: x ? 'Compléter le suivi' : `Suivi ${de(nomE(I.eleves.get(a.eleve_id)))}`,
-    champs: [{ n: 'type', l: 'Type', t: 'boutons', o: opt(TYPES_SUIVI), v: x?.type || 'appel', requis: true }, { n: 'fait_le', l: 'Fait le', t: 'date', v: x ? x.fait_le || J : J, a: 'Videz pour seulement le prévoir' }, { n: 'prevu_le', l: 'Prévu le', t: 'date', v: x?.prevu_le }, { n: 'user_id', l: 'Par', t: 'liste', nombre: true, o: optProfs(), v: x?.user_id || E.moi.id }, { n: 'note', l: 'Compte rendu', t: 'zone', v: x?.note }],
+    titre: x ? 'Compléter le suivi' : prevoir ? `Prévoir le suivi ${nom}` : `Suivi ${nom}`, ok: prevoir ? 'Prévoir' : 'Enregistrer',
+    intro: prevoir && html`<p class="doux">La date apparaît dans « Mes visites » et dans l'agenda exporté.</p>`,
+    champs,
     async valider(o, force) {
       if (!o.fait_le && !o.prevu_le) { avis('Indiquez une date', { erreur: true }); return false; }
       await poster(x ? `suivis/${x.id}` : 'suivis', { ...o, affectation_id: a.id, rev: x?.rev, force }); await charger();

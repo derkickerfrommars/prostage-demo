@@ -10,7 +10,7 @@ import { peupler, COMPTES, MOT_DE_PASSE, VILLE } from './peupler.js';
 
 const CODE = 'demo';
 // À augmenter quand les données de départ changent : les copies déjà installées repartent alors de zéro.
-const EDITION = 4;
+const EDITION = 5;
 const SQL = await globalThis.initSqlJs({ locateFile: (f) => new URL(`../vendor/sqljs/${f}`, import.meta.url).href });
 
 /* ---------- Conservation ---------- */

@@ -53,6 +53,8 @@ export function avis(texte, { erreur, action, libelle } = {}) {
     d.append(x);
   }
   b.append(d);
+  // Trois messages au plus : les plus anciens laissent la place.
+  while (b.children.length > 3) b.firstElementChild.remove();
   // Au-dessus d'une fenêtre ouverte, il faut remonter dans la couche supérieure.
   try { b.hidePopover?.(); b.showPopover?.(); } catch { /* affichage normal */ }
   setTimeout(() => { d.remove(); if (!b.children.length) try { b.hidePopover(); } catch { /* déjà fermé */ } }, erreur || action ? 9000 : 4000);

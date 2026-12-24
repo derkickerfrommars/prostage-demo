@@ -1,21 +1,23 @@
 import { html, de, api, poster, essayer, avis, formulaire, confirmer, copier, remplacer, lireCsv, sansAccent, pl } from './lib.js';
-import { E, I, ui, charger, ecrireLocal, periode, elevesDe, stage, relanceDue, nomE, nomU, actifs, variables, lienPortail, lienSite } from './etat.js';
+import { E, I, ui, charger, ecrireLocal, periode, elevesDe, stage, relanceDue, nomE, nomU, actifs, variables, lienPortail, lienSite, triClasse } from './etat.js';
 import * as F from './fiches.js';
 import { FILIERES, NIVEAUX, PUBLICS, TYPES, VARIABLES, MODELES_DEFAUT } from './regles.js';
 import { accueil } from './vues/accueil.js';
-import { trouver, apresTrouver, actionsTrouver, changementsTrouver, saisiesTrouver, envoisTrouver } from './vues/trouver.js';
+import { trouver, apresTrouver, actionsTrouver, changementsTrouver, saisiesTrouver, envoisTrouver, chercherPour } from './vues/trouver.js';
 import { trajets, apresTrajets, actionsTrajets, changementsTrajets, saisiesTrajets, envoisTrajets } from './vues/trajets.js';
 import { structures, filtrees, choisies } from './vues/structures.js';
 import { affecterVue, placer, proposer, referents, sel, apresAffecter } from './vues/affecter.js';
 import { suivre, stagesFiltres } from './vues/suivre.js';
+import { visites } from './vues/visites.js';
 import { eleves } from './vues/eleves.js';
 import { equipe } from './vues/equipe.js';
 import { reglages } from './vues/reglages.js';
 import { icone, avatar } from './icones.js';
-import { imprimer, exporterStages, exporterVisites } from './documents.js';
+import { imprimer, exporterStages, exporterVisites, exporterAllocation } from './documents.js';
 
-const VUES = { accueil: ['Accueil', accueil], trouver: ['Trouver', trouver], trajets: ['Trajets', trajets], structures: ['Structures', structures], affecter: ['Affecter', affecterVue], suivre: ['Suivre', suivre], eleves: ['Élèves', eleves], equipe: ['Équipe', equipe], reglages: ['Réglages', reglages] };
-const PRINCIPALES = ['accueil', 'trouver', 'affecter', 'suivre'], SUITES = ['affecter', 'equipe'];
+const VUES = { accueil: ['Accueil', accueil], trouver: ['Trouver', trouver], trajets: ['Temps de trajet', trajets], structures: ['Nos structures', structures], affecter: ['Affecter', affecterVue], suivre: ['Suivre', suivre], visites: ['Mes visites', visites], eleves: ['Élèves', eleves], equipe: ['Équipe', equipe], reglages: ['Réglages', reglages] };
+// Sur téléphone : les quatre rubriques du quotidien, le reste dans « Menu ».
+const PRINCIPALES = ['accueil', 'trouver', 'visites', 'suivre'], SUITES = ['affecter', 'equipe'];
 const AVEC_PERIODE = ['accueil', 'trouver', 'structures', 'affecter', 'suivre', 'eleves', 'equipe'];
 const app = document.querySelector('#app');
 const vue = () => (Object.hasOwn(VUES, location.hash.slice(1)) ? location.hash.slice(1) : 'accueil');
@@ -28,8 +30,8 @@ function rendre() {
     app.innerHTML = String(html`<a class="saut" href="#page">Aller au contenu</a><header class="haut"><a class="marque" href="#accueil"><img src="icone.svg" alt="" width="34" height="34"> Prostage</a><div id="choix-periode"></div><nav aria-label="Rubriques"></nav><a class="moi" href="#reglages" title="Mon compte">${avatar(E.moi)}<span>${E.moi.prenom} ${E.moi.nom}<small>${E.lycee.nom}</small></span></a><div id="menu" popover></div></header><p id="coupure" hidden>Connexion perdue. Les changements des collègues n'arrivent plus, nouvelle tentative en cours…</p><main id="page" tabindex="-1"></main>`);
   }
   const p = periode(), compte = { affecter: elevesDe(p).filter((e) => !stage(e.id, p.id)).length, structures: E.structures.filter(relanceDue).length };
-  const TITRES = { affecter: 'élèves sans stage', structures: 'structures à relancer' };
-  const lien = ([k, [n]]) => html`<a href="#${k}" class="${PRINCIPALES.includes(k) ? '' : 'second'} ${SUITES.includes(k) ? 'suite' : ''}" ${k === v ? html`aria-current="page"` : ''}>${icone(k)}${n}${compte[k] > 0 && html`<span class="compte-nav" title="${compte[k]} ${TITRES[k]}">${compte[k]}</span>`}</a>`;
+  const TITRES = { affecter: 'élèves sans stage', structures: 'structures à relancer aujourd’hui' };
+  const lien = ([k, [n]]) => html`<a href="#${k}" class="${PRINCIPALES.includes(k) ? '' : 'second'} ${SUITES.includes(k) ? 'suite' : ''}" ${k === v ? html`aria-current="page"` : ''}>${icone(k)}${n}${compte[k] > 0 && html`<span class="compte-nav" title="${compte[k]} ${TITRES[k]}" aria-label="${compte[k]} ${TITRES[k]}">${compte[k]}</span>`}</a>`;
   document.querySelector('.haut nav').innerHTML = String(html`${Object.entries(VUES).map(lien)}<button popovertarget="menu">${icone('menu')}Menu</button>`);
   document.querySelector('#menu').innerHTML = String(html`${Object.entries(VUES).map(lien)}`);
   remplacer(document.querySelector('#choix-periode'), AVEC_PERIODE.includes(v) && E.periodes.length ? html`<label for="periode">Période</label><select id="periode" data-c="periode">${E.periodes.map((p) => html`<option value="${p.id}" ${p.id === ui.periode ? html`selected` : ''}>${p.nom}</option>`)}</select>` : '');
@@ -60,6 +62,14 @@ const ACTIONS = {
     if (type === 'tache') F.editerTache(I_tache(id)); else if (type === 'demarche') F.traiterDemarche(E.demarches.find((d) => d.id === Number(id))); else F.ouvrir(type, id);
   },
   'accueil-tous': (b) => { ui.filtres.accueilTous = Boolean(b.dataset.v); rendre(); },
+  'journal-tout': () => { ui.filtres.jquand = 'tout'; rendre(); },
+  'annee-suivante': anneeSuivante,
+  'filtre-v': (b) => { ui.filtres.vtous = b.dataset.v; rendre(); },
+  'choisir-periode': (b) => { ui.periode = Number(b.dataset.id); ecrireLocal('periode', ui.periode); sel.eleve = null; rendre(); },
+  prevoir: (b) => F.editerSuivi(af(b), null, 'prevoir'),
+  'noter-visite': (b) => F.editerSuivi(af(b), null, 'visite'),
+  'export-allocation': () => { const p = periode(); if (p) exporterAllocation(p, stagesFiltres()); },
+  'chercher-pour': (b) => { const e = el(b); F.fermer(); location.hash = 'trouver'; chercherPour(e); },
   prendre: async (b) => {
     const s = st(b), envoi = (force) => poster('prises', { structures: [s.id], pour_id: E.moi.id, force });
     try { await envoi(); await recharger(); avis(`Vos collègues voient que vous vous occupez de ${s.nom}`); } catch (e) {
@@ -92,7 +102,7 @@ const ACTIONS = {
   absence: (b) => F.editerAbsence(af(b)), 'editer-absence': (b) => { const x = E.absences.find((y) => y.id === Number(b.dataset.id)); F.editerAbsence(I.affectations.get(x.affectation_id), x); },
   'editer-stage': (b) => F.editerStage(af(b)),
   'rappel-fait': (b) => faire(() => poster(`affectations/${b.dataset.id}`, { rappel_tuteur: null }), 'Demande traitée'),
-  'lien-tuteur': (b) => copier(lienPortail(af(b).jeton), 'Lien du tuteur copié'),
+  'lien-tuteur': (b) => copier(lienPortail(af(b).jeton), 'Lien copié : envoyez-le au tuteur par e-mail. Il y confirme l’arrivée, signale une absence et remplit le bilan, sans mot de passe.'),
   'mail-tuteur': (b) => {
     const a = af(b), p = I.periodes.get(a.periode_id), s = I.structures.get(a.structure_id);
     F.ecrire(p.fin < E.jour ? 'merci' : 'confirmation', variables({ structure: s, affectation: a, periode: p }), { vers: a.tuteur_email || s.email, titre: 'Écrire au tuteur', apres: () => poster('suivis', { affectation_id: a.id, type: 'mail', fait_le: E.jour, user_id: E.moi.id }) });
@@ -159,8 +169,38 @@ function editerClasse(c) {
   const d = formulaire({ titre: c ? `Modifier ${c.nom}` : 'Nouvelle classe', champs: [{ n: 'nom', l: 'Nom', requis: true, v: c?.nom, p: '1ASSP' }, { n: 'filiere', l: 'Filière', t: 'liste', o: Object.entries(FILIERES), v: c?.filiere }, { n: 'niveau', l: 'Niveau', t: 'liste', o: [['2', 'Seconde'], ['1', 'Première'], ['T', 'Terminale']], v: c?.niveau }, { n: 'pp_id', l: 'Professeur principal', t: 'liste', nombre: true, vide: 'Non précisé', o: actifs().map((u) => [u.id, nomU(u.id)]), v: c?.pp_id }], async valider(o, force) { await poster(c ? `classes/${c.id}` : 'classes', { ...o, rev: c?.rev, force }); await recharger(); } });
   if (c) avecSuppression(d, 'classes', c);
 }
+// En septembre : chaque classe passe dans la suivante (même nom, niveau suivant), les terminales sont archivées.
+function anneeSuivante() {
+  const SUIV = { 2: '1', 1: 'T' }, sans = (c) => c.nom.replace(/^(2nde|2de|1re|1ère|Tle|2|1|T)\s*/i, '');
+  const suivante = (c) => { const l = E.classes.filter((x) => x.filiere === c.filiere && x.niveau === SUIV[c.niveau]); return c.niveau === 'T' ? 0 : (l.find((x) => sans(x) === sans(c)) || l[0])?.id ?? 0; };
+  const cl = [...E.classes].sort(triClasse);
+  formulaire({
+    titre: "Passer à l'année suivante", ok: 'Faire passer les élèves', large: true,
+    intro: html`<p>Chaque élève change de classe. Vérifiez les correspondances : <b>cela ne s'annule pas d'un clic</b>. Importez ensuite les nouveaux élèves de seconde, puis créez les périodes de l'année.</p>`,
+    champs: cl.map((c) => ({ n: `c${c.id}`, l: `${c.nom} (${pl(E.eleves.filter((e) => e.classe_id === c.id && !e.archive).length, 'élève')}) devient`, t: 'liste', o: [['0', 'Archivés (fin de formation)'], ...cl.filter((x) => x.id !== c.id).map((x) => [String(x.id), x.nom])], v: String(suivante(c)) })),
+    async valider(o) {
+      const r = await poster('annee-suivante', { classes: Object.fromEntries(cl.map((c) => [c.id, Number(o[`c${c.id}`])])) });
+      await recharger();
+      avis(`${pl(r.passes, 'élève a changé', 'élèves ont changé')} de classe, ${pl(r.archives, 'élève archivé', 'élèves archivés')}. Importez maintenant les nouvelles secondes.`);
+    },
+  });
+}
+
 function editerPeriode(p) {
-  const d = formulaire({ titre: p ? `Modifier ${p.nom}` : 'Nouvelle période', champs: [{ n: 'nom', l: 'Nom', requis: true, v: p?.nom, p: 'PFMP 3 - première ASSP', large: true }, { n: 'debut', l: 'Premier jour', t: 'date', requis: true, v: p?.debut }, { n: 'fin', l: 'Dernier jour', t: 'date', requis: true, v: p?.fin }, { n: 'semaines', l: 'Nombre de semaines', t: 'number', min: 1, max: 20, v: p?.semaines, a: 'À remplir seulement si des vacances coupent la période' }, { n: 'classes', l: 'Classes concernées', t: 'cases', nombres: true, o: E.classes.map((c) => [c.id, c.nom]), v: p?.classes || [] }], async valider(o, force) { const n = await poster(p ? `periodes/${p.id}` : 'periodes', { ...o, rev: p?.rev, force }); ui.periode = n.id; await recharger(); } });
+  const d = formulaire({ titre: p ? `Modifier ${p.nom}` : 'Nouvelle période', champs: [{ n: 'nom', l: 'Nom', requis: true, v: p?.nom, p: 'PFMP 3 - première ASSP', large: true }, { n: 'debut', l: 'Premier jour', t: 'date', requis: true, v: p?.debut }, { n: 'fin', l: 'Dernier jour', t: 'date', requis: true, v: p?.fin }, { n: 'semaines', l: 'Nombre de semaines', t: 'number', min: 1, max: 20, v: p?.semaines, a: 'À remplir seulement si des vacances coupent la période' }, { n: 'classes', l: 'Classes concernées', t: 'cases', nombres: true, o: [...E.classes].sort(triClasse).map((c) => [c.id, c.nom]), v: p?.classes || [] },
+    { n: 'certains', l: 'Seulement certains élèves de ces classes (par exemple les deux semaines de fin de terminale)', t: 'case', v: Boolean(p?.eleves?.length) },
+    { n: 'eleves', l: 'Élèves concernés', t: 'cases', nombres: true, o: E.eleves.filter((e) => !e.archive).sort((a, b) => triClasse(I.classes.get(a.classe_id), I.classes.get(b.classe_id)) || a.nom.localeCompare(b.nom, 'fr')).map((e) => [e.id, `${nomE(e)} (${I.classes.get(e.classe_id)?.nom || ''})`]), v: p?.eleves || [] }],
+    async valider({ certains, ...o }, force) { const n = await poster(p ? `periodes/${p.id}` : 'periodes', { ...o, eleves: certains ? o.eleves : [], rev: p?.rev, force }); ui.periode = n.id; await recharger(); },
+    apres(f) {
+      // Seuls les élèves des classes cochées sont proposés.
+      const maj = () => {
+        const cl = new Set([...f.querySelectorAll('[name=classes]:checked')].map((x) => Number(x.value))), bloc = f.querySelector('[name=eleves]')?.closest('fieldset');
+        if (!bloc) return;
+        bloc.hidden = !f.certains.checked;
+        for (const x of bloc.querySelectorAll('[name=eleves]')) x.closest('label').hidden = !cl.has(I.eleves.get(Number(x.value))?.classe_id);
+      };
+      f.addEventListener('change', maj); maj();
+    } });
   if (p) avecSuppression(d, 'periodes', p);
 }
 

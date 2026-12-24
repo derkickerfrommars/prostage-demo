@@ -9,12 +9,13 @@ const GAIN = { beaucoup: 'Oui, beaucoup', peu: 'Un peu', non: 'Non' };
 
 const VISITE = [
   ['accueil', 'Qui a un stage, qui n’en a pas', 'Chaque case est un élève. En dessous, ce qu’il reste à faire : relances, conventions, visites. Plus bas, ce que les collègues viennent de faire.'],
-  ['trouver', 'Qui appeler ?', 'L’annuaire réunit 125 000 structures réelles, presque toutes avec leur téléphone. Un numéro manque ? Saisissez-le une fois, toute l’équipe le voit. Ici, celles à 1 h 15 au plus en transports, avec les élèves qui habitent le plus près. Choisissez un élève pour partir de sa commune.'],
+  ['trouver', 'Qui appeler ?', 'L’annuaire réunit 125 000 structures réelles, presque toutes avec leur téléphone. Un numéro manque ? Saisissez-le une fois, toute l’équipe le voit. On cherche pour une classe à la fois. Ceux qui ont déjà accueilli nos élèves passent en tête. Depuis la fiche d’un élève, « Chercher des lieux près de chez… » part de sa commune.'],
   ['trajets', 'Combien de temps pour y aller ?', 'Saisissez une adresse, choisissez transports en commun, voiture ou vélo : les lieux de stage s’affichent du plus rapide au plus long.'],
-  ['structures', 'Ne plus appeler deux fois au même endroit', '« Je m’en occupe » prévient les collègues. « Noter un contact » enregistre la réponse et programme la relance. Ici, les structures sont inventées.'],
+  ['structures', 'Ne plus appeler deux fois au même endroit', '« Je m’en occupe » prévient les collègues. « Noter un contact » enregistre la réponse et programme la relance. Après un refus, on coche si l’on peut rappeler pour une autre période ou l’an prochain : la structure revient d’elle-même au bon moment.'],
   ['affecter', 'Placer les élèves', 'Cliquez sur un élève puis sur une place, ou glissez-le. « Proposer une répartition » tient compte de la distance, des publics obligatoires et des vœux.'],
-  ['suivre', 'Conventions, appels, visites', 'Un clic coche une étape, avec le nom et la date. Depuis la fiche d’un élève, « Lien du tuteur » ouvre la page que verrait la structure.'],
-  ['equipe', 'Qui a fait quoi, et quand', 'Tout est daté et signé, et une suppression s’annule. Pour voir le travail à plusieurs, ouvrez un second onglet avec « Voir comme ».'],
+  ['suivre', 'Conventions, appels, visites', 'Un clic coche une étape, avec le nom et la date. « Allocation (tableur) » donne les jours effectués à reporter dans ApLyPro. « Lien pour le tuteur » ouvre la page que verrait la structure.'],
+  ['visites', 'Sur le téléphone, devant la structure', 'Vos visites de la semaine : un bouton pour l’itinéraire, un pour appeler le tuteur, un pour noter la visite.'],
+  ['equipe', 'Qui a fait quoi, et quand', 'Le résumé de la semaine, collègue par collègue. Tout est daté et signé, et une suppression s’annule. Pour voir le travail à plusieurs, ouvrez un second onglet avec « Voir comme ».'],
 ];
 
 export function installerBarre({ ville, changerCompte, recommencer }) {

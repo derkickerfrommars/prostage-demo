@@ -56,7 +56,7 @@ const COLS = {
     classe_id: id, nom: V.texte(80), prenom: V.texte(80), naissance: V.jour, email: V.mail, tel: V.tel, adresse: V.texte(), cp: V.texte(10),
     ville: V.texte(80), rayon: V.entier(1, 200), voeux: V.liste(PUBLICS), semaines_avant: V.entier(0, 30), notes: V.texte(2000), archive: V.bool,
   },
-  periodes: { nom: V.texte(80), debut: V.jour, fin: V.jour, semaines: V.entier(1, 20), classes: V.ids },
+  periodes: { nom: V.texte(80), debut: V.jour, fin: V.jour, semaines: V.entier(1, 20), classes: V.ids, eleves: V.ids },
   structures: {
     nom: V.texte(160), type: V.choix(TYPES), publics: V.liste(PUBLICS), siret: V.texte(20), ref: V.texte(80), adresse: V.texte(), cp: V.texte(10),
     ville: V.texte(80), lat: V.reel(-90, 90), lon: V.reel(-180, 180), tel: V.tel, email: V.mail, contact_nom: V.texte(120),
@@ -65,7 +65,7 @@ const COLS = {
   berceaux: { structure_id: id, periode_id: id, places: V.entier(0, 50), service: V.texte(120), filieres: V.liste(FILIERES), note: V.texte(500) },
   affectations: {
     eleve_id: id, periode_id: id, structure_id: id, berceau_id: id, public: V.choixOuNul(PUBLICS), service: V.texte(120), tuteur_nom: V.texte(120),
-    tuteur_fonction: V.texte(120), tuteur_tel: V.tel, tuteur_email: V.mail, horaires: V.texte(500), referent_id: id, notes: V.texte(4000), rappel_tuteur: V.texte(500),
+    tuteur_fonction: V.texte(120), tuteur_tel: V.tel, tuteur_email: V.mail, horaires: V.texte(500), referent_id: id, notes: V.texte(4000), rappel_tuteur: V.texte(500), jours_effectues: V.reel(0, 200),
   },
   suivis: { affectation_id: id, type: V.choix(TYPES_SUIVI), prevu_le: V.jour, fait_le: V.jour, user_id: id, note: V.texte(4000) },
   absences: { affectation_id: id, debut: V.jour, jours: V.reel(0.5, 120), justifiee: V.bool },
@@ -76,7 +76,9 @@ const OBLIGATOIRES = {
   berceaux: ['structure_id', 'periode_id', 'places'], affectations: ['eleve_id', 'periode_id', 'structure_id'], suivis: ['affectation_id', 'type'],
   absences: ['affectation_id', 'debut'], taches: ['titre'],
 };
-const JSONS = ['voeux', 'publics', 'classes', 'filieres'];
+const JSONS = ['voeux', 'publics', 'classes', 'filieres', 'eleves'];
+// Une période concerne des classes, et parfois seulement certains de leurs élèves.
+export const concerne = (p, e) => p.classes.includes(e.classe_id) && (!p.eleves?.length || p.eleves.includes(e.id));
 const PARENTS = { classe_id: 'classes', periode_id: 'periodes', structure_id: 'structures', berceau_id: 'berceaux', eleve_id: 'eleves', affectation_id: 'affectations' };
 const USERS = ['pp_id', 'referent_id', 'pour_id', 'user_id'];
 const NOMS = { classes: 'la classe', eleves: "l'élève", periodes: 'la période', structures: 'la structure', berceaux: 'les places', affectations: "l'affectation", suivis: 'le suivi', absences: "l'absence", taches: 'la tâche' };
@@ -141,6 +143,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     const p = exiger('periodes', l.periode_id);
     const e = exiger('eleves', l.eleve_id);
     if (!p.classes.includes(e.classe_id)) non(400, `La classe de ${nomEleve(e)} n'est pas concernée par ${p.nom}`);
+    if (!concerne(p, e)) non(400, `${nomEleve(e)} ne fait pas partie des élèves de ${p.nom}`);
     const autre = db.un('SELECT * FROM affectations WHERE eleve_id = ? AND periode_id = ? AND id <> ? AND supprime_le IS NULL', l.eleve_id, l.periode_id, avant?.id ?? 0);
     if (autre) non(409, `Un collègue a déjà affecté ${libelle('affectations', autre)}`);
     if (l.berceau_id) {
@@ -167,6 +170,8 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
     }
     Object.assign(o, { cree_le: maintenant(), cree_par: u?.id ?? null });
     const n = db.inserer(table, o);
+    // Une place n'existe que si la structure a dit oui : l'accord est acquis.
+    if (table === 'affectations' && o.berceau_id) db.exec('INSERT OR IGNORE INTO jalons VALUES (?, ?, ?, ?)', n, 'accord', u?.id ?? null, maintenant());
     const l = lireUn(table, n);
     if (!silencieux) journal(u, 'creation', table, n, `a ajouté ${libelle(table, l)}`);
     return l;
@@ -279,7 +284,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
       bilans: db.tous('SELECT * FROM bilans').map((b) => ({ ...b, notes: JSON.parse(b.notes) })),
       demarches: db.tous('SELECT * FROM demarches ORDER BY le'), commentaires: db.tous('SELECT * FROM commentaires ORDER BY le'),
       numeros: db.tous('SELECT * FROM numeros'),
-      journal: db.tous('SELECT * FROM journal ORDER BY id DESC LIMIT 250'),
+      journal: db.tous("SELECT * FROM journal WHERE le >= date('now', '-35 days') OR id > (SELECT MAX(id) - 250 FROM journal) ORDER BY id DESC LIMIT 3000"),
     };
   }
 
@@ -352,7 +357,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
       if (a.periode_id === periode.id || !periodes.has(a.periode_id)) continue;
       passes.set(a.eleve_id, [...(passes.get(a.eleve_id) || []), { public: a.public, structure_id: a.structure_id, niveau: a.niveau, semaines: semaines(periodes.get(a.periode_id)) }]);
     }
-    const eleves = tous('eleves').filter((e) => !e.archive && periode.classes.includes(e.classe_id) && !places.has(e.id) && (!filtre || filtre.includes(e.id)));
+    const eleves = tous('eleves').filter((e) => !e.archive && concerne(periode, e) && !places.has(e.id) && (!filtre || filtre.includes(e.id)));
     const berceaux = tous('berceaux')
       .filter((b) => b.periode_id === periode.id && !['pause', 'refus'].includes(structures.get(b.structure_id)?.statut))
       .map((b) => ({ ...b, libres: b.places - affectations.filter((a) => a.berceau_id === b.id).length }))
@@ -376,7 +381,7 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
       e,
       vue: {
         type: 'eleve', lycee: db.reglage('lycee', {}).nom, prenom: e.prenom, classe: classe?.nom, jour: aujourdhui(),
-        periodes: tous('periodes').filter((p) => p.classes.includes(e.classe_id)).sort((a, b) => a.debut.localeCompare(b.debut)).map((p) => {
+        periodes: tous('periodes').filter((p) => concerne(p, e)).sort((a, b) => a.debut.localeCompare(b.debut)).map((p) => {
           const a = aff.find((x) => x.periode_id === p.id);
           const s = a && lireUn('structures', a.structure_id), r = a?.referent_id && db.un('SELECT nom, prenom, email FROM users WHERE id = ?', a.referent_id);
           // Tant que la structure n'a pas donné son accord, l'élève ne voit pas la proposition.
@@ -719,6 +724,24 @@ export function creerApi({ db, annuaire, diffuser, codeInstallation }) {
       db.modifier('users', x.id, { role, actif });
       if (!actif) db.exec('DELETE FROM sessions WHERE user_id = ?', x.id);
       journal(u, 'compte', 'users', x.id, `a modifié le compte de ${x.prenom} ${x.nom}`);
+    },
+
+    // En septembre : chaque classe passe dans la suivante, les terminales sont archivées. `classes` : { id : classe suivante, ou 0 pour archiver }.
+    'POST /api/annee-suivante': ({ u, c }) => {
+      admin(u);
+      const plan = Object.entries(c.classes || {}).map(([de, vers]) => [exiger('classes', id(Number(de))), Number(vers) ? exiger('classes', id(Number(vers))) : null]);
+      if (!plan.length) non(400, 'Aucune classe à faire passer');
+      return db.transaction(() => {
+        const bilan = { passes: 0, archives: 0 };
+        const eleves = plan.map(([de, vers]) => [de, vers, db.tous('SELECT * FROM eleves WHERE classe_id = ? AND archive = 0 AND supprime_le IS NULL', de.id)]);
+        for (const [, vers, l] of eleves) for (const e of l) {
+          if (vers) db.exec('UPDATE eleves SET classe_id = ?, rev = rev + 1 WHERE id = ?', vers.id, e.id);
+          else db.exec('UPDATE eleves SET archive = 1, rev = rev + 1 WHERE id = ?', e.id);
+          bilan[vers ? 'passes' : 'archives']++;
+        }
+        journal(u, 'annee', 'classes', null, `a fait passer les élèves à l'année suivante : ${eleves.map(([de, vers, l]) => `${de.nom} → ${vers ? vers.nom : 'archivés'} (${l.length})`).join(', ')}`);
+        return bilan;
+      });
     },
 
     // Effacement définitif (RGPD) : élèves archivés et corbeille. Les structures restent.

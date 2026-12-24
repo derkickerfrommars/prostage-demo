@@ -77,7 +77,7 @@ export function trajets() {
       <p class="raccourcis"><span>Ou partir</span> ${E.lycee.lat != null && html`<button type="button" class="petit" data-a="tj-lycee">du lycée</button>`}${eleves.length > 0 && html`<label class="cache" for="tj-eleve">D'un élève</label><select id="tj-eleve" class="mini" data-c="tj-eleve"><option value="">de la commune d'un élève</option>${eleves.map((e) => html`<option value="${e.id}" ${t.de?.eleve === e.id ? html`selected` : ''}>${nomE(e)}, ${e.ville}</option>`)}</select>`}</p></div>
     <fieldset><legend>Mode de transport</legend><div class="segments">${Object.entries(MODES).map(([k, x]) => html`<button type="button" data-a="tj-mode" data-v="${k}" aria-pressed="${t.mode === k}">${icone(k)}${x.nom}</button>`)}</div></fieldset>
     <div><label for="tj-max">Temps maximum</label><select id="tj-max" data-c="tj-max">${m.durees.map((x) => html`<option value="${x}" ${x === max ? html`selected` : ''}>${duree(x)}</option>`)}</select></div>
-    <div><label for="tj-quoi">Vers quels lieux ?</label><select id="tj-quoi" data-c="tj-quoi">${Object.entries(FILIERES).map(([k, n]) => option(k, `Lieux de stage ${n}`))}${option('carnet', 'Nos structures (carnet)')}<optgroup label="Un seul type">${Object.entries(TYPES).filter(([k]) => k !== 'autre').map(([k, v]) => option(k, v.nom))}</optgroup></select></div>
+    <div><label for="tj-quoi">Vers quels lieux ?</label><select id="tj-quoi" data-c="tj-quoi">${Object.entries(FILIERES).map(([k, n]) => option(k, `Lieux de stage ${n}`))}${option('carnet', 'Nos structures')}<optgroup label="Un seul type">${Object.entries(TYPES).filter(([k]) => k !== 'autre').map(([k, v]) => option(k, v.nom))}</optgroup></select></div>
     <div><label for="tj-q">Nom ou commune du lieu</label><input id="tj-q" type="search" data-i="tj-q" value="${t.q}"></div>
   </form>
   ${t.de ? html`<p class="bandeau">Départ : <b>${t.de.nom}</b>${t.de.eleve ? ' (centre de la commune)' : ''}</p>` : html`<p class="vide">Saisissez une adresse pour voir les lieux de stage les plus rapides à rejoindre. Elle sert au calcul et n'est pas enregistrée.</p>`}
@@ -101,7 +101,7 @@ export function apresTrajets(rendre) {
   if (place) {
     const max = t.max[t.mode], vus = new Map(affiches().map((x) => [x.cle, x]));
     const marques = frais((t.lieux || []).slice(0, SUR_CARTE)).map((x) => ({ ...x, duree: vus.get(x.cle)?.duree ?? x.minutes ?? x.estime })).filter((x) => x.duree <= max).map((x) => ({
-      lat: x.lat, lon: x.lon, titre: x.nom, id: x.s ? x.s.id : x.ref, action: x.s ? 'fiche-structure' : 'tr-ajouter-un', bouton: x.s ? 'Ouvrir la fiche' : 'Ajouter au carnet',
+      lat: x.lat, lon: x.lon, titre: x.nom, id: x.s ? x.s.id : x.ref, action: x.s ? 'fiche-structure' : 'tr-ajouter-un', bouton: x.s ? 'Ouvrir la fiche' : 'Ajouter à nos structures',
       sous: [`${vus.get(x.cle)?.exact || t.mode === 'tc' ? '' : 'environ '}${duree(x.duree)}`, TYPES[x.type].nom, x.ville, numero(x).tel].filter(Boolean).join(' - '), couleur: COULEURS[Math.min(2, Math.floor((x.duree * 3 - 1) / max))], rayon: x.s ? 9 : 6,
     }));
     poser(place, { marques, depart: t.de, cle: ['trajets', t.n, t.attente].join('|') });

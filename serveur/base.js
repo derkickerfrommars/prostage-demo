@@ -61,6 +61,8 @@ CREATE INDEX commentaires_entite ON commentaires(entite, entite_id);
   'CREATE TABLE numeros (ref TEXT PRIMARY KEY, tel TEXT NOT NULL, user_id INTEGER, le TEXT NOT NULL)',
   // Après un refus : peut-on recontacter la structure pour une autre période, une autre année ?
   'ALTER TABLE structures ADD COLUMN autre_periode INTEGER NOT NULL DEFAULT 0; ALTER TABLE structures ADD COLUMN autre_annee INTEGER NOT NULL DEFAULT 0',
+  // Une période peut ne concerner que certains élèves (deux semaines de fin de terminale) ; jours notés sur l'attestation (allocation).
+  "ALTER TABLE periodes ADD COLUMN eleves TEXT NOT NULL DEFAULT '[]'; ALTER TABLE affectations ADD COLUMN jours_effectues REAL",
 ];
 
 

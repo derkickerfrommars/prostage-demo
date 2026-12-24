@@ -26,7 +26,7 @@ export function affecterVue() {
   if (!e) sel.eleve = null;
   const passe = new Set(e ? (I.affEleve.get(e.id) || []).map((a) => a.structure_id) : []), filiere = e && I.classes.get(e.classe_id)?.filiere;
   const bers = (I.berPeriode.get(p.id) || []).map((b) => ({ b, s: I.structures.get(b.structure_id), occ: I.affBerceau.get(b.id) || [] })).filter((x) => x.s && (!q || `${x.s.nom} ${x.s.ville}`.toLowerCase().includes(q)))
-    .map((x) => ({ ...x, d: distance(e || E.lycee, x.s), tc: e && tcEleve.cle.startsWith(`${e.id}|`) ? tcEleve.temps.get(x.s.id) : undefined, ok: !e || ((!x.b.filieres.length || x.b.filieres.includes(filiere)) && x.occ.length < x.b.places) })).sort((a, b) => b.ok - a.ok || (a.tc ?? 999) - (b.tc ?? 999) || (a.d ?? 999) - (b.d ?? 999));
+    .map((x) => ({ ...x, d: distance(e || E.lycee, x.s), tc: e && tcEleve.cle.startsWith(`${e.id}|`) ? tcEleve.temps.get(x.s.id) : undefined, ok: !e || ((x.b.filieres.length ? x.b.filieres.includes(filiere) : TYPES[x.s.type].filieres.includes(filiere)) && x.occ.length < x.b.places) })).sort((a, b) => b.ok - a.ok || (a.tc ?? 999) - (b.tc ?? 999) || (a.d ?? 999) - (b.d ?? 999));
   const libres = bers.reduce((n, x) => n + Math.max(0, x.b.places - x.occ.length), 0);
   const hors = (I.affPeriode.get(p.id) || []).filter((a) => !a.berceau_id && I.eleves.get(a.eleve_id));
   const fiche = (a, retirer) => { const el = I.eleves.get(a.eleve_id); return html`<div class="fiche-t ${etatStage(a)}"><button data-a="fiche" data-type="affectation" data-id="${a.id}">${avatar(el)}<span><b>${nomE(el)}</b><small>${nomClasse(el)}</small></span></button>${retirer}</div>`; };

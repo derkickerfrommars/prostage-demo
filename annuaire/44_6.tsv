@@ -1,33 +1,33 @@
-finess:040000036	hopital	Etablissement Public de Sante Pierre Groues de Barcelonnette	Eps Pierre Groues de Barcelonnette	8 R Maurin	04400	Barcelonnette	44.38750	6.64954	04 92 80 80 20		26040002300040	
+finess:040000036	hopital	Établissement Public de Santé Pierre Groues de Barcelonnette	Eps Pierre Groues de Barcelonnette	8 R Maurin	04400	Barcelonnette	44.38750	6.64954	04 92 80 80 20		26040002300040	
 finess:040000127	hopital	Eps Vallee de la Blanche Seyne les Alpes	Eps Vallee de la Blanche	Rte de Saint Pons	04140	Seyne les Alpes	44.35046	6.37870	04 92 30 94 93		26040012200057	
 finess:040000911	hopital	Centre Hospitalier de Digne les Bains	Centre Hospitalier de Digne les Bains	Qua Saint Christophe	04995	Digne les Bains	44.07719	6.18721	04 92 30 12 88		26040358900013	
 finess:040001778	handicap_adultes	MAS les Terres Rouges CH Digne	Centre Hospitalier de Digne les Bains	Qua Saint Christophe	04995	Digne les Bains	44.07719	6.18721	04 92 30 15 14		26040358900104	
-finess:040002248	hopital	Centre des Carmes Unite de Long Sejour	Centre des Carmes	689 Av Marius Autric	04510	Aiglun	44.05899	6.14833	04 92 30 34 00		00705004000018	
+finess:040002248	hopital	Centre des Carmes Unité de Long Séjour	Centre des Carmes	689 Av Marius Autric	04510	Aiglun	44.05899	6.14833	04 92 30 34 00		00705004000018	
 finess:040002289	ehpad	EHPAD Maison de Retraite les Carmes	Centre des Carmes	689 Av Marius Autric	04510	Aiglun	44.05899	6.14833	04 92 30 34 00		00705004000018	
 finess:040002438	residence	Foyer Logement la Sousta	Foyer Logement la Sousta	9 Av Porfirio Diaz	04400	Barcelonnette	44.38661	6.65489	04 92 81 15 05		32062654200015	
-finess:040003212	handicap_enfants	Centre d'Action Medico Sociale Precoce Secteur Nord CH Digne	Centre Hospitalier de Digne les Bains	Qua Saint Christophe	04003	Digne les Bains	44.07719	6.18721	04 92 30 15 25		26040358900112	
-finess:040003246	handicap_adultes	Residence l'Hacienda	Association Envoludia	175 Av de Jolival	04400	St Pons	44.39372	6.62860	04 92 81 33 32		77573329800183	
+finess:040003212	handicap_enfants	Centre d'Action Médico Sociale Precoce Secteur Nord CH Digne	Centre Hospitalier de Digne les Bains	Qua Saint Christophe	04003	Digne les Bains	44.07719	6.18721	04 92 30 15 25		26040358900112	
+finess:040003246	handicap_adultes	Résidence l'Hacienda	Association Envoludia	175 Av de Jolival	04400	St Pons	44.39372	6.62860	04 92 81 33 32		77573329800183	
 finess:040004012	handicap_enfants	Ditep le Parc	Apajh04	178 R Principale	04660	Champtercier	44.09494	6.16179	04 92 31 34 02		31427167700085	
-finess:040004152	residence	Maison d'Accueil Rurale pour Personnes Agees	C.C.a.S.	224 R de la Republique	04250	La Motte du Caire	44.34433	6.02934	04 92 68 36 13		26040128600018	
+finess:040004152	residence	Maison d'Accueil Rurale pour Personnes Âgées	C.C.a.S.	224 R de la Republique	04250	La Motte du Caire	44.34433	6.02934	04 92 68 36 13		26040128600018	
 finess:040004236	handicap_adultes	Sacat	Association Coallia	4 R de l'Artisanat	04000	Digne les Bains	44.10839	6.23230	04 92 31 29 46			
 finess:040005035	hopital	Hj Casa CH Digne	Centre Hospitalier de Digne les Bains	83 Bd Victor Hugo	04000	Digne les Bains	44.10005	6.23154	04 92 32 21 41		26040358900013	
 finess:040005043	hopital	Hj CH Digne	Centre Hospitalier de Digne les Bains	8 R Jules Arnoux	04000	Digne les Bains	44.10373	6.23202	04 92 31 26 34		26040358900013	
-finess:040005167	residence	Residence Autonomie Maison Madame Cezanne	SAS l' Oliveraie	Qua des Oliviers	04350	Malijai	44.05034	6.02790	04 92 30 40 00		45372417100021	
-finess:040005209	hopital	Hj Cmp CH Digne	Centre Hospitalier de Digne les Bains	11 R Alphonse Richard	04000	Digne les Bains	44.09528	6.23465	04 92 32 24 40		26040358900013	
-finess:040005357	domicile	SAAD ADMR Avenir Familles 04	Federation ADMR Alpes Hte Provence	4 Av Demontzey	04000	Digne les Bains	44.09316	6.23072			30897396500053	
-finess:040005456	domicile	SAAD ADMR Digne-les-Bains	Federation ADMR Alpes Hte Provence	4 Av Demontzey	04000	Digne les Bains	44.09316	6.23072			39312127200016	
-finess:040005472	domicile	SAAD ADMR de Duyes Bléone	Federation ADMR Alpes Hte Provence	R de Provence	04510	Mirabeau	44.06282	6.08996			38996237400028	
-finess:040005530	domicile	SAAD ADMR du Haut-Verdon	Federation ADMR Alpes Hte Provence	Maison de Pays	04370	Beauvezer	44.14325	6.59172			39051498200011	
-finess:040005555	domicile	SAAD ADMR Haute Vallée de l'Ubaye	Federation ADMR Alpes Hte Provence	Mairie	04850	Jausiers	44.41974	6.73352			39013758600017	
-finess:040005571	domicile	SAAD ADMR de la Javie	Federation ADMR Alpes Hte Provence	4 Av Demontzey	04000	Digne les Bains	44.09316	6.23072			51209766800010	
-finess:040005597	domicile	SAAD ADMR de Malijai	Federation ADMR Alpes Hte Provence	Pl du Chateau	04350	Malijai	44.04501	6.02960			39006164600035	
-finess:040005613	domicile	SAAD ADMR des Mées	Federation ADMR Alpes Hte Provence	1 R Professeur Francois Arnaud	04160	L Escale	44.08510	6.02295			39006339400022	
-finess:040005811	domicile	SAAD ADMR de Seyne	Federation ADMR Alpes Hte Provence	2 Pl du Couvent	04140	Seyne les Alpes	44.35024	6.35622			38985067800043	
-finess:040005878	domicile	SAAD ADMR de la Vallée de l'Ubaye	Federation ADMR Alpes Hte Provence	48 R Manuel	04400	Barcelonnette	44.38693	6.65064			39037650700047	
-finess:040005910	domicile	SAAD ADMR de Volonne-l'Escale	Federation ADMR Alpes Hte Provence	R Professeur Francois Arnaud	04160	L Escale	44.08479	6.02400			31882837300031	
+finess:040005167	residence	Résidence Autonomie Maison Madame Cezanne	SAS l' Oliveraie	Qua des Oliviers	04350	Malijai	44.05034	6.02790	04 92 30 40 00		45372417100021	
+finess:040005209	hopital	Hj CMP CH Digne	Centre Hospitalier de Digne les Bains	11 R Alphonse Richard	04000	Digne les Bains	44.09528	6.23465	04 92 32 24 40		26040358900013	
+finess:040005357	domicile	SAAD Admr Avenir Familles 04	Federation Admr Alpes Hte Provence	4 Av Demontzey	04000	Digne les Bains	44.09316	6.23072			30897396500053	
+finess:040005456	domicile	SAAD Admr Digne-les-Bains	Federation Admr Alpes Hte Provence	4 Av Demontzey	04000	Digne les Bains	44.09316	6.23072			39312127200016	
+finess:040005472	domicile	SAAD Admr de Duyes Bléone	Federation Admr Alpes Hte Provence	R de Provence	04510	Mirabeau	44.06282	6.08996			38996237400028	
+finess:040005530	domicile	SAAD Admr du Haut-Verdon	Federation Admr Alpes Hte Provence	Maison de Pays	04370	Beauvezer	44.14325	6.59172			39051498200011	
+finess:040005555	domicile	SAAD Admr Haute Vallée de l'Ubaye	Federation Admr Alpes Hte Provence	Mairie	04850	Jausiers	44.41974	6.73352			39013758600017	
+finess:040005571	domicile	SAAD Admr de la Javie	Federation Admr Alpes Hte Provence	4 Av Demontzey	04000	Digne les Bains	44.09316	6.23072			51209766800010	
+finess:040005597	domicile	SAAD Admr de Malijai	Federation Admr Alpes Hte Provence	Pl du Chateau	04350	Malijai	44.04501	6.02960			39006164600035	
+finess:040005613	domicile	SAAD Admr des Mées	Federation Admr Alpes Hte Provence	1 R Professeur Francois Arnaud	04160	L Escale	44.08510	6.02295			39006339400022	
+finess:040005811	domicile	SAAD Admr de Seyne	Federation Admr Alpes Hte Provence	2 Pl du Couvent	04140	Seyne les Alpes	44.35024	6.35622			38985067800043	
+finess:040005878	domicile	SAAD Admr de la Vallée de l'Ubaye	Federation Admr Alpes Hte Provence	48 R Manuel	04400	Barcelonnette	44.38693	6.65064			39037650700047	
+finess:040005910	domicile	SAAD Admr de Volonne-l'Escale	Federation Admr Alpes Hte Provence	R Professeur Francois Arnaud	04160	L Escale	44.08479	6.02400			31882837300031	
 finess:040005977	domicile	SAAD CCAS de la Motte-du-Caire	CCAS de la Motte-du-Caire	Mairie	04250	La Motte du Caire	44.34271	6.02783			26040128600018	
 finess:040006090	domicile	SAAD la Populaire	Association la Populaire	28 Bd Victor Hugo	04000	Digne les Bains	44.09511	6.23559			78239591700027	
-finess:040006603	domicile	SAAD les Eaux Vives	SARL Domitys Sud-Est	32 Bd Victor Hugo	04000	Digne les Bains	44.09548	6.23530				
+finess:040006603	domicile	SAAD les Eaux Vives	Sarl Domitys Sud-Est	32 Bd Victor Hugo	04000	Digne les Bains	44.09548	6.23530				
 finess:040006777	domicile	Domino Services 04 Digne	Domino Services 04	4 Bd Gassendi	04000	Digne les Bains	44.09126	6.23209			83262999200039	
 finess:040006884	handicap_enfants	Uema la Ponsonne	Association Unapei Alpes Provence	All de la Ponsonne	04160	Chateau Arnoux St Auban	44.10152	6.00721				
 finess:040006892	handicap_enfants	Uema les Ferreols	Association Unapei Alpes Provence	2 Av du Marechal Juin	04000	Digne les Bains	44.08520	6.22671				
@@ -35,92 +35,92 @@ finess:040006918	handicap_enfants	Ueea les Arches	Association Unapei Alpes Prove
 finess:040780405	hopital	Centre des Carmes	Centre des Carmes	689 Av Marius Autric	04510	Aiglun	44.05899	6.14833	04 92 30 34 00		00705004000018	
 finess:040780488	hopital	Ctre Reeduc et de Read Fonctionnelle de Hte Prov l'Eau Vive	Crf de Haute Provence l'Eau Vive	Le Village	04250	Turriers	44.40120	6.16833	04 92 55 11 49		00705007300019	
 finess:040780629	protection	MECS Jean Escudié	Adsea04	22 Che des Alpages	04400	Barcelonnette	44.38243	6.65255	04 92 81 08 82		31742764900056	
-finess:040780637	protection	Maison d'Enfants a Caractere Sociale Tremplin	Association Coallia	2 Che du Moulin	04000	Digne les Bains	44.08552	6.21125	04 92 36 74 40		77568030905628	
-finess:040780660	protection	Maison d Enfants a Caractere  Social Saint Martin	Association Saint Martin	9 Av Paul Martin	04000	Digne les Bains	44.09683	6.23587	04 92 36 71 50		78239457100015	
+finess:040780637	protection	Maison d'Enfants à Caractère Sociale Tremplin	Association Coallia	2 Che du Moulin	04000	Digne les Bains	44.08552	6.21125	04 92 36 74 40		77568030905628	
+finess:040780660	protection	Maison d'Enfants à Caractère Social Saint Martin	Association Saint Martin	9 Av Paul Martin	04000	Digne les Bains	44.09683	6.23587	04 92 36 71 50		78239457100015	
 finess:040780702	ehpad	EHPAD Fernand Tardy	Maison de Retraite de Thoard	Qua le Serre	04380	Thoard	44.14630	6.14446	04 92 30 90 50		26040205200013	
-finess:040780751	protection	Maison d Enfants a Caractere  Social la Source	Les Amis de la Source	Le Serre Vinatier	04140	Seyne les Alpes	44.35332	6.34502	04 92 35 02 45		30110266100016	
-finess:040780801	handicap_enfants	Dispositif Institut Medico Educatif les Oliviers	Association Unapei Alpes Provence	Rte Saint Jean	04160	Chateau Arnoux St Auban	44.08148	6.00282	04 92 64 06 67			
+finess:040780751	protection	Maison d'Enfants à Caractère Social la Source	Les Amis de la Source	Le Serre Vinatier	04140	Seyne les Alpes	44.35332	6.34502	04 92 35 02 45		30110266100016	
+finess:040780801	handicap_enfants	Dispositif Institut Médico Éducatif les Oliviers	Association Unapei Alpes Provence	Rte Saint Jean	04160	Chateau Arnoux St Auban	44.08148	6.00282	04 92 64 06 67			
 finess:040780827	handicap_enfants	Dame la Durance	Apajh04	Rte Saint Jean	04160	Chateau Arnoux St Auban	44.08148	6.00282	04 92 64 10 50		31427167700036	
 finess:040780868	handicap_adultes	ESAT Paul Martin	Association Coallia	4 R de l'Artisanat	04005	Digne les Bains	44.10839	6.23230	04 92 31 29 46		77568030905644	
 finess:040780900	ehpad	EHPAD Notre Dame du Bourg - Site Saint Martin	Association Saint Martin	2 Av Marechal Leclerc	04000	Digne les Bains	44.09692	6.23461	04 92 36 66 00		78239457100023	
 finess:040780918	ehpad	EHPAD Saint Domnin	Association la Compassion	1 Montee St Lazare	04000	Digne les Bains	44.08343	6.22789	04 92 31 01 30		38286437900120	
-finess:040782021	hopital	Centre de Soins de Suite et de Readaptation le Cousson	Ugecam Paca Corse Siege	Rte de Nice	04995	Digne les Bains	44.06955	6.21030	08 26 46 46 77		43017105800166	
+finess:040782021	hopital	Centre de Soins de Suite et de Réadaptation le Cousson	Ugecam Paca Corse Siege	Rte de Nice	04995	Digne les Bains	44.06955	6.21030	08 26 46 46 77		43017105800166	
 finess:040784928	protection	Etab d'Accueil Mere-Enfant Coallia	Association Coallia	6 Av Marechal Leclerc	04000	Digne les Bains	44.09855	6.23442	04 92 36 74 40		77568030900611	
-finess:040785065	ehpad	Residence Paul Cezanne (Ex. l'Oliveraie)	SAS l' Oliveraie	Che de la Tarrique	04350	Malijai	44.04895	6.03071	04 92 30 40 00		45372417100021	
+finess:040785065	ehpad	Résidence Paul Cezanne (Ex. l'Oliveraie)	SAS l' Oliveraie	Che de la Tarrique	04350	Malijai	44.04895	6.03071	04 92 30 40 00		45372417100021	
 finess:040785172	handicap_adultes	Foyer Heber. Adult.Handic. du C.a.T Paul Martin	Association Coallia	6 Av Marechal Leclerc	04000	Digne les Bains	44.09855	6.23442	04 92 30 58 70			
 finess:040785263	domicile	SSIAD Mutuelles du Soleil	Adar Provence Soins	28 Bd Victor Hugo	04000	Digne les Bains	44.09511	6.23559	04 92 31 64 64		92366855200030	
-finess:040785388	residence	Residence Clementia Digne les Bains (Ex .Reine Beatrix)	Ass. Gestion Etablissements Sce-Ages	8 R du Prevot	04000	Digne les Bains	44.09681	6.24125	04 92 36 78 78		82946755400020	
+finess:040785388	residence	Résidence Clementia Digne les Bains (Ex .Reine Beatrix)	Ass. Gestion Établissements Sce-Âgés	8 R du Prevot	04000	Digne les Bains	44.09681	6.24125	04 92 36 78 78		82946755400020	
 finess:040785412	ehpad	EHPAD Paul Honnorat	SAS Paul Honnorat	Le Village	04250	Turriers	44.40120	6.16833	04 92 58 72 99		79412753000010	
 finess:040785776	ehpad	EHPAD Sainte Anne	Etab. Public Com. Sainte-Anne	Qua Sainte Anne	04850	Jausiers	44.41743	6.72705	04 92 80 74 20		26040004900052	
 finess:040785974	ehpad	EHPAD Eps de la Vallee de la Blanche	Eps Vallee de la Blanche	Rte de Saint Pons	04140	Seyne les Alpes	44.35046	6.37870	04 92 30 94 94		26040012200024	
 finess:040787129	ehpad	EHPAD Eps P. Groues Barcelonnette	Eps Pierre Groues de Barcelonnette	8 R Maurin	04400	Barcelonnette	44.38750	6.64954	04 92 80 80 20		26040002300024	
-finess:040787772	hopital	Centre Hospitalier Specialise Psy Digne les Bains	Centre Hospitalier de Digne les Bains	Qua Saint Christophe	04995	Digne les Bains	44.07719	6.18721	04 92 30 15 15		26040358900013	
+finess:040787772	hopital	Centre Hospitalier Spécialisé Psy Digne les Bains	Centre Hospitalier de Digne les Bains	Qua Saint Christophe	04995	Digne les Bains	44.07719	6.18721	04 92 30 15 15		26040358900013	
 finess:040788234	ehpad	EHPAD les Lavandines	SA Emeis - Siege Social	La Clede	04660	Champtercier	44.09437	6.16171	04 92 30 91 20		40125156600600	
 finess:040788580	hopital	Hj Psy Infanto Juvenile Chateau Arnoux	Centre Hospitalier de Digne les Bains	68 Bd du General de Gaulle	04160	Chateau Arnoux St Auban	44.09883	6.01112	04 92 62 60 36		26040358900054	
 finess:040788770	domicile	SSIAD Sainte-Anne Jausiers	Etab. Public Com. Sainte-Anne	Qua Sainte Anne	04850	Jausiers	44.41743	6.72705	04 92 80 80 20		26040004900086	
-finess:040788861	ehpad	EHPAD Residence du Lac (Ex.EHPAD Residence Plvs)	Colisee France	Qua Costebelle	04340	Ubaye Serre Poncon	44.44369	6.32003	04 92 85 55 79		48008096900490	
+finess:040788861	ehpad	EHPAD Résidence du Lac (Ex.EHPAD Résidence Plvs)	Colisee France	Qua Costebelle	04340	Ubaye Serre Poncon	44.44369	6.32003	04 92 85 55 79		48008096900490	
 finess:040789240	ehpad	EHPAD Notre Dame du Bourg-Site du Bourg (Ex Saint Vincent)	Association Saint Martin	15 R du Prevot	04000	Digne les Bains	44.09691	6.24112	04 92 32 09 12		78239457100049	
-finess:040789323	handicap_enfants	SESSAD Rattache a l'IME la Durance	Apajh04	Rte Napoleon	04160	L Escale	44.08216	6.02162	04 92 64 55 05		31427167700077	
-finess:050000041	hopital	Centre Medical Rhone Azur Briancon	Ugecam Paca Corse Siege	2 Av Adrien Daurelle	05105	Briancon	44.90572	6.63291	04 86 99 11 82		43017105800406	
-finess:050000058	hopital	Centre Medical SSR Rio Vert	Adessa	650 Av de Marseille	05110	La Saulce	44.42357	6.00352	04 92 54 76 76		32013003200024	
-finess:050000066	hopital	Centre Medical la Source	Centre Medical la Source	Serre Lagier	05260	St Leger les Melezes	44.64829	6.20015	04 92 50 47 03		38595018300017	
+finess:040789323	handicap_enfants	SESSAD Rattache à l'IME la Durance	Apajh04	Rte Napoleon	04160	L Escale	44.08216	6.02162	04 92 64 55 05		31427167700077	
+finess:050000041	hopital	Centre Médical Rhone Azur Briançon	Ugecam Paca Corse Siege	2 Av Adrien Daurelle	05105	Briançon	44.90572	6.63291	04 86 99 11 82		43017105800406	
+finess:050000058	hopital	Centre Médical SSR Rio Vert	Adessa	650 Av de Marseille	05110	La Saulce	44.42357	6.00352	04 92 54 76 76		32013003200024	
+finess:050000066	hopital	Centre Médical la Source	Centre Médical la Source	Serre Lagier	05260	St Leger les Melezes	44.64829	6.20015	04 92 50 47 03		38595018300017	
 finess:050000090	hopital	Polyclinique des Alpes du Sud Gap	Polyclinique des Alpes du Sud Gap	3 R Antonin Coronat	05000	Gap	44.56847	6.07019	04 92 40 15 26		42480931700029	
 finess:050000223	hopital	Centre Hospitalier Aiguilles Queyras	Centre Hospitalier Aiguilles Queyras	R Saint Jacques	05470	Aiguilles	44.78135	6.86819	04 92 46 70 18		26050003800013	
-finess:050000231	hopital	Centre Hospitalier les Escartons a Briancon	CH les Escartons a Briancon	24 Av Adrien Daurelle	05105	Briancon	44.90637	6.63295	04 92 25 21 00		26050004600016	
+finess:050000231	hopital	Centre Hospitalier les Escartons à Briançon	CH les Escartons à Briançon	24 Av Adrien Daurelle	05105	Briançon	44.90637	6.63295	04 92 25 21 00		26050004600016	
 finess:050000256	hopital	Centre Hospitalier d'Embrun	Centre Hospitalier d'Embrun	8 R Pierre et Marie Curie	05200	Embrun	44.56133	6.49272	04 92 43 73 00		26050005300012	
 finess:050000298	hopital	SSR la Guisane	Association la Guisane	Rte de la Croix de Bretagne	05100	Villar St Pancrace	44.87648	6.63437	04 92 21 00 94		92384349400025	
-finess:050000314	handicap_enfants	Institut Medico Educatif le Jouclaret	Ass Accueil Education Inclusion Ph	4 Av Georges Pompidou	05100	Briancon	44.91175	6.62637	04 92 21 28 56		78242466700015	
+finess:050000314	handicap_enfants	Institut Médico Éducatif le Jouclaret	Ass Accueil Éducation Inclusion Ph	4 Av Georges Pompidou	05100	Briançon	44.91175	6.62637	04 92 21 28 56		78242466700015	
 finess:050000348	hopital	Chi des Alpes du Sud Site de Gap	Chi des Alpes du Sud	1 Pl Auguste Muret	05007	Gap	44.55639	6.07327	04 92 40 61 61		26050347900016	
-finess:050000363	handicap_enfants	Institut Medico-Educatif Centre Jean Cluzel les  P.E.P 05	Association Pep-Adsv	17 R de Reallon	05160	Savines le Lac	44.53886	6.37847	04 92 44 20 38		78243629900153	
+finess:050000363	handicap_enfants	Institut Médico-Éducatif Centre Jean Cluzel les P.E.P 05	Association Pep-Adsv	17 R de Reallon	05160	Savines le Lac	44.53886	6.37847	04 92 44 20 38		78243629900153	
 finess:050000454	hopital	Le Futur Anterieur	Athena le Futur Anterieur	Rte de Chalvet	05200	Embrun	44.57799	6.49998	04 92 43 00 71		40915253500012	
-finess:050000488	hopital	Clinique du Souffle les Acacias	Clinique du Souffle les Acacias	46 Rte de Grenoble	05107	Briancon	44.90859	6.63177	04 92 25 39 00		38705011500014	
-finess:050000520	handicap_adultes	Maison d'Accueil Specialisee les Roseaux	Ass. Pupilles Ens. Pub Sud Rhone Alpes	52 Rte de Grenoble	05100	Briancon	44.91107	6.62939	04 92 25 69 58		40149363000156	
-finess:050000637	hopital	Clinique Montjoy	Clinique Montjoy	52 Rte de Grenoble	05100	Briancon	44.91107	6.62939	04 92 25 68 00		35400455800012	
-finess:050000835	handicap_enfants	Sce de Soutien a l'Educ Famil et a l'Integ Scolaire Urapeda	Urapeda Sud	10 All du Clos Fleuri	05000	Gap	44.56654	6.07844	06 16 03 12 58			
-finess:050000991	hopital	Centre Medical Chant'Ours	Fondation Edith Seltzer	118 Rte de Grenoble	05107	Briancon	44.91861	6.62107	04 92 25 30 30		78242485700012	
-finess:050001064	hopital	Centre Medical la Durance	Centre Medical la Durance	620 R du Barry	05130	Tallard	44.46182	6.06152	04 92 54 80 00		38645038100010	
+finess:050000488	hopital	Clinique du Souffle les Acacias	Clinique du Souffle les Acacias	46 Rte de Grenoble	05107	Briançon	44.90859	6.63177	04 92 25 39 00		38705011500014	
+finess:050000520	handicap_adultes	Maison d'Accueil Spécialisée les Roseaux	Ass. Pupilles Ens. Pub Sud Rhone Alpes	52 Rte de Grenoble	05100	Briançon	44.91107	6.62939	04 92 25 69 58		40149363000156	
+finess:050000637	hopital	Clinique Montjoy	Clinique Montjoy	52 Rte de Grenoble	05100	Briançon	44.91107	6.62939	04 92 25 68 00		35400455800012	
+finess:050000835	handicap_enfants	Sce de Soutien à l'Educ Famil et à l'Integ Scolaire Urapeda	Urapeda Sud	10 All du Clos Fleuri	05000	Gap	44.56654	6.07844	06 16 03 12 58			
+finess:050000991	hopital	Centre Médical Chant'Ours	Fondation Edith Seltzer	118 Rte de Grenoble	05107	Briançon	44.91861	6.62107	04 92 25 30 30		78242485700012	
+finess:050001064	hopital	Centre Médical la Durance	Centre Médical la Durance	620 R du Barry	05130	Tallard	44.46182	6.06152	04 92 54 80 00		38645038100010	
 finess:050001452	domicile	SSIAD Vivre SA Vie Chez Soi - Vvcs	Association Vivre SA Vie Chez Soi-Vvcs	854 R de la Charriere	05600	St Crepin	44.70811	6.60660	04 92 23 00 99		32751089700058	
-finess:050001494	ehpad	EHPAD le Chalet du Soleil (Ex EHPAD la Meije)	Association la Meije	20 Av Galibier	05100	Briancon	44.90726	6.62816	04 92 20 26 44		41454365200013	
+finess:050001494	ehpad	EHPAD le Chalet du Soleil (Ex EHPAD la Meije)	Association la Meije	20 Av Galibier	05100	Briançon	44.90726	6.62816	04 92 20 26 44		41454365200013	
 finess:050001502	domicile	SSIAD Essor	Association Essor	62 Av de Provence	05000	Gap	44.53905	6.05515	04 92 54 38 78		32969005100027	
 finess:050001528	domicile	SSIAD Bien Chez Soi (Ex. SSIAD Champsaur-Valgaudemar)	Association Bien Chez Soi	5 Rte de Grenoble	05500	La Fare en Champsaur	44.67552	6.07182	04 92 50 51 54		33752645300028	
 finess:050001536	domicile	Saas Amicial (Ex, SSIAD Adessa)	Amicial	21 R de la Boiserie	05000	Gap	44.56749	6.10896	04 92 53 80 15		82144395900282	
-finess:050001643	domicile	Centre Communal d'Action Sociale	C.C.a.S. - Briancon	Pl du Temple	05100	Briancon	44.89992	6.64290	04 92 21 05 45		26050009500013	
+finess:050001643	domicile	Centre Communal d'Action Sociale	C.C.a.S. - Briançon	Pl du Temple	05100	Briançon	44.89992	6.64290	04 92 21 05 45		26050009500013	
 finess:050001833	ehpad	EHPAD les Chanterelles	Centre Hospitalier d'Embrun	R Marechal de Tassigny	05200	Embrun	44.56374	6.49578	04 92 43 73 00		26050005300020	
 finess:050001841	ehpad	EHPAD les Sabots de Venus - Centre Hospitalier d'Aiguilles	Centre Hospitalier Aiguilles Queyras	R Saint Jacques	05470	Aiguilles	44.78135	6.86819	04 92 46 70 18		26050003800021	
-finess:050001965	domicile	Federation Departementale d'Aide a Domicile en Milieu Rural	Federation ADMR des Hautes-Alpes	5 Imp de Bonne	05000	Gap	44.56261	6.08351	04 92 52 37 82		33309877000071	
-finess:050002013	protection	Maison d Enfants a Caractere  Social la Sapinette	Association la Sapinette-CH. Millon	9 R de Coustillou	05500	St Bonnet en Champsaur	44.68315	6.11144	04 92 50 10 23		31239818300011	
-finess:050002021	protection	Maison d'Enfants a Caractere Social Perce Neige Chabanas	Association de Groupements Éducatifs	5 Av de Charance	05000	Gap	44.56157	6.06426	04 92 51 32 91		77566294300072	
+finess:050001965	domicile	Federation Départementale d'Aide à Domicile en Milieu Rural	Federation Admr des Hautes-Alpes	5 Imp de Bonne	05000	Gap	44.56261	6.08351	04 92 52 37 82		33309877000071	
+finess:050002013	protection	Maison d'Enfants à Caractère Social la Sapinette	Association la Sapinette-CH. Millon	9 R de Coustillou	05500	St Bonnet en Champsaur	44.68315	6.11144	04 92 50 10 23		31239818300011	
+finess:050002021	protection	Maison d'Enfants à Caractère Social Perce Neige Chabanas	Association de Groupements Éducatifs	5 Av de Charance	05000	Gap	44.56157	6.06426	04 92 51 32 91		77566294300072	
 finess:050002047	ehpad	EHPAD Augustin Guillaume (Ou Guil Ecrins)	Ets Pub Hospit Intercom Guil'Ecrins	Le Queyron	05600	Guillestre	44.66207	6.65329	04 92 45 47 60		26050344600015	
 finess:050002054	ehpad	EHPAD Francois Pavie	EHPAD Francois Pavie	1 R des Marronniers	05160	Savines le Lac	44.52650	6.40443	04 92 44 20 25		26050008700010	
-finess:050002062	ehpad	EHPAD Residence  le Drac	Association Drac Severaisse	Les Allards	05500	La Fare en Champsaur	44.67636	6.06688	04 92 50 02 12		83250600000013	
+finess:050002062	ehpad	EHPAD Résidence le Drac	Association Drac Severaisse	Les Allards	05500	La Fare en Champsaur	44.67636	6.06688	04 92 50 02 12		83250600000013	
 finess:050002096	handicap_adultes	ESAT Plein Soleil	Association Unapei Alpes Provence	340 Che du Riou	05130	Tallard	44.45524	6.06420	04 92 54 08 60		77555896800068	
-finess:050002138	ehpad	EHPAD  les Trois Fontaines (Ex. Bellevue)	C.C.a.S. - Gap	Ancienne Route de Veynes	05000	Gap	44.55769	6.06477	04 13 53 04 00		26050010300148	
+finess:050002138	ehpad	EHPAD les Trois Fontaines (Ex. Bellevue)	C.C.a.S. - Gap	Ancienne Route de Veynes	05000	Gap	44.55769	6.06477	04 13 53 04 00		26050010300148	
 finess:050002328	handicap_adultes	ESAT la Source	Association Unapei Alpes Provence	Rte de Romette	05000	Gap	44.58108	6.10756	04 92 40 23 00		77555896800662	
 finess:050002351	hopital	Centre Rhone Azur Gap	Ugecam Paca Corse Siege	2 Che des Peupliers	05000	Gap	44.56800	6.06933	04 92 40 02 30		43017105800273	
-finess:050002609	jour	Accueil de Jour Personnes Agees Chantoiseau	Fondation Edith Seltzer	118 Rte de Grenoble	05107	Briancon	44.91861	6.62107	04 92 25 30 30		78242485700012	
-finess:050002708	handicap_adultes	Ets Accueil Non Medicali Personnes Handicapees Edith Seltzer	Fondation Edith Seltzer	118 Rte de Grenoble	05100	Briancon	44.91861	6.62107	04 92 25 32 32			
-finess:050003011	handicap_enfants	Institut Medico-Educatif le Bois de Saint-Jean	Adsea 05	72 Rte des Eyssagnieres	05006	Gap	44.54171	6.05185	04 92 51 70 28		77554975100037	
-finess:050003029	ehpad	Etablissement d'Hebergement pour Personnes Agees Dependantes	Association Jean Martin	R Ernest Cezanne	05000	Gap	44.55845	6.07310	04 92 54 93 54		48451476500029	
+finess:050002609	jour	Accueil de Jour Personnes Âgées Chantoiseau	Fondation Edith Seltzer	118 Rte de Grenoble	05107	Briançon	44.91861	6.62107	04 92 25 30 30		78242485700012	
+finess:050002708	handicap_adultes	Ets Accueil Non Medicali Personnes Handicapees Edith Seltzer	Fondation Edith Seltzer	118 Rte de Grenoble	05100	Briançon	44.91861	6.62107	04 92 25 32 32			
+finess:050003011	handicap_enfants	Institut Médico-Éducatif le Bois de Saint-Jean	Adsea 05	72 Rte des Eyssagnieres	05006	Gap	44.54171	6.05185	04 92 51 70 28		77554975100037	
+finess:050003029	ehpad	Établissement d'Hébergement pour Personnes Âgées Dependantes	Association Jean Martin	R Ernest Cezanne	05000	Gap	44.55845	6.07310	04 92 54 93 54		48451476500029	
 finess:050003268	ehpad	EHPAD Tiers Temps	SAS Tiers Temps Gap	27 R Charles Aurouze	05000	Gap	44.57136	6.07278	04 92 49 63 13		48399291300028	
-finess:050003318	ehpad	EHPAD  Bonnedonne	Association Coallia	Pont du Fosse	05260	St Jean St Nicolas	44.66412	6.22790	04 92 55 91 55		77568030902732	
-finess:050003409	handicap_adultes	Foyer d'Accueil Medicalise	Fondation Edith Seltzer	118 Rte de Grenoble	05100	Briancon	44.91861	6.62107	04 92 25 32 32		78242485700012	
+finess:050003318	ehpad	EHPAD Bonnedonne	Association Coallia	Pont du Fosse	05260	St Jean St Nicolas	44.66412	6.22790	04 92 55 91 55		77568030902732	
+finess:050003409	handicap_adultes	Foyer d'Accueil Médicalisé	Fondation Edith Seltzer	118 Rte de Grenoble	05100	Briançon	44.91861	6.62107	04 92 25 32 32		78242485700012	
 finess:050003599	ehpad	EHPAD le Drac Sitela Severaisse	Association Drac Severaisse	Qua la Pra	05800	St Firmin en Valgodemard	44.78174	6.03524	04 92 55 49 55		83250600000021	
-finess:050003698	handicap_adultes	Etablissement d'Accueil Medicalise Soleil Levant de Tallard	Association Unapei Alpes Provence	340 Che du Riou	05130	Tallard	44.45524	6.06420	04 92 54 08 60		77555896800530	
+finess:050003698	handicap_adultes	Établissement d'Accueil Médicalisé Soleil Levant de Tallard	Association Unapei Alpes Provence	340 Che du Riou	05130	Tallard	44.45524	6.06420	04 92 54 08 60		77555896800530	
 finess:050003748	hopital	Psy Ij le Corto Maltese Gap	Centre Hospitalier Buech Durance	4951 Av Emile Didier	05000	Gap	44.56532	6.09209	04 92 52 52 70		20003015300148	
-finess:050003979	handicap_adultes	Foyer d'Accueil Medicalise de l'Adsea	Adsea 05	Rte de Chaudefeuille	05000	Gap	44.54099	6.04821	04 92 51 86 29		77554975100151	
+finess:050003979	handicap_adultes	Foyer d'Accueil Médicalisé de l'Adsea	Adsea 05	Rte de Chaudefeuille	05000	Gap	44.54099	6.04821	04 92 51 86 29		77554975100151	
 finess:050004589	ehpad	EHPAD Mont Soleil	Le Mont Soleil	Che de la Barque	05190	Espinasses	44.46569	6.22551	04 92 66 67 00		50046397100043	
-finess:050005123	handicap_adultes	Etablissement d'Accueil Non Medicalise Chaillol	Association Unapei Alpes Provence	Rte de Romette	05000	Gap	44.58108	6.10756	04 92 40 23 00			
+finess:050005123	handicap_adultes	Établissement d'Accueil Non Médicalisé Chaillol	Association Unapei Alpes Provence	Rte de Romette	05000	Gap	44.58108	6.10756	04 92 40 23 00			
 finess:050005131	handicap_adultes	Ets Accueil Non Medicali Personnes Handicapees Adsea	Adsea 05	72 Rte des Eyssagnieres	05006	Gap	44.54171	6.05185	04 92 65 07 12		77554975100268	
 finess:050005149	handicap_adultes	Ets Accueil Non Medicali Personnes Handicapees Albert Borel	APF France Handicap	75 Rte des Eyssagnieres	05000	Gap	44.54074	6.05208	04 92 40 75 05		77568873202539	
-finess:050005263	hopital	Hj Psy Ij Prambulle Briancon	Centre Hospitalier Buech Durance	13 Av Adrien Daurelle	05100	Briancon	44.90734	6.62949	04 92 20 28 45		20003015300114	
-finess:050005420	handicap_enfants	Centre d'Action Medico Sociale Precoce Adpep	Association Pep-Adsv	11 R des Marronniers	05000	Gap	44.54446	6.06419	04 92 56 50 35			
+finess:050005263	hopital	Hj Psy Ij Prambulle Briançon	Centre Hospitalier Buech Durance	13 Av Adrien Daurelle	05100	Briançon	44.90734	6.62949	04 92 20 28 45		20003015300114	
+finess:050005420	handicap_enfants	Centre d'Action Médico Sociale Precoce Adpep	Association Pep-Adsv	11 R des Marronniers	05000	Gap	44.54446	6.06419	04 92 56 50 35			
 finess:050005438	ehpad	EHPAD d'Embrun (Ex. EHPAD Lou Vilage)	Centre Hospitalier d'Embrun	Che des Croix	05200	Embrun	44.56501	6.50079	04 92 23 26 00		26050005300053	
-finess:050005529	ehpad	EHPAD Maison de Retraite Etoiles des Neiges	CH les Escartons a Briancon	15 Av Adrien Daurelle	05105	Briancon	44.90771	6.62911	04 92 25 28 10		26050004600073	
-finess:050005628	domicile	Service de Soins Infirmiers a Domicile CH d'Embrun	Centre Hospitalier d'Embrun	8 R Pierre et Marie Curie	05200	Embrun	44.56133	6.49272	04 92 43 73 00		26050005300046	
+finess:050005529	ehpad	EHPAD Maison de Retraite Etoiles des Neiges	CH les Escartons à Briançon	15 Av Adrien Daurelle	05105	Briançon	44.90771	6.62911	04 92 25 28 10		26050004600073	
+finess:050005628	domicile	Service de Soins Infirmiers à Domicile CH d'Embrun	Centre Hospitalier d'Embrun	8 R Pierre et Marie Curie	05200	Embrun	44.56133	6.49272	04 92 43 73 00		26050005300046	
 finess:050005768	ehpad	EHPAD St Mens	C.C.a.S. - Gap	R Saint Mens	05000	Gap	44.55800	6.08448	04 92 55 45 56		26050010300130	
 finess:050005859	ehpad	Chicas Uhpad Gap (Ex. EHPAD de l'Adret)	Chi des Alpes du Sud	1 Pl Auguste Muret	05007	Gap	44.55639	6.07327	04 92 40 61 61		26050347900107	
-finess:050005941	domicile	Serv. Soins Inf. a Dom. pour P. Agees du Brianconnais	Association l'Arbre de Vie	32 R Joseph Sylvestre	05100	Briancon	44.88552	6.63383	04 92 20 16 16		33378365200022	
-finess:050005958	hopital	Centre Hospitalier de Briancon Sld	CH les Escartons a Briancon	15 Av Adrien Daurelle	05105	Briancon	44.90771	6.62911	04 92 25 28 10		26050004600040	
+finess:050005941	domicile	Serv. Soins Inf. a Dom. pour P. Âgées du Brianconnais	Association l'Arbre de Vie	32 R Joseph Sylvestre	05100	Briançon	44.88552	6.63383	04 92 20 16 16		33378365200022	
+finess:050005958	hopital	Centre Hospitalier de Briançon Sld	CH les Escartons à Briançon	15 Av Adrien Daurelle	05105	Briançon	44.90771	6.62911	04 92 25 28 10		26050004600040	
 finess:050006014	domicile	Saas du Queyras Ex. SSIAD du CH d'Aiguilles	Centre Hospitalier Aiguilles Queyras	5 Saint Jacques	05470	Aiguilles	44.78135	6.86819	04 92 46 70 18		26050003800039	
 finess:050006048	handicap_adultes	MAS des Ecrins	Association Pep-Adsv	1 Imp du Parpaillon	05200	Embrun	44.57102	6.50788	04 92 20 60 19		78243629900120	
 finess:050006071	hopital	Chi des Alpes du Sud Soins de de Longue Duree de Gap	Chi des Alpes du Sud	1 Pl Auguste Muret	05007	Gap	44.55639	6.07327	04 92 40 61 61		26050347900115	
@@ -128,69 +128,69 @@ finess:050006097	handicap_adultes	Ets Accueil Non Medicali Personnes Handicapees
 finess:050006105	hopital	CH d'Embrun Sld	Centre Hospitalier d'Embrun	22 Che des Croix Lou Vilage	05200	Embrun	44.56374	6.49578	04 92 43 73 00		26050005300038	
 finess:050006147	ehpad	Maison de Retraite Villa Montbrison	Ets Pub Hospit Intercom Guil'Ecrins	20 Av Charles de Gaulle	05120	L Argentiere la Bessee	44.79238	6.55841	04 92 23 19 70		26050344600015	
 finess:050006188	handicap_adultes	EAM Altitude	Centre Hospitalier Aiguilles Queyras	R Saint Jacques	05470	Aiguilles	44.78135	6.86819	04 92 46 70 18		26050003800054	
-finess:050006220	handicap_adultes	Maison d'Accueil Specialisee les Buissons	Adsea 05	Rte de Chaudefeuille	05000	Gap	44.54099	6.04821	04 92 51 70 28		77554975100029	
-finess:050006352	handicap_adultes	Etablissement d'Accueil Medicalise Charance	Association Unapei Alpes Provence	Rte de Romette	05000	Gap	44.58108	6.10756	04 92 40 23 00		77555896800704	
-finess:050006378	handicap_enfants	SESSAD Rattache a l'IME le Jouclaret	Ass Accueil Education Inclusion Ph	4 Av Georges Pompidou	05100	Briancon	44.91175	6.62637	04 92 21 28 56		78242466700015	
-finess:050006386	handicap_enfants	Service d'Education Speciale et de Soins a Domicile	APF France Handicap	9 R des Marronniers	05000	Gap	44.54446	6.06419	04 92 52 49 21		77568873209328	
+finess:050006220	handicap_adultes	Maison d'Accueil Spécialisée les Buissons	Adsea 05	Rte de Chaudefeuille	05000	Gap	44.54099	6.04821	04 92 51 70 28		77554975100029	
+finess:050006352	handicap_adultes	Établissement d'Accueil Médicalisé Charance	Association Unapei Alpes Provence	Rte de Romette	05000	Gap	44.58108	6.10756	04 92 40 23 00		77555896800704	
+finess:050006378	handicap_enfants	SESSAD Rattache à l'IME le Jouclaret	Ass Accueil Éducation Inclusion Ph	4 Av Georges Pompidou	05100	Briançon	44.91175	6.62637	04 92 21 28 56		78242466700015	
+finess:050006386	handicap_enfants	Service d'Éducation Speciale et de Soins à Domicile	APF France Handicap	9 R des Marronniers	05000	Gap	44.54446	6.06419	04 92 52 49 21		77568873209328	
 finess:050006410	ehpad	EHPAD l'Edelweiss	Adessa	650 Av de Marseille	05110	La Saulce	44.42357	6.00352	04 92 55 58 00		32013003200024	
 finess:050006428	handicap_adultes	ESAT les Oviers	Association Unapei Alpes Provence	12 Rte des Espagnols	05100	Villar St Pancrace	44.87379	6.62848	04 92 21 07 19		77555896800647	
-finess:050006923	handicap_enfants	Institut d'Education Motrice APF	APF France Handicap	9 R des Marronniers	05000	Gap	44.54446	6.06419	04 92 52 49 21		77568873209328	
+finess:050006923	handicap_enfants	Institut d'Éducation Motrice APF	APF France Handicap	9 R des Marronniers	05000	Gap	44.54446	6.06419	04 92 52 49 21		77568873209328	
 finess:050006980	handicap_enfants	Dispositif ITEP du Centre Jean Cluzel	Association Pep-Adsv	17 R de Reallon	05160	Savines le Lac	44.53886	6.37847	04 92 44 20 38		78243629900153	
-finess:050007079	ehpad	EHPAD les Vergers de la Durance	Centre Medical la Durance	620 R du Barry	05130	Tallard	44.46182	6.06152	04 92 54 80 00		38645038100028	
+finess:050007079	ehpad	EHPAD les Vergers de la Durance	Centre Médical la Durance	620 R du Barry	05130	Tallard	44.46182	6.06152	04 92 54 80 00		38645038100028	
 finess:050007103	handicap_enfants	SESSAD le Bois de Saint Jean Adsea	Adsea 05	18 R des Sagnieres	05006	Gap	44.54839	6.06047	04 92 51 70 28		77554975100037	
 finess:050007541	handicap_adultes	FAM - APF Gap	APF France Handicap	75 Rte des Eyssagnieres	05000	Gap	44.54074	6.05208	04 92 40 75 05			
-finess:050007582	protection	MECS l'Envol	Fondation Edith Seltzer	10 Rte du Poet Ollagnier	05100	Briancon	44.91580	6.62570	04 92 25 31 89		78242485700012	
+finess:050007582	protection	MECS l'Envol	Fondation Edith Seltzer	10 Rte du Poet Ollagnier	05100	Briançon	44.91580	6.62570	04 92 25 31 89		78242485700012	
 finess:050007665	handicap_adultes	Ets Accueil Non Medicali Personnes Handicapees le Chatelard	Association Unapei Alpes Provence	Hlm le Plan du Chatelard Bat a	05000	Gap	44.55871	6.07977	04 92 40 23 00			
 finess:050007681	protection	La Sapinette Centre Maternel	Association la Sapinette-CH. Millon	22 Bd Bellevue	05000	Gap	44.56161	6.09257	04 92 50 10 23		31239818300029	
-finess:050007780	handicap_adultes	EANM les Ecureuils	Association Unapei Alpes Provence	340 Che du Riou	05130	Tallard	44.45524	6.06420	04 92 54 08 60		77555896800613	
+finess:050007780	handicap_adultes	Eanm les Ecureuils	Association Unapei Alpes Provence	340 Che du Riou	05130	Tallard	44.45524	6.06420	04 92 54 08 60		77555896800613	
 finess:050008051	handicap_adultes	MAS APF France Handicap	APF France Handicap	75 Rte des Eyssagnieres	05000	Gap	44.54074	6.05208	04 92 40 75 00		77568873202539	
 finess:050008150	domicile	SAAD Domusvi	SAS Domusvi Domicile	27 R Charles Aurouze	05000	Gap	44.57136	6.07278			40866059500575	
 finess:050008176	domicile	SAAD Axeo Services Gap	Axeo Services Gap	164 Bd Georges Pompidou	05000	Gap	44.55525	6.07632	04 92 51 52 53		50075947700051	
 finess:050008192	domicile	SAAD Association Saint Marcellin	Association Saint Marcellin	R Capitaine de Bresson	05000	Gap	44.55916	6.08241			45114735900017	
-finess:050008218	domicile	SAAD Axeo Briancon	Axeo Briancon	23 R Alphand	05100	Briancon	44.89494	6.63447			81821389400020	
+finess:050008218	domicile	SAAD Axeo Briançon	Axeo Briançon	23 R Alphand	05100	Briançon	44.89494	6.63447			81821389400020	
 finess:050008234	domicile	SAAD CCAS Embrun	CCAS Embrun	Espace Delaroche	05208	Embrun	44.56317	6.49829			26050057400017	
 finess:050008259	domicile	SAAD Commune de Jarjayes	Commune de Jarjayes	Le Village	05130	Jarjayes	44.50557	6.10975			21050068200013	
 finess:050008275	domicile	SAAD CCAS Monetier-les-Bains	CCAS Monetier les Bains	Hotel de Ville	05220	Le Monetier les Bains	44.97644	6.50802			26050089700012	
 finess:050008291	domicile	SAAD Histoires de Vie	Histoires de Vie	R de Valserres	05000	Gap	44.55616	6.07773			49476050700025	
-finess:050008317	domicile	SAAD Alp'Age Autonomie	SARL Alp'Age Autonomie	2 Bd Pierre et Marie Curie	05000	Gap	44.56180	6.08391	04 92 24 82 03		52084033100018	
+finess:050008317	domicile	SAAD Alp'Age Autonomie	Sarl Alp'Age Autonomie	2 Bd Pierre et Marie Curie	05000	Gap	44.56180	6.08391	04 92 24 82 03		52084033100018	
 finess:050008341	domicile	SAAD Vivre SA Vie Chez Soi	Association Vivre SA Vie Chez Soi-Vvcs	404 Av Charles de Gaulle	05120	L Argentiere la Bessee	44.79180	6.55817			32751089700025	
 finess:050008382	domicile	SAAD Alpes Domicil Services	Alpes Domicil Services	7 Av des Alpes	05000	Gap	44.56300	6.08457			78873522300034	
 finess:050008408	domicile	SAAD Ad Seniors Durance	Ad Seniors Durance	3 Av Jean Jaures	05000	Gap	44.55614	6.07637			81107385700021	
-finess:050008424	domicile	SAAD Centre Services	SARL Centre Services	Batiment la Petite Autane	05260	Ancelle	44.62485	6.20617			81432467900020	
+finess:050008424	domicile	SAAD Centre Services	Sarl Centre Services	Batiment la Petite Autane	05260	Ancelle	44.62485	6.20617			81432467900020	
 finess:050008499	domicile	SAAD du Guillestrois et Queyras	Com de Comm du Guillestrois et Queyras	Le Bourg	05600	Guillestre	44.66102	6.64934			20006745200017	
 finess:050008507	jour	Accueil de Jour Itinerant - Vivre SA Vie Chez Soi	Association Vivre SA Vie Chez Soi-Vvcs	Maison du Canton	05120	L Argentiere la Bessee	44.79296	6.55928	04 92 23 00 99		32751089700017	
 finess:050008531	domicile	SAAD Amicial Gap	Amicial	21 R des Jardins	05000	Gap	44.56205	6.08042			82144395900092	
-finess:050008630	hopital	Hj l'Escale Briancon	CH les Escartons a Briancon	28 Av Rene Froger	05100	Briancon	44.89757	6.63109	04 92 25 21 00		26050004600016	
+finess:050008630	hopital	Hj l'Escale Briançon	CH les Escartons à Briançon	28 Av Rene Froger	05100	Briançon	44.89757	6.63109	04 92 25 21 00		26050004600016	
 finess:050008697	hopital	Hj Psy Ij la Doucette Gap	Centre Hospitalier Buech Durance	1 R Carnot	05000	Gap	44.56117	6.08249	04 92 49 36 58		20003015300015	
 finess:050008705	hopital	Hj Psy Gen Helene Chaigneau Gap	Centre Hospitalier Buech Durance	33 Av du Commandant Dumont	05000	Gap	44.56544	6.08352	04 92 51 58 61		20003015300015	
-finess:050008721	handicap_adultes	Etablissement d'Accueil Non Medicalise la Cabane du Berger	Association la Meije	15 Av Aurelien Daurelle	05100	Briancon	44.90775	6.62952	04 92 20 26 44		41454365200021	
+finess:050008721	handicap_adultes	Établissement d'Accueil Non Médicalisé la Cabane du Berger	Association la Meije	15 Av Aurelien Daurelle	05100	Briançon	44.90775	6.62952	04 92 20 26 44		41454365200021	
 finess:050008903	protection	MECS Sama Mna Adsea05	Adsea 05	La Montagne de Romette	05000	Gap	44.58108	6.10756	04 92 51 27 20		77554975100250	
-finess:050008911	domicile	SAAD ADMR de l'Argentière & Queyras	Federation ADMR des Hautes-Alpes	5 Av Charles de Gaulle	05120	L Argentiere la Bessee	44.79406	6.55951	04 92 52 37 82		35248575900026	
-finess:050008937	domicile	SAAD ADMR Brianconnais	Federation ADMR des Hautes-Alpes	66 Av du Lautaret	05100	Briancon	44.90524	6.63040	04 92 52 37 82		37941028500041	
-finess:050008945	domicile	SAAD ADMR Chorges - la Batie	Federation ADMR des Hautes-Alpes		05230	Chorges	44.54576	6.27512	04 92 52 37 82		35248522100027	
-finess:050008952	domicile	SAAD ADMR de l'Embrunais	Federation ADMR des Hautes-Alpes	R Pierre et Marie Curie	05200	Embrun	44.56220	6.49339	04 92 52 37 82		35249050200031	
-finess:050008960	domicile	SAAD ADMR de Serre Poncon	Federation ADMR des Hautes-Alpes	Imp du Rocher	05190	Espinasses	44.46802	6.22115	04 92 52 37 82		35248978500027	
-finess:050008986	domicile	SAAD ADMR du Gapencais	Federation ADMR des Hautes-Alpes	6 R du 11 Novembre	05000	Gap	44.55822	6.07546	04 92 52 37 82		35254374800029	
-finess:050009018	domicile	SAAD ADMR du Champsaur Valgaudemar	Federation ADMR des Hautes-Alpes	8 Av de la Liberation	05500	St Bonnet en Champsaur	44.68145	6.07375	04 92 52 37 82		35249041100035	
-finess:050009026	domicile	SAAD ADMR du Grand Morgon	Federation ADMR des Hautes-Alpes	Pl de l'Eglise	05160	Savines le Lac	44.52578	6.40527	04 92 52 37 82		35248573400011	
-finess:050009042	domicile	SAAD ADMR de Tallard Val de Durance	Federation ADMR des Hautes-Alpes	Qua les Boulangeons	05130	Tallard	44.45651	6.06154	04 92 52 37 82		81176434900015	
-finess:050009125	domicile	SAAD Asso ADMR d'Aide À la Famille 05	Federation ADMR des Hautes-Alpes	5 Imp de Bonne	05000	Gap	44.56261	6.08351	04 92 52 37 82		50173465100026	
+finess:050008911	domicile	SAAD Admr de l'Argentière & Queyras	Federation Admr des Hautes-Alpes	5 Av Charles de Gaulle	05120	L Argentiere la Bessee	44.79406	6.55951	04 92 52 37 82		35248575900026	
+finess:050008937	domicile	SAAD Admr Brianconnais	Federation Admr des Hautes-Alpes	66 Av du Lautaret	05100	Briançon	44.90524	6.63040	04 92 52 37 82		37941028500041	
+finess:050008945	domicile	SAAD Admr Chorges - la Batie	Federation Admr des Hautes-Alpes		05230	Chorges	44.54576	6.27512	04 92 52 37 82		35248522100027	
+finess:050008952	domicile	SAAD Admr de l'Embrunais	Federation Admr des Hautes-Alpes	R Pierre et Marie Curie	05200	Embrun	44.56220	6.49339	04 92 52 37 82		35249050200031	
+finess:050008960	domicile	SAAD Admr de Serre Poncon	Federation Admr des Hautes-Alpes	Imp du Rocher	05190	Espinasses	44.46802	6.22115	04 92 52 37 82		35248978500027	
+finess:050008986	domicile	SAAD Admr du Gapencais	Federation Admr des Hautes-Alpes	6 R du 11 Novembre	05000	Gap	44.55822	6.07546	04 92 52 37 82		35254374800029	
+finess:050009018	domicile	SAAD Admr du Champsaur Valgaudemar	Federation Admr des Hautes-Alpes	8 Av de la Liberation	05500	St Bonnet en Champsaur	44.68145	6.07375	04 92 52 37 82		35249041100035	
+finess:050009026	domicile	SAAD Admr du Grand Morgon	Federation Admr des Hautes-Alpes	Pl de l'Eglise	05160	Savines le Lac	44.52578	6.40527	04 92 52 37 82		35248573400011	
+finess:050009042	domicile	SAAD Admr de Tallard Val de Durance	Federation Admr des Hautes-Alpes	Qua les Boulangeons	05130	Tallard	44.45651	6.06154	04 92 52 37 82		81176434900015	
+finess:050009125	domicile	SAAD Asso Admr d'Aide À la Famille 05	Federation Admr des Hautes-Alpes	5 Imp de Bonne	05000	Gap	44.56261	6.08351	04 92 52 37 82		50173465100026	
 finess:050009174	domicile	SAAD Axeo Services Embrun	Axeo Services Gap	Bd Pasteur	05200	Embrun	44.56455	6.49419	04 92 43 53 43		50075947700044	
 finess:050009182	hopital	Chi des Alpes du Sud	Chi des Alpes du Sud	2 All du Souvenir Francais	05000	Gap	44.55615	6.07288				
 finess:050009208	domicile	Bpm Multiservices	Bpm Multiservices	1 R du Morgon	05160	Savines le Lac	44.52533	6.40180	07 52 04 47 25		49838019500038	
-finess:050009257	domicile	SAAD Domitys Sud-Est Aiglons Blancs	SARL Domitys Sud-Est	41 Av du 159eme Ria	05100	Briancon	44.89942	6.63305			53770502200243	
-finess:050009265	hopital	Centre Medical Chant'Ours Site Bois de l'Ours	Fondation Edith Seltzer	15 R du Poet Ollagnier	05100	Briancon	44.91734	6.62581	04 92 25 30 30		78242485700053	
-finess:050009372	handicap_enfants	Uema - Ecole Maternelle Fontreyne	Association Pep-Adsv	20 R des Boutons d'Or	05000	Gap	44.54700	6.06002				
-finess:050009380	handicap_enfants	Ueea - Ecole Elementaire Fontreyne	Association Pep-Adsv	20 R Boutons d'Or	05000	Gap	44.54700	6.06002				
+finess:050009257	domicile	SAAD Domitys Sud-Est Aiglons Blancs	Sarl Domitys Sud-Est	41 Av du 159eme Ria	05100	Briançon	44.89942	6.63305			53770502200243	
+finess:050009265	hopital	Centre Médical Chant'Ours Site Bois de l'Ours	Fondation Edith Seltzer	15 R du Poet Ollagnier	05100	Briançon	44.91734	6.62581	04 92 25 30 30		78242485700053	
+finess:050009372	handicap_enfants	Uema - École Maternelle Fontreyne	Association Pep-Adsv	20 R des Boutons d'Or	05000	Gap	44.54700	6.06002				
+finess:050009380	handicap_enfants	Ueea - École Élémentaire Fontreyne	Association Pep-Adsv	20 R Boutons d'Or	05000	Gap	44.54700	6.06002				
 finess:050009554	hopital	Gcs Achats Paca	Chi des Alpes du Sud	1 Pl Auguste Mure	05000	Gap	44.56445	6.10083				
 finess:050009620	residence	Résidence Autonomie le Bocage	Association les Seniors du Gapencais	3 Rue Paul Charmasson	05000	Gap	44.56521	6.09035	07 50 56 32 56	accueil-lebocage@sud-generations.fr	92446906700020	
-finess:060000163	hopital	Centre Hospitalier Saint Maur a Saint Etienne de Tinee	CH Saint Maur Saint Etienne Tinee	3 R Droite	06660	St Etienne de Tinee	44.25610	6.92449	04 93 23 28 28		26060010100018	
+finess:060000163	hopital	Centre Hospitalier Saint Maur à Saint Etienne de Tinee	CH Saint Maur Saint Etienne Tinee	3 R Droite	06660	St Etienne de Tinee	44.25610	6.92449	04 93 23 28 28		26060010100018	
 finess:060013729	handicap_adultes	FAM Centre Hospitalier du Saint Maur	CH Saint Maur Saint Etienne Tinee	3 R Droite	06660	St Etienne de Tinee	44.25610	6.92449	04 93 23 27 88		26060010100059	
 finess:060792728	ehpad	EHPAD du Centre Hospitalier Saint Maur	CH Saint Maur Saint Etienne Tinee	3 R Droite	06660	St Etienne de Tinee	44.25610	6.92449	04 93 23 28 28		26060010100026	
 finess:060800786	ehpad	EHPAD Charles Ginesy	SAS Charles Ginesy	Av Payani	06470	Guillaumes	44.09114	6.85128	04 93 05 58 88		82773548100026	
 mairie:01fbe8f5-f977-4647-887f-27e7f3d89e45	mairie	Mairie de Beaujeu		Le Village	04420	Beaujeu	44.20333	6.37145	04 92 34 91 74	mairiedebeaujeu@yahoo.fr	21040024800014	
-mairie:02706b15-58d5-4891-814c-07e9759049db	mairie	Mairie de Embrun		7 Place Barthelon	05200	Embrun	44.56392	6.49578	04 92 44 66 00	secretariat.maire@ville-embrun.fr	21050046800017	
-mairie:03f88c0c-6ebe-4a38-974e-28fafa00ec9f	mairie	Mairie de Espinasses		89 rue de l'École	05190	Espinasses	44.46687	6.22748	04 92 54 44 55	mairie@espinasses.com	21050050000017	
+mairie:02706b15-58d5-4891-814c-07e9759049db	mairie	Mairie d'Embrun		7 Place Barthelon	05200	Embrun	44.56392	6.49578	04 92 44 66 00	secretariat.maire@ville-embrun.fr	21050046800017	
+mairie:03f88c0c-6ebe-4a38-974e-28fafa00ec9f	mairie	Mairie d'Espinasses		89 rue de l'École	05190	Espinasses	44.46687	6.22748	04 92 54 44 55	mairie@espinasses.com	21050050000017	
 mairie:044b9dc2-ed2d-4d9d-b83e-0fc8ef423e47	mairie	Mairie de Freissinières		2 Place de la Mairie	05310	Freissinières	44.75422	6.53693	04 92 20 92 87	mairie@freissinieres.fr	21050058300013	
 mairie:098b7de6-ad83-40f3-9a12-8167ab2533ad	mairie	Mairie de La Javie		1 place de la Mairie	04420	La Javie	44.17530	6.34949	04 92 34 91 76	mairie@lajavie.fr	21040097400015	
 mairie:0c76dd23-fe42-4fa7-981a-4ac9f938b875	mairie	Mairie de Réallon		2098 Charrière des Gourniers	05160	Réallon	44.59562	6.36307	04 92 44 23 93	secretariat@reallon.fr	21050114400013	
@@ -205,7 +205,7 @@ mairie:1c2c6490-dc0d-414a-921a-b5a0cd51b08f	mairie	Mairie de Bellaffaire		2 Plac
 mairie:1ea975ab-91ec-46a3-b4a2-c831366110de	mairie	Mairie de Remollon		2 rue des Templiers	05190	Remollon	44.46800	6.16787	04 92 54 62 98	mairie.remollon@gmail.com	21050115100018	
 mairie:1fdacee7-2a12-4d1e-a68d-8c8520382703	mairie	Mairie de Saint-Martin-d'Entraunes		Le Village	06470	Saint-Martin-d'Entraunes	44.14259	6.76109	04 93 05 51 04	mairie@saint-martin-dentraunes.com	21060125800010	
 mairie:2281b1dd-372c-45b2-84ba-2ce71ddae2f5	mairie	Mairie de Sausses		7 place Saint-Joseph	04320	Sausses	44.00829	6.78089	04 93 05 45 56	mairie@sausses.fr	21040202000015	
-mairie:23ce2cff-1012-4b1e-8097-e96054073d82	mairie	Mairie de Avançon		58 Rue de la Mairie	05230	Avançon	44.52553	6.18544	04 92 50 30 14	mairieavancon@wanadoo.fr	21050011200011	
+mairie:23ce2cff-1012-4b1e-8097-e96054073d82	mairie	Mairie d'Avançon		58 Rue de la Mairie	05230	Avançon	44.52553	6.18544	04 92 50 30 14	mairieavancon@wanadoo.fr	21050011200011	
 mairie:246b543f-3e38-4426-84f2-54e7b9fd50af	mairie	Mairie de Saint-Véran		1 place de l'église	05350	Saint-Véran	44.70084	6.86857	04 92 45 83 91	secretariat@mairie-saintveran.fr	21050157300013	
 mairie:2ea595f0-2238-469c-8139-ae3cfc9c6044	mairie	Mairie de La Bâtie-Vieille		30 place de la Mairie	05000	La Bâtie-Vieille	44.55322	6.16320	04 92 51 49 73	mairie.labatie-vieille@wanadoo.fr	21050018700013	
 mairie:2f0df2e3-4ff5-49a0-a25e-4e81bc0acbaf	mairie	Mairie de La Mure-Argens		4 montée de la Mairie	04170	La Mure-Argens	44.03338	6.52498	04 92 89 10 72	mairielamureargens@gmail.com	21040136000016	
@@ -215,7 +215,7 @@ mairie:34c90fb8-2e12-48ff-951e-b4f164be33f8	mairie	Mairie de La Motte-du-Caire		
 mairie:36d3a5af-3ae0-480b-96fb-2ea272f55126	mairie	Mairie de Barcelonnette		Place Valle-de-Bravo	04400	Barcelonnette	44.38634	6.65061	04 92 80 79 00	mairie@ville-barcelonnette.fr	21040019800011	
 mairie:36edd96c-edce-4d61-ab6a-8d95f7bf7e99	mairie	Mairie de La Condamine-Châtelard		1 place du Bicentenaire	04530	La Condamine-Châtelard	44.45820	6.74513	04 92 84 30 42	info@lacondaminechatelard.fr	21040062800017	
 mairie:3957d2fd-2c07-4a10-aef7-32d7c9406cea	mairie	Mairie de Saint-Léger		117 rue Principale	06260	Saint-Léger	44.00062	6.82787	04 93 05 10 00	mairiesaintleger@gmail.com	21060124100016	
-mairie:3c7b98ee-e42d-4c28-a00c-fd38470c0662	mairie	Mairie de Entrages		Le Village	04000	Entrages	44.04560	6.26588	04 92 31 49 04	mairie.entrages@orange.fr	21040074300014	
+mairie:3c7b98ee-e42d-4c28-a00c-fd38470c0662	mairie	Mairie d'Entrages		Le Village	04000	Entrages	44.04560	6.26588	04 92 31 49 04	mairie.entrages@orange.fr	21040074300014	
 mairie:3cbf4aa8-e192-4cb0-b537-5651687cd71d	mairie	Mairie de Gap		3 rue Colonel-Roux	05000	Gap	44.55877	6.07980	04 92 53 24 24	mairie@ville-gap.fr	21050061700019	
 mairie:3cc93d4e-228e-4a6d-964f-a02df335aef1	mairie	Mairie de Saint-Firmin		5 place de la Mairie	05800	Saint-Firmin	44.78126	6.02967	04 92 55 20 30	mairiesaintfirmin@wanadoo.fr	21050142500016	
 mairie:3d90d2a3-cbca-45c9-ab9f-d558c0c3d8a1	mairie	Mairie de Malijai		5 Place du Chateau	04350	Malijai	44.05806	6.09780	04 92 34 01 12	accueil@malijai.fr	21040108900011	
@@ -226,7 +226,7 @@ mairie:42a69ed3-e27d-45a4-9130-41938982cce1	mairie	Mairie de Piégut		41 rue Sai
 mairie:42ce3386-d051-484e-b872-29f6e32cc701	mairie	Mairie de Rochebrune		25 rue de la Mairie	05190	Rochebrune	44.45638	6.17692	04 92 54 45 46	mairie.rochebrune@gmail.com	21050121900013	
 mairie:459ddc65-87d2-4470-bd5c-94e28d4bdc53	mairie	Mairie de Selonnet		59 Place du Champ de Foire	04140	Selonnet	44.37109	6.31235	04 92 35 06 38	accueil@selonnet.fr	21040203800017	
 mairie:46b5d3f1-61d8-4352-a621-7971caeb085a	mairie	Mairie de Vars		1 place de la Mairie	05560	Vars	44.59390	6.68981	04 92 46 50 09	vieassociative@mairie-vars.fr	21050177100013	
-mairie:480146a7-6e16-4645-a530-524d2bb997d1	mairie	Mairie de Allos		20 route du Moulin	04260	Allos	44.24082	6.62909	04 92 83 18 00	accueil@mairie-allos.fr	21040006500012	
+mairie:480146a7-6e16-4645-a530-524d2bb997d1	mairie	Mairie d'Allos		20 route du Moulin	04260	Allos	44.24082	6.62909	04 92 83 18 00	accueil@mairie-allos.fr	21040006500012	
 mairie:480348f0-5c47-473b-a221-41f722b64eec	mairie	Mairie de Mallemoisson		Place de la République	04510	Mallemoisson	44.04239	6.12560	04 92 34 65 03	accueil@mairiemallemoisson.fr	21040110500015	
 mairie:4824eeb3-fc78-4f9d-bb35-754bfd1edca7	mairie	Mairie de Saint-Christophe-en-Oisans			38520	Saint-Christophe-en-Oisans	44.95780	6.17632	04 76 79 53 50	mairie@saint-christophe-en-oisans.fr	21380375200012	
 mairie:4953d65c-56af-4bc5-814a-23658c41e8f8	mairie	Mairie de L'Argentière-la-Bessée		17 avenue Charles-de-Gaulle	05120	L'Argentière-la-Bessée	44.79306	6.55887	04 92 23 10 03	info@ville-argentiere.fr	21050006200018	
@@ -253,16 +253,16 @@ mairie:60d72b89-eaaa-43f2-9c64-ddf465fee7d8	mairie	Mairie de Montclar		Place Hen
 mairie:637566c7-1bd7-414f-a4eb-7004e7665e64	mairie	Mairie du Monêtier-les-Bains		Place Novalese	05220	Le Monêtier-les-Bains	44.97586	6.50781	04 92 24 40 04	monetier@monetier.com	21050079900015	
 mairie:6406f9c3-a680-4e92-8915-41ba1df7cd22	mairie	Mairie de Valavoire		15 calade de la Mairie	04250	Valavoire	44.27908	6.06638	09 64 26 62 50	mairie-de-valavoire@wanadoo.fr	21040228500014	
 mairie:645e7131-8e6b-42af-b535-6d3f079a75c9	mairie	Mairie de Saint-Michel-de-Chaillol		68 place de la Mairie	05260	Saint-Michel-de-Chaillol	44.68844	6.16454	04 92 50 48 57	mairie.chaillol@outlook.fr	21050153200019	
-mairie:64680caf-9ca7-46b5-b989-5af86df7934d	mairie	Mairie de Ubaye-Serre-Ponçon		5 place de la Mairie	04340	Ubaye-Serre-Ponçon	44.45657	6.29409	04 92 85 52 61	accueil@mairie-usp.fr	20007195900015	
+mairie:64680caf-9ca7-46b5-b989-5af86df7934d	mairie	Mairie d'Ubaye-Serre-Ponçon		5 place de la Mairie	04340	Ubaye-Serre-Ponçon	44.45657	6.29409	04 92 85 52 61	accueil@mairie-usp.fr	20007195900015	
 mairie:64e50052-18a0-4430-b770-3eb452bce624	mairie	Mairie de La Freissinouse		89 Place de la Mairie	05000	La Freissinouse	44.53585	6.01045	04 92 57 80 08	mairie@lafreissinouse.fr	21050059100016	
-mairie:64ec153a-2f9b-4624-aed1-63d0aaede7eb	mairie	Mairie de Orcières		Le Village	05170	Orcières	44.68388	6.32643	04 92 55 70 26	dgs@orcieres-mairie.fr	21050096300017	
+mairie:64ec153a-2f9b-4624-aed1-63d0aaede7eb	mairie	Mairie d'Orcières		Le Village	05170	Orcières	44.68388	6.32643	04 92 55 70 26	dgs@orcieres-mairie.fr	21050096300017	
 mairie:652f15f8-675c-4c3e-94ca-25a5a03cc014	mairie	Mairie de Saint-Maurice-en-Valgodemard		248 route de Saint-Maurice	05800	Saint-Maurice-en-Valgodemard	44.80414	6.09611	04 92 55 28 09	mairie@stmauricevalgo.fr	21050152400016	
 mairie:6586cd4f-eac2-4d38-ab6d-186530591fb8	mairie	Mairie de Méolans-Revel		100 place du Souvenir-Français	04340	Méolans-Revel	44.40187	6.51081	04 92 81 08 69	mairie.meolansrevel@wanadoo.fr	21040161800017	
 mairie:65b59081-e283-47a9-b5b8-677a0e9c877d	mairie	Mairie de Clumanc		École La Cine	04330	Clumanc	44.02366	6.38336	04 92 34 22 16	mairie@clumanc.fr	21040059400011	
 mairie:65c3fe30-92a2-4397-8e8b-ca9f8567a515	mairie	Mairie de Lettret		5 place de la Fontaine	05130	Lettret	44.46815	6.06151	04 13 69 00 86	mairie.lettret@free.fr	21050074000019	
 mairie:66c7e8b1-6532-455c-835d-5a950dd4a3a9	mairie	Mairie de Draix		Le Village	04420	Draix	44.13462	6.34252	04 92 35 40 85	contact@draix.fr	21040072700017	
 mairie:68c6ec6d-48fd-4c6a-bd82-1c5031530bda	mairie	Mairie de Saint-Martin-lès-Seyne		1542 Route du Villard	04140	Saint-Martin-lès-Seyne	44.38628	6.25702	04 92 35 06 38	secretariat.general@selonnet.fr	21040191500017	
-mairie:697f9540-4113-41cb-8670-10e90c691f82	mairie	Mairie de Eygliers		40 rue du Rail	05600	Eygliers	44.67482	6.61667	04 92 45 03 24	mairie@eygliers.fr	21050052600012	
+mairie:697f9540-4113-41cb-8670-10e90c691f82	mairie	Mairie d'Eygliers		40 rue du Rail	05600	Eygliers	44.67482	6.61667	04 92 45 03 24	mairie@eygliers.fr	21050052600012	
 mairie:6a1a5587-ddbc-490b-8085-e86e45efa46f	mairie	Mairie de Saint-André-d'Embrun		120 place de la Mairie	05200	Saint-André-d'Embrun	44.58673	6.53473	04 92 43 03 84	mairie@saintandredembrun.fr	21050128400017	
 mairie:6bbe0d45-6910-4956-ba66-a0d30274bdcb	mairie	Mairie de Villars-Colmars		14 place de la Mairie	04370	Villars-Colmars	44.16913	6.60609	04 92 83 43 01	mairie@villars-colmars.fr	21040240000019	
 mairie:6d54240c-03a3-4e36-b38a-5f7226ce2b7c	mairie	Mairie de Digne-les-Bains		1 boulevard Martin-Bret	04990	Digne-les-Bains	44.09338	6.23523	04 92 30 52 00	cabinet.mairie@dignelesbains.fr	21040070100012	
@@ -292,12 +292,12 @@ mairie:8d13c32c-d9b9-4661-936b-0055afeb9a31	mairie	Mairie de Lambruisse		3 rue d
 mairie:8d4378c3-a23b-42f7-910b-92562de16f4d	mairie	Mairie de Seyne		79 Grand-Rue	04140	Seyne	44.35061	6.35474	04 92 35 00 42	mairie@seyne.fr	21040205300016	
 mairie:8ee838e8-393d-4b08-97f3-ff1472eb3dfa	mairie	Mairie de Hautes-Duyes		45 Chemin des Tourniaires	04380	Hautes-Duyes	44.18026	6.15772	04 86 49 82 19	mairie@hautes-duyes.fr	21040177400018	
 mairie:8ef0d54a-c962-40d7-8c73-64282f32e758	mairie	Mairie de Faucon-du-Caire		Place de la Mairie	04250	Faucon-du-Caire	44.39886	6.09069	04 92 68 40 22	mairie.fauconducaire@wanadoo.fr	21040085900018	
-mairie:8f0b96c4-4c8e-41b4-b702-22f31d97f420	mairie	Mairie de Archail		12 place de la mairie	04420	Archail	44.12110	6.33447	04 92 35 41 46	commune-d-archail@orange.fr	21040009900011	
+mairie:8f0b96c4-4c8e-41b4-b702-22f31d97f420	mairie	Mairie d'Archail		12 place de la mairie	04420	Archail	44.12110	6.33447	04 92 35 41 46	commune-d-archail@orange.fr	21040009900011	
 mairie:8f6e7aa8-f100-4acb-8ad4-112d2405d6b8	mairie	Mairie de Saint-Geniez-de-Dromon		Le Village	04200	Saint-Geniez	44.24541	6.05024	04 92 62 64 15	mairie-st-geniez@orange.fr	21040179000014	
 mairie:904784d2-cbe5-4dcd-ac59-dbcbd876a42c	mairie	Mairie du Vernet		1 Rue de la Mairie	04140	Le Vernet	44.27581	6.39009	04 92 35 02 84	le-vernet.mairie@wanadoo.fr	21040237600011	
 mairie:905f19a1-9368-44b4-bf5f-0b7802ddaec1	mairie	Mairie de Molines-en-Queyras		Molines Village	05350	Molines-en-Queyras	44.73100	6.84220	04 92 45 83 37	mairie@molinesenqueyras.fr	21050077300010	
 mairie:90d44c05-1c05-479b-966f-73a98f20093d	mairie	Mairie de Puy-Saint-André		Le Chef-Lieu	05100	Puy-Saint-André	44.87839	6.59689	04 92 20 24 26	mairie@puysaintandre.fr	21050107800013	
-mairie:93099524-a07a-4f5c-825b-2a24ef944ba3	mairie	Mairie de Authon		202 Route des Forges	04200	Authon	44.23825	6.12703	04 92 61 42 47	mairie-authon@orange.fr	21040016400013	
+mairie:93099524-a07a-4f5c-825b-2a24ef944ba3	mairie	Mairie d'Authon		202 Route des Forges	04200	Authon	44.23825	6.12703	04 92 61 42 47	mairie-authon@orange.fr	21040016400013	
 mairie:9315e6df-ee34-4c00-88ec-e0fd34679bce	mairie	Mairie de Savines-le-Lac		1 place de l'Église	05160	Savines-le-Lac	44.52568	6.40526	04 92 44 20 03	accueil@savineslelac.fr	21050164900011	
 mairie:94ffaf46-d033-45e8-a4b9-9b8af6f7b244	mairie	Mairie de Villeneuve-d'Entraunes		4 place Jean-Claude-Coste	06470	Villeneuve-d'Entraunes	44.12045	6.79584	04 93 05 54 72	mairie@villeneuvedentraunes.fr	21060160500012	
 mairie:97138889-c15c-453e-9460-f4094b01e4b5	mairie	Mairie de Bréziers		4 rue de la Mairie	05190	Bréziers	44.42609	6.19909	04 92 55 18 10	mairie.breziers@gmail.com	21050022900013	
@@ -306,12 +306,12 @@ mairie:9afa7b3f-79ea-45d3-9ca8-712f724a7b97	mairie	Mairie des Orres		2 rue Dessu
 mairie:9cf82aac-588f-4eeb-97be-5454e2133c02	mairie	Mairie de Méailles		Rue de la Mairie	04240	Méailles	44.02406	6.63175	04 92 89 23 15	secretariat@meailles.fr	21040115400013	
 mairie:9d4fd0bc-fb30-46cb-a49b-8de591bb8c20	mairie	Mairie de Barles		Le Village	04140	Barles	44.26346	6.26819	04 92 35 10 09	mairie.barles@orange.fr	21040020600012	
 mairie:9d76408d-8917-4fb4-be10-a0a65724faea	mairie	Mairie de Saint-Laurent-du-Cros		2 chemin du Mille-Club	05500	Saint-Laurent-du-Cros	44.64339	6.10956	04 92 50 42 87	mairie.st-laurent-du-cros@wanadoo.fr	21050148200017	
-mairie:9f046d8b-a0ed-4ba5-975d-623a60080832	mairie	Mairie de Ancelle		Le Village	05260	Ancelle	44.62389	6.20542	04 92 50 83 05	accueil@mairieancelle.fr	21050004700019	
+mairie:9f046d8b-a0ed-4ba5-975d-623a60080832	mairie	Mairie d'Ancelle		Le Village	05260	Ancelle	44.62389	6.20542	04 92 50 83 05	accueil@mairieancelle.fr	21050004700019	
 mairie:a34c536d-7f4a-45b9-b70b-b8eacd799068	mairie	Mairie de Valserres		69 A Grand'rue	05130	Valserres	44.48704	6.12572	04 92 54 30 01	valserres@mairies05.fr	21050176300010	
 mairie:a367ea5e-ae0b-47dc-9403-5c8df111a813	mairie	Mairie de Sauze		Place Roger-Bottero	06470	Sauze	44.08787	6.83555	04 93 05 51 86	mairiesauze06@gmail.com	21060133200013	
 mairie:a56c4170-6eeb-4b23-8beb-ff63c290edaa	mairie	Mairie de La Bâtie-Neuve		32 place de la Mairie	05230	La Bâtie-Neuve	44.56520	6.19775	04 92 50 32 23	accueil@labatieneuve.fr	21050017900010	
 mairie:a5a1f285-29f0-49f7-bbb1-c7869b3a8b22	mairie	Mairie du Brusquet		70 rue de l'Arziéras	04420	Le Brusquet	44.16247	6.31357	04 92 35 69 00	mairie@mairiedubrusquet.fr	21040036200013	
-mairie:a796b37c-e398-4e5c-9734-fd34cd6f9141	mairie	Mairie de Aiguilles		1 place Jean-Léa	05470	Aiguilles	44.78192	6.86910	04 92 46 70 17	infos@mairie-aiguilles.com	21050003900016	
+mairie:a796b37c-e398-4e5c-9734-fd34cd6f9141	mairie	Mairie d'Aiguilles		1 place Jean-Léa	05470	Aiguilles	44.78192	6.86910	04 92 46 70 17	infos@mairie-aiguilles.com	21050003900016	
 mairie:a7d8fc28-368a-45b0-a9e8-534540745e33	mairie	Mairie de Mirabeau		46 allée de Jouvenine	04510	Mirabeau	44.06254	6.09078	04 92 34 61 84	mairie-mirabeau04@wanadoo.fr	21040122000012	
 mairie:a84986a8-36a7-4df1-8ebd-5c2eedc5668a	mairie	Mairie de Nibles		Le Village	04250	Nibles	44.28168	6.01888	04 92 62 12 18	mairienibles@wanadoo.fr	21040137800018	
 mairie:a8dee819-59c4-4656-bebb-46698fc1dce8	mairie	Mairie de Daluis		Quartier la Salette	06470	Daluis	44.02279	6.81051	09 75 90 72 51	mairie.daluis@wanadoo.fr	21060053200019	
@@ -323,23 +323,23 @@ mairie:ae69a761-41f3-43c1-8dcb-30d59c77ca48	mairie	Mairie de Rousset-Serre-Ponç
 mairie:b36ad8d1-d3da-4685-8e0b-9f720c6f5d6c	mairie	Mairie de Beauvezer		10 Place du Capitaine Jean-Louis	04370	Beauvezer	44.14324	6.59176	04 92 83 40 61	mairie@beauvezer.fr	21040025500019	
 mairie:b6d2f6e3-7eaf-4f42-8a24-ed2cd71cc3ad	mairie	Mairie de Saint-Clément-sur-Durance		426 route du Pli-Couché	05600	Saint-Clément-sur-Durance	44.64770	6.57750	04 92 45 10 91	mairie-stclement-d@wanadoo.fr	21050134200013	
 mairie:b80dbadb-405c-4335-bf33-302991bae3b6	mairie	Mairie de Saint-Jean-Saint-Nicolas		2 place de la Mairie	05260	Saint-Jean-Saint-Nicolas	44.66774	6.22799	04 92 55 92 80	mairie@st-jean-st-nicolas.fr	21050145800017	
-mairie:b8c30bd9-25d0-4f7f-ab92-0f932323cd9f	mairie	Mairie de Entraunes		Place de la Mairie	06470	Entraunes	44.18821	6.74833	04 93 05 51 26	mairie@entraunes.fr	21060056500019	
+mairie:b8c30bd9-25d0-4f7f-ab92-0f932323cd9f	mairie	Mairie d'Entraunes		Place de la Mairie	06470	Entraunes	44.18821	6.74833	04 93 05 51 26	mairie@entraunes.fr	21060056500019	
 mairie:b91f5a78-4e06-489c-8749-f68d7553d0ca	mairie	Mairie de Pelleautier		170 rue de la Mairie	05000	Pelleautier	44.51600	6.01763	04 92 57 87 42	mairiepelleautier@gmail.com	21050100300011	
 mairie:b93db609-a9ce-4406-8fb1-764b391f5a8c	mairie	Mairie du Castellard-Mélan		85 route du Castellard	04380	Le Castellard-Mélan	44.18751	6.12498	04 92 34 77 62	mairie@castellardmelan.fr	21040040400013	
-mairie:bb609494-5531-48ea-ab69-9d035ea3134d	mairie	Mairie de Arvieux		3636 route de l'Izoard	05350	Arvieux	44.76737	6.73893	04 92 46 72 81	mairie@arvieux.fr	21050007000011	
+mairie:bb609494-5531-48ea-ab69-9d035ea3134d	mairie	Mairie d'Arvieux		3636 route de l'Izoard	05350	Arvieux	44.76737	6.73893	04 92 46 72 81	mairie@arvieux.fr	21050007000011	
 mairie:bce5bf1d-6f60-4a5d-8f29-f0c65414110d	mairie	Mairie de La Chapelle-en-Valgaudémar		62 rue Clémence-d'Ambel	05800	La Chapelle-en-Valgaudémar	44.82065	6.21914	04 92 55 23 17	la.chapelle.en.valgaudemar@wanadoo.fr	21050064100019	
 mairie:c4ca76a6-63b4-441e-9b5b-aedd32105eb8	mairie	Mairie de La Saulce		1 avenue de Marseille	05110	La Saulce	44.42512	6.00796	04 92 54 20 13	mairie@lasaulce.fr	21050162300016	
 mairie:c60e810b-0b5d-47d2-972a-e52864263323	mairie	Mairie de Clamensane		Place de la Mairie	04250	Clamensane	44.32170	6.06891	04 92 68 30 93	clamensane-mairie@orange.fr	21040057800014	
-mairie:cd8b30e6-6563-4930-acb5-e9c9956cb9e8	mairie	Mairie de Abriès-Ristolas		1 place des Halles	05460	Abriès-Ristolas	44.79395	6.92621	04 92 46 71 03	mairie@abries-ristolas.fr	20008351700017	
+mairie:cd8b30e6-6563-4930-acb5-e9c9956cb9e8	mairie	Mairie d'Abriès-Ristolas		1 place des Halles	05460	Abriès-Ristolas	44.79395	6.92621	04 92 46 71 03	mairie@abries-ristolas.fr	20008351700017	
 mairie:ce0c9695-3d30-42a0-b0db-0a6344216e34	mairie	Mairie de Risoul		10 impasse de la Mairie	05600	Risoul	44.64965	6.63777	04 92 45 01 07	accueil@mairiederisoul.com	21050119300010	
-mairie:ce0db4bd-bca8-470a-9ec2-60912f60f550	mairie	Mairie de Aubessagne		8 chemin Derrière-le-Serre	05800	Aubessagne	44.75621	6.00688	04 92 55 22 43	mairie@aubessagne.fr	20007711300013	
+mairie:ce0db4bd-bca8-470a-9ec2-60912f60f550	mairie	Mairie d'Aubessagne		8 chemin Derrière-le-Serre	05800	Aubessagne	44.75621	6.00688	04 92 55 22 43	mairie@aubessagne.fr	20007711300013	
 mairie:d18e0742-59a0-465d-9070-966848471a06	mairie	Mairie de La Roche-de-Rame		5 chemin de la Mairie	05310	La Roche-de-Rame	44.74987	6.57998	04 92 20 90 10	mairie@larochederame.fr	21050122700016	
 mairie:d21f24cf-40ea-4c12-b5d3-97a6fc986799	mairie	Mairie de Buissard		1300 départementale-15	05500	Buissard	44.65709	6.14487	04 92 50 42 28	mairie.buissard05@orange.fr	21050025200015	
 mairie:d271b9d7-3c77-4503-a941-7a80202d9d70	mairie	Mairie de Mont-Dauphin		5 place Marquis de Larray	05600	Mont-Dauphin	44.66943	6.62578	04 92 45 18 34	secretariatmairie@montdauphin-vauban.fr	21050082300013	
 mairie:d2e777d7-2ebb-4d07-b475-051293d03dc6	mairie	Mairie de Laye		9 hameau de Brutinel	05500	Laye	44.66065	6.08433	04 92 50 08 95	communedelaye@wanadoo.fr	21050072400013	
 mairie:d31f4ba8-4c11-46a9-ace3-5658df38b370	mairie	Mairie de Péone		26 place Thomas-Guérin	06470	Péone	44.11637	6.90669	04 93 02 59 89	maire-peone@valberg.com	21060094600011	
 mairie:d38b0fe9-8810-4f3c-b43b-ade9dc87a0d6	mairie	Mairie de Thorame-Haute		12 route du lac	04170	Thorame-Haute	44.09672	6.55471	04 92 83 90 86	mairie.thoramehaute@orange.fr	21040219400018	
-mairie:d4a0aeeb-7e25-4e36-92e7-cfcf3b1599c4	mairie	Mairie de Uvernet-Fours		Place de la Mairie	04400	Uvernet-Fours	44.35913	6.62755	04 92 80 80 00	accueil@uvernet-fours.fr	21040226900018	
+mairie:d4a0aeeb-7e25-4e36-92e7-cfcf3b1599c4	mairie	Mairie d'Uvernet-Fours		Place de la Mairie	04400	Uvernet-Fours	44.35913	6.62755	04 92 80 80 00	accueil@uvernet-fours.fr	21040226900018	
 mairie:d4f958d1-2770-49e8-a4f8-cccb7ffacdd4	mairie	Mairie du Caire		1615 route de Sisteron	04250	Le Caire	44.36886	6.05929	04 92 68 35 29	mairie.lecaire@wanadoo.fr	21040037000016	
 mairie:d575ea7e-56fb-4d9a-85fb-62275079d7a8	mairie	Mairie de Montgardin		4 Place Roger-Mamo	05230	Montgardin	44.55001	6.24025	04 92 50 37 81	mairiemontgardin@free.fr	21050084900018	
 mairie:d82938ea-003a-4769-bff8-2716154e7779	mairie	Mairie de Crévoux		42 place du Village	05200	Crévoux	44.54800	6.60796	04 92 43 18 11	mairie@crevoux.fr	21050044300010	
@@ -361,11 +361,11 @@ mairie:eb2a1bba-ebe6-4011-aaba-84427e40b722	mairie	Mairie de Théus		75 route du
 mairie:eda6f9ee-c427-4d85-a052-4e114fd23808	mairie	Mairie de Gigors		1 rue de la Mairie	04250	Gigors	44.41897	6.15970	09 52 34 57 64	mairie.gigors@free.fr	21040093300011	
 mairie:ef4712e6-7761-42fa-89e8-7ad7e6201bf1	mairie	Mairie de La Rochette		4 place de la mairie	05000	La Rochette	44.59376	6.15153	04 92 52 37 59	mairie@larochette05.fr	21050124300013	
 mairie:ef7fe42d-9820-4291-a707-1e8c08b1a559	mairie	Mairie de Champcella		23 rue du Pied-de-Ville	05310	Champcella	44.72297	6.57168	04 92 20 93 75	mairie@champcella.fr	21050031000011	
-mairie:f023c75b-b24a-46d4-91e8-afd66ef53273	mairie	Mairie de Enchastrayes		797 route d'Enchastrayes	04400	Enchastrayes	44.36954	6.69109	04 92 81 25 38	mairie.enchastrayes@orange.fr	21040073500010	
-mairie:f08fa906-ebf2-47a4-a8f6-1f7266882886	mairie	Mairie de Auzet		229 route du serre	04140	Auzet	44.29583	6.31780	04 92 35 20 39	contact@auzet.fr	21040017200016	
+mairie:f023c75b-b24a-46d4-91e8-afd66ef53273	mairie	Mairie d'Enchastrayes		797 route d'Enchastrayes	04400	Enchastrayes	44.36954	6.69109	04 92 81 25 38	mairie.enchastrayes@orange.fr	21040073500010	
+mairie:f08fa906-ebf2-47a4-a8f6-1f7266882886	mairie	Mairie d'Auzet		229 route du serre	04140	Auzet	44.29583	6.31780	04 92 35 20 39	contact@auzet.fr	21040017200016	
 mairie:f1842c4f-0b55-4d05-8ab3-da4262236d9a	mairie	Mairie de Montgenèvre		80 place du Chalvet	05100	Montgenèvre	44.93315	6.72715	04 92 21 92 88	mairie@montgenevre.com	21050085600179	
 mairie:f2baddcf-32c9-4523-8c76-a840337eaaaf	mairie	Mairie de Volonne		1 place Charles-de-Gaulle	04290	Volonne	44.11110	6.01369	04 92 64 07 57	mairie.volonne@mairie-volonne.eu	21040244200011	
-mairie:f3e7c488-27a3-4d45-a6b3-818a2d4344ca	mairie	Mairie de Aiglun		8 place de la Mairie	04510	Aiglun	44.05070	6.14497	04 92 34 62 37	mairie@commune-aiglun04.fr	21040001600015	
+mairie:f3e7c488-27a3-4d45-a6b3-818a2d4344ca	mairie	Mairie d'Aiglun		8 place de la Mairie	04510	Aiglun	44.05070	6.14497	04 92 34 62 37	mairie@commune-aiglun04.fr	21040001600015	
 mairie:f43e89dd-9c2c-4a6b-ab0d-3ea226ab346e	mairie	Mairie de La Salle-les-Alpes		15 rue de la Guisane	05240	La Salle-les-Alpes	44.94410	6.56640	04 92 25 54 00	secretariatgeneral@lasallelesalpes.fr	21050161500012	
 mairie:f4714156-4ce2-48a5-bb70-98ca661fa8a5	mairie	Mairie de Rabou		31 route de Rabou	05400	Rabou	44.59011	6.00508	04 92 57 92 16	mairie.rabou@ccbd.fr	21050112800016	
 mairie:f53e6a50-e4ad-471d-b76d-6ad14384b31b	mairie	Mairie du Fugeret		Place de la Mairie	04240	Le Fugeret	44.00356	6.64125	04 92 83 20 16	le.fugeret.mairie@wanadoo.fr	21040090900011	
@@ -376,172 +376,172 @@ mairie:faaf2e44-92ea-4856-a5c5-99ac64919590	mairie	Mairie de Chabottes		80 route
 mairie:fba93609-a317-4f20-bcd0-58ed845219af	mairie	Mairie du Sauze-du-Lac		321 rue Principale	05160	Le Sauze-du-Lac	44.47819	6.31477	04 92 44 25 34	mairie@lesauzedulac.fr	21050163100019	
 mairie:fd28e6ec-5995-4c58-bb21-9639361e6de2	mairie	Mairie de Baratier		12 place du Village	05200	Baratier	44.53888	6.49550	04 92 43 25 86	mairie@baratier.net	21050012000014	
 mairie:feb6fdf1-cc83-4635-bf36-4ff90d21a24a	mairie	Mairie de Champoléon		83 rue Pierre-Mélet	05260	Champoléon	44.72058	6.25956	04 92 55 90 32	contact@mairiedechampoleon.fr	21050032800013	
-uai:0040057R	ecole	Ecole primaire d'Aiglun		2 RUE DES PITCHOUNETS	04510	Aiglun	44.05090	6.14298	04 92 34 61 57	ce.0040057R@ac-aix-marseille.fr		
-uai:0040059T	ecole	Ecole primaire d'Allos		LE VILLAGE	04260	Allos	44.24109	6.62939	04 92 83 08 21	ce.0040059T@ac-aix-marseille.fr		
-uai:0040068C	ecole	ECOLE ELEMENTAIRE PUBLIQUE DES TROIS FRERES ARNAUD		9 avenue des Trois Frères Arnaud	04400	Barcelonnette	44.38647	6.64915	04 92 81 03 30	ce.0040068C@ac-aix-marseille.fr		
-uai:0040070E	ecole	Ecole maternelle de Barcelonnette		3 avenue de Nice	04400	Barcelonnette	44.38521	6.64988	04 92 81 07 35	ce.0040070E@ac-aix-marseille.fr		
-uai:0040071F	ecole	Ecole primaire de Barles		LE VILLAGE	04140	Barles	44.26325	6.26840	09 79 25 72 34	ce.0040071F@ac-aix-marseille.fr		
-uai:0040072G	ecole	ECOLE ELEMENTAIRE BARRAS		LE VILLAGE	04380	Barras	44.10506	6.11377	04 92 34 73 06	ce.0040072G@ac-aix-marseille.fr		
-uai:0040085W	ecole	Ecole primaire d'UBAYE SERRE PONCON		LE VILLAGE	04340	Ubaye-Serre-Ponçon	44.44719	6.38045	04 92 85 54 92	ce.0040085W@ac-aix-marseille.fr		
+uai:0040057R	ecole	École primaire d'Aiglun		2 RUE DES PITCHOUNETS	04510	Aiglun	44.05090	6.14298	04 92 34 61 57	ce.0040057R@ac-aix-marseille.fr		
+uai:0040059T	ecole	École primaire d'Allos		LE VILLAGE	04260	Allos	44.24109	6.62939	04 92 83 08 21	ce.0040059T@ac-aix-marseille.fr		
+uai:0040068C	ecole	École Élémentaire Publique DES Trois Freres Arnaud		9 avenue des Trois Frères Arnaud	04400	Barcelonnette	44.38647	6.64915	04 92 81 03 30	ce.0040068C@ac-aix-marseille.fr		
+uai:0040070E	ecole	École maternelle de Barcelonnette		3 avenue de Nice	04400	Barcelonnette	44.38521	6.64988	04 92 81 07 35	ce.0040070E@ac-aix-marseille.fr		
+uai:0040071F	ecole	École primaire de Barles		LE VILLAGE	04140	Barles	44.26325	6.26840	09 79 25 72 34	ce.0040071F@ac-aix-marseille.fr		
+uai:0040072G	ecole	École Élémentaire Barras		LE VILLAGE	04380	Barras	44.10506	6.11377	04 92 34 73 06	ce.0040072G@ac-aix-marseille.fr		
+uai:0040085W	ecole	École primaire d'Ubaye Serre Poncon		LE VILLAGE	04340	Ubaye-Serre-Ponçon	44.44719	6.38045	04 92 85 54 92	ce.0040085W@ac-aix-marseille.fr		
 uai:0040088Z	ecole	E.P.PU Groupe scolaire Marcel Roux		Quartier L''ARZIERAS	04420	Le Brusquet	44.16261	6.31405	04 92 35 69 09	ce.0040088Z@ac-aix-marseille.fr		
-uai:0040095G	ecole	Ecole primaire LE CHAFFAUT ST JURSON		Rue de la Mairie	04510	Le Chaffaut-Saint-Jurson	44.03797	6.15074	04 92 34 73 74	ce.0040095G@ac-aix-marseille.fr		
-uai:0040096H	ecole	Ecole primaire Pierre Gassendi		LE VILLAGE	04660	Champtercier	44.09440	6.16172	04 92 31 45 30	ce.0040096H@ac-aix-marseille.fr		
-uai:0040101N	ecole	Ecole maternelle Edouard MANCEAU		1247 rue des Ecoles	04160	Château-Arnoux-Saint-Auban	44.10217	6.00641	04 92 64 02 42	ce.0040101N@ac-aix-marseille.fr		
-uai:0040108W	ecole	Ecole élémentaire CLAMENSANE		Place de la Mairie	04250	Clamensane	44.32306	6.06973	04 92 68 41 88	ce.0040108W@ac-aix-marseille.fr		
-uai:0040111Z	ecole	Ecole primaire COLMARS LES ALPES		Chemin Cascade de la Lance	04370	Colmars	44.18008	6.62814	04 92 83 42 68	ce.0040111Z@ac-aix-marseille.fr		
-uai:0040117F	ecole	Ecole primaire PAUL MARTIN		8 avenue Paul Martin	04000	Digne-les-Bains	44.09514	6.23771	04 92 31 18 76	ce.0040117F@ac-aix-marseille.fr		
-uai:0040121K	ecole	Ecole primaire J.REINACH		Avenue Joseph Reinach	04000	Digne-les-Bains	44.09492	6.23339	04 92 31 01 92	ce.0040121K@ac-aix-marseille.fr		
-uai:0040126R	ecole	Ecole primaire LES AUGIERS		LES AUGIERS	04000	Digne-les-Bains	44.08136	6.17531	04 92 31 32 05	ce.0040126R@ac-aix-marseille.fr		
-uai:0040129U	ecole	Ecole primaire BEAUSOLEIL		6 chemin des Ajoncs Beausoleil	04000	Digne-les-Bains	44.08919	6.21620	04 92 31 19 22	ce.0040129U@ac-aix-marseille.fr		
-uai:0040131W	ecole	Ecole primaire GAUBERT		Gaubert	04000	Digne-les-Bains	44.06063	6.19764	04 92 31 24 28	ce.0040131W@ac-aix-marseille.fr		
-uai:0040133Y	ecole	Ecole primaire  Félix Esclangon - LA SEBE		28 avenue Henri Jaubert la Sebe	04000	Digne-les-Bains	44.08643	6.22350	04 92 31 27 74	ce.0040133Y@ac-aix-marseille.fr		
-uai:0040138D	ecole	Ecole primaire LES SIEYES		LES SIEYES	04000	Digne-les-Bains	44.08342	6.20180	04 92 31 01 71	ce.0040138D@ac-aix-marseille.fr		
-uai:0040143J	ecole	Ecole primaire d'ENCHASTRAYES		Sauze	04400	Enchastrayes	44.37372	6.68080	04 92 81 10 19	ce.0040143J@ac-aix-marseille.fr		
-uai:0040153V	ecole	Ecole primaire de L'ESCALE		Rue du Professeur Francis Arnaud	04160	L'Escale	44.08480	6.02504	04 92 64 18 87	ce.0040153V@ac-aix-marseille.fr		
-uai:0040159B	ecole	Ecole primaire privée Saint Joseph		5 place Aimé Gassier	04400	Barcelonnette	44.38573	6.65199	04 92 81 07 91	ce.0040159B@ac-aix-marseille.fr		
-uai:0040166J	ecole	Ecole primaire privée catholique Sacré coeur		2 avenue des Thermes	04000	Digne-les-Bains	44.09096	6.24175	04 92 30 58 60	ce.0040166J@ac-aix-marseille.fr		
-uai:0040172R	ecole	Ecole primaire de JAUSIERS		9 RUE DES ECOLES	04850	Jausiers	44.41859	6.73645	04 92 84 62 97	ce.0040172R@ac-aix-marseille.fr		
-uai:0040184D	ecole	Ecole maternelle publique LA JAVIE		Place de la Mairie	04420	La Javie	44.17456	6.34986	04 92 34 91 81	ce.0040184D@ac-aix-marseille.fr		
-uai:0040191L	ecole	Ecole élémentaire MALIJAI		Place Jules Ferry	04350	Malijai	44.04522	6.03232	04 92 34 02 81	ce.0040191L@ac-aix-marseille.fr		
-uai:0040192M	ecole	Ecole maternelle MALIJAI		Place Jules Ferry	04350	Malijai	44.04458	6.03295	04 92 34 08 32	ce.0040192M@ac-aix-marseille.fr		
-uai:0040193N	ecole	Ecole primaire MALLEMOISSON		208 chemin de l'Ecole	04510	Mallemoisson	44.04229	6.12396	04 92 34 66 71	ce.0040193N@ac-aix-marseille.fr		
-uai:0040215M	ecole	Ecole primaire MIRABEAU		Les Barbarins	04510	Mirabeau	44.06271	6.09215	04 92 34 72 85	ce.0040215M@ac-aix-marseille.fr		
-uai:0040220T	ecole	Ecole primaire SAINT-JEAN		Col Saint Jean	04140	Montclar	44.41212	6.35129	04 92 30 92 08	ce.0040220T@ac-aix-marseille.fr		
-uai:0040226Z	ecole	Ecole primaire LA MOTTE DU CAIRE		Prés Longs	04250	La Motte-du-Caire	44.34350	6.03045	04 92 68 30 35	ce.0040226Z@ac-aix-marseille.fr		
-uai:0040248Y	ecole	Ecole élémentaire PIEGUT		Place de l'Aire	05130	Piégut	44.45169	6.12862	04 92 54 03 29	ce.0040248Y@ac-aix-marseille.fr		
-uai:0040258J	ecole	Ecole primaire RPI		RIOCLAR	04340	Méolans-Revel	44.41052	6.52697	04 92 81 90 39	ce.0040258J@ac-aix-marseille.fr		
-uai:0040281J	ecole	Ecole primaire EMILE SIGNORET		LE VILLAGE	04530	Saint-Paul-sur-Ubaye	44.51572	6.75308	04 92 84 33 59	ce.0040281J@ac-aix-marseille.fr		
-uai:0040283L	ecole	Ecole primaire ST PONS		LE VILLAGE	04400	Saint-Pons	44.39236	6.62754	04 92 81 26 34	ce.0040283L@ac-aix-marseille.fr		
-uai:0040289T	ecole	ECOLE ELEMENTAIRE PUBLIQUE LE LAUTHARET		LE LAUTARET	04340	Ubaye-Serre-Ponçon	44.44266	6.35323	04 92 85 55 63	ce.0040289T@ac-aix-marseille.fr		
-uai:0040295Z	ecole	Ecole élémentaire SELONNET		Place du Village	04140	Selonnet	44.37060	6.31197	04 92 35 19 41	ce.0040295Z@ac-aix-marseille.fr		
-uai:0040318Z	ecole	Ecole primaire THOARD		Chemin de Siron	04380	Thoard	44.15006	6.14938	04 92 34 66 22	ce.0040318Z@ac-aix-marseille.fr		
-uai:0040320B	ecole	Ecole primaire FERNAND GILLY (LES THUILES)		Place Fernand Gilly	04400	Les Thuiles	44.39383	6.57272	04 92 81 91 59	ce.0040320B@ac-aix-marseille.fr		
-uai:0040322D	ecole	Ecole primaire TURRIERS		Lotissement Pré Domenge	04250	Turriers	44.39981	6.17075	04 92 55 17 76	ce.0040322D@ac-aix-marseille.fr		
-uai:0040325G	ecole	Ecole primaire MOLANES		PRALOUP 1500	04400	Uvernet-Fours	44.36128	6.61554	04 92 84 14 53	ce.0040325G@ac-aix-marseille.fr		
-uai:0040334S	ecole	Ecole maternelle LES TOURNIAIRES (VENTEROL)		LES GAILLACHES	05130	Venterol	44.46871	6.09836	04 92 54 32 19	ce.0040334S@ac-aix-marseille.fr		
-uai:0040341Z	ecole	ECOLE ELEMENTAIRE PUBLIQUE POLE ENFANT DE VOLONNE		2 place du Pôle Enfance	04290	Volonne	44.11103	6.01288	04 92 64 08 19	ce.0040341Z@ac-aix-marseille.fr		
-uai:0040342A	ecole	Ecole maternelle COURS JACQUES PAULON		32 route de l'Escale	04290	Volonne	44.11084	6.01265	04 92 64 33 31	ce.0040342A@ac-aix-marseille.fr		
-uai:0040346E	ecole	Ecole primaire LE PIGEONNIER		14 avenue des Thermes Le Pigeonnier	04000	Digne-les-Bains	44.08967	6.24781	04 92 31 17 25	ce.0040346E@ac-aix-marseille.fr		
-uai:0040353M	ecole	Ecole Primaire Publique Christine Granville		2 avenue Maréchal Juin	04000	Digne-les-Bains	44.08520	6.22671	04 92 91 17 26	ce.0040353M@ac-aix-marseille.fr		
-uai:0040356R	ecole	Ecole Elémentaire Publique SEYNE LES ALPES		94 Grand Rue	04140	Seyne	44.35075	6.35377	04 92 35 39 97	ce.0040356R@ac-aix-marseille.fr		
-uai:0040366B	ecole	Ecole primaire LES ARCHES		1 rue Louise Espié	04000	Digne-les-Bains	44.10280	6.23238	04 92 31 13 89	ce.0040366B@ac-aix-marseille.fr		
-uai:0040391D	ecole	Ecole primaire THORAME HAUTE		LE VILLAGE	04170	Thorame-Haute	44.09655	6.55481	04 92 83 93 43	ce.0040391D@ac-aix-marseille.fr		
-uai:0040394G	ecole	Ecole maternelle Jean Proal		72 rue du Marcheyer	04140	Seyne	44.35148	6.35629	04 92 35 00 86	ce.0040394G@ac-aix-marseille.fr		
-uai:0040400N	ecole	Ecole elementaire Elise et C lestin Freinet		41 rue Victorin Maurel	04160	Château-Arnoux-Saint-Auban	44.09369	6.00732	04 92 64 02 41	ce.0040400N@ac-aix-marseille.fr		
-uai:0040401P	ecole	Ecole primaire Paul Langevin		Quartier les Lauzières	04160	Château-Arnoux-Saint-Auban	44.08270	6.00286	04 92 64 13 81	ce.0040401P@ac-aix-marseille.fr		
-uai:0040433Z	ecole	Ecole primaire LE MOULIN		Quartier Tivoli	04000	Digne-les-Bains	44.08295	6.21531	04 92 31 55 61	ce.0040433Z@ac-aix-marseille.fr		
-uai:0040441H	ecole	Ecole primaire LA CINE (CLUMANC)		La Cine	04330	Clumanc	44.02349	6.38336	04 92 34 27 19	ce.0040441H@ac-aix-marseille.fr		
-uai:0040497U	ecole	Ecole primaire CURBANS		Complexe Communal	05110	Curbans	44.42751	6.03576	04 92 54 24 09	ce.0040497U@ac-aix-marseille.fr		
-uai:0050052E	ecole	Ecole primaire publique des Lucioles		115 montée de l'Eglise	05260	Saint-Michel-de-Chaillol	44.67090	6.17141	04 92 50 16 32	ce.0050052E@ac-aix-marseille.fr		
-uai:0050057K	ecole	ECOLE ELEMENTAIRE PUBLIQUE ST VERAN		Route	05350	Saint-Véran	44.70083	6.86856	04 92 45 85 60	ce.0050057K@ac-aix-marseille.fr		
-uai:0050066V	ecole	Ecole élémentaire THEUS		1  LIEU-DIT LES GRAVES	05190	Théus	44.47559	6.18936	04 92 54 62 53	ce.0050066V@ac-aix-marseille.fr		
-uai:0050070Z	ecole	Ecole élémentaire VAL DES PRES		LEBOURG	05100	Val-des-Prés	44.94964	6.67836	04 92 20 38 92	ce.0050070Z@ac-aix-marseille.fr		
-uai:0050072B	ecole	ECOLE ELEMENTAIRE VALLOUISE		Vallouise	05290	Vallouise-Pelvoux	44.84574	6.49001	04 92 23 35 36	ce.0050072B@ac-aix-marseille.fr		
-uai:0050075E	ecole	Ecole élémentaire VALSERRES		1  RUE	05130	Valserres	44.48699	6.12575	04 92 54 30 12	ce.0050075E@ac-aix-marseille.fr		
-uai:0050076F	ecole	Ecole primaire de Vars		5 rue SAGNE FOURNE	05560	Vars	44.60222	6.69439	04 92 46 57 57	ce.0050076F@ac-aix-marseille.fr		
-uai:0050082M	ecole	Ecole primaire LES VIGNEAUX		LEBOURG	05120	Les Vigneaux	44.82365	6.54176	04 92 23 17 40	ce.0050082M@ac-aix-marseille.fr		
-uai:0050089V	ecole	Ecole primaire BARATIER - St SAUVEUR		0  BOURG	05200	Baratier	44.53834	6.49300	04 92 43 50 27	ce.0050089V@ac-aix-marseille.fr		
-uai:0050090W	ecole	Ecole primaire LA BATIE NEUVE		0  BOURG	05230	La Bâtie-Neuve	44.56614	6.19483	04 92 50 29 76	ce.0050090W@ac-aix-marseille.fr		
-uai:0050091X	ecole	Ecole primaire Forville		2 rue de forville	05100	Briançon	44.91207	6.62257	04 92 21 04 30	ce.0050091X@ac-aix-marseille.fr		
-uai:0050092Y	ecole	Ecole primaire AUBESSAGNE		92 avenue principale	05800	Aubessagne	44.75541	6.00739	04 92 55 26 93	ce.0050092Y@ac-aix-marseille.fr		
-uai:0050093Z	ecole	Ecole primaire CROTS		0  BOURG	05200	Crots	44.53385	6.46865	04 92 43 30 72	ce.0050093Z@ac-aix-marseille.fr		
-uai:0050095B	ecole	Ecole primaire Le Claps		220 rue des Ecoles	05190	Espinasses	44.46749	6.22961	04 92 54 51 28	ce.0050095B@ac-aix-marseille.fr		
-uai:0050096C	ecole	Ecole primaire Les Eyssagnières		19 route des Eyssagnières	05000	Gap	44.55324	6.05501	04 92 52 04 30	ce.0050096C@ac-aix-marseille.fr		
-uai:0050097D	ecole	Ecole primaire MONETIER LES BAINS		LEBOURG	05220	Le Monêtier-les-Bains	44.97625	6.50783	04 92 24 51 31	ce.0050097D@ac-aix-marseille.fr		
-uai:0050099F	ecole	Ecole primaire REMOLLON		0  BOURG	05190	Remollon	44.46773	6.16500	04 92 54 60 01	ce.0050099F@ac-aix-marseille.fr		
-uai:0050101H	ecole	Ecole primaire A ROCHE DE RAME		132 chemin des Gourgs	05310	La Roche-de-Rame	44.75339	6.57788	04 92 20 90 55	ce.0050101H@ac-aix-marseille.fr		
-uai:0050103K	ecole	Ecole primaire SAINT-CHAFFREY		Route du Pont Lévis	05330	Saint-Chaffrey	44.92429	6.60874	04 92 24 04 99	ce.0050103K@ac-aix-marseille.fr		
-uai:0050104L	ecole	Ecole primaire SAINT-FIRMIN		110 rue Pierre Mondon	05800	Saint-Firmin	44.78144	6.02604	04 92 55 21 85	ce.0050104L@ac-aix-marseille.fr		
-uai:0050105M	ecole	Ecole primaire Pont du Fossé		0  BOURG	05260	Saint-Jean-Saint-Nicolas	44.66848	6.23138	04 92 55 90 30	ce.0050105M@ac-aix-marseille.fr		
-uai:0050106N	ecole	Ecole élémentaire ST JULIEN EN CHAMPSAUR		1 place de l'école	05500	Saint-Julien-en-Champsaur	44.65962	6.12909	06 40 86 63 73	ce.0050106N@ac-aix-marseille.fr		
-uai:0050107P	ecole	Ecole primaire LA SALLE LES ALPES		LEBOURG	05240	La Salle-les-Alpes	44.94482	6.57263	04 92 24 74 69	ce.0050107P@ac-aix-marseille.fr		
-uai:0050125J	ecole	Ecole maternelle L'Eglise		LEBOURG	05120	L'Argentière-la-Bessée	44.78641	6.55046	04 92 23 03 20	ce.0050125J@ac-aix-marseille.fr		
-uai:0050126K	ecole	Ecole primaire de l'Izoard		3824 route de l'Izoard	05350	Arvieux	44.76872	6.73814	04 92 46 79 80	ce.0050126K@ac-aix-marseille.fr		
-uai:0050127L	ecole	Ecole élémentaire BRIANCON SAINT-BLAISE		LEBOURG	05100	Briançon	44.87667	6.61307	04 92 21 06 85	ce.0050127L@ac-aix-marseille.fr		
-uai:0050128M	ecole	Ecole primaire CHATEAUROUX		Centre	05380	Châteauroux-les-Alpes	44.61241	6.52244	04 92 43 33 67	ce.0050128M@ac-aix-marseille.fr		
-uai:0050129N	ecole	Ecole primaire Eyglier la Gare		LEBOURG	05600	Eygliers	44.67921	6.62205	07 64 78 44 87	ce.0050129N@ac-aix-marseille.fr		
-uai:0050131R	ecole	Ecole primaire LES BARRAQUES (LA FARE EN CHAMPSAUR)		0  BOURG	05500	La Fare-en-Champsaur	44.67711	6.06924	04 92 23 48 53	ce.0050131R@ac-aix-marseille.fr		
-uai:0050132S	ecole	Ecole élémentaire LA FREISSINOUSE		0  BOURG	05000	La Freissinouse	44.53552	6.01007	04 92 57 85 02	ce.0050132S@ac-aix-marseille.fr		
-uai:0050133T	ecole	Ecole primaire Raymond Chappa		LES FAUVINS	05000	Gap	44.56281	6.11594	04 92 51 18 61	ce.0050133T@ac-aix-marseille.fr		
-uai:0050134U	ecole	Ecole élémentaire de Fontreyne		Rue des Boutons d'Or	05000	Gap	44.54735	6.06027	04 92 51 01 97	ce.0050134U@ac-aix-marseille.fr		
-uai:0050135V	ecole	Ecole primaire Beauregard		48 route de Sainte Marguerite	05000	Gap	44.54784	6.07531	04 92 51 13 99	ce.0050135V@ac-aix-marseille.fr		
-uai:0050137X	ecole	ECOLE ELEMENTAIRE LE SIMOUST		LEBOURG	05600	Guillestre	44.66159	6.65057	04 92 45 03 72	ce.0050137X@ac-aix-marseille.fr		
-uai:0050140A	ecole	Ecole primaire MONTGENEVRE MARIUS FAURE		Rue des Ecoles	05100	Montgenèvre	44.93205	6.72390	04 92 21 92 03	ce.0050140A@ac-aix-marseille.fr		
-uai:0050141B	ecole	Ecole primaire Le Brezounet		LEBOURG	05600	Risoul	44.64832	6.63677	04 92 45 14 82	ce.0050141B@ac-aix-marseille.fr		
-uai:0050144E	ecole	Ecole primaire Romette		Rue du Mesnil	05000	Gap	44.58209	6.10609	04 92 51 51 53	ce.0050144E@ac-aix-marseille.fr		
-uai:0050145F	ecole	Ecole primaire ST BONNET EN CHAMPSAUR		5 rue de l'Enclos	05500	Saint-Bonnet-en-Champsaur	44.68102	6.07747	04 92 50 01 13	ce.0050145F@ac-aix-marseille.fr		
-uai:0050147H	ecole	Ecole primaire Frédéric CHOPIN		LEBOURG	05600	Saint-Crépin	44.70676	6.60715	04 92 45 22 82	ce.0050147H@ac-aix-marseille.fr		
-uai:0050150L	ecole	Ecole maternelle Plan d'Ergue		LEBOURG	05120	L'Argentière-la-Bessée	44.79821	6.55695	04 92 23 13 95	ce.0050150L@ac-aix-marseille.fr		
-uai:0050151M	ecole	Ecole maternelle Sainte-Catherine		LEBOURG	05100	Briançon	44.89562	6.63529	04 92 21 17 98	ce.0050151M@ac-aix-marseille.fr		
-uai:0050152N	ecole	Ecole maternelle Les Artaillauds		Chemin Vieux	05100	Briançon	44.89833	6.64111	04 92 21 08 67	ce.0050152N@ac-aix-marseille.fr		
-uai:0050158V	ecole	Ecole maternelle Fontreyne		Rue des Boutons d'Or	05000	Gap	44.54694	6.06086	04 92 51 01 97	ce.0050158V@ac-aix-marseille.fr		
-uai:0050159W	ecole	Ecole maternelle GUILLESTRE DES CASCATELLES		LEBOURG	05600	Guillestre	44.66109	6.64936	04 92 45 16 12	ce.0050159W@ac-aix-marseille.fr		
-uai:0050164B	ecole	Ecole élémentaire Paul Cézanne		1 place du Foyer	05200	Embrun	44.56628	6.49592	04 92 43 15 03	ce.0050164B@ac-aix-marseille.fr		
-uai:0050166D	ecole	Ecole primaire La Pépinière		Boulevard Pierre et Marie Curie	05000	Gap	44.56152	6.08416	04 92 51 23 07	ce.0050166D@ac-aix-marseille.fr		
-uai:0050169G	ecole	Ecole primaire Pasteur		2 bis bd Bellevue	05000	Gap	44.55961	6.07820	04 92 51 25 62	ce.0050169G@ac-aix-marseille.fr		
-uai:0050174M	ecole	Ecole primaire Pasteur		1 boulevard Pasteur	05200	Embrun	44.56345	6.49228	04 92 43 19 45	ce.0050174M@ac-aix-marseille.fr		
-uai:0050176P	ecole	Ecole primaire Porte-Colombe		2 avenue Jean Jaurès	05000	Gap	44.55610	6.07600	04 92 51 39 62	ce.0050176P@ac-aix-marseille.fr		
-uai:0050177R	ecole	Ecole primaire La Gare		7 rue de Bonne	05000	Gap	44.56352	6.08287	04 92 51 22 35	ce.0050177R@ac-aix-marseille.fr		
-uai:0050205W	ecole	Ecole primaire MOLINES EN QUEYRAS		265 rue du Serre	05350	Molines-en-Queyras	44.73065	6.84316	04 92 45 85 42	ce.0050205W@ac-aix-marseille.fr		
-uai:0050211C	ecole	Ecole primaire La Plaine		Village	05230	Montgardin	44.54995	6.24172	04 92 50 90 07	ce.0050211C@ac-aix-marseille.fr		
-uai:0050220M	ecole	Ecole primaire NEFFES		Centre	05000	Neffes	44.50425	6.02206	04 92 57 17 17	ce.0050220M@ac-aix-marseille.fr		
-uai:0050225T	ecole	Ecole primaire ORCIERES		Centre	05170	Orcières	44.68329	6.32454	04 92 46 15 28	ce.0050225T@ac-aix-marseille.fr		
-uai:0050231Z	ecole	Ecole primaire Le Mélezet		Centre	05200	Les Orres	44.51410	6.55104	04 92 44 02 16	ce.0050231Z@ac-aix-marseille.fr		
-uai:0050233B	ecole	Ecole primaire PELLEAUTIER		Centre	05000	Pelleautier	44.51638	6.01839	04 92 57 86 15	ce.0050233B@ac-aix-marseille.fr		
-uai:0050234C	ecole	Ecole maternelle PELVOUX		Quartier Saint Antoine	05340	Vallouise-Pelvoux	44.85466	6.48123	04 92 23 42 31	ce.0050234C@ac-aix-marseille.fr		
-uai:0050238G	ecole	Ecole primaire POLIGNY		0  BOURG	05500	Poligny	44.69172	6.04745	04 92 50 56 21	ce.0050238G@ac-aix-marseille.fr		
-uai:0050244N	ecole	Ecole primaire Le Pinet		LEBOURG	05100	Puy-Saint-Pierre	44.89332	6.61795	04 92 21 19 34	ce.0050244N@ac-aix-marseille.fr		
-uai:0050245P	ecole	Ecole primaire PUY ST VINCENT		Village	05290	Puy-Saint-Vincent	44.83205	6.48443	04 92 23 33 13	ce.0050245P@ac-aix-marseille.fr		
-uai:0050247S	ecole	Ecole primaire RAMBAUD		1  VILLAGE	05000	Rambaud	44.54465	6.13190	04 92 51 41 23	ce.0050247S@ac-aix-marseille.fr		
-uai:0050252X	ecole	Ecole primaire ST LAURENT DU CROS		19 chemin Mille Club	05500	Saint-Laurent-du-Cros	44.64361	6.11399	04 92 50 47 05	ce.0050252X@ac-aix-marseille.fr		
-uai:0050256B	ecole	Ecole primaire  Les prés verts		Les Meyriés	05120	Saint-Martin-de-Queyrières	44.84377	6.58118	04 92 21 34 76	ce.0050256B@ac-aix-marseille.fr		
-uai:0050265L	ecole	Ecole élémentaire ROCHEBRUNE		0  BOURG	05190	Rochebrune	44.45567	6.17785	04 92 54 42 62	ce.0050265L@ac-aix-marseille.fr		
-uai:0050274W	ecole	Ecole primaire ST ANDRE EMBRUN		19 traverse Louise Michel	05200	Saint-André-d'Embrun	44.58649	6.53404	04 92 21 46 35	ce.0050274W@ac-aix-marseille.fr		
-uai:0050303C	ecole	Ecole primaire ABRIES		Chemin de Malrif	05460	Abriès-Ristolas	44.79416	6.92491	04 92 46 76 74	ce.0050303C@ac-aix-marseille.fr		
-uai:0050307G	ecole	Ecole primaire Félix Tonda		50 impasse du Château	05470	Aiguilles	44.78082	6.86604	04 92 46 76 22	ce.0050307G@ac-aix-marseille.fr		
-uai:0050322Y	ecole	Ecole élémentaire LA BATIE VIEILLE		0  BOURG	05000	La Bâtie-Vieille	44.55374	6.16244	04 92 48 54 51	ce.0050322Y@ac-aix-marseille.fr		
-uai:0050335M	ecole	Ecole primaire CEILLAC		LEBOURG	05600	Ceillac	44.66637	6.77743	04 92 45 17 11	ce.0050335M@ac-aix-marseille.fr		
-uai:0050339S	ecole	Ecole primaire JEAN-YVES DUSSERRE		1 route des Ecrins	05260	Chabottes	44.64377	6.17052	04 92 50 42 97	ce.0050339S@ac-aix-marseille.fr		
-uai:0050342V	ecole	ECOLE PRIMAIRE PUBLIQUE CHAMPCELLA		1	05310	Champcella	44.72379	6.57194	04 92 20 93 47	ce.0050342V@ac-aix-marseille.fr		
-uai:0050375F	ecole	Ecole élémentaire FREISSINIERES		LEBOURG	05310	Freissinières	44.75438	6.53752	04 92 20 95 65	ce.0050375F@ac-aix-marseille.fr		
-uai:0050379K	ecole	Ecole primaire Charance		8 chemin du Clos de Charance	05000	Gap	44.56981	6.05706	04 92 51 03 17	ce.0050379K@ac-aix-marseille.fr		
-uai:0050381M	ecole	Ecole primaire Lareton		LES EMEYERES	05000	Gap	44.54598	6.08562	04 92 52 35 17	ce.0050381M@ac-aix-marseille.fr		
-uai:0050386T	ecole	Ecole primaire La Tourronde		LA BASSE TOURRONDE	05000	Gap	44.51311	6.05635	04 92 52 09 41	ce.0050386T@ac-aix-marseille.fr		
-uai:0050397E	ecole	Ecole primaire JARJAYES		Village	05130	Jarjayes	44.50400	6.11063	04 92 54 35 01	ce.0050397E@ac-aix-marseille.fr		
-uai:0050410U	ecole	Ecole primaire ANCELLE		0  BOURG	05260	Ancelle	44.62338	6.20513	04 92 50 87 99	ce.0050410U@ac-aix-marseille.fr		
-uai:0050411V	ecole	Ecole élémentaire Joseph Chabas		Rue Joseph Chabas	05100	Briançon	44.89592	6.63408	04 92 21 34 25	ce.0050411V@ac-aix-marseille.fr		
-uai:0050412W	ecole	Ecole primaire Oronce Fine		Rue Pasteur	05100	Briançon	44.89003	6.63445	04 92 21 21 87	ce.0050412W@ac-aix-marseille.fr		
-uai:0050419D	ecole	Ecole maternelle Le Rochasson		Quartier du Rochasson	05000	Gap	44.56782	6.08219	04 92 51 09 25	ce.0050419D@ac-aix-marseille.fr		
-uai:0050450M	ecole	Ecole élémentaire L'ARGENTIERE LA BESSEE		Rue des Ecoles	05120	L'Argentière-la-Bessée	44.79336	6.56163	04 92 23 16 53	ce.0050450M@ac-aix-marseille.fr		
-uai:0050453R	ecole	Ecole primaire privée Sainte Agnes		2 avenue de Provence	05130	Tallard	44.46096	6.05440	04 92 54 00 74	ce.0050453R@ac-aix-marseille.fr		
-uai:0050454S	ecole	Ecole primaire privée Carlhian Rippert		29 chemin Vieux	05100	Briançon	44.89722	6.64015	04 92 21 02 56	carlhian.rippert05100@gmail.com		
-uai:0050457V	ecole	Ecole primaire privée Sainte Jeanne d'Arc		5 rue David Martin	05000	Gap	44.55914	6.07674	04 92 51 22 64	Direction@ecole-stjeannedarc.fr		
-uai:0050458W	ecole	Ecole primaire privée Saint Coeur		1 place LADOUCETTE	05000	Gap	44.56103	6.08242	04 92 51 20 24	ecolesaintcoeur.gap@free.fr		
-uai:0050459X	ecole	Ecole primaire LA SAULCE		0  BOURG	05110	La Saulce	44.42459	6.00399	04 92 54 23 46	ce.0050459X@ac-aix-marseille.fr		
-uai:0050460Y	ecole	Ecole primaire TALLARD		1 rue de Ségrier	05130	Tallard	44.46434	6.05173	04 92 54 10 71	ce.0050460Y@ac-aix-marseille.fr		
-uai:0050461Z	ecole	Ecole primaire VILLAR ST PANCRACE		LEBOURG	05100	Villar-Saint-Pancrace	44.87476	6.62822	04 92 21 19 28	ce.0050461Z@ac-aix-marseille.fr		
-uai:0050467F	ecole	Ecole primaire Puymaure		16 rue Jean Macé	05000	Gap	44.56057	6.07272	04 92 51 46 33	ce.0050467F@ac-aix-marseille.fr		
-uai:0050481W	ecole	Ecole primaire CHORGES		0  BOURG	05230	Chorges	44.54406	6.27745	06 58 43 09 25	ce.0050481W@ac-aix-marseille.fr		
-uai:0050483Y	ecole	Ecole primaire Pont de Cervières		2 rue Alfred MONDET	05100	Briançon	44.88735	6.62721	04 92 20 38 05	ce.0050483Y@ac-aix-marseille.fr		
-uai:0050493J	ecole	Ecole élémentaire Mi-Chaussée		Avenue de la République	05100	Briançon	44.89750	6.63839	04 92 21 16 75	ce.0050493J@ac-aix-marseille.fr		
-uai:0050521P	ecole	Ecole primaire Bellevue		Route de Molines	05000	Gap	44.56140	6.09465	04 92 51 24 77	ce.0050521P@ac-aix-marseille.fr		
-uai:0050533C	ecole	Ecole maternelle La Soldanelle		1 rue Alexandre Didier	05200	Embrun	44.56591	6.49723	04 92 43 11 29	ce.0050533C@ac-aix-marseille.fr		
-uai:0050536F	ecole	Ecole primaire Le Stade		Rue du Stade	05000	Gap	44.54778	6.07037	04 92 51 18 20	ce.0050536F@ac-aix-marseille.fr		
-uai:0050540K	ecole	Ecole primaire Anselme Gras		Rue des Sagnières	05000	Gap	44.55016	6.06654	04 92 51 37 76	ce.0050540K@ac-aix-marseille.fr		
-uai:0050574X	ecole	Ecole primaire ST ETIENNE LE LAUS		299 rue du Puy Maurel	05130	Saint-Etienne-le-Laus	44.50166	6.16277	04 92 54 32 92	ce.0050574X@ac-aix-marseille.fr		
-uai:0050579C	ecole	Ecole primaire SAVINES LE LAC		Avenue de la combe d'or	05160	Savines-le-Lac	44.52636	6.40338	06 20 65 13 78	ce.0050579C@ac-aix-marseille.fr		
-uai:0050591R	ecole	Ecole primaire PUY ST EUSEBE		1482 route d'EMBRUN	05200	Puy-Saint-Eusèbe	44.56884	6.40231	04 92 43 32 45	ce.0050591R@ac-aix-marseille.fr		
-uai:0050593T	ecole	Ecole primaire Les Rousses		34 montée du Praux	05160	Réallon	44.57800	6.37712	04 92 23 39 76	ce.0050593T@ac-aix-marseille.fr		
-uai:0050595V	ecole	Ecole maternelle Les Alberts		LEBOURG	05100	Montgenèvre	44.93178	6.72287	04 92 20 21 11	ce.0050595V@ac-aix-marseille.fr		
-uai:0050602C	ecole	Ecole  élémentaire Paul-Emile Victor		20 avenue de Bure	05000	Gap	44.56958	6.08656	04 92 51 02 09	ce.0050602C@ac-aix-marseille.fr		
-uai:0050603D	ecole	Ecole maternelle Paul-Emile Victor		Quartier Forest d'Entrais	05000	Gap	44.56961	6.08895	04 92 51 50 99	ce.0050603D@ac-aix-marseille.fr		
-uai:0050634M	ecole	ECOLE PRIMAIRE PRIVEE LA CALANDRETA		87 hameau de Saint-Jean	05000	Gap	44.52798	6.03552	04 92 24 97 62	ce.0050634M@ac-aix-marseille.fr		
-uai:0050650E	ecole	ECOLE PRIMAIRE PUBLIQUE REOTIER - ST CLEMENT SUR DURANCE		1160 route de Réotier	05600	Saint-Clément-sur-Durance	44.65612	6.58412	04 92 45 17 38	ce.0050650E@ac-aix-marseille.fr		
-uai:0050653H	ecole	ECOLE PRIMAIRE PRIVEE SAINTE FAMILLE		6 rue Gallois de Fougières	05000	Gap	44.54750	6.06387		ecole.sainte.famille.gap@gmail.com		
-uai:0060143Y	ecole	Ecole primaire Beuil		Rue Pourchier	06470	Beuil	44.09464	6.98994	04 93 02 31 43	ce.0060143Y@ac-nice.fr		
-uai:0060239C	ecole	Ecole primaire Daluis		VILLAGE	06470	Daluis	44.02666	6.81276	04 93 05 42 67	ce.0060239C@ac-nice.fr		
-uai:0060242F	ecole	Ecole primaire Entraunes		Place Cesar Payan	06470	Entraunes	44.18815	6.74904	04 93 05 54 41	ce.0060242F@ac-nice.fr		
-uai:0060285C	ecole	Ecole primaire Guillaumes		Place de Provence	06470	Guillaumes	44.08959	6.85371	04 93 05 50 87	ce.0060285C@ac-nice.fr		
-uai:0060494E	ecole	Ecole primaire Valberg		Rue de l'Ecole	06470	Péone	44.09674	6.92962	04 93 02 53 69	ce.0060494E@ac-nice.fr		
-uai:0060535Z	ecole	Ecole primaire Saint Etienne de Tinée		Rue de l'école	06660	Saint-Etienne-de-Tinée	44.25566	6.92637	04 93 02 45 20	ce.0060535Z@ac-nice.fr		
-uai:0060536A	ecole	Ecole primaire Brun		5 route de Nabinas	06660	Saint-Etienne-de-Tinée	44.22637	6.92895	04 93 23 05 68	ce.0060536A@ac-nice.fr		
+uai:0040095G	ecole	École primaire LE Chaffaut ST Jurson		Rue de la Mairie	04510	Le Chaffaut-Saint-Jurson	44.03797	6.15074	04 92 34 73 74	ce.0040095G@ac-aix-marseille.fr		
+uai:0040096H	ecole	École primaire Pierre Gassendi		LE VILLAGE	04660	Champtercier	44.09440	6.16172	04 92 31 45 30	ce.0040096H@ac-aix-marseille.fr		
+uai:0040101N	ecole	École maternelle Edouard Manceau		1247 rue des Ecoles	04160	Château-Arnoux-Saint-Auban	44.10217	6.00641	04 92 64 02 42	ce.0040101N@ac-aix-marseille.fr		
+uai:0040108W	ecole	École élémentaire Clamensane		Place de la Mairie	04250	Clamensane	44.32306	6.06973	04 92 68 41 88	ce.0040108W@ac-aix-marseille.fr		
+uai:0040111Z	ecole	École primaire Colmars LES Alpes		Chemin Cascade de la Lance	04370	Colmars	44.18008	6.62814	04 92 83 42 68	ce.0040111Z@ac-aix-marseille.fr		
+uai:0040117F	ecole	École primaire Paul Martin		8 avenue Paul Martin	04000	Digne-les-Bains	44.09514	6.23771	04 92 31 18 76	ce.0040117F@ac-aix-marseille.fr		
+uai:0040121K	ecole	École primaire J.Reinach		Avenue Joseph Reinach	04000	Digne-les-Bains	44.09492	6.23339	04 92 31 01 92	ce.0040121K@ac-aix-marseille.fr		
+uai:0040126R	ecole	École primaire LES Augiers		LES AUGIERS	04000	Digne-les-Bains	44.08136	6.17531	04 92 31 32 05	ce.0040126R@ac-aix-marseille.fr		
+uai:0040129U	ecole	École primaire Beausoleil		6 chemin des Ajoncs Beausoleil	04000	Digne-les-Bains	44.08919	6.21620	04 92 31 19 22	ce.0040129U@ac-aix-marseille.fr		
+uai:0040131W	ecole	École primaire Gaubert		Gaubert	04000	Digne-les-Bains	44.06063	6.19764	04 92 31 24 28	ce.0040131W@ac-aix-marseille.fr		
+uai:0040133Y	ecole	École primaire Félix Esclangon - LA Sebe		28 avenue Henri Jaubert la Sebe	04000	Digne-les-Bains	44.08643	6.22350	04 92 31 27 74	ce.0040133Y@ac-aix-marseille.fr		
+uai:0040138D	ecole	École primaire LES Sieyes		LES SIEYES	04000	Digne-les-Bains	44.08342	6.20180	04 92 31 01 71	ce.0040138D@ac-aix-marseille.fr		
+uai:0040143J	ecole	École primaire d'Enchastrayes		Sauze	04400	Enchastrayes	44.37372	6.68080	04 92 81 10 19	ce.0040143J@ac-aix-marseille.fr		
+uai:0040153V	ecole	École primaire de L'Escale		Rue du Professeur Francis Arnaud	04160	L'Escale	44.08480	6.02504	04 92 64 18 87	ce.0040153V@ac-aix-marseille.fr		
+uai:0040159B	ecole	École primaire privée Saint Joseph		5 place Aimé Gassier	04400	Barcelonnette	44.38573	6.65199	04 92 81 07 91	ce.0040159B@ac-aix-marseille.fr		
+uai:0040166J	ecole	École primaire privée catholique Sacré coeur		2 avenue des Thermes	04000	Digne-les-Bains	44.09096	6.24175	04 92 30 58 60	ce.0040166J@ac-aix-marseille.fr		
+uai:0040172R	ecole	École primaire de Jausiers		9 RUE DES ECOLES	04850	Jausiers	44.41859	6.73645	04 92 84 62 97	ce.0040172R@ac-aix-marseille.fr		
+uai:0040184D	ecole	École maternelle publique LA Javie		Place de la Mairie	04420	La Javie	44.17456	6.34986	04 92 34 91 81	ce.0040184D@ac-aix-marseille.fr		
+uai:0040191L	ecole	École élémentaire Malijai		Place Jules Ferry	04350	Malijai	44.04522	6.03232	04 92 34 02 81	ce.0040191L@ac-aix-marseille.fr		
+uai:0040192M	ecole	École maternelle Malijai		Place Jules Ferry	04350	Malijai	44.04458	6.03295	04 92 34 08 32	ce.0040192M@ac-aix-marseille.fr		
+uai:0040193N	ecole	École primaire Mallemoisson		208 chemin de l'Ecole	04510	Mallemoisson	44.04229	6.12396	04 92 34 66 71	ce.0040193N@ac-aix-marseille.fr		
+uai:0040215M	ecole	École primaire Mirabeau		Les Barbarins	04510	Mirabeau	44.06271	6.09215	04 92 34 72 85	ce.0040215M@ac-aix-marseille.fr		
+uai:0040220T	ecole	École primaire Saint-Jean		Col Saint Jean	04140	Montclar	44.41212	6.35129	04 92 30 92 08	ce.0040220T@ac-aix-marseille.fr		
+uai:0040226Z	ecole	École primaire LA Motte DU Caire		Prés Longs	04250	La Motte-du-Caire	44.34350	6.03045	04 92 68 30 35	ce.0040226Z@ac-aix-marseille.fr		
+uai:0040248Y	ecole	École élémentaire Piégut		Place de l'Aire	05130	Piégut	44.45169	6.12862	04 92 54 03 29	ce.0040248Y@ac-aix-marseille.fr		
+uai:0040258J	ecole	École primaire RPI		RIOCLAR	04340	Méolans-Revel	44.41052	6.52697	04 92 81 90 39	ce.0040258J@ac-aix-marseille.fr		
+uai:0040281J	ecole	École primaire Emile Signoret		LE VILLAGE	04530	Saint-Paul-sur-Ubaye	44.51572	6.75308	04 92 84 33 59	ce.0040281J@ac-aix-marseille.fr		
+uai:0040283L	ecole	École primaire ST Pons		LE VILLAGE	04400	Saint-Pons	44.39236	6.62754	04 92 81 26 34	ce.0040283L@ac-aix-marseille.fr		
+uai:0040289T	ecole	École Élémentaire Publique LE Lautharet		LE LAUTARET	04340	Ubaye-Serre-Ponçon	44.44266	6.35323	04 92 85 55 63	ce.0040289T@ac-aix-marseille.fr		
+uai:0040295Z	ecole	École élémentaire Selonnet		Place du Village	04140	Selonnet	44.37060	6.31197	04 92 35 19 41	ce.0040295Z@ac-aix-marseille.fr		
+uai:0040318Z	ecole	École primaire Thoard		Chemin de Siron	04380	Thoard	44.15006	6.14938	04 92 34 66 22	ce.0040318Z@ac-aix-marseille.fr		
+uai:0040320B	ecole	École primaire Fernand Gilly (LES Thuiles)		Place Fernand Gilly	04400	Les Thuiles	44.39383	6.57272	04 92 81 91 59	ce.0040320B@ac-aix-marseille.fr		
+uai:0040322D	ecole	École primaire Turriers		Lotissement Pré Domenge	04250	Turriers	44.39981	6.17075	04 92 55 17 76	ce.0040322D@ac-aix-marseille.fr		
+uai:0040325G	ecole	École primaire Molanes		PRALOUP 1500	04400	Uvernet-Fours	44.36128	6.61554	04 92 84 14 53	ce.0040325G@ac-aix-marseille.fr		
+uai:0040334S	ecole	École maternelle LES Tourniaires (Venterol)		LES GAILLACHES	05130	Venterol	44.46871	6.09836	04 92 54 32 19	ce.0040334S@ac-aix-marseille.fr		
+uai:0040341Z	ecole	École Élémentaire Publique Pôle Enfant DE Volonne		2 place du Pôle Enfance	04290	Volonne	44.11103	6.01288	04 92 64 08 19	ce.0040341Z@ac-aix-marseille.fr		
+uai:0040342A	ecole	École maternelle Cours Jacques Paulon		32 route de l'Escale	04290	Volonne	44.11084	6.01265	04 92 64 33 31	ce.0040342A@ac-aix-marseille.fr		
+uai:0040346E	ecole	École primaire LE Pigeonnier		14 avenue des Thermes Le Pigeonnier	04000	Digne-les-Bains	44.08967	6.24781	04 92 31 17 25	ce.0040346E@ac-aix-marseille.fr		
+uai:0040353M	ecole	École Primaire Publique Christine Granville		2 avenue Maréchal Juin	04000	Digne-les-Bains	44.08520	6.22671	04 92 91 17 26	ce.0040353M@ac-aix-marseille.fr		
+uai:0040356R	ecole	École Elémentaire Publique Seyne LES Alpes		94 Grand Rue	04140	Seyne	44.35075	6.35377	04 92 35 39 97	ce.0040356R@ac-aix-marseille.fr		
+uai:0040366B	ecole	École primaire LES Arches		1 rue Louise Espié	04000	Digne-les-Bains	44.10280	6.23238	04 92 31 13 89	ce.0040366B@ac-aix-marseille.fr		
+uai:0040391D	ecole	École primaire Thorame Haute		LE VILLAGE	04170	Thorame-Haute	44.09655	6.55481	04 92 83 93 43	ce.0040391D@ac-aix-marseille.fr		
+uai:0040394G	ecole	École maternelle Jean Proal		72 rue du Marcheyer	04140	Seyne	44.35148	6.35629	04 92 35 00 86	ce.0040394G@ac-aix-marseille.fr		
+uai:0040400N	ecole	École élémentaire Elise et C lestin Freinet		41 rue Victorin Maurel	04160	Château-Arnoux-Saint-Auban	44.09369	6.00732	04 92 64 02 41	ce.0040400N@ac-aix-marseille.fr		
+uai:0040401P	ecole	École primaire Paul Langevin		Quartier les Lauzières	04160	Château-Arnoux-Saint-Auban	44.08270	6.00286	04 92 64 13 81	ce.0040401P@ac-aix-marseille.fr		
+uai:0040433Z	ecole	École primaire LE Moulin		Quartier Tivoli	04000	Digne-les-Bains	44.08295	6.21531	04 92 31 55 61	ce.0040433Z@ac-aix-marseille.fr		
+uai:0040441H	ecole	École primaire LA Cine (Clumanc)		La Cine	04330	Clumanc	44.02349	6.38336	04 92 34 27 19	ce.0040441H@ac-aix-marseille.fr		
+uai:0040497U	ecole	École primaire Curbans		Complexe Communal	05110	Curbans	44.42751	6.03576	04 92 54 24 09	ce.0040497U@ac-aix-marseille.fr		
+uai:0050052E	ecole	École primaire publique des Lucioles		115 montée de l'Eglise	05260	Saint-Michel-de-Chaillol	44.67090	6.17141	04 92 50 16 32	ce.0050052E@ac-aix-marseille.fr		
+uai:0050057K	ecole	École Élémentaire Publique ST Veran		Route	05350	Saint-Véran	44.70083	6.86856	04 92 45 85 60	ce.0050057K@ac-aix-marseille.fr		
+uai:0050066V	ecole	École élémentaire Théus		1  LIEU-DIT LES GRAVES	05190	Théus	44.47559	6.18936	04 92 54 62 53	ce.0050066V@ac-aix-marseille.fr		
+uai:0050070Z	ecole	École élémentaire VAL DES Pres		LEBOURG	05100	Val-des-Prés	44.94964	6.67836	04 92 20 38 92	ce.0050070Z@ac-aix-marseille.fr		
+uai:0050072B	ecole	École Élémentaire Vallouise		Vallouise	05290	Vallouise-Pelvoux	44.84574	6.49001	04 92 23 35 36	ce.0050072B@ac-aix-marseille.fr		
+uai:0050075E	ecole	École élémentaire Valserres		1  RUE	05130	Valserres	44.48699	6.12575	04 92 54 30 12	ce.0050075E@ac-aix-marseille.fr		
+uai:0050076F	ecole	École primaire de Vars		5 rue SAGNE FOURNE	05560	Vars	44.60222	6.69439	04 92 46 57 57	ce.0050076F@ac-aix-marseille.fr		
+uai:0050082M	ecole	École primaire LES Vigneaux		LEBOURG	05120	Les Vigneaux	44.82365	6.54176	04 92 23 17 40	ce.0050082M@ac-aix-marseille.fr		
+uai:0050089V	ecole	École primaire Baratier - St Sauveur		0  BOURG	05200	Baratier	44.53834	6.49300	04 92 43 50 27	ce.0050089V@ac-aix-marseille.fr		
+uai:0050090W	ecole	École primaire LA Batie Neuve		0  BOURG	05230	La Bâtie-Neuve	44.56614	6.19483	04 92 50 29 76	ce.0050090W@ac-aix-marseille.fr		
+uai:0050091X	ecole	École primaire Forville		2 rue de forville	05100	Briançon	44.91207	6.62257	04 92 21 04 30	ce.0050091X@ac-aix-marseille.fr		
+uai:0050092Y	ecole	École primaire Aubessagne		92 avenue principale	05800	Aubessagne	44.75541	6.00739	04 92 55 26 93	ce.0050092Y@ac-aix-marseille.fr		
+uai:0050093Z	ecole	École primaire Crots		0  BOURG	05200	Crots	44.53385	6.46865	04 92 43 30 72	ce.0050093Z@ac-aix-marseille.fr		
+uai:0050095B	ecole	École primaire Le Claps		220 rue des Ecoles	05190	Espinasses	44.46749	6.22961	04 92 54 51 28	ce.0050095B@ac-aix-marseille.fr		
+uai:0050096C	ecole	École primaire Les Eyssagnières		19 route des Eyssagnières	05000	Gap	44.55324	6.05501	04 92 52 04 30	ce.0050096C@ac-aix-marseille.fr		
+uai:0050097D	ecole	École primaire Monetier LES Bains		LEBOURG	05220	Le Monêtier-les-Bains	44.97625	6.50783	04 92 24 51 31	ce.0050097D@ac-aix-marseille.fr		
+uai:0050099F	ecole	École primaire Remollon		0  BOURG	05190	Remollon	44.46773	6.16500	04 92 54 60 01	ce.0050099F@ac-aix-marseille.fr		
+uai:0050101H	ecole	École primaire A Roche DE Rame		132 chemin des Gourgs	05310	La Roche-de-Rame	44.75339	6.57788	04 92 20 90 55	ce.0050101H@ac-aix-marseille.fr		
+uai:0050103K	ecole	École primaire Saint-Chaffrey		Route du Pont Lévis	05330	Saint-Chaffrey	44.92429	6.60874	04 92 24 04 99	ce.0050103K@ac-aix-marseille.fr		
+uai:0050104L	ecole	École primaire Saint-Firmin		110 rue Pierre Mondon	05800	Saint-Firmin	44.78144	6.02604	04 92 55 21 85	ce.0050104L@ac-aix-marseille.fr		
+uai:0050105M	ecole	École primaire Pont du Fossé		0  BOURG	05260	Saint-Jean-Saint-Nicolas	44.66848	6.23138	04 92 55 90 30	ce.0050105M@ac-aix-marseille.fr		
+uai:0050106N	ecole	École élémentaire ST Julien EN Champsaur		1 place de l'école	05500	Saint-Julien-en-Champsaur	44.65962	6.12909	06 40 86 63 73	ce.0050106N@ac-aix-marseille.fr		
+uai:0050107P	ecole	École primaire LA Salle LES Alpes		LEBOURG	05240	La Salle-les-Alpes	44.94482	6.57263	04 92 24 74 69	ce.0050107P@ac-aix-marseille.fr		
+uai:0050125J	ecole	École maternelle L'Eglise		LEBOURG	05120	L'Argentière-la-Bessée	44.78641	6.55046	04 92 23 03 20	ce.0050125J@ac-aix-marseille.fr		
+uai:0050126K	ecole	École primaire de l'Izoard		3824 route de l'Izoard	05350	Arvieux	44.76872	6.73814	04 92 46 79 80	ce.0050126K@ac-aix-marseille.fr		
+uai:0050127L	ecole	École élémentaire Briançon Saint-Blaise		LEBOURG	05100	Briançon	44.87667	6.61307	04 92 21 06 85	ce.0050127L@ac-aix-marseille.fr		
+uai:0050128M	ecole	École primaire Chateauroux		Centre	05380	Châteauroux-les-Alpes	44.61241	6.52244	04 92 43 33 67	ce.0050128M@ac-aix-marseille.fr		
+uai:0050129N	ecole	École primaire Eyglier la Gare		LEBOURG	05600	Eygliers	44.67921	6.62205	07 64 78 44 87	ce.0050129N@ac-aix-marseille.fr		
+uai:0050131R	ecole	École primaire LES Barraques (LA Fare EN Champsaur)		0  BOURG	05500	La Fare-en-Champsaur	44.67711	6.06924	04 92 23 48 53	ce.0050131R@ac-aix-marseille.fr		
+uai:0050132S	ecole	École élémentaire LA Freissinouse		0  BOURG	05000	La Freissinouse	44.53552	6.01007	04 92 57 85 02	ce.0050132S@ac-aix-marseille.fr		
+uai:0050133T	ecole	École primaire Raymond Chappa		LES FAUVINS	05000	Gap	44.56281	6.11594	04 92 51 18 61	ce.0050133T@ac-aix-marseille.fr		
+uai:0050134U	ecole	École élémentaire de Fontreyne		Rue des Boutons d'Or	05000	Gap	44.54735	6.06027	04 92 51 01 97	ce.0050134U@ac-aix-marseille.fr		
+uai:0050135V	ecole	École primaire Beauregard		48 route de Sainte Marguerite	05000	Gap	44.54784	6.07531	04 92 51 13 99	ce.0050135V@ac-aix-marseille.fr		
+uai:0050137X	ecole	École Élémentaire LE Simoust		LEBOURG	05600	Guillestre	44.66159	6.65057	04 92 45 03 72	ce.0050137X@ac-aix-marseille.fr		
+uai:0050140A	ecole	École primaire Montgenèvre Marius Faure		Rue des Ecoles	05100	Montgenèvre	44.93205	6.72390	04 92 21 92 03	ce.0050140A@ac-aix-marseille.fr		
+uai:0050141B	ecole	École primaire Le Brezounet		LEBOURG	05600	Risoul	44.64832	6.63677	04 92 45 14 82	ce.0050141B@ac-aix-marseille.fr		
+uai:0050144E	ecole	École primaire Romette		Rue du Mesnil	05000	Gap	44.58209	6.10609	04 92 51 51 53	ce.0050144E@ac-aix-marseille.fr		
+uai:0050145F	ecole	École primaire ST Bonnet EN Champsaur		5 rue de l'Enclos	05500	Saint-Bonnet-en-Champsaur	44.68102	6.07747	04 92 50 01 13	ce.0050145F@ac-aix-marseille.fr		
+uai:0050147H	ecole	École primaire Frédéric Chopin		LEBOURG	05600	Saint-Crépin	44.70676	6.60715	04 92 45 22 82	ce.0050147H@ac-aix-marseille.fr		
+uai:0050150L	ecole	École maternelle Plan d'Ergue		LEBOURG	05120	L'Argentière-la-Bessée	44.79821	6.55695	04 92 23 13 95	ce.0050150L@ac-aix-marseille.fr		
+uai:0050151M	ecole	École maternelle Sainte-Catherine		LEBOURG	05100	Briançon	44.89562	6.63529	04 92 21 17 98	ce.0050151M@ac-aix-marseille.fr		
+uai:0050152N	ecole	École maternelle Les Artaillauds		Chemin Vieux	05100	Briançon	44.89833	6.64111	04 92 21 08 67	ce.0050152N@ac-aix-marseille.fr		
+uai:0050158V	ecole	École maternelle Fontreyne		Rue des Boutons d'Or	05000	Gap	44.54694	6.06086	04 92 51 01 97	ce.0050158V@ac-aix-marseille.fr		
+uai:0050159W	ecole	École maternelle Guillestre DES Cascatelles		LEBOURG	05600	Guillestre	44.66109	6.64936	04 92 45 16 12	ce.0050159W@ac-aix-marseille.fr		
+uai:0050164B	ecole	École élémentaire Paul Cézanne		1 place du Foyer	05200	Embrun	44.56628	6.49592	04 92 43 15 03	ce.0050164B@ac-aix-marseille.fr		
+uai:0050166D	ecole	École primaire La Pépinière		Boulevard Pierre et Marie Curie	05000	Gap	44.56152	6.08416	04 92 51 23 07	ce.0050166D@ac-aix-marseille.fr		
+uai:0050169G	ecole	École primaire Pasteur		2 bis bd Bellevue	05000	Gap	44.55961	6.07820	04 92 51 25 62	ce.0050169G@ac-aix-marseille.fr		
+uai:0050174M	ecole	École primaire Pasteur		1 boulevard Pasteur	05200	Embrun	44.56345	6.49228	04 92 43 19 45	ce.0050174M@ac-aix-marseille.fr		
+uai:0050176P	ecole	École primaire Porte-Colombe		2 avenue Jean Jaurès	05000	Gap	44.55610	6.07600	04 92 51 39 62	ce.0050176P@ac-aix-marseille.fr		
+uai:0050177R	ecole	École primaire La Gare		7 rue de Bonne	05000	Gap	44.56352	6.08287	04 92 51 22 35	ce.0050177R@ac-aix-marseille.fr		
+uai:0050205W	ecole	École primaire Molines EN Queyras		265 rue du Serre	05350	Molines-en-Queyras	44.73065	6.84316	04 92 45 85 42	ce.0050205W@ac-aix-marseille.fr		
+uai:0050211C	ecole	École primaire La Plaine		Village	05230	Montgardin	44.54995	6.24172	04 92 50 90 07	ce.0050211C@ac-aix-marseille.fr		
+uai:0050220M	ecole	École primaire Neffes		Centre	05000	Neffes	44.50425	6.02206	04 92 57 17 17	ce.0050220M@ac-aix-marseille.fr		
+uai:0050225T	ecole	École primaire Orcières		Centre	05170	Orcières	44.68329	6.32454	04 92 46 15 28	ce.0050225T@ac-aix-marseille.fr		
+uai:0050231Z	ecole	École primaire Le Mélezet		Centre	05200	Les Orres	44.51410	6.55104	04 92 44 02 16	ce.0050231Z@ac-aix-marseille.fr		
+uai:0050233B	ecole	École primaire Pelleautier		Centre	05000	Pelleautier	44.51638	6.01839	04 92 57 86 15	ce.0050233B@ac-aix-marseille.fr		
+uai:0050234C	ecole	École maternelle Pelvoux		Quartier Saint Antoine	05340	Vallouise-Pelvoux	44.85466	6.48123	04 92 23 42 31	ce.0050234C@ac-aix-marseille.fr		
+uai:0050238G	ecole	École primaire Poligny		0  BOURG	05500	Poligny	44.69172	6.04745	04 92 50 56 21	ce.0050238G@ac-aix-marseille.fr		
+uai:0050244N	ecole	École primaire Le Pinet		LEBOURG	05100	Puy-Saint-Pierre	44.89332	6.61795	04 92 21 19 34	ce.0050244N@ac-aix-marseille.fr		
+uai:0050245P	ecole	École primaire PUY ST Vincent		Village	05290	Puy-Saint-Vincent	44.83205	6.48443	04 92 23 33 13	ce.0050245P@ac-aix-marseille.fr		
+uai:0050247S	ecole	École primaire Rambaud		1  VILLAGE	05000	Rambaud	44.54465	6.13190	04 92 51 41 23	ce.0050247S@ac-aix-marseille.fr		
+uai:0050252X	ecole	École primaire ST Laurent DU Cros		19 chemin Mille Club	05500	Saint-Laurent-du-Cros	44.64361	6.11399	04 92 50 47 05	ce.0050252X@ac-aix-marseille.fr		
+uai:0050256B	ecole	École primaire Les prés verts		Les Meyriés	05120	Saint-Martin-de-Queyrières	44.84377	6.58118	04 92 21 34 76	ce.0050256B@ac-aix-marseille.fr		
+uai:0050265L	ecole	École élémentaire Rochebrune		0  BOURG	05190	Rochebrune	44.45567	6.17785	04 92 54 42 62	ce.0050265L@ac-aix-marseille.fr		
+uai:0050274W	ecole	École primaire ST Andre Embrun		19 traverse Louise Michel	05200	Saint-André-d'Embrun	44.58649	6.53404	04 92 21 46 35	ce.0050274W@ac-aix-marseille.fr		
+uai:0050303C	ecole	École primaire Abries		Chemin de Malrif	05460	Abriès-Ristolas	44.79416	6.92491	04 92 46 76 74	ce.0050303C@ac-aix-marseille.fr		
+uai:0050307G	ecole	École primaire Félix Tonda		50 impasse du Château	05470	Aiguilles	44.78082	6.86604	04 92 46 76 22	ce.0050307G@ac-aix-marseille.fr		
+uai:0050322Y	ecole	École élémentaire LA Batie Vieille		0  BOURG	05000	La Bâtie-Vieille	44.55374	6.16244	04 92 48 54 51	ce.0050322Y@ac-aix-marseille.fr		
+uai:0050335M	ecole	École primaire Ceillac		LEBOURG	05600	Ceillac	44.66637	6.77743	04 92 45 17 11	ce.0050335M@ac-aix-marseille.fr		
+uai:0050339S	ecole	École primaire Jean-Yves Dusserre		1 route des Ecrins	05260	Chabottes	44.64377	6.17052	04 92 50 42 97	ce.0050339S@ac-aix-marseille.fr		
+uai:0050342V	ecole	École Primaire Publique Champcella		1	05310	Champcella	44.72379	6.57194	04 92 20 93 47	ce.0050342V@ac-aix-marseille.fr		
+uai:0050375F	ecole	École élémentaire Freissinières		LEBOURG	05310	Freissinières	44.75438	6.53752	04 92 20 95 65	ce.0050375F@ac-aix-marseille.fr		
+uai:0050379K	ecole	École primaire Charance		8 chemin du Clos de Charance	05000	Gap	44.56981	6.05706	04 92 51 03 17	ce.0050379K@ac-aix-marseille.fr		
+uai:0050381M	ecole	École primaire Lareton		LES EMEYERES	05000	Gap	44.54598	6.08562	04 92 52 35 17	ce.0050381M@ac-aix-marseille.fr		
+uai:0050386T	ecole	École primaire La Tourronde		LA BASSE TOURRONDE	05000	Gap	44.51311	6.05635	04 92 52 09 41	ce.0050386T@ac-aix-marseille.fr		
+uai:0050397E	ecole	École primaire Jarjayes		Village	05130	Jarjayes	44.50400	6.11063	04 92 54 35 01	ce.0050397E@ac-aix-marseille.fr		
+uai:0050410U	ecole	École primaire Ancelle		0  BOURG	05260	Ancelle	44.62338	6.20513	04 92 50 87 99	ce.0050410U@ac-aix-marseille.fr		
+uai:0050411V	ecole	École élémentaire Joseph Chabas		Rue Joseph Chabas	05100	Briançon	44.89592	6.63408	04 92 21 34 25	ce.0050411V@ac-aix-marseille.fr		
+uai:0050412W	ecole	École primaire Oronce Fine		Rue Pasteur	05100	Briançon	44.89003	6.63445	04 92 21 21 87	ce.0050412W@ac-aix-marseille.fr		
+uai:0050419D	ecole	École maternelle Le Rochasson		Quartier du Rochasson	05000	Gap	44.56782	6.08219	04 92 51 09 25	ce.0050419D@ac-aix-marseille.fr		
+uai:0050450M	ecole	École élémentaire L'Argentiere LA Bessee		Rue des Ecoles	05120	L'Argentière-la-Bessée	44.79336	6.56163	04 92 23 16 53	ce.0050450M@ac-aix-marseille.fr		
+uai:0050453R	ecole	École primaire privée Sainte Agnes		2 avenue de Provence	05130	Tallard	44.46096	6.05440	04 92 54 00 74	ce.0050453R@ac-aix-marseille.fr		
+uai:0050454S	ecole	École primaire privée Carlhian Rippert		29 chemin Vieux	05100	Briançon	44.89722	6.64015	04 92 21 02 56	carlhian.rippert05100@gmail.com		
+uai:0050457V	ecole	École primaire privée Sainte Jeanne d'Arc		5 rue David Martin	05000	Gap	44.55914	6.07674	04 92 51 22 64	Direction@ecole-stjeannedarc.fr		
+uai:0050458W	ecole	École primaire privée Saint Coeur		1 place LADOUCETTE	05000	Gap	44.56103	6.08242	04 92 51 20 24	ecolesaintcoeur.gap@free.fr		
+uai:0050459X	ecole	École primaire LA Saulce		0  BOURG	05110	La Saulce	44.42459	6.00399	04 92 54 23 46	ce.0050459X@ac-aix-marseille.fr		
+uai:0050460Y	ecole	École primaire Tallard		1 rue de Ségrier	05130	Tallard	44.46434	6.05173	04 92 54 10 71	ce.0050460Y@ac-aix-marseille.fr		
+uai:0050461Z	ecole	École primaire Villar ST Pancrace		LEBOURG	05100	Villar-Saint-Pancrace	44.87476	6.62822	04 92 21 19 28	ce.0050461Z@ac-aix-marseille.fr		
+uai:0050467F	ecole	École primaire Puymaure		16 rue Jean Macé	05000	Gap	44.56057	6.07272	04 92 51 46 33	ce.0050467F@ac-aix-marseille.fr		
+uai:0050481W	ecole	École primaire Chorges		0  BOURG	05230	Chorges	44.54406	6.27745	06 58 43 09 25	ce.0050481W@ac-aix-marseille.fr		
+uai:0050483Y	ecole	École primaire Pont de Cervières		2 rue Alfred MONDET	05100	Briançon	44.88735	6.62721	04 92 20 38 05	ce.0050483Y@ac-aix-marseille.fr		
+uai:0050493J	ecole	École élémentaire Mi-Chaussée		Avenue de la République	05100	Briançon	44.89750	6.63839	04 92 21 16 75	ce.0050493J@ac-aix-marseille.fr		
+uai:0050521P	ecole	École primaire Bellevue		Route de Molines	05000	Gap	44.56140	6.09465	04 92 51 24 77	ce.0050521P@ac-aix-marseille.fr		
+uai:0050533C	ecole	École maternelle La Soldanelle		1 rue Alexandre Didier	05200	Embrun	44.56591	6.49723	04 92 43 11 29	ce.0050533C@ac-aix-marseille.fr		
+uai:0050536F	ecole	École primaire Le Stade		Rue du Stade	05000	Gap	44.54778	6.07037	04 92 51 18 20	ce.0050536F@ac-aix-marseille.fr		
+uai:0050540K	ecole	École primaire Anselme Gras		Rue des Sagnières	05000	Gap	44.55016	6.06654	04 92 51 37 76	ce.0050540K@ac-aix-marseille.fr		
+uai:0050574X	ecole	École primaire ST Etienne LE Laus		299 rue du Puy Maurel	05130	Saint-Étienne-le-Laus	44.50166	6.16277	04 92 54 32 92	ce.0050574X@ac-aix-marseille.fr		
+uai:0050579C	ecole	École primaire Savines LE LAC		Avenue de la combe d'or	05160	Savines-le-Lac	44.52636	6.40338	06 20 65 13 78	ce.0050579C@ac-aix-marseille.fr		
+uai:0050591R	ecole	École primaire PUY ST Eusebe		1482 route d'EMBRUN	05200	Puy-Saint-Eusèbe	44.56884	6.40231	04 92 43 32 45	ce.0050591R@ac-aix-marseille.fr		
+uai:0050593T	ecole	École primaire Les Rousses		34 montée du Praux	05160	Réallon	44.57800	6.37712	04 92 23 39 76	ce.0050593T@ac-aix-marseille.fr		
+uai:0050595V	ecole	École maternelle Les Alberts		LEBOURG	05100	Montgenèvre	44.93178	6.72287	04 92 20 21 11	ce.0050595V@ac-aix-marseille.fr		
+uai:0050602C	ecole	École élémentaire Paul-Emile Victor		20 avenue de Bure	05000	Gap	44.56958	6.08656	04 92 51 02 09	ce.0050602C@ac-aix-marseille.fr		
+uai:0050603D	ecole	École maternelle Paul-Emile Victor		Quartier Forest d'Entrais	05000	Gap	44.56961	6.08895	04 92 51 50 99	ce.0050603D@ac-aix-marseille.fr		
+uai:0050634M	ecole	École Primaire Privee LA Calandreta		87 hameau de Saint-Jean	05000	Gap	44.52798	6.03552	04 92 24 97 62	ce.0050634M@ac-aix-marseille.fr		
+uai:0050650E	ecole	École Primaire Publique Reotier - ST Clement SUR Durance		1160 route de Réotier	05600	Saint-Clément-sur-Durance	44.65612	6.58412	04 92 45 17 38	ce.0050650E@ac-aix-marseille.fr		
+uai:0050653H	ecole	École Primaire Privee Sainte Famille		6 rue Gallois de Fougières	05000	Gap	44.54750	6.06387		ecole.sainte.famille.gap@gmail.com		
+uai:0060143Y	ecole	École primaire Beuil		Rue Pourchier	06470	Beuil	44.09464	6.98994	04 93 02 31 43	ce.0060143Y@ac-nice.fr		
+uai:0060239C	ecole	École primaire Daluis		VILLAGE	06470	Daluis	44.02666	6.81276	04 93 05 42 67	ce.0060239C@ac-nice.fr		
+uai:0060242F	ecole	École primaire Entraunes		Place Cesar Payan	06470	Entraunes	44.18815	6.74904	04 93 05 54 41	ce.0060242F@ac-nice.fr		
+uai:0060285C	ecole	École primaire Guillaumes		Place de Provence	06470	Guillaumes	44.08959	6.85371	04 93 05 50 87	ce.0060285C@ac-nice.fr		
+uai:0060494E	ecole	École primaire Valberg		Rue de l'Ecole	06470	Péone	44.09674	6.92962	04 93 02 53 69	ce.0060494E@ac-nice.fr		
+uai:0060535Z	ecole	École primaire Saint Etienne de Tinée		Rue de l'école	06660	Saint-Étienne-de-Tinée	44.25566	6.92637	04 93 02 45 20	ce.0060535Z@ac-nice.fr		
+uai:0060536A	ecole	École primaire Brun		5 route de Nabinas	06660	Saint-Étienne-de-Tinée	44.22637	6.92895	04 93 23 05 68	ce.0060536A@ac-nice.fr		

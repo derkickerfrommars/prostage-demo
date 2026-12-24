@@ -2,13 +2,13 @@ finess:170000079	hopital	Ctre Hospitalier St-Pierre d'Oleron	CH St Pierre Oleron
 finess:170000129	hopital	Centre Hospitalier Royan-Atlantique	Centre Hospitalier Royan-Atlantique	20 Av de Saint Sordelin	17205	Royan	45.62290	-1.04317	05 46 39 52 52		26170039700019	
 finess:170000137	hopital	CH Dubois Meynardie - Marennes	CH Dubois Meynardie Marennes	3 R du Docteur Roux	17320	Marennes Hiers Brouage	45.82160	-1.10021	05 46 85 01 38		26170030600069	
 finess:170009351	handicap_adultes	ESAT Dolus/Royan - P	Apagesms	31 R des Chapelles	17550	Dolus d Oleron	45.91549	-1.27041	05 46 94 70 33		78135594600091	
-finess:170011019	domicile	SAAD Darcy Brun	Fondation Diaconesses de Reuilly	13 Av Darcy	17750	Etaules	45.73506	-1.10295	05 46 32 42 63		52150496900143	
-finess:170012702	ehpad	EHPAD Residence du Lac	SA Emeis - Siege Social	31 Av de la Ganipote	17420	St Palais sur Mer	45.65181	-1.08527	05 46 22 29 29		40125156601236	
+finess:170011019	domicile	SAAD Darcy Brun	Fondation Diaconesses de Reuilly	13 Av Darcy	17750	Étaules	45.73506	-1.10295	05 46 32 42 63		52150496900143	
+finess:170012702	ehpad	EHPAD Résidence du Lac	SA Emeis - Siege Social	31 Av de la Ganipote	17420	St Palais sur Mer	45.65181	-1.08527	05 46 22 29 29		40125156601236	
 finess:170012843	handicap_enfants	ITEP le Manoir Emilie	Fondation Diaconesses de Reuilly	2 R du Manoir	17530	Arvert	45.73929	-1.10342	05 46 36 40 55		52150496900275	
 finess:170012942	handicap_adultes	Foyer les Tournesols - (Adei)	Adei 17	3 R du Marechal Juin	17780	Soubise	45.92475	-1.01221	05 46 83 90 17		78134357900517	
-finess:170014948	residence	Residence Autonomie le Chateau de Mons	SA Emeis - Siege Social	36 R Pierre Dugua Sieur de Mons	17200	Royan	45.62941	-1.02709	05 46 39 72 10		40125156601772	
-finess:170014989	ehpad	EHPAD Residence le Chateau de Mons	SA Emeis - Siege Social	36 R Pierre Dugua de Mons	17200	Royan	45.62941	-1.02709	05 46 39 72 10		40125156601772	
-finess:170015929	residence	Mr Specialisee les Tournesols	Adei 17	3 R du Marechal Juin	17780	Soubise	45.92475	-1.01221	05 46 83 90 17		78134357900517	
+finess:170014948	residence	Résidence Autonomie le Chateau de Mons	SA Emeis - Siege Social	36 R Pierre Dugua Sieur de Mons	17200	Royan	45.62941	-1.02709	05 46 39 72 10		40125156601772	
+finess:170014989	ehpad	EHPAD Résidence le Chateau de Mons	SA Emeis - Siege Social	36 R Pierre Dugua de Mons	17200	Royan	45.62941	-1.02709	05 46 39 72 10		40125156601772	
+finess:170015929	residence	Mr Spécialisée les Tournesols	Adei 17	3 R du Marechal Juin	17780	Soubise	45.92475	-1.01221	05 46 83 90 17		78134357900517	
 finess:170016307	ehpad	EHPAD l'Oceane d'Oleron	Association Laïque le Prado	1 All des Pins	17370	Le Grand Village Plage	45.86085	-1.23985	05 46 75 88 88		77558666200329	
 finess:170017016	handicap_enfants	SESSAD le Manoir Emilie	Fondation Diaconesses de Reuilly	2 R de Cabouci	17530	Arvert	45.73953	-1.12972	05 46 36 40 55		52150496900275	
 finess:170018865	handicap_adultes	MAS les Pastels	Association Atash	R de Treuil Bois	17320	St Just Luzac	45.79967	-1.03853	05 46 36 80 42		78436145300102	
@@ -16,60 +16,60 @@ finess:170019954	hopital	Cdag - Ctre Depist. Anon. & Grat.	Centre Hospitalier Ro
 finess:170020341	handicap_adultes	ESAT Claires et Mer	Adei 17	8 R des Pecheurs	17530	Arvert	45.76250	-1.11941	05 46 85 02 16		78134357900624	
 finess:170020366	domicile	SAAD CCAS de Royan	CCAS de Royan	61 R Paul Doumer	17208	Royan	45.62915	-1.02918	05 46 38 66 53		26170011600062	
 finess:170020473	domicile	SAAD CCAS de la Tremblade	CCAS de la Tremblade	37 R de la Seudre	17390	La Tremblade	45.77127	-1.13982	05 46 36 02 45		26170023100036	
-finess:170020648	ehpad	EHPAD Residence le Vige	SA Emeis - Siege Social	5 R du Marechal Juin	17780	Soubise	45.92438	-1.01164	05 46 83 55 00		40125156601954	
+finess:170020648	ehpad	EHPAD Résidence le Vige	SA Emeis - Siege Social	5 R du Marechal Juin	17780	Soubise	45.92438	-1.01164	05 46 83 55 00		40125156601954	
 finess:170021083	handicap_adultes	EAM les Tournesols	Adei 17	3 R du Marechal Juin	17780	Soubise	45.92475	-1.01221	05 46 83 90 17		78134357900517	
-finess:170021224	ehpad	EHPAD Residence le Littoral	Residence du Littoral	44 R du Cailleau	17570	St Augustin	45.67645	-1.09472	05 46 22 27 27		48216254200047	
-finess:170021653	ehpad	EHPAD Residence les Aloes	SA Emeis - Siege Social	11 Rte de Saint Palais	17200	St Sulpice de Royan	45.67230	-1.01302	05 46 39 67 00		40125156601608	
-finess:170021760	domicile	SAAD CIAS le Chateau d'Oleron	CIAS le Chateau d'Oleron	Bd Victor Hugo	17480	Le Chateau d Oleron	45.88551	-1.19493	05 46 47 71 23		26171184000049	
-finess:170021786	domicile	SSIAD Darcy Brun	Fondation Diaconesses de Reuilly	13 Av Darcy	17750	Etaules	45.73506	-1.10295	05 46 36 42 63		52150496900127	
-finess:170022297	handicap_adultes	Foyer d'Hebergement Maison du Marais	Adei 17	8 R des Pecheurs	17530	Arvert	45.76250	-1.11941	05 46 85 02 16		78134357900434	
+finess:170021224	ehpad	EHPAD Résidence le Littoral	Résidence du Littoral	44 R du Cailleau	17570	St Augustin	45.67645	-1.09472	05 46 22 27 27		48216254200047	
+finess:170021653	ehpad	EHPAD Résidence les Aloes	SA Emeis - Siege Social	11 Rte de Saint Palais	17200	St Sulpice de Royan	45.67230	-1.01302	05 46 39 67 00		40125156601608	
+finess:170021760	domicile	SAAD Cias le Chateau d'Oleron	Cias le Chateau d'Oleron	Bd Victor Hugo	17480	Le Chateau d Oleron	45.88551	-1.19493	05 46 47 71 23		26171184000049	
+finess:170021786	domicile	SSIAD Darcy Brun	Fondation Diaconesses de Reuilly	13 Av Darcy	17750	Étaules	45.73506	-1.10295	05 46 36 42 63		52150496900127	
+finess:170022297	handicap_adultes	Foyer d'Hébergement Maison du Marais	Adei 17	8 R des Pecheurs	17530	Arvert	45.76250	-1.11941	05 46 85 02 16		78134357900434	
 finess:170022370	handicap_adultes	Foyer de Vie la Maisonnee	Association Emmanuelle	300 R des Coudrees	17450	St Laurent de la Pree	45.98300	-1.04383	05 46 56 03 17		43391243300144	
-finess:170022867	hopital	Hdj - Cmp - Daniel Hedde	Centre Hospitalier de Jonzac	66 Av Daniel Hedde	17200	Royan	45.63522	-1.02917	05 46 39 61 70		26170027200303	
+finess:170022867	hopital	Hdj - CMP - Daniel Hedde	Centre Hospitalier de Jonzac	66 Av Daniel Hedde	17200	Royan	45.63522	-1.02917	05 46 39 61 70		26170027200303	
 finess:170022941	handicap_enfants	Eeap l'Odysee	Association Atash	1 Bd Pinaud	17370	St Trojan les Bains	45.84207	-1.20797	05 46 75 53 53		78436145300029	
 finess:170024285	hopital	Centre de Perinatalite de Proximite	Gh Saintes - Saint Jean d'Angely	20 Av Saint Sordelin	17640	Vaux sur Mer	45.63474	-1.06144	05 46 38 00 00			
 finess:170024558	domicile	SAAD Belle Est la Vie	Belle Est la Vie	14 R Pierre Loti	17200	Royan	45.62477	-1.03002	05 86 08 00 29		80919161200021	
 finess:170024590	hopital	Antenne Smur Site St Pierre Oleron	Centre Hospitalier Rochefort	46 R Pierre Loti	17310	St Pierre d Oleron	45.94350	-1.30303	05 46 88 50 60		26170033000218	
-finess:170024756	handicap_adultes	Foyer Occupationnel et Hebergement Maison du Marais	Adei 17	8 R des Pecheurs	17530	Arvert	45.76250	-1.11941	05 46 85 02 16			
+finess:170024756	handicap_adultes	Foyer Occupationnel et Hébergement Maison du Marais	Adei 17	8 R des Pecheurs	17530	Arvert	45.76250	-1.11941	05 46 85 02 16			
 finess:170024871	handicap_adultes	Foyer Occupationnel pour Personnes Handicapées d'Arvert	Fondation Diaconesses de Reuilly	6 R des Gabeloux	17530	Arvert	45.74557	-1.10902	01 39 07 30 29			
-finess:170025340	domicile	Saa Domitys la Perle de Nacre	SARL Domitys Sud Ouest	17 Bd Roger Letelie	17390	La Tremblade	45.76800	-1.13602	05 46 76 60 60		51908340600099	
-finess:170025373	domicile	Saa Domitys le Galion d'Or	SARL Domitys Sud Ouest	8 Bd de la Perche	17200	Royan	45.63403	-1.03634	05 46 38 91 00		51908340600065	
+finess:170025340	domicile	SAA Domitys la Perle de Nacre	Sarl Domitys Sud Ouest	17 Bd Roger Letelie	17390	La Tremblade	45.76800	-1.13602	05 46 76 60 60		51908340600099	
+finess:170025373	domicile	SAA Domitys le Galion d'Or	Sarl Domitys Sud Ouest	8 Bd de la Perche	17200	Royan	45.63403	-1.03634	05 46 38 91 00		51908340600065	
 finess:170025522	domicile	SAAD Ovelia 17	Ovelia 17	27 R de la Providence	17200	Royan	45.62864	-1.02713	05 16 84 34 34		82178921100025	
 finess:170026108	domicile	SAAD Cap Services Saint Augustin	SAS Cap Services	7 R Jean Moulin	17570	St Augustin	45.67865	-1.09929			81954063400022	
 finess:170026645	handicap_enfants	IME les Coteaux - Uema Royan	Adei 17	53 Bd de la Marne	17200	Royan	45.62649	-1.00750	05 46 90 53 40			
-finess:170027395	domicile	Saa ADMR Presqu'Il d'Arvert	ADMR Presqu'Ile d'Arvert	2 Rte de l'Eglise	17920	Breuillet	45.69061	-1.05493	05 46 05 46 30		32108845200040	
-finess:170027577	domicile	Saa ADMR Royan	ADMR Royan	9 Pl du Docteur Gantier	17200	Royan	45.62458	-1.01790	05 46 22 43 21		81978882900037	
-finess:170028047	domicile	Saadf ADMR Presqu'Ile d'Arvert	ADMR Presqu'Ile d'Arvert	2 Rte de l'Eglise	17920	Breuillet	45.69061	-1.05493	05 46 05 46 30		32108845200040	
-finess:170028062	domicile	Saadf ADMR Royan	ADMR Royan	9 Pl du Docteur Gantier	17200	Royan	45.62458	-1.01790	05 46 22 43 21		81978882900037	
-finess:170780340	ehpad	EHPAD Residence Notre Dame	Ass. Oleron Sagesse	48 R Pierre Wiehn	17480	Le Chateau d Oleron	45.88901	-1.19696	05 46 47 60 66		49034652500010	
+finess:170027395	domicile	SAA Admr Presqu'Il d'Arvert	Admr Presqu'Ile d'Arvert	2 Rte de l'Eglise	17920	Breuillet	45.69061	-1.05493	05 46 05 46 30		32108845200040	
+finess:170027577	domicile	SAA Admr Royan	Admr Royan	9 Pl du Docteur Gantier	17200	Royan	45.62458	-1.01790	05 46 22 43 21		81978882900037	
+finess:170028047	domicile	SAADF Admr Presqu'Ile d'Arvert	Admr Presqu'Ile d'Arvert	2 Rte de l'Eglise	17920	Breuillet	45.69061	-1.05493	05 46 05 46 30		32108845200040	
+finess:170028062	domicile	SAADF Admr Royan	Admr Royan	9 Pl du Docteur Gantier	17200	Royan	45.62458	-1.01790	05 46 22 43 21		81978882900037	
+finess:170780340	ehpad	EHPAD Résidence Notre Dame	Ass. Oleron Sagesse	48 R Pierre Wiehn	17480	Le Chateau d Oleron	45.88901	-1.19696	05 46 47 60 66		49034652500010	
 finess:170780563	hopital	Etab. de Soins Pasteur - Royan	SA Clinique Pasteur	222 Av de Rochefort	17201	Royan	45.65329	-1.02348	05 46 22 22 22		71545005200025	
-finess:170780803	hopital	Centre de Readaptation d'Oleron	Association Atash	1 Bd Docteur Pineau	17370	St Trojan les Bains	45.82957	-1.19966	05 46 76 95 40		78436145300037	
+finess:170780803	hopital	Centre de Réadaptation d'Oleron	Association Atash	1 Bd Docteur Pineau	17370	St Trojan les Bains	45.82957	-1.19966	05 46 76 95 40		78436145300037	
 finess:170780902	handicap_enfants	IME le Manoir d'Emilie	Fondation Diaconesses de Reuilly	2 R du Manoir	17530	Arvert	45.73929	-1.10342	05 46 36 40 55		52150496900275	
 finess:170781199	hopital	Centre Alcoologique Alpha - Royan	SAS Alpha	21 Av de Paris	17200	Royan	45.62618	-1.04705	05 46 39 26 69		32453413000020	
-finess:170782403	ehpad	EHPAD - KORIAN les Issambres	Les Issambres	12 R Paul Doumer	17200	Royan	45.62601	-1.02706	05 46 22 20 00		40851592200024	
-finess:170782429	ehpad	EHPAD Residence Darcy-Brun	Fondation Diaconesses de Reuilly	13 Av Darcy	17750	Etaules	45.73506	-1.10295	05 46 36 42 63		52150496900077	
-finess:170782668	ehpad	EHPAD Residence les Bengalis	CCAS de la Tremblade	53 R des Calfats	17390	La Tremblade	45.78249	-1.15251	05 46 36 98 21		26170023100028	
-finess:170782700	residence	Residence l'Etang	CCAS de Royan	42 Bd de l Etang	17200	Royan	45.62495	-1.00862	05 46 38 66 53		26170011600039	
+finess:170782403	ehpad	EHPAD - Korian les Issambres	Les Issambres	12 R Paul Doumer	17200	Royan	45.62601	-1.02706	05 46 22 20 00		40851592200024	
+finess:170782429	ehpad	EHPAD Résidence Darcy-Brun	Fondation Diaconesses de Reuilly	13 Av Darcy	17750	Étaules	45.73506	-1.10295	05 46 36 42 63		52150496900077	
+finess:170782668	ehpad	EHPAD Résidence les Bengalis	CCAS de la Tremblade	53 R des Calfats	17390	La Tremblade	45.78249	-1.15251	05 46 36 98 21		26170023100028	
+finess:170782700	residence	Résidence l'Etang	CCAS de Royan	42 Bd de l Etang	17200	Royan	45.62495	-1.00862	05 46 38 66 53		26170011600039	
 finess:170783500	handicap_adultes	ESAT Fond des Diaconesses de Reuilly	Fondation Diaconesses de Reuilly	6 R des Gabelous	17530	Arvert	45.74557	-1.10902	05 46 36 41 58		52150496900135	
 finess:170783617	residence	Log-Foyer Valerie - le Suroit	C.C.a.S.	12 R Miguel de Pereyra	17110	St Georges de Didonne	45.60178	-1.00703	05 46 05 52 80		26170050400028	
-finess:170784433	residence	Residence du Parc	Centre Communal d'Action Sociale	875 Av du Trait d'Union	17190	St Georges d Oleron	45.97871	-1.33748	05 46 76 51 44		26170013200028	
-finess:170784771	domicile	SAAD CIAS du Bassin de Marennes	CIAS du Bassin de Marennes	23 R Dubois Meynardie	17320	Marennes Hiers Brouage	45.82229	-1.10790	05 46 85 98 41		20002381000035	
-finess:170784847	hopital	Hdj - Cmp - Nid d'Aigle	Centre Hospitalier de Jonzac	1 Av du Nid d Aigle	17200	Royan	45.62340	-1.01359	05 46 05 06 75		26170027200188	
+finess:170784433	residence	Résidence du Parc	Centre Communal d'Action Sociale	875 Av du Trait d'Union	17190	St Georges d Oleron	45.97871	-1.33748	05 46 76 51 44		26170013200028	
+finess:170784771	domicile	SAAD Cias du Bassin de Marennes	Cias du Bassin de Marennes	23 R Dubois Meynardie	17320	Marennes Hiers Brouage	45.82229	-1.10790	05 46 85 98 41		20002381000035	
+finess:170784847	hopital	Hdj - CMP - Nid d'Aigle	Centre Hospitalier de Jonzac	1 Av du Nid d Aigle	17200	Royan	45.62340	-1.01359	05 46 05 06 75		26170027200188	
 finess:170784888	handicap_enfants	Impro la Chrysalide	Association Emmanuelle	300 R des Coudrees	17450	St Laurent de la Pree	45.98300	-1.04383	05 46 84 79 80		43391243300136	
-finess:170785133	residence	Residence le Logis	CCAS de Royan	3 R du Logis	17640	Vaux sur Mer	45.64629	-1.06329	05 46 22 28 00		26170011600021	
+finess:170785133	residence	Résidence le Logis	CCAS de Royan	3 R du Logis	17640	Vaux sur Mer	45.64629	-1.06329	05 46 22 28 00		26170011600021	
 finess:170791180	ehpad	EHPAD Saint Pierre - CH Saint Pierre d'Oleron	CH St Pierre Oleron	R de Carinena	17310	St Pierre d Oleron	45.94265	-1.30501	05 46 76 31 00		26170037100022	
 finess:170791198	ehpad	EHPAD du CH Marennes	CH Dubois Meynardie Marennes	3 R du Docteur Roux	17320	Marennes Hiers Brouage	45.82160	-1.10021	05 46 85 81 81		26170030600077	
 finess:170800346	ehpad	EHPAD Saint Georges - CH Saint Pierre d'Oleron	CH St Pierre Oleron	9 R des Dames	17190	St Georges d Oleron	45.97903	-1.33403	05 46 76 31 00		26170037100030	
-finess:170801401	ehpad	EHPAD Residence Beausejour	SA Emeis - Siege Social	53 Av de l Etrade	17530	Arvert	45.74782	-1.13370	05 46 36 31 12		40125156601715	
-finess:170802383	handicap_adultes	Foyer Departemental Lannelongue	Foyer Departemental Lannelongue	30 Av du Debarquement	17370	St Trojan les Bains	45.81859	-1.21627	05 46 76 22 29		26171011500013	
-finess:170802789	hopital	USLD - CH Royan	Centre Hospitalier Royan-Atlantique	20 Av de Saint Sordelin	17205	Royan	45.62290	-1.04317	05 46 39 52 52		26170039700043	
-finess:170803118	ehpad	EHPAD - Residence le Louvois	Association Atash	2 R Etienne Tetaud	17560	Bourcefranc le Chapus	45.84870	-1.15487	05 46 85 71 41		78436145300110	
-finess:170803647	ehpad	EHPAD Residence Viteal Oleron	Le Nouveau Viteal Oleron	6 R Bonifaud	17310	St Pierre d Oleron	45.94740	-1.30543	05 46 47 15 61		92531862800037	
+finess:170801401	ehpad	EHPAD Résidence Beausejour	SA Emeis - Siege Social	53 Av de l Etrade	17530	Arvert	45.74782	-1.13370	05 46 36 31 12		40125156601715	
+finess:170802383	handicap_adultes	Foyer Départemental Lannelongue	Foyer Départemental Lannelongue	30 Av du Debarquement	17370	St Trojan les Bains	45.81859	-1.21627	05 46 76 22 29		26171011500013	
+finess:170802789	hopital	Usld - CH Royan	Centre Hospitalier Royan-Atlantique	20 Av de Saint Sordelin	17205	Royan	45.62290	-1.04317	05 46 39 52 52		26170039700043	
+finess:170803118	ehpad	EHPAD - Résidence le Louvois	Association Atash	2 R Etienne Tetaud	17560	Bourcefranc le Chapus	45.84870	-1.15487	05 46 85 71 41		78436145300110	
+finess:170803647	ehpad	EHPAD Résidence Viteal Oleron	Le Nouveau Viteal Oleron	6 R Bonifaud	17310	St Pierre d Oleron	45.94740	-1.30543	05 46 47 15 61		92531862800037	
 finess:170803761	protection	MECS Cafic Aplb	Association Pere le Bideau	24 Rte de la Grange	17920	Breuillet	45.68879	-1.06965	05 46 22 66 80		77556319000492	
-finess:170803951	ehpad	EHPAD Residence Harmonie	SA Emeis - Siege Social	13 R de la Poste	17920	Breuillet	45.69126	-1.05188	05 46 22 69 69		40125156601798	
+finess:170803951	ehpad	EHPAD Résidence Harmonie	SA Emeis - Siege Social	13 R de la Poste	17920	Breuillet	45.69126	-1.05188	05 46 22 69 69		40125156601798	
 finess:170804413	ehpad	EHPAD la Presqu'Ile	Presqu'Ile Fouras	1 Che de la Baie d'Yves	17450	Fouras	45.99493	-1.08039	05 46 82 33 33		82342201900021	
 finess:330026568	ehpad	EHPAD Marie José Lalanne	Fondation Partage et Vie	6 R Margot Lalanne	33930	Vendays Montalivet	45.35928	-1.06397	05 56 73 53 00		43997564001770	
 finess:330782640	ehpad	EHPAD St Jacques de Compostelle	M Retraite St Jacques de Compostelle	73 Rte des Lacs	33780	Soulac sur Mer	45.49164	-1.12216	05 56 73 50 50		26330576500020	
-finess:330793357	residence	Residence Autonomie le Soleil d'Or	CCAS  Soulac	R Jean Goudineau	33780	Soulac sur Mer	45.51410	-1.11497	05 56 73 29 18		26330502100028	
+finess:330793357	residence	Résidence Autonomie le Soleil d'Or	CCAS Soulac	R Jean Goudineau	33780	Soulac sur Mer	45.51410	-1.11497	05 56 73 29 18		26330502100028	
 finess:330798794	ehpad	EHPAD le Repos Marin	Colisee France	7 Bd Marsan de Montbrun	33780	Soulac sur Mer	45.50559	-1.12022	05 56 09 04 54		48008096900722	
 finess:330798828	ehpad	EHPAD Mirambeau	Fondation Erik & Odette Bocke	11 R Mirambeau	33590	St Vivien de Medoc	45.43500	-1.04493	05 56 09 44 51		31710026100096	
 mairie:1b636971-a247-4b3f-83bd-260906045e0e	mairie	Mairie du Grand-Village-Plage		3 boulevard de la Plage	17370	Le Grand-Village-Plage	45.86130	-1.23914	05 46 47 50 18	mairie@legrandvillageplage.fr	21170485300012	
@@ -77,8 +77,8 @@ mairie:1c68df76-3243-41cb-b3a1-f6f6be8b5dc3	mairie	Mairie de Fouras		Place Lenoi
 mairie:1c78f16b-9eae-42b2-ab91-02316a2f538c	mairie	Mairie de Saint-Just-Luzac		9 place André-Dulin	17320	Saint-Just-Luzac	45.80230	-1.03959	05 46 85 13 03	secretariat@saintjustluzac.fr	21170351700014	
 mairie:1cd6e677-4f48-4410-b7d8-b4d0361a3632	mairie	Mairie de Soulac-sur-Mer		2 rue de l'Hôtel-de-Ville	33780	Soulac-sur-Mer	45.51450	-1.12286	05 56 73 29 29	contact@mairie-soulac.fr	21330514700018	
 mairie:37158eac-8244-49ff-b6af-85ff8e6d5bf2	mairie	Mairie de Marennes-Hiers-Brouage		6 rue du Maréchal-Foch	17320	Marennes-Hiers-Brouage	45.82389	-1.10427	05 46 85 25 55	accueil.marennes@marennes.fr	20008513200013	
-mairie:3d646c8f-8749-4b72-86da-d7477e3d46e1	mairie	Mairie de Étaules		27 rue Charles-Hervé	17750	Étaules	45.73335	-1.10054	05 46 36 41 23	mairie@ville-etaules17.fr	21170155200013	
-mairie:409ced80-e4de-4a38-b0fc-86306f19a352	mairie	Mairie de Arvert		1 place Jacques-Lacombe	17530	Arvert	45.74159	-1.12744	05 46 36 40 36	mairie@ville-arvert.fr	21170021600016	
+mairie:3d646c8f-8749-4b72-86da-d7477e3d46e1	mairie	Mairie d'Étaules		27 rue Charles-Hervé	17750	Étaules	45.73335	-1.10054	05 46 36 41 23	mairie@ville-etaules17.fr	21170155200013	
+mairie:409ced80-e4de-4a38-b0fc-86306f19a352	mairie	Mairie d'Arvert		1 place Jacques-Lacombe	17530	Arvert	45.74159	-1.12744	05 46 36 40 36	mairie@ville-arvert.fr	21170021600016	
 mairie:49a7f0d4-a4e2-4c2a-98d4-78697859694d	mairie	Mairie de Saint-Palais-sur-Mer		1 avenue de Courlay	17420	Saint-Palais-sur-Mer	45.64311	-1.08610	05 46 23 56 56	mairie@stpalaissurmer.fr	21170380600011	
 mairie:5487bc9f-59ea-410c-b2fb-7d16e599be3a	mairie	Mairie du Verdon-sur-Mer		9 boulevard Lahens	33123	Le Verdon-sur-Mer	45.54678	-1.06186	05 56 09 60 19	contact@ville-verdon.org	21330544400068	
 mairie:5530e0e2-f246-4623-9fd2-16f14c4b64a7	mairie	Mairie de Vensac		1 place de la Mairie	33590	Vensac	45.39780	-1.04104	05 56 09 44 04	mairiedevensac@vensac-medoc.com	21330541000010	
@@ -112,63 +112,63 @@ mairie:ee531501-bb01-4d6a-a3d1-d5e6645a1049	mairie	Mairie de Chaillevette		30 ru
 mairie:f0c201df-9481-4663-9491-b13f5854854e	mairie	Mairie de Nieulle-sur-Seudre		4 place de la Mairie	17600	Nieulle-sur-Seudre	45.75307	-1.00249	05 46 85 12 04	secretariat@nieullesurseudre.fr	21170265900015	
 mairie:f9235405-3dd0-41cf-aa02-e722bed24891	mairie	Mairie de Saint-Vivien-de-Médoc		1 place de la Brigade-Carnot	33590	Saint-Vivien-de-Médoc	45.43130	-1.03565	05 56 09 40 17	mairiestviviendemedoc@wanadoo.fr	21330490000011	
 mairie:fdf5ac31-1468-4dae-81cb-0d0c438afbfe	mairie	Mairie de Beaugeay		1 rue des Ridollières	17620	Beaugeay	45.86940	-1.00146	05 46 83 30 46	mairie.beaugeay@wanadoo.fr	21170036400014	
-uai:0170404X	ecole	Ecole maternelle Louise Michel Fouras		Rue Trop Tôt Venu	17450	Fouras	45.99027	-1.08459	05 46 84 68 80	ce.0170404X@ac-poitiers.fr		
-uai:0170407A	ecole	Ecole maternelle Les Tilleuls Marennes		Rue Samuel de Champlain	17320	Marennes-Hiers-Brouage	45.82470	-1.10479	05 46 85 05 11	ce.0170407A@ac-poitiers.fr		
-uai:0170448V	ecole	Ecole maternelle La Clairière René Coty Royan		8 avenue de la Chênaie	17200	Royan	45.62080	-1.01160	05 46 05 32 54	ce.0170448V@ac-poitiers.fr		
-uai:0170450X	ecole	Ecole maternelle Jean Papeau Royan		25 rue des Pivoines	17200	Royan	45.64427	-1.03363	05 46 39 13 24	ce.0170450X@ac-poitiers.fr		
-uai:0170464M	ecole	Ecole primaire de Saint-Nazaire-sur-Charente		2 rue des Ecoles	17780	Saint-Nazaire-sur-Charente	45.93560	-1.05102	05 46 84 84 94	ce.0170464M@ac-poitiers.fr		
-uai:0170475Z	ecole	Ecole élémentaire Pierre Loti St Pierre d'Oléron		Place Camille Memain	17310	Saint-Pierre-d'Oléron	45.94503	-1.30543	05 46 47 02 44	ce.0170475Z@ac-poitiers.fr		
-uai:0170477B	ecole	Ecole primaire Jean Jaurès St Pierre d'Oléron		1 rue des Ecluses	17310	Saint-Pierre-d'Oléron	45.91979	-1.32976	05 46 47 10 01	ce.0170477B@ac-poitiers.fr		
-uai:0170498Z	ecole	Ecole maternelle Jean Jaurès Bourcefranc le Chapus		6 rue de la Plataine	17560	Bourcefranc-le-Chapus	45.84769	-1.14467	05 46 85 04 59	ce.0170498Z@ac-poitiers.fr		
-uai:0170499A	ecole	Ecole maternelle Françoise Dolto Le Château d'Oléron		Rue Jean Hay	17480	Le Château-d'Oléron	45.88528	-1.19783	05 46 47 62 52	ce.0170499A@ac-poitiers.fr		
-uai:0170502D	ecole	Ecole maternelle d'Etaules		20 rue Charles Hervé	17750	Etaules	45.73339	-1.10129	05 46 36 40 72	ce.0170502D@ac-poitiers.fr		
-uai:0170516U	ecole	Ecole élémentaire de Saint-Froult		10 rue de l'Europe	17780	Saint-Froult	45.92010	-1.05870	05 46 84 96 72	ce.0170516U@ac-poitiers.fr		
-uai:0170549E	ecole	Ecole primaire Olympe de Gouges Saint-Laurent-de-la-Prée		116 route de l'Intendance	17450	Saint-Laurent-de-la-Prée	45.99291	-1.02406	05 46 84 20 53	ce.0170549E@ac-poitiers.fr		
-uai:0170585U	ecole	Ecole primaire Louis Bouchet Royan		20 rue du Champ des Oiseaux	17200	Royan	45.62449	-1.03384	05 46 38 73 42	ce.0170585U@ac-poitiers.fr		
-uai:0170587W	ecole	Ecole élémentaire La Clairière Royan		2 avenue de la Clairière	17200	Royan	45.62059	-1.01212	05 46 05 02 76	ce.0170587W@ac-poitiers.fr		
-uai:0170590Z	ecole	Ecole élémentaire Jean Papeau Royan		25 rue des Pivoines	17200	Royan	45.64490	-1.03268	05 46 39 01 57	ce.0170590Z@ac-poitiers.fr		
-uai:0170598H	ecole	Ecole primaire des Chênes St Augustin		4 place du Foyer rural	17570	Saint-Augustin	45.67711	-1.10046	05 46 23 43 22	ce.0170598H@ac-poitiers.fr		
-uai:0170618E	ecole	Ecole primaire La Sablière La Tremblade		27 ter rue de la Sablière	17390	La Tremblade	45.77203	-1.14502	05 46 36 02 28	ce.0170618E@ac-poitiers.fr		
-uai:0170638B	ecole	Ecole primaire Descartes Port des Barques		5 rue des Ecoles	17730	Port-des-Barques	45.94782	-1.08265	05 46 84 83 70	ce.0170638B@ac-poitiers.fr		
-uai:0170640D	ecole	Ecole maternelle Des Dunes Le Grand Village		2 passage des écoliers	17370	Le Grand-Village-Plage	45.86185	-1.23937	05 46 47 51 17	ce.0170640D@ac-poitiers.fr		
-uai:0170682Z	ecole	Ecole primaire Denis Ricard St Sulpice de Royan		2 place des Ecoles	17200	Saint-Sulpice-de-Royan	45.67340	-1.00976	05 46 23 01 85	ce.0170682Z@ac-poitiers.fr		
-uai:0170698S	ecole	Ecole primaire de Soubise		5 rue Victor Hugo	17780	Soubise	45.92518	-1.00955	05 46 84 92 77	ce.0170698S@ac-poitiers.fr		
-uai:0170718N	ecole	Ecole primaire de Mornac-sur-Seudre		18 rue des Halles	17113	Mornac-sur-Seudre	45.70867	-1.02936	05 46 22 78 33	ce.0170718N@ac-poitiers.fr		
-uai:0170735G	ecole	Ecole primaire de Nieulle-sur-Seudre		Place de la Mairie	17600	Nieulle-sur-Seudre	45.75302	-1.00248	05 46 85 15 80	ce.0170735G@ac-poitiers.fr		
-uai:0170765P	ecole	Ecole primaire Samuel de Champlain Marennes Hiers Brouage		7 rue des Casernes	17320	Marennes-Hiers-Brouage	45.86598	-1.07263	05 46 85 23 40	ce.0170765P@ac-poitiers.fr		
-uai:0170792U	ecole	Ecole élémentaire Henri Aubin Marennes		158 rue Georges Clémenceau	17320	Marennes-Hiers-Brouage	45.82572	-1.11021	05 86 57 00 64	ce.0170792U@ac-poitiers.fr		
-uai:0170798A	ecole	Ecole primaire des Mathes		10 rue Henri Erable	17570	Les Mathes	45.71832	-1.14798	05 46 22 44 26	ce.0170798A@ac-poitiers.fr		
-uai:0170837T	ecole	Ecole élémentaire d'Etaules		2 rue des Ecoles	17750	Etaules	45.73349	-1.10030	05 46 36 25 74	ce.0170837T@ac-poitiers.fr		
-uai:0170849F	ecole	Ecole élémentaire Jean Michenot Fouras		Place Félix Jacques	17450	Fouras	45.98847	-1.09497	05 46 84 60 07	ce.0170849F@ac-poitiers.fr		
-uai:0170855M	ecole	Ecole primaire Simone Veil Breuillet		2 place de la Poste	17920	Breuillet	45.69073	-1.05397	05 46 22 61 44	ce.0170855M@ac-poitiers.fr		
-uai:0170870D	ecole	Ecole primaire Bernard Tastet de Chaillevette		26 rue de la Mairie	17890	Chaillevette	45.73178	-1.06994	05 46 36 64 98	ce.0170870D@ac-poitiers.fr		
-uai:0170891B	ecole	Ecole élémentaire d'Argencourt Le Château d'Oléron		Rue Chanzy	17480	Le Château-d'Oléron	45.88474	-1.19743	05 46 47 61 57	ce.0170891B@ac-poitiers.fr		
-uai:0170925N	ecole	Ecole élémentaire d'Arvert		2 rue des Pierrières	17530	Arvert	45.74067	-1.12178	05 46 36 45 08	ce.0170925N@ac-poitiers.fr		
-uai:0170937B	ecole	Ecole élémentaire Jean Bouchet Beaugeay		3 rue des Ridollières	17620	Beaugeay	45.87230	-1.00105	05 46 83 24 96	ce.0170937B@ac-poitiers.fr		
-uai:0170950R	ecole	Ecole élémentaire Herriot Bourcefranc le Chapus		9 bis rue de l'Hôtel de Ville	17560	Bourcefranc-le-Chapus	45.84730	-1.14639	05 46 85 03 97	ce.0170950R@ac-poitiers.fr		
-uai:0170956X	ecole	Ecole maternelle Jules Ferry St Pierre d'Oléron		Rue de la Corderie	17310	Saint-Pierre-d'Oléron	45.94350	-1.30873	05 46 47 00 59	ce.0170956X@ac-poitiers.fr		
-uai:0171068U	ecole	Ecole primaire privée Notre-Dame de La Sagesse		25 rue de la Seudre	17390	La Tremblade	45.77091	-1.14061	05 46 36 12 31	ce.0171068U@ac-poitiers.fr		
-uai:0171076C	ecole	Ecole primaire privée Jeanne d'Arc		29 rue Pierre Loti	17310	Saint-Pierre-d'Oléron	45.94360	-1.30301	05 46 47 14 68	ce.0171076C@ac-poitiers.fr		
-uai:0171101E	ecole	Ecole maternelle d'Arvert		51 rue du Bourg	17530	Arvert	45.73938	-1.12430	05 46 36 45 09	ce.0171101E@ac-poitiers.fr		
-uai:0171114U	ecole	Ecole primaire l'Yeuse Royan		55 boulevard de la Marne	17200	Royan	45.62600	-1.00737	05 46 05 45 67	ce.0171114U@ac-poitiers.fr		
-uai:0171148F	ecole	Ecole élémentaire Henri Seguin St Trojan les Bains		18 rue Victor Belliard	17370	Saint-Trojan-les-Bains	45.84036	-1.21021	05 46 76 02 62	ce.0171148F@ac-poitiers.fr		
-uai:0171166A	ecole	Ecole élémentaire Maurice Renard Dolus d'Oléron		23 rue des Ecoles	17550	Dolus-d'Oléron	45.91055	-1.26034	05 46 75 34 99	ce.0171166A@ac-poitiers.fr		
-uai:0171167B	ecole	Ecole primaire Eric Tabarly St Just Luzac		12 rue du 19 Mars 1962	17320	Saint-Just-Luzac	45.80295	-1.04055	05 17 25 03 28	ce.0171167B@ac-poitiers.fr		
-uai:0171177M	ecole	Ecole maternelle de Dolus-d'Oléron		57 rue des Ecoles	17550	Dolus-d'Oléron	45.91266	-1.25880	05 46 75 43 49	ce.0171177M@ac-poitiers.fr		
-uai:0171194F	ecole	Ecole élémentaire du Trait d'Union St Georges d'Oléron		Rue du Cellier	17190	Saint-Georges-d'Oléron	45.97668	-1.33970	05 46 76 51 41	ce.0171194F@ac-poitiers.fr		
-uai:0171195G	ecole	Ecole primaire Lucien Robin St Palais sur Mer		73 avenue de Courlay	17420	Saint-Palais-sur-Mer	45.64904	-1.08153	05 46 23 44 30	ce.0171195G@ac-poitiers.fr		
-uai:0171233Y	ecole	Ecole primaire de Vaux-sur-Mer		30 rue de la Clairière	17640	Vaux-sur-Mer	45.63786	-1.06280	05 46 38 52 16	ce.0171233Y@ac-poitiers.fr		
-uai:0171241G	ecole	Ecole maternelle Trait d'Union St Georges d'Oléron		630 avenue du Trait d'Union	17190	Saint-Georges-d'Oléron	45.97752	-1.33997	05 46 76 50 45	ce.0171241G@ac-poitiers.fr		
-uai:0171384M	ecole	Ecole maternelle de Moëze		Avenue du Général de Gaulle	17780	Moëze	45.90372	-1.03731	05 46 84 95 28	ce.0171384M@ac-poitiers.fr		
+uai:0170404X	ecole	École maternelle Louise Michel Fouras		Rue Trop Tôt Venu	17450	Fouras	45.99027	-1.08459	05 46 84 68 80	ce.0170404X@ac-poitiers.fr		
+uai:0170407A	ecole	École maternelle Les Tilleuls Marennes		Rue Samuel de Champlain	17320	Marennes-Hiers-Brouage	45.82470	-1.10479	05 46 85 05 11	ce.0170407A@ac-poitiers.fr		
+uai:0170448V	ecole	École maternelle La Clairière René Coty Royan		8 avenue de la Chênaie	17200	Royan	45.62080	-1.01160	05 46 05 32 54	ce.0170448V@ac-poitiers.fr		
+uai:0170450X	ecole	École maternelle Jean Papeau Royan		25 rue des Pivoines	17200	Royan	45.64427	-1.03363	05 46 39 13 24	ce.0170450X@ac-poitiers.fr		
+uai:0170464M	ecole	École primaire de Saint-Nazaire-sur-Charente		2 rue des Ecoles	17780	Saint-Nazaire-sur-Charente	45.93560	-1.05102	05 46 84 84 94	ce.0170464M@ac-poitiers.fr		
+uai:0170475Z	ecole	École élémentaire Pierre Loti St Pierre d'Oléron		Place Camille Memain	17310	Saint-Pierre-d'Oléron	45.94503	-1.30543	05 46 47 02 44	ce.0170475Z@ac-poitiers.fr		
+uai:0170477B	ecole	École primaire Jean Jaurès St Pierre d'Oléron		1 rue des Ecluses	17310	Saint-Pierre-d'Oléron	45.91979	-1.32976	05 46 47 10 01	ce.0170477B@ac-poitiers.fr		
+uai:0170498Z	ecole	École maternelle Jean Jaurès Bourcefranc le Chapus		6 rue de la Plataine	17560	Bourcefranc-le-Chapus	45.84769	-1.14467	05 46 85 04 59	ce.0170498Z@ac-poitiers.fr		
+uai:0170499A	ecole	École maternelle Françoise Dolto Le Château d'Oléron		Rue Jean Hay	17480	Le Château-d'Oléron	45.88528	-1.19783	05 46 47 62 52	ce.0170499A@ac-poitiers.fr		
+uai:0170502D	ecole	École maternelle d'Étaules		20 rue Charles Hervé	17750	Étaules	45.73339	-1.10129	05 46 36 40 72	ce.0170502D@ac-poitiers.fr		
+uai:0170516U	ecole	École élémentaire de Saint-Froult		10 rue de l'Europe	17780	Saint-Froult	45.92010	-1.05870	05 46 84 96 72	ce.0170516U@ac-poitiers.fr		
+uai:0170549E	ecole	École primaire Olympe de Gouges Saint-Laurent-de-la-Prée		116 route de l'Intendance	17450	Saint-Laurent-de-la-Prée	45.99291	-1.02406	05 46 84 20 53	ce.0170549E@ac-poitiers.fr		
+uai:0170585U	ecole	École primaire Louis Bouchet Royan		20 rue du Champ des Oiseaux	17200	Royan	45.62449	-1.03384	05 46 38 73 42	ce.0170585U@ac-poitiers.fr		
+uai:0170587W	ecole	École élémentaire La Clairière Royan		2 avenue de la Clairière	17200	Royan	45.62059	-1.01212	05 46 05 02 76	ce.0170587W@ac-poitiers.fr		
+uai:0170590Z	ecole	École élémentaire Jean Papeau Royan		25 rue des Pivoines	17200	Royan	45.64490	-1.03268	05 46 39 01 57	ce.0170590Z@ac-poitiers.fr		
+uai:0170598H	ecole	École primaire des Chênes St Augustin		4 place du Foyer rural	17570	Saint-Augustin	45.67711	-1.10046	05 46 23 43 22	ce.0170598H@ac-poitiers.fr		
+uai:0170618E	ecole	École primaire La Sablière La Tremblade		27 ter rue de la Sablière	17390	La Tremblade	45.77203	-1.14502	05 46 36 02 28	ce.0170618E@ac-poitiers.fr		
+uai:0170638B	ecole	École primaire Descartes Port des Barques		5 rue des Ecoles	17730	Port-des-Barques	45.94782	-1.08265	05 46 84 83 70	ce.0170638B@ac-poitiers.fr		
+uai:0170640D	ecole	École maternelle Des Dunes Le Grand Village		2 passage des écoliers	17370	Le Grand-Village-Plage	45.86185	-1.23937	05 46 47 51 17	ce.0170640D@ac-poitiers.fr		
+uai:0170682Z	ecole	École primaire Denis Ricard St Sulpice de Royan		2 place des Ecoles	17200	Saint-Sulpice-de-Royan	45.67340	-1.00976	05 46 23 01 85	ce.0170682Z@ac-poitiers.fr		
+uai:0170698S	ecole	École primaire de Soubise		5 rue Victor Hugo	17780	Soubise	45.92518	-1.00955	05 46 84 92 77	ce.0170698S@ac-poitiers.fr		
+uai:0170718N	ecole	École primaire de Mornac-sur-Seudre		18 rue des Halles	17113	Mornac-sur-Seudre	45.70867	-1.02936	05 46 22 78 33	ce.0170718N@ac-poitiers.fr		
+uai:0170735G	ecole	École primaire de Nieulle-sur-Seudre		Place de la Mairie	17600	Nieulle-sur-Seudre	45.75302	-1.00248	05 46 85 15 80	ce.0170735G@ac-poitiers.fr		
+uai:0170765P	ecole	École primaire Samuel de Champlain Marennes Hiers Brouage		7 rue des Casernes	17320	Marennes-Hiers-Brouage	45.86598	-1.07263	05 46 85 23 40	ce.0170765P@ac-poitiers.fr		
+uai:0170792U	ecole	École élémentaire Henri Aubin Marennes		158 rue Georges Clémenceau	17320	Marennes-Hiers-Brouage	45.82572	-1.11021	05 86 57 00 64	ce.0170792U@ac-poitiers.fr		
+uai:0170798A	ecole	École primaire des Mathes		10 rue Henri Erable	17570	Les Mathes	45.71832	-1.14798	05 46 22 44 26	ce.0170798A@ac-poitiers.fr		
+uai:0170837T	ecole	École élémentaire d'Étaules		2 rue des Ecoles	17750	Étaules	45.73349	-1.10030	05 46 36 25 74	ce.0170837T@ac-poitiers.fr		
+uai:0170849F	ecole	École élémentaire Jean Michenot Fouras		Place Félix Jacques	17450	Fouras	45.98847	-1.09497	05 46 84 60 07	ce.0170849F@ac-poitiers.fr		
+uai:0170855M	ecole	École primaire Simone Veil Breuillet		2 place de la Poste	17920	Breuillet	45.69073	-1.05397	05 46 22 61 44	ce.0170855M@ac-poitiers.fr		
+uai:0170870D	ecole	École primaire Bernard Tastet de Chaillevette		26 rue de la Mairie	17890	Chaillevette	45.73178	-1.06994	05 46 36 64 98	ce.0170870D@ac-poitiers.fr		
+uai:0170891B	ecole	École élémentaire d'Argencourt Le Château d'Oléron		Rue Chanzy	17480	Le Château-d'Oléron	45.88474	-1.19743	05 46 47 61 57	ce.0170891B@ac-poitiers.fr		
+uai:0170925N	ecole	École élémentaire d'Arvert		2 rue des Pierrières	17530	Arvert	45.74067	-1.12178	05 46 36 45 08	ce.0170925N@ac-poitiers.fr		
+uai:0170937B	ecole	École élémentaire Jean Bouchet Beaugeay		3 rue des Ridollières	17620	Beaugeay	45.87230	-1.00105	05 46 83 24 96	ce.0170937B@ac-poitiers.fr		
+uai:0170950R	ecole	École élémentaire Herriot Bourcefranc le Chapus		9 bis rue de l'Hôtel de Ville	17560	Bourcefranc-le-Chapus	45.84730	-1.14639	05 46 85 03 97	ce.0170950R@ac-poitiers.fr		
+uai:0170956X	ecole	École maternelle Jules Ferry St Pierre d'Oléron		Rue de la Corderie	17310	Saint-Pierre-d'Oléron	45.94350	-1.30873	05 46 47 00 59	ce.0170956X@ac-poitiers.fr		
+uai:0171068U	ecole	École primaire privée Notre-Dame de La Sagesse		25 rue de la Seudre	17390	La Tremblade	45.77091	-1.14061	05 46 36 12 31	ce.0171068U@ac-poitiers.fr		
+uai:0171076C	ecole	École primaire privée Jeanne d'Arc		29 rue Pierre Loti	17310	Saint-Pierre-d'Oléron	45.94360	-1.30301	05 46 47 14 68	ce.0171076C@ac-poitiers.fr		
+uai:0171101E	ecole	École maternelle d'Arvert		51 rue du Bourg	17530	Arvert	45.73938	-1.12430	05 46 36 45 09	ce.0171101E@ac-poitiers.fr		
+uai:0171114U	ecole	École primaire l'Yeuse Royan		55 boulevard de la Marne	17200	Royan	45.62600	-1.00737	05 46 05 45 67	ce.0171114U@ac-poitiers.fr		
+uai:0171148F	ecole	École élémentaire Henri Seguin St Trojan les Bains		18 rue Victor Belliard	17370	Saint-Trojan-les-Bains	45.84036	-1.21021	05 46 76 02 62	ce.0171148F@ac-poitiers.fr		
+uai:0171166A	ecole	École élémentaire Maurice Renard Dolus d'Oléron		23 rue des Ecoles	17550	Dolus-d'Oléron	45.91055	-1.26034	05 46 75 34 99	ce.0171166A@ac-poitiers.fr		
+uai:0171167B	ecole	École primaire Eric Tabarly St Just Luzac		12 rue du 19 Mars 1962	17320	Saint-Just-Luzac	45.80295	-1.04055	05 17 25 03 28	ce.0171167B@ac-poitiers.fr		
+uai:0171177M	ecole	École maternelle de Dolus-d'Oléron		57 rue des Ecoles	17550	Dolus-d'Oléron	45.91266	-1.25880	05 46 75 43 49	ce.0171177M@ac-poitiers.fr		
+uai:0171194F	ecole	École élémentaire du Trait d'Union St Georges d'Oléron		Rue du Cellier	17190	Saint-Georges-d'Oléron	45.97668	-1.33970	05 46 76 51 41	ce.0171194F@ac-poitiers.fr		
+uai:0171195G	ecole	École primaire Lucien Robin St Palais sur Mer		73 avenue de Courlay	17420	Saint-Palais-sur-Mer	45.64904	-1.08153	05 46 23 44 30	ce.0171195G@ac-poitiers.fr		
+uai:0171233Y	ecole	École primaire de Vaux-sur-Mer		30 rue de la Clairière	17640	Vaux-sur-mer	45.63786	-1.06280	05 46 38 52 16	ce.0171233Y@ac-poitiers.fr		
+uai:0171241G	ecole	École maternelle Trait d'Union St Georges d'Oléron		630 avenue du Trait d'Union	17190	Saint-Georges-d'Oléron	45.97752	-1.33997	05 46 76 50 45	ce.0171241G@ac-poitiers.fr		
+uai:0171384M	ecole	École maternelle de Moëze		Avenue du Général de Gaulle	17780	Moëze	45.90372	-1.03731	05 46 84 95 28	ce.0171384M@ac-poitiers.fr		
 uai:0330582D	ecole	Groupe scolaire Pierre Vigneau		23 route de Bordeaux	33121	Carcans	45.07881	-1.04239	06 20 60 13 91	ce.0330582D@ac-bordeaux.fr		
-uai:0330743D	ecole	Ecole primaire		75 rue des Goélands	33590	Grayan-et-l'Hôpital	45.44504	-1.08297	05 56 09 43 05	ce.0330743D@ac-bordeaux.fr		
-uai:0330764B	ecole	Ecole primaire Etienne Guy TESSIER		Rue François Mitterrand	33990	Hourtin	45.19096	-1.05446	05 56 09 12 63	ce.0330764B@ac-bordeaux.fr		
-uai:0330784Y	ecole	Ecole primaire Antonia Guitard		Rue Jean Michel	33680	Lacanau	45.00340	-1.19365	05 57 70 04 16	ce.0330784Y@ac-bordeaux.fr		
-uai:0330952F	ecole	Ecole primaire		3 place du 11 Novembre	33990	Naujac-sur-Mer	45.25370	-1.02478	05 56 73 01 80	ce.0330952F@ac-bordeaux.fr		
-uai:0331360Z	ecole	Ecole primaire		Place de la Mairie	33930	Vendays-Montalivet	45.35690	-1.06192	05 56 41 76 49	ce.0331360Z@ac-bordeaux.fr		
-uai:0331362B	ecole	Ecole maternelle		1 rue des Ecoliers	33590	Vensac	45.39762	-1.04051	05 56 09 55 18	ce.0331362B@ac-bordeaux.fr		
-uai:0331874H	ecole	Ecole élémentaire		Rue du 11 Novembre 1918	33590	Talais	45.46898	-1.06133	05 56 09 85 17	ce.0331874H@ac-bordeaux.fr		
-uai:0331967J	ecole	Ecole primaire privée Saint Joseph		9 rue de la Mairie	33930	Vendays-Montalivet	45.35654	-1.06143	05 56 41 70 26	ce.0331967J@ac-bordeaux.fr		
-uai:0332142Z	ecole	Ecole primaire		18 cours Pierre Lassalle	33590	Saint-Vivien-de-Médoc	45.42693	-1.03408	09 60 37 64 35	ce.0332142Z@ac-bordeaux.fr		
-uai:0332603A	ecole	Ecole primaire Jules Ferry		5 place Georges Clémenceau	33780	Soulac-sur-Mer	45.50555	-1.12287	05 56 09 82 80	ce.0332603A@ac-bordeaux.fr		
-uai:0332620U	ecole	Ecole primaire Georges Poirier		Avenue de la Plage	33123	Le Verdon-sur-Mer	45.54694	-1.05878	05 56 09 61 56	ce.0332620U@ac-bordeaux.fr		
+uai:0330743D	ecole	École primaire		75 rue des Goélands	33590	Grayan-et-l'Hôpital	45.44504	-1.08297	05 56 09 43 05	ce.0330743D@ac-bordeaux.fr		
+uai:0330764B	ecole	École primaire Etienne Guy Tessier		Rue François Mitterrand	33990	Hourtin	45.19096	-1.05446	05 56 09 12 63	ce.0330764B@ac-bordeaux.fr		
+uai:0330784Y	ecole	École primaire Antonia Guitard		Rue Jean Michel	33680	Lacanau	45.00340	-1.19365	05 57 70 04 16	ce.0330784Y@ac-bordeaux.fr		
+uai:0330952F	ecole	École primaire		3 place du 11 Novembre	33990	Naujac-sur-Mer	45.25370	-1.02478	05 56 73 01 80	ce.0330952F@ac-bordeaux.fr		
+uai:0331360Z	ecole	École primaire		Place de la Mairie	33930	Vendays-Montalivet	45.35690	-1.06192	05 56 41 76 49	ce.0331360Z@ac-bordeaux.fr		
+uai:0331362B	ecole	École maternelle		1 rue des Ecoliers	33590	Vensac	45.39762	-1.04051	05 56 09 55 18	ce.0331362B@ac-bordeaux.fr		
+uai:0331874H	ecole	École élémentaire		Rue du 11 Novembre 1918	33590	Talais	45.46898	-1.06133	05 56 09 85 17	ce.0331874H@ac-bordeaux.fr		
+uai:0331967J	ecole	École primaire privée Saint Joseph		9 rue de la Mairie	33930	Vendays-Montalivet	45.35654	-1.06143	05 56 41 70 26	ce.0331967J@ac-bordeaux.fr		
+uai:0332142Z	ecole	École primaire		18 cours Pierre Lassalle	33590	Saint-Vivien-de-Médoc	45.42693	-1.03408	09 60 37 64 35	ce.0332142Z@ac-bordeaux.fr		
+uai:0332603A	ecole	École primaire Jules Ferry		5 place Georges Clémenceau	33780	Soulac-sur-Mer	45.50555	-1.12287	05 56 09 82 80	ce.0332603A@ac-bordeaux.fr		
+uai:0332620U	ecole	École primaire Georges Poirier		Avenue de la Plage	33123	Le Verdon-sur-Mer	45.54694	-1.05878	05 56 09 61 56	ce.0332620U@ac-bordeaux.fr		

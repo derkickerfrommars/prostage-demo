@@ -21,6 +21,7 @@ const TRACES = {
   voiture: html`<path d="M4 16.500v-4l2-5.500a1.500 1.500 0 0 1 1.400-1h9.200a1.500 1.500 0 0 1 1.400 1l2 5.500v4zM4 12.500h16M5.500 16.500V19M18.500 16.500V19M7.500 14.500v.01M16.500 14.500v.01"/>`,
   velo: html`<circle cx="5.500" cy="16" r="3.500"/><circle cx="18.500" cy="16" r="3.500"/><path d="M5.500 16 9 9h6l3.500 7M9 9l3.500 7H5.500M12.500 16 15 9l-.800-3h2.300M7.500 9H10"/>`,
 };
+TRACES.visites = html`<path d="M12 21s-6.500-5.600-6.500-11A6.500 6.500 0 0 1 18.500 10c0 5.400-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.400"/>`;
 TRACES.suivi = TRACES.suivre;
 export const icone = (n) => html`<svg class="icone" viewBox="0 0 24 24" aria-hidden="true">${TRACES[n]}</svg>`;
 // La teinte dépend de la personne : on la reconnaît d'un écran à l'autre.

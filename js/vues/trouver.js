@@ -4,7 +4,7 @@ import { TYPES, FILIERES, STATUTS, RESULTATS, TRAJET_MAX, distance } from '../re
 import { poser, tracer, dansZone } from '../carte.js';
 import { blocTel, origineTel, blocTrajet } from '../fiches.js';
 
-const t = { pour: undefined, source: 'annuaire', depart: 'lycee', adresse: null, rayon: 20, types: null, q: '', temps: String(TRAJET_MAX), profil: 'tc', proches: new Map(), demande: '', tc: null, couvert: null, res: null, iso: null, choix: new Set(), attente: false, trajet: null, n: 0, limite: 60 };
+const t = { pour: undefined, dabord: true, source: 'annuaire', depart: 'lycee', adresse: null, rayon: 20, types: null, q: '', temps: String(TRAJET_MAX), profil: 'tc', proches: new Map(), demande: '', tc: null, couvert: null, res: null, iso: null, choix: new Set(), attente: false, trajet: null, n: 0, limite: 60 };
 const DEPART = () => (t.depart === 'adresse' ? t.adresse : t.depart === 'lycee' ? (E.lycee.lat ? { ...E.lycee } : null) : (() => { const e = I.eleves.get(Number(t.depart)); return e?.lat ? { lat: e.lat, lon: e.lon, nom: `${nomE(e)}, ${e.ville}` } : null; })());
 // On cherche pour une classe à la fois : ses lieux possibles et ses élèves, sans mélanger les filières.
 const classesP = () => (periode()?.classes || []).map((c) => I.classes.get(c)).filter(Boolean).sort(triClasse);
@@ -32,6 +32,14 @@ async function chercherProches(rendre) {
 function lesPlusProches(x) {
   const l = (t.proches.get(x.cle) || []).filter(([i]) => { const e = I.eleves.get(i); return e && !stage(i, periode()?.id) && TYPES[x.type].filieres.includes(I.classes.get(e.classe_id)?.filiere); });
   return l.length > 0 && html`<span class="doux">Proche de ${l.slice(0, 3).map(([i, m], n) => html`${n ? ', ' : ''}${nomE(I.eleves.get(i))} (${duree(m)})`)}${l.length > 3 ? ` et ${pl(l.length - 3, 'autre élève', 'autres élèves')}` : ''}</span>`;
+}
+
+// Depuis la fiche d'un élève : sa classe, sa commune comme départ, ses lieux possibles.
+export function chercherPour(e) {
+  const c = I.classes.get(e.classe_id), p = periode();
+  if (c && p && !p.classes.includes(c.id)) { const autre = E.periodes.find((x) => x.classes.includes(c.id) && !stage(e.id, x.id) && x.fin >= new Date().toISOString().slice(0, 10)); if (autre) ui.periode = autre.id; }
+  Object.assign(t, { source: 'annuaire', pour: c ? String(c.id) : '', depart: e.lat != null ? String(e.id) : 'lycee', types: null, demande: '', proches: new Map(), iso: null, res: null, trajet: null, q: '', limite: 60 });
+  if (e.lat == null) avis(`L'adresse ${e.prenom ? `de ${e.prenom}` : "de l'élève"} n'est pas renseignée : la recherche part du lycée.`);
 }
 
 export async function chercher(rendre) {
@@ -64,7 +72,12 @@ async function chercherZone(rendre) {
 function liste() {
   const d = DEPART();
   let l;
-  if (t.source === 'annuaire') l = (t.res?.lieux || []).map((x) => ({ ...x, s: I.refs.get(x.ref), cle: x.ref }));
+  if (t.source === 'annuaire') {
+    l = (t.res?.lieux || []).map((x) => ({ ...x, s: I.refs.get(x.ref), cle: x.ref }));
+    // Ceux qui ont déjà accueilli nos élèves passent devant, puis les refus à recontacter ; l'ordre de distance est gardé dans chaque groupe.
+    const rang = (x) => (!x.s ? 1 : x.s.statut === 'partenaire' ? 0 : aRecontacter(x.s) ? 1 : x.s.statut === 'refus' ? 3 : 2);
+    if (t.dabord) l = l.map((x, i) => [x, i]).sort(([a, i], [b, j]) => rang(a) - rang(b) || i - j).map(([x]) => x);
+  }
   else {
     const p = periode(), m = sansAccent(t.q);
     const dans = t.source === 'stages' ? new Set((I.affPeriode.get(p?.id) || []).map((a) => a.structure_id)) : null;
@@ -76,27 +89,32 @@ function liste() {
 }
 
 export function trouver() {
-  const d = DEPART(), l = liste(), p = periode(), aEleves = E.eleves.filter((e) => e.lat && !e.archive).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+  const d = DEPART(), l = liste(), p = periode(), c = pour();
+  // « Autour de » : les élèves de la classe choisie, ceux encore sans stage d'abord.
+  const aEleves = E.eleves.filter((e) => e.lat && !e.archive && (!c || e.classe_id === c.id || t.depart === String(e.id))).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+  const sansP = aEleves.filter((e) => !p || !stage(e.id, p.id)), avecP = aEleves.filter((e) => p && stage(e.id, p.id));
+  const optE = (e) => html`<option value="${e.id}" ${t.depart === String(e.id) ? html`selected` : ''}>${nomE(e)}, ${e.ville}</option>`;
   const choisis = [...t.choix].filter((r) => !I.refs.has(r));
   return html`<div class="trouver"><div class="tete"><h1>Trouver un lieu de stage</h1><div class="segments">${[['annuaire', 'Annuaire'], ['carnet', 'Nos structures'], ['stages', 'Stages en cours']].map(([k, n]) => html`<button data-a="tr-source" data-v="${k}" aria-pressed="${t.source === k}">${n}</button>`)}</div></div>
-    <div class="panneau-filtres"><div><label for="tr-pour">Pour la classe</label><select id="tr-pour" data-c="tr-pour">${classesP().map((c) => html`<option value="${c.id}" ${pour()?.id === c.id ? html`selected` : ''}>${c.nom}</option>`)}${E.classes.filter((c) => !classesP().includes(c)).sort(triClasse).map((c) => html`<option value="${c.id}" ${pour()?.id === c.id ? html`selected` : ''}>${c.nom} (autre période)</option>`)}<option value="" ${!pour() ? html`selected` : ''}>Toutes les filières</option></select></div><div><label for="tr-depart">Autour de</label><select id="tr-depart" data-c="tr-depart"><option value="lycee" ${t.depart === 'lycee' ? html`selected` : ''}>${E.lycee.nom || 'Le lycée'}</option>${t.adresse && html`<option value="adresse" ${t.depart === 'adresse' ? html`selected` : ''}>${t.adresse.nom}</option>`}<optgroup label="Un élève (sa commune)">${aEleves.map((e) => html`<option value="${e.id}" ${t.depart === String(e.id) ? html`selected` : ''}>${nomE(e)}, ${e.ville}</option>`)}</optgroup></select></div>
+    <div class="panneau-filtres"><div><label for="tr-pour">Pour la classe</label><select id="tr-pour" data-c="tr-pour">${classesP().map((c) => html`<option value="${c.id}" ${pour()?.id === c.id ? html`selected` : ''}>${c.nom}</option>`)}${E.classes.filter((c) => !classesP().includes(c)).sort(triClasse).map((c) => html`<option value="${c.id}" ${pour()?.id === c.id ? html`selected` : ''}>${c.nom} (autre période)</option>`)}<option value="" ${!pour() ? html`selected` : ''}>Toutes les filières</option></select></div><div><label for="tr-depart">Autour de</label><select id="tr-depart" data-c="tr-depart"><option value="lycee" ${t.depart === 'lycee' ? html`selected` : ''}>${E.lycee.nom || 'Le lycée'}</option>${t.adresse && html`<option value="adresse" ${t.depart === 'adresse' ? html`selected` : ''}>${t.adresse.nom}</option>`}${sansP.length > 0 && html`<optgroup label="${c ? `${c.nom} : sans stage` : 'Élèves sans stage'} (depuis leur commune)">${sansP.map(optE)}</optgroup>`}${avecP.length > 0 && html`<optgroup label="${c ? `${c.nom} : déjà placés` : 'Élèves déjà placés'}">${avecP.map(optE)}</optgroup>`}</select></div>
     <form class="double" data-f="tr-adresse"><label for="tr-adresse">Ou une adresse précise</label><div class="ligne"><input id="tr-adresse" name="q" data-garde autocomplete="street-address"><button class="fort">Aller</button></div></form>
-    <div><label for="tr-rayon">Dans un rayon de</label><select id="tr-rayon" data-c="tr-rayon" ${tcMax() ? html`disabled title="Le temps en transports remplace le rayon"` : ''}>${[5, 10, 20, 30, 50].map((r) => html`<option ${r === t.rayon ? html`selected` : ''} value="${r}">${r} km</option>`)}</select></div>
+    <div><label for="tr-rayon">Dans un rayon de ${tcMax() ? html`<small class="doux">(le temps de trajet suffit)</small>` : ''}</label><select id="tr-rayon" data-c="tr-rayon" ${tcMax() ? html`disabled` : ''}>${[5, 10, 20, 30, 50].map((r) => html`<option ${r === t.rayon ? html`selected` : ''} value="${r}">${r} km</option>`)}</select></div>
       <div><label for="tr-temps">Temps de trajet</label><select id="tr-temps" data-c="tr-temps"><option value="">Indifférent</option>${[...(t.couvert || (t.profil === 'tc' && t.temps) ? [['tc', 'en transports', [30, 45, 60, 75]]] : []), ['car', 'en voiture', [10, 20, 30, 45]], ['pedestrian', 'à pied', [15, 30, 45]]].map(([k, n, m]) => m.map((x) => html`<option value="${k}|${x}" ${t.temps === String(x) && t.profil === k ? html`selected` : ''}>${duree(x)} ${n}</option>`))}</select></div>
     <div class="double"><label for="tr-q">Nom ou commune</label><input id="tr-q" type="search" data-i="tr-q" value="${t.q}"></div>
     ${t.source !== 'stages' && html`<details id="tr-types"><summary>Types de structures (${types().size})</summary><div class="choix">${Object.entries(FILIERES).map(([k, n]) => html`<button type="button" class="petit" data-a="tr-filiere" data-v="${k}">${n}</button>`)}<button type="button" class="petit" data-a="tr-filiere" data-v="">Aucun</button></div><div class="choix types">${Object.entries(TYPES).filter(([k]) => k !== 'autre').map(([k, v]) => html`<label><input type="checkbox" data-c="tr-type" value="${k}" ${types().has(k) ? html`checked` : ''}> ${v.nom}</label>`)}</div></details>`}
   </div>${!d ? html`<p class="vide">Renseignez l'adresse du lycée dans <a href="#reglages">Réglages</a>, ou saisissez une adresse de départ.</p>` : ''}
-    <div class="cote-a-cote"><div class="zone-carte" style="grid-area:1/2"><div id="place-carte"></div>${t.source === 'annuaire' ? html`<p class="cle-carte"><i style="background:${COULEURS.neuf}"></i>Pas encore contactée <i style="background:${COULEURS.connu}"></i>Dans votre carnet <i style="background:${COULEURS.partenaire}"></i>A déjà accueilli nos élèves <i style="background:${COULEURS.recontacter}"></i>Refus à recontacter maintenant <i style="background:${COULEURS.refus}"></i>A refusé</p>` : ''}</div>
+    <div class="cote-a-cote"><div class="zone-carte" style="grid-area:1/2"><div id="place-carte"></div>${t.source === 'annuaire' ? html`<p class="cle-carte"><i style="background:${COULEURS.neuf}"></i>Pas encore contactée <i style="background:${COULEURS.connu}"></i>Dans nos structures <i style="background:${COULEURS.partenaire}"></i>A déjà accueilli nos élèves <i style="background:${COULEURS.recontacter}"></i>Refus à recontacter maintenant <i style="background:${COULEURS.refus}"></i>A refusé</p>` : ''}</div>
     <div class="resultats">
     ${t.trajet && html`<div class="bandeau"><b>De ${t.trajet.de.nom || 'votre départ'} à ${t.trajet.s.nom}</b>${blocTrajet(t.trajet.r, t.trajet.de, t.trajet.s)}</div>`}
-    <div class="tete"><h2>${t.attente ? 'Recherche…' : pl(t.res?.total > t.res?.lieux.length && t.source === 'annuaire' && !t.iso ? t.res.total : l.length, 'structure')}${t.res?.total > t.res?.lieux.length && t.source === 'annuaire' && !t.attente ? html` <small>(la carte montre les ${t.res.lieux.length} plus proches)</small>` : ''}</h2>
-      ${t.source === 'annuaire' && l.length > 0 && html`<div class="boutons"><button data-a="tr-export">Exporter (tableur)</button><button data-a="tr-tout">Tout cocher</button>${choisis.length > 0 && html`<button class="fort" data-a="tr-ajouter">Ajouter ${pl(choisis.length, 'structure')} au carnet</button>`}</div>`}</div>
+    <div class="tete"><h2>${t.attente ? 'Recherche…' : t.source === 'annuaire' && l.length ? html`Les plus proches d'abord <small>${pl(t.res?.total > t.res?.lieux.length && !t.iso ? t.res.total : l.length, 'lieu possible', 'lieux possibles')}${t.res?.total > t.res?.lieux.length ? `, ${t.res.lieux.length} sur la carte` : ''}</small>` : pl(l.length, 'structure')}</h2>
+      ${t.source === 'annuaire' && l.length > 0 && html`<div class="boutons"><button data-a="tr-export">Exporter (tableur)</button><button data-a="tr-tout">Tout cocher</button>${choisis.length > 0 && html`<button class="fort" data-a="tr-ajouter">Ajouter ${pl(choisis.length, 'structure')} à nos structures</button>`}</div>`}</div>
     ${t.source === 'annuaire' && t.res?.avis.map((a) => html`<p class="bandeau">${a}</p>`)}
-    ${t.couvert && html`<p class="doux">En transports : durée médiane pour un départ ${I.eleves.has(Number(t.depart)) ? 'du centre de sa commune ' : ''}entre 7 h et 8 h 30, attente et marche comprises. Horaires du ${t.couvert.jour.split('-').reverse().join('/')}, Île-de-France Mobilités.</p>`}
+    ${t.source === 'annuaire' && l.length > 0 && html`<label class="coche"><input type="checkbox" data-c="tr-dabord" ${t.dabord ? html`checked` : ''}> Mettre en premier les lieux qui ont déjà accueilli nos élèves</label>`}
+    ${t.couvert && html`<p class="doux">Temps en transports pour un départ ${I.eleves.has(Number(t.depart)) ? 'du centre de sa commune ' : ''}vers 7 h 30, attente et marche comprises (horaires Île-de-France Mobilités).</p>`}
     <ul class="lieux">${l.slice(0, t.limite).map((x) => html`<li class="${x.s ? 'connu' : ''}">
       ${t.source === 'annuaire' && (x.s ? html`<span class="coche-vide"></span>` : html`<input type="checkbox" data-c="tr-choix" value="${x.cle}" ${t.choix.has(x.cle) ? html`checked` : ''} aria-label="Choisir ${x.nom}">`)}
       <div><b>${x.s ? html`<button class="lien" data-a="fiche" data-type="structure" data-id="${x.s.id}">${x.s.nom}</button>` : x.nom}</b><span>${TYPES[x.type].nom}, ${x.ville}${x.gestionnaire && x.gestionnaire !== x.nom ? ` (${x.gestionnaire})` : ''}</span>${x.adresse && html`<span class="doux">${x.adresse}</span>`}${x.s && html`<span class="doux">${situation(x.s, p)}</span>`}${lesPlusProches(x)}</div>
-      <div class="cote">${blocTel(x)}${x.tc && html`<span class="temps-tc"><b>${duree(x.tc)}</b> ${x.lignes === 'À pied' ? 'à pied' : 'en transports'}</span>${x.lignes && x.lignes !== 'À pied' && html`<small class="doux">${x.lignes}</small>`}`}${x.s ? html`<button class="lien discret" data-a="demarche" data-id="${x.s.id}">Noter un contact</button>` : html`<button class="lien discret" data-a="noter-lieu" data-ref="${x.ref}" data-nom="${x.nom}" data-tel="${numero(x).tel || ''}">Déjà contactée ?</button>`}<button class="lien" data-a="tr-trajet" data-cle="${x.cle}">${km(x.km) || 'Trajet'}, voir le trajet</button></div></li>`)}</ul>
+      <div class="cote">${blocTel(x)}${x.tc && html`<span class="temps-tc"><b>${duree(x.tc)}</b> ${x.lignes === 'À pied' ? 'à pied' : 'en transports'}</span>${x.lignes && x.lignes !== 'À pied' && html`<small class="doux">${x.lignes}</small>`}`}${x.s ? html`<button class="lien discret" data-a="demarche" data-id="${x.s.id}">Noter un contact</button>` : html`<button class="lien discret" data-a="noter-lieu" data-ref="${x.ref}" data-nom="${x.nom}" data-tel="${numero(x).tel || ''}">Noter un contact</button>`}<button class="lien" data-a="tr-trajet" data-cle="${x.cle}">${km(x.km) || 'Trajet'}, voir le trajet</button></div></li>`)}</ul>
     ${l.length > t.limite && html`<button data-a="tr-plus">Afficher la suite</button>`}
     ${!t.attente && d && !l.length ? html`<p class="vide">${types().size || t.source === 'stages' ? 'Aucune structure avec ces critères. Élargissez le rayon ou retirez le temps de trajet.' : 'Cochez au moins un type de structure.'}</p>` : ''}
   </div></div></div>`;
@@ -111,7 +129,7 @@ export function apresTrouver(rendre) {
   chercherProches(rendre);
   const d = DEPART(), p = periode();
   const l = liste().map((x) => ({
-    lat: x.lat, lon: x.lon, titre: x.nom, id: x.s ? x.s.id : x.ref, action: x.s ? 'fiche-structure' : 'tr-ajouter-un', bouton: x.s ? 'Ouvrir la fiche' : 'Ajouter au carnet',
+    lat: x.lat, lon: x.lon, titre: x.nom, id: x.s ? x.s.id : x.ref, action: x.s ? 'fiche-structure' : 'tr-ajouter-un', bouton: x.s ? 'Ouvrir la fiche' : 'Ajouter à nos structures',
     sous: [TYPES[x.type].nom, x.ville, numero(x).tel, t.source === 'stages' ? (I.affPeriode.get(p?.id) || []).filter((a) => a.structure_id === x.s.id).map((a) => nomE(I.eleves.get(a.eleve_id))).join(', ') : ''].filter(Boolean).join(' - '),
     couleur: x.s ? (x.s.statut === 'partenaire' ? COULEURS.partenaire : aRecontacter(x.s) ? COULEURS.recontacter : ['refus', 'pause'].includes(x.s.statut) ? COULEURS.refus : COULEURS.connu) : COULEURS.neuf, rayon: x.s ? 9 : 6,
   }));
@@ -125,7 +143,7 @@ export async function ajouter(refs, rendre) {
   if (!r) return;
   t.choix.clear();
   await charger();
-  avis(`${pl(r.ajoutes, 'structure ajoutée', 'structures ajoutées')} au carnet`, { libelle: "Répartir les appels", action: () => { ui.filtres.statut = 'prospect'; location.hash = 'structures'; } });
+  avis(`${pl(r.ajoutes, 'structure ajoutée', 'structures ajoutées')} à nos structures`, { libelle: "Répartir les appels", action: () => { ui.filtres.statut = 'prospect'; location.hash = 'structures'; } });
   rendre();
 }
 export const actionsTrouver = (rendre) => ({
@@ -152,6 +170,7 @@ export const actionsTrouver = (rendre) => ({
   },
 });
 export const changementsTrouver = (rendre) => ({
+  'tr-dabord': (e) => { t.dabord = e.checked; rendre(); },
   'tr-pour': (e) => { t.pour = e.value; t.types = null; t.demande = ''; t.proches = new Map(); chercher(rendre); },
   'tr-depart': (e) => { t.depart = e.value; t.iso = null; if (t.profil !== 'tc') t.temps = ''; chercher(rendre); },
   'tr-rayon': (e) => { t.rayon = Number(e.value); chercher(rendre); },

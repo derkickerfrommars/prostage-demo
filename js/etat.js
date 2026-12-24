@@ -39,7 +39,9 @@ export const nomE = (e) => (e ? `${e.prenom} ${e.nom}` : '');
 export const nomClasse = (e) => I.classes.get(e?.classe_id)?.nom || '';
 export const actifs = () => E.users.filter((u) => u.actif);
 export const periode = () => I.periodes.get(ui.periode);
-export const elevesDe = (p) => (p ? E.eleves.filter((e) => !e.archive && p.classes.includes(e.classe_id)).sort(triNom) : []);
+// Une période concerne des classes, et parfois seulement certains de leurs élèves.
+export const concerne = (p, e) => p.classes.includes(e.classe_id) && (!p.eleves?.length || p.eleves.includes(e.id));
+export const elevesDe = (p) => (p ? E.eleves.filter((e) => !e.archive && concerne(p, e)).sort(triNom) : []);
 export const triNom = (a, b) => a.nom.localeCompare(b.nom, 'fr') || a.prenom.localeCompare(b.prenom, 'fr');
 // De la seconde à la terminale.
 export const triClasse = (a, b) => '21T'.indexOf(a.niveau) - '21T'.indexOf(b.niveau) || b.filiere.localeCompare(a.filiere) || a.nom.localeCompare(b.nom, 'fr', { numeric: true });
@@ -49,7 +51,7 @@ export const adresse = (s) => [s.adresse, [s.cp, s.ville].filter(Boolean).join('
 /* ---------- Avancement d'un stage ---------- */
 export const jalon = (a, etape) => I.jalons.get(a.id)?.find((j) => j.etape === etape);
 export const signee = (a) => ETAPES_AVANT.every((e) => jalon(a, e));
-export const ETATS = { sans: 'Sans stage', propose: 'Proposé', accord: 'Accord obtenu', pret: 'Convention signée', cours: 'En stage', fini: 'Terminé' };
+export const ETATS = { sans: 'Sans stage', propose: 'Placé, accord à confirmer', accord: 'Accord obtenu', pret: 'Convention signée', cours: 'En stage', fini: 'Terminé' };
 export function etatStage(a) {
   if (!a) return 'sans';
   if (!jalon(a, 'accord')) return 'propose';
@@ -59,7 +61,9 @@ export function etatStage(a) {
   return f === 'pendant' ? 'cours' : 'pret';
 }
 export const jAbsence = (a) => (I.absences.get(a.id) || []).reduce((n, x) => n + x.jours, 0);
-export const presence = (a) => { const p = I.periodes.get(a.periode_id); return Math.max(0, joursOuvres(p.debut, p.fin) - jAbsence(a)); };
+export const presence = (a) => { const p = I.periodes.get(a.periode_id); return a.jours_effectues ?? Math.max(0, joursOuvres(p.debut, p.fin) - jAbsence(a)); };
+// Allocation de PFMP : l'état liquidatif part dans les deux mois après la fin de la période.
+export const limiteAllocation = (p) => plusJours(p.fin, 61);
 export const contacts = (a, type) => (I.suivis.get(a.id) || []).filter((s) => s.fait_le && (!type || s.type === type));
 export const prevus = (a) => (I.suivis.get(a.id) || []).filter((s) => !s.fait_le && s.prevu_le);
 
@@ -105,8 +109,10 @@ export function places(s, periodeId) {
 /* ---------- Ce qui demande une action, du plus urgent au moins urgent ---------- */
 export function alertes(filtreUser) {
   const l = [], J = aujourdhui();
-  const ajouter = (poids, type, texte, detail, lien, qui) => l.push({ poids, type, texte, detail, lien, qui });
+  let periodeEnCours = null;
+  const ajouter = (poids, type, texte, detail, lien, qui) => l.push({ poids, type, texte, detail, lien, qui, periode: periodeEnCours });
   for (const p of E.periodes) {
+    periodeEnCours = E.periodes.length > 1 ? p.nom : null;
     const f = phase(p), avant = ecartJours(J, p.debut), apres = ecartJours(p.fin, J);
     if (avant > 60 || apres > 30) continue;
     for (const a of I.affPeriode.get(p.id) || []) {
@@ -121,10 +127,11 @@ export function alertes(filtreUser) {
       } else if (f === 'avant' && avant <= 21) {
         if (!signee(a)) ajouter(avant <= 7 ? 2 : 5, avant <= 7 ? 'urgent' : 'convention', `Convention ${de(nom)} à terminer`, `Départ ${avant === 0 ? "aujourd'hui" : `dans ${avant} j`}. Manque : ${ETAPES_AVANT.filter((x) => !jalon(a, x)).map((x) => ETAPES[x].toLowerCase()).join(', ')}`, lien, qui);
         if (!a.referent_id) ajouter(5, 'suivi', `${nom} n'a pas d'enseignant référent`, `${p.nom}, ${s.nom}`, lien, null);
-      } else if (f === 'apres' && !jalon(a, 'attestation') && jalon(a, 'accord')) ajouter(4, 'convention', `Attestation ${de(nom)} à récupérer`, s.nom, lien, qui);
-      for (const v of prevus(a)) if (v.prevu_le <= J) ajouter(2, 'suivi', `${v.type === 'visite' ? 'Visite' : 'Contact'} prévu ${v.prevu_le === J ? "aujourd'hui" : 'et non noté'} : ${nom}`, s.nom, lien, v.user_id || qui);
+      } else if (f === 'apres' && !jalon(a, 'attestation') && jalon(a, 'accord')) { const reste = ecartJours(J, limiteAllocation(p)); ajouter(reste <= 15 ? 1 : 4, reste <= 15 ? 'urgent' : 'convention', `Attestation ${de(nom)} à récupérer`, `${s.nom}. Sans elle, pas d'allocation : saisie avant le ${limiteAllocation(p).split('-').reverse().slice(0, 2).join('/')}`, lien, qui); }
+      for (const v of prevus(a)) if (v.prevu_le <= J) ajouter(2, 'suivi', `${v.type === 'visite' ? 'Visite prévue' : 'Contact prévu'} ${v.prevu_le === J ? "aujourd'hui" : 'et non noté'} : ${nom}`, s.nom, lien, v.user_id || qui);
     }
   }
+  periodeEnCours = null;
   for (const s of E.structures) if (relanceDue(s)) ajouter(3, 'appel', `Relancer ${s.nom}`, [s.tel, derniere(s).note].filter(Boolean).join(' - '), `structure:${s.id}`, reservee(s) || derniere(s).user_id);
   for (const d of E.demarches) if (d.eleve_id && !d.traitee) ajouter(1, 'eleve', `${nomE(I.eleves.get(d.eleve_id))} a trouvé : ${d.structure_libre}`, [I.periodes.get(d.periode_id)?.nom, d.note].filter(Boolean).join(' - '), `demarche:${d.id}`, I.classes.get(I.eleves.get(d.eleve_id)?.classe_id)?.pp_id);
   for (const t of E.taches) if (!t.fait_le && (!t.echeance || t.echeance <= plusJours(J, 7))) ajouter(t.echeance && t.echeance < J ? 2 : 4, 'tache', t.titre, t.echeance ? `Pour le ${t.echeance.split('-').reverse().slice(0, 2).join('/')}` : '', `tache:${t.id}`, t.pour_id);
@@ -139,7 +146,7 @@ export function variables({ structure: s, affectation: a, periode: p, filiere })
     lycee: l.nom, lycee_adresse: adresse(l), lycee_tel: l.tel, lycee_email: l.email, proviseur: l.proviseur, professeur: nomU(E.moi.id), professeur_email: E.moi.email,
     structure: s?.nom, structure_adresse: s && adresse(s), structure_tel: s?.tel, structure_siret: s?.siret, contact: [s?.contact_nom, s?.contact_fonction].filter(Boolean).join(', '),
     periode: p?.nom, debut: d(p?.debut), fin: d(p?.fin), semaines: p && semaines(p), filiere: c ? FILIERES[c.filiere] : filiere,
-    eleve: nomE(e), eleve_naissance: d(e?.naissance), eleve_adresse: e && adresse(e), eleve_tel: e?.tel, classe: c?.nom, service: a?.service,
+    eleve: nomE(e), de_eleve: e ? de(nomE(e)) : '', eleve_naissance: d(e?.naissance), eleve_adresse: e && adresse(e), eleve_tel: e?.tel, classe: c?.nom, service: a?.service,
     tuteur: a?.tuteur_nom, tuteur_fonction: a?.tuteur_fonction, tuteur_tel: a?.tuteur_tel, tuteur_email: a?.tuteur_email, horaires: a?.horaires,
     referent: r && `${r.prenom} ${r.nom}`, referent_email: r?.email, lien_tuteur: a && lienPortail(a.jeton),
     absences: a && (n ? `${String(n).replace('.', ',')} jour${n > 1 ? 's' : ''}` : 'aucune'), jours_presence: a && String(presence(a)).replace('.', ','), aujourdhui: d(aujourdhui()),

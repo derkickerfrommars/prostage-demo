@@ -1,89 +1,89 @@
 finess:090000019	hopital	Centre Hospitalier St Louis Ax les Thermes (Hop Proximite)	CH Saint Louis	Pl du Breilh	09110	Ax les Thermes	42.71982	1.83966	05 61 02 24 00		26090001400010	
 finess:090000183	hopital	Centre Hospitalier Ariege Couserans Site Saint Lizier	CH Ariege Couserans	Qua Roses	09190	St Lizier	42.99901	1.12855	05 61 96 20 18		26090016200017	
 finess:090000399	ehpad	EHPAD de Laroques d'Olmes	Chiva	4 R Salvador Allende	09600	Laroque d Olmes	42.97382	1.86566	05 34 09 31 29		26090023800288	
-finess:090000548	handicap_enfants	SESSAD de Leran	Ad Pep 09	18 Av Saint Roch	09600	Leran	42.98896	1.90737	05 34 09 01 24		30524289300181	
-finess:090000597	ehpad	EHPAD le Santoulis - Luzenac	CIAS de la Haute Ariege	Qua Santoulis	09250	Luzenac	42.76091	1.76333	05 61 64 68 68		20007660200024	
-finess:090001439	ehpad	EHPAD Residence Sauzeil - Vicdessos	CIAS de la Haute Ariege	Rte de Suc	09220	Val de Sos	42.77054	1.49329	05 34 09 26 00		20007660200016	
+finess:090000548	handicap_enfants	SESSAD de Léran	Ad Pep 09	18 Av Saint Roch	09600	Léran	42.98896	1.90737	05 34 09 01 24		30524289300181	
+finess:090000597	ehpad	EHPAD le Santoulis - Luzenac	Cias de la Haute Ariege	Qua Santoulis	09250	Luzenac	42.76091	1.76333	05 61 64 68 68		20007660200024	
+finess:090001439	ehpad	EHPAD Résidence Sauzeil - Vicdessos	Cias de la Haute Ariege	Rte de Suc	09220	Val de Sos	42.77054	1.49329	05 34 09 26 00		20007660200016	
 finess:090001579	jour	Accueil de Jour Réso Couserans	Association Resilience Occitanie-Reso	8 All les Tilleuls	09200	St Girons	42.98862	1.14402	05 61 66 34 40		77558124200424	
-finess:090001868	protection	Maison d'Enfants a Caractere Social la Maison du Prat	Ad Pep 09	Hameau de Reins	09000	Foix	42.96404	1.60537	05 67 64 44 69		30524289300082	
+finess:090001868	protection	Maison d'Enfants à Caractère Social la Maison du Prat	Ad Pep 09	Hameau de Reins	09000	Foix	42.96404	1.60537	05 67 64 44 69		30524289300082	
 finess:090002247	domicile	SAAD le Cantou	Assoc d'Aide Menagere le Cantou	15 Av F Laguerre	09400	Tarascon sur Ariege	42.84694	1.60697	05 61 05 68 29		32218642000038	
 finess:090002254	domicile	SAAD la Lausada	Association la Lausada		09600	La Bastide sur l Hers	42.95629	1.91051	05 61 01 43 96		31719552700088	
 finess:090002296	domicile	SAAD Eso (Ex Acmad)	Association Resilience Occitanie-Reso	Bd Peyrevidal	09200	St Girons	42.98273	1.14721	05 61 66 34 40		77558124200366	
 finess:090002304	domicile	SAAD Ariege Assistance	Ass. Ariege Assistance	20 R Lt P Delpech	09000	Foix	42.96404	1.60537	05 61 02 82 00		77665630800025	
-finess:090002536	handicap_adultes	Foyer d'Accueil Medicalise pour Adultes Handicapes de Cambie	ADAPEI 09		09000	Serres sur Arget	42.96916	1.51924	05 34 09 20 70		77668114000351	
-finess:090002544	handicap_adultes	Foyer Occupationnel Adultes Handicapes Auzat	APAJH 09	R du Montcalm	09220	Auzat	42.76444	1.48090	05 34 09 85 70		32912211300171	
-finess:090002627	handicap_enfants	SESSAD de Saint Girons	APAJH 09	5 R Pierre Brossolette	09200	St Girons	42.98057	1.15292	05 61 66 18 18		32912211300213	
+finess:090002536	handicap_adultes	Foyer d'Accueil Médicalisé pour Adultes Handicapés de Cambie	Adapei 09		09000	Serres sur Arget	42.96916	1.51924	05 34 09 20 70		77668114000351	
+finess:090002544	handicap_adultes	Foyer Occupationnel Adultes Handicapés Auzat	Apajh 09	R du Montcalm	09220	Auzat	42.76444	1.48090	05 34 09 85 70		32912211300171	
+finess:090002627	handicap_enfants	SESSAD de Saint Girons	Apajh 09	5 R Pierre Brossolette	09200	St Girons	42.98057	1.15292	05 61 66 18 18		32912211300213	
 finess:090002635	handicap_enfants	SESSAD la Vergniere	Epms la Vergniere	9 Av de la Lerida	09000	Foix	42.96451	1.60275	05 34 09 07 76		26090022000054	
-finess:090002767	handicap_adultes	Foyer d'Accueil Medicalise de St Girons	APAJH 09	Av des Guerilleros Espagnols	09200	St Girons	42.99051	1.13343	05 61 05 47 50		32912211300247	
-finess:090002916	residence	Etablissement pour Personnes Agees Autonomes Villa les Roses	SARL Arpy	8 R des Thermes	09400	Ornolac Ussat les Bains	42.82118	1.62367	05 61 02 05 47		49505224300013	
+finess:090002767	handicap_adultes	Foyer d'Accueil Médicalisé de St Girons	Apajh 09	Av des Guerilleros Espagnols	09200	St Girons	42.99051	1.13343	05 61 05 47 50		32912211300247	
+finess:090002916	residence	Établissement pour Personnes Âgées Autonomes Villa les Roses	Sarl Arpy	8 R des Thermes	09400	Ornolac Ussat les Bains	42.82118	1.62367	05 61 02 05 47		49505224300013	
 finess:090002932	hopital	Hj Adult-Ssc Saint Girons	CH Ariege Couserans	49 R Joseph Pujol	09200	St Girons	42.98295	1.14417			26090016200256	
 finess:090002940	ehpad	Puv l'Oustal	Association la Lausada		09600	La Bastide sur l Hers	42.95629	1.91051	05 61 01 43 96		31719552700021	
 finess:090003799	hopital	Hj Ea-Ssc l'Herm	CH Ariege Couserans	La Vergniere	09000	L Herm	42.97774	1.67346			26090016200330	
-finess:090003823	hopital	Unite de Soins de Longue Duree St Lizier CH Ariege Couserans	CH Ariege Couserans	Bd Noel Peyrevidal	09201	St Girons	42.98273	1.14721	05 61 96 21 97		26090016200033	
+finess:090003823	hopital	Unité de Soins de Longue Duree St Lizier CH Ariege Couserans	CH Ariege Couserans	Bd Noel Peyrevidal	09201	St Girons	42.98273	1.14721	05 61 96 21 97		26090016200033	
 finess:090004094	protection	Disp.Accueil Evalu Orient. Mineurs Isoles Etrangers Seva 09	Anras	Hameau de Reins	09000	Foix	42.96404	1.60537	05 34 67 15 39		30587411700792	
 finess:090004102	protection	Disp.Accueil Evalu Orient. Mineurs Isoles Etrangers Saho 09	Ad Pep 09	Hameau du Reins	09000	Foix	42.96404	1.60537	05 67 64 44 59		30524289300082	
-finess:090004136	domicile	SAD Service a Dom Lavelanet	Service À Dom	6 R Jean Jaures	09300	Lavelanet	42.93249	1.84760	05 61 01 22 53	lavelanet@service-a-dom.fr		
+finess:090004136	domicile	SAD Service à Dom Lavelanet	Service À Dom	6 R Jean Jaures	09300	Lavelanet	42.93249	1.84760	05 61 01 22 53	lavelanet@service-a-dom.fr		
 finess:090004193	domicile	SAAD Vivradom'	Vivradom'	7 Pl Pasteur	09200	St Girons	42.98471	1.14553	05 61 51 56 58		53909185000021	
 finess:090004276	domicile	Domaliance Foix	Apm	4 R Aime Cesaire	09000	Foix	42.98721	1.61961	05 31 70 00 05		53100499200040	
-finess:090004292	domicile	Saa Bienfaits Services	Bienfaits Services	67 Bd Frederic Arnaud	09200	St Girons	42.98331	1.14824	05 81 15 75 69		81433004900028	
+finess:090004292	domicile	SAA Bienfaits Services	Bienfaits Services	67 Bd Frederic Arnaud	09200	St Girons	42.98331	1.14824	05 81 15 75 69		81433004900028	
 finess:090004318	domicile	SAAD Association Bleu Printemps	Association Bleu Printemps	10 R Aime Cesaire	09000	Foix	42.98792	1.62008	05 61 68 77 71		39148296500053	
-finess:090004334	domicile	Saa Domicil + Foix	SAS Amelis Domicile Services	23 Av de Ferrieres	09000	Foix	42.95255	1.61498	05 61 69 40 65			
+finess:090004334	domicile	SAA Domicil + Foix	SAS Amelis Domicile Services	23 Av de Ferrieres	09000	Foix	42.95255	1.61498	05 61 69 40 65			
 finess:090004383	domicile	SAAD Generations Domicile	Generations Domicile	13 R Gambetta	09200	St Girons	42.98396	1.14541	05 61 05 85 73		48379417800044	
-finess:090004474	hopital	USLD Bellissen Chiva	Chiva	9 Av Jean Monnet	09000	Foix	42.96247	1.60033	05 61 96 85 16		26090023800312	
+finess:090004474	hopital	Usld Bellissen Chiva	Chiva	9 Av Jean Monnet	09000	Foix	42.96247	1.60033	05 61 96 85 16		26090023800312	
 finess:090004649	domicile	SAAD Mp3s Ariege	Mp3s	All de Vilotte	09000	Foix	42.96359	1.60613				
-finess:090004797	residence	Ra  de Foix Bleu Printemps	CIAS l'Agglo Foix-Varilhes		09000	Foix	42.96404	1.60537				
+finess:090004797	residence	Ra de Foix Bleu Printemps	Cias l'Agglo Foix-Varilhes		09000	Foix	42.96404	1.60537				
 finess:090004847	handicap_enfants	Ueea du SESSAD de Leran	Ad Pep 09	7 Che du Stade	09330	Montgaillard	42.93948	1.63655	05 34 09 01 24		30524289300181	
 finess:090004896	domicile	SAD Promaid Saint Girons	Promaid	13 R Gambetta	09200	St Girons	42.98396	1.14541			48986638400121	
-finess:090005000	domicile	SAD Service a Dom Foix	Service À Dom	7 Pl du Huit Mai 1945	09000	Foix	42.96500	1.60719	05 81 29 82 13	foix@service-a-dom.fr		
-finess:090005034	domicile	SAD Service a Dom Tarascon sur Ariege	Service À Dom	2 R du Barry	09400	Tarascon sur Ariege	42.84716	1.60598	05 61 04 83 52	tarascon@service-a-dom.fr		
+finess:090005000	domicile	SAD Service à Dom Foix	Service À Dom	7 Pl du Huit Mai 1945	09000	Foix	42.96500	1.60719	05 81 29 82 13	foix@service-a-dom.fr		
+finess:090005034	domicile	SAD Service à Dom Tarascon sur Ariege	Service À Dom	2 R du Barry	09400	Tarascon sur Ariege	42.84716	1.60598	05 61 04 83 52	tarascon@service-a-dom.fr		
 finess:090005281	handicap_enfants	Dar -College Lakanal	Ad Pep 09	Bd Raphaelle Capdevielle	09000	Foix	42.95658	1.61011				
-finess:090005364	handicap_enfants	Ueea du SESSAD Pierre Bardou	APAJH 09	27 Rte de Miguet	09190	St Lizier	42.99725	1.13902				
-finess:090780149	ehpad	Residence Couserans Pyrenees Site Erce	Residence Couserans Pyrenees	Le Village	09140	Erce	42.84870	1.28937	05 61 66 83 44		20009123900026	
-finess:090780347	handicap_enfants	IME Adpep 09	Ad Pep 09	34 Cour St Jacques	09600	Leran	42.98845	1.91178	05 61 05 02 80		30524289300173	
-finess:090780354	handicap_enfants	Institut Medico Educatif de la Vergniere	Epms la Vergniere		09000	L Herm	42.97249	1.68562	05 34 09 84 09		26090022000013	
+finess:090005364	handicap_enfants	Ueea du SESSAD Pierre Bardou	Apajh 09	27 Rte de Miguet	09190	St Lizier	42.99725	1.13902				
+finess:090780149	ehpad	Résidence Couserans Pyrenees Site Ercé	Résidence Couserans Pyrenees	Le Village	09140	Ercé	42.84870	1.28937	05 61 66 83 44		20009123900026	
+finess:090780347	handicap_enfants	IME Adpep 09	Ad Pep 09	34 Cour St Jacques	09600	Léran	42.98845	1.91178	05 61 05 02 80		30524289300173	
+finess:090780354	handicap_enfants	Institut Médico Éducatif de la Vergniere	Epms la Vergniere		09000	L Herm	42.97249	1.68562	05 34 09 84 09		26090022000013	
 finess:090781477	ehpad	EHPAD Bellissen Foix Chi du Val d'Ariege	Chiva	9 Av Jean Monnet	09000	Foix	42.96247	1.60033	05 61 96 86 60		26090023800312	
 finess:090781535	ehpad	EHPAD Chac Saint Girons	CH Ariege Couserans	Bd Noel Peyrevidal	09200	St Girons	42.98273	1.14721	05 61 96 21 04		26090016200066	
-finess:090781543	ehpad	Ex (EHPAD Lavelanet-Residence de Touyre)	Chiva	Prairie de Madame	09300	Lavelanet	42.93769	1.85168	05 61 01 46 51		26090023800304	
+finess:090781543	ehpad	Ex (EHPAD Lavelanet-Résidence de Touyre)	Chiva	Prairie de Madame	09300	Lavelanet	42.93769	1.85168	05 61 01 46 51		26090023800304	
 finess:090781634	ehpad	EHPAD Saint Joseph - Oust	Anras	9 Imp Saint Joseph	09140	Oust	42.87471	1.21529	05 61 04 00 90		30587411700800	
-finess:090781832	handicap_enfants	Centre d'Action Medico Sociale Precoce	Ad Pep 09	1 R Salvador Allende	09000	Foix	42.96171	1.60806	05 61 65 34 55		30524289300041	
-finess:090781840	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Association la Lausada	8 Av du 8 Mai	09600	La Bastide sur l Hers	42.95664	1.91288	05 61 01 43 96		31719552700062	
-finess:090781998	ehpad	EHPAD Residence Servat - Massat	Centre Intercommunal d'Action Sociale	Av de l'Europe	09320	Massat	42.89115	1.34232	05 61 04 02 00		20000841500024	
-finess:090782061	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Association Adespah	7 Ter Rue de l'Ariege	09330	Montgaillard	42.93442	1.63216	05 34 09 30 70		31527027200125	
-finess:090782228	ehpad	EHPAD le Sapin d'Or - Belesta	CCAS Belesta	Rte de Lavelanet	09300	Belesta	42.90550	1.93066	05 61 01 66 01		26090126900035	
-finess:090782236	handicap_enfants	Institut Medico Educatif Pierre Bardou	APAJH 09	14 Av des Pyrenees	09200	Eycheil	42.96831	1.16426	05 61 66 65 03		32912211300015	
-finess:090782293	residence	Logements Foyer pour Personnes Agees Autonomes les Pavillons	Association la Lausada	Village	09600	La Bastide sur l Hers	42.95485	1.91312	05 61 01 43 96			
-finess:090782343	ehpad	Residence Jules Rousse	Epa Residence Jules Rousse	Lafrau Haut	09400	Tarascon sur Ariege	42.85099	1.60819	05 61 05 08 58		20009678200012	
-finess:090782368	domicile	SSIAD Residence Jules Rousse	Epa Residence Jules Rousse	8 Qua de l'Ayroule	09400	Tarascon sur Ariege	42.84235	1.60858	05 61 64 17 99		20009678200020	
+finess:090781832	handicap_enfants	Centre d'Action Médico Sociale Precoce	Ad Pep 09	1 R Salvador Allende	09000	Foix	42.96171	1.60806	05 61 65 34 55		30524289300041	
+finess:090781840	domicile	Service de Soins Infirmiers à Domicile pour Personnes Âgées	Association la Lausada	8 Av du 8 Mai	09600	La Bastide sur l Hers	42.95664	1.91288	05 61 01 43 96		31719552700062	
+finess:090781998	ehpad	EHPAD Résidence Servat - Massat	Centre Intercommunal d'Action Sociale	Av de l'Europe	09320	Massat	42.89115	1.34232	05 61 04 02 00		20000841500024	
+finess:090782061	domicile	Service de Soins Infirmiers à Domicile pour Personnes Âgées	Association Adespah	7 Ter Rue de l'Ariege	09330	Montgaillard	42.93442	1.63216	05 34 09 30 70		31527027200125	
+finess:090782228	ehpad	EHPAD le Sapin d'Or - Bélesta	CCAS Bélesta	Rte de Lavelanet	09300	Bélesta	42.90550	1.93066	05 61 01 66 01		26090126900035	
+finess:090782236	handicap_enfants	Institut Médico Éducatif Pierre Bardou	Apajh 09	14 Av des Pyrenees	09200	Eycheil	42.96831	1.16426	05 61 66 65 03		32912211300015	
+finess:090782293	residence	Logements Foyer pour Personnes Âgées Autonomes les Pavillons	Association la Lausada	Village	09600	La Bastide sur l Hers	42.95485	1.91312	05 61 01 43 96			
+finess:090782343	ehpad	Résidence Jules Rousse	Epa Résidence Jules Rousse	Lafrau Haut	09400	Tarascon sur Ariege	42.85099	1.60819	05 61 05 08 58		20009678200012	
+finess:090782368	domicile	SSIAD Résidence Jules Rousse	Epa Résidence Jules Rousse	8 Qua de l'Ayroule	09400	Tarascon sur Ariege	42.84235	1.60858	05 61 64 17 99		20009678200020	
 finess:090782566	domicile	SAAD Ariege Service	Ass. Ariege Assistance	20 R du Lt Paul Delpech	09000	Foix	42.96030	1.60628	05 61 02 82 00		77665630800025	
-finess:090782624	ehpad	EHPAD Residence Paul Ane - Seix	CCAS Seix	16 Quartier Paul Ane	09140	Seix	42.86607	1.20667	05 61 66 85 35		26090107900020	
+finess:090782624	ehpad	EHPAD Résidence Paul Ane - Seix	CCAS Seix	16 Quartier Paul Ane	09140	Seix	42.86607	1.20667	05 61 66 85 35		26090107900020	
 finess:090782707	ehpad	EHPAD le Clos des Bains - CH Saint Louis	CH Saint Louis	Pl du Breilh	09110	Ax les Thermes	42.71982	1.83966	05 61 02 24 02		26090001400028	
 finess:090782715	domicile	SSIAD des Cantons de St Girons et de St Lizier	Association Resilience Occitanie-Reso	8 All des Tilleuls	09200	St Girons	42.98862	1.14402	05 61 66 34 40		77558124200432	
-finess:090782970	ehpad	Residence Couserans Saint Lizier - Site Saint Lizier	Residence Couserans Pyrenees	1 R Hector d'Ossun	09190	St Lizier	42.99690	1.15153	05 61 96 29 00		20009123900018	
-finess:090783283	ehpad	EHPAD Residence des 4 Valles - Castillon en Couserans	Ass. Ariege Assistance	38 Av Noel Peyrevidal	09800	Castillon en Couserans	42.92039	1.03139	05 61 96 75 34		77665630800033	
-finess:090783374	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Ass. Ariege Assistance	61 Bd Peyrevidal	09800	Castillon en Couserans	42.91914	1.03130	05 61 96 14 91			
-finess:090783820	protection	MECS Centre d'Insertion Socio Educ Léo Lagrange (Cisell)	APAJH 09	Pl Marechal de Lattre de Tassi	09300	Lavelanet	42.93235	1.84869	05 61 01 03 01		32912211300148	
+finess:090782970	ehpad	Résidence Couserans Saint Lizier - Site Saint Lizier	Résidence Couserans Pyrenees	1 R Hector d'Ossun	09190	St Lizier	42.99690	1.15153	05 61 96 29 00		20009123900018	
+finess:090783283	ehpad	EHPAD Résidence des 4 Valles - Castillon en Couserans	Ass. Ariege Assistance	38 Av Noel Peyrevidal	09800	Castillon en Couserans	42.92039	1.03139	05 61 96 75 34		77665630800033	
+finess:090783374	domicile	Service de Soins Infirmiers à Domicile pour Personnes Âgées	Ass. Ariege Assistance	61 Bd Peyrevidal	09800	Castillon en Couserans	42.91914	1.03130	05 61 96 14 91			
+finess:090783820	protection	MECS Centre d'Insertion Socio Educ Léo Lagrange (Cisell)	Apajh 09	Pl Marechal de Lattre de Tassi	09300	Lavelanet	42.93235	1.84869	05 61 01 03 01		32912211300148	
 finess:090783952	domicile	SSIAD CH Lavelanet	Chiva	Prairie de Madame	09300	Lavelanet	42.93769	1.85168	05 61 01 05 61		26090023800148	
-finess:090783994	handicap_adultes	Etabl et Serv d'Aide par le Travail a Caractere Industriel	Epms la Vergniere	71 R Jean Jaures	09300	Lavelanet	42.92985	1.84428	05 61 03 61 50		26090022000021	
-finess:090784117	domicile	Service de Soins Infirmiers a Domicile pour Personnes Agees	Ass. Ariege Assistance	3 R Principale	09250	Luzenac	42.76162	1.76127	05 61 64 42 10		77665630800041	
-finess:090784265	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes	APAJH 09	39 Av Henri Bernere	09200	St Girons	42.99138	1.14316	05 61 04 85 95		32912211300130	
+finess:090783994	handicap_adultes	Etabl et Serv d'Aide par le Travail à Caractère Industriel	Epms la Vergniere	71 R Jean Jaures	09300	Lavelanet	42.92985	1.84428	05 61 03 61 50		26090022000021	
+finess:090784117	domicile	Service de Soins Infirmiers à Domicile pour Personnes Âgées	Ass. Ariege Assistance	3 R Principale	09250	Luzenac	42.76162	1.76127	05 61 64 42 10		77665630800041	
+finess:090784265	handicap_adultes	Foyer d'Hébergement pour Adultes Handicapés	Apajh 09	39 Av Henri Bernere	09200	St Girons	42.99138	1.14316	05 61 04 85 95		32912211300130	
 finess:090784356	handicap_enfants	Institut Therap Educ Pedagog de la Vergniere	Epms la Vergniere	Cht de la Vergniere	09004	Foix	42.96404	1.60537	05 34 09 84 04		26090022000047	
-finess:090784372	handicap_enfants	ITEP Apajh09	APAJH 09	R Pierre Brossolette	09200	St Girons	42.98014	1.15321	05 61 66 18 18		32912211300320	
-finess:090784935	hopital	USLD Chiva Site Pays d'Olmes Lavelanet	Chiva	1 Rue Catherine de Caulet	09300	Lavelanet	42.93175	1.85089				
-finess:110002896	residence	Residence Autonomie la Mariapolis	Assoc Al Pe Dal Foc	1 R Petite Versane	11340	Belcaire	42.81736	1.96341	04 68 20 72 62		33967948200028	
+finess:090784372	handicap_enfants	ITEP Apajh09	Apajh 09	R Pierre Brossolette	09200	St Girons	42.98014	1.15321	05 61 66 18 18		32912211300320	
+finess:090784935	hopital	Usld Chiva Site Pays d'Olmes Lavelanet	Chiva	1 Rue Catherine de Caulet	09300	Lavelanet	42.93175	1.85089				
+finess:110002896	residence	Résidence Autonomie la Mariapolis	Assoc Al Pe Dal Foc	1 R Petite Versane	11340	Belcaire	42.81736	1.96341	04 68 20 72 62		33967948200028	
 finess:110791332	ehpad	EHPAD Al Niu Del Roc Roquefeuil	CH Limoux Quillan	Le Bourg	11340	Roquefeuil	42.82028	1.99453	04 68 20 74 67		26110008500073	
-finess:660004995	residence	Petite Unite de Vie El Reparo	Association  Joseph Sauvy	Rte Vieille Espagne	66760	Latour de Carol	42.46493	1.88926	04 68 30 42 05		77619095100223	
-finess:660005976	handicap_enfants	Du-IEM les Lupins le Joyau Cerdan III	Alefpa	2 Av du Carlit	66340	Osseja	42.41675	1.97128	04 68 30 72 00		77562407500575	
-finess:660005984	handicap_adultes	MAS les Myrtilles	Alefpa	2 Av du Carlit	66340	Osseja	42.41675	1.97128	04 68 30 72 00		77562407500468	
-finess:660011792	domicile	SAD ADMR Saillagouse	ADMR Saillagouse	1 R de la Forge	66760	Bourg Madame	42.43412	1.94285	04 68 04 65 27		38457132900034	
-finess:660780214	hopital	Clinique Sensevia Osseja	SAS Emeis Cliniques	22 R des Jardins	66340	Osseja	42.41780	1.97367	04 68 30 76 30		30116075000974	
-finess:660780289	handicap_enfants	Dime les Isards -  le Joyau Cerdan I	Alefpa	2 Av du Carlit	66340	Osseja	42.41675	1.97128	04 68 30 72 61		77562407500575	
-finess:660780321	hopital	Pole Pediatrique de Cerdagne Osseja	Alefpa	2 Av du Carlit	66340	Osseja	42.41675	1.97128	04 68 30 72 00		77562407501581	
-finess:660780347	hopital	Clinique du Souffle la Solane a Osseja	SAS Cl du Souffle la Solane	19 R des Casteillets	66340	Osseja	42.41962	1.98177	04 68 30 74 74		62420055600030	
-finess:660780503	ehpad	EHPAD les Myosotis	Association  Joseph Sauvy	Av Emmanuel Brousse	66760	Ur	42.46397	1.93904	04 68 04 82 72		77619095100165	
-finess:660780800	hopital	Soins Medicaux de Readaptation Soleil Cerdan	SAS Emeis Cliniques	21 Av du Docteur Cunnac	66340	Osseja	42.41567	1.97521	04 68 30 75 30		30116075000974	
-finess:660780974	protection	Maison Enf Caract Social de Asso Depart Pupilles Enseign 66	Adpep 66	2 Carrer de les Orenetes	66760	Angoustrine Villeneuve Esc	42.48458	1.96181	04 68 30 07 15		77564026100191	
-finess:660784539	handicap_adultes	Foyer d'Hebergement pour Adultes Handicapes Cal Cavaller	SARL le Parc	11 Av de la Gare Internationale	66760	Enveitg	42.45989	1.91398	04 68 04 87 97		30292314900066	
-finess:660784661	handicap_adultes	ESAT Cal Cavaller	SARL le Parc	9 Av de la Gare Internationale	66760	Enveitg	42.45999	1.91413	04 68 04 87 97		30292314900058	
+finess:660004995	residence	Petite Unité de Vie El Reparo	Association Joseph Sauvy	Rte Vieille Espagne	66760	Latour de Carol	42.46493	1.88926	04 68 30 42 05		77619095100223	
+finess:660005976	handicap_enfants	Du-IEM les Lupins le Joyau Cerdan III	Alefpa	2 Av du Carlit	66340	Osséja	42.41675	1.97128	04 68 30 72 00		77562407500575	
+finess:660005984	handicap_adultes	MAS les Myrtilles	Alefpa	2 Av du Carlit	66340	Osséja	42.41675	1.97128	04 68 30 72 00		77562407500468	
+finess:660011792	domicile	SAD Admr Saillagouse	Admr Saillagouse	1 R de la Forge	66760	Bourg Madame	42.43412	1.94285	04 68 04 65 27		38457132900034	
+finess:660780214	hopital	Clinique Sensevia Osséja	SAS Emeis Cliniques	22 R des Jardins	66340	Osséja	42.41780	1.97367	04 68 30 76 30		30116075000974	
+finess:660780289	handicap_enfants	Dime les Isards - le Joyau Cerdan I	Alefpa	2 Av du Carlit	66340	Osséja	42.41675	1.97128	04 68 30 72 61		77562407500575	
+finess:660780321	hopital	Pôle Pédiatrique de Cerdagne Osséja	Alefpa	2 Av du Carlit	66340	Osséja	42.41675	1.97128	04 68 30 72 00		77562407501581	
+finess:660780347	hopital	Clinique du Souffle la Solane à Osséja	SAS Cl du Souffle la Solane	19 R des Casteillets	66340	Osséja	42.41962	1.98177	04 68 30 74 74		62420055600030	
+finess:660780503	ehpad	EHPAD les Myosotis	Association Joseph Sauvy	Av Emmanuel Brousse	66760	Ur	42.46397	1.93904	04 68 04 82 72		77619095100165	
+finess:660780800	hopital	Soins Médicaux de Réadaptation Soleil Cerdan	SAS Emeis Cliniques	21 Av du Docteur Cunnac	66340	Osséja	42.41567	1.97521	04 68 30 75 30		30116075000974	
+finess:660780974	protection	Maison Enf Caract Social d'Asso Depart Pupilles Enseign 66	Adpep 66	2 Carrer de les Orenetes	66760	Angoustrine Villeneuve Esc	42.48458	1.96181	04 68 30 07 15		77564026100191	
+finess:660784539	handicap_adultes	Foyer d'Hébergement pour Adultes Handicapés Cal Cavaller	Sarl le Parc	11 Av de la Gare Internationale	66760	Enveitg	42.45989	1.91398	04 68 04 87 97		30292314900066	
+finess:660784661	handicap_adultes	ESAT Cal Cavaller	Sarl le Parc	9 Av de la Gare Internationale	66760	Enveitg	42.45999	1.91413	04 68 04 87 97		30292314900058	
 mairie:0051789c-5dbe-4998-96ca-91a5e9ee0e9a	mairie	Mairie de Pech		Le Bourg	09310	Pech	42.76116	1.68822	05 61 03 53 73	mairie@pech.fr	21090226800015	
 mairie:00e4c0a6-2afd-4c4b-9bf1-d2d3d5eeee8d	mairie	Mairie de Lercoul		Le Village	09220	Lercoul	42.76938	1.54381	05 61 02 00 43	mairie@lercoul.fr	21090162500017	
 mairie:0566bd5e-97c6-49b8-bd1e-3f1b45b29664	mairie	Mairie de Raissac		Le Village	09300	Raissac	42.94190	1.81328	05 61 01 29 89	raissac@wanadoo.fr	21090242500011	
@@ -91,14 +91,14 @@ mairie:070a0a4d-5443-4b86-8d49-5f37503cfdcf	mairie	Mairie du Port		Le Bourg	0932
 mairie:09b4ca8e-c8d8-4d7d-af44-6b5d31160c1b	mairie	Mairie de Pradettes		1 rue Aimé-Faure	09600	Pradettes	42.98997	1.81949	05 61 01 29 99	mairie.pradettes@orange.fr	21090233400015	
 mairie:0b679f6e-0ffa-4ef0-8339-be33f8e5eb91	mairie	Mairie de Couflens		167 rue Principale	09140	Couflens	42.78673	1.18672	05 61 66 96 00	mairie-de-couflens@orange.fr	21090100500012	
 mairie:0cba0221-3bd6-4bce-a8da-bd015443fca1	mairie	Mairie de Massat		Place de la Mairie	09320	Massat	42.88850	1.34754	05 61 96 96 33	secretariat@mairie-massat.fr	21090182300018	
-mairie:112b8a0a-45b4-4a66-b0d4-1200239d11e4	mairie	Mairie de Ignaux		Le Village	09110	Ignaux	42.73153	1.83993	06 72 93 77 30	commune-d-ignaux@orange.fr	21090140100013	
+mairie:112b8a0a-45b4-4a66-b0d4-1200239d11e4	mairie	Mairie d'Ignaux		Le Village	09110	Ignaux	42.73153	1.83993	06 72 93 77 30	commune-d-ignaux@orange.fr	21090140100013	
 mairie:11a4090c-5e52-4312-a122-7e69d05386be	mairie	Mairie de Montségur		32 rue du Village	09300	Montségur	42.87170	1.83325	05 61 01 10 27	mairie.montsegur@orange.fr	21090211000019	
 mairie:126af77c-652a-4306-a3b8-64682b12ec39	mairie	Mairie de Régat		Cours Saint-Jean	09600	Régat	42.98886	1.88560	05 61 01 82 92	mairie.regat@orange.fr	21090243300015	
 mairie:13695ad3-3daf-427e-b922-7fa3b10cb109	mairie	Mairie de La Bastide-sur-l Hers		3 avenue du 8-Mai-1945	09600	La Bastide-sur-l'Hers	42.95699	1.91264	05 61 01 11 13	la.bastide.sur.lhers.mairie@wanadoo.fr	21090043700018	
 mairie:15eabeff-9d18-44c9-b4fd-b494aca77a6e	mairie	Mairie de Balaguères		6 route de Sainte-Catherine	09800	Balaguères	42.94971	1.04326	05 61 96 83 80	mairie.balagueres@wanadoo.fr	21090035300017	
 mairie:1668a53c-b859-4cc8-8509-8cc713a9f469	mairie	Mairie de Montagagne			09240	Montagagne	42.97550	1.41084	05 61 64 53 23	secretariat@montagagne.fr	21090196300012	
 mairie:1734d86c-7123-4174-a2b5-77e68f348530	mairie	Mairie de Leychert		56 rue de la Source	09300	Leychert	42.94445	1.72913	05 61 01 06 09	contact@mairie-leychert.fr	21090166600011	
-mairie:17de058c-2ec6-4515-9c20-765470fbd735	mairie	Mairie de Oust		Grande-rue	09140	Oust	42.87449	1.21619	05 61 66 81 12	secretariat@mairie-oust.fr	21090223500014	
+mairie:17de058c-2ec6-4515-9c20-765470fbd735	mairie	Mairie d'Oust		Grande-rue	09140	Oust	42.87449	1.21619	05 61 66 81 12	secretariat@mairie-oust.fr	21090223500014	
 mairie:183c895d-4222-4806-988f-f5c5301c9a8a	mairie	Mairie de Vaychis		4 rue de la Fountasse	09110	Vaychis	42.74139	1.80477	05 61 64 30 84	mairie.vaychis@orange.fr	21090325800015	
 mairie:1950115e-311e-4389-adf5-85fcf8947cd3	mairie	Mairie de Fougax-et-Barrineuf		2 rue du Pont-d'Ardille	09300	Fougax-et-Barrineuf	42.88020	1.89358	05 61 01 61 01	contact@mairie-fougaxetbarrineuf.fr	21090125200010	
 mairie:19ac7621-2c01-4347-87c4-1ab392bb4d5c	mairie	Mairie du Pla		Place du 15-Août	09460	Le Pla	42.93331	1.17718		mairie.le-pla@wanadoo.fr	21090230000016	
@@ -108,19 +108,19 @@ mairie:27d23e65-c451-4f2e-b2b9-fef587e8b415	mairie	Mairie de Vernaux		3 rue de l
 mairie:28524bfc-3115-4fa8-8260-d1e038314838	mairie	Mairie de Sautel		Le Village	09300	Sautel	42.97608	1.81001	05 61 01 05 19	mairie.sautel@wanadoo.fr	21090281300018	
 mairie:289ce13e-6dcb-4af5-86db-6b163e743644	mairie	Mairie de Péreille		8 rue de la Mairie	09300	Péreille	42.93830	1.80453	05 61 01 89 68	lmerono@mairiepereille.fr	21090227600018	
 mairie:2a2dc21e-428c-4606-b03d-922a108cba21	mairie	Mairie de Porta		14 route nationale 20	66760	Porta	42.52582	1.82315	04 68 04 82 33	mairiedeporta@gmail.com	21660146800012	
-mairie:2a300d2f-5ddf-4a3b-9449-c3d8f0591ecd	mairie	Mairie de Ascou		Rue Principale	09110	Ascou	42.72975	1.85098	05 61 64 21 23	commune-ascou@orange.fr	21090023900018	
-mairie:2a93731f-219b-45ec-9270-d6d2035c171b	mairie	Mairie de Erp		2 chemin de piè	09200	Erp	42.94198	1.20082	05 61 66 21 90	mairie@commune-erp.fr	21090114600014	
+mairie:2a300d2f-5ddf-4a3b-9449-c3d8f0591ecd	mairie	Mairie d'Ascou		Rue Principale	09110	Ascou	42.72975	1.85098	05 61 64 21 23	commune-ascou@orange.fr	21090023900018	
+mairie:2a93731f-219b-45ec-9270-d6d2035c171b	mairie	Mairie d'Erp		2 chemin de piè	09200	Erp	42.94198	1.20082	05 61 66 21 90	mairie@commune-erp.fr	21090114600014	
 mairie:2aafd7ec-fe03-44f9-bd71-0efc19092080	mairie	Mairie de Bédeilhac-et-Aynat			09400	Bédeilhac-et-Aynat	42.87408	1.56430	05 61 05 87 46	commune-bedeilhac-aynat@orange.fr	21090045200017	
-mairie:2b3b1b11-307c-4c9b-a0ab-dc740ab6225f	mairie	Mairie de Encourtiech		4 place des Vicomtes	09200	Encourtiech	42.95914	1.18221	05 61 66 71 77	mairie.encourtiech@orange.fr	21090110400013	
-mairie:2b3c9309-0af5-4b9c-bf45-8728e312c9a9	mairie	Mairie de Orlu		Place André-Amiel	09110	Orlu	42.70230	1.88828	05 61 64 21 70	mairie-orlu@wanadoo.fr	21090220100016	
+mairie:2b3b1b11-307c-4c9b-a0ab-dc740ab6225f	mairie	Mairie d'Encourtiech		4 place des Vicomtes	09200	Encourtiech	42.95914	1.18221	05 61 66 71 77	mairie.encourtiech@orange.fr	21090110400013	
+mairie:2b3c9309-0af5-4b9c-bf45-8728e312c9a9	mairie	Mairie d'Orlu		Place André-Amiel	09110	Orlu	42.70230	1.88828	05 61 64 21 70	mairie-orlu@wanadoo.fr	21090220100016	
 mairie:2cc34d8b-bc6b-43af-8710-565de892821f	mairie	Mairie de Cescau		1 place Paul-Castet	09800	Cescau	42.93085	1.03872	05 61 96 71 35	cescau.mairie@wanadoo.fr	21090095700015	
-mairie:2db50246-cf3c-4fb4-87dc-75eeba98c6c7	mairie	Mairie de Axiat		Le Village	09250	Axiat	42.78384	1.75590	05 61 64 40 04	commune.axiat@orange.fr	21090031200013	
-mairie:2ec2bd8f-1fea-471f-9906-cee291baae84	mairie	Mairie de Engomer		6 rue de la Hount du Pradou	09800	Engomer	42.94688	1.05864	05 61 96 82 50	mairie-engomer@orange.fr	21090111200016	
+mairie:2db50246-cf3c-4fb4-87dc-75eeba98c6c7	mairie	Mairie d'Axiat		Le Village	09250	Axiat	42.78384	1.75590	05 61 64 40 04	commune.axiat@orange.fr	21090031200013	
+mairie:2ec2bd8f-1fea-471f-9906-cee291baae84	mairie	Mairie d'Engomer		6 rue de la Hount du Pradou	09800	Engomer	42.94688	1.05864	05 61 96 82 50	mairie-engomer@orange.fr	21090111200016	
 mairie:2fe860a5-4ae8-4dbf-a996-f34989739b41	mairie	Mairie de Rivèrenert		Le Village	09200	Rivèrenert	42.95720	1.22858	05 61 66 00 35	secretariat@riverenert.fr	21090247400019	
 mairie:303b356d-e0dd-4eff-9957-8ca91063f7bf	mairie	Mairie de Génat		Place de la Mairie	09400	Génat	42.82340	1.57314	05 61 64 80 28	mairie.genat@orange.fr	21090133600011	
 mairie:315756a3-0b4b-4214-8db1-fdabac28895b	mairie	Mairie de Latour-de-Carol		6 place Carolane	66760	Latour-de-Carol	42.46511	1.88843	04 68 04 81 82	mairie.latourdecarol@wanadoo.fr	21660095700015	
 mairie:316f56dd-7a94-43a6-b08a-0ec4db188ac8	mairie	Mairie de Saurat		196 rue Albert-Sans	09400	Saurat	42.87760	1.53628	05 61 05 67 19	contact@mairie-saurat.fr	21090280500014	
-mairie:337c7abd-7ac2-4ade-b709-612a03cc17a5	mairie	Mairie de Auzat		Rue de la Mairie	09220	Auzat	42.76714	1.48014	05 61 64 88 47	mairie@auzat.fr	21090030400010	
+mairie:337c7abd-7ac2-4ade-b709-612a03cc17a5	mairie	Mairie d'Auzat		Rue de la Mairie	09220	Auzat	42.76714	1.48014	05 61 64 88 47	mairie@auzat.fr	21090030400010	
 mairie:33aa77a8-acf5-471e-bcc2-5e89d8f8418d	mairie	Mairie de Lieurac		4 avenue de l'Estrade	09300	Lieurac	42.98207	1.78943	05 61 01 88 83	mairie.lieurac@wanadoo.fr	21090168200018	
 mairie:35d9c84b-5d2f-4b1e-81f4-2eaf49bbd59e	mairie	Mairie de Nescus		11 rue Principale	09240	Nescus	42.99203	1.43151	05 61 01 28 18	mairie.nescus@orange.fr	21090216900015	
 mairie:36dc5bc5-5041-4029-b6b8-21f852adba2f	mairie	Mairie de La Fajolle		Le Village	11140	La Fajolle	42.77057	1.96466	04 68 20 30 81	commune.fajolle@wanadoo.fr	21110135700013	
@@ -128,7 +128,7 @@ mairie:36ee6c5f-b68c-454e-ae19-d254f0ccef52	mairie	Mairie de Bethmale		1 rue Jea
 mairie:391f7a31-97d2-4ada-8df3-19971c759859	mairie	Mairie de Caussou		Place Saint-Jean-Baptiste	09250	Caussou	42.77142	1.80197	05 61 01 59 89	mairie.caussou@wanadoo.fr	21090087400012	
 mairie:39249c2e-891d-42cf-b2f0-75dbfc8e0a2f	mairie	Mairie de Palau-de-Cerdagne		15 rue du Marquis-de-Tilière	66340	Palau-de-Cerdagne	42.41530	1.96872	04 68 04 53 62	mairie.palau.de.cerdagne@wanadoo.fr	21660132800018	
 mairie:3a042478-f714-4d33-8a42-c0bcacddb20f	mairie	Mairie de Lesparrou		4 place de la Mairie	09300	Lesparrou	42.93069	1.90416	05 61 01 12 19	mairie.lesparrou@wanadoo.fr	21090165800018	
-mairie:3a2e5941-ec63-49d4-bf05-152dd6cd4148	mairie	Mairie de Ur		1 place de l'Église	66760	Ur	42.46225	1.93660	04 68 04 82 91	mairie.ur@wanadoo.fr	21660218500011	
+mairie:3a2e5941-ec63-49d4-bf05-152dd6cd4148	mairie	Mairie d'Ur		1 place de l'Église	66760	Ur	42.46225	1.93660	04 68 04 82 91	mairie.ur@wanadoo.fr	21660218500011	
 mairie:3b0aee2d-afb0-4a81-86c1-6a124f98c6be	mairie	Mairie de Rabat-les-Trois-Seigneurs		8 place de la mairie	09400	Rabat-les-Trois-Seigneurs	42.85585	1.55354	05 61 05 94 85	contact@mairie-rabat.fr	21090241700018	
 mairie:3f4d2343-327f-43c2-bd69-df0dc7d85a96	mairie	Mairie de Sainte-Colombe-sur-l Hers		1 route de Chalabre	11230	Sainte-Colombe-sur-l'Hers	42.95203	1.96786	04 68 69 22 20	mairie.stecolombehers@orange.fr	21110336100013	
 mairie:412b879b-03e0-440f-940a-9e1936b189eb	mairie	Mairie de Tarascon-sur-Ariège		30 avenue Victor-Pilhes	09400	Tarascon-sur-Ariège	42.84900	1.60491	05 34 09 88 88	mairie@mairie-tarascon.com	21090306800018	
@@ -138,34 +138,34 @@ mairie:4483178e-0c0c-4052-a934-9bbc9c171712	mairie	Mairie de Lacourt		1 place de
 mairie:45ffc08d-08a2-41bc-baed-26a32d94fa37	mairie	Mairie de Freychenet		Village	09300	Freychenet	42.90825	1.72013	05 61 65 25 71	contact@mairie-freychenet.fr	21090126000013	
 mairie:4610bfff-4438-4a7f-8d62-8fb201744e62	mairie	Mairie de Sentenac-d'Oust		83 route du Col de Catchaudégué	09140	Sentenac-d'Oust	42.87713	1.17771	05 61 96 54 44	secretariat@mairie-sentenacdoust.fr	21090291200018	
 mairie:475e1745-5c68-4ecb-b08f-4dfde11804c0	mairie	Mairie de Vernajoul		Place du Presbytère	09000	Vernajoul	42.98727	1.60583	05 61 65 04 10	mairie@vernajoul.fr	21090329000018	
-mairie:48443567-ef3e-455d-b2ef-63599e6d15d0	mairie	Mairie de Aston		Place de la Païchère	09310	Aston	42.77408	1.67509	05 61 64 77 39	communeaston.09@gmail.com	21090024700011	
-mairie:49c20e81-0364-4d95-a3a6-ab6b4e812e75	mairie	Mairie de L Hospitalet-près-l Andorre		Place Soulé	09390	L'Hospitalet-près-l'Andorre	42.58791	1.79831	05 61 05 20 04	contact@mairie-hospitalet.fr	21090139300012	
-mairie:4baecde9-8611-4f6b-b7fa-60c5abccdaf2	mairie	Mairie de Alliat		1 rue René-Gailli	09400	Alliat	42.81722	1.58670	05 61 05 15 66	mairie.alliat@orange.fr	21090006400010	
-mairie:4cfe05d7-0299-4407-9774-c0d88e6b8e87	mairie	Mairie de Saint-Jean-d Aigues-Vives		8 place Maryus-Fouet	09300	Saint-Jean-d'Aigues-Vives	42.92245	1.87068	05 61 01 82 40	mairie.saintjeanaiguevives@wanadoo.fr	21090262300011	
-mairie:4d2f4790-ab50-4d5a-916e-2f725a280b48	mairie	Mairie de Arnave		7 place de la Mairie	09400	Arnave	42.85370	1.64809	05 61 05 88 65	mairiearnave@wanadoo.fr	21090016300010	
+mairie:48443567-ef3e-455d-b2ef-63599e6d15d0	mairie	Mairie d'Aston		Place de la Païchère	09310	Aston	42.77408	1.67509	05 61 64 77 39	communeaston.09@gmail.com	21090024700011	
+mairie:49c20e81-0364-4d95-a3a6-ab6b4e812e75	mairie	Mairie de L Hospitalet-près-l'Andorre		Place Soulé	09390	L'Hospitalet-près-l'Andorre	42.58791	1.79831	05 61 05 20 04	contact@mairie-hospitalet.fr	21090139300012	
+mairie:4baecde9-8611-4f6b-b7fa-60c5abccdaf2	mairie	Mairie d'Alliat		1 rue René-Gailli	09400	Alliat	42.81722	1.58670	05 61 05 15 66	mairie.alliat@orange.fr	21090006400010	
+mairie:4cfe05d7-0299-4407-9774-c0d88e6b8e87	mairie	Mairie de Saint-Jean-d'Aigues-Vives		8 place Maryus-Fouet	09300	Saint-Jean-d'Aigues-Vives	42.92245	1.87068	05 61 01 82 40	mairie.saintjeanaiguevives@wanadoo.fr	21090262300011	
+mairie:4d2f4790-ab50-4d5a-916e-2f725a280b48	mairie	Mairie d'Arnave		7 place de la Mairie	09400	Arnave	42.85370	1.64809	05 61 05 88 65	mairiearnave@wanadoo.fr	21090016300010	
 mairie:4f0d9ea1-faa4-4ac4-a671-2d24b6d7a209	mairie	Mairie de Larcat		4 place de la Mairie	09310	Larcat	42.79960	1.63136	05 61 64 75 43	larcat-mairie@orange.fr	21090155900018	
 mairie:4f732441-b1f3-4613-b477-d370049d5def	mairie	Mairie de Montoulieu		17 Rue de l'École	09000	Montoulieu	42.90990	1.63425	05 61 65 57 28	contact@mairie-montoulieu.fr	21090210200016	
 mairie:5163dec3-b637-49cd-b3e3-9ab0a4eafb0b	mairie	Mairie de Roquefeuil		75 Grande-rue	11340	Roquefeuil	42.82024	1.99442	04 68 20 33 25	mairie.roquefeuil@orange.fr	21110320500012	
 mairie:5374a7d8-f5c1-48dc-9054-59c96c689d4a	mairie	Mairie de Miglos		200 route du chateau	09400	Miglos	42.79200	1.59920	05 61 05 50 15	contact@mairie-miglos.fr	21090192200018	
 mairie:54b6edb9-cb0f-4aec-82de-66b51e1274c9	mairie	Mairie de Soueix-Rogalle		6 place Philomène Pujol	09140	Soueix-Rogalle	42.89261	1.21153	05 61 66 85 85	secretariat@soueix-rogalle.fr	21090299500013	
-mairie:5738e51a-5922-4395-8b0c-e240ffe57dd7	mairie	Mairie de Albiès		1 place de la Mairie	09310	Albiès	42.77650	1.70248	05 61 64 77 03	mairiealbies@orange.fr	21090004900011	
-mairie:5811a64e-44b4-4659-b772-6fa8427786e6	mairie	Mairie de Illier-et-Laramade		2 place de la Mairie	09220	Illier-et-Laramade	42.75682	1.50307	05 61 05 80 78	mairieillierlaramade@orange.fr	21090143500011	
+mairie:5738e51a-5922-4395-8b0c-e240ffe57dd7	mairie	Mairie d'Albiès		1 place de la Mairie	09310	Albiès	42.77650	1.70248	05 61 64 77 03	mairiealbies@orange.fr	21090004900011	
+mairie:5811a64e-44b4-4659-b772-6fa8427786e6	mairie	Mairie d'Illier-et-Laramade		2 place de la Mairie	09220	Illier-et-Laramade	42.75682	1.50307	05 61 05 80 78	mairieillierlaramade@orange.fr	21090143500011	
 mairie:5b27b552-7be2-4822-8e23-3dfe60fa9d60	mairie	Mairie de Montgailhard		48 route Nationale	09330	Montgailhard	42.93393	1.63388	05 61 02 98 58	accueil@mairie-montgailhard09.fr	21090207800018	
-mairie:5b8abbbe-bf1a-460b-b9c7-1181015fb0b4	mairie	Mairie de Esclagne		16 avenue de la Mairie	09600	Esclagne	42.94756	1.86315	05 61 01 45 93	mairie.esclagne@wanadoo.fr	21090115300010	
-mairie:5f1f7e1a-2dd5-4eb0-894b-a851eb055c6e	mairie	Mairie de Appy			09250	Appy	42.76280	1.76242	05 61 64 47 29	commune-d-appy@orange.fr	21090012200016	
+mairie:5b8abbbe-bf1a-460b-b9c7-1181015fb0b4	mairie	Mairie d'Esclagne		16 avenue de la Mairie	09600	Esclagne	42.94756	1.86315	05 61 01 45 93	mairie.esclagne@wanadoo.fr	21090115300010	
+mairie:5f1f7e1a-2dd5-4eb0-894b-a851eb055c6e	mairie	Mairie d'Appy			09250	Appy	42.76280	1.76242	05 61 64 47 29	commune-d-appy@orange.fr	21090012200016	
 mairie:60de5f0e-3070-4b6a-b34b-2df0407435bf	mairie	Mairie de Luzenac		10 rue de la Mairie	09250	Luzenac	42.76330	1.76338	05 61 64 48 61	mairieluzenac@orange.fr	21090176500011	
-mairie:614c2692-0e24-4d48-87c0-b8afb5ba31d4	mairie	Mairie de Alzen		1 le Communal	09240	Alzen	42.98875	1.47195	05 61 64 57 00	commune.alzen@orange.fr	21090009800018	
+mairie:614c2692-0e24-4d48-87c0-b8afb5ba31d4	mairie	Mairie d'Alzen		1 le Communal	09240	Alzen	42.98875	1.47195	05 61 64 57 00	commune.alzen@orange.fr	21090009800018	
 mairie:64bda2b0-e7b7-4190-88e7-ca88eadbb195	mairie	Mairie de Pradières		8 place de la Mairie	09000	Pradières	42.96666	1.65277	05 61 65 07 17	mairie.pradieres@wanadoo.fr	21090234200018	
 mairie:6776646a-b811-4042-b1b7-88edfa0946fc	mairie	Mairie de Lassur		6 route de Lavail	09310	Lassur	42.76828	1.73645	05 61 64 96 66	mairie.lassur@wanadoo.fr	21090159100011	
 mairie:67dff5b6-7a21-4e7b-91ca-286737a1738d	mairie	Mairie de Bénaix		1072 route de la Prade	09300	Bénaix	42.90780	1.85787	05 61 01 92 04	commune-benaix@orange.fr	21090051000012	
 mairie:68411cb1-3569-416d-a0cd-9d9d43bee7e4	mairie	Mairie de Sentenac-de-Sérou		Le Village	09240	Sentenac-de-Sérou	42.97185	1.38841	05 61 64 54 80	commune-de-sentenac@orange.fr	21090292000011	
 mairie:68e138db-0dc8-4160-8106-9bf525edf01d	mairie	Mairie de Montbel		1 place Saint-Vincent	09600	Montbel	42.97622	1.97597	04 68 20 39 83	contact@mairie-montbel.fr	21090200300016	
 mairie:6a3947f5-7bd4-454c-a0dd-0694b55bca50	mairie	Mairie de Castillon-en-Couserans		6 boulevard Paul-Lafont	09800	Castillon-en-Couserans	42.92147	1.03253	05 61 96 73 23	contact@mairie-castillon-couserans.fr	21090085800015	
-mairie:6cc13df6-fb12-4ff8-9999-1af6543ba9ca	mairie	Mairie de Angoustrine-Villeneuve-les-Escaldes		39 route des Pyrénées	66760	Angoustrine-Villeneuve-Escaldes	42.47980	1.95741	04 68 30 22 89	contact@angoustrine.fr	21660005600016	
+mairie:6cc13df6-fb12-4ff8-9999-1af6543ba9ca	mairie	Mairie d'Angoustrine-Villeneuve-les-Escaldes		39 route des Pyrénées	66760	Angoustrine-Villeneuve-Escaldes	42.47980	1.95741	04 68 30 22 89	contact@angoustrine.fr	21660005600016	
 mairie:6cf1dceb-798a-47d1-82af-c8b41b07919f	mairie	Mairie de Vèbre		Place de la Mairie	09310	Vèbre	42.77565	1.72267	05 61 64 96 10	mairie.vebre@orange.fr	21090326600018	
 mairie:6e31b962-d49c-4fe6-a9f6-c3dc2ce743d6	mairie	Mairie de Targasonne		3 bis route d'Andorre	66120	Targasonne	42.49662	1.98776	04 68 30 08 71	mairie.de.targasonne@wanadoo.fr	21660202900011	
 mairie:73911f17-9852-4f8a-82e3-dcb10d06fa07	mairie	Mairie de Soula		4 rue de la Mairie	09000	Soula	42.94310	1.69564	05 61 64 12 99	mairie.soula@wanadoo.fr	21090300100019	
-mairie:74a8dbb9-fbdd-4a90-9b32-06f4b797a005	mairie	Mairie de Ax-les-Thermes		Place Roussel	09110	Ax-les-Thermes	42.71990	1.83770	05 61 64 20 21	contact@mairieax.fr	21090032000016	
+mairie:74a8dbb9-fbdd-4a90-9b32-06f4b797a005	mairie	Mairie d'Ax-les-Thermes		Place Roussel	09110	Ax-les-Thermes	42.71990	1.83770	05 61 64 20 21	contact@mairieax.fr	21090032000016	
 mairie:74abff60-4450-4110-a4c0-6ba4bd15495d	mairie	Mairie de Carla-de-Roquefort		4 place de l'Église	09300	Carla-de-Roquefort	42.97366	1.76829	05 61 01 09 27	mairie-carla@orange.fr	21090080900018	
 mairie:760f5870-e73b-4b55-8b6b-73c85ba96e8f	mairie	Mairie de Porté-Puymorens		1 place de la Mairie	66760	Porté-Puymorens	42.54804	1.83035	04 68 04 82 20	mairie.porte@orange.fr	21660147600015	
 mairie:76a15ca6-8ca1-4026-9e6f-8aa88580f524	mairie	Mairie de Tabre		2 carriera de la Coumuno	09600	Tabre	42.98904	1.85876	05 61 01 80 20	tabre2@wanadoo.fr	21090305000016	
@@ -179,15 +179,15 @@ mairie:7c7707f3-0dc5-46a4-848b-56b414b53888	mairie	Mairie de L'Herm		1 place de 
 mairie:7c7a94e0-47e1-442c-a697-dfddad4d7739	mairie	Mairie de Quié		Rue de Keich	09400	Quié	42.84639	1.59182	05 61 05 61 42	contact@mairie-quie.fr	21090240900015	
 mairie:7f8804d1-9f19-44a7-a2b6-d2b48e5b7f4d	mairie	Mairie de Léran		30 cours Saint-Jacques	09600	Léran	42.98827	1.91133	05 61 01 11 73	mairieleran@wanadoo.fr	21090161700014	
 mairie:7fa72819-699b-491c-a67b-9e24c9d3109d	mairie	Mairie des Cabannes		Place des Platanes	09310	Les Cabannes	42.78480	1.68635	05 61 64 77 09	mairie@lescabannes.com	21090070000019	
-mairie:82753837-584d-4e66-b940-bf0cd80e6bf1	mairie	Mairie de Orgeix		Place Emile-authier	09110	Orgeix	42.72121	1.86190	05 61 64 20 08	contact@mairie-orgeix.fr	21090218500011	
-mairie:83e0aaa5-9ae5-4086-8cb2-b5adae296e68	mairie	Mairie de Aigues-Vives		12 rue de la Fontaine	09600	Aigues-Vives	42.99667	1.87632	05 61 01 24 62	mairie.aiguesvives.ariege@gmail.com	21090002300016	
+mairie:82753837-584d-4e66-b940-bf0cd80e6bf1	mairie	Mairie d'Orgeix		Place Emile-authier	09110	Orgeix	42.72121	1.86190	05 61 64 20 08	contact@mairie-orgeix.fr	21090218500011	
+mairie:83e0aaa5-9ae5-4086-8cb2-b5adae296e68	mairie	Mairie d'Aigues-Vives		12 rue de la Fontaine	09600	Aigues-Vives	42.99667	1.87632	05 61 01 24 62	mairie.aiguesvives.ariege@gmail.com	21090002300016	
 mairie:85caa434-71c1-48e5-a588-71aad13e9b66	mairie	Mairie de Nalzen		Le Village	09300	Nalzen	42.91704	1.75832	05 61 01 41 74	mairienalzen@orange.fr	21090215100013	
 mairie:8760c439-9da9-4d97-8449-c082505cf3f8	mairie	Mairie de Biert		Place de la Mairie	09320	Biert	42.88900	1.34784	05 61 96 95 25	secretariat@mairie-biert.fr	21090057700011	
 mairie:8778cbf9-bf72-45e4-b4d3-93a664b3304d	mairie	Mairie de Siguer		131 rue des Comtes-de-Foix	09220	Siguer	42.76649	1.56510	05 61 05 65 45	contact@mairie-siguer.fr	21090295300012	
 mairie:88507826-254d-4136-8798-d074dfd242c5	mairie	Mairie de Capoulet-et-Junac			09400	Capoulet-et-Junac	42.79504	1.58448	05 61 05 65 92	capoulet.junac@wanadoo.fr	21090077500011	
-mairie:88f19b68-de59-40e1-b42b-04380ee6c101	mairie	Mairie de Audressein		2 rue Principale	09800	Audressein	42.92787	1.02439	05 61 96 73 13	secretariat@audressein.fr	21090026200010	
+mairie:88f19b68-de59-40e1-b42b-04380ee6c101	mairie	Mairie d'Audressein		2 rue Principale	09800	Audressein	42.92787	1.02439	05 61 96 73 13	secretariat@audressein.fr	21090026200010	
 mairie:8935bb92-7a1a-4392-9b4e-43aea395d5e9	mairie	Mairie de Cazenave-Serres-et-Allens		1 place de la Mairie	09400	Cazenave-Serres-et-Allens	42.84001	1.67197	05 61 05 74 82	contact@mairiecazenave.fr	21090092400015	
-mairie:89975874-2daf-44a9-bda5-8ff1c9388a57	mairie	Mairie de Arignac		Place des Platanes	09400	Arignac	42.86448	1.60892	05 61 05 77 55	contact@mairie-arignac.fr	21090015500016	
+mairie:89975874-2daf-44a9-bda5-8ff1c9388a57	mairie	Mairie d'Arignac		Place des Platanes	09400	Arignac	42.86448	1.60892	05 61 05 77 55	contact@mairie-arignac.fr	21090015500016	
 mairie:8a77ca23-9e0d-46ed-9989-024613a75b10	mairie	Mairie de Foix		45 cours Gabriel-Fauré	09000	Foix	42.96375	1.60548	05 61 05 42 00	secretariat@mairie-foix.fr	21090122900018	
 mairie:909b5c48-6eda-4605-bfe5-f82aa6bcfafa	mairie	Mairie de Sorgeat		10 avenue de la Pinouze	09110	Sorgeat	42.72852	1.85148	05 61 64 21 93	sorgeat.mairie@orange.fr	21090298700010	
 mairie:9116e1f8-1766-4e76-8070-74e46094c449	mairie	Mairie de Seix		3 place Pierre-Gaston-Toureille	09140	Seix	42.86412	1.20133	05 61 66 83 55	contact@mairiedeseix.fr	21090285400012	
@@ -195,18 +195,18 @@ mairie:92b23468-3dec-48a5-b0fb-894bef684493	mairie	Mairie de Saint-Martin-de-Car
 mairie:92fddc4a-0aab-488e-bbfa-978581687073	mairie	Mairie de Verdun		25 route des Côtes	09310	Verdun	42.79188	1.68887	05 61 64 96 43	contact@mairie-verdun.fr	21090328200015	
 mairie:939dbfb8-40e1-460e-92ec-36bde562c857	mairie	Mairie de Suzan		Place de la Mairie	09240	Suzan	42.98950	1.47150	06 44 90 28 65	m.suzan@laposte.net	21090304300011	
 mairie:94594a1d-25cc-4245-8672-7bded877daf2	mairie	Mairie de Dorres		4 Carrer-Major	66760	Dorres	42.48590	1.94222	04 68 04 60 69	commune-dorres@orange.fr	21660062700014	
-mairie:94d158c6-5dd1-4999-a3c8-baa41548b5ae	mairie	Mairie de Arrien-en-Bethmale		1 place de la Mairie	09800	Arrien-en-Bethmale	42.89701	1.04136	05 34 14 36 75	mairie.arrien-en-bethmale@orange.fr	21090017100013	
+mairie:94d158c6-5dd1-4999-a3c8-baa41548b5ae	mairie	Mairie d'Arrien-en-Bethmale		1 place de la Mairie	09800	Arrien-en-Bethmale	42.89701	1.04136	05 34 14 36 75	mairie.arrien-en-bethmale@orange.fr	21090017100013	
 mairie:9633ad8d-3565-45ea-9b52-fe65ca4c4e76	mairie	Mairie de Celles		Route départementale 117	09000	Celles	42.91654	1.68666	05 61 64 16 69	mairiecelles@wanadoo.fr	21090093200018	
 mairie:994f5000-f760-447a-ae3f-94788c8b126c	mairie	Mairie de Bourg-Madame		1 place de Catalogne	66760	Bourg-Madame	42.43420	1.94433	04 68 04 52 41	mairie.bourgmadame@orange.fr	21660025400017	
 mairie:99d8dea9-a7d5-4418-8633-a6f80ab78842	mairie	Mairie de Garanou		4 rue de la Mairie	09250	Garanou	42.76822	1.75137	05 61 64 48 46	contact@mairie-garanou.fr	21090131000016	
-mairie:9ae4506d-4e32-4826-b3f0-34ca1fd81957	mairie	Mairie de Ustou		Route de Cagateille	09140	Ustou	42.79840	1.26246	05 61 66 86 14	mairie-ustou@wanadoo.fr	21090322500014	
-mairie:9cbe5212-c882-4438-a395-ad6947e11ae2	mairie	Mairie de Alos		1 Route d'Alos	09200	Alos	42.90808	1.14510	05 61 66 45 60	secretariat@alos-ariege.fr	21090008000016	
-mairie:9e34a56b-69f1-4f17-9ed2-58025868b474	mairie	Mairie de Osséja		1 place Saint-Paul	66340	Osséja	42.41538	1.98101	04 68 04 53 40	mairie-osseja@orange.fr	21660130200013	
-mairie:a0111890-b6b5-4a93-bb95-eae12821d25e	mairie	Mairie de Ilhat		11 rue de la Mairie	09300	Ilhat	42.95967	1.77841	05 61 01 87 10	commune.ilhat@orange.fr	21090142700018	
+mairie:9ae4506d-4e32-4826-b3f0-34ca1fd81957	mairie	Mairie d'Ustou		Route de Cagateille	09140	Ustou	42.79840	1.26246	05 61 66 86 14	mairie-ustou@wanadoo.fr	21090322500014	
+mairie:9cbe5212-c882-4438-a395-ad6947e11ae2	mairie	Mairie d'Alos		1 Route d'Alos	09200	Alos	42.90808	1.14510	05 61 66 45 60	secretariat@alos-ariege.fr	21090008000016	
+mairie:9e34a56b-69f1-4f17-9ed2-58025868b474	mairie	Mairie d'Osséja		1 place Saint-Paul	66340	Osséja	42.41538	1.98101	04 68 04 53 40	mairie-osseja@orange.fr	21660130200013	
+mairie:a0111890-b6b5-4a93-bb95-eae12821d25e	mairie	Mairie d'Ilhat		11 rue de la Mairie	09300	Ilhat	42.95967	1.77841	05 61 01 87 10	commune.ilhat@orange.fr	21090142700018	
 mairie:a05e1d4a-d327-491a-aa05-60393a7fcbc0	mairie	Mairie de Camurac		2 rue du Château	11340	Camurac	42.79813	1.91551	04 68 20 36 32	mairie-de-camurac@wanadoo.fr	21110066400013	
 mairie:a153276f-3897-4bc6-addc-429e578267fb	mairie	Mairie de Comus		5 iéra de la Mairie	11340	Comus	42.81340	1.89079	04 68 20 34 90	mairie.comus@wanadoo.fr	21110096100013	
 mairie:a17326a2-8944-4efb-a290-aa15c0435dfc	mairie	Mairie de Rivel		Avenue de la Mairie	11230	Rivel	42.94400	1.99964	04 68 69 22 64	rivel@wanadoo.fr	21110316300013	
-mairie:abb1c9c7-4ad9-4968-980e-c1d356b6e755	mairie	Mairie de Aleu		150 rue de la Carrère	09320	Aleu	42.89331	1.26718	05 61 96 87 75	mairie.aleu@orange.fr	21090005600016	
+mairie:abb1c9c7-4ad9-4968-980e-c1d356b6e755	mairie	Mairie d'Aleu		150 rue de la Carrère	09320	Aleu	42.89331	1.26718	05 61 96 87 75	mairie.aleu@orange.fr	21090005600016	
 mairie:ac4a7325-0e98-412d-aa40-a61ef4b70aff	mairie	Mairie de Soulan		31 place de la Mairie	09320	Soulan	42.91190	1.23247	05 61 96 89 10	mairie.soulan@orange.fr	21090301900011	
 mairie:acf12429-29dc-4b80-a29c-4d3e49e8e2f0	mairie	Mairie de Serres-sur-Arget		660 route d'alzen	09000	Serres-sur-Arget	42.96890	1.51936	05 61 65 16 21	contact@mairie-serres-sur-arget.fr	21090293800013	
 mairie:ad40ff4f-0cc1-49b6-810c-710b488b97d6	mairie	Mairie de Nahuja		2 Plaça del Municipi	66340	Nahuja	42.42495	1.99621	04 68 04 59 65	mairienahuja@wanadoo.fr	21660120300013	
@@ -215,13 +215,13 @@ mairie:af8ecb7f-3a13-48c8-9265-d48319b3add5	mairie	Mairie de Castelnau-Durban		1
 mairie:b4632afe-86e9-4e82-af52-5fa581409a8c	mairie	Mairie de Saint-Girons		Place Jean-Ibanès	09200	Saint-Girons	42.98646	1.14405	05 61 04 03 20	contact@ville-st-girons.fr	21090261500017	
 mairie:b642aeb2-cae7-4855-aa60-54588d13e20c	mairie	Mairie de Niaux		Place de la Mairie	09400	Niaux	42.81403	1.59187	05 61 05 88 28	mairie.niaux@wanadoo.fr	21090217700018	
 mairie:b752d4b0-fcc4-4315-977d-4c8be99a4daf	mairie	Mairie de Lavelanet		7 avenue Alsace-Lorraine	09300	Lavelanet	42.93820	1.85264	05 61 01 53 70	lavelanet@wanadoo.fr	21090160900011	
-mairie:b89699eb-f1d0-489d-8df3-ba655ca68a76	mairie	Mairie de Unac		7 rue de Laudinet	09250	Unac	42.76130	1.77547	05 61 64 48 92	mairie.unac@wanadoo.fr	21090318300015	
-mairie:b99cfd4d-0062-4c42-9ae6-9b787b4590dc	mairie	Mairie de Urs		Le Village	09310	Urs	42.77466	1.73160	05 34 09 06 72	mairie.urs@orange.fr	21090320900018	
+mairie:b89699eb-f1d0-489d-8df3-ba655ca68a76	mairie	Mairie d'Unac		7 rue de Laudinet	09250	Unac	42.76130	1.77547	05 61 64 48 92	mairie.unac@wanadoo.fr	21090318300015	
+mairie:b99cfd4d-0062-4c42-9ae6-9b787b4590dc	mairie	Mairie d'Urs		Le Village	09310	Urs	42.77466	1.73160	05 34 09 06 72	mairie.urs@orange.fr	21090320900018	
 mairie:ba865234-cdce-48b9-93de-a297e526e9a1	mairie	Mairie de Lapège		63 rue de Roupast	09400	Lapège	42.80079	1.57187	05 61 05 80 47	mairie.lapege@wanadoo.fr	21090152600017	
 mairie:bafbb904-2fcd-4888-81d5-6fc302242541	mairie	Mairie de Ferrières-sur-Ariège		Espace Francois-Mitterand	09000	Ferrières-sur-Ariège	42.94350	1.61658	05 61 65 31 86	mairie-ferrieres-sur-ariege@orange.fr	21090121100016	
-mairie:bd6b9e95-8a97-421d-8381-abdcfe0972e9	mairie	Mairie de Esplas-de-Sérou		Le Village	09420	Esplas-de-Sérou	42.97400	1.37515	05 61 64 50 19	secretariat@mairie-esplasdeserou.fr	21090118700018	
-mairie:be340cf9-72fe-4442-a26a-00960d105402	mairie	Mairie de Laroque-d Olmes		32 rue de l'Hôtel-de-Ville	09600	Laroque-d'Olmes	42.96897	1.87174	05 61 01 04 23	secretariat@mairie-laroquedolmes.fr	21090157500014	
-mairie:be511cf4-2f6b-420f-adab-fba39e3ac680	mairie	Mairie de Ornolac-Ussat-les-Bains		8 rue de la Mairie	09400	Ornolac-Ussat-les-Bains	42.81954	1.63172	05 61 05 89 71	mairie.ornolac.ariege@orange.fr	21090221900018	
+mairie:bd6b9e95-8a97-421d-8381-abdcfe0972e9	mairie	Mairie d'Esplas-de-Sérou		Le Village	09420	Esplas-de-Sérou	42.97400	1.37515	05 61 64 50 19	secretariat@mairie-esplasdeserou.fr	21090118700018	
+mairie:be340cf9-72fe-4442-a26a-00960d105402	mairie	Mairie de Laroque-d'Olmes		32 rue de l'Hôtel-de-Ville	09600	Laroque-d'Olmes	42.96897	1.87174	05 61 01 04 23	secretariat@mairie-laroquedolmes.fr	21090157500014	
+mairie:be511cf4-2f6b-420f-adab-fba39e3ac680	mairie	Mairie d'Ornolac-Ussat-les-Bains		8 rue de la Mairie	09400	Ornolac-Ussat-les-Bains	42.81954	1.63172	05 61 05 89 71	mairie.ornolac.ariege@orange.fr	21090221900018	
 mairie:c27de87f-818a-4474-81b6-578fc133542d	mairie	Mairie de Moulis		2 rue de la Mairie	09200	Moulis	42.96169	1.09119	05 61 66 02 57	mairie.moulis@orange.fr	21090214400018	
 mairie:c3c5ca30-d803-489a-a4fb-6e44d4b8f7f4	mairie	Mairie de Château-Verdun		48 rue de la Mairie	09310	Château-Verdun	42.78189	1.67900	05 61 64 77 52	chateauverdun@wanadoo.fr	21090096500018	
 mairie:c5bcb8a7-8a35-49ec-87f3-19784de6a6a2	mairie	Mairie de Boussenac			09320	Boussenac	42.88900	1.34784	05 61 96 94 70	secretariat@mairie-boussenac.fr	21090065000016	
@@ -232,12 +232,12 @@ mairie:c8d55355-2367-41c3-b736-0bb5a046d25c	mairie	Mairie de Mérens-les-Vals		6
 mairie:ca743424-4d81-4da0-a389-a8849aae5a25	mairie	Mairie de Bélesta		Place du Général-de-Gaulle	09300	Bélesta	42.90360	1.93336	05 61 01 60 02	mairie.belesta@wanadoo.fr	21090047800012	
 mairie:cb331762-a6a5-4a7b-bc4c-97cc3372931a	mairie	Mairie de Saint-Paul-de-Jarrat		Rue Centrale	09000	Saint-Paul-de-Jarrat	42.91320	1.66157	05 61 64 18 30	secretaire@saintpauldejarrat.fr	21090272200011	
 mairie:cbbb4af0-2cf7-4d66-bf16-06443daed4f8	mairie	Mairie de Perles-et-Castelet		3 rec du Marti	09110	Perles-et-Castelet	42.74388	1.78719	05 61 01 00 68	mairieaccueil@perlesetcastelet.fr	21090228400012	
-mairie:ce8fa489-a357-48e8-bf80-5f219bf1f0b4	mairie	Mairie de Orus			09220	Orus	42.76720	1.48103	05 61 03 83 02	mairie.orus@wanadoo.fr	21090222700011	
+mairie:ce8fa489-a357-48e8-bf80-5f219bf1f0b4	mairie	Mairie d'Orus			09220	Orus	42.76720	1.48103	05 61 03 83 02	mairie.orus@wanadoo.fr	21090222700011	
 mairie:cffa96f5-b360-4d35-9a10-90393169e985	mairie	Mairie de Larbont		Le Village	09240	Larbont	42.99400	1.39750	05 61 65 81 64	mairie.larbont@gmail.com	21090154200014	
-mairie:d04ce9b1-135e-44fe-a0ec-b5a5a5be26f0	mairie	Mairie de Enveitg		14 avenue de la Gare-Internationale	66760	Enveitg	42.46052	1.91132	04 68 04 81 34	mairie@enveitg.fr	21660066800018	
-mairie:d16727a0-98e3-4399-9a1e-91f9f534d8a6	mairie	Mairie de Aulos-Sinsat		5 avenue Paul-Berdot	09310	Aulos-Sinsat	42.79880	1.66233	05 61 64 97 20	contact@mairie-aulos-sinsat.fr	20008282400018	
+mairie:d04ce9b1-135e-44fe-a0ec-b5a5a5be26f0	mairie	Mairie d'Enveitg		14 avenue de la Gare-Internationale	66760	Enveitg	42.46052	1.91132	04 68 04 81 34	mairie@enveitg.fr	21660066800018	
+mairie:d16727a0-98e3-4399-9a1e-91f9f534d8a6	mairie	Mairie d'Aulos-Sinsat		5 avenue Paul-Berdot	09310	Aulos-Sinsat	42.79880	1.66233	05 61 64 97 20	contact@mairie-aulos-sinsat.fr	20008282400018	
 mairie:d1b2bbca-7ccb-4fac-b331-9306064ecb59	mairie	Mairie de Gestiès		2 rue de Balgeso	09220	Gestiès	42.76560	1.57367	05 61 02 65 60	contact@mairie-gesties.fr	21090134400015	
-mairie:d5307b72-913f-4e4a-9bf5-70373cc9bec4	mairie	Mairie de Aulus-les-Bains		Place de la Mairie	09140	Aulus-les-Bains	42.79010	1.33614	05 61 96 00 87	mairie@auluslesbains.com	21090029600018	
+mairie:d5307b72-913f-4e4a-9bf5-70373cc9bec4	mairie	Mairie d'Aulus-les-Bains		Place de la Mairie	09140	Aulus-les-Bains	42.79010	1.33614	05 61 96 00 87	mairie@auluslesbains.com	21090029600018	
 mairie:d64a4e18-8b5a-413c-ac80-2c9049238995	mairie	Mairie du Bosc		5 rue de la Mairie	09000	Le Bosc	42.94726	1.46049	05 61 65 25 08	mairie.lebosc@gmail.com	21090063500017	
 mairie:d7977aed-69c3-465a-9fd0-d6ab6f7067a6	mairie	Mairie de Montaillou		Le Village	09110	Montaillou	42.78823	1.89804	04 68 20 31 91	mairie.montaillou09@wanadoo.fr	21090197100015	
 mairie:d878ec94-29b0-416f-8620-9ffcd1953a30	mairie	Mairie de Sor		Le Bourg	09800	Sor	42.92129	1.01070	05 34 14 03 97	mairie.sor@wanadoo.fr	21090297900017	
@@ -245,9 +245,9 @@ mairie:d8e96612-5603-4f6b-804e-8ac7f0e94670	mairie	Mairie de Bénac		27 Grande-R
 mairie:da229b1b-b2fc-48b3-a57d-a3eb729e7d76	mairie	Mairie de Bordes-Uchentein		5 place de la Mairie	09800	Bordes-Uchentein	42.90200	1.02917	05 61 96 79 22	commune.bordes-uchentein@orange.fr	20006405300016	
 mairie:da7f626c-e1bd-4f05-afff-9af157afe893	mairie	Mairie de Belcaire		2 rue de l'Oum	11340	Belcaire	42.81530	1.95781	04 68 20 31 23	mairie.belcaire@wanadoo.fr	21110028400010	
 mairie:db1bc919-d77b-4146-ae33-d31665923a1d	mairie	Mairie de Gourbit		Le Village	09400	Gourbit	42.84410	1.53338	05 61 05 16 14	commune.gourbit@wanadoo.fr	21090136900012	
-mairie:dc82b511-aa0f-4569-8ab9-1e3ff515ae68	mairie	Mairie de Arabaux		4 chemin de Tourenq	09000	Arabaux	42.98464	1.64340	05 61 65 61 07	mairie.arabaux@wanadoo.fr	21090013000019	
-mairie:dce55588-a4d9-41ce-9b69-227e9a2e7ffd	mairie	Mairie de Ussat		Place de la Mairie	09400	Ussat	42.83064	1.61991	05 61 05 97 29	mairie.ussat@orange.fr	21090321700011	
-mairie:df14bed7-6fb6-42af-8644-47fd3d81cff5	mairie	Mairie de L Aiguillon		8 Grande-Rue	09300	L'Aiguillon	42.91699	1.90061	05 61 01 12 14	mairie.laiguillon@wanadoo.fr	21090003100019	
+mairie:dc82b511-aa0f-4569-8ab9-1e3ff515ae68	mairie	Mairie d'Arabaux		4 chemin de Tourenq	09000	Arabaux	42.98464	1.64340	05 61 65 61 07	mairie.arabaux@wanadoo.fr	21090013000019	
+mairie:dce55588-a4d9-41ce-9b69-227e9a2e7ffd	mairie	Mairie d'Ussat		Place de la Mairie	09400	Ussat	42.83064	1.61991	05 61 05 97 29	mairie.ussat@orange.fr	21090321700011	
+mairie:df14bed7-6fb6-42af-8644-47fd3d81cff5	mairie	Mairie de L'Aiguillon		8 Grande-Rue	09300	L'Aiguillon	42.91699	1.90061	05 61 01 12 14	mairie.laiguillon@wanadoo.fr	21090003100019	
 mairie:dfbc3f27-6cd0-4806-b31f-5745ee172cb2	mairie	Mairie de Ganac		9 route de la Barguillère	09000	Ganac	42.94722	1.56219	05 61 65 36 36	contact@mairie-ganac.fr	21090130200013	
 mairie:dffe23d6-7420-4c8a-8f36-9a7fe5ceaae7	mairie	Mairie du Peyrat		Place de la Mairie	09600	Le Peyrat	42.95627	1.92130	05 61 01 11 25	secretariat@mairie-lepeyrat.fr	21090229200015	
 mairie:e37ee8bc-7253-4db3-bee5-19e8a6abdd3c	mairie	Mairie de Savignac-les-Ormeaux		13 place de la Mairie	09110	Savignac-les-Ormeaux	42.72896	1.81783	05 61 64 22 12		21090283900013	
@@ -256,104 +256,104 @@ mairie:e51d870c-0247-4c42-9c8f-973a440902a2	mairie	Mairie de Burret		Le Village	
 mairie:e703665a-e641-4877-b1c6-58efe7250bcc	mairie	Mairie de Cos		Place de la Mairie	09000	Cos	42.97725	1.56907	05 61 65 39 79	mairiedecos@orange.fr	21090099900017	
 mairie:e737f114-92bf-46ea-af04-04fad6f26f80	mairie	Mairie de Tignac		Le Bourg	09110	Tignac	42.76280	1.76242	05 61 64 38 39	mairie.tignac@orange.fr	21090311800011	
 mairie:edaca2f5-ea88-4267-98b1-ef62ed4944bf	mairie	Mairie de Larnat		1 place de la Mairie	09310	Larnat	42.79994	1.63118	05 61 64 99 00	commune.de.larnat@orange.fr	21090156700011	
-mairie:f2a87354-f3d1-4369-8ada-8ffe7d837599	mairie	Mairie de Ercé		Le Village	09140	Ercé	42.84831	1.28993	05 61 66 86 00	mairie-erce@wanadoo.fr	21090113800011	
+mairie:f2a87354-f3d1-4369-8ada-8ffe7d837599	mairie	Mairie d'Ercé		Le Village	09140	Ercé	42.84831	1.28993	05 61 66 86 00	mairie-erce@wanadoo.fr	21090113800011	
 mairie:f4f43ab6-aabd-4483-a469-f7f4911e4782	mairie	Mairie de Mercus-Garrabet		1 place Jean-Jaurès	09400	Mercus-Garrabet	42.87950	1.62954	05 34 09 86 10	secretariat@mairie-mercus-garrabet.fr	21090188000018	
 mairie:f56a5c78-66a3-45d5-a423-f7c68e3f0b4e	mairie	Mairie de Bestiac			09250	Bestiac	42.76805	1.78693	05 61 64 45 07	mairie.bestiac@wanadoo.fr	21090053600017	
-mairie:f8514f51-cb6a-4ffe-aa97-95035f3e512a	mairie	Mairie de Arrout		5 place du Lavoir	09800	Arrout	42.94472	1.02711	05 61 96 81 80	mairie.arrout@orange.fr	21090018900015	
-mairie:f91ee80b-a9ae-4ee1-8f5b-ef423f97e331	mairie	Mairie de Eycheil		2 place de la Mairie	09200	Eycheil	42.96874	1.16380	05 61 66 37 45	commune.eycheil@orange.fr	21090119500011	
-mairie:fc50c186-4853-4607-aa02-b3239052f888	mairie	Mairie de Villeneuve-d Olmes		Rue des Couers	09300	Villeneuve-d'Olmes	42.90778	1.82210	05 61 01 13 09	villeneuve-dolmes@wanadoo.fr	21090336500018	
-mairie:fdb983d7-6ac7-4778-a2d3-8ec55e8e55fd	mairie	Mairie de Estavar		6 place San-Julia	66800	Estavar	42.46786	1.99647	04 68 04 77 38	mairie.estavar@wanadoo.fr	21660072600014	
+mairie:f8514f51-cb6a-4ffe-aa97-95035f3e512a	mairie	Mairie d'Arrout		5 place du Lavoir	09800	Arrout	42.94472	1.02711	05 61 96 81 80	mairie.arrout@orange.fr	21090018900015	
+mairie:f91ee80b-a9ae-4ee1-8f5b-ef423f97e331	mairie	Mairie d'Eycheil		2 place de la Mairie	09200	Eycheil	42.96874	1.16380	05 61 66 37 45	commune.eycheil@orange.fr	21090119500011	
+mairie:fc50c186-4853-4607-aa02-b3239052f888	mairie	Mairie de Villeneuve-d'Olmes		Rue des Couers	09300	Villeneuve-d'Olmes	42.90778	1.82210	05 61 01 13 09	villeneuve-dolmes@wanadoo.fr	21090336500018	
+mairie:fdb983d7-6ac7-4778-a2d3-8ec55e8e55fd	mairie	Mairie d'Estavar		6 place San-Julia	66800	Estavar	42.46786	1.99647	04 68 04 77 38	mairie.estavar@wanadoo.fr	21660072600014	
 mairie:fef2e2a8-25df-495f-be0c-291805eb15e6	mairie	Mairie de Montferrier		Place Occitane	09300	Montferrier	42.89542	1.79491	05 61 01 10 08	mairie.montferrier@wanadoo.fr	21090206000016	
-uai:0090065X	ecole	Ecole primaire de Loulié		Place du Château d'Eau	09000	Vernajoul	42.98765	1.60613	05 34 09 01 75	ce.0090065X@ac-toulouse.fr		
-uai:0090080N	ecole	Ecole primaire		Rue des Ecoles	09600	Aigues-Vives	42.99622	1.87502	05 61 01 86 02	ce.0090080N@ac-toulouse.fr		
-uai:0090087W	ecole	Ecole primaire		LE VILLAGE	09240	Alzen	42.98869	1.47236	05 61 01 66 27	ce.0090087W@ac-toulouse.fr		
-uai:0090090Z	ecole	Ecole primaire		8 route de Foix	09400	Arignac	42.86900	1.59940	05 61 05 62 01	ce.0090090Z@ac-toulouse.fr		
-uai:0090091A	ecole	Ecole primaire		28 route Corniches	09400	Arnave	42.85376	1.64642	05 61 05 14 64	ce.0090091A@ac-toulouse.fr		
-uai:0090102M	ecole	Ecole primaire		Rue de la Mairie	09220	Auzat	42.76701	1.48257	05 61 03 82 88	ce.0090102M@ac-toulouse.fr		
-uai:0090107T	ecole	Ecole maternelle		Quartier Enfontanges	09110	Ax-les-Thermes	42.72462	1.83489	05 61 64 69 17	ce.0090107T@ac-toulouse.fr		
-uai:0090109V	ecole	Ecole primaire publique Banat		Hameau de Banat	09400	Tarascon-sur-Ariège	42.85391	1.56700	05 34 09 00 68	ce.0090109V@ac-toulouse.fr		
-uai:0090118E	ecole	Ecole élémentaire		LE VILLAGE	09600	La Bastide-sur-l'Hers	42.95621	1.91041	05 61 01 06 19	ce.0090118E@ac-toulouse.fr		
-uai:0090124L	ecole	Ecole primaire groupe scolaire Mercadier		Avenue Quillan	09300	Bélesta	42.90395	1.93527	05 61 01 60 63	ce.0090124L@ac-toulouse.fr		
-uai:0090150P	ecole	Ecole élémentaire		12 rue de la Mairie	09400	Bompas	42.86502	1.61731	05 61 05 76 69	ce.0090150P@ac-toulouse.fr		
-uai:0090155V	ecole	Ecole élémentaire		LE VILLAGE	09000	Brassac	42.94570	1.53637	05 61 02 65 32	ce.0090155V@ac-toulouse.fr		
-uai:0090158Y	ecole	Ecole primaire		Rue Principale	09310	Les Cabannes	42.78413	1.69059	05 34 09 09 20	ce.0090158Y@ac-toulouse.fr		
-uai:0090172N	ecole	Ecole primaire		PRES COMMUN	09800	Castillon-en-Couserans	42.92102	1.03295	05 61 96 72 24	ce.0090172N@ac-toulouse.fr		
-uai:0090184B	ecole	Ecole primaire Cadirac		48 avenue de Cadirac	09000	Foix	42.95536	1.59769	05 34 09 36 97	ce.0090184B@ac-toulouse.fr		
-uai:0090197R	ecole	Ecole primaire		14  RUE PEYREPERTUSE	09300	Dreuilhe	42.94755	1.86275	05 61 01 53 43	ce.0090197R@ac-toulouse.fr		
-uai:0090201V	ecole	Ecole primaire		LE VILLAGE	09800	Engomer	42.94697	1.05910	05 61 96 13 89	ce.0090201V@ac-toulouse.fr		
-uai:0090202W	ecole	Ecole primaire		LE VILLAGE	09140	Ercé	42.84987	1.28923	05 61 66 82 54	ce.0090202W@ac-toulouse.fr		
-uai:0090207B	ecole	Ecole primaire		LE VILLAGE	09420	Esplas-de-Sérou	42.97641	1.37740	05 61 64 52 20	ce.0090207B@ac-toulouse.fr		
-uai:0090209D	ecole	Ecole primaire		VILLAGE	09200	Eycheil	42.96916	1.16401	05 61 66 38 80	ce.0090209D@ac-toulouse.fr		
-uai:0090211F	ecole	Ecole primaire publique Simone Veil		6 résidence des écoles	09000	Ferrières-sur-Ariège	42.94422	1.61986	05 61 03 54 89	ce.0090211F@ac-toulouse.fr		
-uai:0090212G	ecole	Ecole élémentaire Groupe 1 Lucien Goron		10 BIS BOULEVARD ALSACE LORRAINE	09000	Foix	42.96256	1.60695	05 61 65 06 73	ce.0090212G@ac-toulouse.fr		
-uai:0090214J	ecole	Ecole maternelle Parmentier		Rue du Collège	09000	Foix	42.96437	1.60600	05 61 65 10 85	ce.0090214J@ac-toulouse.fr		
-uai:0090219P	ecole	Ecole primaire Nelson Mandela  Madiba		Rue Jules Palmade	09000	Foix	42.95336	1.61669	05 34 09 37 86	ce.0090219P@ac-toulouse.fr		
-uai:0090222T	ecole	Ecole primaire Le Cardié		Place du Cardié	09000	Foix	42.96370	1.59520	05 34 09 37 94	ce.0090222T@ac-toulouse.fr		
-uai:0090226X	ecole	Ecole primaire		2 rue Martinet	09300	Fougax-et-Barrineuf	42.88368	1.89651	05 61 01 60 50	ce.0090226X@ac-toulouse.fr		
-uai:0090229A	ecole	Ecole élémentaire		9 ter route DE LA BARGUILLERE	09000	Ganac	42.94766	1.56159	05 61 03 52 96	ce.0090229A@ac-toulouse.fr		
-uai:0090235G	ecole	Ecole élémentaire publique		LE VILLAGE	09390	L'Hospitalet-près-l'Andorre	42.58700	1.79771	05 61 05 20 15	ce.0090235G@ac-toulouse.fr		
-uai:0090250Y	ecole	Ecole élémentaire Groupe 2 Joliot-Curie		Rue JOLIOT CURIE	09600	Laroque-d'Olmes	42.96742	1.86637	05 61 01 06 05	ce.0090250Y@ac-toulouse.fr		
-uai:0090251Z	ecole	Ecole maternelle Joliot-Curie		Rue George Sand	09600	Laroque-d'Olmes	42.96798	1.86670	05 61 01 06 18	ce.0090251Z@ac-toulouse.fr		
-uai:0090254C	ecole	Ecole maternelle Les Avelines		Rue Jean Baptiste Clauzel	09300	Lavelanet	42.92902	1.85439	05 61 01 03 21	ce.0090254C@ac-toulouse.fr		
-uai:0090259H	ecole	Ecole élémentaire Groupe 2 George Sand		Rue du 4 Septembre	09300	Lavelanet	42.93235	1.85052	05 61 01 07 84	ce.0090259H@ac-toulouse.fr		
-uai:0090260J	ecole	Ecole élémentaire Groupe 1 Lamartine		2 bis rue René Cassin	09300	Lavelanet	42.93409	1.84895	05 61 01 07 85	ce.0090260J@ac-toulouse.fr		
-uai:0090263M	ecole	Ecole primaire		Village	09420	Lescure	42.99665	1.23649	05 61 96 36 30	ce.0090263M@ac-toulouse.fr		
-uai:0090280F	ecole	Ecole élémentaire Amplaing		Place de l'Ecole	09400	Mercus-Garrabet	42.88718	1.62098	05 61 05 92 16	ce.0090280F@ac-toulouse.fr		
-uai:0090287N	ecole	Ecole primaire		10 rue de la Mairie	09250	Luzenac	42.76327	1.76349	05 61 64 48 41	ce.0090287N@ac-toulouse.fr		
-uai:0090299B	ecole	Ecole primaire		Allée des Ecoles	09320	Massat	42.88942	1.34398	05 61 96 96 75	ce.0090299B@ac-toulouse.fr		
-uai:0090309M	ecole	Ecole élémentaire		62 rue des Ecoles	09110	Mérens-les-Vals	42.65778	1.83722	05 61 64 03 83	ce.0090309M@ac-toulouse.fr		
-uai:0090321A	ecole	Ecole élémentaire		VILLAGE	09300	Montferrier	42.89541	1.79492	09 65 10 27 05	ce.0090321A@ac-toulouse.fr		
-uai:0090323C	ecole	E.P.PU IRENEE CROS MONTGAILHARD		07 avenue du Stade	09330	Montgailhard	42.93948	1.63656	05 61 02 77 24	ce.0090323C@ac-toulouse.fr		
-uai:0090343Z	ecole	Ecole primaire		LE VILLAGE	09400	Niaux	42.81402	1.59188	05 61 05 76 89	ce.0090343Z@ac-toulouse.fr		
-uai:0090347D	ecole	Ecole primaire		Avenue des Ecoles	09140	Oust	42.87830	1.21554	05 61 66 87 90	ce.0090347D@ac-toulouse.fr		
-uai:0090348E	ecole	Ecole élémentaire		LE VILLAGE	09400	Ornolac-Ussat-les-Bains	42.81978	1.63148	05 61 03 89 49	ce.0090348E@ac-toulouse.fr		
-uai:0090368B	ecole	Ecole primaire publique		2 place de la Mairie	09600	Le Peyrat	42.95637	1.92151	06 71 16 15 87	ce.0090368B@ac-toulouse.fr		
-uai:0090386W	ecole	Ecole primaire		LE VILLAGE	09110	Savignac-les-Ormeaux	42.72917	1.81823	05 61 64 37 15	ce.0090386W@ac-toulouse.fr		
-uai:0090388Y	ecole	Ecole élémentaire		1 CHEMIN DU BOURBOU	09140	Seix	42.86382	1.20321	05 61 66 91 78	ce.0090388Y@ac-toulouse.fr		
-uai:0090389Z	ecole	Ecole maternelle		Rue Fons de Seix	09140	Seix	42.86474	1.20207	05 61 96 50 78	ce.0090389Z@ac-toulouse.fr		
-uai:0090396G	ecole	Ecole primaire		VILLAGE	09000	Serres-sur-Arget	42.96816	1.51934	05 61 02 97 42	ce.0090396G@ac-toulouse.fr		
-uai:0090401M	ecole	Ecole élémentaire		LE VILLAGE	09140	Soueix-Rogalle	42.89263	1.21140	05 61 66 91 99	ce.0090401M@ac-toulouse.fr		
-uai:0090404R	ecole	Ecole primaire		450 rue des Colporteurs	09320	Soulan	42.91219	1.23275	05 61 96 89 70	ce.0090404R@ac-toulouse.fr		
-uai:0090406T	ecole	Ecole élémentaire Le Pradelet		Rue des Fontanelles	09400	Tarascon-sur-Ariège	42.84867	1.60711	05 34 09 00 36	ce.0090406T@ac-toulouse.fr		
-uai:0090408V	ecole	Ecole maternelle Le Pradelet		Rue Fontanelles	09400	Tarascon-sur-Ariège	42.84872	1.60672	05 34 09 00 43	ce.0090408V@ac-toulouse.fr		
-uai:0090423L	ecole	Ecole primaire		Hameau de Le Trein	09140	Ustou	42.80921	1.25864	05 61 96 56 35	ce.0090423L@ac-toulouse.fr		
-uai:0090429T	ecole	Ecole primaire		Rue Keich	09400	Quié	42.84542	1.59463	05 34 09 00 72	ce.0090429T@ac-toulouse.fr		
-uai:0090430U	ecole	Ecole élémentaire		LA PLACE	09400	Rabat-les-Trois-Seigneurs	42.85587	1.55402	05 61 05 12 38	ce.0090430U@ac-toulouse.fr		
-uai:0090433X	ecole	Ecole primaire		Avenue Rhin et Danube	09420	Rimont	42.99517	1.28143	05 61 96 33 32	ce.0090433X@ac-toulouse.fr		
-uai:0090448N	ecole	Ecole élémentaire St Alary		Place Jean Ibanes	09200	Saint-Girons	42.98348	1.14573	05 61 66 42 40	ce.0090448N@ac-toulouse.fr		
-uai:0090449P	ecole	Ecole élémentaire Henri Maurel		Boulevard Frédéric Arnaud	09200	Saint-Girons	42.98450	1.14749	05 61 66 54 04	ce.0090449P@ac-toulouse.fr		
-uai:0090450R	ecole	Ecole maternelle Guynemer		Place Guynemer	09200	Saint-Girons	42.98203	1.14658	05 61 66 07 93	ce.0090450R@ac-toulouse.fr		
-uai:0090453U	ecole	Ecole primaire Groupe de Lédar		Avenue Rhin-et-Danube	09200	Saint-Girons	42.98656	1.13097	05 61 66 21 59	ce.0090453U@ac-toulouse.fr		
-uai:0090465G	ecole	Ecole primaire		Route Miguet	09190	Saint-Lizier	42.99752	1.13915	05 34 14 32 16	ce.0090465G@ac-toulouse.fr		
-uai:0090468K	ecole	Ecole élémentaire		VILLAGE	09000	Saint-Martin-de-Caralp	42.99037	1.54401	09 77 33 64 73	ce.0090468K@ac-toulouse.fr		
-uai:0090473R	ecole	Ecole maternelle		Village	09000	Saint-Pierre-de-Rivière	42.96047	1.55912	05 61 65 20 05	ce.0090473R@ac-toulouse.fr		
-uai:0090509E	ecole	Ecole elementaire		Rue des Ecoles	09600	Léran	42.98895	1.90994	05 61 01 70 10	ce.0090509E@ac-toulouse.fr		
-uai:0090517N	ecole	ADELE ESQUIROL MICHOLET		42 bis avenue Foix	09000	Saint-Paul-de-Jarrat	42.91578	1.65490	05 61 64 09 59	ce.0090517N@ac-toulouse.fr		
-uai:0090518P	ecole	Ecole primaire		Place des Tilleuls	09400	Saurat	42.87707	1.53821	05 81 29 59 75	ce.0090518P@ac-toulouse.fr		
-uai:0090526Y	ecole	Ecole primaire privée Jeanne d'Arc		19 rue Sebile	09300	Lavelanet	42.93622	1.85196	05 61 01 05 60	ce.0090526Y@ac-toulouse.fr		
-uai:0090536J	ecole	Ecole primaire privée Sacré Coeur		3 place PASTEUR	09200	Saint-Girons	42.98474	1.14543	05 61 66 18 44	ce.0090536J@ac-toulouse.fr		
-uai:0090538L	ecole	Ecole primaire		VILLAGE	09200	Moulis	42.96167	1.09119	05 61 66 53 30	ce.0090538L@ac-toulouse.fr		
-uai:0090540N	ecole	Ecole primaire		Hameau de Ginabat	09000	Montoulieu	42.90922	1.63781	05 61 65 56 74	ce.0090540N@ac-toulouse.fr		
-uai:0090541P	ecole	Ecole primaire Groupe Paul Bert		LE CAPITANY	09000	Foix	42.98710	1.62201	05 34 09 37 91	ce.0090541P@ac-toulouse.fr		
-uai:0090551A	ecole	Ecole primaire Roland Andry		105 CHEMIN MARTINET	09300	Villeneuve-d'Olmes	42.91131	1.82898	05 61 01 15 70	ce.0090551A@ac-toulouse.fr		
-uai:0090621B	ecole	Ecole élémentaire		Village	09320	Biert	42.89925	1.31544	05 61 96 92 26	ce.0090621B@ac-toulouse.fr		
-uai:0090624E	ecole	Ecole maternelle		VILLAGE	09300	Carla-de-Roquefort	42.97376	1.76847	05 61 01 25 82	ce.0090624E@ac-toulouse.fr		
-uai:0090626G	ecole	Ecole élémentaire		Quartier Enfontanges	09110	Ax-les-Thermes	42.72426	1.83546	05 61 64 69 16	ce.0090626G@ac-toulouse.fr		
-uai:0090627H	ecole	Ecole primaire		38 avenue Paul Vaillant Couturier	09400	Mercus-Garrabet	42.89353	1.63633	05 34 09 84 13	ce.0090627H@ac-toulouse.fr		
-uai:0090692D	ecole	ECOLE PRIVEE CALANDRETA DETH COSERANS		36 avenue GALLIENI	09200	Saint-Girons	42.98097	1.14379	06 43 52 80 56	ce.0090692d@ac-toulouse.fr		
-uai:0090695G	ecole	Ecole primaire privée hors contrat Ecole pleine nature		Route de Montegut en Couserans Lamège	09200	Moulis	42.97253	1.12061		contact@ecolepleinenature.org		
-uai:0110104D	ecole	Ecole maternelle		7 rue des Ecoles	11340	Belcaire	42.81721	1.96161	04 68 20 03 73	ce.0110104D@ac-montpellier.fr		
-uai:0110522H	ecole	Ecole élémentaire		Allée des platanes	11230	Rivel	42.94938	1.99896	04 68 69 35 47	ce.0110522H@ac-montpellier.fr		
-uai:0110526M	ecole	Ecole primaire		65 grand'rue	11340	Roquefeuil	42.82031	1.99447	04 68 20 71 18	ce.0110526M@ac-montpellier.fr		
-uai:0110544G	ecole	Ecole primaire		Rue de l'Ecole	11230	Sainte-Colombe-sur-l'Hers	42.95272	1.96799	04 68 69 28 08	ce.0110544G@ac-montpellier.fr		
-uai:0660401C	ecole	Ecole primaire		Rue du collège	66760	Bourg-Madame	42.43417	1.94909	04 68 04 50 14	ce.0660401C@ac-montpellier.fr		
-uai:0660403E	ecole	Ecole élémentaire		6 CARRER MAJOR	66760	Dorres	42.48482	1.94109	04 68 04 59 69	ce.0660403E@ac-montpellier.fr		
-uai:0660405G	ecole	Ecole primaire		14 avenue de la Gare Internationale	66760	Enveitg	42.46052	1.91144	04 68 04 82 92	ce.0660405G@ac-montpellier.fr		
-uai:0660408K	ecole	Ecole élémentaire		8 route de Saillagouse	66800	Estavar	42.46691	1.99964	04 68 04 00 71	ce.0660408K@ac-montpellier.fr		
-uai:0660417V	ecole	Ecole primaire Joan Cayrol		20 impasse du Puigmal	66340	Palau-de-Cerdagne	42.41582	1.96520	04 68 04 91 80	ce.0660417V@ac-montpellier.fr		
-uai:0660422A	ecole	Ecole élémentaire		7 route d'Andorre	66120	Targasonne	42.49662	1.98776	04 68 30 29 99	ce.0660422A@ac-montpellier.fr		
-uai:0660424C	ecole	Ecole Primaire Louis Clerc		VILLENEUVE DES ESCALDES	66760	Angoustrine-Villeneuve-des-Escaldes	42.48662	1.95354	04 68 04 61 46	ce.0660424C@ac-montpellier.fr		
-uai:0660712R	ecole	Ecole primaire		3 place du Souvenir	66760	Latour-de-Carol	42.46458	1.89048	09 87 13 14 53	ce.0660712R@ac-montpellier.fr		
-uai:0660767A	ecole	Ecole primaire de la Vanéra		2 rue Canigou	66340	Osséja	42.41660	1.98292	04 68 04 51 31	ce.0660767A@ac-montpellier.fr		
-uai:0660873R	ecole	Ecole élémentaire privée Rosette Blanc		8 rue d'Espagne	66340	Palau-de-Cerdagne	42.41571	1.96559	07 88 53 39 10	ce.0660873r@ac-montpellier.fr		
-uai:0660940N	ecole	Ecole Libre de Cerdagne (Ecole primaire privée)		Place de l'Eglise	66760	Ur	42.46224	1.93670	06 52 51 34 83	ce.0660940n@ac-montpellier.fr		
+uai:0090065X	ecole	École primaire de Loulié		Place du Château d'Eau	09000	Vernajoul	42.98765	1.60613	05 34 09 01 75	ce.0090065X@ac-toulouse.fr		
+uai:0090080N	ecole	École primaire		Rue des Ecoles	09600	Aigues-Vives	42.99622	1.87502	05 61 01 86 02	ce.0090080N@ac-toulouse.fr		
+uai:0090087W	ecole	École primaire		LE VILLAGE	09240	Alzen	42.98869	1.47236	05 61 01 66 27	ce.0090087W@ac-toulouse.fr		
+uai:0090090Z	ecole	École primaire		8 route de Foix	09400	Arignac	42.86900	1.59940	05 61 05 62 01	ce.0090090Z@ac-toulouse.fr		
+uai:0090091A	ecole	École primaire		28 route Corniches	09400	Arnave	42.85376	1.64642	05 61 05 14 64	ce.0090091A@ac-toulouse.fr		
+uai:0090102M	ecole	École primaire		Rue de la Mairie	09220	Auzat	42.76701	1.48257	05 61 03 82 88	ce.0090102M@ac-toulouse.fr		
+uai:0090107T	ecole	École maternelle		Quartier Enfontanges	09110	Ax-les-Thermes	42.72462	1.83489	05 61 64 69 17	ce.0090107T@ac-toulouse.fr		
+uai:0090109V	ecole	École primaire publique Banat		Hameau de Banat	09400	Tarascon-sur-Ariège	42.85391	1.56700	05 34 09 00 68	ce.0090109V@ac-toulouse.fr		
+uai:0090118E	ecole	École élémentaire		LE VILLAGE	09600	La Bastide-sur-l'Hers	42.95621	1.91041	05 61 01 06 19	ce.0090118E@ac-toulouse.fr		
+uai:0090124L	ecole	École primaire groupe scolaire Mercadier		Avenue Quillan	09300	Bélesta	42.90395	1.93527	05 61 01 60 63	ce.0090124L@ac-toulouse.fr		
+uai:0090150P	ecole	École élémentaire		12 rue de la Mairie	09400	Bompas	42.86502	1.61731	05 61 05 76 69	ce.0090150P@ac-toulouse.fr		
+uai:0090155V	ecole	École élémentaire		LE VILLAGE	09000	Brassac	42.94570	1.53637	05 61 02 65 32	ce.0090155V@ac-toulouse.fr		
+uai:0090158Y	ecole	École primaire		Rue Principale	09310	Les Cabannes	42.78413	1.69059	05 34 09 09 20	ce.0090158Y@ac-toulouse.fr		
+uai:0090172N	ecole	École primaire		PRES COMMUN	09800	Castillon-en-Couserans	42.92102	1.03295	05 61 96 72 24	ce.0090172N@ac-toulouse.fr		
+uai:0090184B	ecole	École primaire Cadirac		48 avenue de Cadirac	09000	Foix	42.95536	1.59769	05 34 09 36 97	ce.0090184B@ac-toulouse.fr		
+uai:0090197R	ecole	École primaire		14  RUE PEYREPERTUSE	09300	Dreuilhe	42.94755	1.86275	05 61 01 53 43	ce.0090197R@ac-toulouse.fr		
+uai:0090201V	ecole	École primaire		LE VILLAGE	09800	Engomer	42.94697	1.05910	05 61 96 13 89	ce.0090201V@ac-toulouse.fr		
+uai:0090202W	ecole	École primaire		LE VILLAGE	09140	Ercé	42.84987	1.28923	05 61 66 82 54	ce.0090202W@ac-toulouse.fr		
+uai:0090207B	ecole	École primaire		LE VILLAGE	09420	Esplas-de-Sérou	42.97641	1.37740	05 61 64 52 20	ce.0090207B@ac-toulouse.fr		
+uai:0090209D	ecole	École primaire		VILLAGE	09200	Eycheil	42.96916	1.16401	05 61 66 38 80	ce.0090209D@ac-toulouse.fr		
+uai:0090211F	ecole	École primaire publique Simone Veil		6 résidence des écoles	09000	Ferrières-sur-Ariège	42.94422	1.61986	05 61 03 54 89	ce.0090211F@ac-toulouse.fr		
+uai:0090212G	ecole	École élémentaire Groupe 1 Lucien Goron		10 BIS BOULEVARD ALSACE LORRAINE	09000	Foix	42.96256	1.60695	05 61 65 06 73	ce.0090212G@ac-toulouse.fr		
+uai:0090214J	ecole	École maternelle Parmentier		Rue du Collège	09000	Foix	42.96437	1.60600	05 61 65 10 85	ce.0090214J@ac-toulouse.fr		
+uai:0090219P	ecole	École primaire Nelson Mandela Madiba		Rue Jules Palmade	09000	Foix	42.95336	1.61669	05 34 09 37 86	ce.0090219P@ac-toulouse.fr		
+uai:0090222T	ecole	École primaire Le Cardié		Place du Cardié	09000	Foix	42.96370	1.59520	05 34 09 37 94	ce.0090222T@ac-toulouse.fr		
+uai:0090226X	ecole	École primaire		2 rue Martinet	09300	Fougax-et-Barrineuf	42.88368	1.89651	05 61 01 60 50	ce.0090226X@ac-toulouse.fr		
+uai:0090229A	ecole	École élémentaire		9 ter route DE LA BARGUILLERE	09000	Ganac	42.94766	1.56159	05 61 03 52 96	ce.0090229A@ac-toulouse.fr		
+uai:0090235G	ecole	École élémentaire publique		LE VILLAGE	09390	L'Hospitalet-près-l'Andorre	42.58700	1.79771	05 61 05 20 15	ce.0090235G@ac-toulouse.fr		
+uai:0090250Y	ecole	École élémentaire Groupe 2 Joliot-Curie		Rue JOLIOT CURIE	09600	Laroque-d'Olmes	42.96742	1.86637	05 61 01 06 05	ce.0090250Y@ac-toulouse.fr		
+uai:0090251Z	ecole	École maternelle Joliot-Curie		Rue George Sand	09600	Laroque-d'Olmes	42.96798	1.86670	05 61 01 06 18	ce.0090251Z@ac-toulouse.fr		
+uai:0090254C	ecole	École maternelle Les Avelines		Rue Jean Baptiste Clauzel	09300	Lavelanet	42.92902	1.85439	05 61 01 03 21	ce.0090254C@ac-toulouse.fr		
+uai:0090259H	ecole	École élémentaire Groupe 2 George Sand		Rue du 4 Septembre	09300	Lavelanet	42.93235	1.85052	05 61 01 07 84	ce.0090259H@ac-toulouse.fr		
+uai:0090260J	ecole	École élémentaire Groupe 1 Lamartine		2 bis rue René Cassin	09300	Lavelanet	42.93409	1.84895	05 61 01 07 85	ce.0090260J@ac-toulouse.fr		
+uai:0090263M	ecole	École primaire		Village	09420	Lescure	42.99665	1.23649	05 61 96 36 30	ce.0090263M@ac-toulouse.fr		
+uai:0090280F	ecole	École élémentaire Amplaing		Place de l'Ecole	09400	Mercus-Garrabet	42.88718	1.62098	05 61 05 92 16	ce.0090280F@ac-toulouse.fr		
+uai:0090287N	ecole	École primaire		10 rue de la Mairie	09250	Luzenac	42.76327	1.76349	05 61 64 48 41	ce.0090287N@ac-toulouse.fr		
+uai:0090299B	ecole	École primaire		Allée des Ecoles	09320	Massat	42.88942	1.34398	05 61 96 96 75	ce.0090299B@ac-toulouse.fr		
+uai:0090309M	ecole	École élémentaire		62 rue des Ecoles	09110	Mérens-les-Vals	42.65778	1.83722	05 61 64 03 83	ce.0090309M@ac-toulouse.fr		
+uai:0090321A	ecole	École élémentaire		VILLAGE	09300	Montferrier	42.89541	1.79492	09 65 10 27 05	ce.0090321A@ac-toulouse.fr		
+uai:0090323C	ecole	E.P.PU Irenee Cros Montgailhard		07 avenue du Stade	09330	Montgailhard	42.93948	1.63656	05 61 02 77 24	ce.0090323C@ac-toulouse.fr		
+uai:0090343Z	ecole	École primaire		LE VILLAGE	09400	Niaux	42.81402	1.59188	05 61 05 76 89	ce.0090343Z@ac-toulouse.fr		
+uai:0090347D	ecole	École primaire		Avenue des Ecoles	09140	Oust	42.87830	1.21554	05 61 66 87 90	ce.0090347D@ac-toulouse.fr		
+uai:0090348E	ecole	École élémentaire		LE VILLAGE	09400	Ornolac-Ussat-les-Bains	42.81978	1.63148	05 61 03 89 49	ce.0090348E@ac-toulouse.fr		
+uai:0090368B	ecole	École primaire publique		2 place de la Mairie	09600	Le Peyrat	42.95637	1.92151	06 71 16 15 87	ce.0090368B@ac-toulouse.fr		
+uai:0090386W	ecole	École primaire		LE VILLAGE	09110	Savignac-les-Ormeaux	42.72917	1.81823	05 61 64 37 15	ce.0090386W@ac-toulouse.fr		
+uai:0090388Y	ecole	École élémentaire		1 CHEMIN DU BOURBOU	09140	Seix	42.86382	1.20321	05 61 66 91 78	ce.0090388Y@ac-toulouse.fr		
+uai:0090389Z	ecole	École maternelle		Rue Fons de Seix	09140	Seix	42.86474	1.20207	05 61 96 50 78	ce.0090389Z@ac-toulouse.fr		
+uai:0090396G	ecole	École primaire		VILLAGE	09000	Serres-sur-Arget	42.96816	1.51934	05 61 02 97 42	ce.0090396G@ac-toulouse.fr		
+uai:0090401M	ecole	École élémentaire		LE VILLAGE	09140	Soueix-Rogalle	42.89263	1.21140	05 61 66 91 99	ce.0090401M@ac-toulouse.fr		
+uai:0090404R	ecole	École primaire		450 rue des Colporteurs	09320	Soulan	42.91219	1.23275	05 61 96 89 70	ce.0090404R@ac-toulouse.fr		
+uai:0090406T	ecole	École élémentaire Le Pradelet		Rue des Fontanelles	09400	Tarascon-sur-Ariège	42.84867	1.60711	05 34 09 00 36	ce.0090406T@ac-toulouse.fr		
+uai:0090408V	ecole	École maternelle Le Pradelet		Rue Fontanelles	09400	Tarascon-sur-Ariège	42.84872	1.60672	05 34 09 00 43	ce.0090408V@ac-toulouse.fr		
+uai:0090423L	ecole	École primaire		Hameau de Le Trein	09140	Ustou	42.80921	1.25864	05 61 96 56 35	ce.0090423L@ac-toulouse.fr		
+uai:0090429T	ecole	École primaire		Rue Keich	09400	Quié	42.84542	1.59463	05 34 09 00 72	ce.0090429T@ac-toulouse.fr		
+uai:0090430U	ecole	École élémentaire		LA PLACE	09400	Rabat-les-Trois-Seigneurs	42.85587	1.55402	05 61 05 12 38	ce.0090430U@ac-toulouse.fr		
+uai:0090433X	ecole	École primaire		Avenue Rhin et Danube	09420	Rimont	42.99517	1.28143	05 61 96 33 32	ce.0090433X@ac-toulouse.fr		
+uai:0090448N	ecole	École élémentaire St Alary		Place Jean Ibanes	09200	Saint-Girons	42.98348	1.14573	05 61 66 42 40	ce.0090448N@ac-toulouse.fr		
+uai:0090449P	ecole	École élémentaire Henri Maurel		Boulevard Frédéric Arnaud	09200	Saint-Girons	42.98450	1.14749	05 61 66 54 04	ce.0090449P@ac-toulouse.fr		
+uai:0090450R	ecole	École maternelle Guynemer		Place Guynemer	09200	Saint-Girons	42.98203	1.14658	05 61 66 07 93	ce.0090450R@ac-toulouse.fr		
+uai:0090453U	ecole	École primaire Groupe de Lédar		Avenue Rhin-et-Danube	09200	Saint-Girons	42.98656	1.13097	05 61 66 21 59	ce.0090453U@ac-toulouse.fr		
+uai:0090465G	ecole	École primaire		Route Miguet	09190	Saint-Lizier	42.99752	1.13915	05 34 14 32 16	ce.0090465G@ac-toulouse.fr		
+uai:0090468K	ecole	École élémentaire		VILLAGE	09000	Saint-Martin-de-Caralp	42.99037	1.54401	09 77 33 64 73	ce.0090468K@ac-toulouse.fr		
+uai:0090473R	ecole	École maternelle		Village	09000	Saint-Pierre-de-Rivière	42.96047	1.55912	05 61 65 20 05	ce.0090473R@ac-toulouse.fr		
+uai:0090509E	ecole	École élémentaire		Rue des Ecoles	09600	Léran	42.98895	1.90994	05 61 01 70 10	ce.0090509E@ac-toulouse.fr		
+uai:0090517N	ecole	Adele Esquirol Micholet		42 bis avenue Foix	09000	Saint-Paul-de-Jarrat	42.91578	1.65490	05 61 64 09 59	ce.0090517N@ac-toulouse.fr		
+uai:0090518P	ecole	École primaire		Place des Tilleuls	09400	Saurat	42.87707	1.53821	05 81 29 59 75	ce.0090518P@ac-toulouse.fr		
+uai:0090526Y	ecole	École primaire privée Jeanne d'Arc		19 rue Sebile	09300	Lavelanet	42.93622	1.85196	05 61 01 05 60	ce.0090526Y@ac-toulouse.fr		
+uai:0090536J	ecole	École primaire privée Sacré Coeur		3 place PASTEUR	09200	Saint-Girons	42.98474	1.14543	05 61 66 18 44	ce.0090536J@ac-toulouse.fr		
+uai:0090538L	ecole	École primaire		VILLAGE	09200	Moulis	42.96167	1.09119	05 61 66 53 30	ce.0090538L@ac-toulouse.fr		
+uai:0090540N	ecole	École primaire		Hameau de Ginabat	09000	Montoulieu	42.90922	1.63781	05 61 65 56 74	ce.0090540N@ac-toulouse.fr		
+uai:0090541P	ecole	École primaire Groupe Paul Bert		LE CAPITANY	09000	Foix	42.98710	1.62201	05 34 09 37 91	ce.0090541P@ac-toulouse.fr		
+uai:0090551A	ecole	École primaire Roland Andry		105 CHEMIN MARTINET	09300	Villeneuve-d'Olmes	42.91131	1.82898	05 61 01 15 70	ce.0090551A@ac-toulouse.fr		
+uai:0090621B	ecole	École élémentaire		Village	09320	Biert	42.89925	1.31544	05 61 96 92 26	ce.0090621B@ac-toulouse.fr		
+uai:0090624E	ecole	École maternelle		VILLAGE	09300	Carla-de-Roquefort	42.97376	1.76847	05 61 01 25 82	ce.0090624E@ac-toulouse.fr		
+uai:0090626G	ecole	École élémentaire		Quartier Enfontanges	09110	Ax-les-Thermes	42.72426	1.83546	05 61 64 69 16	ce.0090626G@ac-toulouse.fr		
+uai:0090627H	ecole	École primaire		38 avenue Paul Vaillant Couturier	09400	Mercus-Garrabet	42.89353	1.63633	05 34 09 84 13	ce.0090627H@ac-toulouse.fr		
+uai:0090692D	ecole	École Privee Calandreta Deth Coserans		36 avenue GALLIENI	09200	Saint-Girons	42.98097	1.14379	06 43 52 80 56	ce.0090692d@ac-toulouse.fr		
+uai:0090695G	ecole	École primaire privée hors contrat École pleine nature		Route de Montegut en Couserans Lamège	09200	Moulis	42.97253	1.12061		contact@ecolepleinenature.org		
+uai:0110104D	ecole	École maternelle		7 rue des Ecoles	11340	Belcaire	42.81721	1.96161	04 68 20 03 73	ce.0110104D@ac-montpellier.fr		
+uai:0110522H	ecole	École élémentaire		Allée des platanes	11230	Rivel	42.94938	1.99896	04 68 69 35 47	ce.0110522H@ac-montpellier.fr		
+uai:0110526M	ecole	École primaire		65 grand'rue	11340	Roquefeuil	42.82031	1.99447	04 68 20 71 18	ce.0110526M@ac-montpellier.fr		
+uai:0110544G	ecole	École primaire		Rue de l'Ecole	11230	Sainte-Colombe-sur-l'Hers	42.95272	1.96799	04 68 69 28 08	ce.0110544G@ac-montpellier.fr		
+uai:0660401C	ecole	École primaire		Rue du collège	66760	Bourg-Madame	42.43417	1.94909	04 68 04 50 14	ce.0660401C@ac-montpellier.fr		
+uai:0660403E	ecole	École élémentaire		6 CARRER MAJOR	66760	Dorres	42.48482	1.94109	04 68 04 59 69	ce.0660403E@ac-montpellier.fr		
+uai:0660405G	ecole	École primaire		14 avenue de la Gare Internationale	66760	Enveitg	42.46052	1.91144	04 68 04 82 92	ce.0660405G@ac-montpellier.fr		
+uai:0660408K	ecole	École élémentaire		8 route de Saillagouse	66800	Estavar	42.46691	1.99964	04 68 04 00 71	ce.0660408K@ac-montpellier.fr		
+uai:0660417V	ecole	École primaire Joan Cayrol		20 impasse du Puigmal	66340	Palau-de-Cerdagne	42.41582	1.96520	04 68 04 91 80	ce.0660417V@ac-montpellier.fr		
+uai:0660422A	ecole	École élémentaire		7 route d'Andorre	66120	Targasonne	42.49662	1.98776	04 68 30 29 99	ce.0660422A@ac-montpellier.fr		
+uai:0660424C	ecole	École Primaire Louis Clerc		VILLENEUVE DES ESCALDES	66760	Angoustrine-Villeneuve-des-Escaldes	42.48662	1.95354	04 68 04 61 46	ce.0660424C@ac-montpellier.fr		
+uai:0660712R	ecole	École primaire		3 place du Souvenir	66760	Latour-de-Carol	42.46458	1.89048	09 87 13 14 53	ce.0660712R@ac-montpellier.fr		
+uai:0660767A	ecole	École primaire de la Vanéra		2 rue Canigou	66340	Osséja	42.41660	1.98292	04 68 04 51 31	ce.0660767A@ac-montpellier.fr		
+uai:0660873R	ecole	École élémentaire privée Rosette Blanc		8 rue d'Espagne	66340	Palau-de-Cerdagne	42.41571	1.96559	07 88 53 39 10	ce.0660873r@ac-montpellier.fr		
+uai:0660940N	ecole	École Libre de Cerdagne (École primaire privée)		Place de l'Eglise	66760	Ur	42.46224	1.93670	06 52 51 34 83	ce.0660940n@ac-montpellier.fr		

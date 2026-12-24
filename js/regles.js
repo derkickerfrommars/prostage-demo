@@ -60,7 +60,7 @@ export const ETAPES = {
 };
 export const ETAPES_AVANT = ['accord', 'envoi', 'structure', 'famille', 'lycee'];
 
-export const TYPES_SUIVI = { appel: 'Appel', visite: 'Visite', mail: 'E-mail', incident: 'Incident' };
+export const TYPES_SUIVI = { appel: 'Appel', visite: 'Visite', mail: 'E-mail', incident: 'Difficulté signalée' };
 
 export const CRITERES = {
   assiduite: 'Assiduité et ponctualité',
@@ -104,9 +104,19 @@ export const ecartJours = (a, b) => Math.round((versDate(b) - versDate(a)) / 864
 
 export const semaines = (p) => p.semaines || Math.max(1, Math.ceil((ecartJours(p.debut, p.fin) + 1) / 7));
 
+// Jours fériés en France métropolitaine (Pâques par l'algorithme de Meeus).
+export function feries(an) {
+  const a = an % 19, b = Math.floor(an / 100), c = an % 100, d = (19 * a + b - Math.floor(b / 4) - Math.floor((b - Math.floor((b + 8) / 25) + 1) / 3) + 15) % 30;
+  const e = (32 + 2 * (b % 4) + 2 * Math.floor(c / 4) - d - (c % 4)) % 7, m = Math.floor((a + 11 * d + 22 * e) / 451);
+  const mois = Math.floor((d + e - 7 * m + 114) / 31), jour = ((d + e - 7 * m + 114) % 31) + 1;
+  const paques = `${an}-${String(mois).padStart(2, '0')}-${String(jour).padStart(2, '0')}`;
+  return new Set([...['01-01', '05-01', '05-08', '07-14', '08-15', '11-01', '11-11', '12-25'].map((x) => `${an}-${x}`), plusJours(paques, 1), plusJours(paques, 39), plusJours(paques, 50)]);
+}
+// Du lundi au vendredi, jours fériés retirés.
 export function joursOuvres(debut, fin) {
   let n = 0;
-  for (let j = debut; j <= fin; j = plusJours(j, 1)) if (![0, 6].includes(versDate(j).getDay())) n++;
+  const f = new Set([...feries(Number(debut.slice(0, 4))), ...feries(Number(fin.slice(0, 4)))]);
+  for (let j = debut; j <= fin; j = plusJours(j, 1)) if (![0, 6].includes(versDate(j).getDay()) && !f.has(j)) n++;
   return n;
 }
 
@@ -188,7 +198,7 @@ Merci d'avance,
   },
   confirmation: {
     nom: 'E-mail : confirmation au tuteur',
-    objet: 'Stage de {{eleve}} du {{debut}} au {{fin}}',
+    objet: 'Stage {{de_eleve}} du {{debut}} au {{fin}}',
     texte: `Bonjour,
 
 Merci d'accueillir {{eleve}} ({{classe}}) du {{debut}} au {{fin}}.
@@ -249,6 +259,57 @@ Horaires : {{horaires}}
 
 SUIVI
 Enseignant référent : {{referent}} - {{referent_email}}`,
+  },
+  visite: {
+    nom: 'Document : grille de visite',
+    objet: 'Visite de stage : {{eleve}}, {{classe}}',
+    texte: `Structure : {{structure}}, {{structure_adresse}}
+Tuteur ou tutrice : {{tuteur}} {{tuteur_tel}}
+Période : {{periode}}, du {{debut}} au {{fin}}. Service : {{service}}. Horaires : {{horaires}}
+Enseignant(e) : {{referent}}. Visite du ………………………
+
+Avec le tuteur
+- Assiduité et ponctualité :                     ☐ très bien   ☐ bien   ☐ à améliorer   ☐ insuffisant
+- Relation avec les personnes accueillies :     ☐ très bien   ☐ bien   ☐ à améliorer   ☐ insuffisant
+- Intégration dans l'équipe :                    ☐ très bien   ☐ bien   ☐ à améliorer   ☐ insuffisant
+- Prise d'initiative :                           ☐ très bien   ☐ bien   ☐ à améliorer   ☐ insuffisant
+- Respect des consignes et du secret professionnel : ☐ très bien   ☐ bien   ☐ à améliorer   ☐ insuffisant
+
+Activités confiées à l'élève :
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+
+Avec l'élève : ce qui se passe bien, ce qui est difficile
+……………………………………………………………………………………………
+……………………………………………………………………………………………
+
+Points à revoir, suites à donner :
+……………………………………………………………………………………………
+
+Absences signalées : {{absences}}`,
+  },
+  famille: {
+    nom: 'Document : lettre aux familles',
+    objet: 'Stage {{de_eleve}} du {{debut}} au {{fin}}',
+    texte: `Madame, Monsieur,
+
+{{eleve}} ({{classe}}) effectuera sa période de formation en milieu professionnel du {{debut}} au {{fin}} :
+
+{{structure}}
+{{structure_adresse}}
+Service : {{service}}
+Horaires : {{horaires}}
+Tuteur ou tutrice : {{tuteur}}
+
+Le stage fait partie de la formation et compte pour le diplôme : la présence est obligatoire chaque jour. En cas d'absence, prévenez le jour même la structure et le lycée ({{lycee_tel}}).
+
+L'enseignant(e) qui suit le stage est {{referent}} ({{referent_email}}). N'hésitez pas à nous contacter pour toute question.
+
+Ce stage ouvre droit à l'allocation de PFMP versée par l'État, à condition que la structure remette l'attestation de fin de stage.
+
+Bien cordialement,
+{{professeur}}
+{{lycee}}`,
   },
   attestation: {
     nom: 'Document : attestation de stage',
