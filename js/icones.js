@@ -23,6 +23,7 @@ const TRACES = {
 };
 TRACES.visites = html`<path d="M12 21s-6.500-5.600-6.500-11A6.500 6.500 0 0 1 18.500 10c0 5.400-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.400"/>`;
 TRACES.suivi = TRACES.suivre;
+TRACES.aide = html`<circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.9.7c0 1.7-2.5 2.1-2.5 3.7"/><path d="M12 17.2v.1"/>`;
 export const icone = (n) => html`<svg class="icone" viewBox="0 0 24 24" aria-hidden="true">${TRACES[n]}</svg>`;
 // La teinte dépend de la personne : on la reconnaît d'un écran à l'autre.
 export const avatar = (p, petit) => (p ? html`<span class="avatar ${petit ? 'mini-a' : ''}" style="--a:${(p.id * 137 + 20) % 360}" aria-hidden="true">${p.prenom[0]}${p.nom[0]}</span>` : '');

@@ -103,3 +103,17 @@ body:has(#portail){background:var(--toile)}#portail{max-width:640px;margin:0 aut
 h3.jour{font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--doux);margin:18px 0 2px}
 .filtres-mini{display:flex;gap:8px;flex-wrap:wrap}
 .visite .qui small{display:block}.visite .qui{align-items:flex-start}
+/* Didacticiel */
+.haut nav .aide-nav{display:flex;align-items:center;gap:12px;width:100%;justify-content:flex-start;background:none;color:var(--doux);font-weight:550;font-size:15.5px;min-height:42px;padding:0 12px;border-radius:13px;margin-top:14px}.haut nav .aide-nav:hover{background:light-dark(#fff8,#fff1);color:var(--encre)}
+#menu .aide-nav{display:flex;align-items:center;gap:12px;background:none;color:var(--encre);font-weight:550;font-size:15.5px;min-height:50px;padding:0 12px;border-radius:13px;justify-content:flex-start}
+@media(max-width:999px){.haut nav button.second{display:none}}
+.invite-didac{position:relative;display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:#ffffffb8;color:#1c1326;color-scheme:light;border-radius:24px;padding:16px 52px 16px 20px;margin-bottom:26px}.invite-didac>.icone{width:30px;height:30px;color:light-dark(#7a3fe0,#c8a6f6);flex:none}.invite-didac p{margin:0;flex:1 1 300px}.invite-didac .boutons{margin:0}.invite-didac .fermer{position:absolute;top:10px;right:10px}
+.parcours{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:16px 0}.parcours button{display:grid;gap:4px;align-content:start;justify-content:start;text-align:left;justify-items:start;padding:16px 18px;border-radius:20px;background:var(--creux);color:var(--encre);font-weight:400;min-height:0;height:auto}.parcours button b{font-size:17px}.parcours button span{color:var(--doux);font-size:14.5px;line-height:1.35}.parcours button small{color:var(--doux);font-size:13px}.parcours button em{font-style:normal;color:light-dark(#127a3c,#7ddc9c);font-weight:650}.parcours .premier{grid-column:1/-1;background:var(--action);color:var(--sur-action)}.parcours .premier span,.parcours .premier small{color:inherit;opacity:.85}.parcours button:hover{outline:2px solid var(--action)}
+#didac-halo{position:fixed;z-index:44;pointer-events:none;border-radius:16px;box-shadow:0 0 0 3px #c8a6f6,0 0 0 100vmax #1c13265c}
+@media(prefers-reduced-motion:no-preference){#didac-halo{transition:left .25s,top .25s,width .25s,height .25s}}
+#didac-bulle{position:fixed;z-index:46;width:min(390px,calc(100vw - 20px));background:#1c1326;color:#fff;border-radius:26px;padding:16px 20px 18px;box-shadow:0 0 0 1px #fff2,0 24px 70px #1c132699;color-scheme:dark}
+#didac-bulle .tete-d{display:flex;align-items:center;justify-content:space-between;gap:10px}#didac-bulle .tete-d p{margin:0;color:#c8a6f6;font-size:13.5px;font-weight:600}#didac-bulle .fermer{background:#382b49;color:#fff}
+#didac-bulle .progres{height:4px;border-radius:4px;background:#382b49;margin:8px 0 14px;overflow:hidden}#didac-bulle .progres i{display:block;height:100%;background:#c8a6f6;border-radius:4px}
+#didac-bulle h2{margin:0 0 8px;outline:0;font-size:22px;letter-spacing:-.02em;line-height:1.2}#didac-bulle p{margin:0 0 12px;line-height:1.45}#didac-bulle .note{color:#d9cdea;font-size:14.5px}#didac-bulle .essai{background:#382b49;border-radius:14px;padding:9px 12px}
+#didac-bulle .boutons{margin:16px 0 0;justify-content:flex-end}#didac-bulle button{background:#382b49;color:#fff}#didac-bulle .fort{background:#c8a6f6;color:#1c1326}
+@media print{#didac-bulle,#didac-halo{display:none!important}}

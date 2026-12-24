@@ -13,6 +13,7 @@ import { eleves } from './vues/eleves.js';
 import { equipe } from './vues/equipe.js';
 import { reglages } from './vues/reglages.js';
 import { icone, avatar } from './icones.js';
+import { ouvrirDidacticiel, masquerInvitation } from './didacticiel.js';
 import { imprimer, exporterStages, exporterVisites, exporterAllocation } from './documents.js';
 
 const VUES = { accueil: ['Accueil', accueil], trouver: ['Trouver', trouver], trajets: ['Temps de trajet', trajets], structures: ['Nos structures', structures], affecter: ['Affecter', affecterVue], suivre: ['Suivre', suivre], visites: ['Mes visites', visites], eleves: ['Élèves', eleves], equipe: ['Équipe', equipe], reglages: ['Réglages', reglages] };
@@ -32,8 +33,9 @@ function rendre() {
   const p = periode(), compte = { affecter: elevesDe(p).filter((e) => !stage(e.id, p.id)).length, structures: E.structures.filter(relanceDue).length };
   const TITRES = { affecter: 'élèves sans stage', structures: 'structures à relancer aujourd’hui' };
   const lien = ([k, [n]]) => html`<a href="#${k}" class="${PRINCIPALES.includes(k) ? '' : 'second'} ${SUITES.includes(k) ? 'suite' : ''}" ${k === v ? html`aria-current="page"` : ''}>${icone(k)}${n}${compte[k] > 0 && html`<span class="compte-nav" title="${compte[k]} ${TITRES[k]}" aria-label="${compte[k]} ${TITRES[k]}">${compte[k]}</span>`}</a>`;
-  document.querySelector('.haut nav').innerHTML = String(html`${Object.entries(VUES).map(lien)}<button popovertarget="menu">${icone('menu')}Menu</button>`);
-  document.querySelector('#menu').innerHTML = String(html`${Object.entries(VUES).map(lien)}`);
+  const aide = html`<button class="second aide-nav" data-a="didacticiel">${icone('aide')}Didacticiel</button>`;
+  document.querySelector('.haut nav').innerHTML = String(html`${Object.entries(VUES).map(lien)}${aide}<button popovertarget="menu">${icone('menu')}Menu</button>`);
+  document.querySelector('#menu').innerHTML = String(html`${Object.entries(VUES).map(lien)}${aide}`);
   remplacer(document.querySelector('#choix-periode'), AVEC_PERIODE.includes(v) && E.periodes.length ? html`<label for="periode">Période</label><select id="periode" data-c="periode">${E.periodes.map((p) => html`<option value="${p.id}" ${p.id === ui.periode ? html`selected` : ''}>${p.nom}</option>`)}</select>` : '');
   const page = document.querySelector('#page');
   page.className = `vue-${v}`;
@@ -158,7 +160,18 @@ const CHANGEMENTS = {
 };
 const SAISIES = { filtre: (e) => { ui.filtres[e.dataset.n] = e.value; ui.limite = 0; rendre(); } };
 const ENVOIS = { commenter: async (f) => { const texte = f.texte.value; if (!texte.trim()) return; const ok = await essayer(() => poster('commentaires', { entite: f.dataset.entite, entite_id: Number(f.dataset.id), texte })); if (ok) { f.texte.value = ''; await essayer(recharger); } } };
-Object.assign(ACTIONS, actionsTrouver(rendre), actionsTrajets(rendre));
+Object.assign(ACTIONS, actionsTrouver(rendre), actionsTrajets(rendre), {
+  didacticiel: (b) => { document.querySelector('#menu').hidePopover?.(); ouvrirDidacticiel(b.dataset.v); },
+  'didacticiel-masquer': () => { masquerInvitation(); document.querySelector('.invite-didac')?.remove(); },
+});
+// « …#didacticiel » ou « …#didacticiel=trouver » : un lien qui ouvre le didacticiel, à envoyer à un collègue.
+function lienDidacticiel() {
+  const [, id] = /^#didacticiel(?:=(\w+))?$/.exec(location.hash) || [];
+  if (id === undefined && location.hash !== '#didacticiel') return false;
+  history.replaceState(null, '', `${location.pathname}${location.search}#${precedente || 'accueil'}`);
+  ouvrirDidacticiel(id);
+  return true;
+}
 Object.assign(CHANGEMENTS, changementsTrouver(rendre), changementsTrajets(rendre));
 Object.assign(SAISIES, saisiesTrouver(rendre), saisiesTrajets(rendre));
 Object.assign(ENVOIS, envoisTrouver(rendre), envoisTrajets(rendre));
@@ -303,11 +316,12 @@ async function demarrer() {
     if (!d.connecte) { porte('connexion', null, d.lycee); return; }
     await recharger();
     ecouterCollegues();
+    lienDidacticiel();
   } catch (e) {
     console.error(e);
     app.innerHTML = String(html`<p class="attente">${e.message} <button data-recharger>Réessayer</button></p>`);
     app.querySelector('[data-recharger]').onclick = () => location.reload();
   }
 }
-addEventListener('hashchange', () => { if (E && document.querySelector('#page')) { if (location.hash === '#page') return; F.fermer(); rendre(); } else demarrer(); });
+addEventListener('hashchange', () => { if (E && document.querySelector('#page')) { if (lienDidacticiel()) return; if (location.hash === '#page') return; F.fermer(); rendre(); } else demarrer(); });
 demarrer();

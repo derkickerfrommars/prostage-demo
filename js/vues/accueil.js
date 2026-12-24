@@ -3,6 +3,7 @@ import { E, I, ui, periode, elevesDe, stage, etatStage, ETATS, nomE, alertes, re
 import { aujourdhui, ecartJours, phase, semaines } from '../regles.js';
 import { icone } from '../icones.js';
 import { ligneJournal, puce, telLien, saisirLien } from '../fiches.js';
+import { didacticielVu } from '../didacticiel.js';
 
 export function accueil() {
   if (!E.classes.length || !E.periodes.length || !E.eleves.length) return demarrage();
@@ -10,7 +11,7 @@ export function accueil() {
   const parEtat = Object.keys(ETATS).map((k) => [k, eleves.filter((e) => etatStage(stage(e.id, p.id)) === k).length]).filter(([, n]) => n);
   const moi = ui.filtres.accueilTous ? undefined : E.moi.id, l = alertes(moi), appels = E.structures.filter((s) => reservee(s) === E.moi.id);
   const quandP = f === 'avant' ? `Départ dans ${pl(ecartJours(J, p.debut), 'jour')}` : f === 'pendant' ? `En cours, retour dans ${pl(ecartJours(J, p.fin) + 1, 'jour')}` : `Terminée depuis ${pl(ecartJours(p.fin, J), 'jour')}`;
-  return html`<section class="mur"><div class="titre"><div><h1>${eleves.length - places ? html`${pl(eleves.length - places, 'élève')} sans stage` : eleves.length ? 'Tout le monde a un stage' : 'Aucun élève dans cette période'}</h1>
+  return html`<section class="mur">${!didacticielVu() && html`<aside class="invite-didac">${icone('aide')}<p><b>Nouveau sur Prostage ?</b> Le tour en 5 minutes montre, sur les vrais écrans, tout ce que le site sait faire.</p><div class="boutons"><button class="fort" data-a="didacticiel" data-v="decouverte">Faire le tour</button><button data-a="didacticiel">Choisir un parcours</button></div><button class="fermer" data-a="didacticiel-masquer" aria-label="Ne plus proposer" title="Ne plus proposer">×</button></aside>`}<div class="titre"><div><h1>${eleves.length - places ? html`${pl(eleves.length - places, 'élève')} sans stage` : eleves.length ? 'Tout le monde a un stage' : 'Aucun élève dans cette période'}</h1>
       <p>${p.nom}, du ${court(p.debut)} au ${court(p.fin)} (${pl(semaines(p), 'semaine')}). ${quandP}.</p></div>
       ${eleves.length > places && html`<a class="bouton fort" href="#trouver">Trouver des lieux de stage</a>`}</div>
     ${parEtat.length > 0 && html`<div class="repartition" aria-hidden="true">${parEtat.map(([k, n]) => html`<i class="${k}" style="--n:${n}"></i>`)}</div><p class="cle">${parEtat.map(([k, n]) => html`<span class="${k}"><b>${n}</b> ${ETATS[k].toLowerCase()}</span>`)}</p>`}
