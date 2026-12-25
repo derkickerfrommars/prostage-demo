@@ -14,6 +14,7 @@ import { equipe } from './vues/equipe.js';
 import { reglages } from './vues/reglages.js';
 import { icone, avatar } from './icones.js';
 import { ouvrirDidacticiel, masquerInvitation } from './didacticiel.js';
+import { choisirTheme } from './theme.js';
 import { imprimer, exporterStages, exporterVisites, exporterAllocation } from './documents.js';
 
 const VUES = { accueil: ['Accueil', accueil], trouver: ['Trouver', trouver], trajets: ['Temps de trajet', trajets], structures: ['Nos structures', structures], affecter: ['Affecter', affecterVue], suivre: ['Suivre', suivre], visites: ['Mes visites', visites], eleves: ['Élèves', eleves], equipe: ['Équipe', equipe], reglages: ['Réglages', reglages] };
@@ -162,6 +163,8 @@ const SAISIES = { filtre: (e) => { ui.filtres[e.dataset.n] = e.value; ui.limite 
 const ENVOIS = { commenter: async (f) => { const texte = f.texte.value; if (!texte.trim()) return; const ok = await essayer(() => poster('commentaires', { entite: f.dataset.entite, entite_id: Number(f.dataset.id), texte })); if (ok) { f.texte.value = ''; await essayer(recharger); } } };
 Object.assign(ACTIONS, actionsTrouver(rendre), actionsTrajets(rendre), {
   didacticiel: (b) => { document.querySelector('#menu').hidePopover?.(); ouvrirDidacticiel(b.dataset.v); },
+  theme: (b) => { choisirTheme({ palette: b.dataset.v }); rendre(); },
+  'theme-mode': (b) => { choisirTheme({ mode: b.dataset.v }); rendre(); },
   'didacticiel-masquer': () => { masquerInvitation(); document.querySelector('.invite-didac')?.remove(); },
 });
 // « …#didacticiel » ou « …#didacticiel=trouver » : un lien qui ouvre le didacticiel, à envoyer à un collègue.
